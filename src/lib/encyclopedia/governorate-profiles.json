@@ -5614,6 +5614,78 @@
       "sources": [
         "https://sis.gov.eg/Story/180527/Menofia-Governorate?lang=en-us",
         "https://en.wikipedia.org/wiki/Monufia_Governorate"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "Nikiou and the battle of 646",
+            "ar": "نقيوس ومعركة سنة 646"
+          },
+          "text": {
+            "en": "Nikiou, now the village of Zawyat Razin, was a small fortified town on the road between Alexandria and Fustat and the seat of a Coptic bishop whose chronicle is one of the main sources for the Arab conquest of Egypt. In May 646 a Byzantine force under Manuel, sent by the emperor Constans II to retake the country after the fall of Alexandria, met Amr ibn al-As and a smaller Arab army here. The Byzantines were defeated and fell back on Alexandria, which the Arabs took later that year. The defeat ended the last serious Byzantine attempt to recover Egypt. The troop figures in the accounts, about 15,000 Arabs against a larger Byzantine force, are the chroniclers' numbers rather than records.",
+            "ar": "نقيوس، اللي بقت دلوقتي قرية زاوية رزين، كانت بلدة صغيرة محصنة على طريق إسكندرية والفسطاط، وكانت مقر أسقف قبطي، وكتابه واحد من أهم المصادر عن الفتح العربي لمصر. في مايو سنة 646 قوة بيزنطية بقيادة مانويل، بعتها الإمبراطور قسطنطين التاني عشان ترجع مصر بعد سقوط إسكندرية، التقت عمرو بن العاص وجيش عربي أصغر منها هنا. البيزنطيين اتهزموا ورجعوا على إسكندرية، اللي العرب خدوها في نفس السنة. الهزيمة دي كانت آخر محاولة بيزنطية جدية لاستعادة مصر. أرقام الجيشين في الروايات، حوالي 15000 عربي مقابل قوة بيزنطية أكبر، هي أرقام المؤرخين مش سجلات.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Battle_of_Nikiou",
+              "https://ccdl.claremont.edu/digital/collection/cce/id/1119/"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "Quesna: falcon necropolis and Ptolemaic cemetery",
+            "ar": "قويسنا: جبانة الصقور وجبانة البطالمة"
+          },
+          "text": {
+            "en": "Quesna is an archaeological area on a sand gezira in the southern Delta, registered as a site and investigated since 2005 by the Minufiyeh Archaeological Survey. Sand clearance in the 1980s exposed a brick-built mausoleum, which the Supreme Council of Antiquities excavated in the 1990s. Later work found a cemetery of the Ptolemaic and Roman periods with simple pit burials, mud-brick burials and ceramic coffins, and mapped a gallery of sacred falcons together with a mud-brick entrance building that led down towards it. Human remains from the cemetery were studied for health and burial practice. No visitor facilities are verified here.",
+            "ar": "قويسنا منطقة أثرية على جزيرة رملية في جنوب الدلتا، مسجلة كموقع، وبتُدرس من سنة 2005 في إطار مسح المنوفية الأثري. إزالة الرمال في التمانينات كشفت ضريح مبني بالطوب، والمجلس الأعلى للآثار حفره في التسعينات. الأعمال اللي بعدها لقيت جبانة من العصر البطلمي والروماني فيها دفنات بسيطة في حفر ودفنات بالطوب اللبن وتوابيت فخارية، ورسمت خريطة لممر للصقور المقدسة ومعاه مبنى مدخل بالطوب اللبن كان بينزل ناحيته. الرفات البشري من الجبانة اتدُرس لمعرفة الصحة وطريقة الدفن. مفيش هنا تأكيد لأي تجهيزات للزوار.",
+            "sources": [
+              "https://www.romansociety.org/Portals/0/J_Rowland_JEA_Ptolemaic-Roman_Cemetery.pdf",
+              "https://www.research.ed.ac.uk/en/publications/quesna-i-investigations-in-the-ptolemaic-roman-necropolis-2006-20/"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "Denshawai, 1906",
+            "ar": "دنشواي 1906"
+          },
+          "text": {
+            "en": "On 13 June 1906 five British officers went pigeon shooting at Denshawai, a village in the governorate. Villagers objected because the pigeons were theirs, a scuffle followed and shots were fired, wounding four Egyptians. An officer who walked back to camp died, most likely of heatstroke, and a villager who tried to help him was killed by soldiers. A special tribunal tried 52 people in ten days: four were hanged, one of them in front of his own house, eight were flogged and others imprisoned. The case became a rallying point against the British occupation, is commemorated in the Denshway Museum, and the governorate marks 13 June as its national day.",
+            "ar": "في 13 يونيو 1906 خمسة ظباط بريطانيين راحوا يصطادوا حمام في دنشواي، قرية في المحافظة. الأهالي اعترضوا لأن الحمام بتاعهم، وحصلت مشادة وطلقات، واتجرح أربعة مصريين. ظابط مشي راجع على المعسكر ومات، والأغلب إنه مات من ضربة شمس، وفلاح حاول يساعده قتله العساكر. محكمة خاصة حاكمت 52 واحد في عشرة أيام: أربعة اتشنقوا، واحد منهم قدام بيته، وتماية اتجلدوا واتسجنوا. القضية بقت نقطة تجميع ضد الاحتلال البريطاني، وبيحييها متحف دنشواي، والمحافظة بتعتبر 13 يونيو عيدها القومي.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Denshawai_incident",
+              "https://sis.gov.eg/Story/180527/Menofia-Governorate?lang=en-us"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "Menouf, the old capital",
+            "ar": "منوف، العاصمة القديمة"
+          },
+          "text": {
+            "en": "Menouf gave the governorate its name and was its capital until 1826. The Coptic name Panouf comes from an Egyptian phrase meaning the good island, describing the sand gezira the old town stands on, and the Greeks called the city Onouphis. It was a bishopric by the middle of the fourth century, when a Bishop Adelphis of Onouphis attended a synod in Alexandria in 362, and it appears in the wars of the early seventh century as a city held for the emperor Phocas. Nineteenth-century writers described a cramped town with no gardens whose people drank Nile water. The survey begun in 2005 has drilled cores at Kom el Ahmar, the mound beside the modern city, to trace how far the ancient settlement spread.",
+            "ar": "منوف هي اللي ادت المحافظة اسمها وكانت عاصمتها لحد سنة 1826. الاسم القبطي بانوف جاي من عبارة مصرية معناها الجزيرة الطيبة، وده وصف الجزيرة الرملية اللي البلد القديمة قاعدة عليها، واليونانيين سموها أونوفيس. كانت مقر أسقفية في نص القرن الرابع، لما حضر أسقف أونوفيس أدلفيس مجمع في إسكندرية سنة 362، وبتظهر في حروب أول القرن السابع كمدينة مع الإمبراطور فوقاس. كتّاب القرن التسعتاشر وصفوا بلدة مزنوقة ملهاش جنينة وأهلها بيشربوا من مية النيل. المسح اللي بدأ سنة 2005 عمل حفر في كوم الأحمر، التل اللي جنب المدينة الحديثة، عشان يعرف امتداد البلدة القديمة لفين.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Menouf",
+              "https://www.romansociety.org/Portals/0/J_Rowland_JEA_Ptolemaic-Roman_Cemetery.pdf"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "Craft villages of Ashmoun",
+            "ar": "قرى الصناعات في أشمون"
+          },
+          "text": {
+            "en": "Two villages in Ashmoun district carry craft trades that reach export markets. Saqiat Abu Shaara is known for silk carpet weaving and Saqiat Al-Minqadi for mother-of-pearl work; the State Information Service lists both, and the governorate's industry summary places them in the southern part of Menoufia. The same sources put spinning and weaving among the governorate's larger industries and name the industrial zone at Quesna and Sadat City as the main modern concentrations. For a traveller these are workshops in farming villages rather than attractions, and no visit arrangements or opening times are verified here.",
+            "ar": "قريتين في مركز أشمون فيهم صناعات بتوصل لأسواق التصدير. ساقية أبو شعرة معروفة بنسج السجاد الحرير، وساقية المنقدي بشغل الصدف؛ جهاز الاستعلامات بيذكر الاتنين، وملخص الصناعة في المحافظة بيحطهم في جنوب المنوفية. نفس المصادر بتحط الغزل والنسيج ضمن الصناعات الكبيرة في المحافظة، وبتسمي المنطقة الصناعية في قويسنا ومدينة السادات كأهم تجمعات حديثة. بالنسبة للمسافر دي ورش في قرى زراعية مش مزارات، ومفيش هنا تأكيد لترتيبات زيارة أو مواعيد فتح.",
+            "sources": [
+              "https://sis.gov.eg/Story/180527/Menofia-Governorate?lang=en-us",
+              "https://en.wikipedia.org/wiki/Monufia_Governorate"
+            ]
+          }
+        }
       ]
     },
     "geography": {
@@ -5622,6 +5694,36 @@
       "sources": [
         "https://sis.gov.eg/Story/180527/Menofia-Governorate?lang=en-us",
         "https://en.wikipedia.org/wiki/Monufia_Governorate"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "A triangle between the two branches",
+            "ar": "مثلث بين الفرعين"
+          },
+          "text": {
+            "en": "Menoufia sits in the south of the middle Delta between the Rosetta and Damietta branches, and the State Information Service describes its shape as a triangle with its head in the south and its base in the north. Gharbia lies to the north, Giza to the south-west, Qalyubia to the south-east and Beheira to the west. The service gives the area as 2,499 sq km and the cultivated area as 378.43 thousand feddans. Cotton, maize and wheat are the field crops it names, with potatoes and green beans grown for export. Eight of the governorate's nine districts lie between the two branches; the ninth, Sadat, lies west of the Rosetta branch and covers about 35.7 per cent of the governorate's land.",
+            "ar": "المنوفية في جنوب وسط الدلتا بين فرعي رشيد ودمياط، وجهاز الاستعلامات بيوصف شكلها إنه مثلث رأسه في الجنوب وقاعدته في الشمال. الغربية شمالها، والجيزة جنوب غرب، والقليوبية جنوب شرق، والبحيرة غرب. الجهاز بيقول إن المساحة 2499 كيلومتر مربع والمساحة المزروعة 378.43 ألف فدان. المحاصيل اللي بيسميها: القطن والذرة والقمح، مع بطاطس وفاصوليا خضراء بتتزرع للتصدير. تمانية من تسع مراكز في المحافظة بين الفرعين؛ التاسع، السادات، غرب فرع رشيد وبيغطي حوالي 35.7 في المية من أرض المحافظة.",
+            "sources": [
+              "https://sis.gov.eg/Story/180527/Menofia-Governorate?lang=en-us",
+              "https://en.wikipedia.org/wiki/Monufia_Governorate"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "Geziras, the sand islands of the Delta",
+            "ar": "الجزر الرملية في الدلتا"
+          },
+          "text": {
+            "en": "Older Delta settlements often sit on geziras, low sand islands that stood above the reach of the flood. The Minufiyeh Archaeological Survey, which began in 2005, uses that geology to look for ancient occupation: at Quesna it mapped the archaeological area on a gezira and drilled cores around it, and at Kom el Ahmar beside Menouf it cored the mound to see how far the old town extended. The survey found that the remains at Quesna cluster on the western side of the gezira, where the mausoleum and the cemetery lie. A low mound that looks like nothing in a field is often the oldest ground in a Delta town.",
+            "ar": "أقدم بلاد الدلتا كتير منها قاعد على جزر رملية، جزر واطية كانت فوق منسوب الفيضان. مسح المنوفية الأثري اللي بدأ سنة 2005 بيستخدم الجيولوجيا دي للبحث عن السكن القديم: في قويسنا رسم المنطقة الأثرية على جزيرة رملية وعمل حفر حواليها، وفي كوم الأحمر جنب منوف حفر التل عشان يشوف البلدة القديمة امتدت لفين. المسح لقى إن البقايا في قويسنا متجمعة على الناحية الغربية من الجزيرة، وهناك الضريح والجبانة. التل الواطي اللي شكله زي لا شيء في أرض زراعية غالبًا هو أقدم أرض في بلدة دلتاوية.",
+            "sources": [
+              "https://www.romansociety.org/Portals/0/J_Rowland_JEA_Ptolemaic-Roman_Cemetery.pdf",
+              "https://www.research.ed.ac.uk/en/publications/quesna-i-investigations-in-the-ptolemaic-roman-necropolis-2006-20/"
+            ]
+          }
+        }
       ]
     },
     "area": {
