@@ -5679,7 +5679,7 @@
           },
           "text": {
             "en": "Two villages in Ashmoun district carry craft trades that reach export markets. Saqiat Abu Shaara is known for silk carpet weaving and Saqiat Al-Minqadi for mother-of-pearl work; the State Information Service lists both, and the governorate's industry summary places them in the southern part of Menoufia. The same sources put spinning and weaving among the governorate's larger industries and name the industrial zone at Quesna and Sadat City as the main modern concentrations. For a traveller these are workshops in farming villages rather than attractions, and no visit arrangements or opening times are verified here.",
-            "ar": "قريتين في مركز أشمون فيهم صناعات بتوصل لأسواق التصدير. ساقية أبو شعرة معروفة بنسج السجاد الحرير، وساقية المنقدي بشغل الصدف؛ جهاز الاستعلامات بيذكر الاتنين، وملخص الصناعة في المحافظة بيحطهم في جنوب المنوفية. نفس المصادر بتحط الغزل والنسيج ضمن الصناعات الكبيرة في المحافظة، وبتسمي المنطقة الصناعية في قويسنا ومدينة السادات كأهم تجمعات حديثة. بالنسبة للمسافر دي ورش في قرى زراعية مش مزارات، ومفيش هنا تأكيد لترتيبات زيارة أو مواعيد فتح.",
+            "ar": "قريتين في مركز أشمون فيهم صناعات بتوصل لأسواق التصدير. ساقية أبو شعرة معروفة بنسج السجاد الحريري، وساقية المنقدي بشغل الصدف؛ جهاز الاستعلامات بيذكر الاتنين، وملخص الصناعة في المحافظة بيحطهم في جنوب المنوفية. نفس المصادر بتحط الغزل والنسيج ضمن الصناعات الكبيرة في المحافظة، وبتسمي المنطقة الصناعية في قويسنا ومدينة السادات كأهم تجمعات حديثة. بالنسبة للمسافر دي ورش في قرى زراعية مش مزارات، ومفيش هنا تأكيد لترتيبات زيارة أو مواعيد فتح.",
             "sources": [
               "https://sis.gov.eg/Story/180527/Menofia-Governorate?lang=en-us",
               "https://en.wikipedia.org/wiki/Monufia_Governorate"
@@ -6637,6 +6637,78 @@
       "sources": [
         "https://www.sis.gov.eg/Story/170578/Beheira-Governorate?lang=en-us",
         "https://en.wikipedia.org/wiki/Beheira_Governorate"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "Naukratis, the Greek port",
+            "ar": "ناوكراتيس، الميناء اليوناني"
+          },
+          "text": {
+            "en": "Naukratis was founded in the 7th century BC as a gateway for Mediterranean trade and was the earliest Greek settlement in Egypt, a port that stayed a point of contact between Egyptians, Greeks, Cypriots, Phoenicians, Persians and Romans for more than 1,200 years. The site was rediscovered in the late 19th century, and its finds went to the British Museum and to more than 70 other collections, most of them never studied at the time. A British Museum project running from 2004 to 2024 reassembled that material and carried out new fieldwork, asking who founded the city, where its traders and craftspeople came from and how the port worked as an interface between cultures. The site lies in the western Delta and is not a reconstructed monument.",
+            "ar": "ناوكراتيس اتأسست في القرن السابع قبل الميلاد كبوابة لتجارة البحر المتوسط، وكانت أول مستوطنة يونانية في مصر، وميناء فضل نقطة تواصل بين المصريين واليونانيين والقبارصة والفينيقيين والفرس والرومان أكتر من 1200 سنة. الموقع اتعاد اكتشافه في آخر القرن التسعتاشر، ولقاياه راحت المتحف البريطاني وأكتر من 70 مجموعة تانية، أغلبها ما اتدروسش وقتها. مشروع المتحف البريطاني اللي اشتغل من 2004 لسنة 2024 جمع المادة دي تاني وعمل حفريات جديدة، بيسأل مين أسس المدينة ومنين جه تجارها وصنّاعها وإزاي الميناء اشتغل كحلقة وصل بين الثقافات. الموقع في غرب الدلتا، وهو مش أثر معاد بناؤه.",
+            "sources": [
+              "https://www.britishmuseum.org/research/projects/naukratis-greeks-egypt",
+              "https://www.ccgs.csah.cam.ac.uk/naukratis-greek-emporion-egypt-new-cypriot-and-phoenician-graffiti"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "Rosetta: an Ottoman river port",
+            "ar": "رشيد: ميناء نهري عثماني"
+          },
+          "text": {
+            "en": "Rosetta, Rashid in Arabic, grew on the site of the ancient town of Bolbitine and took over from Alexandria as Egypt's Mediterranean outlet when Alexandria's harbour and its Canopic branch silted up. Its golden age ran from the 16th to the 18th century, when it was a walled port of merchants' houses with wooden mashrabiya windows, mosques, hammams and warehouses. Qaitbay's citadel of 1479 stands at the river mouth; the Rosetta Stone, inscribed in three scripts, was found there in 1799 and gave Champollion the key to hieroglyphs. Of 38 houses listed as monuments at the start of the 20th century, 22 survive, restored by the Supreme Council of Antiquities. Rosetta declined once Alexandria revived and Port Said took the eastern trade.",
+            "ar": "رشيد اتبنت على موقع بلدة بولبيتين القديمة، وخدت مكان إسكندرية كمخرج مصر على المتوسط لما ميناء إسكندرية وفرعها الكانوبي اتردموا. عصرها الذهبي كان من القرن الستاشر للتمنتاشر، لما كانت ميناء مسوّر فيه بيوت تجار بمشربيات خشب وجوامع وحمامات ومخازن. قلعة قايتباي اللي اتبنت سنة 1479 واقفة على فم النيل؛ وحجر رشيد، المكتوب بتلات خطوط، اتلقى هناك سنة 1799 وادّى شامبليون مفتاح الهيروغليفي. من 38 بيت اتسجلوا آثار في أول القرن العشرين، فضل 22 بيت اترمموا على إيد المجلس الأعلى للآثار. رشيد تراجعت لما إسكندرية رجعت وبورسعيد خدت تجارة الشرق.",
+            "sources": [
+              "https://whc.unesco.org/en/tentativelists/1831/",
+              "https://en.wikipedia.org/wiki/Rosetta"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "Kom el-Hisn and the cattle town",
+            "ar": "كوم الحصن ومدينة المواشي"
+          },
+          "text": {
+            "en": "Kom el-Hisn is a settlement mound in the western Delta with occupation from the Old Kingdom and parts from the Middle Kingdom. It lay in the third nome of Lower Egypt and its temple was dedicated to Sekhmet-Hathor, whom inscriptions call Mistress of Imu; animal bone and texts suggest the town played a part in moving cattle between regions, though whether it was self-supporting or built around the temple is still open. Flinders Petrie came across the site while excavating at Naukratis in 1881, Griffith surveyed it in 1885 and 1887 and recorded a mud-brick temple, an enclosure wall and four statues of Ramesses II, and Daressy worked there in 1902. The temple and wall have since been destroyed; two Ramesses II statues are still at the site.",
+            "ar": "كوم الحصن تل استيطان في غرب الدلتا، فيه سكن من الدولة القديمة وأجزاء من الدولة الوسطى. كان في الإقليم التالت من أقاليم الوجه البحري، ومعبده مخصص لسخمت-حتحور، اللي النقوش بتسميها سيدة إمو؛ عظام الحيوانات والنصوص بتشير إن البلدة كان ليها دور في نقل المواشي بين المناطق، لكن لسه مش معروف إن كانت بتعتمد على نفسها ولا اتبنت حوالين المعبد. فلندرز بيتري لقي الموقع وهو بيحفر في ناوكراتيس سنة 1881، وجريفيث مسحه سنة 1885 و1887 وسجل معبد من الطوب اللبن وسور وأربع تماثيل لرمسيس التاني، ودارسي اشتغل هناك سنة 1902. المعبد والسور اتهدوا من بعد كده؛ وتمثالين لرمسيس التاني لسه في الموقع.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Kom_el-Hisn",
+              "https://www.lockwoodpressonline.com/index.php/ebooks/catalog/book/36"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "Wadi el-Natrun and the desert monasteries",
+            "ar": "وادي النطرون وأديرة الصحراء"
+          },
+          "text": {
+            "en": "Wadi el-Natrun, Scetis in Christian literature, is the depression west of the Delta where Saint Macarius settled around 330 and where desert monasticism took organised form. By the end of the fourth century four communities had formed, Baramus, Macarius, Bishoi and John Kolobos, and walls and watchtowers went up in answer to raids from the desert; at its height the valley is said to have held hundreds of monasteries. Four are still in use: Saint Macarius, the Paromeos, Saint Pishoy and the Syrian Monastery. The valley's lakes supplied natron, the sodium salt used in mummification and in faience, and Roman-period furnaces there made raw glass for export across the empire. The State Information Service also records the tombs of the Orthodox patriarchs at the monasteries.",
+            "ar": "وادي النطرون، أو شيهيت في الأدب المسيحي، هو المنخفض غرب الدلتا اللي استقر فيه الأنبا مقار حوالي سنة 330 وفيه اتشكلت الرهبنة الصحراوية المنظمة. في آخر القرن الرابع اتكونت أربع جماعات: البراموس ومقار وبشوي ويوحنا القصير، واتبنت أسوار وأبراج مراقبة ردًا على هجمات الصحراء؛ وفي أوجه، بيتقال إن الوادي كان فيه مئات الأديرة. أربعة لسه شغالة: دير الأنبا مقار والبراموس والأنبا بيشوي والسريان. بحيرات الوادي كانت بتوفر النطرون، الملح الصوديومي المستخدم في التحنيط وفي الفيانس، وأفران العصر الروماني هناك كانت بتنتج زجاج خام للتصدير للإمبراطورية. وجهاز الاستعلامات بيذكر كمان إن في الأديرة مقابر بطاركة الأقباط الأرثوذكس.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Wadi_El_Natrun",
+              "https://www.sis.gov.eg/Story/170578/Beheira-Governorate?lang=en-us"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "The Fraser expedition, 1807",
+            "ar": "حملة فريزر 1807"
+          },
+          "text": {
+            "en": "In March 1807 a British force under General Alexander Mackenzie-Fraser occupied Alexandria during the Anglo-Turkish war, hoping to use it as a base against the Ottoman Empire and France. It moved inland towards Rosetta and was repelled there by the town's garrison and its inhabitants, and a second attempt on the city failed as well. The British fell back on Alexandria, where they were besieged, and in September they gave up and sailed away. The campaign left Muhammad Ali stronger, and Beheira marks 19 September, the date of the fighting at Rosetta, as its national day. The harbour and the old houses described in the Rosetta entry are the town that resisted the landing.",
+            "ar": "في مارس 1807 قوة بريطانية بقيادة الجنرال ألكسندر ماكنزي-فريزر احتلت إسكندرية في الحرب الأنجلو-تركية، على أمل تستخدمها قاعدة ضد الدولة العثمانية وفرنسا. القوة اتحركت جوّه ناحية رشيد واتصدّت هناك على إيد حامية المدينة وأهلها، ومحاولة تانية على المدينة فشلت كمان. البريطانيين رجعوا على إسكندرية واتحاصروا فيها، وفي سبتمبر استسلموا ومشوا. الحملة سابت محمد علي أقوى، والبحيرة بتعتبر 19 سبتمبر، تاريخ القتال في رشيد، عيدها القومي. الميناء والبيوت القديمة اللي في مدخل رشيد هي المدينة اللي قاومت الإنزال.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Alexandria_expedition_of_1807",
+              "https://www.sis.gov.eg/Story/170578/Beheira-Governorate?lang=en-us"
+            ]
+          }
+        }
       ]
     },
     "geography": {
@@ -6645,6 +6717,36 @@
       "sources": [
         "https://www.sis.gov.eg/Story/170578/Beheira-Governorate?lang=en-us",
         "https://en.wikipedia.org/wiki/Beheira_Governorate"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "The western Delta, its coast and lakes",
+            "ar": "غرب الدلتا وساحله وبحيراته"
+          },
+          "text": {
+            "en": "Beheira occupies the western Delta and reaches the Mediterranean. The State Information Service puts its borders as the Mediterranean to the north, the Rosetta branch to the east, Alexandria and Matrouh to the west, and Giza and Monufia to the south, and gives its area as 9,826 sq km. The same page calls it the governorate with the largest area of agricultural land in Egypt, and its emblem carries the Nile, Lake Idku and the sea for the coastal zone and a grain spike for farming. Edfina, at the end of the Rosetta branch, is described there as the barrage that holds the river back from the sea and as the corridor linking Kafr el-Sheikh, Beheira and Alexandria.",
+            "ar": "البحيرة بتاخد غرب الدلتا وبتوصل للبحر المتوسط. جهاز الاستعلامات بيحدد حدودها: المتوسط شمال، وفرع رشيد شرق، وإسكندرية ومطروح غرب، والجيزة والمنوفية جنوب، وبيقول إن مساحتها 9826 كيلومتر مربع. نفس الصفحة بتقول إنها المحافظة الأكبر في مساحة الأرض الزراعية في مصر، وشعارها فيه النيل وبحيرة إدكو والبحر للساحل وسنبلة للزراعة. إدفينا، في آخر فرع رشيد، بيوصفها الجهاز إنها القنطرة اللي بتمنع النيل من البحر والممر اللي بيربط كفر الشيخ والبحيرة وإسكندرية.",
+            "sources": [
+              "https://www.sis.gov.eg/Story/170578/Beheira-Governorate?lang=en-us",
+              "https://en.wikipedia.org/wiki/Beheira_Governorate"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "The Natrun depression",
+            "ar": "منخفض النطرون"
+          },
+          "text": {
+            "en": "Wadi el-Natrun is a closed depression west of the Delta, about 55 to 60 km long and roughly 10 km wide on average, with its floor reaching about 24 m below sea level and about 50 m below the plateau around it. It is the smallest of the Western Desert depressions, and it is a basin rather than a valley in the usual sense, since no river runs through it. Its twelve lakes cover about 10 sq km and are only about 2 m deep, and their water is saturated with natron salt, which gives them a reddish-blue colour. That salt is why the place mattered: it was used in mummification and in faience, and later as a flux in glass making. The monasteries sit within the same depression.",
+            "ar": "وادي النطرون منخفض مقفول غرب الدلتا، طوله حوالي 55 لـ 60 كم وعرضه في المتوسط حوالي 10 كم، وأرضه بتنزل لحوالي 24 متر تحت سطح البحر وحوالي 50 متر تحت الهضبة اللي حواليه. هو أصغر منخفضات الصحراء الغربية، وهو حوض مش وادي بالمعنى المعتاد، لأن مفيش نهر بيعدي فيه. بحيراته الاتناشر مساحتها حوالي 10 كيلومتر مربع وعمقها حوالي 2 متر بس، ومياهها مشبعة بملح النطرون، وده اللي بيديها لون أزرق محمر. الملح ده هو سبب أهمية المكان: كان بيستخدم في التحنيط وفي الفيانس، وبعدها كمادة صاهرة في صناعة الزجاج. الأديرة قاعدة في نفس المنخفض.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Wadi_El_Natrun",
+              "https://www.sis.gov.eg/Story/170578/Beheira-Governorate?lang=en-us"
+            ]
+          }
+        }
       ]
     },
     "area": {
