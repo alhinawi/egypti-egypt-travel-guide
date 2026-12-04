@@ -5800,6 +5800,80 @@
       "sources": [
         "https://sis.gov.eg/Story/180185/Kafr-El-Sheikh-Governorate?lang=en-us",
         "https://en.wikipedia.org/wiki/Kafr_El_Sheikh_Governorate"
+      ],
+      "items": [
+        {
+          "name": {
+            "ar": "بوتو: تل الفراعين",
+            "en": "Buto: the hill of the pharaohs"
+          },
+          "text": {
+            "en": "Buto, Tell el-Fara'in in Arabic today, was Per-Wadjet, the house of the cobra goddess Wadjet, and the cult centre that stood for Lower Egypt the way Hierakonpolis stood for Upper Egypt. The site is three mounds: two settlement mounds and the low temple area between them. It was first settled in the fourth millennium BC and gives its name to the Buto-Ma'adi culture. The German Archaeological Institute has worked there since 1983 and cut an uninterrupted sequence from the early fourth millennium to about 2700 BC, with imported goods and local copies of them showing the town inside long-distance networks, and an Early Dynastic palace complex.",
+            "ar": "بوتو، أو تل الفراعين بالاسم الحالي، كانت «بر واجت» يعني بيت الإلهة واجت (الكوبرا)، ومركز عبادتها اللي كان بيمثّل الوجه البحري زي ما هيراكونبوليس مثّلت الصعيد. الموقع تلات تلال: تلّين استيطان ومنطقة المعبد المنخفضة بينهم. أول استيطان فيه كان في الألفية الرابعة قبل الميلاد، والموقع اتسمّت عليه ثقافة «بوتو-معادي». المعهد الألماني للآثار بيشتغل هناك من سنة 1983، وقطع تسلسل طبقات متصل من أول الألفية الرابعة لحوالي 2700 قبل الميلاد، ولقى بضائع مستوردة وتقليد محلي ليها بيدل إن المدينة كانت جوه شبكات تبادل بعيدة، وكمان مجمع قصر من عصر الأسرات المبكرة.",
+            "sources": [
+              "https://www.dainst.org/en/research/projects/noslug/5094",
+              "https://en.wikipedia.org/wiki/Buto"
+            ]
+          }
+        },
+        {
+          "name": {
+            "ar": "الفجوة الطويلة في بوتو",
+            "en": "The long gap at Buto"
+          },
+          "text": {
+            "en": "Buto was not lived in continuously. The Griffith Institute's site record and the German Archaeological Institute both describe abandonment after the Old Kingdom, with roughly 1,500 years in which no settlement remains have been found while the temple of Wadjet stayed in religious use. The town grew again under the Saite kings of the 26th Dynasty and through the Graeco-Roman period, and occupation ended around the sixth or seventh century AD. What stands above ground today is mostly Graeco-Roman; the earlier layers lie under the water table and can be reached only in small trenches with pumps.",
+            "ar": "بوتو ما كانتش مأهولة بشكل متصل. سجل موقع معهد جريفيث والمعهد الألماني للآثار بيوصفوا الاتنين هجر المكان بعد الدولة القديمة، وفيه حوالي 1500 سنة مفيش فيها بقايا استيطان، في الوقت اللي معبد واجت فضل مستخدم دينيًا. المدينة رجعت تاني في عهد ملوك الأسرة 26 (العصر الصاوي) وكمّلت في العصر اليوناني الروماني، والاستيطان وقف حوالي القرن السادس أو السابع الميلادي. اللي واقف فوق الأرض دلوقتي أغليه يوناني روماني، والطبقات الأقدم تحت منسوب المياه وبتتحفر بس في خنادق صغيرة بطلمبات.",
+            "sources": [
+              "https://egyptartefacts.griffith.ox.ac.uk/node/1172/",
+              "https://www.dainst.org/en/research/projects/noslug/5094",
+              "https://en.wikipedia.org/wiki/Buto"
+            ]
+          }
+        },
+        {
+          "name": {
+            "ar": "سخا (خاسوت/إكسوس)",
+            "en": "Sakha (Xois)"
+          },
+          "text": {
+            "en": "Sakha is identified with Khasut, the Greek Xois, a town that sat on an island between Nile branches and became the capital of its own nome. Manetho gave the Fourteenth Dynasty 76 kings of Xois, and older accounts read the town's marshy position as a place that held out against the Hyksos; most Egyptologists today place that dynasty at Avaris instead. Xois was a Christian diocese through at least the year 700. Ibn Hawqal described Sakha as a large city in the tenth century, and under Yaqut in the thirteenth it was the capital of Gharbia before losing that role.",
+            "ar": "سخا معروفة بالاسم القديم خاسوت، واليوناني إكسوس، وكانت مدينة على جزيرة بين فروع النيل وبقت عاصمة إقليمها. مانيتون نسب للأسرة الرابعة عشر 76 ملك من إكسوس، وروايات قديمة قرأت موقع المدينة بين المستنقعات إنه مكان صمد قصاد الهكسوس؛ لكن أغلب علماء المصريات دلوقتي بيحطّوا الأسرة دي في أفاريس. إكسوس كانت أسقفية مسيحية لحد سنة 700 على الأقل. ابن حوقل وصف سخا في القرن العاشر إنها مدينة كبيرة، وفي عهد ياقوت في القرن التلاتاشر كانت عاصمة الغربية قبل ما تفقد الدور ده.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Sakha%2C_Egypt",
+              "https://sis.gov.eg/Story/180185/Kafr-El-Sheikh-Governorate?lang=en-us"
+            ]
+          }
+        },
+        {
+          "name": {
+            "ar": "فوة: مدينة على فرع رشيد",
+            "en": "Fuwwah: a city on the Rosetta branch"
+          },
+          "text": {
+            "en": "Fuwwah grew on the Rosetta branch into one of the Delta's important medieval towns. The geographer al-Dimashqi compared its size to Cairo's, its prosperity helped by Rosetta's decline, and it became the capital of a province of its own. Its bishopric was still active in the late thirteenth century, and boats on the branch were the practical way in and out. The town's best-known monument is the fez factory set up in 1824 on the order of Muhammad Ali Pasha; its remains still stand and the building is documented in a 2023 study of the historic factory.",
+            "ar": "فوة كبرت على فرع رشيد وبقت واحدة من مدن الدلتا المهمة في العصور الوسطى. الجغرافي الدمشقي قارن حجمها بالقاهرة، وازدهارها ساعد فيه تراجع رشيد، وبقت عاصمة إقليم لوحدها. أسقفيتها كانت لسه شغالة في آخر القرن التلاتاشر، والمراكب على الفرع كانت وسيلة الدخول والخروج العملية. أشهر أثر في المدينة مصنع الطرابيش اللي اتعمل سنة 1824 بأمر محمد علي باشا؛ بقاياه لسه واقفة، والمبنى موثّق في دراسة سنة 2023 عن المصنع التاريخي.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Fuwwah",
+              "https://mej.researchcommons.org/cgi/viewcontent.cgi?article=3174&context=home"
+            ]
+          }
+        },
+        {
+          "name": {
+            "ar": "العيد القومي ومعركة البرلس",
+            "en": "The national day and the Battle of El-Burj"
+          },
+          "text": {
+            "en": "Kafr el-Sheikh marks its national day on 4 November, for the 1956 naval engagement off Lake Burullus during the tripartite aggression. Egyptian accounts describe the navy and the people of the governorate damaging or sinking the French ship Jean Bart; the Arabic Wikipedia entry records the outcome as an Anglo-French victory, and a 2023 press account dates the fighting to 1954. This profile repeats the official date and the disagreement instead of choosing a version. The national day is a local commemoration, not a visitor event with published arrangements.",
+            "ar": "كفر الشيخ بتحتفل بعيدها القومي في 4 نوفمبر، بمناسبة معركة بحرية سنة 1956 شمال شرق بحيرة البرلس في العدوان الثلاثي. الروايات المصرية بتقول إن البحرية وأهل المحافظة ألحقوا ضرر أو أغرقوا البارجة الفرنسية «جان بارت»؛ لكن مدخل ويكيبيديا العربي بيسجّل النتيجة إنها انتصار أنجلو-فرنسي، وتقرير صحفي سنة 2023 بيحط المعركة في 1954. الصفحة بتنقل التاريخ الرسمي والاختلاف من غير ما تختار رواية. العيد مناسبة محلية، مش فعالية للزوار بترتيبات منشورة.",
+            "sources": [
+              "https://sis.gov.eg/Story/180185/Kafr-El-Sheikh-Governorate?lang=en-us",
+              "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D8%B3",
+              "https://www.elwatannews.com/news/details/6904018"
+            ]
+          }
+        }
       ]
     },
     "geography": {
@@ -5808,6 +5882,36 @@
       "sources": [
         "https://sis.gov.eg/Story/180185/Kafr-El-Sheikh-Governorate?lang=en-us",
         "https://en.wikipedia.org/wiki/Kafr_El_Sheikh_Governorate"
+      ],
+      "items": [
+        {
+          "name": {
+            "ar": "بحيرة البرلس",
+            "en": "Lake Burullus"
+          },
+          "text": {
+            "en": "Lake Burullus is a shallow, saline lagoon separated from the Mediterranean by a narrow strip and joined to it by a narrow channel, with islands and islets inside it. Egypt designated it a Ramsar wetland on 9 September 1988 at 46,200 hectares, and it entered the Montreux Record in 1990. It is a protected area nationally and important for wintering, staging and breeding birds. Ramsar's own summary notes a strong salinity gradient and nutrient enrichment from agricultural drainage, and an advisory mission visited the site in 1991.",
+            "ar": "بحيرة البرلس لاجون ضحل ومالح بيفصله عن البحر المتوسط شريط ضيق وبيوصله بيه قناة صغيرة، وجواها جزر. مصر سجّلتها أرض رطبة في اتفاقية رامسار في 9 سبتمبر 1988 بمساحة 46,200 هكتار، ودخلت سجل مونتريه سنة 1990. هي محمية طبيعية على المستوى الوطني ومهمة للطيور اللي بتشتّي وبتتوقف وبتعشّش. ملخص رامسار نفسه بيذكر تدرّج ملوحة قوي وتغذية زايدة من الصرف الزراعي، وبعثة استشارية زارت الموقع سنة 1991.",
+            "sources": [
+              "https://rsis.ramsar.org/ris/408",
+              "https://www.fao.org/faolex/en/documents/LEX-FAOC207919/prime-minister-decree-no-1444-of-1998-regarding-the-establis-egy-1998"
+            ]
+          }
+        },
+        {
+          "name": {
+            "ar": "الحافة الشمالية",
+            "en": "The northern edge"
+          },
+          "text": {
+            "en": "The governorate's official description gives it about 100 km of Mediterranean coast and a western boundary along the Rosetta branch for about 85 km, with Lake Burullus between the two. The fields behind the coast carry rice, sugar beet, wheat and cotton, and the governorate emblem puts ears of wheat beside a boat because of rice. For a traveller the geography is simple: a coastal strip, a brackish lake and the river branch, with the archaeological mounds inland from all three.",
+            "ar": "الوصف الرسمي للمحافظة بيديها حوالي 100 كم ساحل على المتوسط وحدّ غربي على فرع رشيد بطول حوالي 85 كم، وبحيرة البرلس بين الاتنين. الحقول ورا الساحل فيها رز وبنجر سكر وقمح وقطن، وشعار المحافظة فيه سنابل جنب مركب بسبب الرز. وبالنسبة للمسافر الجغرافيا بسيطة: شريط ساحلي، وبحيرة مالحة، وفرع النهر، والتلال الأثرية جوّه الأرض ورا التلاتة.",
+            "sources": [
+              "https://sis.gov.eg/Story/180185/Kafr-El-Sheikh-Governorate?lang=en-us",
+              "https://rsis.ramsar.org/ris/408"
+            ]
+          }
+        }
       ]
     },
     "area": {
