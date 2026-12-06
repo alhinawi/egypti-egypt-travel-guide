@@ -21,19 +21,113 @@
       ]
     },
     "history": {
-      "en": "The Fatimid city of al-Qahira was founded in 969. Its Islamic and Coptic landmarks, medieval commercial streets and later Downtown buildings reveal several different periods of the city's history.",
-      "ar": "القاهرة الفاطمية اتأسست سنة 969، لكن حكاية المنطقة أقدم من كده. آثار مصر القديمة والعمارة الإسلامية وشوارع وسط البلد بيخلّوك تشوف مراحل مختلفة من تاريخ المدينة في زيارة واحدة.",
+      "en": "Cairo is a succession of capitals on one stretch of the Nile: the Roman fortress of Babylon, the Arab garrison town of Fustat, the Fatimid palace-city of al-Qahira, the Mamluk metropolis and the modern capital.",
+      "ar": "القاهرة سلسلة عواصم على نفس الجزء من النيل: حصن بابليون الروماني، والفسطاط العسكرية العربية، والقاهرة قصر الفاطميين، ومدينة المماليك، والعاصمة الحديثة.",
       "sources": [
-        "https://www.experienceegypt.eg/en/city/1/cairo-giza",
-        "https://en.wikipedia.org/wiki/Cairo_Governorate"
+        "https://en.wikipedia.org/wiki/Cairo",
+        "https://en.wikipedia.org/wiki/Islamic_Cairo"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "Babylon, Fustat and the first mosque",
+            "ar": "بابليون والفسطاط وأول جامع"
+          },
+          "text": {
+            "en": "Cairo starts at a Roman fortress. Babylon, first mentioned as a trading post in 50 BC, was walled by Diocletian at the mouth of a canal that Trajan had cut from the Nile to the Red Sea, and its walls still stand inside what is now Coptic Cairo, with the churches of Saints Sergius and Bacchus and of Saint Barbara built within them. Amr ibn al-As besieged the fortress from September 640 and took it in April 641, and when Alexandria surrendered he founded a garrison town beside it instead of ruling from the old capital. Fustat, the tent, became the administrative centre of Egypt, and its mosque, rebuilt many times, is the oldest in the country. Two more capitals followed in quick succession: the Abbasids built al-Askar, and in 870 Ahmad ibn Tulun, governor for the Abbasids and de facto independent, laid out al-Qata'i and built between 876 and 879 the mosque that still carries his name, the oldest well-preserved mosque in Egypt, its spiral minaret copied from Samarra. Fustat itself became the port and workshop of the eastern Mediterranean trade, with apartment blocks of seven storeys housing hundreds of people, and it kept that role until a new dynasty arrived from Tunisia.",
+            "ar": "القاهرة بتبدأ من حصن روماني. بابليون، اللي اتذكر أول مرة كمحطة تجارة سنة 50 قبل الميلاد، الديوقليسيوس حوّطه بسور على فم ترعة كان تراجان شقها من النيل للبحر الأحمر، وسوره لسه واقف جوه مصر القديمة دلوقتي، وجواه كنيسة أبي سرجة وكنيسة السيدة بربارة. وعمرو بن العاص حاصر الحصن من سبتمبر 640 وخده في أبريل 641، ولما إسكندرية استسلمت أسس جنبه مدينة عسكرية بدل ما يحكم من العاصمة القديمة. والفسطاط، الخيمة، بقت مركز إدارة مصر، وجامعها، اللي اتعمر كذا مرة، أقدم جامع في البلد. وبعدها عاصمتين على التوالي بسرعة: العباسيين بنوا العسكر، وفي 870 أحمد بن طولون، والي العباسيين ومستقل فعلياً، خطط القطائع وبنى بين 876 و879 الجامع اللي لسه باسمه، أقدم جامع محفوظ في مصر، ومنارته الحلزونية مأخوذة من سامراء. والفسطاط نفسها بقت ميناء وورشة تجارة شرق المتوسط، فيها عمارات سكنية سبع أدوار بتسكن مئات الناس، وفضلت بالدور ده لحد ما سلالة جديدة جت من تونس.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Cairo",
+              "https://en.wikipedia.org/wiki/Islamic_Cairo",
+              "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "Al-Qahira, the Victorious",
+            "ar": "القاهرة المعزية"
+          },
+          "text": {
+            "en": "The Fatimids took Egypt in 969, and their general Jawhar al-Siqilli was ordered to build a new city for the caliph rather than use Fustat. Al-Qahira, the Victorious, was laid out north of the old capitals in 970, named for al-Mu'izz and, the story goes, for Mars rising over the site. It was a palace-city at first, closed to ordinary people and filled with the caliph's household, the army and the administration, with the Great Palace and a smaller western palace facing each other across a square. The mosque commissioned in 970 and dedicated in 972 became al-Azhar, the first mosque of the new city and the root of the university that is now the second-oldest continuously run institution of its kind; it hired 35 scholars in 989. In 1087 the vizier Badr al-Jamali rebuilt the walls in stone and added the gates, and three of them still stand: Bab al-Futuh, Bab al-Nasr and Bab Zuweila, the last with two Mamluk minarets on top from the early fifteenth century. Saladin, who ended the Fatimid state, began the Citadel on the promontory below the Muqattam in 1176, and it stayed the seat of government for nearly 700 years. Al-Azhar fell out of favour under his Sunni dynasty and was restored under the Mamluks.",
+            "ar": "الفاطميين خدو مصر سنة 969، وقائدهم جوهر الصقلي اتأمر يبني مدينة جديدة للخليفة بدل ما يستخدم الفسطاط. والقاهرة اتخططت شمال العواصم القديمة سنة 970، واتسمت على اسم المعز، والرواية بتقول كمان على اسم المريخ اللي كان طالع فوق الموقع. وكانت في الأول مدينة قصر، مقفولة على الناس العاديين ومليانة بحاشية الخليفة والجيش والإدارة، والقصر الكبير وقصر غربي أصغر قدامه على قاعة واحدة. والجامع اللي اتأمر بيه سنة 970 واتفتح سنة 972 بقى الأزهر، أول جامع في المدينة الجديدة وأصل الجامعة اللي بقت تاني أقدم مؤسسة شغالة من نوعها، ووظّف 35 عالماً سنة 989. وفي 1087 الوزير بدر الجمالي بنى السور بالحجر وزوّد الأبواب، وتلاتة منهم لسه واقفين: باب الفتوح وباب النصر وباب زويلة، والأخير عليه منارتين مملوكيتين من أول القرن الخمستاشر. وصلاح الدين، اللي أنهى الدولة الفاطمية، بدأ القلعة على الجبل تحت المقطم سنة 1176، وفضلت مقر الحكم حوالي 700 سنة. والأزهر اتهمّش في عهد أسرته السنية ورجع في عهد المماليك.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Islamic_Cairo",
+              "https://en.wikipedia.org/wiki/Al-Azhar_Mosque",
+              "https://en.wikipedia.org/wiki/Citadel_of_Cairo",
+              "https://en.wikipedia.org/wiki/Bab_Zuweila"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "The Mamluk golden age and the Ottoman city",
+            "ar": "العصر المملوكي والمدينة العثمانية"
+          },
+          "text": {
+            "en": "Between 1250 and 1517 Egypt was ruled by Mamluks, soldiers bought young and raised to serve, and the throne passed between them in a system that was rarely hereditary and often violent. It was also the period that gave Cairo most of the buildings it is now famous for: UNESCO calls the city's Islamic core a place that reached its golden age in the fourteenth century, with hundreds of mosques, madrasas, hammams and fountains, and one of the densest concentrations of historic architecture in the Islamic world. Ibn Battuta, arriving in 1326, called it the principal district of Egypt; returning in 1348 he found the Black Death killing thousands a day, and the plague struck the city more than fifty times before 1517. The khan al-Khalili, the bazaar that is still the centre of the trade, was founded in the Mamluk era and named for one of its caravanserais. The Ottomans took Egypt in 1517 after Marj Dabiq and made Cairo the capital of a province, the second city of their empire; the city grew south and west from the Citadel, but by the time Napoleon arrived in 1798 its population was under 300,000, well below its medieval height. Muhammad Ali, viceroy from 1805, began the modern state, and Ismail, ruling from 1863 to 1879, rebuilt the centre on a Parisian plan of wide avenues and squares.",
+            "ar": "بين 1250 و1517 مصر حكمها المماليك، جنود اتشروا صغيرين واتربّوا يخدموا، والعرش كان بيتنقل بينهم بنظام نادراً ما كان وراثياً وكثيراً ما كان عنيف. وكانت كمان الفترة اللي أدت القاهرة معظم المباني اللي مشهورة بيها دلوقتي: اليونسكو بتقول إن قلب المدينة الإسلامي وصل عصره الذهبي في القرن الاربعتاشر، بمئات الجوامع والمدارس والحمامات والأسبلة، ومن أكتر تجمعات العمارة التاريخية كثافة في العالم الإسلامي. وابن بطوطة لما وصل سنة 1326 سماها القطر الرئيسي في مصر؛ ولما رجع سنة 1348 لقى الطاعون بيقتل آلاف في اليوم، والوبا ضرب المدينة أكتر من خمسين مرة قبل 1517. وخان الخليلي، السوق اللي لسه مركز التجارة، اتأسس في العصر المملوكي واتسمى على اسم واحد من خاناته. والعثمانيين خدو مصر سنة 1517 بعد مرج دابق وخَلوا القاهرة عاصمة ولاية، وتاني مدينة في إمبراطوريتهم؛ والمدينة كبرت جنوب وغرب من القلعة، لكن لما نابليون وصل سنة 1798 كان عدد سكانها أقل من 300 ألف، أقل بكتير من قمتها في العصور الوسطى. ومحمد علي، الوالي من 1805، بدأ الدولة الحديثة، وإسماعيل، اللي حكم من 1863 لـ1879، بنى وسط البلد من جديد على مخطط باريسي بشوارع واسعة وميادين.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Cairo",
+              "https://en.wikipedia.org/wiki/Islamic_Cairo",
+              "https://en.wikipedia.org/wiki/Khan_el-Khalili"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "The modern capital",
+            "ar": "العاصمة الحديثة"
+          },
+          "text": {
+            "en": "The twentieth century rebuilt Cairo twice. The first was colonial and commercial: between 1882 and 1937 the population more than tripled, from 347,000 to 1.3 million, as the city spread out over new bridges to Garden City, Zamalek and Heliopolis, which a Belgian industrialist laid out ten kilometres from the centre in 1906. The second came after 1952, when the Cairo Fire of Black Saturday destroyed nearly 700 shops, cinemas and hotels downtown, and Nasser's government remade Tahrir Square and the Nile Corniche. The city has kept growing since: over 9.8 million people in Cairo proper and more than 22 million in the metropolitan area, the largest urban agglomeration in Africa and the Arab world. The metro opened in 1987 as a single 29-kilometre line from Helwan to Ramses Square, the first in Africa; by May 2024 it had three lines, 84 stations and 106.8 kilometres. Cairo is called the city of a thousand minarets, and its historic core has been a UNESCO World Heritage Site since 1979. The Helwan governorate was split off in 2008 and folded back in 2011. The New Administrative Capital, built east of the city, became the official seat of national government in April 2024.",
+            "ar": "القرن العشرين بنى القاهرة مرتين. الأولى كانت استعمارية وتجارية: بين 1882 و1937 عدد السكان بقى أكتر من تلات أضعاف، من 347 ألف لـ1.3 مليون، والمدينة امتدت على كباري جديدة لحد جاردن سيتي والزمالك وهليوبوليس، اللي صناعي بلجيكي خططها على بعد عشرة كيلومتر من الوسط سنة 1906. والتانية جت بعد 1952، لما حريقة القاهرة في السبت الأسود خرّبت حوالي 700 محل وسينما وفندق في وسط البلد، وحكومة عبد الناصر عمرت ميدان التحرير وكورنيش النيل من جديد. والمدينة فضلت تكبر: أكتر من 9.8 مليون في القاهرة نفسها وأكتر من 22 مليون في القاهرة الكبرى، أكبر تجمع حضري في أفريقيا والعالم العربي. والمترو اتفتح سنة 1987 بخط واحد 29 كيلومتر من حلوان لرمسيس، أول مترو في أفريقيا؛ وفي مايو 2024 بقى تلات خطوط و84 محطة و106.8 كيلومتر. والقاهرة بتتسمى مدينة الألف مئذنة، وقلبها التاريخي موقع تراث عالمي لليونسكو من 1979. ومحافظة حلوان اتقسمت سنة 2008 ورجعت سنة 2011. والعاصمة الإدارية الجديدة، اللي اتبنت شرق المدينة، بقت المقر الرسمي للحكم في أبريل 2024.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Cairo",
+              "https://en.wikipedia.org/wiki/Cairo_Governorate",
+              "https://en.wikipedia.org/wiki/Cairo_Metro",
+              "https://en.wikipedia.org/wiki/Islamic_Cairo"
+            ]
+          }
+        }
       ]
     },
     "geography": {
-      "en": "The governorate contains Cairo on the Nile and eastern satellite cities. Greater Cairo is a metropolitan region extending beyond this governorate, so Giza attractions must not be assigned to Cairo Governorate.",
-      "ar": "المحافظة فيها القاهرة على النيل وامتدادات ومدن ناحية الشرق. القاهرة الكبرى أوسع من حدود محافظة القاهرة؛ عشان كده الأهرامات ومزارات الجيزة ليها صفحة محافظة تانية.",
+      "en": "Cairo is on the east bank of the Nile at the head of the delta, with the Muqattam hills behind it and satellite cities in the desert to the east. The Giza pyramids are across the river in Giza governorate, not here.",
+      "ar": "القاهرة على الشط الشرقي للنيل عند راس الدلتا، والمقطم وراها ومدن جديدة في الصحرا شرق. وأهرامات الجيزة على الناحية التانية من النيل في محافظة الجيزة، مش هنا.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Cairo_Governorate",
-        "https://www.experienceegypt.eg/en/city/1/cairo-giza"
+        "https://en.wikipedia.org/wiki/Cairo",
+        "https://en.wikipedia.org/wiki/Cairo_Governorate"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "The river, the islands and the Muqattam",
+            "ar": "النيل والجزر والمقطم"
+          },
+          "text": {
+            "en": "Cairo sits where the Nile valley meets the delta, which is why every capital of Egypt has been near this point. The city is on the east bank, facing Giza across the water, with the river islands of Gezira and Zamalek and Rawda in between; Geziret al-Fil appeared as a new island in 1174 and is now the Shubra district on the mainland. The Nile has moved east over the centuries, so the newest districts, Downtown, Garden City and Zamalek, are the ones closest to the water, ringed on three sides by older quarters, with Old Cairo and the remains of Fustat to the south and Bulaq, a sixteenth-century port, to the north. Behind the east bank the ground rises to the Muqattam hills, and the Citadel sits on a promontory of that ridge. The governorate covers 3,085 square kilometres including its satellite cities, and the pyramids are not in it: the Giza plateau belongs to Giza governorate, on the other side of the river.",
+            "ar": "القاهرة قاعدة عند ملتقى وادي النيل بالدلتا، عشان كده كل عاصمة لمصر كانت قريبة من النقطة دي. والمدينة على الشط الشرقي، قدام الجيزة على الناحية التانية، وبينهم جزر النيل: الجزيرة والزمالك والروضة؛ وجزيرة الفيل ظهرت كجزيرة جديدة سنة 1174 وبقت دلوقتي حي شبرا على البر. والنيل اتحرك شرق على مدى القرون، عشان كده أحدث الأحياء، وسط البلد وجاردن سيتي والزمالك، هي الأقرب للمية، وحواليها من تلات جهات أحياء أقدم، ومصر القديمة وبقايا الفسطاط في الجنوب وبولاق، ميناء من القرن الستاشر، في الشمال. وورا الشط الشرقي الأرض بتعلى للمقطم، والقلعة قاعدة على لسان من الحافة دي. والمحافظة مساحتها 3085 كيلومتر مربع مع مدنها الجديدة، والأهرامات مش فيها: هضبة الجيزة تبع محافظة الجيزة، على الناحية التانية من النيل.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Cairo",
+              "https://en.wikipedia.org/wiki/Cairo_Governorate"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "Desert climate, dust and sprawl",
+            "ar": "جو صحراوي وتراب وامتداد"
+          },
+          "text": {
+            "en": "Cairo has a hot desert climate. Winters are mild, with highs of 14 to 22 degrees and nights that drop to 5; summers are long and hot, usually above 31 degrees and rarely past 40, with humidity off the river. Rain falls only in the colder months and is sparse, but a sudden shower can flood streets that were not built for it. From March to May the khamsin winds carry Saharan dust into the city and the air turns dry and grey. Growth is the other force on the land: the built area has spread east into the desert through New Cairo and the satellite towns of El Shorouk, Badr and the 15th of May, which together hold almost half of the metropolitan population, and the New Administrative Capital now stands beyond them. Traffic and air pollution are the everyday cost of the scale, and the metro, the first in Africa, carries the load that the roads cannot.",
+            "ar": "القاهرة جوها صحراوي حار. الشتا معتدلة، الحرارة فيها بين 14 و22 والليل بينزل لـ5؛ والصيف طويل وحار، غالباً فوق 31 ونادراً بيعدي 40، مع رطوبة من النيل. والمطر بييجي في الشهور الباردة بس وقليل، لكن شتا غزيرة مفاجئة بتغرق شوارع مش متبنية ليه. ومن مارس لمايو رياح الخماسين بتحمل تراب الصحرا للمدينة والجو بيبقى ناشف ورمادي. والنمو قوة تانية على الأرض: المنطقة المبنية امتدت شرق في الصحرا عن طريق القاهرة الجديدة ومدن الشروق وبدر و15 مايو، اللي مجتمعة فيها تقريباً نص سكان القاهرة الكبرى، والعاصمة الإدارية الجديدة بقت بعدهم. والزحمة وتلوث الهوا هما التمن اليومي للمقياس ده، والمترو، أول مترو في أفريقيا، شايل الحمل اللي الطرق مش قادرة عليه.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Cairo",
+              "https://en.wikipedia.org/wiki/Cairo_Governorate"
+            ]
+          }
+        }
       ]
     },
     "area": {
