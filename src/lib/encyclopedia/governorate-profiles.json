@@ -472,19 +472,113 @@
       ]
     },
     "history": {
-      "en": "The pyramid fields form part of the ancient Memphite necropolis, a landscape that records the development of royal tombs. Bahariya adds a separate oasis chapter to the governorate's history.",
-      "ar": "جبانات منف القديمة بتضم مناطق الأهرامات اللي بتحكي تطور المقابر الملكية. والواحات البحرية ليها فصل مختلف من تاريخ الواحات والحياة في الصحرا.",
+      "en": "Giza holds the pyramid fields of Memphis: the Giza plateau, Saqqara, Abusir and Dahshur, the capital itself at Mit Rahina, and a desert half that reaches Bahariya Oasis.",
+      "ar": "الجيزة فيها حقول أهرامات منف: هضبة الجيزة وسقارة وأبوصير ودهشور، والعاصمة نفسها في ميت رهينة، ونص صحراوي بيوصل للواحات البحرية.",
       "sources": [
-        "https://www.experienceegypt.eg/en/city/1/cairo-giza",
+        "https://whc.unesco.org/en/list/86/",
         "https://en.wikipedia.org/wiki/Giza_Governorate"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "Memphis and the white walls",
+            "ar": "منف والسور الأبيض"
+          },
+          "text": {
+            "en": "Every pyramid in this governorate was built for a capital that is now a village. Memphis stood at the head of the Delta where the Nile splits, and the Egyptians called it Inebu-hedj, the white walls, after the wall of the royal enclosure; Men-nefer, the name the Greeks heard as Memphis, came later and belonged to the pyramid of Pepi I nearby. Manetho, writing in the third century BC, credits its foundation to Menes, and the city was the seat of government through the Early Dynastic period and the Old Kingdom, with its port of Peru-nefer handling the workshops and warehouses that fed the country. Its god was Ptah, patron of craftsmen, and his temple Hut-ka-Ptah, the enclosure of the ka of Ptah, is the likely origin of the word Egypt itself, which the Greeks took from it as Aigyptos. The city lost its place first to Alexandria and then to Cairo; its ruins lie at Mit Rahina in Badrashin, an open-air museum with the temple of Ptah and a colossus of Ramesses II. UNESCO inscribed Memphis and its necropolis, the pyramid fields from Giza to Dahshur, in 1979: 16,000 hectares of rock tombs, mastabas, temples and pyramids built for one capital.",
+            "ar": "كل هرم في المحافظة دي اتبنى لعاصمة بقت دلوقتي قرية. منف كانت على راس الدلتا عند تفريع النيل، والمصريين سموها إينبو حج، السور الأبيض، على اسم سور الحصن الملكي؛ واسم من نفر، اللي اليونانيين سمعوه منف، جه بعدين وكان اسم هرم بيبي الأول اللي جنبها. ومانيتو، اللي كتب في القرن التالت قبل الميلاد، بينسب تأسيسها لمينا، والمدينة كانت مقر الحكم في عصر الأسر الأولى والدولة القديمة، وميناها بيرو نفر كان فيه ورش ومخازن بتغذي البلد. وإلهها كان بتاح، راعي الصنعة، ومعبده حوت كا بتاح هو الأصل المرجح لاسم مصر في اللغات الأوروبية، اللي اليونانيين خدوه منه. والمدينة خسرت مكانتها الأول لصالح إسكندرية وبعدين القاهرة؛ وأطلالها في ميت رهينة في البدرشين، متحف مفتوح فيه معبد بتاح وتمثال ضخم لرمسيس التاني. واليونسكو سجلت منف وجبانتها، حقول الأهرامات من الجيزة لدهشور، سنة 1979: 16000 هكتار من المقابر المنحوتة في الصخر والمصاطب والمعابد والأهرامات اتبنت لعاصمة واحدة.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Memphis%2C_Egypt",
+              "https://whc.unesco.org/en/list/86/",
+              "https://en.wikipedia.org/wiki/Giza_Governorate"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "The Giza plateau: three pyramids and a sphinx",
+            "ar": "هضبة الجيزة: تلات أهرامات وأبو الهول"
+          },
+          "text": {
+            "en": "The three pyramids on the plateau are one family's building programme. The Great Pyramid, built for Khufu around 2580 to 2560 BC, stood 146.6 metres high with sides of about 230 metres, from an estimated 2.3 million blocks of local nummulitic limestone, its casing of white limestone brought by boat from Tura and its King's Chamber built of granite from Aswan, some blocks up to 80 tonnes. Most of that casing was stripped in later centuries, which is why the pyramid now measures 138.5 metres. Khafre's pyramid, a few hundred metres to the south-west, looks taller because it stands higher and keeps a cap of casing at its apex; Menkaure's, further on, is the only one of the three with no casing left at all. Around them lie queens' pyramids, causeways, valley temples, cemeteries and the remains of a workers' village, and the tomb of Queen Khentkaus I. In 1954 two boat pits were found at the south foot of the Great Pyramid, one holding the Khufu ship, reassembled and shown beside the site for decades. The diary of an overseer called Merer, found at Wadi al-Jarf in 2013, records deliveries of limestone to Akhet Khufu, the horizon of Khufu. The Sphinx lies east of the pyramids, 73 metres long and 20 metres high, carved from the bedrock of the same plateau; its nose was deliberately broken at some unknown point, and not, whatever the story says, by Napoleon's guns. Thutmose IV left the Dream Stele between its paws, naming it Hor-em-akhet, Horus of the horizon.",
+            "ar": "التلات أهرامات اللي على الهضبة برنامج بناء عيلة واحدة. الهرم الأكبر، اللي اتبنى لخوفو حوالي 2580 لـ2560 قبل الميلاد، كان طوله 146.6 متر وأضلاع قاعدته حوالي 230 متر، من حوالي 2.3 مليون بلوكة من الحجر الجيري المحلي، وكسوته من الحجر الجيري الأبيض جت بالمراكب من طرة، وحجرة الملك اتبنت من جرانيت أسوان، وفيه بلوكات وصلت 80 طن. ومعظم الكسوة اتشالت في القرون اللي بعدها، عشان كده الهرم دلوقتي 138.5 متر. وهرم خفرع، على بعد كام مية متر للجنوب الغربي، بيبان أطول لأنه واقف أعلى وفيه حتة كسوة لسه على قمته؛ وهرم منقرع، اللي بعده، هو الوحيد من التلاتة اللي مفيش فيه كسوة خالص. وحواليهم أهرامات الملكات وطرق صاعدة ومعابد وادي وجبانات وأطلال قرية العمال، ومقبرة الملكة خنتكاوس الأولى. وفي 1954 اتلقى بئرين مراكب عند الرجل الجنوبي للهرم الأكبر، واحد فيهم فيه مركب خوفو، اللي اتركبت واتعرضت جنب الموقع سنين. ومذكرات المشرف اللي اسمه مرر، اللي اتلقت في وادي الجرف سنة 2013، فيها تسجيل وصول شحنات الحجر الجيري لأخت خوفو، أفق خوفو. وأبو الهول شرق الأهرامات، طوله 73 متر وارتفاعه 20 متر، منحوت في صخر نفس الهضبة؛ ومناخيره اتكسرت بشكل متعمد في وقت مش معروف، ومش بمدافع نابليون زي ما الحكاية بتقول. وتحتمس الرابع ساب لوحة الحلم بين رجليه، وسماه حور إم أخت، حورس الأفق.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+              "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+              "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "Saqqara, Abusir and Dahshur: the long experiment",
+            "ar": "سقارة وأبوصير ودهشور: التجربة الطويلة"
+          },
+          "text": {
+            "en": "South of Giza the same limestone plateau continues, and the experiments that made the pyramids possible are all on it. At Saqqara, 30 km south of Cairo, Djoser's Step Pyramid of the Third Dynasty is the oldest complete stone building complex known anywhere, a staircase of mastabas inside an enclosure with a dry moat cut around it; sixteen other kings built pyramids at the site, and it stayed a cemetery for more than 3,000 years. Unas, the last king of the Fifth Dynasty, was the first to cover the walls of his burial chambers with the Pyramid Texts. Prince Khaemweset, a son of Ramesses II, restored Unas's pyramid and enlarged the Serapeum, the catacombs of the Apis bulls, where Auguste Mariette found an undisturbed burial in 1851; the galleries around it later filled with mummified ibises, baboons, cats and falcons. At Dahshur, Sneferu's Bent Pyramid was the first attempt at a smooth-sided pyramid and bent because the angle was changed partway up; the Red Pyramid that followed rises 104 metres at 43 degrees and is the earliest true pyramid still standing. Amenemhat III's Black Pyramid and Amenemhat II's White Pyramid are the eroded Middle Kingdom pair, and Senusret III built galleries under his own for two princesses whose jewellery is among the finest metalwork of the period. Abusir and Abu Ghurab, between Giza and Saqqara, hold the sun temples of the Fifth Dynasty. Excavation has not stopped: a Polish team working west of Djoser's pyramid found a cache of mummies in 2018, and in 2020 shafts were opened with sealed sarcophagi and hundreds of faience ushabtis.",
+            "ar": "جنوب الجيزة نفس هضبة الحجر الجيري مكملة، والتجارب اللي خلت الأهرامات ممكنة كلها عليها. في سقارة، على بعد 30 كيلومتر جنوب القاهرة، هرم زوسر المدرج من الأسرة التالتة هو أقدم مجمع مباني حجرية كامل معروف في العالم، سلالم من مصاطب جوه سور وحواليها خندق جاف محفور؛ وستاشر ملك تاني بنوا أهرامات في الموقع، وفضل جبانة أكتر من 3000 سنة. وونيس، آخر ملوك الأسرة الخامسة، كان أول واحد يغطي حوائط حجر دفنه بنصوص الأهرام. والأمير خعمواس، ابن رمسيس التاني، رمم هرم ونيس ووسّع السرابيوم، سراديب عجول أبيس، اللي لقى فيه أوجست مارييت دفنة سليمة سنة 1851؛ والمعارض اللي حواليه اتملت بعدها بطيور أبيس الممحّنة والقرود والقطط والصقور. وفي دهشور، الهرم المنحني بتاع سنفرو كان أول محاولة لهرم بأوجه ملساء واتقوس لأن الزاوية اتغيرت في النص؛ والهرم الأحمر اللي بعده ارتفاعه 104 متر بزاوية 43 درجة وهو أقدم هرم حقيقي لسه واقف. والهرم الأسود بتاع أمنمحات التالت والهرم الأبيض بتاع أمنمحات التاني هما الاتنين المهريين بتوع الدولة الوسطى، وسنوسرت التالت بنى تحت هرمه معارض لأميرتين، حليهم من أدق شغل المعدن في الفترة دي. وأبوصير وأبو غراب، بين الجيزة وسقارة، فيهم معابد الشمس بتاعة الأسرة الخامسة. والحفر مكمل: بعثة بولندية شغالة غرب هرم زوسر لقيت مخزن مومياوات سنة 2018، وفي 2020 اتفتح آبار فيها توابيت مقفولة ومئات التماثيل من الفيانس.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Saqqara",
+              "https://en.wikipedia.org/wiki/Dahshur",
+              "https://whc.unesco.org/en/list/86/"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "From necropolis to metropolis",
+            "ar": "من الجبانة للمدينة"
+          },
+          "text": {
+            "en": "Giza is now the third-largest city in Egypt and one of the most densely built in the world, around 45,300 people to the square kilometre across a city of some 4.4 million, and it grew as the western half of Greater Cairo. It holds the first zoo built in Africa and the headquarters of banks and companies that left the crowded centre. Tourism is the other economy: by the count reported for 2025, Giza drew 14.7 million visitors, more than any other destination in Egypt. The Grand Egyptian Museum, two kilometres from the pyramids, opened on 1 November 2025 after construction that began in 2005, with more than 100,000 objects and 12 galleries, including the complete Tutankhamun collection of 5,398 pieces in two halls and the second solar boat of Khufu. The province is younger than its monuments: the 6th of October governorate was dissolved and merged into Giza on 14 April 2011, which is how Bahariya came to belong to it, and the national day is 31 March, for the fight at Nazlet el-Shobak in 1919 when farmers turned back a British patrol. The state information service puts Giza second only to Luxor in the number of Pharaonic monuments.",
+            "ar": "الجيزة دلوقتي تالت أكبر مدينة في مصر وواحدة من أكتر المدن المبنية كثافة في العالم، حوالي 45300 شخص في الكيلومتر المربع في مدينة فيها حوالي 4.4 مليون، وكبرت كنص غرب القاهرة الكبرى. وفيها أول حديقة حيوان اتبنت في أفريقيا، ومقرات بنوك وشركات خرجت من وسط البلد الزحمة. والسياحة هي الاقتصاد التاني: بحسب الرقم اللي اتنشر لسنة 2025، الجيزة جتلها 14.7 مليون زائر، أكتر من أي مكان تاني في مصر. والمتحف المصري الكبير، على بعد كيلومترين من الأهرامات، اتفتح في 1 نوفمبر 2025 بعد بناء بدأ سنة 2005، وفيه أكتر من 100 ألف قطعة و12 قاعة، ومنها مجموعة توت عنخ آمون الكاملة بـ5398 قطعة في قاعتين، ومركب الشمس التانية لخوفو. والمحافظة أصغر من آثارها: محافظة 6 أكتوبر اتحلت واتضمت للجيزة في 14 أبريل 2011، وده اللي خلا الواحات البحرية تبعها، والعيد القومي 31 مارس، في ذكرى معركة نزلة الشوبك سنة 1919 اللي الفلاحين فيها رجعوا حملة إنجليزية. وهيئة الاستعلامات بتحط الجيزة في المرتبة التانية بعد الأقصر في عدد الآثار الفرعونية.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Giza",
+              "https://en.wikipedia.org/wiki/Giza_Governorate",
+              "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum",
+              "https://www.sis.gov.eg/Story/68557/Giza-Governorate?lang=en-us"
+            ]
+          }
+        }
       ]
     },
     "geography": {
-      "en": "Giza lies mainly west of the Nile opposite Cairo, with additional territory along the valley and deep into the Western Desert. Bahariya belongs to Giza; the White Desert is in New Valley, not Giza.",
-      "ar": "معظم الجيزة غرب النيل قدام القاهرة، وحدودها بتمتد لوادي النيل والصحراء الغربية. الواحات البحرية تبع الجيزة، لكن الصحراء البيضاء تبع الوادي الجديد، مش الجيزة.",
+      "en": "A governorate that runs from the west bank of the Nile opposite Cairo out into the Western Desert, with the Bahariya depression in its far south-west.",
+      "ar": "محافظة بتمتد من الشط الغربي للنيل قدام القاهرة للصحراء الغربية، وفي أقصى جنوب غربها منخفض الواحات البحرية.",
       "sources": [
         "https://en.wikipedia.org/wiki/Giza_Governorate",
-        "https://www.experienceegypt.eg/en/city/1/cairo-giza"
+        "https://en.wikipedia.org/wiki/Bahariya_Oasis"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "The plateau above the valley",
+            "ar": "الهضبة فوق الوادي"
+          },
+          "text": {
+            "en": "Giza is mostly on the west bank of the Nile opposite Cairo, and its 13,184 square kilometres run from the river out into the Western Desert; a small piece sits on the east bank, at Ghammazah al-Kubra and El-Saf. The pyramid fields stand at the edge of the plateau about nine kilometres west of the river and thirteen south-west of the centre of Cairo, on limestone of the Mokattam Formation, the same rock the pyramids were quarried from. Between the escarpment and the water is the cultivated strip, thick with villages and, in the north, with the built-up districts of Imbaba, Bulaq al-Dakrour and El Warraq, some of the densest ground in the country. The climate is hot desert, mild in winter and hot in summer, with dust storms in March and April. The shape of the land decides where everything is: fields and city take the flat ground, and every ancient site sits on the first rise of the desert, where the cultivation stops.",
+            "ar": "الجيزة معظمها على الشط الغربي للنيل قدام القاهرة، ومساحتها 13184 كيلومتر مربع بتمتد من النهر للصحراء الغربية؛ وفيها حتة صغيرة على الشط الشرقي في الغمازة الكبرى والصف. وحقول الأهرامات على طرف الهضبة على بعد حوالي تسع كيلومتر غرب النهر وتلتاشر جنوب غرب وسط القاهرة، على حجر جيري من تكوين المقطم، نفس الصخر اللي اتبنت منه الأهرامات. وبين الجبل والمية فيه شريط الزراعة، مليان قرى، وفي الشمال أحياء إمبابة وبولاق الدكرور والوراق، من أكتر الأرض كثافة في البلد. والمناخ صحراوي حر، معتدل في الشتا وحر في الصيف، وفيه عواصف تراب في مارس وأبريل. وشكل الأرض هو اللي بيحدد كل حاجة: الزراعة والمدينة على الأرض المستوية، وكل موقع قديم على أول ارتفاع في الصحرا عند آخر الزراعة.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Giza_Governorate",
+              "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+              "https://en.wikipedia.org/wiki/Giza"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "Bahariya and the desert half",
+            "ar": "الواحات البحرية ونص الصحرا"
+          },
+          "text": {
+            "en": "Half the governorate is desert, and the inhabited part of it is one depression. Bahariya lies about 370 kilometres south-west of Cairo, an oval valley 94 kilometres long and up to 42 wide, with springs, palm gardens and two villages that run into each other, Bawiti, the administrative centre, and Qasr; El Heiz sits about 50 kilometres to the south. It grows guavas, mangoes, dates and olives, mines iron ore, and lives increasingly on tourism since the asphalt road from Cairo was finished in the early 1970s. The Valley of the Golden Mummies, a Greco-Roman necropolis, was found in 1995 and dug from 1999, with about 34 tombs opened so far; a Roman-era mummy in painted plaster came out of a cemetery at el-Harrah in 2010, and teams have since found fifth-century churches cut into the rock. The rock under the oasis is older than any of that: the Bahariya Formation, laid down around 100 to 95 million years ago, has produced Spinosaurus, Bahariasaurus, Aegyptosaurus and Paralititan. The Black Desert begins on the road out, but the White Desert lies across the line in New Valley, not here.",
+            "ar": "نص المحافظة صحرا، والجزء المسكون منها منخفض واحد. الواحات البحرية على بعد حوالي 370 كيلومتر جنوب غرب القاهرة، وادي بيضاوي طوله 94 كيلومتر وعرضه لحد 42، فيه عيون وجناين نخل وقريتين لازقين في بعض، الباويطي، المركز الإداري، وقصر؛ والحيز على بعد حوالي 50 كيلومتر للجنوب. وبتزرع جوافة ومانجة وبلح وزيتون، وبتستخرج حديد، وعايشة أكتر على السياحة من ما خلص الأسفلت اللي من القاهرة في أول السبعينات. ووادي المومياوات الذهبية، جبانة يونانية رومانية، اتلقى سنة 1995 واتحفر من 1999، واتفتح منه حوالي 34 مقبرة لحد دلوقتي؛ ومومياء من العصر الروماني بجص ملون طلعت من جبانة في الحارة سنة 2010، وبعدها لقيت البعثات كنائس من القرن الخامس محفورة في الصخر. والصخر اللي تحت الواحة أقدم من ده كله: تكوين البحرية، اللي اترسب حوالي 100 لـ95 مليون سنة، طلع منه سبينوصور والبحرية صور وأيجيبتوصور وباراليتيتان. والصحرا السودا بتبدأ على الطريق الخارج، لكن الصحرا البيضا في الوادي الجديد، مش هنا.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Bahariya_Oasis",
+              "https://en.wikipedia.org/wiki/Giza_Governorate"
+            ]
+          }
+        }
       ]
     },
     "area": {
