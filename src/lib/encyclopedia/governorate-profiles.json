@@ -996,19 +996,112 @@
       ]
     },
     "history": {
-      "en": "Alexander the Great founded Alexandria in 331 BC. It became a major center of learning and culture in the ancient Mediterranean, a legacy recalled by today's Bibliotheca Alexandrina.",
-      "ar": "الإسكندر الأكبر أسس المدينة سنة 331 قبل الميلاد، وبعدها بقت مركز مهم للعلم والثقافة في العالم القديم. مكتبة الإسكندرية الحالية بتستحضر الحكاية دي بشكل معاصر.",
+      "en": "Alexandria was the capital of Egypt for nearly a thousand years: a Greek foundation on an Egyptian village, the intellectual centre of the Hellenistic world, then a Roman grain port and a Christian patriarchate, before the capital moved to Fustat.",
+      "ar": "إسكندرية كانت عاصمة مصر حوالي ألف سنة: أساس يوناني على قرية مصرية، ومركز العلم في العالم الهلينستي، وبعدها ميناء قمح روماني وبطريركية مسيحية، قبل ما العاصمة تتنقل للفسطاط.",
       "sources": [
-        "https://www.experienceegypt.eg/en/city/27/alexandria",
-        "https://en.wikipedia.org/wiki/Alexandria_Governorate"
+        "https://en.wikipedia.org/wiki/Alexandria",
+        "https://sis.gov.eg/Story/167045/Alexandria-Governorate?lang=en-us"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "Alexander's city on the spit",
+            "ar": "مدينة إسكندر على اللسان"
+          },
+          "text": {
+            "en": "Alexander founded the city in April 331 BC on the isthmus facing the island of Pharos, next to an Egyptian fishing village called Rhakotis that became its Egyptian quarter. He wanted a causeway to the island so that the city would have two harbours, and the architect Dinocrates of Rhodes laid the streets out on a grid. Alexander left a few months later and never came back; after his death in 323 BC his general Ptolemy took Egypt, brought the body with him, ruled at first from Memphis, and in 305 BC declared himself pharaoh and moved the capital here. The causeway was built, the Heptastadion, more than 1,200 metres of mole, and the silt that has gathered around it since is now the Ras al-Tin quarter. On the eastern point of the island stood the Pharos, begun under Ptolemy I and finished under Ptolemy II between 280 and 247 BC, at least 100 metres tall and for centuries one of the tallest structures in the world: the first lighthouse, and one of the Seven Wonders. Earthquakes between 956 and 1303 wrecked it, and in 1477 the Mamluk sultan Qaitbay built his citadel on the site with the stone that was left. By the time of Augustus the built-up grid covered about 10 square kilometres, and in the Roman period the population ran to half a million or more.",
+            "ar": "إسكندر أسس المدينة في أبريل 331 قبل الميلاد على اللسان اللي قدام جزيرة فاروس، جنب قرية صيد مصرية اسمها راقودة بقت الحي المصري فيها. كان عايز طريق في البحر للجزيرة عشان المدينة يبقى لها ميناءين، والمهندس دينوقراطس الرودسي خطط الشوارع على شبكة. وإسكندر مشي بعد شهور ومجاش تاني؛ وبعد موته سنة 323 قبل الميلاد قائده بطلميوس خد مصر وجاب الجسد معاه، وحكم الأول من منف، وفي 305 قبل الميلاد نصب نفسه فرعون ونقل العاصمة هنا. والطريق اتبنى، الهبتاستاديون، أكتر من 1200 متر من الحجر في البحر، والطمي اللي اتجمع حواليه من ساعتها بقى حي رأس التين. وعلى الطرف الشرقي للجزيرة كانت المنارة، اللي اتبدأ في عهد بطلميوس الأول وخلصت في عهد بطلميوس التاني بين 280 و247 قبل الميلاد، ارتفاعها 100 متر على الأقل، وكانت لقرون من أطول المباني في العالم: أول فنار، وواحدة من عجائب الدنيا السبع. والزلازل بين 956 و1303 خربتها، وفي 1477 السلطان المملوكي قايتباي بنى قلعته على الموقع بالحجر اللي فضل. ولما أوغسطس حكم، الشبكة المبنية كانت حوالي 10 كيلومتر مربع، وفي العصر الروماني عدد السكان كان حوالي نص مليون أو أكتر.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Alexandria",
+              "https://en.wikipedia.org/wiki/Lighthouse_of_Alexandria",
+              "https://en.wikipedia.org/wiki/Alexandria_Governorate"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "The Mouseion and the library",
+            "ar": "الموسيون والمكتبة"
+          },
+          "text": {
+            "en": "The Mouseion, the institution of the Muses, was the research centre, and the library was its collection. The plan is attributed to Demetrius of Phalerum, an exiled Athenian who advised Ptolemy I; the library itself was probably built under Ptolemy II in the third century BC. What was done there set the terms for scholarship afterwards: Zenodotus working Homer towards a standard text, Callimachus compiling the Pinakes, the first catalogue of a library, Apollonius of Rhodes writing the Argonautica, Eratosthenes calculating the circumference of the earth to within a few hundred kilometres, Hero working on mechanics. The Septuagint, the Greek version of the Hebrew scriptures, was produced in the city. The decline was political before it was physical: Ptolemy VIII purged the intellectuals in 145 BC and the head librarian Aristarchus left for Cyprus, Caesar's fire in 48 BC damaged the collection to a disputed degree, the membership seems to have ended by the 260s AD, and the smaller library in the Serapeum was demolished in 391 under a decree of the bishop Theophilus. How much was lost, and when, is still argued; the sources are a mixture of history and legend.",
+            "ar": "الموسيون، بيت الفنون التسعة، كان مركز البحث، والمكتبة كانت مجموعته. والخطة بتتنسب لديمتريوس الفاليري، أثيني منفي نصح بطلميوس الأول؛ والمكتبة نفسها على الأرجح اتبنت في عهد بطلميوس التاني في القرن التالت قبل الميلاد. واللي اتعمل هناك هو اللي حط قواعد الشغل العلمي بعد كده: زينودوتس بيحرر هوميروس على نص واحد، وكاليماخوس بيعمل فهرسه، أول فهرس مكتبة، وأبولونيوس الرودسي بيكتب الأرغونوتيكا، وإراتوستينس بيحسب محيط الأرض بفرق كام مية كيلومتر، وهيرون بيشتغل في الميكانيكا. والسبعينية، الترجمة اليونانية للتوراة، اتعملت في المدينة. والانحدار كان سياسي قبل ما يكون مادي: بطلميوس التامن طهّر المثقفين سنة 145 قبل الميلاد ورئيس المكتبة أريستارخوس ساب لقسطرة، وحريقة قيصر سنة 48 قبل الميلاد أضرت المجموعة بمقدار عليه خلاف، والعضوية باين إنها وقفت في الستينات من القرن التالت الميلادي، والمكتبة الأصغر في السرابيوم اتهدت سنة 391 بقرار من الأسقف ثيوفيلوس. وقد إيه اللي ضاع وإمتى لسه محل جدل: المصادر خليط من التاريخ والحكايات.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Library_of_Alexandria",
+              "https://en.wikipedia.org/wiki/Alexandria"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "Roman grain, Christian quarrels",
+            "ar": "قمح روماني وخلافات مسيحية"
+          },
+          "text": {
+            "en": "Alexandria fed Rome, and it was one of the first centres of Christianity, with a patriarchate that the Coptic and the Greek Orthodox churches both trace back to Saint Mark. The quarrels that came with that position were fought in the streets. Hypatia, a Neoplatonist who taught philosophy, astronomy and mathematics and built astrolabes and hydrometers, advised the Roman prefect Orestes in his feud with Cyril, the bishop; in March 415 a mob killed her, and the shock of it travelled through the empire. Two monuments from the period still stand. Pompey's Pillar is a Roman triumphal column of red granite, 27 metres of shaft cut from a single block and about 30 metres with its pedestal, and it has nothing to do with Pompey beyond the name Europeans gave it. The catacombs of Kom el-Shoqafa, a three-level spiral of chambers and sarcophagi mixing Egyptian, Greek and Roman funeral imagery, were found by accident in 1900 and are counted among the wonders of the Middle Ages. The Arabs took the city in 641, and the capital of Egypt moved to Fustat.",
+            "ar": "إسكندرية كانت بتطعمي روما، وكانت من أول مراكز المسيحية، ببطريركية الكنيسة القبطية واليونانية الأرثوذكسية الاتنين بيرجعوها لمرقس. والخلافات اللي جت مع المكان ده كانت بتتحارب في الشوارع. هيباتيا، فيلسوفة أفلوطينية كانت بتدرّس الفلسفة والفلك والرياضيات وبتصنع الأسطرلابات ومقاييس المية، كانت بتشير على الوالي الروماني أوريستيس في خلافه مع كيرلس الأسقف؛ وفي مارس 415 حشد قتلها، والصدمة مشيت في الإمبراطورية كلها. وأثرين من الفترة دي لسه واقفين. عمود السواري عمود جرانيت روماني طول ساقه 27 متر من بلوكة واحدة وحوالي 30 مع قاعدته، وملهوش علاقة ببومبي زي ما اسمه الإنجليزي بيقول. ومقابر كوم الشقافة، تلات طوابق حلزونية من حجرات وتوابيت بتخلط بين الجنائز المصري واليوناني والروماني، اتلقت بالصدفة سنة 1900، وبتتحسب من عجائب الدنيا في العصور الوسطى. والعرب خدو المدينة سنة 641، وعاصمة مصر اتنقلت للفسطاط.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Hypatia",
+              "https://en.wikipedia.org/wiki/Alexandria",
+              "https://en.wikipedia.org/wiki/Library_of_Alexandria"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "Cotton, bombardment and the modern city",
+            "ar": "القطن والقصف والمدينة الحديثة"
+          },
+          "text": {
+            "en": "Alexandria shrank for centuries while Rosetta took the trade, and came back when the Mahmoudiyah Canal was cut through to the Nile in 1820. Under Muhammad Ali the harbour, the arsenal and the cotton trade rebuilt the city, and by the late nineteenth century it was one of the busiest ports in the Mediterranean, with Greek, Italian, French, Armenian and Levantine communities running much of the commerce. On 11 July 1882 a British fleet bombarded the forts for ten and a half hours and then occupied the city, the opening of the British occupation of Egypt. That cosmopolitan century ended after 1956: the Suez Crisis, the nationalism that followed and the nationalisations that peaked in 1961 drove out nearly all of the foreign communities. The city that replaced it is Egyptian, industrial and large, with the shipyard, the petrochemical plants and the summer trade. The Bibliotheca Alexandrina opened in October 2002 near the supposed site of the ancient library, a Norwegian design by Snohetta chosen from 524 entries, with shelf space for eight million books and a reading room of 20,000 square metres on eleven cascading levels. In April 2025 a 3,400-year-old New Kingdom town came out of the ground at Kom el-Nugus, 43 kilometres west, with a temple built by Ramesses II, which pushed the city's story back before the Greeks. The national day is 26 July.",
+            "ar": "إسكندرية صغرت قرون وروزيتا خدت التجارة، ورجعت لما ترعة المحمودية اتشقت للنيل سنة 1820. وفي عهد محمد علي الميناء والترسانة وتجارة القطن عمرت المدينة من جديد، وفي آخر القرن التسعتاشر بقت من أنشط مواني البحر المتوسط، وجاليات يونانية وإيطالية وفرنسية وأرمنية وشامية كانت ماسكة معظم التجارة. وفي 11 يوليو 1882 أسطول بريطاني قصف الحصون عشرة ساعات ونص وبعدها احتل المدينة، وده كان بداية الاحتلال البريطاني لمصر. وقرن التعدد ده خلص بعد 1956: أزمة السويس والقومية اللي جت بعدها والتأميمات اللي وصلت قمتها سنة 1961 طلّعت تقريباً كل الجاليات الأجنبية. والمدينة اللي جت مكانها مصرية وصناعية وكبيرة، فيها الترسانة ومصانع البتروكيماويات وموسم الصيف. ومكتبة الإسكندرية اتفتحت في أكتوبر 2002 قريب من مكان المكتبة القديمة، بتصميم نرويجي من مكتب سنوهيتا اختاروه من 524 مشروع، وفيها رفوف لتمانية مليون كتاب وقاعة قراءة 20000 متر مربع على حداشر مستوى متدرج. وفي أبريل 2025 طلعت مدينة من الدولة الحديثة عمرها 3400 سنة في كوم النجوس على بعد 43 كيلومتر غرب، فيها معبد بناه رمسيس التاني، وده رجّع حكاية المدينة لأقدم من اليونانيين. والعيد القومي 26 يوليو.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Alexandria",
+              "https://en.wikipedia.org/wiki/Bombardment_of_Alexandria",
+              "https://en.wikipedia.org/wiki/Bibliotheca_Alexandrina",
+              "https://www.cairo.gov.eg/en/culture/cultural-days-and-festivals/national-days-of-egypt-s-cities/"
+            ]
+          }
+        }
       ]
     },
     "geography": {
-      "en": "The governorate sits on Egypt's Mediterranean coast west of the Nile Delta. Coastal weather is wetter in winter than the Nile Valley's southern cities.",
-      "ar": "المحافظة على ساحل البحر المتوسط غرب الدلتا. الشتا على الساحل فيه مطر أكتر من مدن الصعيد، فخلي خطة اليوم مرنة لو نازل في الموسم ده.",
+      "en": "A Mediterranean city on a narrow isthmus between two harbours, with Lake Mariout behind it and the western delta beyond.",
+      "ar": "مدينة متوسطية على لسان ضيق بين ميناءين، وبحيرة مريوط وراها والدلتا الغربية بعدها.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Alexandria_Governorate",
-        "https://www.experienceegypt.eg/en/city/27/alexandria"
+        "https://en.wikipedia.org/wiki/Alexandria",
+        "https://en.wikipedia.org/wiki/Alexandria_Governorate"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "Two harbours and a lake",
+            "ar": "ميناءان وبحيرة"
+          },
+          "text": {
+            "en": "Alexandria is a city on a spit. The original town ran along the isthmus between the sea and Lake Mariout, with the island of Pharos offshore and the mole joining the two; the Great Harbour, now the Eastern Harbour, lay east of the mole, and the port of Eunostos, the ancestor of the modern harbour, to the west. The built-up strip follows the coast for about 40 kilometres, the governorate for about 70, from Abu Qir in the east to the desert edge beyond Borg El Arab in the west, with Beheira behind it to the south and Matrouh beyond the western line. Lake Mariout, once much larger, is the shallow water behind the city, fed by the Mahmoudiyah canal from the Nile and worked for fish. The Corniche runs the length of the seafront, and the whole city faces north, which is why the sea breeze decides the summer and the salt eats the stone.",
+            "ar": "إسكندرية مدينة على لسان. البلد الأصلية كانت ماشية على اللسان بين البحر وبحيرة مريوط، وجزيرة فاروس في البحر والطريق بيوصلهم؛ والميناء الكبير، الشرقي دلوقتي، كان شرق الطريق، وميناء إيونوستوس، أصل الميناء الحديث، غربه. والشريط المبني بيمشي على الساحل حوالي 40 كيلومتر، والمحافظة حوالي 70، من أبو قير شرق لحد طرف الصحرا بعد برج العرب غرب، والبحيرة وراها في الجنوب ومطروح بعد الخط الغربي. وبحيرة مريوط، اللي كانت أكبر بكتير، هي المية الضحلة ورا المدينة، بتمون من ترعة المحمودية وفيها سمك. والكورنيش ماشي على طول الواجهة البحرية، والمدينة كلها وشها شمال، عشان كده نسيم البحر هو اللي بيحدد الصيف والملح بياكل الحجر.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Alexandria",
+              "https://en.wikipedia.org/wiki/Alexandria_Governorate",
+              "https://en.wikipedia.org/wiki/Lighthouse_of_Alexandria"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "Mediterranean weather on low ground",
+            "ar": "جو متوسطي على أرض واطية"
+          },
+          "text": {
+            "en": "The climate is Mediterranean at the edge of the desert: a borderline between hot steppe and hot desert in the Koppen scheme, with a steady north wind off the sea, mild wet winters and hot humid summers that peak at an average daily maximum of 30 degrees in July and August. Alexandria and Rafah are the wettest places in Egypt, around 211 mm of rain a year, and winter storms bring sleet and hail and, with a drainage system that cannot take it, occasional flooding. The city sits low, on delta ground, and is one of the most exposed in the world to sea-level rise; parts of the ancient city, including the royal quarter on the promontory of Lochias, are already under water, and the harbour floor holds remains of the Pharos that French divers found in 1994. Behind the beaches the land turns to shallow lagoon and then to the flat farmland of the western delta, and the coast road west passes through the new towns that take the overflow.",
+            "ar": "الجو متوسطي على طرف الصحرا: تصنيف بين السهوب الحارة والصحرا الحارة، بنسيم شمالي ثابت من البحر، وشتا معتدلة ممطرة وصيف حر رطب بيوصل في المتوسط لـ30 درجة في يوليو وأغسطس. وإسكندرية ورفح أكتر مكانين بيمطرو في مصر، حوالي 211 مليمتر في السنة، وعواصف الشتا بتجيب برد وحَبَقَر ويبقى فيه غرق أحياناً لأن شبكة الصرف مش شايلة. والمدينة قاعدة على أرض واطية من أرض الدلتا، وهي من أكتر مدن العالم تعرضاً لارتفاع سطح البحر؛ وأجزاء من المدينة القديمة، منها الحي الملكي على راس لوخياس، بقت تحت المية، وقاع الميناء فيه بقايا المنارة اللي غواصين فرنسيين لقوها سنة 1994. وورا الشواطئ الأرض بتبقى بحيرات ضحلة وبعدها زراعة الدلتا الغربية المستوية، وطريق الساحل غرب بيمشي في مدن جديدة بقت بتاخد الزيادة.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Alexandria",
+              "https://en.wikipedia.org/wiki/Lighthouse_of_Alexandria"
+            ]
+          }
+        }
       ]
     },
     "area": {
