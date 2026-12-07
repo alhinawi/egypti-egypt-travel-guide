@@ -2744,19 +2744,117 @@
       ]
     },
     "history": {
-      "en": "Hurghada grew from a fishing settlement into an international tourism center. The governorate's identity is not limited to modern resorts: its coastal ports and desert routes connect it to a much longer regional history.",
-      "ar": "الغردقة اتحولت من تجمع صيد لمدينة سياحية معروفة عالميًا. لكن تاريخ المحافظة مش مقتصر على المنتجعات الحديثة؛ المواني وطرق الصحرا جزء أقدم من حكايتها.",
+      "en": "The Red Sea coast is where Egypt reached the sea: pharaonic and Roman ports on desert roads, the Beja and Ababda in the hills behind them, fishing villages that became resorts in the 1980s, and a governorate of 119,099 square kilometres that is mostly desert.",
+      "ar": "ساحل البحر الأحمر هو المكان اللي مصر وصلت منه للبحر: مواني فرعونية ورومانية على طرق صحراوية، والبجا والعبابدة في الجبال وراها، وقرى صيد بقت منتجعات في التمانينات، ومحافظة مساحتها 119099 كيلومتر مربع معظمها صحرا.",
       "sources": [
-        "https://www.experienceegypt.eg/en/region/13/the-red-sea",
-        "https://en.wikipedia.org/wiki/Red_Sea_Governorate"
+        "https://en.wikipedia.org/wiki/Red_Sea_Governorate",
+        "https://en.wikipedia.org/wiki/Eastern_Desert",
+        "https://en.wikipedia.org/wiki/Hurghada"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "The desert road to the sea",
+            "ar": "طريق الصحرا للبحر"
+          },
+          "text": {
+            "en": "The Red Sea coast was Egypt's door outward long before it was a holiday coast. The pharaohs sent expeditions south for incense and myrrh, and the routes ran from the Nile across the Eastern Desert to small harbours: at Mersa Gawasis boats were carried in pieces through the wadis and reassembled on the beach. The Wadi Hammamat road ended at what the Egyptians called Tjau and the Greeks Myos Hormos, today's El Quseir, and under the Ptolemies and the Romans the chief port became Berenice Troglodytica, joined to the Nile by the Via Hadriana. What the desert gave was worth the crossing: gold and copper from the early pharaonic period, emeralds and amethyst, limestone, granite and marble, and imperial porphyry, quarried at Mons Claudianus into the Byzantine era. The trade those ports carried went to India, in fabrics, pearls and spices, and the desert kept the record: in 2025 archaeologists found iron ankle shackles at the Ghozza gold mine dating to the third century BC, physical evidence of the forced labour the texts describe. Some of that mining economy never stopped; the coast still exports phosphates through Safaga and pumps oil around Ras Gharib.",
+            "ar": "ساحل البحر الأحمر كان باب مصر للخارج قبل ما يبقى ساحل مصايف بكتير. الفراعنة بعتوا بعثات جنوب للبخور والمر، والطرق كانت بتمشي من النيل عبر الصحرا الشرقية لمواني صغيرة: في مرسى جاواسيس المراكب كانت بتتحمل مفككة في الوديان وتتجمع تاني على الشط. وطريق وادي الحمامات كان بينتهي عند اللي المصريين سموه تجاو واليونانيين ميوث هورموس، القصير النهارده، وفي العصر البطلمي والروماني الميناء الرئيسي بقى برنيكي تراجلوديتيكا، ووصله طريق هادريان بالنيل. واللي الصحرا كانت بتديه كان يستاهل العبور: دهب ونحاس من أول العصر الفرعوني، وزمرد وجمشت، وحجر جيري وجرانيت ورخام، والبورفير الإمبراطوري اللي كان بيتحفر في مونس كلاوديانوس لحد العصر البيزنطي. والتجارة اللي المواني دي شالتها كانت رايحة الهند، في الأقمشة واللؤلؤ والتوابل، والصحرا حفظت السجل: في 2025 علماء آثار لقوا أغلال حديد في منجم دهب غوزة بترجع للقرن التالت قبل الميلاد، دليل مادي على العمل القسري اللي النصوص بتتكلم عنه. وجزء من اقتصاد التعدين ده عمره ما وقف؛ الساحل لسه بيصدّر الفوسفات من سفاجا وبيطلع بترول حوالين رأس غارب.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Eastern_Desert",
+              "https://en.wikipedia.org/wiki/El_Qoseir",
+              "https://en.wikipedia.org/wiki/Red_Sea_Governorate"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "Beja, Ababda and the Red Sea Hills",
+            "ar": "البجا والعبابدة وجبال البحر الأحمر"
+          },
+          "text": {
+            "en": "The mountains between the Nile and the coast are the Red Sea Hills, the range the sources call Itbay, running parallel to the shore about 80 to 137 kilometres inland with peaks around 1,500 metres. The southern rock is igneous, the northern limestone, and the wadis between the peaks are what carry the rare rain down to the sea or back to the Nile. The hills belong to the Beja, a pastoral people speaking a Cushitic language who live along the wadis where there is grazing; in antiquity the same people appear in the record as the Blemmyes, and their presence from the fourth century AD is traced through Eastern Desert Ware. Mining settlements have been excavated in the Wadi Allaqi and the Wadi Gabgaba, and their burial mounds mark the hills. On the coast the tribe is the Ababda, who were the fishermen of Hurghada before the hotels and who still live around Marsa Alam: the Wadi El Gemal park has a museum of their tools, and the park's patrols work with the communities inside it.",
+            "ar": "الجبال اللي بين النيل والساحل هي جبال البحر الأحمر، السلسلة اللي المصادر بتسميها إتباي، وبتمشي موازية للشط على بعد بين 80 و137 كيلومتر للداخل وقممها حوالي 1500 متر. صخر الجنوب ناري وصخر الشمال جيري، والوديان اللي بين القمم هي اللي بتنزل المطر القليل للبحر أو راجع للنيل. والجبال دي للبجا، ناس رعاة بيتكلموا لغة كوشية وعايشين على الوديان اللي فيها مرعى؛ وفي القدماء نفس الناس ظهروا في السجل باسم البلميين، ووجودهم من القرن الرابع الميلادي بيتتبع من فخار الصحرا الشرقية. ومستوطنات تعدين اتحفرت في وادي علاقي ووادي جبجبة، ومدافنهم بتعلّم الجبال. وعلى الساحل القبيلة هي العبابدة، اللي كانوا صيادي الغردقة قبل الفنادق ولسه عايشين حوالين مرسى علم: محمية وادي الجمال فيها متحف لأدواتهم، ودوريات المحمية بتشتغل مع المجتمعات اللي جواها.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Red_Sea_Hills",
+              "https://en.wikipedia.org/wiki/Eastern_Desert",
+              "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "From fishing villages to resorts",
+            "ar": "من قرى صيد لمنتجعات"
+          },
+          "text": {
+            "en": "Hurghada was a fishing village of Ababda families on the natural harbour at Sekalla in the late nineteenth century, and it was officially established in 1905. Oil was found there in 1913 by Anglo-Egyptian Oilfields, but the town stayed small until Egyptian and foreign investment began in the early 1980s, and that is when the coast changed: Hurghada now stretches nearly 40 kilometres and, as of 2024, draws more than nine million visitors a year, with Egypt's second-busiest airport. Its name comes from the gharqad, the Nitraria shrub that grew there. Further south the same thing happened later and faster: Marsa Alam was built from 1995 by the Kuwaiti Al-Kharafi Group and took off when its airport opened in 2003, Safaga turned a phosphate export port and a ferry crossing to Duba into a diving town, and El Quseir went from about 20,000 people in 1986 to roughly 50,000. The old economy did not disappear; it moved over. Fishing is still an industry, the ports still ship phosphates and serve the oil fields, and the men who worked the boats now work the dive boats.",
+            "ar": "الغردقة كانت قرية صيد لعائلات من العبابدة على المرسى الطبيعي في السقالة في آخر القرن التسعتاشر، واتأسست رسمياً سنة 1905. والبترول اتلقي هناك سنة 1913 على إيد شركة أنجلو-إيجيبشن أويلفيلدز، لكن البلد فضل صغير لحد ما الاستثمار المصري والأجنبي بدأ في أول التمانينات، وهناك الساحل اتغير: الغردقة دلوقتي بتمتد قريب من 40 كيلومتر وبتجيب أكتر من تسعة مليون زاير في السنة في 2024، وفيها تاني أنشط مطار في مصر. واسمها جاي من الغرقد، الشجرة اللي كانت بتطلع هناك. وجنوب، نفس الحكاية حصلت متأخر وأسرع: مرسى علم اتبنت من 1995 على إيد مجموعة الخرافي الكويتية وطلعت لما مطارها اتفتح سنة 2003، وسفاجا حوّلت ميناء تصدير فوسفات ومعدية لدبا لبلد غوص، والقصير طلعت من حوالي 20 ألف سنة 1986 لحوالي 50 ألف. والاقتصاد القديم ما اختفاش، اتحرك: الصيد لسه صناعة، والمواني لسه بتشحن فوسفات وبتخدم حقول البترول، والرجالة اللي كانوا في المراكب بقوا في مراكب الغوص.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Hurghada",
+              "https://en.wikipedia.org/wiki/Marsa_Alam",
+              "https://en.wikipedia.org/wiki/Safaga",
+              "https://en.wikipedia.org/wiki/El_Qoseir"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "A governorate of desert and coast",
+            "ar": "محافظة صحرا وساحل"
+          },
+          "text": {
+            "en": "The Red Sea governorate covers 119,099 square kilometres, most of it desert, with 410,229 people in January 2024 and a density of about 3.4 to the square kilometre, the lowest of any governorate on this coast. Its capital and largest city is Hurghada. It borders Suez to the north, the Red Sea to the east, Aswan, Qena, Sohag, Asyut, Minya and Beni Suef to the west, and Sudan's Red Sea State to the south, and it contains the Halaib Triangle, whose sovereignty Egypt and Sudan dispute. Two protected areas hold most of what is worth protecting: Wadi El Gemal, 7,450 square kilometres of land and sea established in 2003 south of Marsa Alam, and Gabal Elba, 35,600 square kilometres declared in 1986, which includes most of the Halaib Triangle and a mountain whose summit catches mist and dew and supports the only natural woodland in Egypt. Tourism is the economy, and it is also the pressure: a study cited for Hurghada found the reefs had declined by half in three decades, through dredging, sewage, oil spills and the sheer number of people in the water.",
+            "ar": "محافظة البحر الأحمر مساحتها 119099 كيلومتر مربع، معظمها صحرا، وفيها 410229 نسمة في يناير 2024 بكثافة حوالي 3.4 في الكيلومتر المربع، أقل كثافة على الساحل ده. وعاصمتها وأكبر مدينة فيها الغردقة. حدودها السويس من الشمال والبحر الأحمر من الشرق وأسوان وقنا وسوهاج وأسيوط والمنيا وبني سويف من الغرب وولاية البحر الأحمر في السودان من الجنوب، وجواها مثلث حلايب اللي مصر والسودان بيتنازعوا عليه. ومحميتين شايلين معظم اللي يستاهل الحماية: وادي الجمال، 7450 كيلومتر مربع بر وبحر اتعلنت سنة 2003 جنوب مرسى علم، وجبل علبة، 35600 كيلومتر مربع اتعلن سنة 1986، وجواه معظم مثلث حلايب وجبل قمته بتلم الشبورة والندى وعليها الغابة الطبيعية الوحيدة في مصر. والسياحة هي الاقتصاد، وهي كمان الضغط: دراسة اتعملت عن الغردقة لقيت إن الشعاب المرجانية قلت للنص في تلاتين سنة، بسبب التكريك والصرف والبقع الزيتية وعدد الناس اللي في الميّة.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Red_Sea_Governorate",
+              "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park",
+              "https://en.wikipedia.org/wiki/Elba_Protected_Area",
+              "https://en.wikipedia.org/wiki/Hurghada"
+            ]
+          }
+        }
       ]
     },
     "geography": {
-      "en": "This mainland governorate lies between the Nile Valley and the Red Sea. Do not confuse it with the wider tourism region: Sharm el-Sheikh and Dahab are in South Sinai, and Ain Sokhna is in Suez.",
-      "ar": "المحافظة على البر الرئيسي بين وادي النيل والبحر الأحمر. خلي بالك: شرم ودهب تبع جنوب سيناء، والعين السخنة تبع السويس، حتى لو كلهم بيتسوقوا سياحيًا تحت اسم البحر الأحمر.",
+      "en": "The Egyptian Eastern Desert between the Nile and the Red Sea: the Red Sea Hills and their wadis, a hyper-arid interior, and a coral coast with mangroves, seagrass and steady wind.",
+      "ar": "الصحرا الشرقية المصرية بين النيل والبحر الأحمر: جبال البحر الأحمر ووديانها، وداخل شديد الجفاف، وساحل مرجاني فيه مانجروف وحشيش بحري وريح ثابتة.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Red_Sea_Governorate",
-        "https://www.experienceegypt.eg/en/region/13/the-red-sea"
+        "https://en.wikipedia.org/wiki/Eastern_Desert",
+        "https://en.wikipedia.org/wiki/Red_Sea_Governorate"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "Between the Nile and the sea",
+            "ar": "بين النيل والبحر"
+          },
+          "text": {
+            "en": "The governorate is the Egyptian part of the Eastern Desert, the stretch of the Sahara east of the Nile that runs 223,000 square kilometres across Egypt and into Sudan, Eritrea and Ethiopia. It is not flat: a mountain range, the Red Sea Hills, runs parallel to the coast between about 80 and 137 kilometres inland, with peaks around 1,500 metres and the highest above 2,100, igneous rock in the south and limestone in the north. Between the peaks the wadis drain the rare rain either east to the sea or west to the Nile, and the coastal plain in between is a thin strip of gravel, sand and salt marsh. Rainfall over the desert averages under 25 millimetres a year and the mountains make their own rain shadow, which is why the coast can be green in patches and the interior is not. Fossil tufa shows the desert was much wetter twice, around 100,000 and 6,000 years ago, when parts of it were swamp.",
+            "ar": "المحافظة هي الجزء المصري من الصحرا الشرقية، الجزء اللي شرق النيل ومساحته 223000 كيلومتر مربع وبيعدي من مصر للسودان وإريتريا وإثيوبيا. ومش مستوية: سلسلة جبال البحر الأحمر بتمشي موازية للساحل على بعد بين 80 و137 كيلومتر للداخل، وقممها حوالي 1500 متر وأعلاها فوق 2100، صخر ناري في الجنوب وجيري في الشمال. وبين القمم الوديان بتنزل المطر القليل يا شرق للبحر يا غرب للنيل، والسهل الساحلي اللي بينهم شريط رفيع من زلط ورمل وسبخات مالحة. والمطر على الصحرا متوسطه أقل من 25 ملليمتر في السنة والجبال بتعمل ظل مطري لنفسها، عشان كده الساحل ساعات بيخضر في بقع والداخل لأ. والترسبات الكلسية القديمة بتقول إن الصحرا كانت أكتر مطر مرتين، حوالي 100 ألف و6000 سنة، وكان جزء منها مستنقعات.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Eastern_Desert",
+              "https://en.wikipedia.org/wiki/Red_Sea_Hills",
+              "https://en.wikipedia.org/wiki/Red_Sea_Governorate"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "Reefs, mangroves and the wind",
+            "ar": "شعاب ومانجروف وريح"
+          },
+          "text": {
+            "en": "The coast is the reason people come, and it is a marine environment with no river feeding it. The reefs off Hurghada and Marsa Alam carry around 450 species of coral and more than 1,200 species of fish, about a fifth of them found only in this region and the wider Red Sea, along with giant clams, sponges and seagrass beds that feed the dugong and the green turtle. South of Marsa Alam the mangrove stands are the largest on the Red Sea, and the islands off the coast, Giftun and Umm Qamar near Hurghada, the five inside Wadi El Gemal, are nesting grounds for terns, herons and the sooty falcon. The wind is part of the geography: it is steady enough to have made Safaga a windsurfing venue, hosting the 1993 world championships, and it keeps the kite schools at Marsa Alam busy, which is also where the dive boats go for the offshore reefs and the wrecks, including the Rosalie Moller.",
+            "ar": "الساحل هو سبب إن الناس بتيجي، وهو بيئة بحرية مفيش نهر بيغذيها. الشعاب قدام الغردقة ومرسى علم فيها حوالي 450 نوع مرجان وأكتر من 1200 نوع سمك، حوالي خُمسهم موجود بس في المنطقة دي والبحر الأحمر كله، مع محار عملاق وإسفنج وحقول حشيش بحري بتغذي الأطوم والسلحفاة الخضراء. وجنوب مرسى علم تجمعات المانجروف هي الأكبر في البحر الأحمر، والجزر قدام الساحل، جفتون وأم قمر عند الغردقة والخمسة اللي جوه وادي الجمال، أماكن تعشيش للخرشنة ومالك الحزين والصقر الأسحم. والريح جزء من الجغرافيا: ثابتة لدرجة إنها خلت سفاجا مكان للويندسيرف، واستضافت بطولة العالم سنة 1993، وبتشغل مدارس الكايت في مرسى علم، اللي مراكب الغوص بتطلع منها للشعاب البعيدة والحطام، ومنها روسالي مولر.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park",
+              "https://en.wikipedia.org/wiki/Hurghada",
+              "https://en.wikipedia.org/wiki/Marsa_Alam",
+              "https://en.wikipedia.org/wiki/Safaga"
+            ]
+          }
+        }
       ]
     },
     "area": {
