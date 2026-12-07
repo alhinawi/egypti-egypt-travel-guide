@@ -13242,19 +13242,117 @@
       ]
     },
     "history": {
-      "en": "Oasis temples and settlements preserve ancient Egyptian, Persian-period, Roman and later histories. The modern governorate's name is linked to the New Valley development project.",
-      "ar": "معابد الواحات ومستوطناتها بتحفظ تاريخ مصري قديم وفارسي وروماني وفترات بعدهم. واسم المحافظة الحديث مرتبط بمشروع الوادي الجديد.",
+      "en": "Oases strung along a forty-day road: the caravan route from Asyut to Darfur and the Roman forts that guarded it, the temples at Hibis, Dush and Deir el-Hagar, a Christian cemetery and an exiled patriarch, and the modern governorate that took its name from an irrigation project.",
+      "ar": "واحات متوصلين بطريق واحد، طريق الأربعين يوم: طريق القوافل من أسيوط لدارفور والقلاع الرومانية اللي كانت بتحرسه، ومعابد هيبس ودوش ودير الحجر، وجبانة مسيحية وبطريرك منفي، والمحافظة الحديثة اللي خدت اسمها من مشروع ري.",
       "sources": [
-        "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/",
-        "https://en.wikipedia.org/wiki/New_Valley_Governorate"
+        "https://en.wikipedia.org/wiki/New_Valley_Governorate",
+        "https://en.wikipedia.org/wiki/Kharga_Oasis",
+        "https://en.wikipedia.org/wiki/Dakhla_Oasis",
+        "https://en.wikipedia.org/wiki/Farafra_Oasis",
+        "https://en.wikipedia.org/wiki/Temple_of_Hibis"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "The forty-day road",
+            "ar": "طريق الأربعين يوم"
+          },
+          "text": {
+            "en": "The oases were never islands. They sat on a road. Darb El Arba'in, the Way of Forty, ran north to south between Middle Egypt and the Sudan, from the Al-Fashir area through Bir Natrun, Selima and Kharga to the Nile at Asyut, about 1,800 kilometres, and it was called the forty-day road because that is roughly how long the crossing took. Herodotus already describes a road traversed in forty days. The route is at least 700 years old as a documented road and was probably in use from the Old Kingdom, carrying gold, ivory, spices, wheat, animals and plants, and it was cheaper and safer than the Nile route even if it looked less inviting. Kharga was the hinge of it: the southernmost of Egypt's five western oases, about 200 kilometres west of the Nile, the Southern Oasis to the Egyptians, the outer oasis to the Greeks, Oasis Magna to the Romans, and the largest oasis in the Libyan Desert. The Romans built a chain of mud-brick forts along the road, some small outposts, some guarding whole settlements with their cultivation, some with small stone temples inscribed on the walls. Dakhla's own record starts earlier than the road's written history: the Sheikh Muftah culture was living there in the third millennium BC, contacts with pharaonic power begin around 2550 BC, and about five hundred hieratic tablets were found in the governor's palace at Ayn Asil, records of inventories, name lists and accounts written on clay because papyrus was far away. Farafra was known to the Egyptians as the land of cattle and was administered from the Oxyrhynchite nome in the Ptolemaic period; its Arabic name comes from a word for a fizzy spring.",
+            "ar": "الواحات عمرها ما كانت جزر. كانت قاعدة على طريق. درب الأربعين كان بيمشي من الشمال للجنوب بين مصر الوسطى والسودان، من ناحية الفاشر عن طريق بير النطرون وسليمة والخارجة لحد النيل عند أسيوط، حوالي 1800 كيلومتر، واتسمى طريق الأربعين يوم لأن العبور كان بياخد حوالي كده. هيرودوت نفسه بيوصف طريق بيتقطع في أربعين يوم. والطريق موثق من 700 سنة على الأقل، وغالباً كان مستخدم من الدولة القديمة، وشال دهب وعاج وتوابل وقمح وحيوانات ونباتات، وكان أرخص وأأمن من طريق النيل حتى لو شكله أقل جاذبية. والخارجة كانت مفصله: هي أقصى الواحات الخمسة الغربية من ناحية الجنوب، على حوالي 200 كيلومتر غرب النيل، وكانت الواحة الجنوبية عند المصريين، والواحة البرانية عند اليونانيين، وأوازيس ماجنا عند الرومان، وأكبر واحة في الصحرا الليبية. والرومان بنوا سلسلة قلاع من الطوب اللبني على طول الطريق، بعضها نقط صغيرة، وبعضها بيحرس قرى كاملة بزراعتها، وبعضها فيه معابد حجر صغيرة منقوشة على حيطانها. وذاكرة الداخلة نفسها أقدم من تاريخ الطريق المكتوب: ثقافة الشيخ مفتاح كانت عايشة هناك في الألفية التالتة قبل الميلاد، والاتصال بسلطة الفراعنة بيبدأ حوالي 2550 قبل الميلاد، وحوالي خمس ميّة لوح هيراطيقي اتلقوا في قصر الوالي في عين عسيل، فيها جرد وقوايم أسماء وحسابات مكتوبة على طين لأن البردي كان بعيد. والفرافرة كان المصريين يعرفوها بأرض البقر، وفي العصر البطلمي كانت تابعة لمركز أوكسيرينخوس؛ واسمها بالعربي جاي من كلمة بتوصف عين بتفوّر.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Kharga_Oasis",
+              "https://en.wikipedia.org/wiki/Dakhla_Oasis",
+              "https://en.wikipedia.org/wiki/Farafra_Oasis",
+              "https://en.wikipedia.org/wiki/New_Valley_Governorate"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "The temples of the oases",
+            "ar": "معابد الواحات"
+          },
+          "text": {
+            "en": "The Temple of Hibis, about two kilometres north of Kharga town, is the largest and best preserved ancient Egyptian temple in the oasis and the only structure in Egypt from the Saite-Persian period, 664 to 404 BC, that has come down to us in relatively good condition. It was dedicated to a fusion of two local forms of Amun, Amun of Hibis and Amun-Ra of Karnak who dwells in Hibis, and its sanctuary holds hundreds of divine figures. Construction began in the 26th Dynasty, most likely under Psamtik II, on a site where a New Kingdom temple had already stood; Darius I took an active part a few decades later and is credited with the wall decoration, and Hakor, Nectanebo I, Nectanebo II, possibly Ptolemy IV and at least one Roman emperor added to it. The approach runs down a sphinx-lined corridor through a series of pylons to a hypostyle hall whose walls are shaped like giant papyrus rolls, and the naos is divided into nine registers holding almost 700 figures, each register opening with the king performing a ritual, with the nomes of Egypt shown in Osirian form. The inscriptions are brief where the images are dense. The temple has survived because it was remote, and for decades it has been threatened by rising groundwater damaging its foundations. Elsewhere in the oasis there is a second temple of the first millennium BC at Dush, and on the western edge of Dakhla the Roman sandstone temple of Deir el-Hagar, about ten kilometres from Qasr ad-Dakhla, was built under Nero and decorated under Vespasian, Titus and Domitian for the Theban triad and for Seth, the main god of that region.",
+            "ar": "معبد هيبس، على حوالي كيلومترين شمال مدينة الخارجة، هو أكبر وأحسن معبد مصري قديم محفوظ في الواحة، وهو البنا الوحيد في مصر من العصر الصاوي الفارسي، من 664 إلى 404 قبل الميلاد، اللي وصلنا منه بحالة كويسة نسبياً. اتكرّس لمزيج من شكلين محليين لآمون: آمون هيبس، وآمون رع بتاع الكرنك اللي قاعد في هيبس، وقدسه فيه مئات الأشكال الإلهية. والبناء بدأ في الأسرة الستة وعشرين، على الأرجح في عهد بسماتيك التاني، على موقع كان فيه معبد من الدولة الحديثة؛ وداريوس الأول شارك بنشاط بعدها بكام عقد وهو اللي بيتنسب له نقش الحيطان، وهاكور ونكتانبو الأول ونكتانبو التاني، وممكن بطليموس الرابع وإمبراطور روماني واحد على الأقل، زوّدوا عليه. والمدخل بيمشي في ممر مصفوف بأبو الهول وبيعدي على بوابات لحد قاعة الأعمدة اللي حيطانها على شكل لفافات ورق بردي ضخمة، والقدس مقسوم تسع سجلات فيها حوالي 700 شكل، كل سجل بيبدأ بالملك وهو بيعمل طقس، وأقاليم مصر ظاهرة في الشكل الأوزيري. والنقوش قصيرة في مقابل زحمة الصور. والمعبد فضل لأنه كان بعيد، ومن عشرات السنين بيهدده ارتفاع الميّة الجوفية اللي بيأذي أساساته. وفي الواحة كمان معبد تاني من الألفية الأولى قبل الميلاد في دوش، وعلى الطرف الغربي للداخلة معبد دير الحجر الرملي الروماني، على حوالي عشرة كيلومتر من قصر الداخلة، اتبنى في عهد نيرون واتزوق في عهد فسبازيان وتيتوس ودوميتيان للثالوث الطيبي ولسيت، الإله الأساسي للمنطقة دي.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Temple_of_Hibis",
+              "https://en.wikipedia.org/wiki/Kharga_Oasis",
+              "https://en.wikipedia.org/wiki/Dakhla_Oasis"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "A cemetery, a monastery and an exile",
+            "ar": "جبانة ودير ومنفي"
+          },
+          "text": {
+            "en": "Christianity in the oases left one of the oldest and best preserved Christian cemeteries in the ancient world. El Bagawat, at Kharga, was in use from the third to the seventh century, and the tombs there carry painted vaults rather than the usual bare brick. The oasis also took in a man nobody else wanted. After the Council of Ephesus condemned Nestorius as a heretic in 431, he was removed as patriarch of Constantinople and exiled to a monastery in the Great Oasis of Hibis, which is Kharga. He lived there for the rest of his life, was injured when desert bandits raided the monastery, and seems to have survived until at least 450, and it was there that he wrote the Bazaar of Heracleides, the only one of his works to survive in full. Coptic and Roman-era monastic remains are scattered through the same oasis: Deir al-Munira, Deir Mustafa Kashef, and the church at Ain Shams El Din.",
+            "ar": "المسيحية في الواحات سابت واحدة من أقدم وأحسن جبانة مسيحية محفوظة في العالم القديم. البجوات، عند الخارجة، كانت مستخدمة من القرن التالت للقرن السابع، والمقابر هناك فيها قباب مرسومة بدل الطوب العريان المعتاد. والواحة كمان خدت واحد محدش كان عايزه. بعد ما مجمع أفسس حكم على نسطوريوس إنه هرطوقي سنة 431، اتشال من بطريركية القسطنطينية واتنفى لدير في الواحة الكبيرة بتاعة هيبس، اللي هي الخارجة. وعاش هناك لآخر عمره، واتأذى لما قطاع الطرق هجموا على الدير، ويبدو إنه عاش لحد 450 على الأقل، وهناك كتب كتاب بازار هرقليدس، وهو الكتاب الوحيد من كتبه اللي وصلنا كامل. وفيه كمان بقايا رهبنة قبطية ورومانية متنشرة في نفس الواحة: دير المنيرة، ودير مصطفى كاشف، وكنيسة عين شمس الدين.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Kharga_Oasis",
+              "https://en.wikipedia.org/wiki/Dakhla_Oasis"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "The governorate and the project",
+            "ar": "المحافظة والمشروع"
+          },
+          "text": {
+            "en": "The governorate is named after the New Valley Project, a scheme to irrigate parts of the Western Desert, and the farming areas it created, such as Sharq El Owainat, are still the visible part of it. The figures show what that means on the ground: about 440,098 square kilometres, roughly half of Egypt, the country's largest governorate and one of the largest country subdivisions anywhere, and a population of 270,854 in January 2024, which is a density of about 0.6 people per square kilometre. In January 2023 the divisions held 104,683 people in Kharga, 95,019 in Dakhla, 37,509 in Farafra, 14,767 in Baris and 13,025 in Balat. Unusually for Egypt this is a rural governorate: the urbanisation rate was 46.7 percent in 2018, so more than half the people live outside the towns. It has also had the country's troubles. In February 2011, during the revolution, protesters in Kharga burned police stations and the National Democratic Party building, deaths were reported, and there were claims that police fired live ammunition. On 19 July 2014 unidentified gunmen ambushed a desert checkpoint on the Farafra road and killed 22 border guards, the second attack on the same checkpoint in under three months.",
+            "ar": "المحافظة اتسمت على اسم مشروع الوادي الجديد، وهو مشروع لري أجزاء من الصحرا الغربية، والمناطق الزراعية اللي عملها، زي شرق العوينات، لسه هي الجزء الظاهر منه. والأرقام بتقول معنى ده على الأرض: حوالي 440098 كيلومتر مربع، يعني حوالي نص مصر، أكبر محافظة في البلد وواحدة من أكبر التقسيمات الإدارية في العالم، وسكان 270854 في يناير 2024، يعني كثافة حوالي 0.6 واحد في الكيلومتر المربع. وفي يناير 2023 كان في 104683 في الخارجة، و95019 في الداخلة، و37509 في الفرافرة، و14767 في باريس، و13025 في بلاط. وعلى غير العادة في مصر، دي محافظة ريفية: نسبة التحضر كانت 46.7 في المية سنة 2018، يعني أكتر من نص الناس عايشين بره المدن. وفيها كمان من مشاكل البلد. في فبراير 2011، في الثورة، المتظاهرين في الخارجة حرقوا نقط شرطة ومبنى الحزب الوطني، واتقال إن فيه وفيات، وكانت فيه ادعاءات إن الشرطة ضربت نار حي، وفي 19 يوليو 2014 مسلحين مجهولين عملوا كمين على نقطة تفتيش صحراوية على طريق الفرافرة وقتلوا 22 من حرس الحدود، وهو تاني هجوم على نفس النقطة في أقل من تلات شهور.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/New_Valley_Governorate",
+              "https://en.wikipedia.org/wiki/Kharga_Oasis"
+            ]
+          }
+        }
       ]
     },
     "geography": {
-      "en": "Egypt's largest governorate by area lies in the southwestern Western Desert; its capital is Kharga.",
-      "ar": "أكبر محافظات مصر مساحة، في جنوب غرب الصحراء الغربية، وعاصمتها الخارجة.",
+      "en": "Half of Egypt's area in four depressions: Kharga, Dakhla, Farafra and Baris, separated by desert rather than joined by it, with the White Desert's chalk formations at the northern end and a vast aquifer underneath everything.",
+      "ar": "نص مساحة مصر في أربع منخفضات: الخارجة والداخلة والفرافرة وباريس، بيفصل بينهم صحرا مش بيوصل بينهم طريق، وفي آخر الشمال تكوينات الصحرا البيضاء الطباشيرية، وتحت كل ده خزان ميّة جوفي ضخم.",
       "sources": [
-        "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/",
-        "https://en.wikipedia.org/wiki/New_Valley_Governorate"
+        "https://en.wikipedia.org/wiki/New_Valley_Governorate",
+        "https://en.wikipedia.org/wiki/Kharga_Oasis",
+        "https://en.wikipedia.org/wiki/Dakhla_Oasis",
+        "https://en.wikipedia.org/wiki/Farafra_Oasis"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "Four depressions, not one oasis",
+            "ar": "أربع منخفضات مش واحة واحدة"
+          },
+          "text": {
+            "en": "The governorate looks like one blank space on a map and is really a chain of depressions with desert in between, and the distances are the thing to hold on to. Kharga is the largest oasis in the Libyan Desert, in a depression about 160 kilometres long and between 20 and 80 kilometres wide, roughly 200 kilometres west of the Nile. Dakhla lies about 350 kilometres from the Nile, between Farafra and Kharga, and measures about 80 kilometres east to west and 25 north to south. Farafra is a 980 square kilometre geological depression, the second largest in western Egypt and the smallest by population, roughly midway between Dakhla and Bahariya, with about 5,000 people in 2002, most of them in the town and many of them Bedouin. North of Farafra town, about 45 kilometres away, is the White Desert, a national park whose chalk rock runs from snow-white to cream and whose formations are textbook ventifacts, shapes cut by sand carried in the occasional sandstorm. Kharga is also the most modernised of the western oases, and almost nothing of its old architecture is left, which is worth knowing before arriving with the wrong expectation.",
+            "ar": "المحافظة بتبان على الخريطة مساحة فاضية واحدة، وهي في الحقيقة سلسلة منخفضات بينهم صحرا، والمسافات هي اللي لازم تتمسك بيها. الخارجة أكبر واحة في الصحرا الليبية، في منخفض طوله حوالي 160 كيلومتر وعرضه بين 20 و80 كيلومتر، على حوالي 200 كيلومتر غرب النيل. والداخلة على حوالي 350 كيلومتر من النيل، بين الفرافرة والخارجة، وطولها حوالي 80 كيلومتر من الشرق للغرب و25 من الشمال للجنوب. والفرافرة منخفض جيولوجي مساحته 980 كيلومتر مربع، تاني أكبر منخفض في غرب مصر وأقلهم سكان، في نص الطريق تقريباً بين الداخلة والبحرية، وفيها حوالي 5000 واحد سنة 2002، معظمهم في المدينة وكثير منهم بدو. وشمال مدينة الفرافرة، على حوالي 45 كيلومتر، الصحرا البيضاء، محمية وطنية صخرها الطباشيري من الأبيض التلجي للكريمي، وتكويناتها أمثلة مدرسية على الحجر اللي بيتشكل بالرمل اللي بيطير في العواصف. والخارجة كمان أكتر واحة غربية اتطورت، وتقريباً مفيش حاجة فاضلة من عمارتها القديمة، وده مفيد تعرفه قبل ما توصل بتوقع غلط.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Kharga_Oasis",
+              "https://en.wikipedia.org/wiki/Dakhla_Oasis",
+              "https://en.wikipedia.org/wiki/Farafra_Oasis"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "The water under the sand",
+            "ar": "الميّة تحت الرمل"
+          },
+          "text": {
+            "en": "What makes life here possible is underground. The southern Libyan Desert sits on the most important supply of subterranean water in the world, the Nubian Aquifer, and the first people in Dakhla had surface water to go with it. About 6,000 years ago the Sahara dried into what it is now, a hyper-arid desert with less than 50 millimetres of rain a year, and the oases became places where water has to be reached rather than waited for. Kharga's own record is extreme: about 0.3 millimetres of rain in a year, and around 3,790 hours of sunshine. The water is worked. At Farafra the Roman spring of Ain Bishay comes out of a hillock on the northwest edge of town and has been developed into an irrigated grove of date palms with citrus, olive, apricot and carob, and the hot springs at Bir Sitta and the El-Mufid lake are grouped with the oasis. In Kharga the older irrigation ran through underground channels, the qanats whose shafts still stand by the Roman fortresses at Qasr al-Labakha and Umm al-Dabadib, and the same water that made the oasis live is now a problem: the rise in groundwater is what threatens the foundations of the Temple of Hibis.",
+            "ar": "اللي بيخلي الحياة هنا ممكنة هو اللي تحت الأرض. جنوب الصحرا الليبية قاعد على أهم مخزون ميّة جوفية في العالم، وهو خزان الحجر الرملي النوبي، وأول ناس في الداخلة كان معاهم ميّة سطحية كمان. وحوالي 6000 سنة فاتت الصحرا نشفت للي هي عليه دلوقتي، صحرا شديدة الجفاف بمطر أقل من 50 ملليمتر في السنة، والواحات بقت أماكن لازم توصل فيها للميّة بدل ما تستناها. وسجل الخارجة نفسه متطرف: حوالي 0.3 ملليمتر مطر في السنة، وحوالي 3790 ساعة شمس. والميّة دي بتشتغل. في الفرافرة عين بيشاي الرومانية بتطلع من تل صغير على الطرف الشمالي الغربي للمدينة واتحولت لجناين نخل مروية مع ليمون وزيتون ومشمش وخروب، والعيون السخنة في بير ستة وبحيرة المفيد بتتحسب مع الواحة. وفي الخارجة الري القديم كان بيمشي في قنوات تحت الأرض، القنوات اللي لسه فتحاتها واقفة جنب القلاع الرومانية في قصر اللبخة وأم الدبادب، ونفس الميّة اللي خلّت الواحة عايشة بقت مشكلة: ارتفاع الميّة الجوفية هو اللي بيهدد أساسات معبد هيبس.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Dakhla_Oasis",
+              "https://en.wikipedia.org/wiki/Kharga_Oasis",
+              "https://en.wikipedia.org/wiki/Farafra_Oasis"
+            ]
+          }
+        }
       ]
     },
     "area": {
