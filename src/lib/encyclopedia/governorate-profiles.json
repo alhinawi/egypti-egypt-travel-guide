@@ -1652,19 +1652,116 @@
       ]
     },
     "history": {
-      "en": "Ancient Thebes was a major religious and royal center. Today's Luxor Governorate was established separately from Qena in 2009 and also includes Esna and Armant.",
-      "ar": "طيبة القديمة كانت مركز مهم للحكم والعبادة. ومحافظة الأقصر بشكلها الإداري اتفصلت عن قنا سنة 2009، وبتضم كمان إسنا وأرمنت.",
+      "en": "Luxor is ancient Thebes: the city of Amun on the east bank, the royal necropolis on the west bank, and a modern governorate created in 2009.",
+      "ar": "الأقصر هي طيبة القديمة: مدينة آمون على البر الشرقي، والجبانة الملكية على البر الغربي، ومحافظة حديثة اتأسست سنة 2009.",
       "sources": [
-        "https://www.experienceegypt.eg/en/city/22/luxor",
-        "https://en.wikipedia.org/wiki/Luxor_Governorate"
+        "https://whc.unesco.org/en/list/87/",
+        "https://en.wikipedia.org/wiki/Luxor"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "Waset, the city of Amun",
+            "ar": "واسط، مدينة آمون"
+          },
+          "text": {
+            "en": "The Egyptians called it Waset, city of the sceptre; the Greeks made it Thebes, and the Arabic name Luxor comes from al-qusur, the palaces, for the ruins that stood in the middle of the village. It was the capital of Egypt in the Middle and New Kingdoms and stayed the religious capital until the Greek period, because it was the city of Amun, worshipped with Mut and their son Khonsu, who became Amun-Ra as the city rose. His temple at Karnak, Ipet-isut, the most select of places, was built and rebuilt by about thirty pharaohs from Senusret I in the Middle Kingdom to the Ptolemies, which is why it looks less like a building than a record of every reign that mattered. Its Great Hypostyle Hall covers 5,000 square metres with 134 columns in 16 rows, twelve of them 21 metres high and more than three metres across, carrying architraves estimated at 70 tonnes. Luxor Temple, ipet resyt, the southern sanctuary, was built around 1400 BC and is the odd one out in Thebes: it is dedicated to the renewal of kingship rather than to a god or a dead king, and it may be where pharaohs were crowned. Amenhotep III, Tutankhamun and Ramesses II all built there, and Alexander the Great added a chapel.",
+            "ar": "المصريين سموها واسط، مدينة الصولجان؛ واليونانيين عملوها طيبة، والاسم العربي الأقصر جاي من القصور، على اسم الأطلال اللي كانت في نص القرية. وكانت عاصمة مصر في الدولتين الوسطى والحديثة وفضلت العاصمة الدينية لحد العصر اليوناني، لأنها مدينة آمون، اللي كان بيتعبد مع موت وابنهما خونسو، وبقى آمون رع مع صعود المدينة. ومعبده في الكرنك، إيبت إيسوت، أختار الأماكن، بناه وعمره حوالي تلاتين فرعون من سنوسرت الأول في الدولة الوسطى للبطالمة، عشان كده شكله أقل ما يكون مبنى وأكتر ما يكون سجل لكل عهد مهم. وقاعة الأعمدة الكبرى فيها 5000 متر مربع و134 عمود في 16 صف، اتناشر منهم ارتفاعهم 21 متر وسماكتهم أكتر من تلات متر، شايلين كمرات بيتقدر وزنها بـ70 طن. ومعبد الأقصر، إيبت ريسيت، الحرم الجنوبي، اتبنى حوالي 1400 قبل الميلاد وهو المختلف في طيبة: مهدى لتجديد الملك مش لإله ولا لملك ميت، ويمكن فيه اتتوج الفراعنة. وأمنحتب التالت وتوت عنخ آمون ورمسيس التاني كلهم بنوا فيه، والإسكندر الأكبر زود مقصورة.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Luxor",
+              "https://en.wikipedia.org/wiki/Karnak",
+              "https://en.wikipedia.org/wiki/Luxor_Temple",
+              "https://whc.unesco.org/en/list/87/"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "The west bank: tombs, temples and the workmen's village",
+            "ar": "البر الغربي: مقابر ومعابد وقرية العمال"
+          },
+          "text": {
+            "en": "Across the river is the other half of the city, and it is almost all necropolis. The Valley of the Kings holds the rock-cut tombs of the New Kingdom, dug for nearly 500 years from the eighteenth to the twentieth dynasty into a wadi in the limestone; 65 tombs and chambers are known, from the simple pit of KV54 to KV5, which has more than 120 chambers cut for the sons of Ramesses II. The rock is inconsistent, with shale layers that swell with water, and some tombs were reshaped as the builders hit bad stone; Setnakhte, starting KV11, broke into an earlier tomb and abandoned it. Tutankhamun's tomb was found there in 1922, which is what made the valley famous. Deir el-Bahari, on the same escarpment, holds the terraced temple of Hatshepsut, built by her steward Senenmut, beside the earlier one of Mentuhotep II. Below it, Deir el-Medina was the village of the men who cut and painted the royal tombs, called the servants in the place of truth; because their houses and rubbish survived, it is one of the best-documented communities of the ancient world. Medinet Habu, the temple of Ramesses III, kept a town inside its walls until the ninth century, by then a Coptic centre called Jeme.",
+            "ar": "على الناحية التانية من النهر النص التاني من المدينة، وهو كله جبانة تقريباً. وادي الملوك فيه مقابر الدولة الحديثة المنحوتة في الصخر، اتحفرت حوالي 500 سنة من الأسرة التمنتاشر للعشرين في وادي في الحجر الجيري؛ ومعروف 65 مقبرة وحجرة، من الحفرة البسيطة رقم 54 لحد مقبرة رقم 5 اللي فيها أكتر من 120 حجرة اتحفرت لأولاد رمسيس التاني. والصخر مش متجانس، فيه طبقات طَفلة بتتنفخ بالميّة، وبعض المقابر اتغير شكلها لما البناة خبطوا في حجر وحش؛ وسِتنخت لما بدأ مقبرته خبط في مقبرة أقدم وسابها. ومقبرة توت عنخ آمون اتلقت هناك سنة 1922، ودي اللي خلت الوادي مشهور. والدير البحري، على نفس الجبل، فيه معبد حتشبسوت المدرج، اللي بناه خازنها سننموت، جنب معبد أقدم لمنتوحتب التاني. وتحته دير المدينة كانت قرية اللي بيحفروا ويرسموا المقابر الملكية، وكانوا بيتسموا خدام مكان الحق؛ وعشان بيوتهم وزبالهم فضلت، هي من أحسن المجتمعات القديمة الموثقة. ومدينة هابو، معبد رمسيس التالت، فضل جواها بلد لحد القرن التاسع، وكان وقتها مركز قبطي اسمه جيمى.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+              "https://en.wikipedia.org/wiki/Deir_el-Bahari",
+              "https://en.wikipedia.org/wiki/Deir_el-Medina",
+              "https://en.wikipedia.org/wiki/Medinet_Habu"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "From religious capital to excavation site",
+            "ar": "من عاصمة دينية لموقع حفر"
+          },
+          "text": {
+            "en": "Thebes lost its political place in the Late Period, when the capitals moved north to Bubastis, Sais and finally Alexandria, but as the city of Amun it stayed the religious capital of Egypt to the end of antiquity, and pilgrims and processions kept it alive. The avenue of sphinxes between Karnak and Luxor, 2.7 kilometres of ram-headed and human-headed statues, was begun under Amenhotep III and finished in its final form under Nectanebo I in the fourth century BC; over the centuries it went under silt, houses and mosques, and its excavation is one of the largest pieces of urban archaeology in Egypt. Luxor Temple then had a second life: the Romans turned it into a legionary fortress and the seat of government for the region, a chapel of Mut became a Tetrarchy cult chapel and then a church, and the mosque of Abu al-Haggag still sits inside its walls. Modern archaeology arrived at the end of the eighteenth century and has not left. The 1922 discovery in the Valley of the Kings made the place a world name, and in 1979 UNESCO inscribed Ancient Thebes with its necropolis as a World Heritage Site, as the testimony of Egyptian civilisation at its height.",
+            "ar": "طيبة خسرت مكانتها السياسية في العصر المتأخر، لما العواصم اتنقلت شمال لبوبسطة وصايس وأخيراً إسكندرية، لكن كمدينة آمون فضلت العاصمة الدينية لمصر لحد آخر العصور القديمة، والحج والمواكب خلوها عايشة. وطريق الكباش بين الكرنك والأقصر، 2.7 كيلومتر من تماثيل بوجوه كباش ووجوه بشرية، اتبدأ في عهد أمنحتب التالت وخلص بشكله النهائي في عهد نكتانبو الأول في القرن الرابع قبل الميلاد؛ وعلى القرون دخل تحت الطمي والبيوت والجوامع، وحفره واحد من أكبر أعمال الحفر الأثري جوه مدينة في مصر. وبعدها معبد الأقصر عاش حياة تانية: الرومان عملوه حصن فيلق ومقر حكم للمنطقة، ومقصورة موت بقت مقصورة عبادة ثم كنيسة، وجامع أبو الحجاج لسه جوه سوره. والحفر الحديث بدأ في آخر القرن التمنتاشر ولسه مكمل. واكتشاف 1922 في وادي الملوك خلى المكان اسم عالمي، وفي 1979 اليونسكو سجلت طيبة القديمة وجبانتها موقع تراث عالمي، كشاهد على الحضارة المصرية في قمتها.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Luxor",
+              "https://en.wikipedia.org/wiki/Avenue_of_Sphinxes",
+              "https://en.wikipedia.org/wiki/Luxor_Temple",
+              "https://whc.unesco.org/en/list/87/"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "The governorate since 2009",
+            "ar": "المحافظة من 2009"
+          },
+          "text": {
+            "en": "Luxor became a governorate on 7 December 2009, when it was separated from Qena. It runs along the Nile 635 kilometres south of Cairo, with the city as its capital and Esna and Armant as its other towns, and its 2,960 square kilometres hold about 1.39 million people, a little under half of them urban. The city itself is small, some 285,000 people, and it lives on the monuments in a way few places do: Karnak is the second most visited ancient site in Egypt after the Giza pyramids, the hotels and cruise boats line the Corniche, and the balloons that go up over the west bank at dawn are their own attraction. The emblem of the governorate is the bust of Tutankhamun on a papyrus boat, with an obelisk and the sun behind. The tension in the place is that the archaeology is both the economy and the problem: the temples sit inside a living town, the tombs take humidity from the visitors who pay for them, and the fields between the river and the cliffs are shrinking under the houses.",
+            "ar": "الأقصر بقت محافظة في 7 ديسمبر 2009، لما اتقسمت عن قنا. وبتنزل مع النيل على بعد 635 كيلومتر جنوب القاهرة، والمدينة مقرها وإسنا وأرمنت أهم مدنها التانية، ومساحتها 2960 كيلومتر مربع فيها حوالي 1.39 مليون نسمة، أقل من نصهم في المدن. والمدينة نفسها صغيرة، حوالي 285 ألف، وعايشة على الآثار بشكل قليل اللي بيحصل: الكرنك تاني أكتر موقع قديم بيتزار في مصر بعد أهرامات الجيزة، والفنادق ومراكب النيل على الكورنيش، والبالونات اللي بتطلع فوق البر الغربي الفجر بقت هي نفسها مكان جذب. وشعار المحافظة تمثال نصفي لتوت عنخ آمون على مركب بردي، وراه مسلة والشمس. والتوتر في المكان إن الآثار هي الاقتصاد والمشكلة في نفس الوقت: المعابد جوه بلد عايش، والمقابر بتاخد رطوبة من الزوار اللي بيدفعوا فيها، والزراعة بين النهر والجبل بتقل تحت البيوت.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Luxor_Governorate",
+              "https://en.wikipedia.org/wiki/Luxor",
+              "https://en.wikipedia.org/wiki/Karnak"
+            ]
+          }
+        }
       ]
     },
     "geography": {
-      "en": "A Nile Valley governorate in Upper Egypt, with settlements and farmland beside the river and desert archaeological landscapes beyond.",
-      "ar": "محافظة في وادي النيل بالصعيد؛ الزرع والعمران حوالين النهر، ووراهم مناطق أثرية وصحراوية واسعة.",
+      "en": "A narrow green strip on the Nile between two limestone escarpments, with the city and its temples on the east bank and the necropolis on the west.",
+      "ar": "شريط أخضر ضيق على النيل بين جبلين من الحجر الجيري، والمدينة ومعابدها على البر الشرقي والجبانة على الغربي.",
       "sources": [
         "https://en.wikipedia.org/wiki/Luxor_Governorate",
-        "https://www.experienceegypt.eg/en/city/22/luxor"
+        "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "Two banks and a river between them",
+            "ar": "برين والنهر بينهم"
+          },
+          "text": {
+            "en": "Luxor is the clearest case in Egypt of a city that is two places. The east bank holds the town, the temples of Karnak and Luxor and the Corniche; the west bank holds the necropolis, the mortuary temples and the fields, and the two are joined by a bridge, a ferry and, for most visitors, a short boat ride. The Nile here runs north through a narrow strip of cultivation between two limestone escarpments. The west bank cliffs are sedimentary rock laid down between 35 and 56 million years ago, when the Mediterranean reached this far south, and the valley itself was cut by rain in the Pleistocene; the same rock that made the tombs possible is what makes them fragile, with shale bands that swell when water gets in. The Theban hills rise straight behind the fields, and the desert begins within a few hundred metres of the water, which is why the tombs, the temples and the villages all sit within a very short distance of each other.",
+            "ar": "الأقصر أوضح حالة في مصر لمدينة هي مكانين. البر الشرقي فيه البلد ومعابد الكرنك والأقصر والكورنيش؛ والبر الغربي فيه الجبانة ومعابد الجنازة والزراعة، والاتنين بيوصلهم كوبري ومعدية، وللزوار أغلبهم مركب قصير. والنيل هنا بيمشي شمال في شريط ضيق من الزراعة بين جبلين من الحجر الجيري. وجبل البر الغربي صخر رسوبي اترسب بين 35 و56 مليون سنة، لما البحر المتوسط كان بيوصل لهنا، والوادي نفسه اتحفر بالمطر في العصر البليستوسيني؛ ونفس الصخر اللي خلى المقابر ممكنة هو اللي بيخليها هشة، فيه شرائط طفلة بتتنفخ لما الميّة تدخلها. وتلال طيبة بتطلع ورا الزراعة على طول، والصحرا بتبدأ على بعد كام مية متر من الميّة، عشان كده المقابر والمعابد والقرى كلها قريبة من بعض جداً.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Luxor",
+              "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+              "https://whc.unesco.org/en/list/87/"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "Desert climate and the narrow green strip",
+            "ar": "جو صحراوي وشريط أخضر ضيق"
+          },
+          "text": {
+            "en": "The governorate is 2,960 square kilometres on paper, but almost all of it is desert plateau and the life is in the strip along the river, which is why the fields, the villages, the temples and the tombs are packed into a few kilometres. The climate is hot desert: summers are long and dry, winters are mild and sunny, and the khamsin winds of spring bring dust that gets into everything. Rain is rare, but when it comes it falls hard on the west bank and runs down the wadis, which is why the Valley of the Kings has flood channels cut above the tombs and why a wet winter is a conservation problem rather than a relief. The fields grow sugarcane, wheat and vegetables on land that has been irrigated since pharaonic times, and the river itself is the reason the place exists: without the Nile this would be empty desert on both sides.",
+            "ar": "المحافظة 2960 كيلومتر مربع على الورق، لكن معظمها هضبة صحرا والحياة كلها في الشريط اللي على النيل، عشان كده الزراعة والقرى والمعابد والمقابر مزنوقة في كام كيلومتر. والجو صحراوي حر: الصيف طويل وناشف، والشتا معتدلة وشمس، ورياح الخماسين في الربيع بتحمل تراب بيدخل كل حاجة. والمطر قليل، لكن لما بييجي بينزل تقيل على البر الغربي وبينزل في الوديان، عشان كده وادي الملوك فيه قنوات تصريف محفورة فوق المقابر، وعشان كده شتا ممطرة بتبقى مشكلة حفاظ مش رحمة. والزراعة فيها قصب السكر والقمح والخضار على أرض بتتسقى من العصر الفرعوني، والنهر نفسه هو سبب وجود المكان: من غير النيل دي كانت صحرا فاضية على الناحيتين.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Luxor_Governorate",
+              "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+              "https://en.wikipedia.org/wiki/Luxor"
+            ]
+          }
+        }
       ]
     },
     "area": {
