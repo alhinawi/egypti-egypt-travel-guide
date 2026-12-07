@@ -4597,11 +4597,53 @@
   },
   "hatshepsut": {
     "see": {
-      "ar": "معبد الملكة حتشبسوت الجنائزي بمدرجاته المشهورة في الدير البحري.",
-      "en": "Hatshepsut's terraced mortuary temple at Deir el-Bahari.",
+      "en": "The temple is read from the bottom up and the climb is the point: three terraces, each behind a colonnade, joined by ramps on the central axis, cut into the cliff rather than built against it.",
+      "ar": "المعبد بيتقري من تحت لفوق والطلعة هي الحكاية: تلات مصاطب، كل واحدة ورا رواق أعمدة، بينهم منحدرات على المحور الأوسط، ومحفور في الجبل مش مبني قصاده.",
       "source_urls": [
         "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
-        "https://www.experienceegypt.eg/en/city/22/luxor"
+        "https://en.wikipedia.org/wiki/Deir_el-Bahari",
+        "https://whc.unesco.org/en/list/87/"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "The lowest terrace and the causeway",
+            "ar": "المصطبة الأولى والطريق الطالع"
+          },
+          "text": {
+            "en": "The first terrace is 120 metres deep and 75 wide, walled with a single 2-metre gate in the middle of its east side, and it held two persea trees and two T-shaped basins for papyrus and flowers. Its porticoes carry 22 columns each in two rows. The south portico shows two obelisks being brought from Elephantine to Karnak, and the north one shows the queen as a sphinx crushing her enemies, with fishing and hunting scenes beside it. Seven Osiride statues 7.8 metres tall stood at the outer ends of the colonnades.",
+            "ar": "المصطبة الأولى عمقها 120 متر وعرضها 75، حواليها سور فيه بوابة واحدة عرضها 2 متر في نص ناحيتها الشرقية، وكان فيها شجرتين برسيا وحوضين على شكل حرف تي للبوص والورد. ورواقاتها فيها 22 عمود في كل واحدة على صفين. الرواق الجنوبي بيحكي نقل مسلتين من إلفنتين للكرنك، والشمالي بيصور الملكة كأبو الهول بتدوس أعداءها، وجنبه مناظر صيد سمك وصيد طيور. وسبع تماثيل أوزيرية طولها 7.8 متر كانت واقفة على الأطراف الخارجية للأروقة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
+          ]
+        },
+        {
+          "name": {
+            "en": "The middle terrace: Punt and the birth",
+            "ar": "المصطبة الوسطى: بونت والميلاد"
+          },
+          "text": {
+            "en": "This is the terrace people remember. The southwest portico carries the Punt expedition and the northwest one the divine birth, and both are read at eye level from the walkway in front of them. The Hathor shrine in the southwest corner keeps its Hathor-headed columns; the Anubis shrine is in the northwest corner. The north portico between them was never finished and its four or five chapels were left blank, which is worth noticing: the temple was a building site for most of its life.",
+            "ar": "دي المصطبة اللي الناس بتفتكرها. الرواق الجنوبي الغربي شايل رحلة بونت والشمالي الغربي الميلاد الإلهي، والاتنين بيتقروا على مستوى العين من الممشى اللي قدامهم. ومقصورة حتحور في الركن الجنوبي الغربي لسه فيها أعمدتها برؤوس حتحور؛ ومقصورة أنوبيس في الركن الشمالي الغربي. والرواق الشمالي اللي بينهم عمره ما خلص، ومقاصيره الأربع أو الخمس اتسابت فاضية، وده حاجة تستاهل تلاحظها: المعبد كان ورشة بناء معظم عمره."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
+          ]
+        },
+        {
+          "name": {
+            "en": "The upper terrace and the look back",
+            "ar": "المصطبة العليا والنظرة لورا"
+          },
+          "text": {
+            "en": "Twenty-six Osiride statues 5.2 metres tall front the colonnade here, split in the middle by a granite gate into the festival courtyard, and the walls around the courtyard carry the Beautiful Festival of the Valley on the north, the Festival of Opet on the east and the coronation rituals on the south. Three cult sites branch off it: the sanctuary of Amun on the main axis, the solar court to the north, and the chapel of the mortuary cult to the south. From the top terrace the whole Theban plain is below you and Karnak sits straight across the river, which is the point the builders were making.",
+            "ar": "26 تمثال أوزيري طولهم 5.2 متر قدام الأروقة هنا، وبيفصل بينهم في النص بوابة جرانيت بتوصل لفناء الاحتفالات، وحيطان الفناء حواليها شايلة عيد الوادي الجميل في الشمال، وعيد الأوبت في الشرق، وطقوس التتويج في الجنوب. وتلات مواقع عبادة بتتفرع منه: قدس آمون على المحور الأوسط، وفناء الشمس في الشمال، ومقصورة عبادة الميت في الجنوب. ومن المصطبة العليا سهل طيبة كله تحتك والكرنك قصادك على الناحية التانية من النيل، ودي الحكاية اللي البناة كانوا عايزين يقولها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
+          ]
+        }
       ]
     },
     "wear": [
@@ -4713,7 +4755,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/Luxor_62405.csv"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-07",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
@@ -4731,10 +4773,12 @@
       }
     ],
     "history": {
-      "en": "Hatshepsut built this terraced temple during the Eighteenth Dynasty at Deir el-Bahari. Its design served both royal commemoration and the worship of Amun, with reliefs including the expedition to Punt.",
-      "ar": "حتشبسوت بنت المعبد المدرج ده في الدير البحري خلال الأسرة التمنتاشر. تصميمه جمع تخليد الملكة وعبادة آمون، ومن مناظره رحلة بلاد بونت.",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
+      "en": "The temple the Egyptians called Djeser-Djeseru, the holy of holies, was cut into the cliff at Deir el-Bahari between the seventh and twentieth years of Hatshepsut's reign, and it was never one plan: the drawings changed as it rose. Its architect is not settled. Senenmut, the overseer of works, is the name usually given, Hapuseneb the high priest of Amun is the other candidate, and the queen herself may have had a hand in it. The design leans on the temple of Mentuhotep II, built six centuries earlier immediately to the south, while the arrangement of the rooms inside is its own. It was built of limestone with some red granite and sandstone, and it faces across the river to the Eighth Pylon, Hatshepsut's own addition to Karnak, which is where the procession of the Beautiful Festival of the Valley set out. A causeway a kilometre long and 37 metres wide ran from a valley temple at the edge of the fields to the lowest terrace, with a barque station at its midpoint.\n\nThe reliefs are the argument. On the middle terrace the southwest portico carries the expedition to Punt, the myrrh trees and the exotic goods coming back to Thebes, and the northwest portico carries the divine birth of Hatshepsut, with Amun-Re shown as her father and Ahmose as her mother. It is the oldest known scene of that type, and it exists to say that she had a right to the throne by lineage and by parentage. The Hathor shrine sits in the southwest corner of that terrace and the Anubis shrine in the northwest. Above, the upper terrace opens with 26 columns, each fronted by an Osiride statue of the queen 5.2 metres tall, the southern ones wearing the white crown of Upper Egypt and the northern ones the double crown. In all, the temple carried five cult sites.\n\nTwo decades after Hatshepsut died, under Thutmose III, her name and her images were chiselled out across Egypt and the temple took its share. The campaign was intense and brief: it stopped after about two years, when Amenhotep II came to the throne, and the reason for it is still argued, with a personal grudge the least likely explanation since Thutmose waited twenty years to act. Akhenaten's people defaced the images of Amun again in the Amarna period, and that damage was repaired under Tutankhamun, Horemheb and Ramesses II. An earthquake in the Third Intermediate Period did more. In the Ptolemaic period the sanctuary of Amun was restructured and a new portico built at its entrance, and between the sixth and eighth centuries a Coptic monastery of Saint Phoibammon stood inside the temple, painting Christ over the reliefs. The latest graffito left is dated around 1223.\n\nEuropean travellers began recording the place again with Richard Pococke in 1737. Serious excavation waited for Auguste Mariette in the 1850s and 1860s, and the temple was fully excavated between 1893 and 1906 by the Egypt Exploration Fund under Edouard Naville. Herbert Winlock and the Metropolitan Museum worked there from 1911 to 1936, Emile Baraize and the Egyptian antiquities service from 1925 to 1952, and since 1961 the Polish Centre of Mediterranean Archaeology has carried out the consolidation and restoration, which is why the terraces stand and read the way they do now.",
+      "ar": "المعبد اللي المصريين سموه جسر جسرو، قدس الأقداس، اتحفر في الجبل في الدير البحري بين السنة السابعة والسنة العشرين من حكم حتشبسوت، وعمره ما كان تصميم واحد: الرسومات اتغيرت وهو بيطلع. ومهندسه مش محسوم. سننموت، المشرف على الأعمال، هو الاسم اللي بيتقال عادة، وحبوسنب كبير كهنة آمون هو الاحتمال التاني، وممكن الملكة نفسها كان ليها يد فيه. والتصميم متأثر بمعبد منتوحتب التاني، اللي اتبنى قبله بست قرون وملزوق فيه من ناحية الجنوب، لكن ترتيب الأوض من جوه بتاعه هو. والبناء كله من الحجر الجيري وشوية جرانيت أحمر وحجر رملي، وبص على الناحية التانية من النيل على البوابة التامنة، اللي حتشبسوت نفسها ضافتها للكرنك، واللي منها كانت بتبدأ مواكب عيد الوادي الجميل. وطريق طالع طوله كيلومتر وعرضه 37 متر كان بيمشي من معبد في الوادي عند آخر الزراعة لحد أول مصطبة، وفي نصه محطة لمركب آمون.\n\nالنقوش هي الحجة. على المصطبة الوسطى، الرواق الجنوبي الغربي شايل رحلة بلاد بونت، أشجار المر والحمولات الغريبة وهي رجعة لطيبة، والرواق الشمالي الغربي شايل الميلاد الإلهي لحتشبسوت، وآمون رع ظاهر فيه كأبوها وأحمس كأمها. ودي أقدم مشهد معروف من نوعه، وموجود عشان يقول إن لها حق في العرش بالنسب وبالأبوة. ومقصورة حتحور في الركن الجنوبي الغربي من المصطبة دي، ومقصورة أنوبيس في الشمالي الغربي. وفوق، المصطبة العليا فيها 26 عمود، قدام كل واحد منهم تمثال أوزيري للملكة طوله 5.2 متر، اللي في الجنوب لابسين التاج الأبيض بتاع الوجه القبلي واللي في الشمال التاج المزدوج. وفي المجموع المعبد كان فيه خمس مواقع عبادة.\n\nبعد موت حتشبسوت بعشرين سنة، في عهد تحتمس التالت، اسمها وصورها اتشالت بالإزميل على مستوى مصر، والمعبد خد نصيبه. والحملة كانت شديدة وقصيرة: وقفت بعد حوالي سنتين لما أمنحتب التاني قعد على العرش، وسببها لسه بيتناقش، والانتقام الشخصي أقل الاحتمالات لأن تحتمس استنى عشرين سنة قبل ما يتحرك. وناس أخناتون شوهت صور آمون تاني في فترة العمارنة، والضرر ده اتصلّح في عهد توت عنخ آمون وحورمحب ورمسيس التاني. وزلزال في عصر الانتقال التالت عمل أكتر. وفي العهد البطلمي قدس آمون اتعاد ترتيبه واتبنى رواق جديد عند مدخله، وبين القرن السادس والتامن قام جوه المعبد دير قبطي على اسم الأنبا فويبامون، ورسم على النقوش صور المسيح. وآخر كتابة سابها زائر تاريخها حوالي 1223.\n\nالمكان رجع يتسجل عند الأوروبيين مع ريتشارد بوكوك سنة 1737. والحفر الجدي استنى أوجست مارييت في الخمسينات والستينات من القرن التسعتاشر، والمعبد اتحفر بالكامل بين 1893 و1906 على إيد صندوق استكشاف مصر برئاسة إدوارد نافيل. وهربرت وينلوك ومتحف المتروبوليتان اشتغلوا هناك من 1911 لسنة 1936، وإميل بارايز ومصلحة الآثار المصرية من 1925 لسنة 1952، ومن 1961 المركز البولندي لآثار البحر المتوسط بيعمل التدعيم والترميم، وعشان كده المصاطب واقفة وبتتقري بالشكل اللي هي عليه دلوقتي.",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
+        "https://en.wikipedia.org/wiki/Deir_el-Bahari",
+        "https://www.britannica.com/topic/Dayr-al-Bahri"
       ]
     },
     "nearby": {
