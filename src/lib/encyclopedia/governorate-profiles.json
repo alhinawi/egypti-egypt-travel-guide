@@ -3287,19 +3287,114 @@
       ]
     },
     "history": {
-      "en": "Saint Catherine's Monastery preserves a major Christian monastic tradition. Sharm el-Sheikh's modern growth as an international resort began with diving tourism, while Bedouin communities remain central to Sinai's living heritage.",
-      "ar": "دير سانت كاترين شاهد مهم على تاريخ الرهبنة المسيحية. وشرم كبرت سياحيًا مع الغطس، بينما المجتمعات البدوية جزء أساسي من تراث سينا الحي لحد النهارده.",
+      "en": "South Sinai is the granite south of a land bridge: pharaonic turquoise mines and the first alphabet at Serabit el-Khadim, the mountain and the monastery sacred to three religions, fifteen years of occupation and the return, and today the least populated governorate in Egypt.",
+      "ar": "جنوب سيناء هو الجنوب الجرانيتي لكوبري بين قارتين: مناجم فيروز فرعونية وأول أبجدية في سرابيط الخادم، والجبل والدير المقدسين عند التلات ديانات، وخمستاشر سنة احتلال ورجوع، والنهارده أقل محافظة في مصر سكان.",
       "sources": [
-        "https://www.experienceegypt.eg/en/city/16/sharm-al-sheikh",
-        "https://en.wikipedia.org/wiki/South_Sinai_Governorate"
+        "https://en.wikipedia.org/wiki/South_Sinai_Governorate",
+        "https://whc.unesco.org/en/list/954/",
+        "https://en.wikipedia.org/wiki/Sinai_Peninsula"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "A land bridge and its mines",
+            "ar": "كوبري بين قارتين ومناجمه"
+          },
+          "text": {
+            "en": "Sinai is the only part of Egypt in Asia, the land bridge between Africa and Asia, and it has been Egyptian since the First Dynasty, around 3100 BC. What made the south worth holding was stone and metal. At Serabit el-Khadim, about 43 kilometres east of Abu Zenima, the Egyptians mined copper and turquoise from the Middle Kingdom into the New Kingdom, and built a temple to Hathor, the mistress of turquoise and a protector of desert travellers, first established under Senusret I and rebuilt later. The mines were worked by prisoners of war brought from southwest Asia, who left about 30 inscriptions in a script of their own: the Proto-Sinaitic texts that Flinders Petrie found there in 1904 are among the earliest examples of alphabetic writing, and they matter far beyond Sinai because they are a step in the history of the alphabet. The site's Arabic name means the columns of the slave, after the inscribed stelae around the temple. Votive stelae from the temple and the caves show that it was a place of healing as well as of mining.",
+            "ar": "سيناء هي الجزء الوحيد من مصر في آسيا، الكوبري بين أفريقيا وآسيا، وهي مصرية من الأسرة الأولى، حوالي 3100 قبل الميلاد. واللي خلى الجنوب يستاهل القعدة كان الحجر والمعدن. في سرابيط الخادم، على حوالي 43 كيلومتر شرق أبو زنيمة، المصريين حفروا النحاس والفيروز من الدولة الوسطى للحديثة، وبنوا معبد لحتحور، سيدة الفيروز وحامية المسافرين في الصحرا، اتبدأ في عهد سنوسرت الأول واتبنى تاني بعد كده. والمناجم كان بيشتغل فيها أسرى حرب جايين من جنوب غرب آسيا، وسابوا حوالي 30 نقش بخط بتاعهم: النقوش السينائية الأولى اللي فليندرز بتري لقاها هناك سنة 1904 من أقدم أمثلة الكتابة الأبجدية، وأهميتها أكبر من سيناء نفسها لأنها خطوة في تاريخ الأبجدية. واسم المكان بالعربي معناه أعمدة العبد، على اسم المسلات المنقوشة حوالين المعبد. والمسلات النذرية من المعبد والكهوف بتقول إنه كان مكان شفاء وكمان منجم.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Serabit_el-Khadim",
+              "https://en.wikipedia.org/wiki/Sinai_Peninsula",
+              "https://en.wikipedia.org/wiki/South_Sinai_Governorate"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "The mountain and the monastery",
+            "ar": "الجبل والدير"
+          },
+          "text": {
+            "en": "Mount Sinai, Jabal Musa, is 2,285 metres high, and the peaks around it are higher: Mount Catherine next door is 2,629 metres, the highest point in Egypt. The mountain is one of several sites claimed as the biblical Sinai, where Moses received the tablets of the law, and it is sacred in all three Abrahamic religions; the summit has a Greek Orthodox chapel from 1934 built over a sixteenth-century church, and a cave where Moses is said to have waited. At its foot stands the monastery built between 548 and 565 on the orders of Justinian, enclosing the site of the burning bush: the oldest Christian monastery continuously inhabited and used for its original purpose, with a Fatimid mosque of 1106 inside its walls, the oldest surviving roof truss in the world, and a library holding the Codex Sinaiticus until 1859 and the earliest known icon of Christ Pantocrator. Two routes climb the mountain, the long shallow Siket El Bashait in about two and a half hours by foot or camel, and the steep Siket Sayidna Musa up 3,750 steps of penitence. Guides are required, and most people start at night to reach the summit for sunrise.",
+            "ar": "جبل موسى ارتفاعه 2285 متر، والقمم اللي حواليه أعلى: جبل كاترين جنبه 2629 متر، أعلى نقطة في مصر. والجبل واحد من أماكن كتير بيتقال إنها سيناء التوراتية، اللي موسى استلم فيها ألواح الشريعة، وهو مقدس في الديانات التلاتة؛ وعلى القمة مقصورة يونانية أرثوذكسية من 1934 مبنية على كنيسة من القرن الستاشر، ومغارة بيتقال إن موسى استنى فيها. وتحته الدير اللي اتبنى بين 548 و565 بأمر جستنيان، وحواليه مكان العليقة المشتعلة: أقدم دير مسيحي مأهول وبيشتغل بغرضه الأصلي من غير انقطاع، وجواه جامع فاطمي من 1106، وأقدم جملون سقف خشبي معروف في الدنيا، ومكتبة كان فيها المخطوطة السينائية لحد 1859 وأقدم أيقونة معروفة للمسيح. والجبل بيطلعله طريقين، الطويل السهل سيكت الباشيت في حوالي ساعتين ونص مشي أو بجمل، والقصير الصعب سيكت سيدنا موسى بـ3750 درجة توبة. والمرشد مطلوب، وأغلب الناس بتطلع بالليل عشان توصل القمة للشروق.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Mount_Sinai",
+              "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery",
+              "https://whc.unesco.org/en/list/954/"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "War, occupation and return",
+            "ar": "حرب واحتلال ورجوع"
+          },
+          "text": {
+            "en": "The modern history of the south is a history of the border. The line from Rafah on the Mediterranean to Taba on the Gulf of Aqaba was drawn in 1906, when the Ottoman Porte formally transferred the administration of Sinai to Egypt, and it has been the de jure eastern border ever since. Israel took Sinai in 1956 and gave it back in 1957; it took it again in 1967, and stayed fifteen years. Sharm El Sheikh was then a fishing village and a naval position at the Straits of Tiran, and the Israelis built a settlement there called Ofira and an air base in 1968. Egypt crossed the canal in October 1973, the peace treaty of 1979 provided for withdrawal, and the withdrawal was completed in 1982, with Ofira handed over intact rather than dismantled; Taba, the last piece, came back in 1989 after arbitration. The treaty allows the Multinational Force and Observers to monitor the peninsula and limits how many Egyptian troops can be stationed there. Mubarak designated Sharm the City of Peace in 1982, and state policy then pushed the development that turned the coast into what it is now.",
+            "ar": "تاريخ الجنوب الحديث هو تاريخ الحدود. الخط من رفح على المتوسط لطابا على خليج العقبة اترسم سنة 1906، لما الدولة العثمانية نقلت إدارة سيناء لمصر رسمياً، ومن ساعتها وهو الحد الشرقي القانوني. إسرائيل خدت سيناء سنة 1956 ورجعتها 1957؛ وخدتها تاني سنة 1967 وقعدت فيها خمستاشر سنة. وشرم الشيخ كانت وقتها قرية صيد وموقع بحري عند مضائق تيران، والإسرائيليين بنوا هناك مستوطنة اسمها أوفيرا وقاعدة جوية سنة 1968. ومصر عدّت القناة في أكتوبر 1973، ومعاهدة السلام سنة 1979 نصت على الانسحاب، والانسحاب خلص سنة 1982، وأوفيرا اتسلمت سليمة مش اتشالت؛ وطابا، آخر حتة، رجعت سنة 1989 بعد تحكيم. والمعاهدة بتسمح لقوة متعددة الجنسيات بالمراقبة وبتحدد عدد القوات المصرية اللي تقدر تقف هناك. ومبارك سمّى شرم مدينة السلام سنة 1982، وسياسة الدولة بعدها دفعت التطوير اللي عمل الساحل اللي إحنا شايفينه دلوقتي.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Sinai_Peninsula",
+              "https://en.wikipedia.org/wiki/Sharm_El_Sheikh",
+              "https://en.wikipedia.org/wiki/South_Sinai_Governorate"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "The least populated governorate",
+            "ar": "أقل محافظة سكان"
+          },
+          "text": {
+            "en": "South Sinai is the least populated governorate in Egypt: 117,113 people in January 2024 across 33,140 square kilometres, a density of about 3.5 to the square kilometre, with just over half of them urban. Its capital is El Tor, on the Gulf of Suez, which is also the largest division with about 45,000 people; Sharm El Sheikh's two districts hold about 15,000 between them, Nuweiba 7,700, Saint Catherine 4,900, Dahab 3,200 and Taba 800. The economy is tourism and the numbers are lopsided: Sharm alone drew more than three million visitors in 2024, and the coast from Taba to Ras Muhammad is zoned into four towns, Taba, Nuweiba, Dahab and Sharm, with building heights limited so the mountains stay visible. The 2000s were hard: bombs at Nuweiba in 2004, Sharm in 2005 and Dahab in 2006 killed hundreds and emptied the hotels for a season, and the insurgency in the north occasionally reached here. Inland, the Bedouin of the mountains live from orchards and, increasingly, from guiding and from the St Catherine protectorate.",
+            "ar": "جنوب سيناء هي أقل محافظة في مصر من حيث السكان: 117113 نسمة في يناير 2024 على 33140 كيلومتر مربع، كثافة حوالي 3.5 في الكيلومتر المربع، وشوية أكتر من نصهم في المدن. عاصمتها الطور، على خليج السويس، وهي كمان أكبر قسم بحوالي 45 ألف نسمة؛ وقسمين شرم الشيخ فيهم حوالي 15 ألف، ونويبع 7700، وسانت كاترين 4900، ودهب 3200، وطابا 800. والاقتصاد سياحة والأرقام متفاوتة: شرم لوحدها جابت أكتر من تلات مليون زاير في 2024، والساحل من طابا لرأس محمد متقسم لأربع مدن، طابا ونويبع ودهب وشرم، وارتفاعات المباني محدودة عشان الجبال تفضل باينة. وأول الألفينات كانت صعبة: تفجيرات في نويبع سنة 2004 وشرم سنة 2005 ودهب سنة 2006 قتلت مئات وفضّت الفنادق موسم، والاضطرابات في الشمال وصلت هنا ساعات. وفي الداخل، بدو الجبال عايشين على الجناين، وأكتر وأكتر على المرشدة ومحمية سانت كاترين.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/South_Sinai_Governorate",
+              "https://en.wikipedia.org/wiki/Sharm_El_Sheikh",
+              "https://whc.unesco.org/en/list/954/"
+            ]
+          }
+        }
       ]
     },
     "geography": {
-      "en": "The governorate occupies the southern Sinai Peninsula, between the gulfs of Suez and Aqaba and the Red Sea. High mountain conditions differ sharply from the warm coast.",
-      "ar": "المحافظة في جنوب شبه جزيرة سينا بين خليجي السويس والعقبة والبحر الأحمر. جو الجبال العالية مختلف جدًا عن الساحل، خصوصًا بالليل وفي الشتا.",
+      "en": "A granite massif between the Gulf of Suez and the Gulf of Aqaba, with Egypt highest peaks, wadis that carry the little rain into orchards, and a coral coast at the southern tip.",
+      "ar": "كتلة جرانيت بين خليج السويس وخليج العقبة، فيها أعلى قمم مصر، ووديان بتنزل المطر القليل على جناين، وساحل مرجاني في آخر الجنوب.",
       "sources": [
-        "https://en.wikipedia.org/wiki/South_Sinai_Governorate",
-        "https://www.experienceegypt.eg/en/city/16/sharm-al-sheikh"
+        "https://en.wikipedia.org/wiki/Sinai_Peninsula",
+        "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "Granite mountains between two gulfs",
+            "ar": "جبال جرانيت بين خليجين"
+          },
+          "text": {
+            "en": "The south is a granite massif between the Gulf of Suez and the Gulf of Aqaba, with the highest ground in Egypt: Mount Catherine at 2,629 metres and Jabal Musa at 2,285, surrounded by higher peaks on every side. The mountains catch what moisture there is, and the wadis below them carry it down, which is why the Saint Catherine area has orchards and gardens at 1,500 metres in the middle of a desert, and why the Bedouin built their life around the water rather than the roads. Inland Sinai is arid, mountainous and almost empty; the settlements are on the coast or in the high valleys. At the southern tip, Ras Muhammad sits at the junction of three plates, the Arabian, the African and the Sinai subplate, and the movement shows: earthquakes have opened cracks in the land and formed underwater caves, and the coast itself is a raised marine terrace with fossil reefs in it. The peninsula's land area is about 60,000 square kilometres, roughly six percent of Egypt.",
+            "ar": "الجنوب كتلة جرانيت بين خليج السويس وخليج العقبة، وفيها أعلى أرض في مصر: جبل كاترين بـ2629 متر وجبل موسى بـ2285، والقمتين حواليهم قمم أعلى من كل ناحية. والجبال بتمسك أي رطوبة موجودة، والوديان تحتها بتنزلها، عشان كده منطقة سانت كاترين فيها جناين وبساتين على 1500 متر في نص صحرا، وعشان كده البدو بنوا حياتهم حوالين الميّة مش حوالين الطرق. وداخل سيناء جاف وجبلي وفاضي تقريباً؛ والعمران على الساحل أو في الوديان العالية. وفي آخر الجنوب، رأس محمد عند التقاء تلات صفايح: العربية والأفريقية وصفيحة سيناء الفرعية، والحركة بتبان: الزلازل فتحت شقوق في الأرض وعملت كهوف تحت الميّة، والساحل نفسه مدرج بحري مرفوع فيه شعاب متحجرة. ومساحة الجزيرة حوالي 60000 كيلومتر مربع، يعني حوالي 6 في المية من مصر.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Mount_Sinai",
+              "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park",
+              "https://en.wikipedia.org/wiki/Sinai_Peninsula"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "Reefs at the tip, mist in the mountains",
+            "ar": "شعاب في الطرف وشبورة في الجبال"
+          },
+          "text": {
+            "en": "Ras Muhammad was declared a marine reserve in 1983, Egypt's first, to stop dynamite fishing and to hold back the sprawl from Sharm; more than 220 species of coral grow there, 125 of them soft, and the reefs at Shark Reef and Yolanda Reef are the ones divers come for, along with the wreck of the SS Thistlegorm offshore. About 0.9 hectares of mangrove cover a shallow channel at the peninsula's southern end. Further north the protection changes character: the Saint Catherine area covers 60,100 hectares with a nature protectorate of 4,300 square kilometres declared in the 1980s and 1990s, kept for its endemic plants, its orchards and its Bedouin population as much as for the monastery. The climate runs from hot desert on the coast to something much colder at altitude, where winter brings snow-melt and the risk of rockfall, and where a flash flood is rare enough that the UNESCO file puts it at about once a century.",
+            "ar": "رأس محمد اتعلنت محمية بحرية سنة 1983، أول محمية في مصر، عشان توقف الصيد بالديناميت وتلجم الزحف من شرم؛ وفيها أكتر من 220 نوع مرجان، 125 منهم طري، وشعاب شارك ريف ويولاندا ريف هي اللي الغواصين بييجوا عشانها، مع حطام ثيستلجورم في البحر. وحوالي 0.9 هكتار مانجروف مغطية قناة ضحلة في آخر طرف الجزيرة. ولفوق شوية الحماية بتتغير: منطقة سانت كاترين مساحتها 60100 هكتار ومعاها محمية طبيعية 4300 كيلومتر مربع اتعلنت في التمانينات والتسعينات، محفوظة لنباتها المستوطن وجناينها وسكانها البدو زي ما هي محفوظة للدير. والجو من صحرا حارة على الساحل لحاجة أبرد بكتير على الارتفاع، حيث الشتا بتجيب ميّة ثلج وخطر سقوط صخور، وحيث السيل نادر لدرجة إن ملف اليونسكو بيحطه مرة كل قرن تقريباً.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park",
+              "https://whc.unesco.org/en/list/954/",
+              "https://en.wikipedia.org/wiki/South_Sinai_Governorate"
+            ]
+          }
+        }
       ]
     },
     "area": {
