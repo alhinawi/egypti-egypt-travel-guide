@@ -3358,7 +3358,7 @@
       ]
     },
     "geography": {
-      "en": "A granite massif between the Gulf of Suez and the Gulf of Aqaba, with Egypt highest peaks, wadis that carry the little rain into orchards, and a coral coast at the southern tip.",
+      "en": "A granite massif between the Gulf of Suez and the Gulf of Aqaba, with Egypt's highest peaks, wadis that carry the little rain into orchards, and a coral coast at the southern tip.",
       "ar": "كتلة جرانيت بين خليج السويس وخليج العقبة، فيها أعلى قمم مصر، ووديان بتنزل المطر القليل على جناين، وساحل مرجاني في آخر الجنوب.",
       "sources": [
         "https://en.wikipedia.org/wiki/Sinai_Peninsula",
@@ -9542,19 +9542,113 @@
       ]
     },
     "history": {
-      "en": "Pelusium was an important ancient gateway on Egypt's northeastern frontier. The peninsula's settlements also preserve later Christian, Islamic and Bedouin histories.",
-      "ar": "الفرما كانت بوابة مهمة على حدود مصر الشمالية الشرقية في العصور القديمة. وتجمعات سينا فيها كمان تاريخ مسيحي وإسلامي وبدوي من فترات مختلفة.",
+      "en": "A corridor before it was a province: the Way of Horus and the Sultan's Road, Pelusium as the gate Egypt was attacked through, El Arish from Rinokoroura to a fort that Napoleon besieged and British bombers destroyed, and the war that has defined the governorate since 2011.",
+      "ar": "ممر قبل ما يبقى محافظة: طريق حورس وطريق السلطان، والفرما كباب كانت مصر بتتهاجم منه، والعريش من رينوكورورا لقلعة حاصرها نابليون وقصفها الطيران البريطاني، والحرب اللي حددت المحافظة من 2011.",
       "sources": [
-        "https://www.sis.gov.eg/Story/171927/North-Sinai?lang=en",
-        "https://en.wikipedia.org/wiki/North_Sinai_Governorate"
+        "https://en.wikipedia.org/wiki/North_Sinai_Governorate",
+        "https://en.wikipedia.org/wiki/Way_of_Horus",
+        "https://en.wikipedia.org/wiki/Pelusium",
+        "https://en.wikipedia.org/wiki/Arish",
+        "https://en.wikipedia.org/wiki/Sinai_insurgency"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "The road out of Egypt",
+            "ar": "الطريق اللي بيخرج من مصر"
+          },
+          "text": {
+            "en": "Before Sinai was a governorate it was a corridor, and the corridor is why the north has a history at all. The Egyptian name for it was the Way of Horus, the road that left the Delta at the frontier and ran along the Mediterranean through what is now El Arish and Rafah to Gaza and on into the Levant. In Latin it became the Via Maris, and it carried trade and armies from the Bronze Age until the Mamluk sultanate ended in the sixteenth century. The governorate's own heritage summary lists the border towns of that road: Ostrakine and Kasion, which stood as border cities between Egypt and Syria and became bishoprics in the Byzantine period, and Kadesh Barnea, a site tied to the biblical narratives. The corridor kept working after the Crusades under another name. Egyptian pilgrims on the hajj took the Sultan's Road, also called the Egyptian Pilgrims' Road, and in August 2026 excavators at the ancient settlement of Asila uncovered the remains of a roadside caravanserai that served caravans, pilgrims and other travellers on it: mudbrick and red-brick walls on limestone foundations, several rooms, possible shops, and large pottery vessels for storing water and provisions, olive-green glazed ware, red-and-white ware and fragments of lamps. The finds point to the Mamluk period, though the excavators say further analysis is needed before the dating is fixed.",
+            "ar": "قبل ما تبقى محافظة، سينا كانت ممر، والممر ده هو سبب إن الشمال عنده تاريخ أصلاً. اسمه بالمصري القديم كان طريق حورس، الطريق اللي كان بيطلع من الدلتا عند الحدود ويمشي على ساحل المتوسط من العريش ورفح لحد غزة وبعدها الشام. وباللاتيني بقى فيا ماريس، وشال تجارة وجيوش من العصر البرونزي لحد ما دولة المماليك خلصت في القرن الستاشر. وملخص التراث بتاع المحافظة بيسجل مدن الحدود اللي على الطريق ده: أوستراكينه وكاسيون، اللي كانوا مدن حدود بين مصر والشام وبقوا أسقفيات في العصر البيزنطي، وقادش برنيع، موقع مرتبط بحكايات التوراة. والممر نفسه كمّل شغل بعد الحروب الصليبية باسم تاني. الحجاج المصريين كانوا بياخدوا طريق السلطان، المعروف كمان بدرب الحج المصري، وفي أغسطس 2026 الحفارين في مستوطنة عسيلة القديمة لقوا بقايا خان على الطريق ده كان بيخدم القوافل والحجاج والمسافرين: حيطة طوب لبني وطوب أحمر على أساسات حجر جيري، وكام أوضة، ودكاكين محتملة، وأواني فخار كبيرة لتخزين الميّة والزاد، وفخار مزجج أخضر زيتوني، وفخار أحمر وأبيض، وحتت لمبات. اللقى بترجح العصر المملوكي، بس الحفارين بيقولوا إن فيه تحليل كمان مطلوب قبل ما التاريخ يتثبت.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/North_Sinai_Governorate",
+              "https://en.wikipedia.org/wiki/Way_of_Horus"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "Pelusium, the eastern gate",
+            "ar": "الفرما، باب مصر الشرقي"
+          },
+          "text": {
+            "en": "Pelusium is the other end of the corridor, and it is not where most people expect it: the site, Tell el-Farama, lies about 30 kilometres southeast of Port Said, at the eastern edge of the Delta rather than in the middle of the governorate. It was the easternmost great city of Lower Egypt, on the easternmost branch of the Nile, and its Egyptian name was pr-jmn, Peremoun, the house of Amun. Its job was to be the gate. It stood as a border fortress on the frontier, protecting Egypt against Syria and against the sea, and it was besieged so often that the fighting around its walls is the spine of Egyptian military history. Sennacherib retired from before it in the 720s BC. In 525 BC the battle fought nearby transferred the throne of the pharaohs to Cambyses II and the Persians. In 373 BC Pharnabazus and the Athenian commander Iphicrates appeared before it and withdrew, because Nectanebo I had laid the land around it under water and blocked the Nile channels. Around 340 BC the Persians took it after Nectanebo II risked a pitched battle and lost. In 333 BC it opened its gates to Alexander. The city also had an economy: the flax of the surrounding land was abundant and very fine, the linen Pliny calls linum Pelusiacum, and it was known as an early producer of beer. Its harbour was choking on sand as early as the first century BC, and the coast has advanced so far since that a city built near the sea now stands well inland. Under Rome it became a provincial capital and a metropolitan archbishopric. In 541 the plague named after Justinian appeared at Pelusium before it spread across the Byzantine empire, and in 639 the city resisted Amr ibn al-As for a while before surrendering, which as before came close to surrendering Egypt. In 1118 Baldwin I of Jerusalem razed it and died soon afterwards. The sultans who followed neglected its harbours and it faded out of history.",
+            "ar": "الفرما هي الطرف التاني من الممر، وهي مش في المكان اللي الناس متوقعة: الموقع، تل الفرما، على حوالي 30 كيلومتر جنوب شرق بورسعيد، عند الطرف الشرقي من الدلتا مش في نص المحافظة. كانت آخر مدينة كبيرة في الوجه البحري من ناحية الشرق، على أقصى فرع شرقي للنيل، واسمها المصري كان بر آمون، يعني بيت آمون. وشغلها كان إنها تكون الباب. كانت حصن حدود بيحمي مصر من الشام ومن البحر، واتحاصرت كتير لدرجة إن القتال حوالين سورها بقى عمود التاريخ العسكري المصري. سنحاريب رجع من قدامها في العشرينات من القرن التامن قبل الميلاد. وفي 525 قبل الميلاد المعركة اللي اتقاتلت قريب منها نقلت عرش الفراعنة لكامبيس التاني والفرس. وفي 373 قبل الميلاد فارنابازوس وقايد أثينا إيفيكراتيس وصلوا قدامها ورجعوا، لأن نكتانبو الأول غرّق الأرض حواليها وقفل مجاري النيل. وحوالي 340 قبل الميلاد الفرس خدوها بعد ما نكتانبو التاني جازف بمعركة مفتوحة وخسرها. وفي 333 قبل الميلاد فتحت أبوابها للإسكندر. وكان ليها اقتصاد كمان: كتان الأرض اللي حواليها كان كتير وجودته عالية، الكتان اللي بسميه بليني كتان الفرما، وكانت معروفة كمان إنها من أوائل اللي عملوا البيرة. وميناها كان بيتردم بالرمل من القرن الأول قبل الميلاد، والساحل زحف بعدها لدرجة إن مدينة كانت على البحر بقت جوّه الأرض بعيد عنه. وفي العهد الروماني بقت عاصمة ولاية وأسقفية كبرى. وفي 541 الطاعون اللي بيتسمى على اسم جستنيان ظهر في الفرما قبل ما ينتشر في الإمبراطورية البيزنطية، وفي 639 قاومت عمرو بن العاص شوية قبل ما تسلّم، وده زي المرات اللي قبلها كان قريب من تسليم مصر كلها. وفي 1118 بالدوين الأول ملك القدس خربها ومات بعدها بشوية. والسلاطين اللي جم بعده أهملوا مراسيها فاختفت من التاريخ.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Pelusium",
+              "https://en.wikipedia.org/wiki/North_Sinai_Governorate"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "El Arish, from Rinokoroura to the fort",
+            "ar": "العريش، من رينوكورورا للقلعة"
+          },
+          "text": {
+            "en": "El Arish is the oldest continuous story in the governorate and the one with the most names. In antiquity and the early Middle Ages it was Rinokoroura, and Greek writers explained the name as a compound of nose and cut short: a Persian king, they said, punished people by mutilating their noses and gave their places names that recorded it, though that is a Greek explanation of a name that may have meant something else in another language. In Ptolemaic Egypt it was counted the last city of Egypt, on the border with Coele-Syria. Herod sought refuge there in 40 BC on his way to Pelusium. A bishop named Salomon was appointed for it, possibly in 339, and in the mid-fifth century Sozomen describes a place of scholarship with a school in the desert north of the town, a church lit by oil lamps, and a clergy who lived and ate together. The name el-Arish appears in the ninth century and nobody has settled where it comes from. The Ottomans built new fortifications at the site in 1560, and that fort is the one in the photographs: during the Napoleonic wars the French besieged it and it fell after eleven days, on 19 February 1799, and in the First World War British bombers destroyed it, after the Anzac Mounted Division and other British Empire units had taken the area from the Ottomans in December 1916. The Commonwealth war cemetery, designed by Robert Lorimer, was built in 1919 for the soldiers who died there in that campaign. In 1903 the town was briefly proposed as a Jewish homeland: Joseph Chamberlain, the British colonial secretary, agreed to consider it, Theodor Herzl had a charter drafted, and the plan was dropped after an expedition reported that Nile water would have to be diverted to make the place viable.",
+            "ar": "العريش هي أقدم حكاية متصلة في المحافظة وأكتر واحدة ليها أسماء. في العصور القديمة وأول العصور الوسطى كانت رينوكورورا، والكتّاب اليونانيين فسّروا الاسم إنه مركب من كلمة مناخير وكلمة قطع: قالوا إن ملك فارسي عاقب ناس بقطع مناخيرهم وسمّى بلادهم بأسماء بتسجل ده، مع إن ده تفسير يوناني لاسم ممكن كان معناه حاجة تانية في لغة تانية. وفي مصر البطلمية كانت بتتحسب آخر مدينة في مصر، على الحدود مع سوريا الجنوبية. وهيرودس احتمى فيها سنة 40 قبل الميلاد وهو في طريقه للفرما. وأسقف اسمه سالومون اتعيّن لها، ممكن سنة 339، وفي نص القرن الخامس سوزومين بيوصف مكان علم فيه مدرسة في الصحرا شمال البلد، وكنيسة منوّرة بلمبات زيت، وإكليروس عايشين وبيعكلوا مع بعض. واسم العريش بيظهر في القرن التاسع ومحدش قفل باب السؤال عن أصله. والعثمانيين بنوا تحصينات جديدة على الموقع سنة 1560، والقلعة دي هي اللي في الصور: في حروب نابليون الفرنساويين حاصروها ووقعت بعد حداشر يوم، في 19 فبراير 1799، وفي الحرب العالمية الأولى الطيران البريطاني دمرها، بعد ما فرقة الخيّالة الأسترالية والنيوزيلندية ووحدات تانية من الإمبراطورية البريطانية خدوا المنطقة من العثمانيين في ديسمبر 1916. ومقابر الحرب الكومونولث، اللي صممها روبرت لوريمر، اتبنت سنة 1919 للعساكر اللي ماتوا هناك في الحملة دي. وفي 1903 البلد اتحط لفترة قصيرة كوطن يهودي محتمل: جوزيف تشامبرلين وزير المستعمرات البريطاني وافق إنه يدرسه، وثيودور هرتزل عمل مسودة امتياز، والخطة اتلغت بعد ما بعثة رجعت بتقرير إن ميّة النيل لازم تتحوّل للمكان ده عشان يبقى قابل للحياة.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Arish",
+              "https://en.wikipedia.org/wiki/Pelusium",
+              "https://en.wikipedia.org/wiki/Lake_Bardawil"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "The war and the people",
+            "ar": "الحرب والناس"
+          },
+          "text": {
+            "en": "The peninsula came back in stages after the 1979 peace treaty, with the withdrawal completed in 1982, and the years since have been the hardest in the north's modern history. From February 2011, after the uprising that ended Mubarak's presidency, armed Islamist groups took advantage of the security vacuum and attacked police and army posts across the peninsula. The group Ansar Bait al-Maqdis pledged allegiance to the Islamic State in 2014 and called itself Sinai Province, and the army answered with Operation Eagle in 2011 and Operation Sinai in 2012, and later with a buffer zone along the Gaza border in which hundreds of homes were demolished and thousands of residents were evacuated. Two attacks are now part of the governorate's public memory: twelve soldiers killed at a checkpoint near El Arish on 14 October 2016, and the attack on the mosque in the village of al-Rawda on 27 November 2017, when about forty gunmen killed at least 305 people and wounded up to 128, the deadliest attack of its kind in Egypt's history. The insurgency is dated from 5 February 2011 to 25 January 2023, when the government declared victory; by then the Islamic State's Sinai Province appeared to be dormant. Underneath the war is a demographic story. The governorate held 18,011 people in 1937 and 504,201 in January 2023, 60.2 percent of them in urban areas, at about 16 people per square kilometre. The state has long wanted to move people here from the crowded Delta, and planners have proposed settling three million Egyptians in North Sinai with new infrastructure, roads and irrigation. Whether that happens is not a travel question and this page does not answer it. The guide states no access conditions for any of these places: conditions change, and the sources that describe them age.",
+            "ar": "سيناء رجعت على مراحل بعد معاهدة السلام سنة 1979، والانسحاب كمّل سنة 1982، والسنين اللي بعدها كانت أصعب فترة في تاريخ الشمال الحديث. من فبراير 2011، بعد الانتفاضة اللي خلّصت رئاسة مبارك، جماعات إسلامية مسلحة استغلت الفراغ الأمني وهاجمت نقط شرطة وجيش على مستوى الجزيرة. وجماعة أنصار بيت المقدس بايعت تنظيم الدولة الإسلامية سنة 2014 وسمّت نفسها ولاية سيناء، والجيش رد بعملية نسور في 2011 وعملية سيناء في 2012، وبعدها بمنطقة عازلة على حدود غزة اتهدت فيها مئات البيوت واتنقل منها آلاف السكان. وهجمتين بقوا جزء من الذاكرة العامة للمحافظة: اتناشر عسكري اتقتلوا على نقطة تفتيش قريبة من العريش في 14 أكتوبر 2016، والهجوم على الجامع في قرية الروضة في 27 نوفمبر 2017، لما قتل حوالي أربعين مسلح على الأقل 305 ناس وجرحوا لحد 128، وهو أدمى هجوم من نوعه في تاريخ مصر. والتمرد بيتأرخ من 5 فبراير 2011 لحد 25 يناير 2023، لما الحكومة أعلنت النصر؛ وقتها كانت ولاية سيناء بتاعة التنظيم باينة خامدة. وتحت الحرب فيه حكاية سكان. المحافظة كان فيها 18011 ناس سنة 1937 و504201 في يناير 2023، و60.2 في المية منهم عايشين في المدن، بكثافة حوالي 16 ناس في الكيلومتر المربع. والدولة من زمان عايزة تنقل ناس هنا من الدلتا المزدحمة، والمخططين اقترحوا توطين تلات مليون مصري في شمال سيناء ببنية تحتية وطرق وري جديدة. هل ده هيحصل ده مش سؤال سفر والصفحة دي مش بترد عليه. والدليل مبيقولش شروط دخول لأي مكان من الأماكن دي: الظروف بتتغير والمصادر اللي بتوصفها بتقدم.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Sinai_insurgency",
+              "https://en.wikipedia.org/wiki/North_Sinai_Governorate",
+              "https://en.wikipedia.org/wiki/Arish"
+            ]
+          }
+        }
       ]
     },
     "geography": {
-      "en": "The northern half of the Sinai Peninsula, with El Arish as its capital and a long Mediterranean coastline.",
-      "ar": "النصف الشمالي من شبه جزيرة سينا، بعاصمتها العريش وساحل طويل على البحر المتوسط.",
+      "en": "A low Mediterranean shore with a chain of saline lagoons behind it, Lake Bardawil chief among them, one long wadi coming down from the mountains, and a very empty interior.",
+      "ar": "ساحل متوسط واطي وراه سلسلة بحيرات مالح، البردويل أهمها، ووادي طويل بينزل من الجبال، وجوّه فاضي جداً.",
       "sources": [
-        "https://www.sis.gov.eg/Story/171927/North-Sinai?lang=en",
+        "https://en.wikipedia.org/wiki/Lake_Bardawil",
+        "https://en.wikipedia.org/wiki/Arish",
         "https://en.wikipedia.org/wiki/North_Sinai_Governorate"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "A lagoon behind a sandbar",
+            "ar": "بحيرة ورا حاجز رملي"
+          },
+          "text": {
+            "en": "The north coast is a low sand shore with a chain of saline flats behind it: Sabkhat el-Malaha, which is Lake Fouad, then Lake Bardawil, then Sabkhat el-Sheikh Zawayed. Lake Bardawil is the big one, about 30 kilometres long and 14 at its widest, very saline and shallow, reaching about three metres, and separated from the Mediterranean by a narrow sandbar that the sea keeps breaking through, which is what keeps it saline. It is a Ramsar wetland, designated on 9 September 1988, and its six habitats, open water, wet salt marsh, saline sand flats, hummocks, stabilised dunes and mobile dunes, hold a large share of the species recorded on the Sinai coast: a large population of little terns, six threatened plants of which four are endemic, and sea turtles and bottlenose dolphins offshore. The Zaranik protectorate lies at its edge. It is also shrinking, because sand moves, and the lake is turning into a sabkha. The name is a Crusader's: the lagoons are named after Baldwin I, who raided Egypt from Jerusalem, fell ill while fishing in the Nile, and died at El Arish in 1118 on the way back. In the First World War the Canterbury Mounted Rifles tried to cut a canal from the sea to the western end of the lake to flood it and stop the Central Powers attacking from the north, and failed.",
+            "ar": "ساحل الشمال شاطئ رملي واطي وراه سلسلة سبخات مالح: سبخة الملاحة، اللي هي بحيرة فؤاد، وبعدها بحيرة البردويل، وبعدها سبخة الشيخ زويد. وبحيرة البردويل هي الكبيرة، حوالي 30 كيلومتر طول و14 في أعرض نقطة، مالح جداً وضحل، عمقه بيوصل حوالي تلات متر، وبيفصلها عن المتوسط حاجز رملي ضيق البحر بيقطعه كل شوية، وده اللي بيخليها مالحة. وهي أرض رطبة مسجلة في اتفاقية رامسار، اتسجلت في 9 سبتمبر 1988، وفيها ست بيئات: ميّة مفتوحة، وسبخات مالح رطبة، ورمال مالح، وتلال رملية صغيرة، وكثبان ثابتة، وكثبان متحركة، وبتشيل نصيب كبير من الأنواع اللي اتسجلت على ساحل سينا: عدد كبير من الخرشنة الصغيرة، وست نباتات مهددة أربعة منهم مستوطنة، وسلاحف بحرية ودلافين في البحر. ومحمية زارانيك على طرفها. وهي كمان بتصغر، لأن الرمل بيتحرك، والبحيرة بتبقى سبخة. والاسم بتاع صليبي: البحيرات اتسمت على اسم بالدوين الأول، اللي كان بيغير على مصر من القدس، واتعب وهو بيصطاد في النيل، ومات في العريش سنة 1118 وهو راجع. وفي الحرب العالمية الأولى خيّالة كانتربري حاولوا يحفروا قناة من البحر لآخر البحيرة الغربي عشان يغرّقوها ويمنعوا هجوم دول المركز من الشمال، وفشلوا.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Lake_Bardawil",
+              "https://en.wikipedia.org/wiki/North_Sinai_Governorate"
+            ]
+          }
+        },
+        {
+          "name": {
+            "en": "One wadi and a lot of empty ground",
+            "ar": "وادي واحد وأرض فاضية كتير"
+          },
+          "text": {
+            "en": "The governorate is about 2.7 percent of Egypt's area and holds about 16 people per square kilometre, which makes it one of the emptiest parts of the country and one of the emptiest stretches of Mediterranean coast anywhere. Almost everything lives on a thin coastal strip or in the wadis. The spine of the inland drainage is Wadi al-Arish, a 250 kilometre ephemeral watercourse that comes down from the central Sinai mountains and reaches the sea at El Arish, dry most of the year and carrying flash floods when the mountains get rain. The rainfall tells the same story: Arish takes about 106 millimetres a year, nearly all of it between November and March, and the monthly totals fall to nothing in June, July, August and September. El Arish sits 344 kilometres northeast of Cairo and 45 kilometres west of the Gaza border; Rafah is on the border, Nakhl is inland in the middle, and the coastal highway runs from Qantara at the Suez Canal through Arish to Rafah. The city is also the only place on the peninsula with a deep-water port, taking ships up to 30,000 tonnes and exporting cement, sand, salt and marble.",
+            "ar": "المحافظة حوالي 2.7 في المية من مساحة مصر وفيها حوالي 16 ناس في الكيلومتر المربع، وده بيخليها من أفضى أجزاء البلد ومن أفضى امتدادات ساحل المتوسط في أي مكان. وكل حاجة تقريباً عايشة على شريط ساحلي رفيع أو في الوديان. وعمود الصرف الداخلي هو وادي العريش، مجرى ميّة موسمي طوله 250 كيلومتر بينزل من جبال سينا الوسطانية ويوصل البحر عند العريش، ناشف معظم السنة وبيجيب سيول لما الجبال تاخد مطر. والمطر بيقول نفس الحكاية: العريش بياخد حوالي 106 ملليمتر في السنة، كلها تقريباً بين نوفمبر ومارس، والمجموع الشهري بيوصل صفر في يونيو ويوليو وأغسطس وسبتمبر. والعريش على 344 كيلومتر شمال شرق القاهرة و45 كيلومتر غرب حدود غزة؛ ورفح على الحدود، ونخل جوّه في النص، والطريق الساحلي بيمشي من القنطرة عند قناة السويس عن طريق العريش لرفح. والمدينة كمان هي المكان الوحيد في الجزيرة اللي فيه مينا ميّة عميقة، بياخد سفن لحد 30000 طن وبيصدّر أسمنت ورمل وملح ورخام.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Arish",
+              "https://en.wikipedia.org/wiki/North_Sinai_Governorate"
+            ]
+          }
+        }
       ]
     },
     "area": {
