@@ -50,13 +50,25 @@ English can front a long prepositional phrase and lean on a comma. Arabic needs 
 - Bad: `وشمال مدينة الفرافرة، على حوالي 45 كيلومتر، الصحرا البيضاء، محمية وطنية ...` — three fronted fragments and then a noun, with no verb anywhere.
 - Good: `واللي شمال مدينة الفرافرة، على حوالي 45 كيلومتر، هي الصحرا البيضاء، محمية وطنية ...`
 
+## 6. A hedge dropped, so the Arabic claims more than the source
+
+The five classes above were the brief. This sixth one turned up while preparing a layer for a read, after the sweep had already shipped, and it is the most damaging of the lot because nothing about the Arabic looks wrong.
+
+- English: the Ibn Tulun mosque is "the oldest well-preserved mosque in Egypt".
+- Arabic as written: `أقدم جامع محفوظ في مصر`, the oldest preserved mosque in Egypt.
+- Arabic now: `أقدم جامع فضل محفوظ بحالة كويسة في مصر`.
+
+Dropping "well" turned a careful claim into a strong one. A reader of the Arabic is told the mosque is the oldest preserved; a reader of the English is told it is the oldest that survived in good condition, which is a different and smaller claim. No Egyptian reader would stumble on the sentence, and no mechanical check would catch it. It is found only by putting the Arabic next to the English sentence it came from and asking what the English hedged.
+
+Rule: whenever the English qualifies a claim with well, largely, probably, reported, or one of, the Arabic needs the same qualification in its own words. A hedge is a fact, not padding.
+
 ## How the pass ran
 
 Two passes, both over all 175 layers.
 
 The mechanical pass searched every layer for: number chains without the waw; a list of borrowed technical terms (`ناوس`, `أوراكل`, `هايبوستايل`, `قدس`, `مذبح`, `بازيليكا`, `مقصور`, `بورتيكو`, `تيراس`, `أوبليسك`) with every hit read in context; runs of four or more definite adjectives in one phrase; a list of rendered idioms; Latin characters inside Arabic copy; and hyphenated numeric ranges.
 
-The close read then read every layer end to end and compared each one against its English source text, which is the only way classes 1, 4 and 5 show up. It found 22 defects, all fixed in this change.
+The close read then read every layer end to end and compared each one against its English source text, which is the only way classes 1, 4 and 5 show up. It found 22 defects, all fixed in this change. The sixth class above was found afterwards, in the layer sent for a read, and is fixed separately.
 
 ## What changed, layer by layer
 
