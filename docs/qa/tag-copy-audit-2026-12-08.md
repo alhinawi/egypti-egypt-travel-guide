@@ -34,13 +34,18 @@ whether the Arabic says what the English says.
 | categoryNames.city | City & markets | تمشية وأسواق | |
 | regions (9) | Greater Cairo, Nile Delta, Mediterranean coast, Canal cities, Sinai, Red Sea, Middle Egypt, Upper Egypt, Western Desert | القاهرة الكبرى، الدلتا، ساحل المتوسط، مدن القناة، سيناء، البحر الأحمر، مصر الوسطى، الصعيد، الصحراء الغربية | all literal and correct |
 
-## Judgement calls left as they are, flagged for review
+## Decided, with the trigger that reopens each one
 
-- `vibeNames.shopping` reads لفّة في السوق, "a wander in the market", where the English is
-  "Shopping". It narrows shopping to markets. Kept because every place it labels is a
-  market or a bazaar, but say the word and it becomes تسوّق.
-- `categoryNames.culture` adds آثار, "antiquities", to Culture. Kept because the category
-  holds archaeological places.
+- `vibeNames.shopping` stays لفّة في السوق. Twelve of these chips are written in a living
+  register, and تسوّق would be the only flat, office word in the row; a filter label that
+  sounds like a form is worse than one that sounds like a person. **Reopened when:** the
+  chip is first applied to a place that is not a market or a bazaar (a mall, a shopping
+  street, a single shop). At that point the label is revisited for that use. Until then it
+  stays as it is, and this is a decision, not an open question.
+- `categoryNames.culture` stays آثار وثقافة. The category holds antiquity sites, and a
+  label narrower than the English but true to what it labels beats one that is exactly as
+  wide and tells the reader nothing. **Reopened when:** the category first holds a place
+  that is not an antiquity site.
 
 ## Guard
 `tests/tag-labels.test.ts` pins تاريخي, keeps the Luxor kicker phrase out of the label
