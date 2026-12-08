@@ -32866,19 +32866,139 @@
   },
   "akhmim": {
     "history": {
-      "en": "Known to ancient Greek writers as Panopolis, Akhmim occupies the east bank of the Nile opposite the Sohag area. The modern city continues an ancient urban identity while retaining a documented textile tradition.",
-      "ar": "أخميم اتعرفت عند الكتاب اليونانيين القدماء باسم بانوبوليس، ومكانها على البر الشرقي للنيل قدام منطقة سوهاج. المدينة الحديثة مكملة لهوية عمرانية قديمة، ولسه مرتبطة بتقليد نسيج موثق.",
+      "en": "Akhmim is the largest town on the east bank in Sohag, six kilometres from the governorate capital on the other side of the Nile, and it has been a city without a break since pharaonic times. The Egyptians called it Ipu, the capital of the ninth nome of Upper Egypt; the Greeks called it Panopolis after Min, the god of the desert roads, who was worshipped here as the strong Horus and whom they matched with Pan. Almost nothing of the ancient city stands. The temple a thirteenth-century visitor still saw was taken apart for building stone, and what excavation has recovered from it is pieces and statues rather than a building.\n\nThe city is one of the suggested homes of Yuya, the official of Tuthmosis IV and Amenhotep III whose daughter Tiye married Amenhotep III; if that is right, Akhmim was the seat of a family that reached the throne. Herodotus, who called the town Chemmis, says it was held to be the birthplace of Perseus and that games were held there in his honour in the Greek manner, with prizes. Strabo names linen weaving and stone cutting as its old trades, and the cemetery of Akhmim became one of the chief sources of the Roman and Christian textiles now in museum collections, because the dry ground of the burials preserved cloth that a wet climate would have rotted away.\n\nIn the Christian centuries Pachomius founded a monastery in the area, Shenoute was a monk at nearby Athribis, the exiled patriarch Nestorius died in the neighbourhood, and the poet Nonnus was born at Panopolis; excavation in the town has also produced Christian manuscripts, among them fragments of the Book of Enoch and of the Apocalypse of Peter. Today Akhmim is a working town of about 158,000 people, with mosques, two Coptic churches, a weekly market and cotton goods, the blue shirts and the checked shawls with silk fringes, and the Monastery of the Martyrs about six kilometres northeast. The cemetery of the old city is not in the town but in the desert edge east of it, at el-Hawawish.",
+      "ar": "أخميم أكبر بلد على الشط الشرقي في سوهاج، على بعد ست كيلومتر من عاصمة المحافظة على الناحية التانية من النيل، وهي مدينة قايمة من غير انقطاع من أيام الفراعنة. المصريين القدام سموها إيبو، وكانت عاصمة المقاطعة التاسعة في الصعيد، واليونانيين سموها بانونوبوليس على اسم مين، إله طرق الصحرا، اللي كان بيتعبد فيها كحورس القوي وقربوه من بان. ومفيش حاجة تقريبًا واقفة من المدينة القديمة. المعبد اللي زائر في القرن التلتاشر لسه شافه اتفكّ حجر حجر للبناء، واللي الحفر طلّعه منه حتت وتماثيل مش مبنى كامل.\n\nوالمدينة واحدة من الأماكن اللي بيتقال إن يويّا منها، الموظف بتاع تحتمس الرابع وأمنحتب التالت اللي بنته تيي اتجوزت أمنحتب التالت، ولو ده صح تبقى أخميم مقر عيلة وصلت للعرش. وهيرودوت، اللي سماها خيميس، بيقول إنها كانت بتتحسب مكان ميلاد بيرسيوس وإن ألعاب كانت بتتعمل فيها على شرفه على الطريقة اليونانية بجوايز. واسترابو بيذكر نسج الكتان وقطع الحجر كحرف قديمة فيها، وجبانة أخميم بقت من أهم مصادر الأقمشة الرومانية والمسيحية اللي في المتاحف دلوقتي، والسبب إن أرض الدفن الناشفة حفظت قماش كان مناخ رطب خلّاه يتحلل من زمان.\n\nوفي القرون المسيحية باخوميوس أسس دير في المنطقة، وشنودة كان راهب في أتريب القريبة، والبطريرك المنفي نسطور مات في الجوار، والشاعر نونوس اتولد في بانونوبوليس، والحفر في البلد طلّع كمان مخطوطات مسيحية منها أجزاء من سفر أخنوخ ومن رؤيا بطرس. والنهاردة أخميم بلد شغال فيه حوالي 158 ألف نسمة، فيه جوامع وكنيستين قبطيتين وسوق أسبوعي ومصنوعات قطنية، القمصان الزرقا والشيل المخططة بشرابة حرير، ودير الشهداء على بعد حوالي ست كيلومتر شمال شرق البلد. وجبانة المدينة القديمة مش جوه البلد ده، لكن على طرف الصحرا شرقه في الحواويش.",
       "sources": [
         "https://en.wikipedia.org/wiki/Akhmim",
         "https://sis.gov.eg/Story/151580?lang=ar"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Min was the god of the place, shown ithyphallic and worshipped here as the strong Horus; the Greeks matched him with Pan, which is where the name Panopolis comes from. Min was above all a god of the desert roads east of the valley, and the trading tribes are likely to have gathered at his festivals for business as much as for worship. Herodotus, who called the town Chemmis, says it was held to be the birthplace of Perseus, and that games were held there in his honour in the Greek manner, with prizes.",
+            "ar": "مين كان إله المكان، بيتصوّر منتصب وبيتعبد هنا كحورس القوي، واليونانيين قربوه من بان، ومن هنا جت التسمية بانونوبوليس. ومين قبل أي حاجة إله طرق الصحرا شرق الوادي، والقبايل التجارية غالبًا كانت بتتجمع في أعياده للتجارة زي العبادة. وهيرودوت، اللي سماها خيميس، بيقول إنها كانت بتتحسب مكان ميلاد بيرسيوس، وإن ألعاب كانت بتتعمل فيها على شرفه على الطريقة اليونانية بجوايز."
+          },
+          "note": {
+            "en": "Disputed reading: F. Ll. Griffith, writing the 1911 Encyclopaedia Britannica entry on Akhmim, thought Herodotus may have confused Coptos with Chemmis, since the desert-road trade he describes fits Coptos better. The page keeps Herodotus's account and names the doubt rather than choosing between them.",
+            "ar": "قراءة عليها خلاف: جريفيث، في مدخل أخميم في الطبعة الحداشر من الموسوعة البريطانية سنة 1911، كان شايف إن هيرودوت ممكن يكون خلط بين قفط وخيميس، لأن تجارة طرق الصحرا اللي بيوصفها تناسب قفط أكتر. والصفحة بتحتفظ بكلام هيرودوت وبتسمّي الشك بدل ما تختار."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Akhmim"
+          ]
+        },
+        {
+          "text": {
+            "en": "The city is one of the suggested homes of Yuya, the official of Tuthmosis IV and Amenhotep III whose daughter Tiye married Amenhotep III; the family connection would make Akhmim the seat of a line that reached the throne. The suggestion rests on the family's Upper Egyptian titles and on the names in the tomb, not on a document that says where they came from.",
+            "ar": "المدينة واحدة من الأماكن اللي بيتقال إن يويّا منها، الموظف بتاع تحتمس الرابع وأمنحتب التالت، اللي بنته تيي اتجوزت أمنحتب التالت؛ ولو ده صح تبقى أخميم مقر عيلة وصلت للعرش. والكلام ده قايم على ألقاب العيلة الصعيدية وعلى الأسماء اللي في المقبرة، مش على ورقة بتقول هما منين."
+          },
+          "note": {
+            "en": "Not settled: Akhmim is described as a suggested hometown of Yuya, not a confirmed one. The page gives it as a proposal and does not present it as established.",
+            "ar": "غير محسوم: أخميم موصوفة كواحدة من الأماكن المقترحة إن يويّا منها، مش مكان مؤكد. والصفحة بتقولها كاقتراح ومش بتقدمها كحقيقة ثابتة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Akhmim"
+          ]
+        },
+        {
+          "text": {
+            "en": "A thirteenth-century visitor still found an imposing temple standing at Akhmim. Nothing of it remains: the stone was carried off and reused through the later Middle Ages. In 1981 excavation at Akhmim uncovered the destroyed corner of a Greco-Roman temple with colossal statues of Ramesses II and his daughter Meritamen.",
+            "ar": "زائر في القرن التلتاشر لسه لقى معبد كبير واقف في أخميم. ومفيش منه حاجة: الحجر اتشال واتعاد استخدامه في القرون اللي بعدها. وفي 1981 الحفر في أخميم طلّع ركن مهدوم من معبد يوناني روماني فيه تماثيل ضخمة لرمسيس التاني وبنته مريت آمون."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Akhmim"
+          ]
+        },
+        {
+          "text": {
+            "en": "The cemetery of the old city lies east of town at el-Hawawish, in the desert hills, with rock-cut tombs of the Old Kingdom and the First Intermediate Period, among them named tombs of the ninth and tenth dynasties. It was excavated and published over more than a decade by an Australian expedition under Naguib Kanawati, whose ten volumes on the rock tombs of el-Hawawish are the standard record. The wide cemeteries of Akhmim have never been fully explored.",
+            "ar": "جبانة المدينة القديمة على شرق البلد في الحواويش، في تلال الصحرا، وفيها مقابر محفورة في الصخر من الدولة القديمة وعصر الانتقال الأول، منها مقابر بأسماء أصحابها من الأسرتين التاسعة والعاشرة. وحفرتها ونشرتها بعثة أسترالية بقيادة نجيب قنواتي على مدى أكتر من عشر سنين، وعشر مجلدات عن مقابر الحواويش الصخرية هي المرجع الأساسي. وجبانات أخميم الواسعة لسه ما اتنقّبتش بالكامل."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Akhmim",
+            "https://en.wikipedia.org/wiki/El_Hawawish"
+          ]
+        },
+        {
+          "text": {
+            "en": "In the Christian centuries Pachomius founded a monastery in the area, Shenoute was a monk at nearby Athribis, the exiled patriarch Nestorius died in the neighbourhood, and the poet Nonnus was born at Panopolis. Excavation at Akhmim has also produced Christian manuscripts, among them fragments of the Book of Enoch and of the Apocalypse of Peter.",
+            "ar": "وفي القرون المسيحية باخوميوس أسس دير في المنطقة، وشنودة كان راهب في أتريب القريبة، والبطريرك المنفي نسطور مات في الجوار، والشاعر نونوس اتولد في بانونوبوليس. والحفر في أخميم طلّع كمان مخطوطات مسيحية، منها أجزاء من سفر أخنوخ ومن رؤيا بطرس."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Akhmim"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Akhmim",
+        "https://en.wikipedia.org/wiki/El_Hawawish"
       ]
     },
     "see": {
-      "en": "A living town with ancient roots and important remains from earlier periods.",
-      "ar": "مدينة لسه عايشة بجذورها القديمة، وفيها آثار مهمة من فترات مختلفة.",
+      "en": "Akhmim is a town you walk through rather than a site you enter. It is the largest town on the east bank in Sohag, about 158,000 people, with mosques, two Coptic churches and streets of shops. The ancient temple left no standing building in the middle of it. The cemetery of the same city is a few kilometres east, in the desert hills at el-Hawawish. Plan the town and the cemetery as two separate stops with travel between them, and do not expect one to lead into the other.",
+      "ar": "أخميم بلد بتعدي فيها، مش موقع بتدخله. هي أكبر بلد على الشط الشرقي في سوهاج، حوالي 158 ألف نسمة، فيها جوامع وكنيستين قبطيتين وشوارع دكاكين. والمعبد القديم ماسابش مبنى واقف في نصها. وجبانة نفس المدينة على بعد كام كيلومتر شرق، في تلال الصحرا في الحواويش. خطط البلد والجبانة كمحطتين منفصلتين بينهم مشوار، ومتوقعش إن واحدة بتوصل للتانية.",
       "sources": [
         "https://en.wikipedia.org/wiki/Akhmim",
         "https://www.sis.gov.eg/Story/68574/Sohag-Governorate"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The town is the thing to see first, and it is a working one: mosques, two Coptic churches, streets of shops, the weekly market and the cotton trade. There is no ancient monument with an entrance to walk into, because the temple left no standing building. What the ground has given up came from excavation, not from anything still upright.",
+            "ar": "البلد نفسها هي أول حاجة تتشاف، وهي بلد شغالة: جوامع وكنيستين قبطيتين وشوارع دكاكين وسوق أسبوعي وتجارة قطن. ومفيش أثر قديم له مدخل تعدي منه، لأن المعبد ماسابش مبنى واقف. واللي الأرض ادّته طلع من الحفر، مش من حاجة لسه واقفة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Akhmim"
+          ]
+        },
+        {
+          "text": {
+            "en": "El-Hawawish is the rock cemetery of the old city, cut into the hills east of Akhmim: decorated tomb chapels of the Old Kingdom and the First Intermediate Period, with the inscriptions and reliefs that carry most of what is known about the provincial administration of that era. It is a walk in open desert ground, not a roofed monument.",
+            "ar": "الحواويش جبانة المدينة القديمة المحفورة في تلال شرق أخميم: مقابر بمقاصير مزخرفة من الدولة القديمة وعصر الانتقال الأول، وفيها النقوش والريليف اللي معظم اللي نعرفه عن إدارة الأقاليم في الفترة دي جاي منها. والمكان مشي في صحرا مفتوحة، مش أثر مسقوف."
+          },
+          "note": {
+            "en": "Not confirmed: visiting days, any conditions for entering and the state of the track out to the tombs are not confirmed for today. Check the current position locally before travelling out there.",
+            "ar": "مش مؤكد: أيام الزيارة وأي شروط للدخول وحالة الطريق للمقابر مش مؤكدة للنهاردة. اتأكد من الوضع الحالي في المكان قبل ما تطلع."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/El_Hawawish"
+          ]
+        },
+        {
+          "text": {
+            "en": "The cemetery is also where the textiles came from. Akhmim cloth of the Roman and Christian periods is in museum collections around the world, and the reason it survived at all is the dry ground of these burials, which preserved what a wet climate would have rotted away.",
+            "ar": "الجبانة كمان هي مصدر الأقمشة. قماش أخميم من العصر الروماني والمسيحي موجود في متاحف حوالين العالم، والسبب إنه فضل أصلًا هو أرض الدفن الناشفة، اللي حفظت اللي مناخ رطب كان خلّاه يتحلل من زمان."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Akhmim"
+          ]
+        },
+        {
+          "text": {
+            "en": "The cotton trade is the town's own: blue shirts and checked shawls with silk fringes, sold in the weekly market, on top of the linen weaving Strabo already knew here. Buy from the maker where you can, ask about the technique, and ask before photographing anyone at work.",
+            "ar": "تجارة القطن حرفة البلد نفسها: قمصان زرقا وشيل مخططة بشرابة حرير، بتتباع في السوق الأسبوعي، وفوقها نسج الكتان اللي استرابو كان عارفه هنا. اشتري من الصانع لو تقدر، واسأل عن طريقة الشغل، واستأذن قبل ما تصوّر حد وهو شغال."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Akhmim",
+            "https://sis.gov.eg/Story/151580?lang=ar"
+          ]
+        },
+        {
+          "text": {
+            "en": "About six kilometres northeast of the city is the Monastery of the Martyrs, a working Coptic monastery and not a ruin. Dress and behaviour rules apply as at any living religious site, and a visit is arranged around the community's day rather than a visitor timetable.",
+            "ar": "على بعد حوالي ست كيلومتر شمال شرق البلد دير الشهداء، دير قبطي شغال ومش خرابة. وقواعد اللبس والسلوك زي أي مكان عبادة فيه ناس عايشة، والزيارة بتتظبط على يوم الناس هناك مش على جدول زوار."
+          },
+          "note": {
+            "en": "Not confirmed: visiting days and any conditions for entering the monastery are not confirmed for today. Check the current position before you go.",
+            "ar": "مش مؤكد: أيام الزيارة وأي شروط للدخول للدير مش مؤكدة للنهاردة. اتأكد من الوضع الحالي قبل ما تروح."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Akhmim"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Akhmim",
+        "https://en.wikipedia.org/wiki/El_Hawawish"
       ]
     },
     "weather": {
@@ -32927,7 +33047,7 @@
         ]
       }
     ],
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-08",
     "eat": [
       {
         "name": {
