@@ -2825,39 +2825,59 @@
   },
   "dahshur": {
     "see": {
-      "en": "Look for these features where current access permits.",
-      "ar": "دور على التفاصيل دي في الأجزاء المتاحة للزيارة.",
+      "en": "Dahshur is a place to read shapes rather than to look at one monument: two big pyramids built by one king in one reign, and a scatter of later ones that shows what happened after the shape was solved.",
+      "ar": "دهشور مكان تقرا فيه أشكال مش تبص على أثر واحد: هرمين كبار بناهم ملك واحد في حكم واحد، وحواليهم أهرامات متفرقة بتوضح اللي حصل بعد ما الشكل اتحل.",
+      "source_urls": [
+        "https://whc.unesco.org/en/list/86/",
+        "https://en.wikipedia.org/wiki/Dahshur"
+      ],
       "items": [
         {
           "text": {
-            "en": "The Bent Pyramid and its change of slope.",
-            "ar": "الهرم المنحني وتغيّر زاوية ميله."
+            "en": "Stand where you can see both faces of the Bent Pyramid at once and follow the change: about 54 degrees from the base to roughly 47 metres, then 43 to the top. The kink is not a repair scar, it is the plan changing mid-build, and it is the only pyramid in Egypt where you can see that happen.",
+            "ar": "قف مكان تشوف فيه وشين الهرم المنحني مع بعض واتبع التغيير: حوالي 54 درجة من القاعدة لحد حوالي 47 متر، وبعدها 43 لحد القمة. الكسر مش أثر ترميم، ده تخطيط اتغير وهو بيتبنى، وهو الهرم الوحيد في مصر اللي تشوف فيه الحكاية دي بعينك."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/archaeological-sites/dahshur/"
+            "https://en.wikipedia.org/wiki/Bent_Pyramid"
           ]
         },
         {
           "text": {
-            "en": "The Red Pyramid and its broad smooth-sided form.",
-            "ar": "الهرم الأحمر وشكله الواسع كامل الأوجه."
+            "en": "Look at the surface, not just the outline. Most of the Bent Pyramid still wears its fine limestone casing, which no other pyramid in Egypt does to that extent, and the reason it survived is the one thing that made it strange: the angle was too steep to strip safely.",
+            "ar": "بص على السطح مش على الرسم بس. أغلب الهرم المنحني لسه لابس كسوته من الحجر الجيري الناعم، ومفيش هرم تاني في مصر محتفظ بكسوته بالقدر ده، والسبب في بقائها هو نفس الحاجة اللي خلت شكله غريب: الزاوية كانت حادة أكتر من إن حد يقلع منها بأمان."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/archaeological-sites/dahshur/"
+            "https://en.wikipedia.org/wiki/Bent_Pyramid"
           ]
         },
         {
           "text": {
-            "en": "Distant remains of later pyramids, only from authorized areas.",
-            "ar": "بقايا أهرامات لاحقة من بعيد، ومن الأماكن المسموح بيها بس."
+            "en": "The Red Pyramid is the one to walk round slowly. 220 metres on a side at the base, 105 high, 43 degrees all the way up, and a face that reads flat because it finally is. Compare it with the Bent Pyramid from the ground between them and the two together are the whole argument about how the smooth pyramid was arrived at.",
+            "ar": "الهرم الأحمر هو اللي تلف حواليه على مهلك. 220 متر في الضلع عند القاعدة، وارتفاع 105، و43 درجة على طول الطريق، ووش مستوي لأن ده اللي حصل فعلًا. قارنه بالهرم المنحني من الأرض اللي بينهم، والاتنين مع بعض هما الحجة كلها عن إزاي وصلوا للهرم كامل الأوجه."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/archaeological-sites/dahshur/"
+            "https://en.wikipedia.org/wiki/Red_Pyramid",
+            "https://en.wikipedia.org/wiki/Dahshur"
+          ]
+        },
+        {
+          "text": {
+            "en": "The low mounds south and east of the two big pyramids are the Middle Kingdom. The Black Pyramid of Amenemhat III is the biggest of them and reads as a ruin rather than a pyramid, and the jewellery from the tombs beside Senusret III's pyramid is not here: it is in museums, which is why the site looks emptier than its record.",
+            "ar": "التلال الواطية جنوب وشرق الهرمين الكبار هي الدولة الوسطى. الهرم الأسود بتاع أمنمحات التالت أكبرهم وبيتقري كخرابة أكتر ما بيتقري كهرم، والحلي اللي طلعت من المقابر جنب هرم سنوسرت التالت مش هنا: هي في المتاحف، وعشان كده الموقع بيبان أفقر من سجله."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Dahshur"
+          ]
+        },
+        {
+          "text": {
+            "en": "The site is a necropolis, not a single tomb: cemeteries of Old Kingdom and Middle Kingdom officials run around the pyramids, and the ground between them is where the excavation reports come from. Walking the gaps is the part most visitors skip.",
+            "ar": "الموقع جبانة كاملة مش مقبرة واحدة: جبانات موظفي الدولة القديمة والدولة الوسطى ماشية حوالين الأهرام، والأرض اللي بينهم هي اللي طلعت منها تقارير الحفر. والمشي في المسافات دي هو الجزء اللي أغلب الزوار بيعدوه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Dahshur"
           ]
         }
-      ],
-      "source_urls": [
-        "https://egymonuments.gov.eg/en/archaeological-sites/dahshur/"
       ]
     },
     "wear": [
@@ -3016,7 +3036,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-08",
     "map": {
       "lat": 29.80638889,
       "lon": 31.20805556,
@@ -3074,11 +3094,60 @@
       }
     ],
     "history": {
-      "en": "Dahshur forms part of the royal cemetery landscape of Memphis. Sneferu’s Bent and Red pyramids illustrate the development of smooth-sided pyramid design, while later Middle Kingdom kings also built here.",
-      "ar": "دهشور جزء من المشهد الجنائزي الملكي لمنف. هرما سنفرو المنحني والأحمر بيوضحوا تطور تصميم الهرم كامل الأوجه، وملوك من الدولة الوسطى بنوا هنا بعد كده.",
-      "items": [],
+      "en": "Dahshur is where the smooth-sided pyramid was worked out, and the two pyramids of Sneferu that stand there are the record of the working out. They sit on the desert edge about forty kilometres south of Cairo, in the line of pyramid fields that runs north through Saqqara and Abusir to Giza, and UNESCO inscribed the whole line in 1979 as the pyramid fields from Giza to Dahshur.\n\nThe Bent Pyramid is the experiment you can see. It rises at about 54 degrees and then, above roughly 47 metres, continues at 43, which is the kink the name comes from. Its casing of fine limestone survives over most of the surface, more than any other pyramid in Egypt, and the reason is the steepness itself: robbing stone off a face that steep was dangerous work, so most of it was left alone.\n\nThe Red Pyramid, a kilometre to the north, is what the experiment produced: the first pyramid built smooth-sided from the base up and carried through, at the same shallow 43 degrees as the top of the Bent Pyramid. After Sneferu the site stayed royal. Middle Kingdom kings came back to it, and their pyramids are the low, badly eroded mounds around the two big ones.",
+      "ar": "دهشور هي المكان اللي اتحل فيه شكل الهرم كامل الأوجه، وهرمي سنفرو اللي واقفين هناك هما سجل المحاولة. الاتنين على حافة الصحرا على حوالي أربعين كيلومتر جنوب القاهرة، في خط حقول الأهرام اللي بيمشي شمال عن طريق سقارة وأبوصير لحد الجيزة، واليونسكو سجلت الخط كله سنة 1979 باسم حقول الأهرام من الجيزة لدهشور.\n\nالهرم المنحني هو التجربة اللي تشوفها بعينك. بيطلع بزاوية حوالي 54 درجة، وبعد حوالي 47 متر بيكمل بزاوية 43، ومن هنا جاي الكسر اللي الاسم على اسمه. وكسوته من الحجر الجيري الناعم لسه موجودة على أغلب السطح، أكتر من أي هرم تاني في مصر، والسبب هو الانحدار نفسه: قلع الحجر من وش بالانحدار ده كان شغل خطر، فمعظمه اتساب.\n\nوالهرم الأحمر، على بعد كيلومتر شماله، هو اللي طلعت التجربة بيه: أول هرم اتبنى كامل الأوجه من قاعدته واتكمل، بنفس زاوية 43 درجة القليلة اللي فوق في الهرم المنحني. وبعد سنفرو الموقع فضل ملكي، وملوك الدولة الوسطى رجعوا ليه، وأهرامهم هي التلال الواطية المتأكلة اللي حوالين الاتنين الكبار.",
       "source_urls": [
-        "https://egymonuments.gov.eg/en/archaeological-sites/dahshur/"
+        "https://whc.unesco.org/en/list/86/",
+        "https://en.wikipedia.org/wiki/Dahshur",
+        "https://en.wikipedia.org/wiki/Bent_Pyramid",
+        "https://en.wikipedia.org/wiki/Red_Pyramid"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Why it bends is still argued. One reading is that the steep lower angle began to look unsafe during construction and the builders flattened the top to save it, and the Red Pyramid's 43 degrees from its base is offered as evidence that the lesson was taken. Others point out that no deformation has been found in the Bent Pyramid's masonry, and explain the change as a geometry problem: ramps could not be worked in the space available near the top at a steep angle. A third reading ties the change to the collapse of Sneferu's earlier pyramid at Meidum. This article does not settle it, because the specialists have not.",
+            "ar": "ليه الهرم بيتكسر لسه محل خلاف. فيه قراية بتقول إن الزاوية الحادة تحت بانت مش آمنة وهو بيتبنى، فالبنّايين وطّوا القمة عشان ينقذوه، وبيستشهدوا بزاوية الهرم الأحمر 43 درجة من قاعدته على إن الدرس اتعلم. وفيه قراية تانية بتقول إن مفيش أي تشوه اتلقى في حجر الهرم المنحني، وبتفسر التغيير بمشكلة هندسية: المنحدرات ما كانش ليها مكان تشتغل فيه قرب القمة بزاوية حادة. وقراية تالتة بتربط التغيير بسقوط هرم سنفرو الأقدم في ميدوم. والمقال هنا مش بيحسم، لأن الدارسين نفسهم ما حسمش."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bent_Pyramid"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Bent Pyramid has two entrances into two separate systems. The lower one starts on the north face and drops by a passage about 74 metres long to an antechamber with a corbelled roof and a burial chamber beyond it; no trace of a burial was found. The upper one starts high on the west face and ends in a second chamber whose rough stones still carry gypsum patches over old cracks. One block in that chamber is inscribed with the hieroglyphs of Sneferu, which is how the pyramid was tied to him, and a sarcophagus was never found.",
+            "ar": "الهرم المنحني ليه مدخلين بيوصلوا لنظامين منفصلين. المدخل الأوطى بيبدأ في الوش الشمالي وبيتزحلق بممر طوله حوالي 74 متر لأوضة قبل الدفن بسقف على شكل كوابيل، وبعدها أوضة دفن، وما اتلقاش أي أثر لدفنة. والمدخل التاني بيبدأ عالي في الوش الغربي وبيوصل لأوضة تانية حجرها خشن ولسه عليه بقع جبس فوق شقوق قديمة. وفيه حجر في الأوضة دي عليه حروف اسم سنفرو، وده اللي ربط الهرم بيه، وتابوت ما اتلقاش."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bent_Pyramid"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Red Pyramid is 105 metres high on a base of 220 metres, at 43 degrees, which makes it the largest of the Dahshur pyramids and the third largest in Egypt after the two at Giza. How long it took is a live disagreement over the same evidence: the quarry marks left at different stages of the work. Rainer Stadelmann reads them as about 17 years; Rolf Krauss reads the same marks as 10 or 11, and John Romer supported that.",
+            "ar": "الهرم الأحمر ارتفاعه 105 متر على قاعدة 220 متر، بزاوية 43 درجة، وده بيخليه أكبر أهرامات دهشور والتالت في مصر بعد الاتنين اللي في الجيزة. ومدة بنائه خلاف قايم على نفس الدليل: علامات المحجر اللي اتسابت في مراحل الشغل. راينر شتادلمان بيقراها على إنها حوالي 17 سنة؛ ورولف كراوس بيقرا نفس العلامات على إنها من 10 ل11 سنة، وجون رومر كان مع التقدير ده."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Red_Pyramid"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Middle Kingdom is the second layer of the site and it is easy to walk past. Amenemhat II built the White Pyramid here, which has fared badly because of how it was filled, and stone was taken from it later. Senusret III's pyramid had galleries underneath for two of his daughters, and the tombs of royal women found beside it held jewellery described as the best metalwork of the period. Amenemhat III's Black Pyramid is the most imposing of the group after the two big ones, and its polished granite capstone is in the Egyptian Museum in Cairo, not here. A 13th Dynasty pyramid, that of Ameny Qemau, is the one excavated so far of several from that period.",
+            "ar": "الدولة الوسطى هي الطبقة التانية في الموقع، وسهل تعديها وانت ماشي. أمنمحات التاني بنى هنا الهرم الأبيض، وحالته وحشة بسبب طريقة حشوه، والحجر اتاخد منه بعد كده. وهرم سنوسرت التالت كان تحته سراديب لبنتين من بناته، والمقابر الملكية اللي اتلقت جنبه كان فيها حلي بتوصفها المصادر على إنها أحسن شغل معادن في الفترة دي. والهرم الأسود بتاع أمنمحات التالت هو الأضخم في المجموعة بعد الاتنين الكبار، وقمته من الجرانيت المصقول موجودة في المتحف المصري في القاهرة مش هنا. وفيه هرم من الأسرة التالتة عشر، بتاع أميني قماو، هو اللي اتحفر لحد دلوقتي من كام واحد من الفترة دي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Dahshur"
+          ]
+        },
+        {
+          "text": {
+            "en": "Whether you can go inside is a dated question, not a permanent fact. The Bent Pyramid was opened to visitors in July 2019 for the first time since 1965, with a narrow tunnel of about 79 metres leading to two chambers, and the small side pyramid beside it, assumed to be for Sneferu's wife Hetepheres, was opened at the same time after its excavation in 1956. That is the state as reported then. Check the current position before you plan a day around going in.",
+            "ar": "الدخول من جوّه سؤال بيتغير، مش حقيقة دايمة. الهرم المنحني اتفتح للزوار في يوليو 2019 لأول مرة من 1965، بنفق ضيق طوله حوالي 79 متر بيوصل لأوضتين، والهرم الجانبي الصغير جنبه، اللي غالبًا اتبنى لهتبس زوجة سنفرو، اتفتح في نفس الوقت بعد حفره سنة 1956. دي الحالة زي ما اتقالت وقتها. راجع الوضع الحالي قبل ما ترتب يوم كامل على الدخول."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bent_Pyramid"
+          ]
+        }
       ]
     },
     "nearby": {
