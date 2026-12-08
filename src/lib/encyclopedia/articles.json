@@ -15277,18 +15277,115 @@
   },
   "bubastis": {
     "history": {
-      "en": "Tell Basta preserves the remains of Bubastis, a major center of worship for the goddess Bastet. The ancient city lies within the modern Zagazig area.",
-      "ar": "تل بسطة فيه بقايا مدينة بوباستيس، اللي كانت مركز مهم لعبادة الإلهة باستت. المدينة القديمة موجودة ضمن منطقة الزقازيق الحالية.",
-      "sources": [
+      "en": "Bubastis, Tell Basta in Arabic, is a Delta city that was the capital of its own nome and, for about two centuries, of Egypt. It sits on the eastern side of the old Pelusiac branch of the Nile, in the suburbs of Zagazig, and it began as a settlement at the end of the fourth millennium BC. Its god was Bastet, and the city's Egyptian name, Per-Bast, means the house of Bast.\n\nThe city grew because of two things: the river and the road east. Sitting near the entrance to the Wadi Tumilat, it was a staging point for trade and for military expeditions toward Sinai and the Levant, and it kept that role from the Middle Kingdom into the New Kingdom. Amenhotep II left a red granite relief there, Ramesses II expanded the temple of Bastet and set up colossal statues including one of Queen Meritamun, and the temple's red granite carries his cartouches in quantity. In the Twenty-second Dynasty, after Shoshenq I took the throne in 943 BC, Bubastis became a royal residence and reached its height.\n\nIt declined after the Persian conquest of 525 BC, when its walls were dismantled, and it went on declining while remaining a bishopric into the fifth century. What makes the site unusual for a visitor is that its most famous description was written by someone who saw it standing: Herodotus, in the fifth century BC, describes a temple in the middle of a city that had been raised around it, ringed by water, with a grove inside the wall and a paved road to the temple of Hermes.",
+      "ar": "بوباستيس، أو تل بسطة بالعربي، مدينة في الدلتا كانت عاصمة مقاطعتها وخدت فترة حوالي قرنين عاصمة لمصر. هي على الناحية الشرقية من فرع النيل البيلوزيوم القديم، في ضواحي الزقازيق، وبدأت كتجمّع سكني في آخر الألفية الرابعة قبل الميلاد. إلهها كان باستت، واسمها المصري بر باست معناه بيت باست.\n\nالمدينة كبرت بسبب حاجتين: النهر والطريق الشرقي. موقعها قريب من مدخل وادي الطميلات خلاها محطة للتجارة وللحملات العسكرية ناحية سينا والشام، وفضلت في الدور ده من الدولة الوسطى لحد الدولة الحديثة. أمنحتب التاني ساب فيها نقش جرانيت أحمر، ورمسيس التاني وسّع معبد باستت ونصب تماثيل ضخمة منها واحدة للملكة مريت آمون، وجرانيت المعبد الأحمر فيه خراطيشه بكثرة. وفي الأسرة التانية والعشرين، بعد ما شوشنق الأول مسك الحكم سنة 943 قبل الميلاد، بوباستيس بقت مقر ملكي ووصلت قمتها.\n\nوهي ضعفت بعد الفتح الفارسي سنة 525 قبل الميلاد، لما أسوارها اتشالت، وفضلت بتضعف وهي لسه كرسي أسقفية لحد القرن الخامس. واللي يخلي الموقع غريب بالنسبة للزائر إن أشهر وصف ليه كتبه واحد شافه واقف: هيرودوت، في القرن الخامس قبل الميلاد، بيوصف معبد في وسط مدينة اترفعت حواليه، ومحاط بالمياه، وجواه حرم فيه شجر، وطريق مرصوف بيوصل لمعبد هرمس، وقال إنه أحلى معبد في مصر، وده الوصف اللي لسه بيتقرا لحد دلوقتي كأهم حاجة مكتوبة عن شكل المكان وهو واقف.",
+      "source_urls": [
         "https://en.wikipedia.org/wiki/Bubastis"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Bastet is the reason the city exists in the record. She was shown as a lioness before the first millennium BC and only later took the cat form, and Bubastis became the main place in Egypt where cats were mummified and buried. The cat cemetery is the find the site is known for, and it is the same animal that turns up on the city's later coins and in its Greek name.",
+            "ar": "باستت هي سبب وجود المدينة في السجل. كانت بتتصور لبؤة قبل الألفية الأولى قبل الميلاد، وبعدين بس خدت شكل القطة، وبوباستيس بقت المكان الأساسي في مصر لتحنيط القطط ودفنها. جبانة القطط هي الاكتشاف اللي الموقع معروف بيه، وهي نفس الحيوان اللي بيظهر على عملات المدينة المتأخرة وفي اسمها اليوناني."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bubastis"
+          ]
+        },
+        {
+          "text": {
+            "en": "Herodotus describes the temple as the pleasantest in Egypt, and his account is specific enough to check against the ground: two canals branching from the river and running to the entrance without joining, a wall with sculpture all round, a grove of tall trees inside it, and a stone road about three stadia long leading east through the market. Excavators have treated his plan as matching the shape of the ruins.",
+            "ar": "هيرودوت بيوصف المعبد إنه أحلى معبد في مصر، ووصفه محدد لدرجة إنه يتقاس على الأرض: ترعتين بتتفرعوا من النهر ويمشوا لحد المدخل من غير ما يتلاقوا، وسور حواليه منحوت، وجواه حرم فيه شجر طويل، وطريق حجري طوله حوالي تلات ستاديات بيطلع شرق وسط السوق. علماء الحفر اعتبروا تخطيطه مطابق لشكل الخرايب."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bubastis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The temple that stands today is mostly later work on older foundations. Middle Kingdom blocks and strata show that Amenemhat I and Senusret III contributed to or renovated the sanctuary, and the red granite in the walls is largely Ramesside, which is why Ramesses II's cartouches are everywhere in the stone.",
+            "ar": "المعبد اللي واقف النهارده أغلبُه شغل متأخر على أساسات أقدم. حجر وطبقات من الدولة الوسطى بيبينوا إن أمنمحات الأول وسنوسرت التالت ساهموا في الحرم أو جدّدوه، والجرانيت الأحمر اللي في الحوائط أغلبُه رعمسي، وعشان كده خراطيش رمسيس التاني في الحجر في كل حتة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bubastis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The city was a gate, not a backwater. From the Middle Kingdom to the New Kingdom it sat near the entrance to the Wadi Tumilat, on the road to Sinai and the Levant, and it was the capital of the eighteenth nome of Lower Egypt. Psamtik I later settled his Ionian and Carian mercenaries on land immediately south of it, and the Canal of the Pharaohs, begun by Necho II and never finished by him, started on its northern side.",
+            "ar": "المدينة كانت بوابة مش مكان جانبي. من الدولة الوسطى للدولة الحديثة كانت قريبة من مدخل وادي الطميلات، على طريق سينا والشام، وكانت عاصمة المقاطعة التمنتاشر في الوجه البحري. وبعدها بزمن، بسماتيك الأول سكّن مرتزقته الأيونيين والكاريين في أرض جنوبها على طول، وقناة الفراعنة اللي نكاو التاني بدأها وما كملهاش بدأت من ناحيتها الشمالية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bubastis"
+          ]
+        },
+        {
+          "text": {
+            "en": "Work at the site is current, not historical. The tomb of the late New Kingdom vizier Iuty was found in the nobles' cemetery in December 1964, a well preserved copy of the Canopus Decree turned up in the city in March 2004, and the German-Egyptian Tell Basta Project has been excavating since 2008.",
+            "ar": "الشغل في الموقع مستمر مش حكاية قديمة. مقبرة الوزير إيوتي من آخر الدولة الحديثة اتلقت في جبانة النبلاء في ديسمبر 1964، ونسخة محفوظة كويس من مرسوم كانوبوس طلعت في المدينة في مارس 2004، ومشروع تل بسطة الألماني المصري بيحفر من سنة 2008."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bubastis"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "The ancient city associated with the cult of the goddess Bastet.",
-      "ar": "المدينة القديمة اللي ارتبطت بعبادة باستت.",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Bubastis",
-        "https://www.sis.gov.eg/Story/68564?lang=en-us"
+      "en": "Bubastis is a field of foundations and low walls inside the spread of Zagazig, with almost nothing standing to full height. Read it as a plan and as a story: the temple enclosure, the water that once ringed it, the cat burials that made it famous, and a description by Herodotus that you can still follow on the ground.",
+      "ar": "بوباستيس أرض أساسات وحوائط واطية جوه امتداد الزقازيق، وتقريبًا مفيش حاجة واقفة بطولها. اقراها كتخطيط وكحكاية: حرم المعبد، والمياه اللي كانت حواليه، ودفنات القطط اللي شهرّته، ووصف هيرودوت اللي لسه ينفع تمشي عليه على الأرض.",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Bubastis"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start with the temple enclosure and its line of approach. The paved road Herodotus describes ran east through the market toward the temple of Hermes, and the temple sat in the middle of a city that had been raised around it, which is why the ruins read as a hollow rather than a mound.",
+            "ar": "ابدأ بحرم المعبد وخط الدخول بتاعه. الطريق المرصوف اللي هيرودوت بيوصفه كان طالع شرق وسط السوق ناحية معبد هرمس، والمعبد كان في وسط مدينة اترفعت حواليه، وعشان كده الخرايب بتتقري كحفرة مش كتلة عالية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bubastis"
+          ]
+        },
+        {
+          "text": {
+            "en": "Look for the water. Two canals branched from the river and ran to the entrance without meeting, each about a hundred feet wide with trees along the banks, and the temple was ringed by water except at the entrance. Nothing of the canals runs today, so the ground is the only evidence of them.",
+            "ar": "دوّر على المياه. ترعتين كانوا بيتفرعوا من النهر ويمشوا للمدخل من غير ما يتلاقوا، عرض كل واحدة حوالي مية قدم وعلى حافتها شجر، والمعبد كان محاط بالمياه إلا عند المدخل. مفيش حاجة من الترع بتجري النهارده، فالأرض هي الدليل الوحيد عليها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bubastis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The cat burials are the find that made the site famous, and they are not on display in the ruins. What the ground gives you is where they were, in the cemetery areas of a city that was the principal depot in Egypt for cat mummies. Expect foundations, granite blocks and open ground rather than a reconstructed temple.",
+            "ar": "دفنات القطط هي الاكتشاف اللي شهر الموقع، وهي مش معروضة في الخرايب. اللي الأرض بتديهولك هو مكانها، في مناطق الجبانة في مدينة كانت المستودع الأساسي في مصر لمومياوات القطط. استنى أساسات وحجر جرانيت وأرض مفتوحة، مش معبد معاد بنائه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bubastis"
+          ]
+        },
+        {
+          "text": {
+            "en": "Read the granite twice. The red granite in the temple walls is Ramesside stone with Ramesses II's cartouches on it, and the colossal statue of Queen Meritamun is the site's best known find. That makes the walls a record of one reign's building programme rather than of the city's whole life.",
+            "ar": "اقرا الجرانيت مرتين. الجرانيت الأحمر في حوائط المعبد حجر رعمسي وعليه خراطيش رمسيس التاني، وتمثال الملكة مريت آمون الضخم هو أشهر اكتشاف في الموقع. وده بيخلي الحوائط سجل لبرنامج بناء ملك واحد مش لحياة المدينة كلها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bubastis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The festival is the part of Bubastis that survives in books. Herodotus describes barges full of men and women playing pipes and cymbals down the river, women mocking the women of riverside towns, and more wine drunk at the feast than in all the rest of the year, and he puts the crowd at as many as seven hundred thousand pilgrims.",
+            "ar": "المهرجان هو الجزء اللي فضل من بوباستيس في الكتب. هيرودوت بيوصف مراكب مليانة رجالة وستات بيعزفوا على الناي والصنوج في النهر، وستات بيستظرفوا على ستات البلدان اللي على الشط، وخمرة في العيد أكتر من باقي السنة كلها، وبيقول إن الزحمة وصلت لسبعمية ألف حاج."
+          },
+          "note": {
+            "en": "Not settled: the figure of seven hundred thousand pilgrims is Herodotus's own, given without a source and repeated ever since because he is the only writer who describes the festival. No modern count supports or refutes it, and the number is quoted here as his estimate, not as a fact about the city.",
+            "ar": "غير محسوم: رقم السبعمية ألف حاج هو رقم هيرودوت نفسه، قاله من غير مصدر واتكرر من ساعتها لأنه الكاتب الوحيد اللي وصف المهرجان. مفيش إحصاء حديث يأكده أو ينفيه، والرقم مذكور هنا كتقديره هو، مش كحقيقة عن المدينة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bubastis"
+          ]
+        }
       ]
     },
     "wear": [
@@ -15326,7 +15423,7 @@
         "https://en.wikipedia.org/wiki/Zagazig"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-08",
     "eat": [
       {
         "name": {
