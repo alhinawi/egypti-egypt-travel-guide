@@ -32280,18 +32280,119 @@
   },
   "tuna-el-gebel": {
     "history": {
-      "en": "Tuna el-Gebel served as the burial ground of ancient Hermopolis. It preserves a long funerary landscape, used particularly during the Ptolemaic period and continuing into Roman times.",
-      "ar": "تونا الجبل كانت جبانة هرموبوليس القديمة. فيها تاريخ طويل للدفن، وكان استخدامها واسع خصوصًا في العصر البطلمي واستمر للعصر الروماني.",
-      "sources": [
+      "en": "Tuna el-Gebel, at the edge of the desert in Minya, was the cemetery of Khmun, the city the Greeks called Hermopolis Magna and whose god was Thoth. It is the largest known Greco-Roman necropolis in Egypt, in use from the New Kingdom into the Roman period, with its heaviest use in the Ptolemaic period.\n\nThe site begins earlier than its fame suggests. There is at least one temple from the reign of Amenhotep III, and a small number of New Kingdom tombs, and in the Late Period the necropolis was mostly an animal cemetery: underground galleries filled with mummified ibises and baboons, the animals of Thoth, along with bird mummies of many kinds. In the late fourth century BC, two brothers who were priests of Thoth, Petosiris and Djed-Thoth-iu-ef-ankh, built the first of the large tombs, and Petosiris put his two hundred metres south of the animal galleries, beside a temple of Thoth.\n\nWhat followed is a record of how a cemetery changes with money. The early Ptolemaic tombs are large blocks with reliefs and smooth faces; later ones use smaller stones and rougher surfaces; mudbrick arrives, then in the Roman period cheaper material and upper storeys to fit more people, and some stone tombs end up as mass graves. The people buried there were mostly Egyptian while the burial style became steadily more Greek, and mummification stayed popular even as mummies moved out of hidden galleries onto the floor and finally into open display.",
+      "ar": "تونة الجبل، على حافة الصحراء في المنيا، كانت جبانة خمون، المدينة اللي اليونانيين سموها هيرموبوليس ماجنا وإلهها تحوت. وهي أكبر جبانة يونانية رومانية معروفة في مصر، واستخدمت من الدولة الحديثة لحد العصر الروماني، وأكتر استخدامها كان في العصر البطلمي.\n\nوالموقع أقدم من شهرته. فيه على الأقل معبد من عهد أمنحتب التالت، وعدد صغير من مقابر الدولة الحديثة، وفي العصر المتأخر كانت الجبانة في الأساس جبانة حيوانات: ممرات تحت الأرض مليانة أبو منجل وقردة بابون محنطة، حيوانات تحوت، ومعاهم مومياوات طيور من أنواع كتير. وفي آخر القرن الرابع قبل الميلاد، أخين كانوا كهنة لتحوت، بيتوزيريس وجد-تحوت-إي-إف-عنخ، بنوا أول المقابر الكبيرة، وبيتوزيريس حط مقبرته على بعد ميتين متر جنوب ممرات الحيوانات، جنب معبد تحوت.\n\nواللي بعد كده سجل لطريقة تغيّر الجبانة مع الفلوس. مقابر البطالمة الأولى بلوكات كبيرة بنقوش ووشوش ناعمة؛ واللي بعدها حجر أصغر ووشوش خشنة؛ والطوب اللِبِن دخل، وبعدين في العصر الروماني خامة أرخص وأدوار فوق بعضها عشان تشيل ناس أكتر، وبعض مقابر الحجر بقت مقابر جماعية. والناس اللي اتدفنوا كانوا في الأغلب مصريين، وأسلوب الدفن بقى يوناني أكتر مع الوقت، والتحنيط فضل شائع حتى لما المومياوات طلعت من الممرات المستخبية على الأرض وفي الآخر للعرض المكشوف.",
+      "source_urls": [
         "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The oldest standing building at the site is a temple from the reign of Amenhotep III, the eighteenth-dynasty king whose name is on so much of Middle Egypt. It may have been dedicated to the king himself, to Thoth, or to both with other local gods, and the ambiguity is in the monument rather than in the reporting.",
+            "ar": "أقدم مبني واقف في الموقع معبد من عهد أمنحتب التالت، ملك الأسرة التمنتاشر اللي اسمه على حاجات كتير في مصر الوسطى. وممكن يكون مكرّس للملك نفسه، أو لتحوت، أو للاتنين مع آلهة محلية تانية، والغموض في الأثر نفسه مش في اللي اتكتب عنه."
+          },
+          "note": {
+            "en": "Not settled: the dedication of the Amenhotep III temple is described as uncertain, and the candidates are the king, Thoth, and other local gods together. Nobody has settled it, so the page gives the candidates rather than picking one.",
+            "ar": "غير محسوم: إهداء معبد أمنحتب التالت موصوف بأنه غير مؤكد، والاحتمالات هي الملك، أو تحوت، أو الاتنين مع آلهة محلية. محدش حسمها، فالصفحة بتقول الاحتمالات بدل ما تختار واحد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
+          ]
+        },
+        {
+          "text": {
+            "en": "The first of the large tombs were built in the late fourth century BC by two brothers who were priests of Thoth, Petosiris and Djed-Thoth-iu-ef-ankh. Petosiris put his two hundred metres south of the animal galleries, next to a temple of Thoth, and his is the one that became famous; his brother's name survives mostly because it is written beside his.",
+            "ar": "أول المقابر الكبيرة بناها في آخر القرن الرابع قبل الميلاد أخين كانوا كهنة لتحوت، بيتوزيريس وجد-تحوت-إي-إف-عنخ. وبيتوزيريس حط مقبرته على بعد ميتين متر جنوب ممرات الحيوانات، جنب معبد تحوت، ومقبرته هي اللي بقت مشهورة؛ واسم أخوه فضل أكتر عشان مكتوب جنبه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
+          ]
+        },
+        {
+          "text": {
+            "en": "The tombs read as a record of what money could buy. Early Ptolemaic tombs are large blocks with reliefs and smooth faces; later ones use smaller stones and deliberately rough surfaces; mudbrick appears alongside stone and continues into the Roman period. Some tombs are pillars, too narrow to hold a body, with niches for urns, and the burial underneath where there is one. Stone tombs were for people with money.",
+            "ar": "المقابر بتتقري كسجل للي الفلوس كانت بتجيبه. مقابر البطالمة الأولى بلوكات كبيرة بنقوش ووشوش ناعمة؛ واللي بعدها حجر أصغر ووشوش خشنة عن قصد؛ والطوب اللِبِن ظهر جنب الحجر وفضل للعصر الروماني. وفيه مقابر على شكل أعمدة، ضيقة أكتر من إنها تشيل جسم، وفيها تجاويف للأواني، والدفن تحتيهم لو موجود. ومقابر الحجر كانت للي معاه فلوس."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
+          ]
+        },
+        {
+          "text": {
+            "en": "The people buried at Tuna el-Gebel were mostly Egyptian, and the burial style became steadily more Greek. Early burials hid the mummies in underground galleries, later ones put them on the floor, and finally on open display. Mummification itself stayed popular throughout, which is why a Greek-looking cemetery is full of Egyptian bodies.",
+            "ar": "الناس اللي اتدفنوا في تونة الجبل كانوا في الأغلب مصريين، وأسلوب الدفن بقى يوناني أكتر مع الوقت. الدفنات الأولى كانت تخبي المومياوات في ممرات تحت الأرض، واللي بعدها حطتها على الأرض، وفي الآخر للعرض المكشوف. والتحنيط نفسه فضل شائع طول الوقت، وعشان كده جبانة بشكل يوناني مليانة أجساد مصرية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
+          ]
+        },
+        {
+          "text": {
+            "en": "The site has a modern paper trail as well as an ancient one. The standard study of the Petosiris necropolis is K. Lembke's, published in 2010, and the paint on Petosiris's reliefs was analysed and published by Shaaban Abdelaal in 2018, which is where the pigment list comes from. Excavation has not stopped: the 2019 and 2020 finds came from Egyptian missions working the same ground.",
+            "ar": "الموقع ليه أثر ورقي حديث زي ما ليه أثر قديم. الدراسة المرجعية عن جبانة بيتوزيريس هي دراسة ك. ليمبكه اللي اتنشرت سنة 2010، والألوان اللي على نقوش بيتوزيريس اتحللت واتنشرت على إيد شعبان عبدالعال سنة 2018، ومنها جت قايمة الأصباغ. والحفر ما وقفش: اكتشافات 2019 و2020 جت من بعثات مصرية شغالة على نفس الأرض."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "An ancient necropolis associated with the city of Hermopolis.",
-      "ar": "جبانة أثرية مرتبطة بمدينة الأشمونين القديمة.",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Tuna_el-Gebel",
-        "https://tourism.minya.gov.eg/about-us"
+      "en": "Tuna el-Gebel is a desert cemetery with rock-cut and built tombs, underground galleries for animal mummies, and a few buildings that still stand, in open ground in Minya Governorate. It is read tomb by tomb rather than as one monument, and the two things worth the trip are the tomb of Petosiris and the chapel of Isadora.",
+      "ar": "تونة الجبل جبانة صحراوية فيها مقابر محفورة ومبنية، وممرات تحت الأرض لمومياوات الحيوانات، وكام مبني لسه واقف، في أرض مفتوحة في محافظة المنيا. بتتقري مقبرة مقبرة مش أثر واحد، والحاجتين اللي يستاهلوا المشوار هما مقبرة بيتوزيريس ومقام إيزادورا.",
+      "items": [
+        {
+          "text": {
+            "en": "The tomb of Petosiris is the earliest full tomb in the necropolis and the most elaborate: large stone blocks, high-quality reliefs, and underground galleries. Chemical analysis of the paint found red, yellow, black, blue and green pigments, sometimes mixed into other colours. In the third and second centuries BC it was a place of pilgrimage, and visitors left inscriptions in Greek on it.",
+            "ar": "مقبرة بيتوزيريس هي أقدم مقبرة كاملة في الجبانة وأفخمها: بلوكات حجر كبيرة، ونقوش على مستوى عالي، وممرات تحت الأرض. وتحليل كيميائي للألوان لقى أحمر وأصفر وأسود وأزرق وأخضر، وساعات مخلوطة عشان تطلع ألوان تانية. وفي القرنين التالت والتاني قبل الميلاد كانت مكان زيارة، والزوار سابوا عليها كتابات باليوناني."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
+          ]
+        },
+        {
+          "text": {
+            "en": "The animal galleries are the part of the site that explains its size. Ibises and baboons were mummified by the thousand for Thoth, with bird mummies of every kind, and they were buried in underground galleries rather than in tombs with names on them. The animals were probably bred nearby for the purpose, which is an inference from the volume rather than something the site states.",
+            "ar": "ممرات الحيوانات هي الجزء اللي يفسر حجم الموقع. أبو منجل والقردة البابون اتحنطوا بالآلاف لتحوت، ومعاهم مومياوات طيور من كل نوع، واتدفنوا في ممرات تحت الأرض مش في مقابر عليها أسماء. والحيوانات غالبًا كانت بتتربى قريب مخصوص عشان كده، وده استنتاج من الكمية مش حاجة الموقع بيقولها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
+          ]
+        },
+        {
+          "text": {
+            "en": "The chapel of Isadora is the building most visitors photograph. She was a young woman of Hermopolis in the reign of Antoninus Pius, in the second century AD, and she drowned crossing the Nile; her father built the tomb and had a poem of ten lines cut into it in Greek elegiac couplets, and a cult grew around the grave. Her mummified body is still there, in glass, in the building.",
+            "ar": "مقام إيزادورا هو المبني اللي أغلب الزوار بيصوّروه. كانت بنت من هيرموبوليس في عهد أنطونينوس بيوس، في القرن التاني الميلادي، وغرقت وهي بتعدي النيل؛ وأبوها بنى المقبرة وقصّ عليها قصيدة عشر سطور باليوناني، وقامت حوالين القبر عبادة. وجسدها المحنط لسه هناك، في ازاز، جوه المبني."
+          },
+          "note": {
+            "en": "Not settled: the story of Isadora is known from the poem and inscriptions in her own tomb, published by Paul Graindor in 1932, and from nothing else. The elopement, the soldier from Antinoopolis and the disapproving father are the monument's account of her, which is her father's account. No independent version survives, and the page repeats the story as the tomb tells it.",
+            "ar": "غير محسوم: حكاية إيزادورا معروفة من القصيدة والكتابات اللي في مقبرتها هي، واللي نشرها بول جريندور سنة 1932، ومن مفيش مصدر تاني. الهروب وجندي أنتينوبوليس والأب اللي مش موافق هي رواية الأثر عنها، يعني رواية أبوها. مفيش نسخة مستقلة فضلت، والصفحة بتحكي الحكاية زي ما المقبرة بتحكيها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
+          ]
+        },
+        {
+          "text": {
+            "en": "The cemetery is a lesson in how tombs get reused. Petosiris's own tomb was holding other people's mummies by the late Ptolemaic period, second storeys were built on top of older tombs, and in the Roman period some stone tombs were used as mass graves. Expect secondary burials wherever you look, not one body per chamber.",
+            "ar": "الجبانة درس في إعادة استخدام المقابر. مقبرة بيتوزيريس نفسها كانت شايلة مومياوات ناس تانية في آخر العصر البطلمي، وأدوار تانية اتبنت فوق مقابر أقدم، وفي العصر الروماني بعض مقابر الحجر استخدمت كمقابر جماعية. استنى دفنات تانية في كل حتة، مش جسم واحد لكل أوضة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
+          ]
+        },
+        {
+          "text": {
+            "en": "The site is still being dug. In February 2019 Egyptian archaeologists found fifty mummy collections in linen, stone coffins and wooden sarcophagi of the Ptolemaic period, twelve of them children, in four chambers nine metres down. In January 2020 a mission headed by Mustafa Waziri reported collective graves of senior officials and high priests of Thoth, with twenty coffins including five carved limestone anthropoid sarcophagi.",
+            "ar": "الموقع لسه بيتحفر. في فبراير 2019 علماء آثار مصريين لقوا خمسين مجموعة مومياوات في كتان وتوابيت حجر وتوابيت خشب من العصر البطلمي، اتناشر منهم أطفال، في أربع أوض على عمق تسعة متر. وفي يناير 2020 بعثة برياسة مصطفى وزيري قالت إنها لقت مقابر جماعية لكبار الموظفين وكهنة تحوت الكبار، وفيها عشرين تابوت منهم خمسة توابيت حجر جيري منحوتة بشكل آدمي وعليها كتابة هيروغليفية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
       ]
     },
     "weather": {
@@ -32330,7 +32431,7 @@
         ]
       }
     ],
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-08",
     "eat": [
       {
         "name": {
