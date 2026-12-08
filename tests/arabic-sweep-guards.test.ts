@@ -11,3 +11,7 @@ import articleData from'../src/lib/encyclopedia/articles.json';
 const articleArabic:(string[])=(()=>{const out:string[]=[];const walk=(o:any,id:string)=>{if(Array.isArray(o))return o.forEach(v=>walk(v,id));if(o&&typeof o==='object')for(const[k,v]of Object.entries(o)){if(k==='ar'&&typeof v==='string')out.push(id+': '+v);else walk(v,id)}};for(const[id,a]of Object.entries(articleData as any))walk(a,id);return out})();
 test('no place-article Arabic writes a hyphen next to a digit',()=>{for(const s of articleArabic)assert.doesNotMatch(s,/\d-|-\d/,'hyphen beside a digit in '+s.slice(0,80))});
 test('the place-article Arabic guard actually has articles to read',()=>{assert.ok(articleArabic.length>2000,'only '+articleArabic.length+' Arabic strings collected')});
+
+import{readFileSync as readSrc,readdirSync as lsSrc}from'node:fs';
+const srcArabic:(string[])=(()=>{const out:string[]=[];const files:string[]=[];const walk=(d:string)=>{for(const e of lsSrc(d,{withFileTypes:true})){const p=d+'/'+e.name;if(e.isDirectory())walk(p);else if(/\.(json|ts|tsx)$/.test(e.name))files.push(p)}};walk('src/lib');for(const f of files){const t=readSrc(f,'utf8');for(const m of t.matchAll(/"[^"\n]*"/g)){const v=m[0];if(/[\u0600-\u06FF]/.test(v))out.push(f+': '+v)}}return out})();
+test('no Arabic string anywhere under src/lib writes a hyphen next to a digit',()=>{assert.ok(srcArabic.length>2000,'only '+srcArabic.length+' Arabic strings scanned');for(const s of srcArabic)assert.doesNotMatch(s,/\d-|-\d/,'hyphen beside a digit in '+s.slice(0,90))});
