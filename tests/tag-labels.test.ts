@@ -1,0 +1,6 @@
+import{test}from'node:test';import assert from'node:assert/strict';import{vibeNames,eraNames,regions}from'../src/lib/encyclopedia';import{categoryNames}from'../src/lib/data';
+const maps:Record<string,Record<string,{en:string;ar:string}>>={vibeNames,eraNames,regions,categoryNames};
+test('the historic chip says historic, not "in the middle of history"',()=>{assert.equal(vibeNames.historic.ar,'تاريخي');assert.equal(vibeNames.historic.en,'Historic')});
+test('no label map borrows the Luxor kicker phrase',()=>{for(const[k,m]of Object.entries(maps))for(const[key,v]of Object.entries(m))assert.ok(!v.ar.includes('وسط التاريخ'),`${k}.${key} says وسط التاريخ`) });
+test('every tag and chip label carries both languages and is not a copy of the English',()=>{for(const[k,m]of Object.entries(maps))for(const[key,v]of Object.entries(m)){assert.ok(v.en.trim().length>1,`${k}.${key} en`);assert.ok(v.ar.trim().length>1,`${k}.${key} ar`);assert.notEqual(v.ar,v.en,`${k}.${key} ar is the English string`);assert.doesNotMatch(v.ar,/[A-Za-z]{2,}/,`${k}.${key} ar carries Latin letters`)}});
+test('no Arabic chip label uses a hyphenated range or tatweel',()=>{for(const m of Object.values(maps))for(const v of Object.values(m)){assert.ok(!v.ar.includes('\u0640'));assert.doesNotMatch(v.ar,/\d-|-\d/)}});
