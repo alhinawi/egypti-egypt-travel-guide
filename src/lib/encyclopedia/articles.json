@@ -15366,18 +15366,115 @@
   },
   "tanis": {
     "history": {
-      "en": "Tanis, now San al-Hagar, was a royal capital during the Twenty-first and Twenty-second Dynasties. Its location was once connected with a Nile branch that has since silted up.",
-      "ar": "تانيس، اللي هي صان الحجر، كانت عاصمة ملكية في الأسرتين الحادية والعشرين والتانية والعشرين. موقعها كان مرتبط بفرع قديم للنيل اتردم بالطمي مع الوقت.",
-      "sources": [
+      "en": "Tanis, San al-Hagar in Arabic, is a city of the northeastern Delta that became the capital of Egypt in the Twenty-first and Twenty-second Dynasties, and almost everything a visitor sees there arrived from somewhere else. It sits on the Tanitic branch of the Nile, which silted up long ago, and the site is unattested before the Nineteenth Dynasty, when it was the seat of a Delta nome. It enters the record properly in the Twentieth Dynasty as the home town of Smendes, who would become the first king of the Twenty-first Dynasty.\n\nThe move happened because the river moved. When the Pelusiac branch silted up, the royal residence at Pi-Ramesses was abandoned and its harbour became unusable, and Tanis took over as the seat of power. The kings of the Twenty-first and Twenty-second Dynasties built the Great Temple of Amun-Ra here, with smaller temples to Mut and Khonsu, and they set up a royal necropolis that replaced the Valley of the Kings. To build it they reused what was standing at Pi-Ramesses: blocks, statues, obelisks and stelae were hauled over and set up again, which is why the site carries so many cartouches of Ramesses II and Merenptah and why excavators spent decades believing Tanis and Pi-Ramesses were the same city.\n\nAfter the Twenty-second Dynasty the court moved on and Tanis became a provincial capital, then had a building phase from the Thirtieth Dynasty into the Ptolemaic period, stayed inhabited until Roman times, and in Late Antiquity was a bishopric. The reason the site matters to anyone outside Egyptology is what came out of the ground in 1939 and 1940: the tombs of Psusennes I, Amenemope and Shoshenq II, opened intact, which are the only royal pharaonic burials ever found undisturbed.",
+      "ar": "تانيس، أو صان الحجر بالعربي، مدينة في شرق الدلتا بقت عاصمة مصر في الأسرتين الحادية والعشرين والتانية والعشرين، وتقريبًا كل حاجة الزائر بيشوفها هناك جت من مكان تاني. هي على فرع النيل التانيتي اللي اتردم من زمان، والموقع نفسه مش مذكور قبل الأسرة التسعتاشر، لما كان مقر مقاطعة في الدلتا. ودخل السجل بجد في الأسرة العشرين كمسقط رأس سمندس، اللي بقى أول ملوك الأسرة الحادية والعشرين.\n\nالنقلة حصلت لأن النيل اتغير. لما فرع البيلوزيوم اتردم، الإقامة الملكية في بر رمسيس اتهجرت وميناها بقى مش نافع، وتانيس خدت مكانها كمركز سلطة. وملوك الأسرة الحادية والعشرين والتانية والعشرين بنوا هنا معبد آمون رع الكبير، ومعابد أصغر لموت وخونسو، وعملوا جبانة ملكية حلت محل وادي الملوك. وعشان يبنوا، استخدموا اللي كان واقف في بر رمسيس: حجر وتماثيل ومسلات ولوحات اتشالت واتنصبت تاني، وعشان كده الموقع فيه خراطيش كتير لرمسيس التاني ومرنبتاح، وعشان كده كمان علماء الحفر قعدوا عشرات السنين فاكرين إن تانيس وبر رمسيس مدينة واحدة.\n\nوبعد الأسرة التانية والعشرين البلاط مشي وتانيس بقت عاصمة إقليم، وبعدها كان فيها مرحلة بناء من الأسرة التلاتين للعصر البطلمي، وفضلت مسكونة لحد العصر الروماني، وفي العصور المتأخرة كانت كرسي أسقفية. والسبب اللي يخلي الموقع يهم حد بره علم المصريات هو اللي طلع من الأرض سنة 1939 و1940: مقابر بسوسنس الأول وأمنمؤبت وشوشنق التاني، اتفتحت سليمة، وهي المقابر الملكية المصرية الوحيدة اللي اتلقت من غير ما حد يلمسها.",
+      "source_urls": [
         "https://en.wikipedia.org/wiki/Tanis"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The royal tombs are the reason Tanis is known. Pierre Montet found the necropolis in 1939, and the burials of Psusennes I, Amenemope and Shoshenq II were opened intact in 1939 and 1940, with their gold masks, jewellery and lapis lazuli still in place. The bodies had decayed to skeletons, unlike the royal mummies of the Theban tombs, but nothing had been robbed. That is the whole point of the site: Tutankhamun's tomb had been entered in antiquity, and these had not.",
+            "ar": "المقابر الملكية هي سبب شهرة تانيس. بيير مونتي لقى الجبانة سنة 1939، ومقابر بسوسنس الأول وأمنمؤبت وشوشنق التاني اتفتحت سليمة سنة 1939 و1940، وأقنعتها الدهب والحلي واللازورد لسه في مكانها. الأجساد كانت بقت هياكل عظمية، على عكس المومياوات الملكية في مقابر طيبة، بس محدش سرق حاجة. ودي الحكاية كلها: مقبرة توت عنخ آمون كان حد دخلها في العصور القديمة، ودول لأ."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tanis"
+          ]
+        },
+        {
+          "text": {
+            "en": "Read the cartouches carefully, because most of them are not local. After Pi-Ramesses was abandoned, its monuments were brought to Tanis and re-erected: obelisks, statues, stelae and blocks carrying the names of Ramesses II and Merenptah. That is why the site was once identified as Pi-Ramesses itself, and why the Year 400 Stela once made people identify it with Avaris. Both were wrong, and the rediscovery of Qantir and Tell el-Dab'a settled it.",
+            "ar": "اقرا الخراطيش بهدوء، لأن أغلبها مش من هنا. بعد ما بر رمسيس اتهجر، آثاره اتشالت لتانيس واتنصبت تاني: مسلات وتماثيل ولوحات وحجر عليه أسماء رمسيس التاني ومرنبتاح. وعشان كده الموقع نفسه اتقال عليه بر رمسيس، وعشان كده لوحة السنة 400 خلت ناس تقول إنه أفاريس. الاتنين غلط، ولما اتلقى قنتير وتل الضبعة الحكاية اتحسمت."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tanis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The obelisks are the site's signature and they are all lying down. The temple of Amun-Ra was marked at its pylons by large obelisks, more than twenty of them have been counted, and they now lie on the ground in one direction, which is why the suggestion is that an earthquake brought them down in the Byzantine period. Nothing at Tanis stands the way a temple normally reads.",
+            "ar": "المسلات هي علامة الموقع، وكلها نايمة على الأرض. معبد آمون رع كان متعلّم عند أبوابه بمسلات كبيرة، واتعدّ منها أكتر من عشرين، ودلوقتي مرمية في اتجاه واحد، وده اللي خلى الترجيح إن زلزال في العصر البيزنطي وقّعها. ومفيش حاجة في تانيس واقفة بالشكل اللي المعبد بيتقري بيه عادة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tanis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The site also has a place in the history of reading hieroglyphs. In 1866 Karl Richard Lepsius found a copy of the Canopus Decree at Tanis, a text in Greek and Egyptian that, unlike the Rosetta Stone, carried a full hieroglyphic version. That gave scholars a direct comparison of a known Greek text with its hieroglyphs and confirmed that Champollion's method worked.",
+            "ar": "والموقع ليه مكان كمان في تاريخ قراية الهيروغليفية. سنة 1866 كارل ريتشارد ليبسيوس لقى في تانيس نسخة من مرسوم كانوبوس، نص باليوناني والمصري، وفيه وبخلاف حجر رشيد نسخة هيروغليفية كاملة. وده ادى الدارسين مقارنة مباشرة بين نص يوناني معروف وهيروغليفيته، وأكد إن طريقة شامبليون شغالة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tanis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The site is still producing. A sacred lake of limestone blocks, about 15 metres long and 5 deep, was reported in the temple of Mut in 2009, found 12 metres down and possibly built in the late Twenty-fifth or early Twenty-sixth Dynasty. In November 2025 a French mission from Sorbonne University reported 225 ushabti figurines believed to belong to Shoshenq III, found in the northern chamber of the tomb attributed to Osorkon II, beside an uninscribed granite sarcophagus whose ownership has long been argued over.",
+            "ar": "الموقع لسه بيطلع حاجات. بحيرة مقدسة من حجر جيري، طولها حوالي 15 متر وعمقها 5، اتقال عليها في معبد موت سنة 2009، اتلقت على عمق 12 متر وغالبًا اتبنت في آخر الأسرة الخمسة والعشرين أو أول الستة والعشرين. وفي نوفمبر 2025 بعثة فرنسية من جامعة السوربون قالت إنها لقت 225 تمثال أوشابتي يُعتقد إنهم لشوشنق التالت، في الأوضة الشمالية في المقبرة المنسوبة لأوسركون التاني، جنب تابوت جرانيت من غير كتابة وخلاف قديم على صاحبه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tanis"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "A major ancient Delta city with temple remains and royal burials.",
-      "ar": "مدينة قديمة مهمة في الدلتا، فيها بقايا معابد ومقابر ملكية.",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Tanis",
-        "https://www.sis.gov.eg/Story/68564?lang=en-us"
+      "en": "Tanis is a flat field of foundations with a forest of fallen obelisks lying through it, and the reading is unusual: almost nothing stands up, and much of what is there came from another city. Go for the ground plan, the obelisks and the tombs rather than for standing buildings.",
+      "ar": "تانيس أرض مستوية من الأساسات وفيها غابة مسلات مرمية، والقراية فيها غريبة: تقريبًا مفيش حاجة واقفة، وكثير من اللي موجود جاي من مدينة تانية. روح عشان التخطيط والمسلات والمقابر، مش عشان مباني واقفة.",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Tanis"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Walk the line of the fallen obelisks first. They mark where the pylons of the Amun temple stood, and because they all lie in the same direction the temple's axis can be read on the ground even though nothing of the gateways is left standing.",
+            "ar": "امشي على خط المسلات المرمية الأول. هي بتعلّم مكان أبواب معبد آمون، وعشان كلها مرمية في نفس الاتجاه، محور المعبد بيتقري على الأرض حتى لو مفيش حاجة واقفة من الأبواب."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tanis"
+          ]
+        },
+        {
+          "text": {
+            "en": "Look at the stone, not just the plan. The blocks and statues in the enclosure are Ramesside work that was moved here, so the fabric of the temple is older than the temple. Once you know that, the site stops looking like a poor copy of Thebes and starts looking like a capital built out of a dismantled one.",
+            "ar": "بص على الحجر مش على التخطيط بس. الحجر والتماثيل اللي في الحرم شغل رعمسي اتنقل هنا، يعني مادة المعبد أقدم من المعبد نفسه. ولما تعرف ده، الموقع بيبطّل يبان نسخة فقيرة من طيبة، ويبان عاصمة اتبنت من عاصمة اتحلّت."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tanis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The royal tombs are the stop that justifies the trip. The gold that came out of them in 1939 and 1940 is in the Egyptian Museum in Cairo, so what you see here is the chambers and the sarcophagi, and the objects have to be seen in the museum afterwards to make sense of them.",
+            "ar": "المقابر الملكية هي المحطة اللي تستاهل المشوار. الدهب اللي طلع منها سنة 1939 و1940 في المتحف المصري في القاهرة، فاللي تشوفه هنا هو الأوض والتابوت، ولازم تشوف الحاجات في المتحف بعدها عشان الصورة تكتمل."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tanis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mudbrick city is under the fields and mostly invisible. Satellite imagery analysed in 2011 picked up walls, streets and large houses beneath the surface, and a French team confirmed mudbrick structures about 30 centimetres down. What you are walking over is a city, not only a temple precinct.",
+            "ar": "المدينة الطوبية تحت الأرض وتقريبًا مش باينة. صور الأقمار الصناعية اللي اتحللت سنة 2011 طلّعت حوائط وشوارع وبيوت كبيرة تحت السطح، وبعثة فرنسية أكدت وجود مبانٍ من الطوب على عمق حوالي 30 سنتيمتر. فاللي بتمشي عليه مدينة، مش حرم معبد وبس."
+          },
+          "note": {
+            "en": "Not settled: the 2011 survey was reported in some outlets as having found 17 lost pyramids. The antiquities ministry at the time called that wrong, and the work itself was about walls, streets and houses. We keep the claim and the correction together rather than dropping either.",
+            "ar": "غير محسوم: المسح بتاع 2011 اتقال عليه في بعض الوسايل إنه لقى 17 هرم مفقود. وزارة الآثار وقتها قالت إن الكلام ده غلط، والشغل نفسه كان عن حوائط وشوارع وبيوت. بنسيب الادعاء والتصحيح مع بعض بدل ما نشيل واحد منهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tanis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The sacred lake of Mut, reported in 2009, is a reminder that the excavated part is a fraction of the site and that work continues: a limestone-lined basin about 15 metres by 5, found 12 metres below ground, in a temple area most visitors walk past on the way to the obelisks.",
+            "ar": "بحيرة موت المقدسة اللي اتقال عليها سنة 2009 تذكير إن اللي اتحفر جزء صغير من الموقع وإن الشغل مكمل: حوض مبطن بالحجر الجيري حوالي 15 متر في 5، اتلقى على عمق 12 متر، في منطقة معبد موت اللي أغلب الزوار بيعدوها وهم رايحين للمسلات."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tanis"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -15413,7 +15510,7 @@
         "https://en.wikipedia.org/wiki/Zagazig"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-08",
     "eat": [
       {
         "name": {
