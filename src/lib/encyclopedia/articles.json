@@ -18246,18 +18246,119 @@
   },
   "amarna": {
     "history": {
-      "en": "Akhenaten established Akhetaten here during the Eighteenth Dynasty as a new capital. The archaeological remains preserve the layout of the royal city associated with his reign, on the east bank of the Nile.",
-      "ar": "إخناتون أسس هنا أخيتاتون كعاصمة جديدة في الأسرة التمنتاشر. بقايا المدينة الملكية المرتبطة بعهده موجودة على البر الشرقي للنيل.",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Amarna"
+      "en": "Amarna is a whole city rather than a monument, and that is why it matters: Akhetaten, the Horizon of the Aten, was built in one reign as a new capital and then abandoned, so its streets, houses, workshops and temples were never built over. It lies on the east bank of the Nile in Minya, in a stretch of desert where a wadi and a dip in the cliffs make the shape of the horizon sign, which is part of why the site was chosen. The name Amarna is not ancient; it comes from the Beni Amran, the tribe that settled the area before the eighteenth century.\n\nAkhenaten founded the city in his fifth year and it was occupied by his eighth, built fast out of mudbrick and standardised stone blocks about 27 by 27 by 54 centimetres, which are called talatats. The royal court, the temples of the Aten and the government sat in the centre; the palaces were north; the estates of the courtiers ran south. Why he left Thebes is not known. The stela that would have explained it is damaged exactly where the reasons were written, and what survives speaks of things heard that were worse than anything before and of offensive speech against the Aten, which is why the break with the priests of Amun is the usual explanation offered and no more than that.\n\nAfter Akhenaten's death the court went back to Thebes and the city emptied. It stayed inhabited for a decade or so and then stood empty until a Roman settlement grew along the river edge, which is the accident that preserved the plan of an Egyptian city in more detail than anywhere else. What a visitor walks across today is that plan: foundations, floors, the lines of streets, and the tombs cut in the cliffs around it.",
+      "ar": "العمارنة مدينة كاملة مش أثر واحد، وده اللي يخليها مهمة: أخيتاتون، أفق آتون، اتبنت في حكم واحد كعاصمة جديدة وبعدها اتهجرت، فشوارعها وبيوتها وورشها ومعابدها ما اتبناش فوقها حاجة. وهي على البر الشرقي للنيل في المنيا، في قطعة صحرا فيها وادي وانخفاض في الجبل بيعملوا شكل علامة الأفق، وده جزء من سبب اختيار المكان. والاسم العمارنة مش قديم؛ جاي من بني عمران، القبيلة اللي سكنت المنطقة قبل القرن التمنتاشر.\n\nإخناتون أسس المدينة في سنته الخامسة، واتسكنت في التامنة، واتبنى بسرعة بالطوب اللبن وحجر بمقاس واحد حوالي 27 في 27 في 54 سنتيمتر، واسمه تلاتات. والبلاط الملكي ومعابد آتون والحكومة كانوا في النص؛ والقصور شمال؛ وأملاك رجال البلاط ماشية جنوب. وليه ساب طيبة مش معروف. اللوحة اللي كانت هتشرح السبب متكسرة بالظبط في المكان اللي اتكتب فيه السبب، واللي فضل منها بيتكلم عن حاجات سمعها أسوأ من اللي قبلها وعن كلام مسيء لآتون، وعشان كده القطيعة مع كهنة آمون هي التفسير المعتاد، ومش أكتر من كده.\n\nوبعد موت إخناتون البلاط رجع طيبة والمدينة فضيت. وفضلت مسكونة حوالي عشر سنين وبعدها وقفت فاضية لحد ما قامت مستوطنة رومانية على حافة النيل، وده الحادث اللي حافظ تخطيط مدينة مصرية بتفصيل أكتر من أي مكان تاني. واللي الزائر بيمشي عليه النهارده هو التخطيط ده: أساسات وأرضيات وخطوط شوارع ومقابر محفورة في الجبل حواليه.",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Amarna",
+        "https://www.amarnaproject.com/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The boundary stelae are the founding document. They were cut into the cliffs on both sides of the river, and the earliest dated one is stela K, from Year 5, fourth month of the growing season, day 13. It records that the ground was chosen because it belonged to no god, no goddess, no ruler and no people who could claim it, and it lists the temples and tombs Akhenaten meant to build and his order that he be brought back here for burial.",
+            "ar": "لوحات الحدود هي وثيقة التأسيس. اتحفرت في الجبل على ناحيتين النهر، وأقدم واحدة عليها تاريخ هي اللوحة ك، من السنة الخامسة، الشهر الرابع من فصل النمو، اليوم التلتاشر. وهي بتسجل إن الأرض اتاختارت لأنها مش ملك لإله ولا لإلهة ولا لحاكم ولا لشعب يقدر يطالب بيها، وبتذكر المعابد والمقابر اللي إخناتون كان ناوي يبنيها وأمره إنه يترجع هنا للدفن."
+          },
+          "note": {
+            "en": "Not settled: The count of stelae is given as 13 in one account and 14 in another, depending on whether the fragmentary ones are counted. One was defaced in 1885. We have not been able to settle the count and are not guessing at it.",
+            "ar": "غير محسوم: عدد اللوحات بيتقال 13 في مرجع و14 في مرجع تاني، على حسب لو العدّاد بيحسب اللي متكسر منها. وواحدة اتشوهت سنة 1885. ما قدرناش نحسم العدد ومش بنخمنه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Amarna"
+          ]
+        },
+        {
+          "text": {
+            "en": "The centre is the part to read first: the Great Temple of the Aten and the Small Aten Temple with the Great Royal Palace and the royal residence between them, joined by a bridge or ramp, and behind the residence the building now called the Bureau of Correspondence of Pharaoh. That is where the Amarna letters came from, more than three hundred cuneiform tablets in Akkadian, the diplomatic language of the period, found by local people digging for fertiliser in 1887 and sold on before anyone recorded the spot.",
+            "ar": "النص هو الجزء اللي يتقري الأول: معبد آتون الكبير ومعبد آتون الصغير، وبينهم القصر الملكي الكبير ومقر السكن الملكي، واصلين بينهم بجسر أو منحدر، ورا السكن المبني اللي بيتسمى دلوقتي مكتب مراسلات الفرعون. ومن هناك طلعت رسائل العمارنة، أكتر من تلت مية لوح مسماري بالأكادية، لغة الدبلوماسية وقتها، لقاها ناس محليين وهم بينقبوا على سماد سنة 1887 وباعوها قبل ما حد يسجل المكان."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Amarna",
+            "https://en.wikipedia.org/wiki/Amarna_letters"
+          ]
+        },
+        {
+          "text": {
+            "en": "The royal tomb is in a narrow valley east of the city, cut into the cliffs and deliberately out of sight. Only one tomb there was finished, and it was used for an unnamed royal wife; Akhenaten's own was pressed into use for him and probably for Meketaten, his second daughter. The nobles dug theirs in the cliffs north and south of the same valley, and those are the ones with the reliefs that most visitors come for.",
+            "ar": "المقبرة الملكية في وادي ضيق شرق المدينة، محفورة في الجبل ومقصود إنها بعيدة عن النظر. ومقبرة واحدة بس اللي اتكملت هناك، واستخدمت لزوجة ملكية مش معروف اسمها؛ ومقبرة إخناتون نفسه استخدمت على السريع ليه وغالبًا لميكيت آتون، بنته التانية. والأعيان حفروا مقابرهم في الجبل شمال وجنوب نفس الوادي، ودي اللي فيها النقوش اللي أغلب الزوار بيروحوا عشانها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Amarna"
+          ]
+        },
+        {
+          "text": {
+            "en": "The city was not only a court. South of the centre were the estates of the men who ran it, including the high priest of the Aten and the master of horses, and in that district stood the studio of the sculptor Thutmose, where the painted bust of Nefertiti was found in 1912. The workmen who cut and decorated the tombs lived in a village 1.2 kilometres east into the desert, which is the Amarna counterpart of Deir el-Medina and one of the best preserved parts of the site.",
+            "ar": "المدينة ما كانتش بلاط ملكي وبس. جنوب النص كانت أملاك الرجالة اللي بيديروها، ومنهم كبير كهنة آتون ومشرف الخيل، وفي الحي ده كان مرسم النحات تحتمس، اللي اتلقت فيه رأس نفرتيتي الملونة سنة 1912. والعمال اللي كانوا بيحفروا المقابر وينقشوها كانوا عايشين في قرية على بعد 1.2 كيلومتر شرق في الصحرا، وهي نظير العمارنة لدير المدينة ومن أحسن أجزاء الموقع حفظًا."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Amarna"
+          ]
+        },
+        {
+          "text": {
+            "en": "What survives of the religion on the ground is more mixed than the official version. Excavation in the city has turned up figures of Bes and Taweret, the household gods that ward off harm and protect childbirth, and stelae to Isis and Shed in the workmen's village, so people were keeping the older personal religion going while the state cult of the Aten ran the temples.",
+            "ar": "اللي فضل من الدين على الأرض أكثر اختلاطًا من الرواية الرسمية. الحفر في المدينة طلّع تماثيل لِبِس وتاورة، الآلهة البيتية اللي بتطرد الأذى وتحمي الولادة، ولوحات لإيزيس وشيد في قرية العمال، يعني الناس كانوا مكملين الدين الشخصي القديم وعبادة آتون الرسمية شغالة في المعابد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Amarna"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "The remains of Akhenaten's capital Akhetaten on the east bank of the Nile.",
-      "ar": "بقايا عاصمة أخناتون أخت آتون على البر الشرقي للنيل.",
-      "sources": [
+      "en": "There is no building to stand in front of at Amarna. The site runs about 13 kilometres north to south along the river, and it is read on foot or from a car between stops: foundations in the flat ground, tombs in the cliffs, and one valley cut off to the east.",
+      "ar": "مفيش مبني تقف قصاده في العمارنة. الموقع ماشي حوالي 13 كيلومتر من الشمال للجنوب على طول النهر، وبيتقري مشي على رجلك أو بالعربية بين المحطات: أساسات في الأرض المستوية، ومقابر في الجبل، ووادي واحد معزول شرق.",
+      "source_urls": [
         "https://en.wikipedia.org/wiki/Amarna",
-        "https://tourism.minya.gov.eg/about-us"
+        "https://www.amarnaproject.com/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start in the centre, where the Great Temple of the Aten and the Small Aten Temple stand as ground plans and low walls rather than buildings. The Great Temple's enclosure is the largest religious structure of its kind from the period, and what you are reading is a plan built for a god with no image, which is why it does not look like a temple of Amun.",
+            "ar": "ابدأ من النص، حيث معبد آتون الكبير ومعبد آتون الصغير واقفين كتخطيط أرضي وحوائط واطية مش كمباني. وحرم المعبد الكبير أكبر مبني ديني من نوعه في الفترة دي، واللي بتقراه تخطيط اتبنى لإله ملهوش صورة، وعشان كده شكله مش زي معبد آمون."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Amarna",
+            "https://www.amarnaproject.com/"
+          ]
+        },
+        {
+          "text": {
+            "en": "Walk the line of the Royal Road, now called Sikhet es-Sultan, which ran north to south through the city and tied the palaces, the temples and the administration together. It is a strip of ground with nothing on it, and it is the single best place to understand that this was a planned capital and not a town that grew.",
+            "ar": "امشي على خط الطريق الملكي، اللي بيتسمى دلوقتي سكة السلطان، وكان ماشي من الشمال للجنوب في المدينة ورابط القصور والمعابد والإدارة ببعض. هو شريط أرض فاضي، وهو أحسن مكان تفهم فيه إن دي عاصمة مخططة مش بلد كبرت لوحدها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Amarna"
+          ]
+        },
+        {
+          "text": {
+            "en": "The nobles' tombs in the northern cliffs are where the art is. These are the painted and carved scenes that broke with Egyptian convention: the royal family shown informally, the king and queen together with their daughters, the sun reaching down as rays ending in hands. The tombs are cut high in the rock and the climb is part of the visit.",
+            "ar": "مقابر الأعيان في الجبل الشمالي هي مكان الفن. دي المشاهد الملونة والمنقوشة اللي كسرت التقاليد المصرية: الأسرة الملكية مرسومة من غير تكلف، والملك والملكة مع بناتهم، والشمس نازلة أشعة بأيادي في آخرها. والمقابر محفورة عالي في الصخر والطلعة جزء من الزيارة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Amarna"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Royal Wadi is a separate trip east into the desert, to the tomb Akhenaten cut for himself and the unfinished one beside it. The valley is the reason the site reads as a horizon: from the city the cliffs open in a notch that the Egyptians used as a sign, and the tomb sits inside that notch.",
+            "ar": "الوادي الملكي مشوار منفصل شرق في الصحرا، لمقبرة إخناتون اللي حفرها لنفسه واللي جنبها اللي ما اتكملتش. والوادي هو سبب إن الموقع بيتقري كأفق: من المدينة الجبل بيتفتح في فتحة استخدمها المصريين كعلامة، والمقبرة قاعدة جوه الفتحة دي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Amarna"
+          ]
+        },
+        {
+          "text": {
+            "en": "The workmen's village east of the city and the two southern complexes, Kom el-Nana and Maru-Aten, are the quiet stops. The village shows how the people who cut the tombs lived, and Maru-Aten was built for one royal woman and then had her name and images changed to another's, which is Amarna politics visible in stone.",
+            "ar": "قرية العمال شرق المدينة والمجموعتين الجنوبيتين، كوم النانة ومارو آتون، هما المحطات الهادية. القرية بتوريك اللي حفروا المقابر عاشوا إزاي، ومارو آتون اتبنى لسيدة ملكية وبعدها اسمها وصورها اتغيروا لواحدة تانية، ودي سياسة العمارنة بشكل حجر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Amarna"
+          ]
+        }
       ]
     },
     "wear": [
@@ -18296,7 +18397,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/Minya_62387.csv"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-08",
     "eat": [
       {
         "name": {
