@@ -31801,18 +31801,119 @@
   },
   "hawara": {
     "history": {
-      "en": "Hawara contains the pyramid complex of Amenemhat III of the Twelfth Dynasty, part of the Middle Kingdom landscape around the entrance to Fayoum. Its history connects royal building with the cultivated oasis region.",
-      "ar": "هوارة فيها مجمع هرم أمنمحات التالت من الأسرة الاتناشر، وجزء من آثار الدولة الوسطى عند مدخل الفيوم. تاريخها بيربط البناء الملكي بمنطقة الواحة الزراعية.",
-      "sources": [
+      "en": "Hawara, Hawarat al-Maqta in Arabic, is a site at the entrance to the Fayyum, a few kilometres south of the old city of Crocodilopolis, which the Ptolemies renamed Arsinoe and which is now Medinet al-Fayyum. What is there is the pyramid of Amenemhat III, built in the twelfth dynasty between the nineteenth and eighteenth centuries BC, and the ground of the enormous temple that stood beside it.\n\nThe pyramid is a late one, believed to post-date the Black Pyramid the same king built at Dahshur, and it is believed to have been his final resting place. About two kilometres south of it, the intact tomb of his daughter Neferuptah was found. The pyramid was built the way Middle Kingdom pyramids were built after Amenemhat II: a mudbrick core around limestone passages and chambers, faced with limestone. Almost all of that facing was taken later for other buildings, and what stands today is an eroded mudbrick mound with the foundation bed of the temple precinct beside it, compacted sand, chips and shards.\n\nThe temple is the reason Hawara is in the books. It is believed to be the complex of galleries and courtyards that Herodotus called the Labyrinth, and that Strabo and Diodorus Siculus also described. Its demolition may date in part to the reign of Ptolemy II, when the city was renamed for his sister-wife Arsinoe and a large building programme began there, and Middle Kingdom limestone from Hawara has been suggested as part of what that programme used. In the Roman period a large cemetery grew north of the pyramid, and it is from there that the painted portraits on coffins now called the Fayum portraits came.",
+      "ar": "هوارة، أو هوارة المقطع بالعربي، موقع على مدخل الفيوم، على بعد كام كيلومتر جنوب مدينة كروكوديلوبوليس القديمة، اللي البطالمة سمّوها أرسينوي وهي دلوقتي مدينة الفيوم. اللي موجود هناك هو هرم أمنمحات التالت، اللي اتبنى في الأسرة الاتناشر بين القرن التسعتاشر والتمنتاشر قبل الميلاد، وأرض المعبد الضخم اللي كان جنبه.\n\nالهرم من الأهرامات المتأخرة، ويُعتقد إنه أحدث من الهرم الأسود اللي نفس الملك بناه في دهشور، ويُعتقد إنه كان مثواه الأخير. وعلى بعد حوالي كيلومترين جنوبه اتلقت مقبرة سليمة لبِنته نفرُوبتاح. والهرم اتبنى بالطريقة اللي اتبنت بيها أهرامات الدولة الوسطى بعد أمنمحات التاني: قلب طوب لِبِن حواليه ممرات وأوض من الحجر الجيري، وواجهة من الحجر الجيري. وأغلب الواجهة دي اتشالت بعدها لمباني تانية، واللي واقف النهارده تل من الطوب المأكول، وجنبه فرشة أساسات حرم المعبد، رمل مضغوط وشظايا وكسر حجر جيري.\n\nوالمعبد هو سبب وجود هوارة في الكتب. يُعتقد إنه المجموعة بتاعة الممرات والأفنية اللي هيرودوت سماها المتاهة، واللي سترابون وديودوروس الصقلي وصفوها كمان. وإهدام المتاهة ممكن يكون بدأ جزء منه في عهد بطليموس التاني، لما المدينة اتسمّت باسم أخته مراته أرسينوي وبدأ فيها برنامج بناء كبير، وحجر جيري من هوارة من الدولة الوسطى اتقال إنه ممكن يكون جزء من اللي استخدمه البرنامج ده. وفي العصر الروماني كبرت جبانة كبيرة شمال الهرم، ومنها جت الصور المرسومة على التوابيت اللي بتتسمى صور الفيوم.",
+      "source_urls": [
         "https://en.wikipedia.org/wiki/Hawara"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Amenemhat III built two pyramids. The first, the Black Pyramid at Dahshur, came before; the one at Hawara is believed to post-date it and is believed to be the king's final resting place. That sequence is an argument from the structure and the burial equipment, not an inscription that says so, which is why the sources hedge with 'believed'.",
+            "ar": "أمنمحات التالت بنى هرمين. الأول، الهرم الأسود في دهشور، كان قبل؛ واللي في هوارة يُعتقد إنه أحدث منه ويُعتقد إنه مثوى الملك الأخير. والترتيب ده استنتاج من المبني ومن أدوات الدفن، مش نقش بيقول كده، وعشان كده المصادر بتقول يُعتقد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hawara"
+          ]
+        },
+        {
+          "text": {
+            "en": "About two kilometres south of the king's pyramid, the tomb of his daughter Neferuptah was found intact. That single fact is worth holding on to at a site where almost everything else was emptied, stripped or carried off: the king's own chamber had been burned out, and hers had not.",
+            "ar": "على بعد حوالي كيلومترين جنوب هرم الملك، اتلقت مقبرة بنته نفرُوبتاح سليمة. الحقيقة الواحدة دي تستاهل تمسك فيها في موقع كل حاجة فيه تقريبًا اتفرّغت أو اتشالت أو اتنهبت: أوضة الملك نفسه كانت محروقة، وأوضتها لأ."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hawara"
+          ]
+        },
+        {
+          "text": {
+            "en": "Sobekneferu, the twelfth-dynasty queen who ruled at the end of the dynasty, also built at the complex. Her name means 'most beautiful of Sobek', the crocodile god of the Fayyum, which ties the site to the region's own god rather than to the Theban pantheon.",
+            "ar": "سبكنفرو، ملكة الأسرة الاتناشر اللي حكمت في آخر الأسرة، بنت هي كمان في المجموعة. اسمها معناه أجمل سبك، إله التمساح بتاع الفيوم، وده بيربط الموقع بإله المنطقة نفسه مش بإله طيبة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hawara"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Labyrinth was located in modern times by Karl Lepsius in 1843. Flinders Petrie dug at Hawara from 1888: he cleared the pyramid, worked the temple site with limited results, then moved to the tombs north of the pyramid after a painted portrait came up, and found a hundred and forty-six of them. He also found papyri, including the scroll known as the Hawara Homer, with parts of the first two books of the Iliad, now in the Bodleian.",
+            "ar": "المتاهة اتحدد مكانها في العصر الحديث على إيد كارل ليبسيوس سنة 1843. وبيتري حفر في هوارة من سنة 1888: نضّف الهرم، واشتغل في موقع المعبد بنتايج محدودة، وبعدين اتنقل للمقابر شمال الهرم بعد ما طلعت صورة مرسومة، ولقى منهم مية وستة وأربعين. ولقى كمان بردي، منه اللفافة المعروفة بهوميروس هوارة، فيها أجزاء من أول كتابين من الإلياذة، وهي دلوقتي في مكتبة بودلي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hawara"
+          ]
+        },
+        {
+          "text": {
+            "en": "How the site was dug is part of its record. Petrie's Hawara seasons are re-examined by historians of archaeology, and one study of his standards there is titled 'Pioneering Debatable Standards'. The same record shows his interest in eugenic readings of the material: he wrote to Francis Galton about what he was finding. Both facts belong with the portraits, because the portraits are what the excavation is celebrated for.",
+            "ar": "طريقة حفر الموقع جزء من سجله. مواسم بيتري في هوارة بقت تُراجع على إيد مؤرخي علم الآثار، وفيه دراسة عن معاييره هناك عنوانها معايير رائدة وقابلة للنقاش. ونفس السجل بيبين اهتمامه بقراءات تحسين النسل للمواد اللي بيلقاها: كتب لفرانسيس جالتون عن اللي بيلاقيه. والحقيقتين دول لازم يبقوا مع الصور، لأن الصور هي اللي الحفر مشهور بيها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hawara"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "The archaeological site of Amenemhat III's pyramid.",
-      "ar": "منطقة أثرية فيها هرم أمنمحات التالت.",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Hawara",
-        "https://www.sis.gov.eg/Story/68572"
+      "en": "Hawara is a mudbrick mound and a flat bed of foundation rubble in fields at the mouth of the Fayyum, with the canal close by and nothing standing to read as a temple. Go for the shape of the site and for what the Greeks wrote about it, and expect to do the imagining yourself.",
+      "ar": "هوارة تل طوب لِبِن وفرشة أساسات مستوية في أرض على مدخل الفيوم، والترعة قريبة، ومفيش حاجة واقفة تتقري كمعبد. روح عشان شكل الموقع وعشان اللي اليونانيين كتبوه عنه، واستنى إنك تتخيل بنفسك.",
+      "items": [
+        {
+          "text": {
+            "en": "Look at the pyramid and read it as a shell. The mudbrick core is still there, the limestone facing that made it a pyramid is gone, and the casing was taken for other buildings, which is what happened to almost every pyramid in Egypt. What you are looking at is the inside of a pyramid with its outside removed.",
+            "ar": "بص على الهرم واقراه كقشرة. القلب الطوبي لسه موجود، والواجهة الحجرية اللي خلتُه هرم مش موجودة، لأنها اتشالت لمباني تانية، وده اللي حصل لتقريبًا كل أهرامات مصر. اللي بتبص عليه هو داخل هرم اتشال بره."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hawara"
+          ]
+        },
+        {
+          "text": {
+            "en": "The temple precinct is the flat ground beside it, and that is all that is left above ground: a bed of compacted sand, chips and limestone shards. The building the Greek writers describe as a maze of galleries and courtyards has to be reconstructed from those foundations, from what was carried away, and from the texts.",
+            "ar": "حرم المعبد هو الأرض المستوية اللي جنبه، وده كل اللي فاضل فوق الأرض: فرشة رمل مضغوط وشظايا وكسر حجر جيري. المبني اللي الكتاب اليونانيين وصفوه كمتاهة ممرات وأفنية لازم يترسم من الأساسات دي، ومن اللي اتشال، ومن النصوص."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hawara"
+          ],
+          "note": {
+            "en": "Not settled: that this temple is the Labyrinth of Herodotus is the identification scholars work with, not something the site itself proves, and the Greek accounts differ in scale and detail. Diodorus Siculus went further and called it the model for the Cretan labyrinth, a claim with no historical basis; it is repeated here as his, not as a finding.",
+            "ar": "غير محسوم: إن المعبد ده هو متاهة هيرودوت هو الترجيح اللي الدارسين شغالين بيه، مش حاجة الموقع نفسه يثبتها، وروايات اليونانيين مختلفة في الحجم والتفاصيل. وديودوروس الصقلي زوّد وقال إنه الأصل اللي اتبنت عليه متاهة كريت، وده كلام مالوش أساس تاريخي، ومذكور هنا على إنه كلامه هو، مش نتيجة بحث."
+          }
+        },
+        {
+          "text": {
+            "en": "The pyramid's defences are the best story on the site. Inside, the way down runs through sliding trapdoors weighing about twenty tons each, blind passages at right angles to each other, and two blind shafts filled with cut stone, with the real burial chamber hidden between them. The chamber itself was cut from a single quartzite block estimated at a hundred and ten tons.",
+            "ar": "دفاعات الهرم هي أحلى حكاية في الموقع. من جوه، الطريق لتحت بيعدي على بوابات منزلقة وزن الواحدة حوالي عشرين طن، وممرات عمياء كل واحد بزاوية قايمة على التاني، وبيرين عميان مليانين حجر مقطوع، وأوضة الدفن الحقيقية مستخبية بينهم. والأوضة نفسها اتقطعت من بلوك كوارتزيت واحد بيتقدّر بمية وعشرة طن."
+          },
+          "note": {
+            "en": "Not settled: Petrie found the trapdoors never slid into place and the wooden doors open. He offered three explanations and settled on none: negligence by the burial party, an intention to reopen the pyramid for further burials, since two sarcophagi were found inside with room for more, or a deliberate act to make robbery easier. The question is his and it is still open.",
+            "ar": "غير محسوم: بيتري لقى البوابات المنزلقة ما اتقفلتش والبيبان الخشب مفتوحة. قال تلات تفسيرات وما حسمش واحد: إهمال من اللي دفنوا، أو نية إنهم يرجعوا يدفنوا تاني، لأنهم لقوا تابوتين جوه وفيه مكان لأكتر، أو إنه عمل متعمد عشان يسهّل السرقة. السؤال سؤاله، ولسه مفتوح."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hawara"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Fayum portraits came from the cemetery north of the pyramid. Petrie found a hundred and forty-six painted portraits on coffins there in 1888, Roman-period work from the first and second centuries AD, and they are among the very few surviving painted portraits from classical antiquity. The same excavation produced papyri, including a scroll with parts of the first two books of the Iliad.",
+            "ar": "صور الفيوم جت من الجبانة شمال الهرم. بيتري لقى هناك مية وستة وأربعين صورة مرسومة على توابيت سنة 1888، شغل من العصر الروماني في القرنين الأول والتاني الميلاديين، وهي من القليل جدًا اللي فضل من الصور المرسومة في العصور الكلاسيكية. ونفس الحفر طلّع بردي، منه لفافة فيها أجزاء من أول كتابين من الإلياذة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hawara"
+          ]
+        },
+        {
+          "text": {
+            "en": "The pyramid entrance is flooded to about six metres, from the Abdul Wahbi canal, an offshoot of the Bahr Yussef that runs around two sides of the site and passes within thirty metres of the pyramid. That is why the interior is not a visit: the water is the reason, not a closure notice.",
+            "ar": "مدخل الهرم مغرق بحوالي ستة متر من ترعة عبد الوهبي، اللي هي فرع من بحر يوسف وبتلف حوالين ناحيتين من الموقع وبتعدي على بعد تلاتين متر من الهرم. وعشان كده اللي جوه مش زيارة: السبب هو المياه، مش قرار غلق."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hawara"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Hawara"
       ]
     },
     "weather": {
@@ -31849,7 +31950,7 @@
         ]
       }
     ],
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-08",
     "eat": [
       {
         "name": {
