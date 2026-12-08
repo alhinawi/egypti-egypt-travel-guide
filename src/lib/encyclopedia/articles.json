@@ -5362,11 +5362,59 @@
   },
   "kom-ombo-temple": {
     "see": {
-      "ar": "معبد مزدوج ارتبط بسوبك وحورس الكبير.",
-      "en": "A distinctive double temple associated with Sobek and Haroeris.",
+      "en": "Kom Ombo is read in one line, from the ground to the back, and the doubling is what you look for: two doorways, two sets of halls, two shrines at the far end. The reliefs worth the time are the calendar, the surgical instruments, and the offering scenes where the two gods stand together.",
+      "ar": "كوم أمبو بيتقري في خط واحد، من بره لورا، والازدواج هو اللي تدور عليه: مدخلين، ومجموعتين قاعات، وحرمين في الآخر. والنقوش اللي تستاهل الوقت هي التقويم، والأدوات الجراحية، ومشاهد القرابين اللي الإلهين واقفين فيها مع بعض.",
       "source_urls": [
         "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo",
-        "https://www.experienceegypt.eg/en/city/9/aswan-abu-simbel"
+        "https://whc.unesco.org/en/tentativelists/1824/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Two doorways side by side lead in, and the halls after them are common to both gods: the hall of appearances, the middle hall, the offering hall, the Ennead hall. The split only happens at the two shrines. Walk to the back and look at both thresholds before turning round.",
+            "ar": "مدخلين جنب بعض بيدخلوا، والقاعات اللي بعدهم مشتركة للإلهين: قاعة الظهور، والقاعة الوسطى، وقاعة القرابين، وقاعة التاسوع. والانفصال بيحصل عند الحرمين بس. امشي لورا وبص على العتبتين قبل ما ترجع."
+          },
+          "source_urls": [
+            "https://whc.unesco.org/en/tentativelists/1824/"
+          ]
+        },
+        {
+          "text": {
+            "en": "A band of relief carries the calendar: the days of the month, the seasons of the Egyptian year, and the festivals that fell in them. The year opens with the inundation season, Akhet, so the calendar is about the river before it is about the gods, and the last day of the harvest season is carved as the day before the flood returns.",
+            "ar": "شريط من النقش شايل التقويم: أيام الشهر، وفصول السنة المصرية، والأعياد اللي كانت بتقع فيها. والسنة بتبدأ بفصل الفيضان، آخت، فالتقويم عن النيل قبل ما يكون عن الآلهة، وآخر يوم في فصل الحصاد محفور على إنه اليوم اللي قبل رجوع الفيضان."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo"
+          ]
+        },
+        {
+          "text": {
+            "en": "On the inner face of the rear wall there is a scene usually described as a set of surgical instruments: scalpels, forceps, scissors, cupping vessels. The reading is an interpretation by modern scholars, not a caption the Egyptians left, and it is worth knowing that while you look at it.",
+            "ar": "على الوش الداخلي للحيطة الخلفية فيه مشهد بيتوصف عادة على إنه مجموعة أدوات جراحية: مشارط وملاقط ومقصات وأكواب. والقراية دي تفسير من دارسين حديثين، مش تعليق سابه المصريين، ومستحسن تعرف ده وانت بتبص."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo",
+            "https://en.wikipedia.org/wiki/Kom_Ombo"
+          ]
+        },
+        {
+          "text": {
+            "en": "A Nilometer stands at the site, one of the gauges used along the river to read the height of the flood. It is plain engineering beside the temple and easy to walk past, and it is the piece of the place that explains why a temple was built on this bank at all.",
+            "ar": "فيه مقياس للنيل في الموقع، واحد من المقاييس اللي كانت بتتقري بيها ارتفاع الفيضان على طول النهر. وهو هندسة بسيطة جنب المعبد وسهل تعديه من غير ما تشوفه، وهو الحاجة اللي بتشرح ليه معبد اتبنى على البر ده أصلًا."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Kom_Ombo"
+          ]
+        },
+        {
+          "text": {
+            "en": "The small museum beside the temple holds some of the crocodile mummies found in the ground here. It is the part of Sobek's cult that survives as objects rather than as carving, and it is worth the twenty minutes it takes.",
+            "ar": "المتحف الصغير جنب المعبد فيه شوية من التماسيح المحنطة اللي اتلقت في الأرض هنا. ده الجزء اللي فضل من عبادة سوبك على شكل حاجات مش نقش، ويستاهل العشرين دقيقة اللي بتاخدها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -5494,7 +5542,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/Asswan_62414.csv"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-08",
     "map": {
       "lat": 24.45194444,
       "lon": 32.92805556,
@@ -5517,10 +5565,61 @@
       }
     ],
     "history": {
-      "en": "Kom Ombo's unusual double temple developed in the Ptolemaic period and received Roman additions. Its paired design distinguishes it from the single-axis arrangement visitors may expect at other temples.",
-      "ar": "معبد كوم أمبو المزدوج اتطور في العصر البطلمي، واتضافت له أجزاء في العصر الروماني. تصميمه المزدوج بيميزه عن ترتيب المحور الواحد اللي ممكن تتوقعه في معابد تانية.",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo"
+      "en": "The temple at Kom Ombo holds two shrines inside one building, and the plan is the story. Sobek the crocodile god and Haroeris the falcon god were worshipped here side by side, each with his own innermost room, and the halls that lead to them are shared. The town under the hill was called Nubt; the Greeks wrote it Ombos, and the Arabic kom means a mound, so the name people use now says more about the hill the stones stand on than about the gods.\n\nThe building standing today was begun under the Ptolemies in the second century BC and finished in stages across about a hundred and thirty years, with Roman work added after that. It replaced much older temples on the same ground, and what survives of those earlier phases is scattered stone and inscription rather than standing walls. What a visitor walks through is a late temple on a very old sacred site, which is the pattern all along this stretch of the Nile.\n\nMuch of the temple is gone. The Nile cut into the hill, earthquakes brought walls down, and later builders carried the stone away for their own work; the gateway and courtyard that fronted it survive only as foundations and a row of column shafts. In the Coptic period the building served as a church and figures on the reliefs were cut back. Jacques de Morgan cleared the southern buildings of debris in 1893, which is why the southern half reads as a building today, and the crocodile mummies found in the ground around it are what the small museum beside the temple holds.",
+      "ar": "معبد كوم أمبو جواه حرمين في مبني واحد، والتخطيط نفسه هو الحكاية. سوبك إله التمساح وحورس الكبير إله الصقر كانوا بيتعبدوا هنا جنب بعض، ولكل واحد الأوضة الداخلية بتاعته، والقاعات اللي بتوصل ليهم مشتركة. البلدة اللي تحت التل كان اسمها نوبت؛ واليونانيين كتبوها أومبوس، وكلمة كوم بالعربي معناها تل، فالاسم اللي الناس بتقوله دلوقتي بيقول عن التل اللي الحجر واقف عليه أكتر ما بيقول عن الآلهة.\n\nالمبني اللي واقف دلوقتي بدأ في العصر البطلمي في القرن التاني قبل الميلاد، وخلص على مراحل في حوالي مية وتلاتين سنة، وبعده اتضاف شغل روماني. وحل مكان معابد أقدم منه بكتير على نفس الأرض، واللي فضل من المراحل الأقدم دي حجر ونقوش متفرقة مش حوائط واقفة. فاللي الزائر بيمشي فيه معبد متأخر على موقع مقدس قديم جدًا، وده النمط على طول الجزء ده من النيل.\n\nكتير من المعبد ما بقاش موجود. النيل كان بياكل في التل، والزلازل وطّت حوائط، والبنّايين اللي بعدهم شالوا الحجر لعمارتهم؛ والبوابة والصحن اللي كانوا قدامه ما فضلش منهم غير الأساسات وصف أعمدة. وفي العصر القبطي المبني اشتغل كنيسة، ووشوش النقوش اتقشطت. جاك دي مورجان نضّف مباني الناحية الجنوبية من الردم سنة 1893، وعشان كده النص الجنوبي بيتقري كمبني النهارده، والتماسيح المحنطة اللي اتلقت في الأرض حواليه هي اللي المتحف الصغير جنبه بيعرضها دلوقتي.",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo",
+        "https://whc.unesco.org/en/tentativelists/1824/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The southern half belonged to Sobek, the crocodile god, with Hathor and Khonsu; the northern half to Haroeris, Horus the Elder, with Tasenetnofret and Panebtawy. Popular descriptions call the result a double temple in which everything is duplicated and the plan is perfectly symmetrical. UNESCO's 2003 nomination file for Egypt's Ptolemaic and Roman temples describes the same building differently: two divinities but not two temples, because the halls before the two shrines are shared, the hall of appearances, the middle hall, the offering hall and the Ennead hall, and the two gods are sometimes shown receiving offerings together. Both accounts describe what you will walk through; they disagree about how much is really doubled.",
+            "ar": "النص الجنوبي كان لسوبك، إله التمساح، مع حتحور وخونسو؛ والنص الشمالي لحورس الكبير، مع تاسنت نفرت وبانبتاوي. الأوصاف الشائعة بتقول إنه معبد مزدوج كل حاجة فيه متكررة والتخطيط متماثل تمامًا. لكن ملف الترشيح اللي مصر قدمته لليونسكو سنة 2003 لمعابد العصر البطلمي والروماني بيوصف نفس المبني بشكل تاني: إلهين بس مش معبدين، لأن القاعات اللي قبل الحرمين مشتركة، قاعة الظهور والقاعة الوسطى وقاعة القرابين وقاعة التاسوع، والإلهين أحيانًا بيظهروا مع بعض وبياخدوا القرابين. الوصفين عن نفس اللي هتمشي فيه، والخلاف بينهم في قد إيه الحاجة متكررة فعلًا."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo",
+            "https://whc.unesco.org/en/tentativelists/1824/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The first Hellenistic ruler named inside the temple is Ptolemy VI Philometor, who began the work; the last is Ptolemy XIII Neos Dionysos, who built the inner and outer hypostyle halls. On that basis the temple is usually dated 180 to 47 BC, with decoration and additions continuing into the Roman period. The rear halls begun under Ptolemy VIII were left unfinished, so in places the carving stops in the middle of a figure, which is one of the few chances to see how the work was actually done.",
+            "ar": "أول حاكم بطلمي اسمه مكتوب جوه المعبد هو بطلميوس السادس فيلوميتور، اللي بدأ الشغل؛ وآخر واحد هو بطلميوس التالت عشر نيو ديونيسوس، اللي بنى قاعة الأعمدة الداخلية والخارجية. وعلى كده المعبد بيتأرخ بين 180 و47 قبل الميلاد، والنقش والإضافات كملوا بعد كده في العصر الروماني. القاعات الخلفية اللي اتبنت في عهد بطلميوس التامن فضلت مش مكملة، فالنحت في أماكن بيقف في نص الشكل، ودي واحدة من الفرص القليلة اللي تشوف فيها الشغل كان بيتعمل إزاي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo",
+            "https://whc.unesco.org/en/tentativelists/1824/"
+          ]
+        },
+        {
+          "text": {
+            "en": "What stood in front of the temple is the part that is missing. The gateway and the courtyard were built in the first century AD and are gone; what remains is their subfoundation and a row of column shafts from the colonnade raised under Tiberius, between 14 and 37 AD, some of which keep their colour. The small birth-house of the second century BC in front of the gateway is reduced to the bases of its walls. The height of the front of this temple has to be imagined from those stumps.",
+            "ar": "اللي كان واقف قدام المعبد هو الجزء الغايب. البوابة والصحن اتبنوا في القرن الأول الميلادي وما بقوش؛ اللي فاضل هو الأساسات وصف أعمدة من الأروقة اللي اتبنت في عهد تيبيريوس، بين 14 و37 ميلادي، وبعضها لسه محتفظ بلونه. والبناء الصغير اللي كان لولادة الإله من القرن التاني قبل الميلاد قدام البوابة ما فضلش منه غير قواعد حوائطه. وارتفاع واجهة المعبد دي لازم تتخيله من القواعد دي."
+          },
+          "source_urls": [
+            "https://whc.unesco.org/en/tentativelists/1824/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The site is older than the building. The earliest inscription that mentions it belongs to the First Intermediate Period, and among the loose blocks are cartouches of Amenophis I and Thutmose III. What survives of Thutmose III's own temple is a sandstone doorway set into a brick wall, with the king carved on the jambs holding the measuring reed and the chisel, the tools of building rather than of offering.",
+            "ar": "الموقع أقدم من المبني. أقدم نقش بيذكره بيرجع لعصر الانتقال الأول، وبين الحجر المتناثر فيه خراطيش لأمنحتب الأول وتحتمس التالت. واللي فضل من معبد تحتمس التالت نفسه بوابة من الحجر الرملي مركبة في حيطة طوب، والملك محفور على القوايم ماسك عصا القياس والإزميل، أدوات البناء مش أدوات القرابين."
+          },
+          "source_urls": [
+            "https://whc.unesco.org/en/tentativelists/1824/",
+            "https://en.wikipedia.org/wiki/Kom_Ombo"
+          ]
+        },
+        {
+          "text": {
+            "en": "About three hundred crocodile mummies were found in the ground around the temple, and a few of them are in the Crocodile Museum beside it. In April 2018 the antiquities ministry announced the head of a bust of Marcus Aurelius found during work to protect the site from groundwater, and in September of the same year a sandstone sphinx about 28 cm wide and 38 cm high, probably Ptolemaic.",
+            "ar": "حوالي تلت مية تمساح محنط اتلقوا في الأرض حوالين المعبد، وشوية منهم في متحف التمساح جنبه. وفي أبريل 2018 وزارة الآثار أعلنت عن رأس تمثال نصفي لماركوس أوريليوس اتلقى وهم بيشتغلوا على حماية الموقع من المية الجوفية، وفي سبتمبر من نفس السنة أبو الهول من الحجر الرملي عرضه حوالي 28 سم وطوله 38 سم، وأغلب الظن إنه بطلمي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo"
+          ]
+        }
       ]
     }
   },
