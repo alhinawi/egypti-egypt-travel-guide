@@ -843,12 +843,12 @@
     "id": "meir-egypt",
     "destination": "asyut",
     "name": {
-      "en": "Meir, Egypt",
+      "en": "Meir",
       "ar": "مقابر مير"
     },
     "description": {
-      "ar": "مقابر صخرية لكبار الأقاليم من الدولتين القديمة والوسطى.",
-      "en": "Rock-cut tombs of provincial elites from the Old and Middle Kingdoms."
+      "ar": "مير منحدر مقابر صخرية على طرف الصحرا في الشط الغربي، مش أثر جوه بلد: قرية مير على بعد حوالي خمس كيلومتر شمال شرق المقابر، والقوصية على بعد حوالي سبع كيلومتر ورا كده.",
+      "en": "Meir is a hillside of rock-cut tomb chapels in the desert edge on the west bank, not a monument inside a town: the village of Meir is about five kilometres northeast of the tombs, and el-Qusiya about seven kilometres further on."
     },
     "category": "culture",
     "source": "https://en.wikipedia.org/wiki/Meir,_Egypt"
