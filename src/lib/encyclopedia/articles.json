@@ -19216,18 +19216,126 @@
   },
   "red-monastery": {
     "history": {
-      "en": "Named after Saint Pshoi, the Red Monastery takes its common name from the red brick of its outer walls. It is architecturally related to the nearby White Monastery, but is a separate monastery with its own history.",
-      "ar": "الدير الأحمر منسوب للقديس بيشاي، واسمه الشائع جاي من الطوب الأحمر في حيطانه الخارجية. عمارته مرتبطة بالدير الأبيض القريب، لكنه دير منفصل وليه تاريخه الخاص.",
+      "en": "The Red Monastery, Deir al-Ahmar, is the monastery of Apa Pshay, and it stands about four kilometres northwest of the White Monastery at the western edge of the cultivated land in Sohag. Nobody knows when or by whom it was founded. It is thought to have been built in the fourth century by an Egyptian saint called Pshay, a contemporary of Pigol, the founder of the White Monastery, and the building itself is probably fifth century: red burnt brick, walls thicker at the base than at the top, and a cavetto moulding along the top in the manner of an Egyptian temple.\n\nIts history is nearly blank, which is unusual for a monastery this famous. Al-Maqrizi names it in the fifteenth century and gives none of its story, probably because it was so closely tied to the White Monastery. Vivant Denon came during the French expedition of 1798 to 1799 and found it ransacked and burned by the Mamluks a few days before his arrival. What the record does preserve is the building: the church of Saint Pshoi, a basilica of the second half of the fifth century, forty-four metres long and twenty-three wide, with a nave, small side aisles, upper galleries and a triconch sanctuary with three apses.\n\nTwo things make it matter beyond Sohag. The paint in the triconch, dated between the late fifth and the late sixth or early seventh century, survives over whole surfaces, and the monastery is described as the only monumental ensemble of architecture, sculpture and paint left from the Greek, Roman and late antique periods anywhere in the Mediterranean. And since 2003 the American Research Center in Egypt has run a conservation project there with USAID funding; in 2017 a team under Nicholas Warner finished work on the keep beside the south wall and found an ancient hydraulic system of ceramic pipes inside it.",
+      "ar": "الدير الأحمر، دير الأنبا بشاي، على بعد حوالي أربع كيلومتر شمال غرب الدير الأبيض على الطرف الغربي من الزراعة في سوهاج. ومحدش عارف اتأسس إمتى ولا مين أسسه. بيتقول إنه اتبنى في القرن الرابع على إيد قديس مصري اسمه بشاي، كان معاصر لبيجول مؤسس الدير الأبيض، والمبنى نفسه غالبًا من القرن الخامس: طوب أحمر محروق، وحيطان تخينة من تحت أكتر من فوق، وكرنيش مقعّر على القمة على طريقة المعابد المصرية.\n\nتاريخه تقريبًا فاضي، وده غريب على دير بالشهرة دي. المقريزي بيذكره في القرن الخمستاشر وما بيحكيش قصته، غالبًا لأنه كان مربوط بالدير الأبيض بشكل وثيق. وفيفان دونون جه في الحملة الفرنسية بين 1798 و1799 ولقاه منهوب ومحرق على إيد المماليك قبل وصوله بكام يوم. واللي السجل حفظه فعلًا هو المبنى: كنيسة الأنبا بشاي، بازيليكا من النص التاني من القرن الخامس، طولها أربعة وأربعين متر وعرضها تلاتة وعشرين، فيها صحن وجناين جانبية صغيرة ومعارض فوق وحنية تلاتية بثلاث حنيات.\n\nوفيه حاجتين بيديها وزن أكبر من سوهاج. الرسم في الحنية التلاتية، المؤرخ بين آخر القرن الخامس وآخر السادس أو أول السابع، فضل على مساحات كاملة، والدير بيتوصف إنه المجموعة الأثرية الوحيدة اللي فضلت من عمارة ونحت ورسم من العصور اليونانية والرومانية والمتأخرة في كل البحر المتوسط. ومن 2003 المركز الأمريكي للبحوث في مصر شغال على مشروع ترميم وحفاظ هناك بتمويل من الوكالة الأمريكية للتنمية الدولية؛ وفي 2017 فريق بقيادة نيكولاس وارنر خلّص شغل الحصن الصغير جنب الحيط الجنوبي ولقى جواه نظام مياه قديم من مواسير فخار.",
       "sources": [
+        "https://en.wikipedia.org/wiki/Red_Monastery"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The foundation is a guess with a name attached. The monastery is thought to have been built in the fourth century by an Egyptian saint called Pshay, a contemporary of Pigol, who founded the White Monastery; nothing in the record dates the building, and the architecture is placed in the fifth century. Pshay here is not Pishoy, the bishop of Sketis in the Wadi al-Natrun, and the two are often confused in print.",
+            "ar": "التأسيس تخمين متسمّي باسم. بيتقال إن الدير اتبنى في القرن الرابع على إيد قديس مصري اسمه بشاي، معاصر لبيجول اللي أسس الدير الأبيض؛ ومفيش في السجل حاجة بتأرخ المبنى، والعمارة نفسها بتحط في القرن الخامس. وبشاي هنا مش بيشوي أسقف الإسقيط في وادي النطرون، والاتنين بيتلخبطوا كتير في الكتب."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Red_Monastery"
+          ]
+        },
+        {
+          "text": {
+            "en": "The link to Shenoute's circle comes from one line in Besa's Life of Shenoute, where Apa Psoi, from Mount Psoou, walks out with Pigol and the young Shenoute and is called a holy man who walked after godly things. From that, Psoou has been identified with the Red Monastery.",
+            "ar": "الصلة بدايرة شنودة جاية من سطر في سيرة شنودة بتاعة بيسا، وفيه الأنبا بسوي، من جبل بسو، بيمشي مع بيجول وشنودة الشاب وبيتوصف إنه راجل مقدس ماشي ورا حاجات ربانية. ومن السطر ده اتعرّف بسو على إنه الدير الأحمر."
+          },
+          "note": {
+            "en": "An identification, not a record: the reference page says Psoou may be identified with the Red Monastery, on the strength of one mention in Besa's Life of Shenoute. The page gives it as an inference, not as the monastery's documented name.",
+            "ar": "تعريف مش سجل: صفحة المرجع بتقول إن بسو ممكن يتعرّف على إنه الدير الأحمر، استنادًا لذكر واحد في سيرة شنودة بتاعة بيسا. والصفحة بتقولها كاستنتاج، مش كاسم موثق للدير."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Red_Monastery"
+          ]
+        },
+        {
+          "text": {
+            "en": "The walls are the reason for the name: red burnt brick, considerably thicker at the base than at the top, with cavetto mouldings along the top like an Egyptian temple and like the White Monastery nearby. The two buildings are architecturally close, and most likely from the same period, but the Red Monastery sits in a village, with houses to its south and east and debris covering the ground to its north and west.",
+            "ar": "الحيطان هي سبب الاسم: طوب أحمر محروق، تخين من تحت أكتر بكتير من فوق، وكرنيش مقعّر على القمة زي المعبد المصري وزي الدير الأبيض اللي جنبه. والمبنيين قريبين في العمارة، وغالبًا من نفس الفترة، بس الدير الأحمر قاعد جوه قرية، بيوت على جنوبه وشرقه وأنقاض مغطّية الأرض على شماله وغربه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Red_Monastery"
+          ]
+        },
+        {
+          "text": {
+            "en": "The written record is thin to the point of silence. Al-Maqrizi names the monastery in the fifteenth century and gives none of its history, probably because it was tied so closely to the White Monastery that it had no separate story to tell. Vivant Denon, with the French expedition, arrived in 1798 or 1799 to find that the Mamluks had ransacked and burned it a few days earlier.",
+            "ar": "السجل المكتوب رفيع لدرجة السكوت. المقريزي بيذكر الدير في القرن الخمستاشر وما بيدي ولا حاجة من تاريخه، غالبًا لأنه كان مربوط بالدير الأبيض لدرجة إنه ماكانش ليه حكاية لوحده. وفيفان دونون، مع الحملة الفرنسية، وصل سنة 1798 أو 1799 ولقى المماليك نهبوه وحرقوه قبلها بكام يوم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Red_Monastery"
+          ]
+        },
+        {
+          "text": {
+            "en": "The monastery is lived in, not preserved as a monument: a growing monastic community, churches that serve the Copts of the surrounding villages, and pilgrims who come at the big feasts of the Coptic year. For art and architectural historians it matters for another reason, as the only surviving ensemble of architecture, sculpture and paint from the Greek, Roman and late antique periods in the Mediterranean, studied in Elizabeth Bolman's 2016 book on the church.",
+            "ar": "الدير مسكون، مش محفوظ كمتحف: جماعة رهبانية بتكبر، وكنائس بتخدم أقباط القرى اللي حواليه، وزوار بييجوا في الأعياد الكبيرة في السنة القبطية. وبالنسبة لمؤرخي الفن والعمارة ليه وزن لسبب تاني، إنه المجموعة الوحيدة اللي فضلت من عمارة ونحت ورسم من العصور اليونانية والرومانية والمتأخرة في البحر المتوسط، ودرستها إليزابيث بولمان في كتابها سنة 2016 عن الكنيسة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Red_Monastery"
+          ]
+        }
+      ],
+      "source_urls": [
         "https://en.wikipedia.org/wiki/Red_Monastery"
       ]
     },
     "see": {
-      "en": "A historic Coptic monastery known for its surviving church decoration.",
-      "ar": "دير قبطي تاريخي معروف بزخارف كنيسته اللي لسه باقية.",
+      "en": "The Red Monastery is a working monastery inside a small village, not a monument standing alone in the desert: houses lie to its south and east, debris covers the ground to its north and west, and the church is the reason to come. It is about four kilometres northwest of the White Monastery at the western edge of the cultivated land, and the two are usually seen together rather than as alternatives.",
+      "ar": "الدير الأحمر دير شغال جوه قرية صغيرة، مش أثر واقف لوحده في الصحرا: بيوت على جنوبه وشرقه، وأنقاض مغطّية الأرض على شماله وغربه، والكنيسة هي سبب الزيارة. وهو على بعد حوالي أربع كيلومتر شمال غرب الدير الأبيض على الطرف الغربي من الزراعة، والاتنين بيتزاروا مع بعض مش بدل بعض.",
       "sources": [
         "https://en.wikipedia.org/wiki/Red_Monastery",
         "https://www.sis.gov.eg/Story/68574/Sohag-Governorate"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The church of Saint Pshoi is a basilica of the second half of the fifth century, forty-four metres by twenty-three, built of red brick like the walls around it. It has a nave with small side aisles joined on the west, upper galleries, a triconch sanctuary and a large rectangular room on the south side, and unlike the church of Shenoute at the White Monastery it has no west narthex.",
+            "ar": "كنيسة الأنبا بشاي بازيليكا من النص التاني من القرن الخامس، أربعة وأربعين متر في تلاتة وعشرين، مبنية بالطوب الأحمر زي الحيطان اللي حواليها. فيها صحن بجناين جانبية صغيرة موصولة من الغرب، ومعارض فوق، وحنية تلاتية، وأوضة مستطيلة كبيرة على الجنب الجنوبي، وبعكس كنيسة شنودة في الدير الأبيض مفيش عندها نارتكس غربي."
+          },
+          "note": {
+            "en": "Not confirmed: the reference page lists public access, but opening days, any conditions for entering and what is open inside are not confirmed for today. Check the current position locally before travelling out there.",
+            "ar": "مش مؤكد: صفحة المرجع بتذكر إن فيه دخول للعامة، بس أيام الفتح وأي شروط للدخول وإيه المفتوح من جوه مش مؤكدين للنهاردة. اتأكد من الوضع الحالي في المكان قبل ما تطلع."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Red_Monastery"
+          ]
+        },
+        {
+          "text": {
+            "en": "The triconch is the heart of the church: three apses with two orders of superposed niches separated by small painted columns, a broken tympanum motif above each niche, and icons of Shenute, Pishoi and Bgul on the chancel screen. The north and south apses have no altars, so the whole space reads as one room rather than three chapels.",
+            "ar": "الحنية التلاتية هي قلب الكنيسة: تلات حنيات بدورين من التجاويف فوق بعض بيفصل بينها عواميد صغيرة ملوّنة، وموتيف قوس مكسور فوق كل تجويفة، وأيقونات شنودة وبشوي وبجول على حجاب الهيكل. والحنيتين الشمالية والجنوبية مفيش فيهم مذابح، فالمساحة كلها بتتقري أوضة واحدة مش تلات مقاصير."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Red_Monastery"
+          ]
+        },
+        {
+          "text": {
+            "en": "The paint is the thing people come for. It covers whole surfaces rather than panels, it is dated between the late fifth and the late sixth or early seventh century, and the monastery is described as the only monumental ensemble of architecture, sculpture and paint left from the Greek, Roman and late antique periods anywhere in the Mediterranean. That is a large claim resting on one building, which is exactly why it is protected.",
+            "ar": "الرسم هو اللي الناس بتيجي عشانه. مغطّي مساحات كاملة مش لوحات، ومؤرخ بين آخر القرن الخامس وآخر السادس أو أول السابع، والدير بيتوصف إنه المجموعة الأثرية الوحيدة اللي فضلت من عمارة ونحت ورسم من العصور اليونانية والرومانية والمتأخرة في أي مكان في البحر المتوسط. ودي دعوى كبيرة قايمة على مبنى واحد، وده بالظبط سبب حمايته."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Red_Monastery"
+          ]
+        },
+        {
+          "text": {
+            "en": "The two columns in front of the chancel are an architectural fix worth noticing. The triumphal arch is narrow for stability, which left a discordance between a wide nave and a narrow way into the sanctuary; the two columns remove it. The portals and columns here were made for this building rather than robbed from older monuments, as happened at the White Monastery, and the solution was copied afterwards in almost every church with a narrow entry to the chancel.",
+            "ar": "العامودين اللي قدام الهيكل حل معماري يستاهل الملاحظة. قوس النصر ضيق عشان الثبات، وده ساب تنافر بين صحن واسع ومدخل ضيق للهيكل؛ والعامودين شالوا التنافر ده. والمداخل والعواميد هنا اتعملت للمبنى ده مش مسروقة من آثار أقدم زي ما حصل في الدير الأبيض، والحل ده اتقلد بعدها في تقريبًا كل كنيسة مدخلها للهيكل ضيق."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Red_Monastery"
+          ]
+        },
+        {
+          "text": {
+            "en": "The conservation is part of the visit now. Since 2003 the American Research Center in Egypt has worked there with USAID funding, and in 2017 a team under Nicholas Warner finished the keep beside the south wall, where an ancient hydraulic system of ceramic pipes came to light. Bolman's 2016 book on the church is the standard account of what the paint is.",
+            "ar": "الترميم بقى جزء من الزيارة دلوقتي. من 2003 المركز الأمريكي للبحوث في مصر شغال هناك بتمويل من الوكالة الأمريكية للتنمية الدولية، وفي 2017 فريق بقيادة نيكولاس وارنر خلّص الحصن الصغير جنب الحيط الجنوبي، وهناك طلع نظام مياه قديم من مواسير فخار. وكتاب بولمان سنة 2016 عن الكنيسة هو المرجع الأساسي للرسم ده إيه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Red_Monastery"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Red_Monastery"
       ]
     },
     "wear": [
@@ -19265,7 +19373,7 @@
         "https://en.wikipedia.org/wiki/Sohag"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-09",
     "eat": [
       {
         "name": {
