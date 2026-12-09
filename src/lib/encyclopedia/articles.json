@@ -16594,18 +16594,125 @@
   },
   "rosetta": {
     "history": {
-      "en": "Rashid developed as an important Delta port, particularly in the Ottoman period. The Rosetta Stone was found nearby at Fort Julien in 1799, while the town's surviving historic houses tell a separate story of trade and domestic life.",
-      "ar": "رشيد اتطورت كمينا مهمة في الدلتا، خصوصًا في العصر العثماني. حجر رشيد اتلاقى قريب منها في قلعة جوليان سنة 1799، وبيوتها التاريخية بتحكي كمان عن التجارة والحياة اليومية.",
+      "en": "Rosetta is a river port where the Nile meets the Mediterranean, 65 kilometres east of Alexandria in Beheira. It stands on the site of the ancient town of Bolbitine, at the mouth of the Nile branch the Greeks called the Bolbitine mouth; Herodotus, who lists the mouths of the Delta, says this one was dug rather than natural. The Arabic name is Rashid, which reads as guide, and the Coptic form is ti-Rashit. Crusaders wrote Rexi, the French of Napoleon's expedition wrote Rosette, and it is that French form which gave the Rosetta Stone its name in every European language.\n\nThe town's medieval shape came from a fort. It was an Umayyad stronghold in 749, when it was sacked during the Bashmuric revolt, and in the 850s the Abbasid caliph al-Mutawakkil ordered a fort built on the site of the Ptolemaic city, with the medieval town growing around it. Under the Fatimids it shared in the foreign trade that had previously gone through Alexandria alone. Louis IX of France held it briefly in 1249 during the Seventh Crusade, and Baybars, faced with the cost of walling it properly, built a fortress in 1262 instead. Qaitbay renewed the towers in 1479 and added a wall against raids. For most of that time Rosetta was a defensive post with a modest commercial role, and it grew rich only after the Ottoman conquest of 1517, when Alexandria declined and the trade moved east along the coast.\n\nWhat made the town famous happened in a fort, not a temple. In July 1799, during the French occupation, an officer named Pierre-Francois Bouchard found a slab of granodiorite built into the walls of Fort Julien just north of the town: a stele carrying a decree issued in 196 BC on behalf of Ptolemy V in three scripts, hieroglyphs, Demotic and Greek. The British took it to London under the terms of the Capitulation of Alexandria in 1801, and it has been on display in the British Museum since 1802. Jean-Francois Champollion announced the transliteration of the Egyptian scripts in 1822. Rosetta itself went the other way: the Mahmoudiyah canal, finished in 1820, took the trade back to Alexandria, and the town settled into being a provincial port known in the nineteenth century for its Ottoman houses and its citrus groves. Its population was 51,789 in 1986 and 58,432 in 1996.",
+      "ar": "رشيد مينا نهري عند ملتقى النيل بالبحر المتوسط، على بعد 65 كيلومتر شرق إسكندرية في البحيرة. وهي واقفة على مكان بلدة بولبيتين القديمة، عند فم فرع النيل اللي اليونانيين سموه فم بولبيتين؛ وهيرودوت، وهو بيعد فموم الدلتا، بيقول إن الفم ده محفور مش طبيعي. والاسم بالعربي رشيد، ومعناه المرشد، والشكل القبطي تي راشيت. والصليبيين كتبوه ريكسي، وفرنساوي حملة نابليون كتبوه روزيت، والصيغة الفرنساوية دي هي اللي ادّت لحجر رشيد اسمه في كل لغات أوروبا.\n\nشكل المدينة في العصور الوسطى جه من حصن. كانت معقل أموي سنة 749، واتنهبت في ثورة البشموريين، وفي خمسينات القرن التاسع أمر الخليفة العباسي المتوكل ببناء حصن على مكان المدينة البطلمية، والمدينة الوسيطة كبرت حواليه. وفي العهد الفاطمي شاركت في التجارة الخارجية اللي كانت قبل كده بتعدي على إسكندرية لوحدها. ولويس التاسع ملك فرنسا احتلها فترة قصيرة سنة 1249 في الحملة الصليبية السابعة، وبيبرس، وقدّام تكلفة تسويرها صح، بنى حصن سنة 1262 بدل كده. وقايتباي جدّد الأبراج سنة 1479 وضاف سور ضد الغارات. وأغلب الوقت ده رشيد كانت مركز دفاعي بدور تجاري متواضع، ومااغتنتش غير بعد الفتح العثماني سنة 1517، لما إسكندرية وقعت والتجارة اتحركت شرق على الساحل.\n\nواللي شهر المدينة حصل في حصن مش في معبد. في يوليو 1799، في الاحتلال الفرنساوي، ضابط اسمه بيير فرانسوا بوشار لقى بلاطة من الجرانوديوريت مبنيّة في حيطان حصن جوليان شمال البلد: لوحة عليها قرار صادر سنة 196 قبل الميلاد باسم بطليموس الخامس بتلات خطوط، هيروغليفي وديموطيقي ويوناني. والإنجليز خدوها لندن بموجب اتفاقية إسكندرية سنة 1801، وهي معروضة في المتحف البريطاني من 1802. وجان فرانسوا شامبليون أعلن قراءة الخطوط المصرية سنة 1822. ورشيد نفسها مشيت في اتجاه تاني: ترعة المحمودية اللي خلصت سنة 1820 رجّعت التجارة لإسكندرية، والمدينة استقرت مينا إقليمي معروف في القرن التسعتاشر ببيوتها العثمانية وبساتين الليمون. وعدد سكانها كان 51789 سنة 1986 و58432 سنة 1996.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Rosetta"
+        "https://en.wikipedia.org/wiki/Rosetta",
+        "https://en.wikipedia.org/wiki/Rosetta_Stone"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The name has two possible origins and the argument is not settled. Rashid reads as guide in Arabic, and the Coptic form ti-Rashit looks like a late transcription of it rather than an older Egyptian word. The other reading takes it back to rꜣ-šdı͗, dug-up mouth of the Nile, which would make the name as old as the channel it describes.",
+            "ar": "الاسم له أصلين محتملين والخلاف مش محسوم. رشيد بالعربي معناه المرشد، والشكل القبطي تي راشيت بيبان نقل متأخر عنه مش كلمة مصرية أقدم. والقراءة التانية بترجّعه لرع شدي، فم النيل المحفور، واللي بيخلي الاسم قد الترعة اللي بيوصفها."
+          },
+          "note": {
+            "en": "Carsten Peust, working through the pre-Arabic place-names of modern Egypt, found no evidence that the name comes from Egyptian and read the Coptic as a late transcription of the Arabic; Ake Engsheden, in his study of place-names in Kafr el-Sheikh, argues for the Egyptian derivation. The page carries both and picks neither.",
+            "ar": "كارستن بوست، وهو بيشتغل على أسماء الأماكن قبل العربي في مصر الحديثة، ملقاش دليل إن الاسم جاي من المصري وقري القبطي على إنه نقل متأخر للعربي؛ وأوكي إنجشيدن، في دراسته لأسماء الأماكن في كفر الشيخ، بيقول بالأصل المصري. والصفحة بتنقل الاتنين ومابتختارش."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Rosetta"
+          ]
+        },
+        {
+          "text": {
+            "en": "Bolbitine was the town here before the Arabic name, and the branch of the Nile it guarded carries the same name. Herodotus, in the second book of the Histories, says the Bolbitine mouth was not natural but excavated, which makes this one of the Delta mouths that people dug. The town's ancient reputation rests on a single proverbial phrase, the Bolbitine chariot, from which researchers infer that chariots were built here.",
+            "ar": "بولبيتين كانت البلدة هنا قبل الاسم العربي، وفرع النيل اللي كانت بتحرسه شايل نفس الاسم. وهيرودوت، في الكتاب التاني من التاريخ، بيقول إن فم بولبيتين مش طبيعي لكن محفور، وده بيخليه واحد من فموم الدلتا اللي الناس حفرتها. وسمعة البلدة القديمة واقفة على تعبير مثلي واحد، عربة بولبيتين، والباحثين بيستنتجوا منه إن العربيات كانت بتتعمل هنا."
+          },
+          "note": {
+            "en": "The chariot workshop is an inference, not a find: it rests on a proverbial phrase in Greek and no workshop has been excavated. The page says researchers believe it because of the phrase, which is the honest weight to give it.",
+            "ar": "ورشة العربيات استنتاج مش اكتشاف: واقفة على تعبير مثلي باليوناني ومفيش ورشة اتحفرت. والصفحة بتقول إن الباحثين بيعتقدوا كده بسبب التعبير، وده الوزن الأمين للكلام."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Rosetta"
+          ]
+        },
+        {
+          "text": {
+            "en": "The town's shape is a fort's shape. An Umayyad stronghold here was sacked in 749 during the Bashmuric revolt; in the 850s al-Mutawakkil put a fort on the Ptolemaic site and the medieval town grew around it; Baybars built another fortress in 1262 rather than wall the whole town; and Qaitbay renewed the towers in 1479 and added a wall against raids.",
+            "ar": "شكل البلد شكل حصن. معقل أموي هنا اتنهب سنة 749 في ثورة البشموريين؛ وفي خمسينات القرن التاسع المتوكل حط حصن على الموقع البطلمي والمدينة الوسيطة كبرت حواليه؛ وبيبرس بنى حصن تاني سنة 1262 بدل ما يسوّر البلد كلها؛ وقايتباي جدّد الأبراج سنة 1479 وضاف سور ضد الغارات."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Rosetta"
+          ]
+        },
+        {
+          "text": {
+            "en": "The stone is a fragment, and it is not unique. It was carved with a decree of 196 BC issued by a congress of priests at Memphis, and it was later built into the walls of Fort Julien, which is how a temple document ended up in a Delta fort. Three other fragmentary copies of the same decree have been found, and the surviving slab is the bottom part of a taller stele: only fourteen lines of hieroglyphs remain.",
+            "ar": "الحجر جزء من لوحة، ومش فريد. اتنقش عليه قرار سنة 196 قبل الميلاد صادر من مؤتمر كهنة في منف، وبعدين اتبنى في حيطان حصن جوليان، وده اللي خلّى وثيقة معبد تنتهي في حصن في الدلتا. واتلاقت تلات نسخ ناقصة تانية من نفس القرار، والبلاطة اللي فضلت هي الجزء التحتاني من لوحة أطول: أربعتاشر سطر هيروغليفي بس."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Rosetta_Stone"
+          ]
+        },
+        {
+          "text": {
+            "en": "Rosetta got rich late and lost it fast. It boomed after the Ottoman conquest of 1517 as Alexandria declined, became a British tourist stop in the nineteenth century known for its Ottoman mansions, citrus groves and relative cleanliness, and then the Mahmoudiyah canal of 1820 pulled the trade back to Alexandria. In 1807 the town was where the British Fraser campaign was defeated, on 19 September.",
+            "ar": "رشيد اغتنت متأخر وخسرت بسرعة. ازدهرت بعد الفتح العثماني سنة 1517 مع تراجع إسكندرية، وبقت محطة سياحية للإنجليز في القرن التسعتاشر معروفة ببيوتها العثمانية وبساتين الليمون ونظافتها النسبية، وبعدين ترعة المحمودية سنة 1820 سحبت التجارة راجع لإسكندرية. وفي 1807 البلد كانت مكان هزيمة حملة فريزر البريطانية، في 19 سبتمبر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Rosetta"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "A historic river-port town associated with Ottoman houses and the Rosetta Stone.",
-      "ar": "مدينة نهرية تاريخية مرتبطة ببيوت عثمانية وحجر رشيد.",
+      "en": "Rosetta is a river port where the Nile turns into the Mediterranean, 65 kilometres east of Alexandria: a corniche, a grid of Ottoman-era houses and mosques behind it, and the Qaitbay fort at the mouth. The stone is not here and never will be again, so come for the town: it is a place to walk for half a day, not a site to tick off.",
+      "ar": "رشيد مينا نهري عند ما النيل بيتحول للبحر المتوسط، على بعد 65 كيلومتر شرق إسكندرية: كورنيش، ووراه شوارع بيتوت عثمانية وجوامع، وحصن قايتباي عند الفم. والحجر مش هنا ومش هيرجع هنا تاني، فروح عشان البلد نفسها: مكان تتمشى فيه نص يوم، مش أثر تتشيّك عليه.",
       "sources": [
         "https://en.wikipedia.org/wiki/Rosetta",
-        "https://www.sis.gov.eg/Story/170578/Beheira-Governorate?lang=en-us"
+        "https://en.wikipedia.org/wiki/Rosetta_Stone"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The old town is the reason to come: lanes of Ottoman merchant houses, with the Abbasi and Abu Mandur mosques among them. People live in these houses, so the walk is through a neighbourhood rather than a museum, and asking before a photograph is the rule that keeps it that way.",
+            "ar": "البلد القديمة هي سبب المجيء: حواري بيتوت تجار عثمانية، وجوامع العباسي وأبو مندور وسطهم. ناس عايشة في البيوت دي، فالمشية في حتة سكنية مش متحف، والاستئذان قبل الصورة هو القاعدة اللي بتخليها كده."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Rosetta"
+          ]
+        },
+        {
+          "text": {
+            "en": "Qaitbay's fort sits at the river mouth, on the site of the towers he renewed in 1479, and it is the town's marker from the water. The fort where the stone was found is a different one: Fort Julien, north of the town on the same bank, which is where the slab was found.",
+            "ar": "حصن قايتباي عند فم النيل، على مكان الأبراج اللي جدّدها سنة 1479، وهو علامة البلد من النهر. أما الحصن اللي اتلاقى فيه الحجر فحصن تاني: حصن جوليان، شمال البلد على نفس البر، وهو المكان اللي اتلاقت فيه البلاطة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Rosetta"
+          ]
+        },
+        {
+          "text": {
+            "en": "What is here of the stone is the story, not the object: the original has been in the British Museum since 1802, so anything you are shown here is a copy. If the stone is why you came, the honest version of the visit is a walk along the mouth and the fort, then the museum in London or a facsimile in Cairo.",
+            "ar": "اللي هنا من الحجر هو الحكاية مش القطعة: الأصل في المتحف البريطاني من 1802، فأي حاجة تتعرض لك هنا نسخة. ولو الحجر هو سبب مجيئك، فالنسخة الأمينة من الزيارة هي مشية على الفم والحصن، وبعدها المتحف في لندن أو نسخة في القاهرة."
+          },
+          "note": {
+            "en": "This page records the stone as being at the British Museum since 1802, with no return agreed; anything you hear locally about a replica on display in Rosetta should be checked on the day rather than repeated as fact.",
+            "ar": "الصفحة دي بتسجل إن الحجر في المتحف البريطاني من 1802، ومفيش اتفاق رجوع؛ وأي كلام تسمعه هناك عن نسخة معروضة في رشيد لازم يتأكد في نفس اليوم مش يتنقل كحقيقة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Rosetta_Stone"
+          ]
+        },
+        {
+          "text": {
+            "en": "The river side is a working waterfront: fishing boats along the corniche, the Nile widening into the sea, and fish laid out for sale. It is also the plainest way to see what the town was for, because the mouth is the whole reason Rosetta exists and the reason it stopped mattering when the trade moved.",
+            "ar": "ناحية النهر واجهة شغالة: مراكب صيد على الكورنيش، والنيل بيتوسع للبحر، وسمك معروض للبيع. وهي كمان أوضح طريقة تشوف البلد كانت ليه: الفم هو سبب وجود رشيد، وهو سبب إنها بطلت تفرق لما التجارة اتحركت."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Rosetta"
+          ]
+        },
+        {
+          "text": {
+            "en": "Time it right and the town is quiet enough to walk in the morning and again after sunset, when the corniche fills. Nothing here is ticketed in the way a temple is, and opening times for the houses that are open change, so ask at the town rather than trusting a page written months ago.",
+            "ar": "ظبّط وقتك والبلد هادية كفاية تتمشى فيها الصبح وتاني بعد المغرب، لما الكورنيش يتزحم. مفيش هنا تذاكر زي المعابد، ومواعيد فتح البيوت المفتوحة بتتغير، فاسأل في البلد بدل ما تثق في صفحة مكتوبة من شهور."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Rosetta"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -16654,7 +16761,7 @@
         "https://en.wikipedia.org/wiki/Damanhur"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-09",
     "eat": [
       {
         "name": {
