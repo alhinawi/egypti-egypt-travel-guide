@@ -12497,7 +12497,10 @@
         },
         "summary": {
           "en": "Abydos is a desert-edge complex spread over about a kilometre, not one building: the Seti temple, the Osireion behind it, the enclosures and the royal tombs at Umm el-Qa'ab, with the ancient town buried under the village to the north.",
-          "ar": "أبيدوس مجموعة على حرف الصحرا منتشرة على حوالي كيلومتر، مش مبنى واحد: معبد سيتي والأوزريون وراه والأسوار والمقابر الملكية في أم القعاب، والمدينة القديمة مدفونة تحت القرية من ناحية الشمال."
+          "ar": "أبيدوس مجموعة على حرف الصحرا منتشرة على حوالي كيلومتر، مش مبنى واحد: معبد سيتي والأوزريون وراه والأسوار والمقابر الملكية في أم القعاب، والمدينة القديمة مدفونة تحت القرية من ناحية الشمال.",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Abydos,_Egypt"
+          ]
         }
       },
       {
@@ -13026,7 +13029,10 @@
         },
         "summary": {
           "en": "Dendera is a walled enclosure about 2.5 kilometres south-east of the town: the Hathor temple in the middle, the mammisi and the Roman mammisi beside it, the sacred lake, the sanatorium, the basilica and the mudbrick wall around the lot.",
-          "ar": "دندرة حوش مسوّر على بعد حوالي 2.5 كيلومتر جنوب شرق البلد: معبد حتحور في النص، والماميزي والماميزي الروماني جنبه، والبحيرة المقدسة والساناتوريوم والكنيسة وسور الطوب اللبن حوالين المكان."
+          "ar": "دندرة حوش مسوّر على بعد حوالي 2.5 كيلومتر جنوب شرق البلد: معبد حتحور في النص، والماميزي والماميزي الروماني جنبه، والبحيرة المقدسة والساناتوريوم والكنيسة وسور الطوب اللبن حوالين المكان.",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Dendera_Temple_complex"
+          ]
         }
       },
       {
