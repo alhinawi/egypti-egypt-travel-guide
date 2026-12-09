@@ -18458,18 +18458,129 @@
   },
   "beni-hasan": {
     "history": {
-      "en": "The cliff-cut tombs at Beni Hasan served the regional elite, especially during the Middle Kingdom. Surviving paintings show farming, crafts, games and encounters with visitors from outside Egypt, alongside funerary themes.",
-      "ar": "مقابر بني حسن المنحوتة في الجبل كانت لكبار أهل الإقليم، خصوصًا في الدولة الوسطى. الرسومات الباقية فيها زراعة وحرف وألعاب ولقاءات مع ناس من بره مصر، جنب الموضوعات الجنائزية.",
+      "en": "Beni Hasan is a cemetery cut into the limestone cliffs on the east bank of the Nile, about 20 kilometres south of Minya, in Middle Egypt. The tombs sit north of the modern village, roughly halfway up the cliff, looking out over the valley floor. In the Middle Kingdom this was the principal cemetery of the sixteenth nome of Upper Egypt, the Oryx nome, whose capital was the town of Hebenu, identified with Zawyet Sultan about 7 kilometres south of Minya and also known as Zawyet el-Maiyitin and Kom el-Ahmar. The tomb inscriptions also name Menat Khufu, the nurse city of Khufu, where some of the officials buried here lived; nobody has located that settlement with confidence.\n\nThe burials run from the end of the third millennium to the beginning of the second, from the late Old Kingdom into the Middle Kingdom. The earliest graves sit at the foot of the slope and belong to the end of the Sixth Dynasty or the transition into the First Intermediate Period, while the monumental tombs on the terrace are chiefly Eleventh and Twelfth Dynasty work. The upper cemetery holds 39 rock-cut tombs, twelve of them with painted scenes, divided by a natural break in the terrace into a northern group of thirteen and a southern group of twenty-six; the southern tombs are generally the earlier, and the northern ones include owners who can be dated securely to the Twelfth Dynasty. Below them the lower cemetery held about 900 shaft tombs, 888 of which were recorded in the 1902 to 1904 excavations.\n\nThe tombs were the seats of provincial governors, and the office was often hereditary, so the same families held the Oryx nome for generations while remaining under royal authority. What survives is a painted record of provincial life: agriculture and crafts, hunting and fishing in the marshes, games, fighting, and the arrival of groups from outside Egypt. In tomb BH3 the north wall shows the procession of the Aamu, fifteen figures painted while the inscription records thirty-seven, led by a man named Abisharie carrying the title heqa-khasut, ruler of the hill-lands. The east wall of BH15 holds a wrestling cycle of 220 pairs, and BH17 a further 122, painted in two colours so the interlock of each pair reads from a distance. South of the cemetery, in a wadi east of the village, Hatshepsut cut a temple to the local goddess Pakhet, which the Greeks called the Speos Artemidos.",
+      "ar": "بني حسن جبانة محفورة في جروف الحجر الجيري على البر الشرقي للنيل، على بعد حوالي 20 كيلومتر جنوب المنيا، في مصر الوسطى. المقابر شمال القرية الحديثة، في نص الجرف تقريباً، وبتطل على أرض الوادي. وفي الدولة الوسطى كانت دي الجبانة الرئيسية للمقاطعة الستاشر في الصعيد، مقاطعة المها، وعاصمتها بلدة حبنو اللي بتتطابق مع زاوية سلطان على بعد حوالي 7 كيلومتر جنوب المنيا، وبتتعرف كمان بزاوية المييتين وكوم الأحمر. ونقوش المقابر بتذكر كذلك مناة خوفو، مدينة مرضعة خوفو، اللي كان بعض الموظفين المدفونين هنا عايشين فيها؛ ومحدش حدد مكان البلدة دي بثقة.\n\nالدفنات بتمتد من آخر الألفية التالتة لأول التانية، من آخر الدولة القديمة للدولة الوسطى. وأقدم المقابر عند سفح المنحدر وتبع آخر الأسرة السادسة أو الانتقال لعصر الانتقال الأول، أما المقابر الضخمة على المصطبة فهي غالباً من الأسرة الحداشر والتاناشر. والجبانة العليا فيها 39 مقبرة محفورة في الصخر، اتناشر منهم فيهم مناظر مرسومة، ومقسومين بفاصل طبيعي في المصطبة لمجموعة شمالية 13 ومجموعة جنوبية 26؛ والجنوبية عموماً أقدم، والشمالية فيها أصحاب بيتأرخوا بثقة للأسرة التاناشر. وتحتهم الجبانة السفلى كان فيها حوالي 900 مقبرة بئرية، منهم 888 اتسجلوا في حفاير من 1902 إلى 1904.\n\nالمقابر كانت مقاعد حكام الأقاليم، والمنصب كان بيتورث في الغالب، فنفس العائلات فضلت ماسكة مقاطعة المها لأجيال وهي تحت السلطة الملكية. واللي فضل هو سجل مرسوم لحياة الريف: زراعة وصناعات، وصيد وسمك في الأهوار، وألعاب، وقتال، ووصول جماعات من بره مصر. وفي مقبرة خنوم حتب التاني الحيطة الشمالية فيها موكب الآمو، خمساشر شخص مرسومين والنقش بيسجل سبعة وتلاتين، وقايدهم اسمه أبشاري ولقبه حقا خاسوت، حاكم بلاد التلال. والحيطة الشرقية في شابيل باكيت التالت فيها دورة مصارعة بعدد 220 زوج، وفي شابيل خيتي كمان 122، مرسومين بلونين عشان تشابك كل زوج يبان من بعيد. وجنوب الجبانة، في وادي شرق القرية، حتشبسوت قطعت معبد للربة المحلية باخت، واليونانيين سموه سبيروس أرتميدوس.",
       "sources": [
         "https://en.wikipedia.org/wiki/Beni_Hasan"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The tombs belong to one administrative district, the Oryx nome, and to the families that ran it. Governors were usually buried in the same cliff as their fathers, and the office passed within the family for generations while the holder remained a royal appointee. Under Senusret III the great provincial funerary complexes stop being built.",
+            "ar": "المقابر تبع مقاطعة إدارية واحدة، مقاطعة المها، وتبع العائلات اللي كانت بتديرها. الحكام عادة اتدفنوا في نفس الجرف مع أبواتهم، والمنصب كان بيتنقل جوه العيلة لأجيال وصاحبه فضل معين من الملك. وفي عهد سنوسرت التالت المجمعات الجنازية الكبيرة في الأقاليم بطلت تتبني."
+          },
+          "note": {
+            "en": "Why they stop is read two ways. The common reading is that Senusret III broke the power of the provincial families; a caution the reference page cites under the name Connor holds that the pattern may reflect what evidence survived rather than a real decline, and may show a change in how power was expressed rather than its loss.",
+            "ar": "سبب التوقف بيتقري بطريقتين. القراءة الشايعة إن سنوسرت التالت كسر قوة عائلات الأقاليم؛ ووفيه تحذير في صفحة المرجع باسم كونور، إن النمط ده ممكن يكون انعكاس للي فضل من الأدلة مش انحدار حقيقي، وممكن يوري تغير في طريقة التعبير عن السلطة مش فقدانها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Beni_Hasan"
+          ]
+        },
+        {
+          "text": {
+            "en": "The north wall of tomb BH3, the chapel of Khnumhotep II, shows the arrival of a group of Aamu: fifteen figures painted, while the accompanying inscription counts thirty-seven. Their leader is named Abisharie and carries the title heqa-khasut, ruler of the hill-lands, and the text ties their visit to mesdemet, the eye-paint they brought.",
+            "ar": "الحيطة الشمالية في مقبرة خنوم حتب التاني، بتوري وصول مجموعة من الآمو: خمساشر شخص مرسومين، والنقش اللي معاهم بيعد سبعة وتلاتين. وقايدهم اسمه أبشاري ولقبه حقا خاسوت، حاكم بلاد التلال، والنص بيربط زيارتهم بالمِسدمت، الكحل اللي جابوه."
+          },
+          "note": {
+            "en": "The picture and its own caption disagree: fifteen figures are painted and thirty-seven are written. The page records both numbers and does not treat either as the correction of the other, which is the honest way to leave a scene that was probably abbreviated to fit the wall.",
+            "ar": "الصورة وتعليقها مختلفين: خمساشر شخص مرسومين وسبعة وتلاتين مكتوبين. والصفحة بتسجل الرقمين ومابتعتبرش واحد منهم تصحيح للتاني، ودي الطريقة الأمينة في تسييب مشهد غالباً اتقصّر عشان يدخل على الحيطة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Beni_Hasan"
+          ]
+        },
+        {
+          "text": {
+            "en": "The wrestling cycles are the best-known decoration here: 220 pairs on the east wall of BH15, the chapel of Baqet III, and 122 pairs in BH17, the chapel of Khety. Each pair is painted with one wrestler red and the other dark brown, so the hold and the throw are legible at a distance rather than as a crowd.",
+            "ar": "دورات المصارعة أشهر زخرفة هنا: 220 زوج على الحيطة الشرقية في شابيل باكيت التالت، و122 زوج في شابيل خيتي. وكل زوج مرسوم واحد أحمر والتاني بني غامق، عشان المسكة والرمية يبانوا من بعيد مش كزحمة أشكال."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Beni_Hasan"
+          ]
+        },
+        {
+          "text": {
+            "en": "Below the decorated terrace is a much bigger cemetery of ordinary people: about 900 shaft tombs, 888 of them dug and recorded by John Garstang for the University of Liverpool in 1902 to 1904. Most followed one plan, a shaft 5 to 7 metres deep with a small chamber off the south side at the bottom. The objects went to museums across Europe and North America, and a Macquarie University project has since traced more than 2,000 of them in 114 institutions.",
+            "ar": "تحت المصطبة المزخرفة فيه جبانة أكبر بكتير لناس عاديين: حوالي 900 مقبرة بئرية، 888 منهم اتحفروا واتسجلوا على إيد جون جارستنج لجامعة ليفربول سنة 1902 إلى 1904. وأغلبهم على تخطيط واحد، بئر بعمق من 5 إلى 7 متر وأوضة صغيرة على الجنوب في القاع. والقطع راحت متاحف في أوروبا وأمريكا الشمالية، ومشروع جامعة ماكواري تتبع أكتر من 2000 قطعة في 114 مؤسسة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Beni_Hasan"
+          ]
+        },
+        {
+          "text": {
+            "en": "What is on the walls now is not what the first recorders saw. Jomard described two of these tombs in 1798 for the Description de l'Egypte, Champollion and Rosellini copied here in 1828, and Percy Newberry's Archaeological Survey of Egypt drew and published the painted tombs in four volumes between 1893 and 1900, with a seventeen-year-old Howard Carter on the team as a draughtsman. In BH14 the paintings are now badly degraded by salt and exposure, and some details are gone entirely, which is why the nineteenth-century facsimiles still carry weight.",
+            "ar": "اللي على الحيطة دلوقتي مش اللي أول الناس سجلته. جومار وصف مقبرتين من دول سنة 1798 في وصف مصر، وشامبليون وروزيليني نسخوا هنا سنة 1828، وبيرسي نيوبيري في مسح مصر الأثري رسم ونشر المقابر المرسومة في أربع مجلدات بين 1893 و1900، وكان معاهم هوارد كارتر عنده سبعتاشر سنة رسام. وفي مقبرة خنوم حتب الأول الرسومات بقت تعبانة جداً من الملح والتعرض، وتفاصيل اختفت خالص، عشان كده النسخ اللي من القرن التسعتاشر لسه ليها وزن."
+          },
+          "note": {
+            "en": "The reference page records that the BH14 scenes have been hit by time, human intervention, weather and salt, and that some details are now completely obliterated. That is a statement about condition, not a claim about a date, so the copy carries it without turning it into a warning label.",
+            "ar": "صفحة المرجع بتسجل إن مناظر مقبرة خنوم حتب الأول اتأثرت بالزمن وتدخل البشر والجو والملح، وإن تفاصيل بقت ممسوحة تماماً. دي معلومة عن الحالة مش ادعاء بتاريخ، فالنص بينقلها من غير ما يحولها لعلامة تحذير."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Beni_Hasan"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "Rock-cut elite tombs with painted scenes, especially from the Middle Kingdom.",
-      "ar": "مقابر صخرية لكبار الأقاليم، فيها مناظر مرسومة وخصوصًا من الدولة الوسطى.",
+      "en": "Beni Hasan is a terrace of tombs in a cliff above the valley, about 20 kilometres south of Minya on the east bank: 39 rock-cut tombs halfway up the limestone, four of them open, with the village at the foot of the slope. You climb to them for the painted interiors, not for size, and the climb is the reason to come early rather than at midday.",
+      "ar": "بني حسن مصطبة مقابر في جرف فوق الوادي، على بعد حوالي 20 كيلومتر جنوب المنيا على البر الشرقي: 39 مقبرة محفورة في الصخر في نص الجرف الجيري، أربعة منهم مفتوحين، والقرية عند سفح المنحدر. بتطلع لهم عشان الرسومات من جوه مش عشان الحجم، والطلعة سبب إنك تيجي بدري مش في نص النهار.",
       "sources": [
         "https://en.wikipedia.org/wiki/Beni_Hasan",
-        "https://tourism.minya.gov.eg/about-us"
+        "https://egymonuments.gov.eg/en/archaeological-sites/beni-hasan/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The tombs run in a row along a natural terrace for about a quarter of a mile, split by a break in the rock into a northern and a southern group. Four are open to visitors: BH2 of Amenemhat, BH3 of Khnumhotep II, BH15 of Baqet III and BH17 of Khety. Access at the site is limited and changes with conservation work, so check the position on the day rather than relying on this page.",
+            "ar": "المقابر ماشية في صف على مصطبة طبيعية لحوالي ربع ميل، ومقسومة بفاصل في الصخر لمجموعة شمالية وجنوبية. أربعة مفتوحين للزوار: شابيل أمنمحات، وشابيل خنوم حتب التاني، وشابيل باكيت التالت، وشابيل خيتي. والدخول في الموقع محدود وبيتغير مع شغل الترميم، فاتأكد من الموقف في نفس اليوم بدل ما تعتمد على الصفحة دي."
+          },
+          "note": {
+            "en": "The reference page lists four tombs as open, which is the position as recorded rather than a standing promise; a fifth chapel can be closed for conservation without notice, and the climb itself is steep enough that the site's own guidance is worth reading before you go.",
+            "ar": "صفحة المرجع بتذكر أربع مقابر مفتوحة، وده الموقف المسجل مش وعد دايم؛ وممكن شابيل خامس يتقفل للترميم من غير إشعار، والطلعة نفسها شديدة كفاية إن إرشادات الموقع تستاهل تقراها قبل ما تروح."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Beni_Hasan",
+            "https://egymonuments.gov.eg/en/archaeological-sites/beni-hasan/"
+          ]
+        },
+        {
+          "text": {
+            "en": "BH3, the chapel of Khnumhotep II, is the one most people come for. A court and a portico with two fluted columns lead into a hall that four columns once held, and the north wall carries the Aamu procession with its leader Abisharie. An inscription running to 222 columns recounts the owner's life, which makes this the fullest autobiography on the site.",
+            "ar": "شابيل خنوم حتب التاني هو اللي أغلب الناس بتيجي عشانه. حوش وبورتيكو بعمودين مخددين بيوصلوا لقاعة كان فيها أربع أعمدة، والحيطة الشمالية فيها موكب الآمو وقايدهم أبشاري. ونقش بيوصل 222 عمود بيحكي حياة صاحبه، وده أطول سيرة ذاتية في الموقع."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Beni_Hasan"
+          ]
+        },
+        {
+          "text": {
+            "en": "BH15 and BH17 are the wrestling tombs, and they are worth the climb even if you have seen photographs: the cycles cover a whole wall, and the two-colour painting makes the pairs read as movement. Baqet III's chapel also has hunting, craftsmen at work, tax collection, a siege, and a false door shrine with an offering table in the south-east corner.",
+            "ar": "شابيل باكيت التالت وشابيل خيتي هما مقابر المصارعة، ويستاهلوا الطلعة حتى لو شفت صور: الدورات بتغطي حيطة كاملة، والرسم بلونين بيخلي الأزواج تتقري كحركة. وشابيل باكيت التالت فيها كمان صيد وصناع بيشتغلوا وتحصيل ضرائب وحصار، ومقصورة باب وهمي بطاولة قرابين في الركن الجنوب شرقي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Beni_Hasan"
+          ]
+        },
+        {
+          "text": {
+            "en": "BH2, Amenemhat's chapel, is reached by a causeway and has a portico of two columns and a shrine cut into the east wall holding a statue group of the governor with his wife Hetepet and his mother Henu. The ceiling imitates beams and matting in coloured geometry, which is the cheapest thing to miss when everyone is looking at the walls.",
+            "ar": "شابيل أمنمحات بتوصله من طريق مرتفع، وفيه بورتيكو بعمودين ومقصورة محفورة في الحيطة الشرقية فيها مجموعة تماثيل للحاكم مع مراته حتبت وأمه حنو. والسقف بيحاكي العروق والحصير بأشكال هندسية ملونة، وده أرخص حاجة تفوتك وكل الناس بتبص على الحيطة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Beni_Hasan"
+          ]
+        },
+        {
+          "text": {
+            "en": "The cemetery is bigger than the terrace: the lower slope held about 900 shaft tombs, and nothing of them shows above ground, so what you see is a hillside. The village at the foot is a working village, and south of the cemetery, up a wadi that opens east of the village, Hatshepsut's temple to Pakhet sits in the rock; that is a separate visit with its own arrangements, so ask locally rather than assuming it is open.",
+            "ar": "الجبانة أكبر من المصطبة: المنحدر التحتاني كان فيه حوالي 900 مقبرة بئرية، ومفيش منهم حاجة باينة فوق الأرض، فاللي بتشوفه تل. والقرية اللي عند السفح قرية ناس بتشتغل، وجنوب الجبانة، طالع وادي بيفتح شرق القرية، معبد حتشبسوت لباخت محفور في الصخر؛ ودي زيارة لوحدها بترتيباتها، فاسأل هناك بدل ما تفترض إنها مفتوحة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Beni_Hasan"
+          ]
+        }
       ]
     },
     "wear": [
@@ -18508,7 +18619,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/Minya_62387.csv"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-09",
     "eat": [
       {
         "name": {
