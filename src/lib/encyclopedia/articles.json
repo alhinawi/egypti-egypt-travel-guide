@@ -18638,18 +18638,115 @@
   },
   "meidum": {
     "history": {
-      "en": "Meidum is an ancient pyramid-and-cemetery landscape with mudbrick mastabas. The surviving pyramid has a distinctive exposed core; it should be understood together with the surrounding burial structures rather than as an isolated tower.",
-      "ar": "ميدوم منطقة هرم وجبانة قديمة فيها مصاطب من الطوب اللبن. الجزء الباقي من الهرم مميز بقلبه المكشوف؛ وفهم المكان بيكمل مع مباني الدفن اللي حواليه، مش كأنه برج لوحده.",
+      "en": "Meidum is an archaeological site at the edge of the desert in Beni Suef governorate, about 72 kilometres south of Cairo: one large pyramid and a group of mudbrick mastabas around it. The pyramid is the first attempt in Egypt at a smooth-sided true pyramid, and what stands today is 65 metres of it, three steps and a heap of fallen casing. Egyptians call it el-heram el-kaddaab, the false pyramid, because it does not look like a pyramid at all.\n\nThat is the thing to understand before anything else: the shape is a ruin, not a design. The pyramid was built in three stages, and the last stage wrapped a step pyramid in a smooth limestone skin that was founded on sand rather than rock and laid over steps whose platforms sloped outward. It came apart, and the three steps are the core that was left. When it came apart is one of the open questions of Egyptian archaeology, and the page keeps it open.",
+      "ar": "ميدوم موقع أثري على طرف الصحرا في محافظة بني سويف، على بعد حوالي 72 كيلومتر جنوب القاهرة: هرم كبير ومجموعة مصاطب طوب لبن حواليه. والهرم ده أول محاولة في مصر لهرم كامل بوشوش ملسا، واللي واقف منه النهارده 65 متر على تلات درجات وكمية كسوة واقعة. والمصريين بيقولوا عليه الهرم الكذاب، لأنه أصلاً مش شبه الهرم.\n\nوده اللي لازم يتفهم قبل أي حاجة: الشكل ده خرابة مش تصميم. الهرم اتبنى على تلات مراحل، وآخر مرحلة لفّت هرم مدرج في كسوة حجر جيري ملسا، والكسوة دي اتأسست على رمل مش على صخر، واتحطت على درجات أرضياتها مايلة للبره. فاتفكك، والتلات درجات اللي فاضلة هي القلب. أما امتى اتفكك فده واحد من الأسئلة المفتوحة في الأثار المصرية، والصفحة بتسيبه مفتوح.",
       "sources": [
         "https://en.wikipedia.org/wiki/Meidum"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "It was built in three phases, which Borchardt labelled E1, E2 and E3. E1 was a step pyramid of the Djoser kind; E2 wrapped it in a ring about five metres wide and took it from five steps to seven; E3 filled the steps and cased the whole thing in limestone to make a true pyramid. In its intended form it was 144 metres across the base and 91.65 metres high, at 51 degrees 50 minutes, the same proportions as the Great Pyramid.",
+            "ar": "اتبنى على تلات مراحل، وسمّاها بورشارت إي1 وإي2 وإي3. إي1 كان هرم مدرج زي هرم زوسر؛ وإي2 لفّه بحلقة عرضها حوالي خمسة متر ورفع الدرجات من خمسة لسبعة؛ وإي3 ملا الدرجات وكسّى الهرم كله بحجر جيري عشان يبقى هرم كامل. وفي شكله المفروض كان 144 متر في القاعدة و91.65 متر ارتفاع، بميل 51 درجة و50 دقيقة، نفس نسب الهرم الأكبر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Meidum"
+          ]
+        },
+        {
+          "text": {
+            "en": "The failure was built in. The limestone casing sat on sand, while the inner stages sat on rock, and the step platforms under it had been finished as if they were the last word, sloping down toward the outside instead of being level. Every course of the casing therefore leaned out. It is probably why Sneferu's next pyramid, the Bent Pyramid at Dahshur, changes angle from 54 degrees to 43 degrees halfway up.",
+            "ar": "الفشل كان مبني جواه. الكسوة الحجرية كانت قاعدة على رمل، والمراحل الجوانية قاعدة على صخر، وأرضيات الدرجات اللي تحتها كانت متشطبة على إنها الشكل النهائي، مايلة لتحت ناحية بره مش أفقية. فكل مدماك في الكسوة كان مايل للخارج. وده غالباً سبب إن هرم سنفرو اللي بعده، الهرم المنحني في دهشور، بيغيّر زاويته من 54 درجة إلى 43 درجة في نص الارتفاع."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Meidum"
+          ]
+        },
+        {
+          "text": {
+            "en": "Nobody agrees on when it fell. Mendelssohn argued for a catastrophic collapse, probably in Sneferu's own reign, and pointed at the mortuary temple: it was found intact under the rubble, which a sudden collapse during construction would have crushed. Monnier and others put the collapse much later, in the New Kingdom. Al-Maqrizi in the fifteenth century described a mountain of five steps, and Mendelssohn thought that might be a mistranslation of five storeys.",
+            "ar": "محدش متفق على امتى وقع. مندلسون قال إن الانهيار كان مفاجئ، وغالباً في عهد سنفرو نفسه، واستدل بالمعبد الجنزي: اتلاقى سليم تحت الأنقاض، والانهيار المفاجئ وقت البناء كان هيسحقه. ومونييه وغيره حطوا الانهيار بعد كده بكتير، في الدولة الحديثة. والمقريزي في القرن الخمستاشر وصف جبل بخمس درجات، ومندلسون شاف إن ده ممكن يكون ترجمة غلط لكلمة خمس أدوار."
+          },
+          "note": {
+            "en": "The date of the collapse is genuinely unsettled, and the page keeps both readings with their authors rather than picking one: Mendelssohn (1974) for a sudden collapse in Sneferu's reign, Monnier (2017) and others for the New Kingdom. What the visitor sees is the same either way, and the argument is about how fast it happened, not about what is standing there.",
+            "ar": "تاريخ الانهيار مش محسوم فعلاً، والصفحة بتسيب القراءتين مع أصحابهم بدل ما تختار واحدة: مندلسون (1974) لانهيار مفاجئ في عهد سنفرو، ومونييه (2017) وغيره للدولة الحديثة. واللي الزائر بيشوفه واحد في الحالتين، والخلاف على السرعة مش على اللي واقف هناك."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Meidum"
+          ]
+        },
+        {
+          "text": {
+            "en": "It was never finished. There is no valley temple, which every pyramid from Sneferu to the Twelfth Dynasty had. The mortuary temple under the rubble has walls only partly polished and two stelae with no inscriptions on them. The burial chamber was left raw, with the wooden supports still in place that were normally taken out at the end. The mastabas around it were never used, and no burials have been found.",
+            "ar": "عمره ما اتكمّل. مفيش معبد وادي، وكل هرم من سنفرو للأسرة الاتناشر كان له واحد. والمعبد الجنزي اللي تحت الأنقاض حيطانه متلمعة نص لمعان، وفيه لوحتين من غير كتابة. وحجرة الدفن اتسابت خام، وفيها السندانات الخشبية اللي عادة بتتشال في الآخر. والمصاطب اللي حواليه عمرها ما اتستخدمت، ومحدش لقى دفنات."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Meidum"
+          ]
+        },
+        {
+          "text": {
+            "en": "The site has been dug at for nearly two centuries: Perring in 1837, Lepsius in 1843, then Petrie, who found the mortuary temple on the east side; Borchardt in 1920, who worked out the three phases; Rowe in 1928; and Ali el-Kholi in the 1970s. Petrie was the one who established the original dimensions. Stones from the casing were carried off only after the excavations had exposed them.",
+            "ar": "الموقع بيتحفر فيه من قرنين تقريبًا: بيرينج في 1837، وليبسيوس في 1843، وبعدهم بيتري اللي لقى المعبد الجنزي في الناحية الشرقية؛ وبورشارت في 1920 اللي طلّع المراحل التلاتة؛ وراو في 1928؛ وعلي الخولي في السبعينات. وبيتري هو اللي حدد الأبعاد الأصلية. وحجارة الكسوة اتشالت بس بعد ما الحفر كشفها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Meidum"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "A distinctive early pyramid site in northern Beni Suef Governorate.",
-      "ar": "منطقة هرم مبكر بشكله المميز، في شمال محافظة بني سويف.",
+      "en": "Meidum is a pyramid site in Beni Suef about 72 kilometres south of Cairo: a three-step tower that began as Egypt's first smooth-sided pyramid, with mudbrick mastabas and open desert around it.",
+      "ar": "ميدوم موقع هرم في بني سويف على بعد حوالي 72 كيلومتر جنوب القاهرة: برج بتلات درجات بدأ كأول هرم كامل الوشوش في مصر، وحواليه مصاطب طوب لبن وصحرا مفتوحة.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Meidum",
-        "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/beni-suef/"
+        "https://en.wikipedia.org/wiki/Meidum"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Stand at the base and look up: the three steps are the inner core, and the smooth faces that made it a pyramid are gone. You can see bands of different masonry at the bottom, which is the phases of building stacked on each other, and the heap of pale casing stone around the foot is what came off it.",
+            "ar": "قف عند القاعدة وبص لفوق: التلات درجات هي القلب الجواني، والوشوش الملسا اللي خلته هرم مش موجودة. وبتشوف عند القاعدة شرايط بناء مختلفة، ودي المراحل مركبة على بعض، والكومة الحجر الفاتح حوالين الرجل هي اللي وقعت منه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Meidum"
+          ]
+        },
+        {
+          "text": {
+            "en": "The recesses that Borchardt read as the print of a straight ramp are still visible on the eastern wall of the exposed third and fourth steps, and they are clearest in morning light. Borchardt's straight-ramp reading is widely rejected now, because the recess at the third step is narrower than the one at the fourth, which does not fit a single ramp.",
+            "ar": "النُقر اللي بورشارت قراها كأثر سلم مستقيم لسه باينة على الحيطة الشرقية للدرجة التالتة والرابعة، وبتبان أوضح في نور الصبح. وقراءة بورشارت للسلم المستقيم مرفوضة على نطاق واسع دلوقتي، لأن النقرة في الدرجة التالتة أضيق من اللي في الرابعة، وده مش ماشي مع سلم واحد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Meidum"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mastabas matter as much as the pyramid. They are mudbrick tombs of the court around the king, and the painted chapels inside them are why scholars come here at all; some of the best-known reliefs of the Old Kingdom came out of these tombs and are in museums now. Do not go inside a tomb chapel without permission.",
+            "ar": "المصاطب مهمة قد الهرم. دي مقابر طوب لبن لبلاط الملك، والمقامات المرسومة جواها هي سبب مجيء العلماء هنا أصلاً؛ وبعض أشهر النقوش في الدولة القديمة طلعت من المقابر دي وهي دلوقتي في متاحف. وما تدخلش مقام مقبرة من غير إذن."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Meidum"
+          ]
+        },
+        {
+          "text": {
+            "en": "It is a desert-edge site reached by car, not a visitor complex: there is shade from nothing but the monument, no water, and the ground is sand and rubble. Whether the interior passage is open on a given day is the authorities' call and it changes, so ask before you plan on going inside; the passage is steep, unlit and narrow when it is open.",
+            "ar": "ده موقع على طرف الصحرا بيوصل له بالعربية، مش مجمع زوار: مفيش ضل غير الهرم نفسه، ولا مية، والأرض رمل وأنقاض. وإن الممر الجواني فاتح في يوم معين ده قرار الجهات المسؤولة وبيتغير، فاسأل قبل ما تخطط تدخل؛ والممر ضيق وهابط ومش منور لما بيكون فاتح."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Meidum"
+          ]
+        },
+        {
+          "text": {
+            "en": "Do not climb it. The masonry is soft, the casing stones at the foot are loose, and a monument that has already lost most of its outer face does not need feet on the rest. The best view is from the desert a hundred metres away, where the three steps read against the sky as the ruin they are.",
+            "ar": "ما تتسلقوش. الحجر طري، وحجارة الكسوة عند الرجل سايبة، وأثر خسر أغلب وشه الخارجي مش محتاج رجلين على الباقي. وأحسن منظر من الصحرا على بعد مية متر، حيث التلات درجات بتبان على السما على إنها خرابة، وده اللي هي عليه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Meidum"
+          ]
+        }
       ]
     },
     "wear": [
@@ -18687,7 +18784,7 @@
         "https://en.wikipedia.org/wiki/Beni_Suef"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-10",
     "eat": [
       {
         "name": {
