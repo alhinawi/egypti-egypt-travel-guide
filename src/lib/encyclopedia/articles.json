@@ -18303,11 +18303,71 @@
   },
   "wadi-el-rayan": {
     "see": {
-      "en": "A protected desert depression known for its lakes and waterfalls.",
-      "ar": "منخفض صحراوي محمي، معروف ببحيراته والشلالات.",
+      "en": "Wadi El Rayan is a depression in the Western Desert about 65 kilometres south-west of Fayoum city: two brackish lakes made from the governorate's farm drainage, reeds and dune fields around them, and a waterfall between the lakes that is the park's best-known sight.",
+      "ar": "وادي الريان منخفض في الصحرا الغربية على بعد حوالي 65 كيلومتر جنوب غرب مدينة الفيوم: بحيرتين مايلين للملوحة اتعملوا من مصارف المحافظة الزراعية، وقصب وكثبان رملية حواليهم، وشلال بين البحيرتين هو أشهر حاجة في المحمية.",
       "sources": [
         "https://en.wikipedia.org/wiki/Wadi_El_Rayan",
-        "https://www.sis.gov.eg/Story/68572"
+        "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211131315485.pdf",
+        "https://datazone.birdlife.org/site/factsheet/6196-wadi-el-rayan-protected-area"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The main visitor area is a stretch of beach about a kilometre long on the northern shore of the lower lake, and the falls are why people come. They exist because the upper lake sits higher than the lower one, and they run 2 to 4 metres high. They are also shrinking as the lower lake fills: water that used to drop now spreads out instead.",
+            "ar": "أكبر منطقة للزوار شريط رمل حوالي كيلومتر على الشط الشمالي للبحيرة السفلى، والشلال هو سبب إن الناس بتيجي. وهو موجود عشان البحيرة العليا أعلى من السفلى، وارتفاعه من 2 إلى 4 متر. وهو كمان بيصغر والبحيرة السفلى بتعلى: مية كانت بتنزل بقت بتتفرش."
+          },
+          "note": {
+            "en": "The park's own business plan calls these the only waterfalls in Egypt, and the reference page calls them the largest in Egypt. Both are the sources' claims about a spillway between two artificial lakes rather than measurements, so the page repeats them as claims.",
+            "ar": "خطة عمل المحمية نفسها بتقول إن ده الشلال الوحيد في مصر، وصفحة المرجع بتقول إنه أكبر شلالات مصر. الاتنين كلام المصادر عن مفيض بين بحيرتين صناعيتين مش قياسات، والصفحة بتنقله على إنه كلامهم."
+          },
+          "source_urls": [
+            "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211131315485.pdf",
+            "https://en.wikipedia.org/wiki/Wadi_El_Rayan"
+          ]
+        },
+        {
+          "text": {
+            "en": "The drive from Fayoum city is about 65 kilometres, asphalt for most of it and then desert track, and the park is entered through gates on the Fayoum side. Whether a private car is let in, what a ticket costs and when the gates close all change; check the current position with the park or a local operator before you set out.",
+            "ar": "المشوار من مدينة الفيوم حوالي 65 كيلومتر، أسفلت لأغلبه وبعده طريق ترابي، والدخول للمحمية من بوابات ناحية الفيوم. ودخول العربية الخاصة وتمن التذكرة وميعاد قفل البوابات كلهم بيتغيروا؛ اتأكد من الوضع الحالي من المحمية أو مشغّل محلي قبل ما تنزل."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Rayan",
+            "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211131315485.pdf"
+          ]
+        },
+        {
+          "text": {
+            "en": "Past the falls the park is geology: Gabal Madwera near the lower lake is a field of large dunes, three sulphur springs are recorded around the lower lake, and Gabal Manqueer Al Rayan to the south-east carries marine fossils and archaeological remains. The dunes are what visitors damage most, by driving on them.",
+            "ar": "بعد الشلال المحمية جيولوجيا: جبل مدورة جنب البحيرة السفلى مجال كثبان كبيرة، وتلات عيون كبريتية مسجلة حوالين البحيرة السفلى، وجبل منقار الريان جنوب شرق فيه حفريات بحرية وبقايا أثرية. والكثبان هي أكتر حاجة الزوار بيوذوها بالسواقة عليها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Rayan"
+          ]
+        },
+        {
+          "text": {
+            "en": "The park holds one of the world's few remaining populations of the slender-horned gazelle, dorcas gazelle in small numbers, and both fennec and Rüppell's fox, the foxes scarce. The counts on record are 11 reptiles, 9 mammals, 13 resident birds and 26 migrant or vagrant birds, which is a survey rather than a promise of what you will meet.",
+            "ar": "المحمية فيها واحدة من آخر تجمعات الغزال الرفيع القرن في العالم، وغزال دوركاس بأعداد صغيرة، والفنك وثعلب روبل، والثعالب قليلة. والأعداد المسجلة 11 زاحف و9 ثدييات و13 طير مقيم و26 طير مهاجر أو عابر، ودي أرقام مسح مش وعد باللي هتشوفه."
+          },
+          "note": {
+            "en": "Counts differ with the source because they count different areas: the wider park figure in the protected area's own plan is 24 mammals, 174 birds, 14 reptiles and 29 fish, while the wetland survey above covers the lakes and their edges. Neither is wrong; they measure different ground.",
+            "ar": "الأعداد بتختلف حسب المصدر لأن كل واحد بيعد مساحة مختلفة: رقم المحمية الأوسع في خطة المحمية نفسها 24 ثديي و174 طير و14 زاحف و29 سمكة، أما مسح الأراضي الرطبة اللي فوق فبيغطي البحيرات وحوافها. مفيش واحد فيهم غلط، بس كل واحد بيعد أرض مختلفة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Rayan",
+            "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211131315485.pdf"
+          ]
+        },
+        {
+          "text": {
+            "en": "The water is farm drainage, not spring water. About a quarter of a cubic kilometre reaches the lakes each year, the upper lake is flushed and stays only slightly brackish, and the lower lake has no outlet but evaporation, so its salt climbs toward Lake Qarun's. Fish farms sit between the two lakes, and swimming and fishing are the park's call, not a right.",
+            "ar": "المية مية صرف زراعي مش مية عيون. حوالي ربع كيلومتر مكعب بيوصل البحيرات كل سنة، والبحيرة العليا بتتغسل فملوحتها خفيفة، والسفلى ملهاش مخرج غير البخر فملحها بيطلع ناحية ملوحة بحيرة قارون. وفيه مزارع سمك بين البحيرتين، والعوم والصيد قرار المحمية مش حق مكتسب."
+          },
+          "source_urls": [
+            "https://datazone.birdlife.org/site/factsheet/6196-wadi-el-rayan-protected-area",
+            "https://rsis.ramsar.org/RISapp/files/RISrep/EG2041RIS.pdf"
+          ]
+        }
       ]
     },
     "wear": [
@@ -18345,12 +18405,76 @@
         "https://en.wikipedia.org/wiki/Faiyum"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-10",
     "history": {
-      "en": "The present lakes were formed through the management of agricultural drainage water. The upper and lower lakes and the falls between them show how a desert depression became a modern wetland landscape. Its water story is not that of an unchanged ancient natural lake.",
-      "ar": "البحيرات الحالية اتكونت من إدارة مياه الصرف الزراعي. البحيرة العليا والسفلى والشلالات بينهم بيوضحوا إزاي منخفض صحراوي اتحول لمنطقة رطبة حديثة. حكاية المياه هنا مش بحيرة طبيعية قديمة فضلت من غير تغيير.",
+      "en": "Wadi El Rayan is a depression in the Western Desert south-west of Fayoum city, about 65 kilometres from it and 80 kilometres west of the Nile, and it is a protected area of some 1,759 square kilometres, nearly all of it sand and rock. The water in it is new. Two lakes, about 113 square kilometres between them, have been made out of the governorate's agricultural drainage since the 1970s, and they sit in a basin with no outlet except evaporation. The park was declared by prime ministerial decree in 1989, enlarged in 1992 to take in Wadi El-Hitan, and listed as a Ramsar wetland in 2012.\n\nWhat it is not is a natural oasis. The lakes, the reeds and the waterfalls are the visible end of a drainage scheme: water that would otherwise have gone into Lake Qarun, which can only lose what evaporates from it, is carried through a canal and a tunnel into a dry basin and left there. The result is a hyper-arid desert with a wetland in the middle of it, which is both the strangest and the most useful thing about the place, and it is a reservoir of farm drainage rather than spring water, with the salt rising in the lake that has nowhere to drain.",
+      "ar": "وادي الريان منخفض في الصحرا الغربية جنوب غرب مدينة الفيوم، على بعد حوالي 65 كيلومتر منها و80 كيلومتر غرب النيل، وهو محمية مساحتها حوالي 1759 كيلومتر مربع، كلها تقريبًا رمل وصخر. والمية اللي فيه جديدة: بحيرتين مساحتهم مع بعض حوالي 113 كيلومتر مربع، اتعملوا من مصارف المحافظة الزراعية من السبعينات، وقاعدين في حوض مفيش له مخرج غير البخر. والمحمية اتعلنت بقرار رئيس وزرا في 1989، واتوسعت في 1992 عشان تشيل وادي الحيتان، واتسجلت أرض رطبة في رامسار في 2012.\n\nواللي مش طبيعي فيه إنه مش واحة: البحيرات والقصب والشلالات هي آخر المشوار في مشروع صرف، مية كانت هتروح لبحيرة قارون اللي مابتفقدش غير اللي بيتبخر منها، فبتتمشي في قناة ونفق لمنخفض جاف وتتساب فيه. والنتيجة صحرا جافة جدًا جواها أرض رطبة، وده أغرب وأفيد حاجة في المكان، وهي خزان مية صرف زراعي مش مية عيون، والملح بيزيد في البحيرة اللي ملهاش مصرف.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Wadi_El_Rayan"
+        "https://en.wikipedia.org/wiki/Wadi_El_Rayan",
+        "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211131315485.pdf",
+        "https://rsis.ramsar.org/RISapp/files/RISrep/EG2041RIS.pdf"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Before the water this was one of the driest basins in the Western Desert: a floor 43 metres below sea level and a lowest point 64 metres down, on the old road between the Nile Valley and the oases, with remains of Egyptian and Roman-Greek settlement around it. Coptic sources describe a salt lake called Pilihēy west of Kalamoun, where Samuel the Confessor liked to rest.",
+            "ar": "قبل المية ده كان من أجف أحواض الصحرا الغربية: أرضه على عمق 43 متر تحت سطح البحر وأعمق نقطة فيه 64 متر، وعلى الطريق القديم بين وادي النيل والواحات، وحواليه بقايا استيطان مصري ويوناني روماني. والمصادر القبطية بتتكلم عن بحيرة ملح اسمها بيليحي غرب كلامون، وكان القديس صموئيل المتوحد بيستريح عندها."
+          },
+          "note": {
+            "en": "That the Coptic Pilihēy is this depression is a scholarly identification, not a certainty: it rests on the name being read as 'possessing profit' and on the place being west of Kalamoun, argued by Heuser in 1929 and repeated by Timm in 1988. The page gives it as the reading, not as a settled fact.",
+            "ar": "إن بيليحي القبطية هي المنخفض ده قراءة علمية مش يقين: مستندة على إن الاسم معناه صاحب فايدة، وعلى إن المكان غرب كلامون، وقالها هويزر في 1929 وكررها تيم في 1988. والصفحة بتقدمها على إنها القراءة، مش حقيقة محسومة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Rayan"
+          ]
+        },
+        {
+          "text": {
+            "en": "The first plan for the depression was storage, not drainage: a scheme with an inlet canal from the Nile and an outlet back to it, meant to hold floodwater. Work began in the early 1950s and stopped in the 1960s, when the Aswan High Dam took over the job of storing the flood and the Rayan scheme was dropped.",
+            "ar": "أول خطة للمنخفض ماكانتش صرف، كانت تخزين: مشروع بقناة داخلة من النيل وقناة خارجة له، عشان يشيل مية الفيضان. والشغل بدأ في أول الخمسينات ووقف في الستينات، لما السد العالي شال وظيفة تخزين الفيضان، ومشروع الريان اتساب."
+          },
+          "source_urls": [
+            "https://www.eolss.net/sample-chapters/C07/E2-08-60-01.pdf"
+          ]
+        },
+        {
+          "text": {
+            "en": "The drainage scheme that made the lakes was built to take pressure off Lake Qarun, which can only lose what evaporates and had begun flooding farmland and villages. A canal and a tunnel were cut from the western edge of the Fayoum depression into Wadi El Rayan, water arrived in 1973, and the upper basin filled until it spilled into the lower one in 1978.",
+            "ar": "مشروع الصرف اللي عمل البحيرات اتعمل عشان يخفف عن بحيرة قارون، اللي مابتفقدش غير اللي بيتبخر منها وكانت ابتدت تغرق أرض زراعية وقرى. فاتحفرت قناة ونفق من الحد الغربي لمنخفض الفيوم لجوه وادي الريان، والمية وصلت في 1973، والحوض العلوي امتلا لحد ما فاض على السفلي في 1978."
+          },
+          "note": {
+            "en": "The length of that canal and tunnel is not one number in the sources: one account gives about 7 kilometres of open channel and 7.7 of tunnel, another 9 and 8, and a third 5.9 kilometres of canal plus 5 kilometres of covered channel. The page describes the work and leaves the exact figures to those sources rather than averaging them.",
+            "ar": "طول القناة والنفق مش رقم واحد في المصادر: مصدر بيقول حوالي 7 كيلومتر قناة مفتوحة و7.7 نفق، ومصدر تاني بيقول 9 و8، وتالت بيقول 5.9 كيلومتر قناة زائد 5 كيلومتر قناة مغطاة. والصفحة بتوصف الشغل وبتسيب الأرقام الدقيقة للمصادر دي بدل ما تعمل متوسط بينها."
+          },
+          "source_urls": [
+            "https://rsis.ramsar.org/RISapp/files/RISrep/EG2041RIS.pdf",
+            "https://www.eolss.net/sample-chapters/C07/E2-08-60-01.pdf"
+          ]
+        },
+        {
+          "text": {
+            "en": "The water changed the place within a generation. New plants, fish, birds and invertebrates moved in, reed beds formed along the first lake, and the two lakes produced an average of 477 tonnes of fish a year between 1980 and 1990, mostly tilapia and mullet. Farming, fish farms and houses followed, and conservation became harder to run than it had been in an empty desert.",
+            "ar": "المية غيّرت المكان في جيل واحد. نباتات وسمك وطيور وحشرات جديدة دخلت، والقصب اتعمل على شط البحيرة الأولى، والبحيرتين طلعوا في المتوسط 477 طن سمك في السنة بين 1980 و1990، أغلبهم بلطي وبوري. وبعدهم زراعة ومزارع سمك وبيوت، والحفاظ على الطبيعة بقى أصعب من ما كان في صحرا فاضية."
+          },
+          "source_urls": [
+            "https://datazone.birdlife.org/site/factsheet/6196-wadi-el-rayan-protected-area",
+            "https://rsis.ramsar.org/RISapp/files/RISrep/EG2041RIS.pdf"
+          ]
+        },
+        {
+          "text": {
+            "en": "In 2023 a whale the size of a person was described from the area: Tutcetus rayanensis, about 2.5 metres long and the smallest member of its family, out of rocks around 41 million years old, named after the child pharaoh and after Wadi El Rayan itself. The team, Mohamed Antar with Abdullah Gohar and Hesham Sallam among the authors, read the site as a warm shallow sea that whales used as a calving ground.",
+            "ar": "في 2023 اتحكى عن حوت في حجم إنسان من المنطقة: توتسيتس رايانينسيس، طوله حوالي 2.5 متر وأصغر فرد في عيلته، من صخور عمرها حوالي 41 مليون سنة، واسمه على اسم الملك الطفل وعلى اسم وادي الريان نفسه. والفريق، محمد عنتر ومعاه عبد الله جوهر وهشام سلام من المؤلفين، قرأ المكان على إنه بحر دافي ضحل كانت الحيتان بتولد فيه."
+          },
+          "note": {
+            "en": "The calving-ground reading is the authors' interpretation, not a finding: Antar, Gohar, El-Desouky, Seiffert, El-Sayed, Claxton and Sallam published it in 2023 and said it cannot be tested until more material turns up. The animal itself, its size and its age are the measured part.",
+            "ar": "قراءة إنه مكان ولادة هي تفسير المؤلفين مش نتيجة محسومة: عنتر وجوهر والدسوقي وسيفرت والسيد ووكلاكستون وسلام نشروها في 2023 وقالوا إن محدش يقدر يختبرها غير لما يطلع مادة أكتر. أما الحيوان نفسه وحجمه وعمره فده الجزء المقاس."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tutcetus",
+            "https://en.wikipedia.org/wiki/Wadi_El_Rayan"
+          ]
+        }
       ]
     },
     "eat": [
