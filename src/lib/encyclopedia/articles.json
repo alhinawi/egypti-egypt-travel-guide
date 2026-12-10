@@ -20969,18 +20969,124 @@
   },
   "white-desert-national-park": {
     "history": {
-      "en": "The White Desert was declared a protected area in 2002. Its chalk formations are the result of erosion by wind and sand, so the landscape's history is geological as well as part of Egypt's modern conservation story.",
-      "ar": "الصحرا البيضا اتعلنت محمية سنة 2002. تكويناتها الطباشيرية نتيجة النحت بالهوا والرمل، فتاريخ المنظر هنا جيولوجي وكمان جزء من حكاية حماية الطبيعة في مصر الحديثة.",
+      "en": "The White Desert, Sahara el Beyda, is a field of white chalk in the north of the Farafra depression, about 45 kilometres north of the town of Qasr Farafra and some 570 kilometres from Cairo. It was declared a protected area in January 2002 by prime ministerial decree 1120 of that year, the twenty-third in the country, and it covers about 300 square kilometres: chalk stacks, the cliffs that form the northern edge of the depression, dunes coming off the Great Sand Sea, the wet floor of Wadi Hennis and two small springs, Ain El Maqfi and Ain El Wadi.\n\nThe rock is the story. It is Khoman Chalk, laid down in a shallow sea in the Late Cretaceous, and the wind has been taking it apart ever since. Sand carried by wind travels close to the ground, so it scours the base of an outcrop faster than the top, and what is left is a white stack on a thin stem. Where the prevailing wind runs along a set of joints in the chalk, the stacks line up. Nothing here was built; the shapes are the record of what has been removed, and that is the rare thing about the place.",
+      "ar": "الصحرا البيضا، سهل البيضا، مجال من الطباشير الأبيض في شمال منخفض الفرافرة، على بعد حوالي 45 كيلومتر شمال بلدة قصر الفرافرة وحوالي 570 كيلومتر من القاهرة. واتعلنت محمية في يناير 2002 بقرار رئيس وزرا رقم 1120 لسنة 2002، وهي رقم 23 في البلد، ومساحتها حوالي 300 كيلومتر مربع: أعمدة طباشير، والجروف اللي بتعمل الحد الشمالي للمنخفض، وكثبان جاية من البحر الرملي الكبير، وأرض وادي حنيس المبلولة، وعينين صغيرين، عين المقفي وعين الوادي.\n\nالحجر هو الحكاية. ده طباشير الخومان، اترسب في بحر ضحل في آخر العصر الطباشيري، والهوا عمرها ما بطلت تفككه. والرمل اللي الهوا بيشيله بيمشي قريب من الأرض، فبيحت أرضية الكتلة أسرع من قمتها، واللي بيفضل عمود أبيض على ساق رفيعة. ولما الهوا السايد يمشي مع شقوق في الطباشير، الأعمدة بتصطف. مفيش هنا حاجة اتبنت؛ الأشكال سجل للي اتشال، وده الحاجة النادرة في المكان.",
       "sources": [
-        "https://en.wikipedia.org/wiki/White_Desert_National_Park"
+        "https://en.wikipedia.org/wiki/White_Desert_National_Park",
+        "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211122056634.pdf"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Inside the park the ground runs from 353 metres above sea level at El Qess Abu Said down to 32 metres at Wadi Hennis, and the depression the park sits in is much bigger than the protected strip: roughly 102 kilometres on its long axis and 90 across. The park is a northern slice of it, not the whole of it.",
+            "ar": "جوه المحمية الأرض بتنزل من 353 متر فوق سطح البحر عند القص أبو سعيد لحد 32 متر في وادي حنيس، والمنخفض اللي المحمية جواه أكبر بكتير من الشريط المحمي: حوالي 102 كيلومتر في محوره الطويل و90 في العرض. والمحمية شريحة من شماله، مش كله."
+          },
+          "note": {
+            "en": "Area figures for this place are not interchangeable: the park is about 300 square kilometres, while the Farafra depression the management plan describes is about 980. The page uses the park figure for the park and says so.",
+            "ar": "أرقام المساحة هنا مش بدايل لبعضها: المحمية حوالي 300 كيلومتر مربع، أما منخفض الفرافرة اللي بتوصفه خطة الإدارة فمساحته حوالي 980. والصفحة بتستخدم رقم المحمية للمحمية وبتقول كده."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/White_Desert_National_Park",
+            "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211122056634.pdf"
+          ]
+        },
+        {
+          "text": {
+            "en": "The chalk is the Khoman formation, Campanian to Maastrichtian, and it is jointed: cracks filled with calcite and with pyrite concretions. Weathering works along those joints, which is why the stacks are geometric rather than random, and why some of them rise tens of metres above the chalk plain. South of them the floor is Dakhla formation, and the inselbergs are Farafra limestone sitting on Esna shale.",
+            "ar": "الطباشير من تكوين الخومان، من الكامباني للماسترختي، وفيه شقوق مليانة كالسيت وعقد بيريت. والتجوية بتشتغل على الشقوق دي، وعشان كده الأعمدة هندسية مش عشوائية، وبعضها بيطلع عشرات الأمتار فوق سهل الطباشير. وجنوبها الأرض من تكوين الداخلة، والجزر الصخرية حجر جيري فرافرة قاعد على طين إسنا."
+          },
+          "source_urls": [
+            "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211122056634.pdf"
+          ]
+        },
+        {
+          "text": {
+            "en": "Wind did the rest, and it is still doing it. Sand blows within about a metre of the ground, so it cuts the base of a stack and leaves the cap; the dunes that cross the park are longitudinal, lined up with the prevailing north-westerly wind; and the low ground at Wadi Hennis and Wadi El Maqfi stays damp because the water table sits close to the surface there. El Maqfi is 7.5 kilometres long and half a kilometre wide.",
+            "ar": "الهوا عمل الباقي، ولسه بيعمله. الرمل بيطير في حدود متر من الأرض، فبيقطع ساق العمود ويسيب القبعة؛ والكثبان اللي بتقطع المحمية طولية ومصطفة مع الهوا الشمالي الغربي السايد؛ والأرض الواطية في وادي حنيس ووادي المقفي بتفضل مبلولة لأن المية الجوفية قريبة من السطح هناك. ووادي المقفي طوله 7.5 كيلومتر وعرضه نص كيلومتر."
+          },
+          "source_urls": [
+            "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211122056634.pdf",
+            "https://en.wikipedia.org/wiki/White_Desert_National_Park"
+          ]
+        },
+        {
+          "text": {
+            "en": "Twelve species of mammal are recorded here, and the rare ones are the reason it is a park: the slender-horned gazelle, which is endangered, the dorcas gazelle, Barbary sheep, jackal, red fox, Rüppell's fox, fennec and sand cat. The animal a visitor actually meets is the red fox, at night, around the camps, and the park's own plan names that as a problem rather than a charm.",
+            "ar": "اتسجل هنا 12 نوع من الثدييات، والأنواع النادرة هي سبب إنه محمية: الغزال الرفيع القرن اللي مهدد بالانقراض، وغزال دوركاس، والأروي، والواوي، والثعلب الأحمر، وثعلب روبل، والفنك، وقط الرمال. والحيوان اللي الزائر بيشوفه فعلاً هو الثعلب الأحمر بالليل حوالين المخيمات، وخطة المحمية نفسها بتسمي ده مشكلة مش حاجة لطيفة."
+          },
+          "source_urls": [
+            "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211122056634.pdf",
+            "https://en.wikipedia.org/wiki/White_Desert_National_Park"
+          ]
+        },
+        {
+          "text": {
+            "en": "The rules are a list of things people did. The park's management plan sets out what was going wrong: guides who did not know the place, rubbish left behind, fossils and prehistoric tools carried off, damage to archaeological sites, desert plants cut for fire, tracks driven off the road, names written on the rock, and visitors put in danger by all of it. The protection is recent enough that the damage it answers is still visible.",
+            "ar": "القواعد قايمة حاجات الناس عملتها. خطة إدارة المحمية بتعد اللي كان بيحصل غلط: مرشدين مش عارفين المكان، زبالة مسيبة، حفريات وأدوات من عصر ما قبل التاريخ بتتشال، تلف في مواقع أثرية، نباتات صحراوية بتتقطع للوقيد، عربيات بتطلع بره الطريق، أسماء مكتوبة على الصخر، وزوار في خطر بسبب ده كله. والحماية حديثة لدرجة إن الضرر اللي بترد عليه لسه باين."
+          },
+          "source_urls": [
+            "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211122056634.pdf"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "A protected desert landscape known for white chalk formations.",
-      "ar": "محمية صحراوية مشهورة بتكوينات الطباشير البيضاء.",
+      "en": "The White Desert is a field of white chalk stacks in the northern Farafra depression, about 45 kilometres north of Qasr Farafra: rock cut by wind into mushrooms and anvils, dunes at its edges, and a night sky that is the reason many people sleep out here.",
+      "ar": "الصحرا البيضا مجال من أعمدة الطباشير الأبيض في شمال منخفض الفرافرة، على بعد حوالي 45 كيلومتر شمال قصر الفرافرة: حجر قطعته الهوا على شكل مشروم وسندان، وكثبان على أطرافها، وسما بالليل هي سبب إن ناس كتير بتنام هناك.",
       "sources": [
         "https://en.wikipedia.org/wiki/White_Desert_National_Park",
-        "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/"
+        "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211122056634.pdf"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "This is not a place you drive into on your own. Visits are made with a local guide, out of Farafra or across the Black Desert from Bahariya, and the park's management plan works through licensing and permits for anything done inside it. Who issues the permit, what it costs and what a guide charges all change; confirm the current arrangement before you leave the oasis.",
+            "ar": "ده مكانش مكان تدخله بعربيتك لوحدك. الزيارات بتتعمل مع مرشد محلي، من الفرافرة أو من البحرية عبر الصحرا السودا، وخطة إدارة المحمية بتنظم التراخيص والتصاريح لأي حاجة بتتعمل جواها. ومين بيطلع التصريح وتمنه وأجرة المرشد كلهم بيتغيروا؛ اتأكد من الترتيب الحالي قبل ما تسيب الواحة."
+          },
+          "source_urls": [
+            "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211122056634.pdf"
+          ]
+        },
+        {
+          "text": {
+            "en": "The shapes have names people gave them, and the names are a distraction: every mushroom, chicken and anvil is the same chalk at a different stage of being eaten away. Look at the ground as well, where the harder pieces collect: bands of chert, calcite that filled the old joints, and shell fragments in the chalk itself.",
+            "ar": "الأشكال ليها أسماء الناس سمّوها بيها، والأسماء دي بتلهيك: كل مشروم ودجاجة وسندان هو نفس الطباشير في مرحلة مختلفة من الأكل. وبص في الأرض كمان، حيث القطع الأصلب بتتجمع: شرايط صوان، وكلسيت ملي الشقوق القديمة، وحتت أصداف في الطباشير نفسه."
+          },
+          "source_urls": [
+            "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211122056634.pdf"
+          ]
+        },
+        {
+          "text": {
+            "en": "Sleeping out here is the point for many visitors, and it is also where the damage happens: waste, fires, and vehicles off the track. Take everything out with you, do not cut living plants for a fire, do not write on the rock, and keep the vehicle on the track even when the ground looks empty enough to cross.",
+            "ar": "النوم هناك هو الهدف عند ناس كتير، وهو كمان مكان الضرر: زبالة ونيران وعربيات بره الطريق. طلّع كل حاجة معاك، وما تقطعش نبات حي للنار، وما تكتبش على الصخر، وخلي العربية على الطريق حتى لو الأرض باينة فاضية وتنفع تتعدى."
+          },
+          "source_urls": [
+            "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211122056634.pdf"
+          ]
+        },
+        {
+          "text": {
+            "en": "The foxes come to the camps at night, and feeding them is the one thing to get right. The park's plan records it as a management problem, because animals that learn to wait for people stop foraging and start depending on them. Keep food inside, do not leave water out, and watch from a distance.",
+            "ar": "الثعالب بتيجي المخيمات بالليل، وإطعامها هو الحاجة اللي لازم تتظبط. خطة المحمية مسجلة ده كمشكلة إدارة، لأن الحيوان اللي بيتعلم يستنى الناس بيبطل يدور على أكل ويبتدي يعتمد عليهم. خلي الأكل مقفول، وما تسيبش مية بره، واتفرج من بعيد."
+          },
+          "source_urls": [
+            "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211122056634.pdf"
+          ]
+        },
+        {
+          "text": {
+            "en": "The desert here is dry in a way that is easy to underestimate: rain is between nothing and 15 millimetres a year, the average summer maximum is 41.5 degrees, and winter nights go below zero. There is no water inside the park and no shade except the rock. Go with someone who knows the tracks, carry more water than you think you need, and tell someone your route.",
+            "ar": "الصحرا هنا ناشفة بطريقة ساهل تستهون بيها: المطر بين الصفر و15 ملليمتر في السنة، وأعلى حرارة صيفًا في المتوسط 41.5 درجة، وليالي الشتا بتنزل تحت الصفر. ومفيش مية جوه المحمية ولا ضل غير الصخر. روح مع واحد عارف الطرق، وشيل مية أكتر من اللي انت فاكره، وقول لحد على طريقك."
+          },
+          "note": {
+            "en": "The climate figures are the management plan's normals from its 2007 drafting, not a forecast and not today's weather. Treat them as the shape of the year rather than as numbers to plan a specific night on.",
+            "ar": "أرقام المناخ دي متوسطات خطة الإدارة وقت كتابتها في 2007، مش توقعات ولا جو النهارده. خدها على إنها شكل السنة مش أرقام تخطط بيها ليلة معينة."
+          },
+          "source_urls": [
+            "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211122056634.pdf"
+          ]
+        }
       ]
     },
     "wear": [
@@ -21017,7 +21123,7 @@
         "https://en.wikipedia.org/wiki/Kharga_Oasis"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-10",
     "eat": [
       {
         "name": {
