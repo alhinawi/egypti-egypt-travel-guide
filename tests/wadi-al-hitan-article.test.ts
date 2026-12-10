@@ -8,8 +8,8 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('Wadi al-Hitan history layers run from the 1902 find to the World Heritage listing',()=>{
   assert.equal(a.history.items.length,5);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['wadi el rayan','unesco','2005','birket qarun','basilosaurus','dorudon','1902','four-wheel','1,500','pelican','garet gohannam','belgian','2007','fennec','150 kilometres','21 metres','eighty years','40 million'])assert.ok(t.includes(s),'history copy misses '+s);
-  assert.ok(a.history.ar.length>1000,'Arabic history lead is thin');
+  for(const s of['wadi el rayan','unesco','2005','birket qarun','basilosaurus','dorudon','1902','four-wheel','1,500','pelican','belgian','2007','150 kilometres','21 metres','eighty years','40 million'])assert.ok(t.includes(s),'history copy misses '+s);
+  assert.ok(a.history.ar.length>700,'Arabic history lead is thin');
 });
 
 test('every Wadi al-Hitan history and see item is bilingual and sourced to https',()=>{
@@ -31,6 +31,13 @@ test('the disputed claims at Wadi al-Hitan name who holds them',()=>{
   assert.ok(joined.includes('Belgian')&&joined.includes('Egyptian government'),'the 2007 incident should name both sides');
   assert.ok(joined.includes('thousand'),'the visitor figure note should qualify the number');
   for(const n of notes)assert.ok(n.en&&n.ar,'note is not bilingual');
+});
+
+test('the landscape and wildlife stay in the see layer, not repeated in the history lead',()=>{
+  const see=itemTexts('see');
+  assert.match(see,/Garet Gohannam/);
+  assert.match(see,/fennec/i);
+  assert.doesNotMatch(a.history.en,/Garet Gohannam|fennec/i,'the history lead should not restate what the see items already carry');
 });
 
 test('Wadi al-Hitan says plainly that there is no monument and where it is',()=>{
