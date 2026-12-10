@@ -17514,18 +17514,115 @@
   },
   "suez": {
     "history": {
-      "en": "Modern Suez follows a much older Red Sea port tradition associated with Clysma. Its position at the northern Gulf of Suez later placed it beside the canal's southern entrance, with maritime and industrial activity shaping the modern city.",
-      "ar": "السويس الحديثة بتمتد من تقليد أقدم لمينا على البحر الأحمر مرتبط بالقلزم. موقعها عند شمال خليج السويس بقى بعد كده جنب مدخل القناة الجنوبي، والنشاط البحري والصناعي شكّلوا المدينة الحديثة.",
+      "en": "Suez is a working port city at the head of the Gulf of Suez, where the canal meets the Red Sea, and the capital of its own governorate. It is not a canal promenade: the channel is a fenced, patrolled piece of infrastructure, the waterfront faces the gulf rather than the canal, and most of what the city earns comes from ships, refineries and factories. About 690,000 people live here, in a governorate that stretches down the coast to Ain Sokhna.\n\nThe city has been emptied and rebuilt within living memory. It was deserted after 1967 and largely destroyed in the years of fighting that followed, and the districts built after 1973 are still the new part of town. What a visitor meets is a place with two histories running at once: the very old one of a Red Sea port that carried trade to Arabia and India, and the recent one of a front-line city that was rebuilt from nothing.",
+      "ar": "السويس مدينة مينا شغالة على راس خليج السويس، عند التقاء القناة بالبحر الأحمر، وهي عاصمة محافظتها. وهي مش كورنيش للقناة: المجرى منشأة محوّطة ومراقبة، والواجهة البحرية على الخليج مش على القناة، وأغلب اللي المدينة بتكسبه من سفن ومصافي ومصانع. حوالي 690 ألف نفس عايشين هنا، في محافظة بتمتد على الساحل لحد العين السخنة.\n\nالمدينة اتفضّت واتعمرت تاني في ذاكرة ناس لسه عايشة. فضلت خالية بعد 1967 واتدمرت بشكل كبير في سنين القتال اللي بعدها، والأحياء اللي اتبنت بعد 1973 لسه هي الجزء الجديد من البلد. واللي الزائر بيشوفه مكان فيه تاريخين ماشيين مع بعض: التاريخ القديم جدًا لمينا على البحر الأحمر كان شايل تجارة للجزيرة العربية والهند، والتاريخ القريب لمدينة خط قدامي اتعمرت من الصفر.",
       "sources": [
         "https://en.wikipedia.org/wiki/Suez"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The name comes from sus, the Arabic word for liquorice, in a diminutive form. The city is the successor of Clysma, a Red Sea port and a centre of monasticism, and before it the town of Kolzum stood just to the north as the eastern end of the canal that Amr ibn al-As dug between the Nile and the Red Sea. The second Abbasid caliph, al-Mansur, closed that canal in 770 to cut his rivals in Arabia off from Egyptian supplies; his successor al-Mahdi restored part of it in 780, and by the thirteenth century Kolzum was in ruins while Suez had taken its place.",
+            "ar": "الاسم جاي من سوس، الكلمة العربية للعرقسوس، على وزن فُعَيل. والمدينة هي خليفة كليزما، مينا على البحر الأحمر ومركز للرهبنة، وقبلها كانت بلدة القلزم واقفة شمالها بشوية كآخر نقطة شرقية في القناة اللي حفرها عمرو بن العاص بين النيل والبحر الأحمر. والخليفة العباسي المنصور قفل القناة دي في 770 عشان يقطع عن أعداه في الجزيرة العربية الإمدادات المصرية؛ وخليفته المهدي رجّع جزء منها في 780، ولحد القرن التلتاشر القلزم بقت خرابة والسويس خدت مكانها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Suez"
+          ]
+        },
+        {
+          "text": {
+            "en": "Joining the two seas is much older than 1869. Darius the Great cut a canal from the Nile to the Bitter Lakes in the sixth century BC and recorded it on five monuments in Wadi Tumilat, in Old Persian, Elamite, Babylonian and Egyptian: he ordered the digging from the river that flows in Egypt to the sea that begins in Persia, and ships went through. The inscription is one of the earliest statements of the idea the modern canal carries out.",
+            "ar": "وصل البحرين أقدم بكتير من 1869. دارا الأول حفر قناة من النيل للبحيرات المرة في القرن السادس قبل الميلاد وسجّلها على خمسة آثار في وادي الطميلات، بالفارسي القديم والإيلامي والبابلي والمصري: أمر بحفرها من النهر اللي بيجري في مصر للبحر اللي بيبدأ في فارس، والسفن عدّت منها. والنقش ده واحد من أقدم التصريحات بفكرة القناة الحديثة بتنفذها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Suez"
+          ]
+        },
+        {
+          "text": {
+            "en": "Under the Mamluks and the Ottomans it was a naval base, not a harbour town. In 1507 the last Mamluk sultan, Qansuh al-Ghawri, sent 6,000 men under Selman Reis to defend it against the Portuguese, which cost him troops he needed in the Mediterranean. Ottoman fleets at Suez disputed the Indian Ocean with the Portuguese for two centuries, and the German traveller Carsten Niebuhr counted twenty ships a year sailing from here to Jeddah in the eighteenth century. By the French invasion of 1798 it was an unimportant town again, and fighting in 1800 left most of it in ruins.",
+            "ar": "أيام المماليك والعثمانيين كانت قاعدة بحرية مش بلد مينا. في 1507 آخر سلطان مملوكي، قانصوه الغوري، بعت 6000 راجل بقيادة سلمان رئيس يدافع عنها ضد البرتغال، وده كلّفه جنود كان محتاجهم في البحر المتوسط. والأسطول العثماني في السويس نافس البرتغال في المحيط الهندي قرنين، والرحالة الألماني كارستن نيبور عدّ في القرن التمنتاشر عشرين سفينة في السنة بتسافر من هنا لجدة. ولحد الغزو الفرنساوي في 1798 بقت بلدة مش مهمة تاني، والقتال في 1800 ساب أغلبها خرابة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Suez"
+          ]
+        },
+        {
+          "text": {
+            "en": "The modern city dates from the canal. It was founded in 1859, the year the digging began, and its importance as a port came with the water in 1869. Then it was emptied: the town was deserted after the Six-Day War in 1967 and virtually destroyed in the fighting of the late 1960s and early 1970s, and an Israeli attempt to take the city failed at the cost of eighty killed, 120 wounded and forty tanks. Reconstruction started once the canal reopened after 1973.",
+            "ar": "المدينة الحديثة تاريخها من القناة. اتأسست في 1859، نفس سنة بداية الحفر، وأهميتها كمينا جت مع المية في 1869. وبعدها اتفضّت: البلدة فضلت خالية بعد حرب 1967 واتدمرت تقريبًا في قتال آخر الستينات وأول السبعينات، ومحاولة إسرائيلية تدخل المدينة فشلت بتكلفة تمانين قتيل و120 جريح وأربعين دبابة. والتعمير بدأ لما القناة رجعت تفتح بعد 1973."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Suez"
+          ]
+        },
+        {
+          "text": {
+            "en": "Two recent moments put the city in the news for reasons that had nothing to do with ships passing. In 2011 Suez was the first city to hold major protests against Hosni Mubarak, and it saw the first death of the uprising, which is why it was called the Sidi Bouzid of Egypt. In 2021 the container ship Ever Given went aground across the canal near the city and stopped world trade for six days, and for a week everybody knew where Suez was.",
+            "ar": "حاجتين قريبتين حطوا المدينة في الأخبار لأسباب مالهاش علاقة بسفن بتعدي. في 2011 السويس كانت أول مدينة تطلع فيها مظاهرات كبيرة ضد حسني مبارك، وفيها أول حالة وفاة في الثورة، وعشان كده اتسمت سيدي بوزيد مصر. وفي 2021 سفينة الحاويات إيفر جيفن جحّت في القناة قريب من المدينة ووقفت التجارة العالمية ستة أيام، ولأسبوع كله عرف السويس فين."
+          },
+          "note": {
+            "en": "The Ever Given was stuck from 23 to 29 March 2021, six days, and the reference page says only that it happened near Suez. The page gives the length of the blockage and does not describe the salvage as a Suez story: the ship was freed north of the city.",
+            "ar": "إيفر جيفن كانت واقفة من 23 إلى 29 مارس 2021، ستة أيام، وصفحة المرجع بتقول بس إن ده حصل قريب من السويس. والصفحة بتدي مدة الوقفة وما بتحولش عملية التعويم لحكاية سويسية: السفينة اتعوّمت شمال المدينة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Suez"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "The port city at the northern end of the Gulf of Suez.",
-      "ar": "مدينة المواني عند رأس خليج السويس.",
+      "en": "Suez is a working port city at the head of the Gulf of Suez, where the canal meets the Red Sea: refineries and docks, a rebuilt waterfront facing the gulf, and the canal itself behind fences rather than along a promenade.",
+      "ar": "السويس مدينة مينا شغالة على راس خليج السويس، عند التقاء القناة بالبحر الأحمر: مصافي وأرصفة، وواجهة بحرية معادة البناء على الخليج، والقناة نفسها ورا أسوار مش على كورنيش.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Suez",
-        "https://www.sis.gov.eg/Story/168167/Suez-Governorate?lang=en-us"
+        "https://en.wikipedia.org/wiki/Suez"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The canal is the thing people come for and the thing you cannot walk along. It is a working channel with security on it, and the places you can see ships from are specific: the waterfront at Port Tawfik, the corniche, and wherever a cafe has a view of the water. Ask locally where you are allowed to stand, and do not photograph anything marked as restricted.",
+            "ar": "القناة هي اللي الناس بتيجي عشانها وهي اللي مش هتمشي جنبها. دي مجرى شغال عليه حراسة، والأماكن اللي تشوف منها السفن محددة: الواجهة في بور توفيق، والكورنيش، وأي قهوة ليها منظر على المية. اسأل الناس هناك فين مسموح تقف، وما تصورش أي حاجة معلّمة إنها ممنوعة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Suez"
+          ]
+        },
+        {
+          "text": {
+            "en": "The gulf side is the part of the city that feels like a city: the corniche, the fishing, the ferries and the view across to the Sinai shore. For swimming, Egyptians do not swim in Suez, they drive about sixty kilometres south to Ain Sokhna, which is in the same governorate and is where its resorts are.",
+            "ar": "ناحية الخليج هي الجزء اللي بيحس فيه إنه مدينة: الكورنيش، والصيد، والمعديات، والمنظر على الشط التاني في سينا. أما العوم فالمصريين ما بيعوموش في السويس، بيروحوا حوالي ستين كيلومتر جنوب للعين السخنة، اللي في نفس المحافظة وفيها المنتجعات."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Suez"
+          ]
+        },
+        {
+          "text": {
+            "en": "The war years are not a plaque here, they are the shape of the city. The districts built after 1973 are the new town, and the older streets near the canal are the ones that survived or were rebuilt first. If you want the 1967 to 1973 story, ask a local rather than looking for a visitor centre; what is on the ground is the rebuilt city itself.",
+            "ar": "سنين الحرب هنا مش لوحة تذكارية، هي شكل المدينة. الأحياء اللي اتبنت بعد 1973 هي البلد الجديد، والشوارع الأقدم جنب القناة هي اللي فضلت أو اتعمرت الأول. ولو عايز حكاية 1967 إلى 1973، اسأل واحد من البلد بدل ما تدور على مركز زوار؛ اللي على الأرض هو المدينة المعمورة نفسها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Suez"
+          ]
+        },
+        {
+          "text": {
+            "en": "Getting there is the easy part: roads and railways connect Suez with Cairo, Ismailia and Port Said, and the Cairo road is the one most visitors use. The city is a working industrial governorate, with refineries, fertiliser and cement plants and three ports, so the approach is not scenic; the gulf appears suddenly and that is the good moment.",
+            "ar": "الوصول هو الجزء الساهل: طرق وسكك حديد بتوصل السويس بالقاهرة والإسماعيلية وبورسعيد، وطريق القاهرة هو اللي أغلب الزوار بيستخدموه. والمدينة محافظة صناعية شغالة، فيها مصافي ومصانع أسمدة وأسمنت وتلات مواني، فالدخول مش منظر؛ والخليج بيظهر فجأة وده أحلى لحظة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Suez"
+          ]
+        },
+        {
+          "text": {
+            "en": "Suez is the gate to the Red Sea coast and to Sinai, and it is worth being clear about what that means: the coast road south goes to Ain Sokhna and then down to Hurghada, and the crossing to Sinai is a separate trip with its own checkpoints. Plan the coast and the crossing as two different journeys, and check the current arrangements before either.",
+            "ar": "السويس بوابة ساحل البحر الأحمر وسينا، ومهم تكون واضح مع نفسك في معنى ده: طريق الساحل جنوب بيروح للعين السخنة وبعدها لهورغادة، والعدية لسينا رحلة لوحدها ليها نقاط تفتيشها. خطط للساحل والعدية على إنهم مشوارين مختلفين، واتأكد من الترتيبات الحالية قبل أي واحد فيهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Suez"
+          ]
+        }
       ]
     },
     "wear": [
@@ -17562,7 +17659,7 @@
         "https://en.wikipedia.org/wiki/Suez"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-10",
     "eat": [
       {
         "name": {
