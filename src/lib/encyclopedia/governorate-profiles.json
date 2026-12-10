@@ -7858,11 +7858,12 @@
           "precision_note": "Encyclopedia feature point, not necessarily an entrance or routing destination."
         },
         "summary": {
-          "en": "A desert depression known for its living Coptic monasteries.",
-          "ar": "منخفض صحراوي معروف بأديرته القبطية اللي الحياة الرهبانية مستمرة فيها.",
+          "en": "Wadi El Natrun is the depression the Cairo to Alexandria desert road crosses west of the Delta: twelve shallow lakes of natron salt, salt flats and marsh, and four Coptic monasteries that have been lived in since the fourth century.",
+          "ar": "وادي النطرون هو المنخفض اللي طريق القاهرة إسكندرية الصحراوي بيعدي عليه غرب الدلتا: 12 بحيرة ضحلة من ملح النطرون، وسبخات ومستنقعات، وأربع أديرة قبطية فيها ناس عايشة من القرن الرابع.",
           "sources": [
             "https://en.wikipedia.org/wiki/Wadi_El_Natrun",
-            "https://www.sis.gov.eg/Story/170578/Beheira-Governorate?lang=en-us"
+            "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great",
+            "https://en.wikipedia.org/wiki/Natron"
           ]
         }
       },
