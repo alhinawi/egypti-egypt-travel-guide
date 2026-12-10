@@ -29,3 +29,7 @@ Sources read for this pass: https://en.wikipedia.org/wiki/Wadi_El_Hitan (read 10
 
 - `npm run build`, `npm test`, `npm run typecheck`, `npm run verify:export`
 - local screenshots at 1280 and 390, then live screenshots after deploy
+
+## Revision after review, same day
+
+The first version of the lead summarised the chronology and the history items then restated it, so the 1902 find and the four-wheel-drive years appeared twice within one screen. The lead now carries only what the place is and why the science matters, in two paragraphs, and the items own the timeline. The species measurements and the wider fauna list moved down into the third item so the lead does not restate them either. The landscape and wildlife lines (Garet Gohannam, the fennec foxes) were already in the see items, so they came out of the history lead; a test now holds that split. Arabic was rewritten in the same shape rather than patched.
