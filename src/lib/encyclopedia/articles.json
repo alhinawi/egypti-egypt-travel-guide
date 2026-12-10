@@ -18089,18 +18089,129 @@
   },
   "wadi-al-hitan": {
     "history": {
-      "en": "The fossil landscape preserves early whales and evidence of the transition from land-dwelling ancestors to marine life. It was inscribed as a UNESCO World Heritage Site in 2005. This is a story of natural history, distinct from pharaonic antiquities.",
-      "ar": "المنطقة الأحفورية بتحفظ حيتان مبكرة وشواهد على الانتقال من أسلاف عاشت على اليابسة للحياة البحرية. اتسجلت كموقع تراث عالمي لليونسكو سنة 2005. دي حكاية تاريخ طبيعي، مختلفة عن الآثار الفرعونية.",
+      "en": "Wadi al-Hitan, the Wadi of the Whales, is a desert valley in Fayoum governorate about 150 kilometres south-west of Cairo, inside the Wadi El Rayan protected area. It covers some 200 square kilometres of Eocene rock, and it was inscribed as a UNESCO World Heritage Site in July 2005 for its hundreds of fossils of archaeocetes, the early whales. The reason it is on that list is narrow and specific: this is the place that shows, in skeleton after skeleton, how a land animal became an ocean-going mammal.\n\nThe rocks are Middle to Late Eocene, around 40 million years old, and the whales come out of the Birket Qarun Formation, the yellowish sandstones that form most of the cliffs and buttes; the flatter ground to the east is Gehannam Formation mudstone, and the tops of the highest cliffs are lagoonal Qasr el Sagha beds. The common whales here are Basilosaurus, which reached 21 metres, and the much smaller Dorudon, three to five metres. What makes them matter is what they kept: hind legs, feet and toes, which no one had seen in an archaeocete before, alongside a powerful skull with teeth like a carnivorous land mammal. Some skeletons preserve stomach contents. Around them lie sea cows, the primitive elephant Moeritherium, sawfish with rostra up to 1.8 metres, sharks, crocodiles, sea turtles and sea snakes, and in 2021 the oldest fossil pelican then known was identified here.\n\nThe first whale skeletons were found in the winter of 1902 to 1903, and then the place was left alone for about eighty years, mostly because it was so hard to reach. Four-wheel drive brought interest back in the 1980s, and with it fossil collectors, who carried bones away and set off the calls for protection that ended in the protected area and the World Heritage listing. The park now has walkways between the main skeletons and small shelters, visitors are kept to a prescribed trail on guided tours, and a small campsite sits in the valley. Fennec foxes are the mammals visitors actually see, usually around the camp at night. Behind the valley stands Garet Gohannam, the Mountain of Hell, which turns red in the setting sun.",
+      "ar": "وادي الحيتان وادي في الصحرا في محافظة الفيوم، على بعد حوالي 150 كيلومتر جنوب غرب القاهرة، جوه محمية وادي الريان. مساحته حوالي 200 كيلومتر مربع من صخور الإيوسين، واتسجل موقع تراث عالمي لليونسكو في يوليو 2005 عشان فيه مئات الحفريات من الحيتان القديمة. وسبب وجوده على القايمة محدد: ده المكان اللي بيوري، هيكل ورا هيكل، إزاي حيوان بري بقى كائن بحري.\n\nالصخور من الإيوسين الأوسط والمتأخر، حوالي 40 مليون سنة، والحيتان طالعة من تكوين بحيرة قارون، الحجر الرملي المصفار اللي بيعمل أغلب الجروف والهضاب الصغيرة؛ والأرض الأفش شرق منه طين تكوين الجهنمية، وقمم أعلى الجروف طبقات قصر الصاغة البحرية الضحلة. والحيتان المشهورة هنا الباسيلوصورس، اللي وصل 21 متر، والدورودون الأصغر بكتير، من 3 إلى 5 متر. واللي بيخليهم مهمين هو اللي حافظوا عليه: أرجل خلفية وقدمان وصوابع، محدش شافها في حوت قديم قبل كده، ومعاها جمجمة قوية بأسنان زي حيوان بري لاحم. وبعض الهياكل فيها محتوى المعدة. وحواليهم بقر البحر، والفيل البدائي ميريثيريوم، وسمكة المنشار اللي خرطومها يوصل 1.8 متر، وقرش وتماسيح وسلاحف بحرية وتعابين بحرية، وفي 2021 اتحدد هنا أقدم حفرية بجع معروفة.\n\nأول هياكل الحيتان اتلاقت في شتا 1902 و1903، وبعدها المكان اتساب حوالي تمانين سنة، وأغلب السبب صعوبة الوصول له. والعربيات الدفع الرباعي رجّعت الاهتمام في التنمينات، ومعاها جامعين الحفريات اللي شالوا عضم، وده اللي فتح باب المطالبة بالحماية اللي خلصت للمحمية وتسجيل اليونسكو. والمنتزه دلوقتي فيه ممشى بين الهياكل الرئيسية ومظلات صغيرة، والزوار على مسار محدد بجولات مرشدة، وفيه مخيم صغير في الوادي. والثعلب الفنك هو الحيوان اللي الزوار بيشوفوه فعلاً، غالباً حوالين المخيم بالليل. وورا الوادي جبل جارة جهنم، اللي بيحمرّ في غروب الشمس.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Wadi_al_Hitan"
+        "https://en.wikipedia.org/wiki/Wadi_El_Hitan",
+        "https://whc.unesco.org/en/list/1186/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The first skeletons were found in the winter of 1902 to 1903, and then almost nothing happened for eighty years. The valley was simply too hard to reach, and the fossils that made it famous today were a scientific curiosity that hardly anyone could get to.",
+            "ar": "أول الهياكل اتلاقت في شتا 1902 و1903، وبعدها محصلش حاجة تقريبًا تمانين سنة. الوادي كان ببساطة صعب الوصول له، والحفريات اللي شهرته دلوقتي كانت حاجة علمية محدش يقدر يوصلها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Hitan"
+          ]
+        },
+        {
+          "text": {
+            "en": "Four-wheel drive brought people back in the 1980s, and the visitors were not all scientists. Fossil collectors carried bones out of the valley, which is what turned a scientific site into a conservation problem and led to the protected area and the World Heritage listing.",
+            "ar": "الدفع الرباعي رجّع الناس في التنمينات، والزوار ماكانوش كلهم علماء. جامعين الحفريات شالوا عضم من الوادي، وده اللي حوّل موقع علمي لمشكلة حماية وأدى للمحمية وتسجيل اليونسكو."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Hitan"
+          ]
+        },
+        {
+          "text": {
+            "en": "The whales are Basilosaurus, up to 21 metres, and Dorudon, three to five metres, and there are at least two rarer species besides. What the skeletons keep is the point: hind legs, feet and toes, and a skull with teeth built like a land carnivore's. Over 1,500 marine vertebrate skeletons have been documented in the valley.",
+            "ar": "الحيتان باسيلوصورس، لحد 21 متر، ودورودون من 3 إلى 5 متر، وفيه على الأقل نوعين أندر غيرهم. واللي الهياكل محافظين عليه هو بيت القصيد: أرجل خلفية وقدمان وصوابع، وجمجمة بأسنان مبنية زي أسنان لاحم بري. واتسجل في الوادي أكتر من 1500 هيكل فقاري بحري."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Hitan"
+          ]
+        },
+        {
+          "text": {
+            "en": "The white layer in the sandstone cliffs was long read as fossil mangrove roots, which would have made this a mangrove coast. It is now read as a bed of animal burrows. The cliffs still show the change from shallow to deeper water as you follow them east, from Birket Qarun sandstone into Gehannam mudstone.",
+            "ar": "الطبقة البيضا في جروف الحجر الرملي اتقريت زمان على إنها جذور مانجروف متحجرة، واللي كان معناه إن الساحل هنا كان مانجروف. ودلوقتي بتتقري على إنها طبقة جحور حيوانات. والجروف لسه بتوري التغير من مية ضحلة لأعمق وانت ماشي شرق، من حجر بحيرة قارون لطين الجهنمية."
+          },
+          "note": {
+            "en": "The reinterpretation is published work, not a settled textbook line: Gee, Sander, Peters, El-Hennawy, Antar, Zalmout and Gingerich argued in 2018 that the layer is a fossil burrow assemblage rather than mangrove roots, and later papers on the same structures still work through it. The page presents the burrow reading as the current one.",
+            "ar": "إعادة القراءة بحث منشور مش سطر ثابت في كتاب: جي وساندر وبيترز والحناوي وعنتر وزلموط وجينجيريتش قالوا في 2018 إن الطبقة تجمع جحور متحجرة مش جذور مانجروف، وأبحاث بعدهم على نفس التركيبات لسه بتشتغل عليها. والصفحة بتقدم قراءة الجحور على إنها القراءة الحالية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Hitan"
+          ]
+        },
+        {
+          "text": {
+            "en": "In July 2007 two cars driven by Belgian diplomats entered the protected zone and, according to the Egyptian government, destroyed part of a whale fossil and caused damage valued at ten million dollars. The Belgian government says its diplomats caused no damage. The dispute was never resolved.",
+            "ar": "في يوليو 2007 عربيتين بسواقين دبلوماسيين بلجيك دخلوا المنطقة المحمية، وعلى كلام الحكومة المصرية دمروا جزء من حفرية حوت وسببوا تلف بقيمة عشرة مليون دولار. والحكومة البلجيكية بتقول إن دبلوماسييها ماسببوش تلف. والخلاف عمره ما اتحسم."
+          },
+          "note": {
+            "en": "Both claims are on the record and neither has been tested: the Egyptian government's figure of ten million dollars in damage and the Belgian government's denial stand side by side, and the page notes the issue remains unresolved. Nothing here should be read as a finding against either side.",
+            "ar": "الادعاءين مسجلين ومحدش حكم فيهم: رقم الحكومة المصرية عشرة مليون دولار والحكومة البلجيكية بتنكر، والاتنين واقفين جنب بعض، والصفحة بتقول إن الموضوع لسه محلول. ومفيش هنا حاجة تتقري على إنها حكم على أي طرف."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Hitan"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "A UNESCO World Heritage fossil landscape documenting the evolution of early whales.",
-      "ar": "موقع حفريات ضمن تراث اليونسكو، بيوثق تطور الحيتان القديمة.",
+      "en": "Wadi al-Hitan is a desert valley about 150 kilometres south-west of Cairo, inside the Wadi El Rayan protected area: whale skeletons lying in the open, walkways between the main ones, and sandstone cliffs that still hold more of them. There is no monument and no building to see. The sight is the fossils and the emptiness around them, and getting there is part of the day.",
+      "ar": "وادي الحيتان وادي في الصحرا على بعد حوالي 150 كيلومتر جنوب غرب القاهرة، جوه محمية وادي الريان: هياكل حيتان مرمية في العراء، وممشى بين أهمها، وجروف حجر رملي لسه فيها غيرها. مفيش أثر ولا مبنى تشوفه. المنظر هو الحفريات والفراغ اللي حواليها، والوصول نفسه جزء من اليوم.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Wadi_al_Hitan",
-        "https://www.sis.gov.eg/Story/68572"
+        "https://en.wikipedia.org/wiki/Wadi_El_Hitan",
+        "https://whc.unesco.org/en/list/1186/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The public part of the park is a short trail between the main skeletons, with walkways and small shelters. A partial Basilosaurus is the set piece, and a sawfish rostrum 1.8 metres long is laid out as well. Stay on the walkways: the bones are in soft sandstone and feet do more damage than weather does.",
+            "ar": "الجزء المفتوح من المنتزه مسار قصير بين أهم الهياكل، بممشى ومظلات صغيرة. والباسيلوصورس الناقص هو القطعة الكبيرة، وفيه كمان خرطوم سمكة منشار طوله 1.8 متر. الزم الممشى: العضم في حجر رملي طري، والرجل بتوذي أكتر من الجو."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Hitan"
+          ]
+        },
+        {
+          "text": {
+            "en": "Getting there is the hard part: the track is unpaved and crosses unmarked sand, which is why the protected-area plan keeps visitors to prearranged guided tours along a prescribed trail and why the site sees roughly a thousand visitors a year. Go with a guide who knows the track, in a vehicle that can take it, and arrange it before you leave Fayoum.",
+            "ar": "الوصول هو الجزء الصعب: الطريق ترابي وبيقطع رمل من غير علامات، وعشان كده خطة المحمية بتحصر الزوار في جولات مرشدة بترتيب مسبق على مسار محدد، وعشان كده الموقع بيشوف حوالي ألف زائر في السنة. روح مع مرشد عارف الطريق، بعربية تقدر عليه، وظبّطها قبل ما تسيب الفيوم."
+          },
+          "note": {
+            "en": "The visitor figure of about a thousand a year is the number the reference page records, from the protected-area literature; it is a description of the site's scale rather than a current count, so treat it as an order of magnitude.",
+            "ar": "رقم الزوار حوالي ألف في السنة هو اللي صفحة المرجع بتسجله من أدبيات المحمية؛ وهو وصف لحجم الموقع مش إحصاء حديث، فخده على إنه تقدير تقريبي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Hitan"
+          ]
+        },
+        {
+          "text": {
+            "en": "Look at the ground as well as the skeletons: the desert floor is often paved with disc-shaped nummulite fossils, and a large log in the park is full of tubular shipworm fossils, which is what a piece of wood looks like after the sea has finished with it. Sharks' teeth are everywhere and mostly small.",
+            "ar": "بص في الأرض كمان مش في الهياكل بس: أرض الصحرا كتير منها مفروشة بحفريات النقود الحجرية القرصية، وفيه جذع شجرة كبير في المنتزه مليان حفريات ديدان خشب أنبوبية، وده شكل قطعة خشب بعد ما البحر يخلص عليها. وأسنان القرش في كل حتة وأغلبها صغيرة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Hitan"
+          ]
+        },
+        {
+          "text": {
+            "en": "Garet Gohannam, the Mountain of Hell, stands behind the valley, and the name is not marketing: in low sun the rock goes red and the whole ridge looks lit from inside. It is the reason people plan the visit for late afternoon, and it is also the reason to leave before dark if you do not know the track.",
+            "ar": "جبل جارة جهنم واقف ورا الوادي، والاسم مش دعاية: في شمس العصر الصخر بيحمر والحيطة الجبلية كلها بتبان منورة من جوه. وهو سبب إن الناس بتخطط للزيارة بعد العصر، وهو كمان سبب إنك تمشي قبل ما يضلم لو مش عارف الطريق."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Hitan"
+          ]
+        },
+        {
+          "text": {
+            "en": "It is a protected desert, not an empty one: fennec foxes come around the camp at night, dorcas gazelle and striped hyena are on the park's list, and the birds and reptiles are the reason the wider Wadi El Rayan area is protected. Do not feed the foxes, do not take a fossil home, and take your rubbish out with you.",
+            "ar": "دي صحرا محمية مش صحرا فاضية: الثعلب الفنك بييجي حوالين المخيم بالليل، والغزال المصري والضبع المخطط على قايمة المنتزه، والطيور والزواحف هي سبب حماية منطقة وادي الريان الأوسع. ما تطعمش الثعالب، وما تاخدش حفرية معاك، وطلّع زبالك معاك."
+          },
+          "note": {
+            "en": "The wildlife list is the park's own: the reference page names fennec fox, dorcas gazelle, striped hyena, caracal and others, with some of the wider counts marked as uncited. The copy keeps to the animals a visitor might actually meet and does not promise a sighting.",
+            "ar": "قايمة الحياة البرية بتاعة المنتزه نفسه: صفحة المرجع بتذكر الفنك والغزال المصري والضبع المخطط والكراكال وغيرهم، وبعض الأعداد الأوسع مسجلة من غير مصدر. والنص بيمسك في الحيوانات اللي الزائر ممكن يشوفها فعلاً وما بيوعدش بمشاهدة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Hitan"
+          ]
+        }
       ]
     },
     "wear": [
@@ -18137,7 +18248,7 @@
         "https://en.wikipedia.org/wiki/Faiyum"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-10",
     "eat": [
       {
         "name": {
