@@ -16801,18 +16801,125 @@
   },
   "wadi-el-natrun": {
     "history": {
-      "en": "Known in early Christian literature as Scetis, Wadi El Natrun was one of the Nitrian Desert's principal monastic centers. Unlike nearby ancient monastic areas surviving mainly as archaeology, the valley retains monasteries in active religious use.",
-      "ar": "وادي النطرون اتعرف في الكتابات المسيحية المبكرة باسم شيهيت، وكان من أهم مراكز الرهبنة في الصحرا. وعلى عكس مناطق رهبانية قديمة قريبة باقي منها آثار أساسًا، الوادي لسه فيه أديرة ليها حياة دينية مستمرة.",
+      "en": "Wadi El Natrun is a closed depression in the desert west of the Nile Delta, on the Cairo to Alexandria desert road: about 500 square kilometres of salt flats, marsh and scrub with twelve shallow lakes in it, the floor 23 metres below sea level. The Arabic name means the Valley of Natron, after the salt the lakes leave behind, and the Coptic name is Shihēt. Christian literature knows it as Scetis, one of the three monastic centres of the Nitrian Desert, and the only one of the three that is still lived in.\n\nTwo things made this dry basin matter, and neither is scenery. The natron was an industrial material: it went into mummification and faience in pharaonic Egypt, and into glass under Rome, in quantities that were shipped across the Mediterranean. The same emptiness that made the mineral worth digging made the valley a place to disappear into, and the monks who came from about 330 onwards turned it into the most important centre of Coptic monasticism. Everything a visitor meets here is one of those two things, salt or prayer, and the valley is a working landscape rather than an empty one.",
+      "ar": "وادي النطرون منخفض مقفول في الصحرا غرب دلتا النيل، على طريق القاهرة إسكندرية الصحراوي: حوالي 500 كيلومتر مربع من السبخات والمستنقعات والشجر الصحراوي، فيه 12 بحيرة ضحلة، وأرضه على عمق 23 متر تحت سطح البحر. والاسم العربي معناه وادي النطرون على اسم الملح اللي البحيرات بتسيبه، والاسم القبطي شيهيت. والأدب المسيحي يعرفه باسم الإسقيط، وهو واحد من تلات مراكز رهبانية في برية النطرون، والوحيد فيهم اللي لسه فيه ناس عايشة.\n\nحاجتين خلو الحوض الجاف ده مهم، ومفيش فيهم منظر طبيعي. النطرون كان مادة صناعية: دخل في التحنيط والفاينس في مصر القديمة، ودخل في الزجاج أيام الرومان، بكميات كانت بتتشحن عبر البحر المتوسط. ونفس الخلا اللي خلّى المعدن يستحق الحفر خلّى الوادي مكان يتخفى فيه، والرهبان اللي جم من حوالي 330 حوّلوه لأهم مركز للرهبنة القبطية. وكل حاجة الزائر بيشوفها هنا واحدة من الاتنين، ملح أو صلاة، والوادي مش صحرا فاضية لكن مشهد شغال.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Wadi_El_Natrun"
+        "https://en.wikipedia.org/wiki/Wadi_El_Natrun",
+        "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The name misleads: this is not a wadi. There is no river, no source and no outlet, only a closed basin 55 to 60 kilometres long and about 10 wide, its floor 23 metres below sea level and its deepest point 24 metres down. The twelve lakes together cover about 10 square kilometres at an average depth of 2 metres, and they are reddish-blue because the water is saturated with natron.",
+            "ar": "الاسم مضلل: ده مش وادي. مفيش نهر ولا مصدر ولا مخرج، بس حوض مقفول طوله من 55 إلى 60 كيلومتر وعرضه حوالي 10، وأرضه على عمق 23 متر تحت سطح البحر وأعمق نقطة فيه 24 متر. والبحيرات الاتناشر مساحتهم مع بعض حوالي 10 كيلومتر مربع وبعمق متوسط 2 متر، ولونهم أحمر مزرق لأن المية مشبعة بالنطرون."
+          },
+          "note": {
+            "en": "Areas here are not one number because they measure different things: the depression is about 500 square kilometres in the geography literature, while the administrative markaz of the same name is 688 square kilometres and held 88,380 people in 2021. Both figures are right about their own object.",
+            "ar": "المساحات هنا مش رقم واحد لأن كل رقم بيقيس حاجة مختلفة: المنخفض حوالي 500 كيلومتر مربع في أدبيات الجغرافيا، أما مركز وادي النطرون الإداري فمساحته 688 كيلومتر مربع وكان فيه 88380 نفس في 2021. الرقمين صح كل واحد عن موضوعه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Natrun"
+          ]
+        },
+        {
+          "text": {
+            "en": "The basin is older than its monks. Pliocene beds here have given a long-snouted crocodile, Euthecodon, softshell turtles, the camel Paracamelus, the three-toed horse Cormohipparion, a primitive hippopotamus and Deinotherium. In writing it appears first in The Eloquent Peasant, and it is one of the seven oases listed at the temple of Edfu. Egyptian and Libyan armies fought over it, the last of those wars in 1170 BC under Ramesses III.",
+            "ar": "الحوض أقدم من رهبانه. طبقات البليوسين هنا طلّعت تماسيح طويلة الخرطوم من نوع يوثيكودون، وسلاحف مية عذبة، وجمل باراكاميلوس، وحصان تلاتة صوابع، وفرس نهر بدائي، وداينوثيريوم. وفي الكتابة ظهر أول مرة في الفلاح الفصيح، وهو واحد من سبع واحات مكتوبة في معبد إدفو. والجيوش المصرية والليبية اتخانقت عليه، وآخر حرب منهم في 1170 قبل الميلاد في عهد رمسيس التالت."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Natrun"
+          ]
+        },
+        {
+          "text": {
+            "en": "Natron is the salt of the place, a mix of sodium carbonate with about a fifth sodium bicarbonate, and it was worth a railway. It went into mummification and into Egyptian faience, and under Rome into glass: Wadi El Natrun was probably one of the empire's main sources of raw glass, melted in tank furnaces whose cooled blocks were broken out and shipped, and a wreck off southern Gaul was carrying 15 to 18 tonnes of that glass when it sank. The Salt and Soda Company built a 54 kilometre narrow-gauge line at the end of the nineteenth century, and the first tourists came on it.",
+            "ar": "النطرون هو ملح المكان، خليط من كربونات الصوديوم مع حوالي خمس بيكربونات صوديوم، وكان يستاهل سكة حديد. دخل في التحنيط وفي الفاينس المصري، وأيام الرومان دخل في الزجاج: وادي النطرون كان غالبًا واحد من أهم مصادر الزجاج الخام في الإمبراطورية، بيتصهر في أفران كبيرة وكانت كتل الزجاج بعد ما تبرد تتكسر وتتشحن، وحطام سفينة جنب جنوب بلاد الغال كان شايل من 15 إلى 18 طن من الزجاج ده لما غرق. وشركة الملح والصودا عملت خط حديد ضيق بطول 54 كيلومتر في آخر القرن التسعتاشر، وأول زوار جُم على خط الحديد ده."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Natrun",
+            "https://en.wikipedia.org/wiki/Natron"
+          ]
+        },
+        {
+          "text": {
+            "en": "The monks came about 330, when Macarius settled here, and by the end of the fourth century there were four communities: Baramus, Macarius, Bishoi and John Kolobos. Walls and watchtowers went up against raids, and the raids came: the Mazices destroyed Scetis in 407 and 408, and Arsenius said the world had lost Rome and the monks had lost Scetis. More followed in 434, 444 and 570. At its height the valley is said to have held 700 monasteries. Four are still lived in.",
+            "ar": "الرهبان جم حوالي 330 لما سكنها مقار، وفي آخر القرن الرابع كان فيه أربع تجمعات: البراموس ومقار وبيشوي ويوحنا القصير. وطلعوا حيطان وأبراج مراقبة ضد الهجمات، والهجمات جم: المازيس خربوا الإسقيط في 407 و408، وأرسانيوس قال إن الدنيا خسرت روما والرهبان خسروا الإسقيط. وبعدهم هجمات في 434 و444 و570. وفي أوجه قيل إن الوادي كان فيه 700 دير. وأربعة لسه فيه ناس عايشة فيهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Natrun"
+          ]
+        },
+        {
+          "text": {
+            "en": "In December 1935 the French aviator Antoine de Saint-Exupéry crashed in the desert near here with his mechanic, and the two of them nearly died of thirst before a Bedouin found them. He wrote the episode up later, and it is one of the things said to have gone into The Little Prince. The identification of the crash site with this stretch of desert is the one usually given, not something that was ever pinned down exactly.",
+            "ar": "في ديسمبر 1935 الطيار الفرنساوي أنطوان دو سانت إكزوبيري وقع بالطيارة في الصحرا قريب من هنا ومعاه الميكانيكي بتاعه، والاتنين كادوا يموتوا من العطش قبل ما بدوي يلاقيهم. وحكى الحكاية بعد كده، وهي واحدة من الحاجات اللي بيتقال إنها دخلت في الأمير الصغير. وتحديد مكان الوقعة في الشريط ده من الصحرا هو اللي بيتقال عادة، مش حاجة اتحددت بدقة."
+          },
+          "note": {
+            "en": "The crash site is a best identification, not a fact: the reference page gives this stretch of desert as the likely location and says the episode is thought to have inspired The Little Prince. The page keeps both as claims.",
+            "ar": "مكان الوقعة أحسن تحديد متاح مش حقيقة: صفحة المرجع بتقول إن الشريط ده من الصحرا هو المكان المرجح، وبتقول إن الحكاية يُعتقد إنها ألهمت الأمير الصغير. والصفحة بتسيب الاتنين على إنهم كلام المصدر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Natrun"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "A desert depression known for its living Coptic monasteries.",
-      "ar": "منخفض صحراوي معروف بأديرته القبطية اللي الحياة الرهبانية مستمرة فيها.",
+      "en": "Wadi El Natrun is the depression the Cairo to Alexandria desert road crosses west of the Delta: twelve shallow lakes of natron salt, salt flats and marsh, and four Coptic monasteries that have been lived in since the fourth century.",
+      "ar": "وادي النطرون هو المنخفض اللي طريق القاهرة إسكندرية الصحراوي بيعدي عليه غرب الدلتا: 12 بحيرة ضحلة من ملح النطرون، وسبخات ومستنقعات، وأربع أديرة قبطية فيها ناس عايشة من القرن الرابع.",
       "sources": [
         "https://en.wikipedia.org/wiki/Wadi_El_Natrun",
-        "https://www.sis.gov.eg/Story/170578/Beheira-Governorate?lang=en-us"
+        "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great",
+        "https://en.wikipedia.org/wiki/Natron"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The monasteries are homes, not ruins. Four are in use: Saint Macarius, Saint Pishoy, the Syrian monastery and the Paromeos. Each sets its own rules on dress, on photography and on when visitors are let in, and parts of each are for the monks alone. Ask the monastery or the diocese before you go, and dress as you would for a church.",
+            "ar": "الأديرة بيوت ناس مش أطلال. أربعة فيهم سكن: الأنبا مقار والأنبا بيشوي ودير السريان والبراموس. وكل دير بيحط قواعده في اللبس والتصوير وميعاد دخول الزوار، وأجزاء من كل دير للرهبان بس. اسأل الدير أو الإيبارشية قبل ما تروح، واتلبس زي ما هتلبس للكنيسة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Natrun",
+            "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great"
+          ]
+        },
+        {
+          "text": {
+            "en": "The lakes are the other half of the visit, and they are not swimming water: a couple of metres deep, saturated with salt, red-blue in colour, with a crust of natron on the flats around them. Look at the crust and the colour, keep off anything soft, and remember the whole basin is a closed one, so what goes into the water stays there.",
+            "ar": "البحيرات هي النص التاني من الزيارة، وهي مش مية للعوم: عمقها كام متر، ومشبعة بالملح، ولونها أحمر مزرق، وحواليها قشرة نطرون على السبخات. بص في القشرة واللون، وابعد عن أي أرض طرية، وافتكر إن الحوض كله مقفول، فاللي بيدخل المية بيفضل فيها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Natrun",
+            "https://en.wikipedia.org/wiki/Natron"
+          ]
+        },
+        {
+          "text": {
+            "en": "It is on the desert road, about 10 kilometres west of the entrance to Sadat City and about 50 kilometres from Khatatba on the Rosetta branch, and a car is how people get there. Whether a given monastery is open on the day you pick, and what time it closes, is the monastery's business and it changes; check before you set out rather than trusting a page.",
+            "ar": "هو على الطريق الصحراوي، حوالي 10 كيلومتر غرب مدخل مدينة السادات وحوالي 50 كيلومتر من الخطاطبة على فرع رشيد، والناس بتروح بعربية. وإن دير معين فاتح في اليوم اللي انت مختاره وبيقفل امتى، ده شغل الدير وبيتغير؛ اتأكد قبل ما تنزل مش من صفحة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Natrun"
+          ]
+        },
+        {
+          "text": {
+            "en": "Do not come for empty desert. The valley is worked: salt flats, farms, quarries, a soda industry, and Sadat City next door, with 88,380 people living in the markaz in 2021. The interest is in what people took out of this ground and what they built on it, and the emptiness is a memory more than a view.",
+            "ar": "ماتيجيش عشان صحرا فاضية. الوادي شغال: سبخات ملح وزراعة ومحاجر وصناعة صودا ومدينة السادات جنبه، وفيه 88380 نفس عايشين في المركز في 2021. اللي يهم هنا هو اللي الناس طلّعوه من الأرض دي واللي بنوه عليها، والخلا ذكرى أكتر من إنه منظر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Natrun"
+          ]
+        },
+        {
+          "text": {
+            "en": "Two other monastic centres of the same desert, Nitria and Kellia, are elsewhere and are archaeology now; Scetis is the one that kept going, which is why this valley and not those is the place to see Coptic monastic life. The monastery of Saint Macarius has its own page in this guide; start there for the building and the library.",
+            "ar": "فيه مركزين رهبانية تانيين في نفس الصحرا، النطرون والقلاية، وهما في مكان تاني وبقوا أثر؛ أما الإسقيط فهو اللي كمّل، وعشان كده الوادي ده مش التانيين هو المكان اللي تشوف فيه الحياة الرهبانية القبطية. ودير الأنبا مقار له صفحة لوحده في الدليل؛ ابدأ بيها عشان المبنى والمكتبة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Natrun"
+          ]
+        }
       ]
     },
     "wear": [
@@ -16849,7 +16956,7 @@
         "https://en.wikipedia.org/wiki/Damanhur"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-10",
     "eat": [
       {
         "name": {
