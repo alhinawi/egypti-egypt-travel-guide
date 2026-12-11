@@ -21265,18 +21265,115 @@
   },
   "kharga-oasis": {
     "history": {
-      "en": "Known in ancient sources as the Southern Oasis and later Oasis Magna, Kharga belongs to the long history of Egypt's Western Desert settlements. The modern town is the capital of New Valley Governorate, but the oasis is a much wider landscape.",
-      "ar": "الخارجة اتعرفت في مصادر قديمة بالواحة الجنوبية وبعد كده أواسيس ماجنا، وهي جزء من تاريخ الاستيطان الطويل في صحرا مصر الغربية. المدينة الحديثة عاصمة الوادي الجديد، لكن الواحة مساحة أوسع بكتير.",
+      "en": "Kharga is the southernmost of Egypt's five western oases and the largest of them: a depression in the Libyan Desert about 160 kilometres long and between 20 and 80 wide, with the town of Kharga in the middle of it and the New Valley's capital. It is the most modernised of the oases, which is the first thing to understand about it: the old town is gone, and what is left is a working Egyptian provincial city with the antiquities spread out around it in the palm and the desert.\n\nThe reason the oasis has a history at all is the road. Kharga sat on the caravan route between the Sudan and the Nile valley, and the Romans spent mud brick on a chain of forts to keep that road open. So the sites here are not a necropolis or a temple precinct; they are a frontier infrastructure, a temple in a palm grove and one of the oldest Christian cemeteries anywhere.",
+      "ar": "الخارجة هي أقصى الواحات الخمس الغربية جنوبًا وأكبرها: منخفض في الصحرا الليبية طوله حوالي 160 كيلومتر وعرضه بين 20 و80، وفي نصه مدينة الخارجة عاصمة الوادي الجديد. وهي أكتر الواحات تحديثًا، ودي أول حاجة لازم تفهمها عنها: البلد القديمة مش موجودة، واللي فاضل مدينة أقاليم مصرية شغالة والآثار متفرقة حواليها في النخل والصحرا.\n\nوسبب إن الواحة ليها تاريخ أصلًا هو الطريق. الخارجة كانت على طريق القوافل بين السودان ووادي النيل، والرومان صرفوا طوب طيني على سلسلة حصون عشان الطريق ده يفضل مفتوح. فالمواقع هنا مش جبانة ولا حوش معبد؛ دي بنية تحتية لحدود، ومعبد في حوش نخل، وواحدة من أقدم مقابر المسيحيين في الدنيا.",
       "sources": [
         "https://en.wikipedia.org/wiki/Kharga_Oasis"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The oasis had several names and they say what each power wanted from it. The ancient Egyptians called it the Southern Oasis, and wrote it as the Southern Oasis of Hibis; the Greeks called it the outer one; the Romans called it Oasis Magna. It is the biggest oasis in the Libyan Desert and the furthest south of the five, about 200 kilometres west of the Nile valley, and its depression runs for 160 kilometres, which is why the sites are not in one place and why a visitor needs a vehicle and a day rather than an afternoon.",
+            "ar": "الواحة كان ليها كذا اسم، والأسماء بتقول كل قوة كانت عايزة منها إيه. المصريين القدام سموها الواحة الجنوبية، وكتبوها واحة هيبس الجنوبية؛ واليونانيين سموها البرّانية؛ والرومان سموها أواسيس ماجنا. وهي أكبر واحة في الصحرا الليبية وأبعد الخمسة جنوبًا، على حوالي 200 كيلومتر غرب وادي النيل، ومنخفضها ماشي 160 كيلومتر، وعشان كده المواقع مش في مكان واحد والزائر محتاج عربية ويوم مش بعد ضهر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Kharga_Oasis"
+          ]
+        },
+        {
+          "text": {
+            "en": "Darb El Arba'in means the Way of Forty, and it was the road: a caravan route that ran about 1,800 kilometres from Kobbei in Darfur north through Bir Natrun and the oases to Asyut on the Nile, with Kharga as one of its stages. It is at least 700 years old and was probably in use from the Old Kingdom, carrying gold, ivory, spices, wheat, animals and plants, and it was cheaper and safer than the Nile route even though it was slower. Herodotus describes a road traversed in forty days, which is where the name comes from, and it was still running when W.G. Browne stopped here for several days in June 1793 on his way to Darfur, in a caravan managed by an official of Ibrahim Bey.",
+            "ar": "درب الأربعين معناه طريق الأربعين، وكان هو الطريق: درب قوافل بيمشي حوالي 1800 كيلومتر من كوبيه في دارفور شمال عن طريق بئر النطرون والواحات لحد أسيوط على النيل، والخارجة كانت مرحلة من مراحله. وعمره 700 سنة على الأقل، والأرجح إنه كان مستخدم من الدولة القديمة، شايل دهب وعاج وتوابل وقمح وحيوانات ونباتات، وكان أرخص وأأمن من طريق النيل حتى لو أبطأ. وهيرودوت بيوصف طريق بيتقطع في أربعين يوم، ومن هنا الاسم، وكان لسه شغال لما الرحالة الإنجليزي براون وقف هنا كام يوم في يونيو 1793 وهو رايح دارفور، في قافلة بيديرها مسؤول تابع لإبراهيم بك."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Kharga_Oasis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Roman answer to the desert road was forts. A chain of them was built across the oasis to protect Darb El Arba'in, and they were not all the same thing: some were small outposts, others guarded large settlements with cultivation around them, some were put where older settlements already stood and others were started from nothing. All of them are mud brick, and several contain small stone temples with inscriptions on the walls. That is what makes Kharga different from the temple towns of the Nile: the archaeology is a security system, and you read it as a line across the desert rather than as a single monument.",
+            "ar": "رد الرومان على طريق الصحرا كان حصون. اتبنت سلسلة منهم على الواحة لحماية درب الأربعين، وماكانوش كلهم حاجة واحدة: بعضهم مخافر صغيرة، وبعضهم كان بيحرس مستوطنات كبيرة حواليها زراعة، وبعضهم اتحط في أماكن كان فيها استيطان أقدم وبعضهم بدأ من الصفر. وكلهم طوب طيني، وكذا واحد فيهم فيه معبد حجري صغير وعليه كتابات على الحيطة. وده اللي بيخلي الخارجة مختلفة عن مدن المعابد على النيل: الأثر هنا نظام أمن، وبتقراه كخط على الصحرا مش كنصب واحد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Kharga_Oasis"
+          ]
+        },
+        {
+          "text": {
+            "en": "Nestorius, the patriarch condemned as a heretic at the Council of Ephesus in 431, was exiled to a monastery in this oasis, in the Great Oasis of Hibis, and he lived here for the rest of his life. The monastery was raided by desert bandits and he was injured in one of those raids; he seems to have survived until at least 450, and it was here that he wrote the Bazaar of Heracleides, the only one of his works to come down to us in full. The theology that split the church in the fifth century was argued out in a mud-brick monastery in the Western Desert, which is not how the history is usually told.",
+            "ar": "نسطور، البطريرك اللي اتحكم عليه إنه هرطوقي في مجمع أفسس سنة 431، اتنفى لدير في الواحة دي، في واحة هيبس الكبيرة، وعاش هنا باقي عمره. والدير اتهاجم من قطّاع طرق من الصحرا واتصاب في هجمة منهم؛ ويظهر إنه عاش لحد 450 على الأقل، وهنا كتب بازار هرقليدس، الكتاب الوحيد من كتبه اللي وصلنا كامل. اللاهوت اللي شق الكنيسة في القرن الخامس اتناقش في دير طوب طيني في الصحرا الغربية، ودي مش الطريقة اللي التاريخ بيتحكي بيها عادةً."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Kharga_Oasis"
+          ]
+        },
+        {
+          "text": {
+            "en": "Modern Kharga is an archaeological project as much as a town. The first list of its sites was drawn up by Ahmad Fakhri, and serious work began in 1976 under Serge Sauneron, then director of the French institute in Cairo, which is why so much of what is known here comes from French excavation. Before that, Gertrude Caton-Thompson uncovered the oasis's palaeolithic history in 1930, which was a different kind of discovery: not temples but the stone tools of people who lived here when the desert was not a desert. Transport has been the other modern story, from a twice-weekly narrow-gauge train in 1907 to a standard-gauge line to Qena and Port Safaga that opened in 1996 and was decommissioned soon after.",
+            "ar": "الخارجة الحديثة مشروع أثري بقدر ما هي بلد. أول قايمة لمواقعها عملها أحمد فخري، والشغل الجدي بدأ سنة 1976 على إيد سيرج سونيرون، اللي كان مدير المعهد الفرنساوي في القاهرة، وعشان كده كتير من اللي معروف هنا جاي من حفريات فرنساوية. وقبل كده، جيرترود كاتون طومسون كشفت تاريخ الواحة الباليوليثي سنة 1930، وده كان نوع تاني من الاكتشاف: مش معابد لكن أدوات حجرية لناس عاشوا هنا لما الصحرا ماكانتش صحرا. والمواصلات هي الحكاية الحديثة التانية، من قطر ضيق بيشتغل مرتين في الأسبوع سنة 1907 لخط عادي لقناة ومينا سفاجا اتفتح سنة 1996 واتوقف بعدها بشوية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Kharga_Oasis"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "A major Western Desert oasis and the location of New Valley's capital.",
-      "ar": "واحة كبيرة في الصحراء الغربية، وفيها عاصمة الوادي الجديد.",
+      "en": "Kharga is a base, not a site: the town is modern, the antiquities are scattered across a depression 160 kilometres long, and the pleasure is driving between them. Plan two days if you want the temple, the cemetery and the forts, and one if you want the two things everyone comes for.",
+      "ar": "الخارجة قاعدة مش موقع: البلد حديثة، والآثار متفرقة على منخفض طوله 160 كيلومتر، والمتعة في المشوار بينهم. خطط ليومين لو عايز المعبد والمقبرة والحصون، ويوم لو عايز الحاجتين اللي كل الناس بتيجي عشانهم.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Kharga_Oasis",
-        "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/"
+        "https://en.wikipedia.org/wiki/Kharga_Oasis"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The Temple of Hibis is the one monument in Kharga that is a monument: a Saite temple founded by Psamtik II and built largely around 500 BC, standing about two kilometres north of the modern town inside a palm grove. It is the reason the oasis appears in any ancient history of Egypt, and it is the easiest site to see, which is why it is also the most visited. Check the current opening arrangements before you go, because a temple in a palm grove is still a site with a gate and a guardian.",
+            "ar": "معبد هيبس هو النصب الوحيد في الخارجة اللي نصب فعلًا: معبد من العصر الصاوي أسسه بسماتيك التاني واتبنى في الأغلب حوالي 500 قبل الميلاد، وواقف على حوالي كيلومترين شمال البلد الحديثة جوه حوش نخل. وهو سبب إن الواحة بتظهر في أي تاريخ قديم لمصر، وهو أسهل موقع تشوفه، وعشان كده هو الأكتر زيارة. اتأكد من ترتيبات الفتح الحالية قبل ما تروح، لأن معبد في حوش نخل لسه موقع له بوابة وخادم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Kharga_Oasis"
+          ]
+        },
+        {
+          "text": {
+            "en": "El Bagawat is the other reason people come: a Christian cemetery used from the third to the seventh century, with mud-brick chapel tombs standing in rows, and the reference account calls it one of the earliest and best preserved Christian cemeteries in the ancient world. What you see is not a ruin in the usual sense: the tombs are small buildings, some with painted interiors, arranged like a village of the dead. Treat them as tombs, keep out of the ones that are locked, and do not touch the plaster.",
+            "ar": "البجوات هو السبب التاني اللي الناس بتيجي عشانه: جبانة مسيحية استُخدمت من القرن التالت للسبعت الميلادي، وفيها مقابر على شكل شابلات طوب طيني واقفة في صفوف، والمرجع بيوصفها كواحدة من أقدم وأحفظ جبانات المسيحيين في العالم القديم. واللي بتشوفه مش خرابة بالمعنى المتعارف: المقابر مباني صغيرة، بعضها من جوه مرسوم، ومترتبة زي قرية للموتى. واتعامل معاها كمقابر، وابعد عن اللي مقفول، وما تلمسش الجبس."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Kharga_Oasis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The iron in Tutankhamun's dagger came from a meteorite, and Kharga has a claim on it: a report in 2016 matched the metal in the blade to a meteorite found near the oasis and named after it, with similar proportions of iron, nickel and cobalt, and concluded that the dagger's iron was presumably from the same meteor shower. It is a good story and it is a story about a laboratory comparison, so take it as that. The meteorite itself is a rock from the desert, not a monument, and there is nothing on site to visit.",
+            "ar": "الحديد اللي في خنجر توت عنخ آمون جاي من نيزك، والخارجة ليها نصيب فيه: تقرير سنة 2016 طابق المعدن اللي في النصل مع نيزك اتلقى قريب من الواحة واتسمى عليها، وبنسب متقاربة من الحديد والنيكل والكوبالت، وخلص إن حديد الخنجر على الأرجح من نفس الشهاب. دي حكاية حلوة وهي حكاية عن مقارنة في معمل، فخدها كده. والنيزك نفسه حجر من الصحرا مش نصب، ومفيش حاجة تتزار في الموقع."
+          },
+          "note": {
+            "en": "The dagger link is a 2016 study's conclusion, reported in the press, and the reference page itself says the iron was presumably from the same meteor shower. Presumably is doing the work there: the comparison is of metal proportions, not of a find spot, so this page keeps it as a published inference rather than as a fact about the dagger.",
+            "ar": "ربط الخنجر نتيجة دراسة سنة 2016 اتنشرت في الصحافة، وصفحة المرجع نفسها بتقول إن الحديد على الأرجح من نفس الشهاب. وكلمة الأرجح دي هي اللي شايلة المعنى: المقارنة في نسب المعدن مش في مكان لقيا، فالصفحة دي بتحتفظ بيها كاستنتاج منشور مش كحقيقة عن الخنجر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Kharga_Oasis"
+          ]
+        },
+        {
+          "text": {
+            "en": "South of the town the oasis has a second temple and a Ptolemaic and Roman town at Dush, at the far end of the depression, and the necklace from the Treasure of Dush is the find that made the site's name in the museums. Around it are the fort sites that carry the oasis's real history: Umm El Dabadib, Qasr El Gibb, Qasr El Zayyan, Ain Manawir, Labakha with its qanat shafts, Deir El Munira and Sumeira among them. They are mud brick in open desert, some with stone temples inside, and they are not maintained for visitors in the way Hibis is.",
+            "ar": "جنوب البلد الواحة فيها معبد تاني ومدينة بطلمية ورومانية في دوش، على آخر المنخفض، والقلادة من كنز دوش هي اللقية اللي عملت اسم الموقع في المتاحف. وحواليها مواقع الحصون اللي شايلة تاريخ الواحة الحقيقي: أم الدباديب، وقصر الجب، وقصر الزيان، وعين مناوير، ولابخة بقنواتها، ودير المنيرة وسُميرة بينهم. وكلها طوب طيني في صحرا مفتوحة، وبعضها فيه معابد حجرية جوه، ومش متصانة للزوار زي هيبس."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Kharga_Oasis"
+          ]
+        },
+        {
+          "text": {
+            "en": "Getting around is the practical problem. Kharga is about 200 kilometres west of the Nile valley with a bus service to the other oases and to the rest of Egypt, and there was a railway to Qena and Port Safaga that opened in 1996 and was decommissioned soon after, so do not plan on a train. The sites sit across 160 kilometres of depression and need a car, a driver who knows the tracks and a full day; carry water, go early, and check current access arrangements for each site rather than assuming a gate will be open.",
+            "ar": "التحرك هو المشكلة العملية. الخارجة على حوالي 200 كيلومتر غرب وادي النيل، وفيها خدمة أتوبيسات للواحات التانية ولباقي مصر، وكان فيه سكة حديد لقناة ومينا سفاجا اتفتحت سنة 1996 واتوقفت بعدها بشوية، فما تخططش على قطر. والمواقع على 160 كيلومتر من المنخفض ومحتاجة عربية وسواق يعرف الدروب ويوم كامل؛ خد مية، واطلع بدري، واتأكد من ترتيبات الدخول الحالية لكل موقع بدل ما تفترض إن البوابة هتكون مفتوحة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Kharga_Oasis"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -21324,7 +21421,7 @@
         "https://en.wikipedia.org/wiki/Kharga_Oasis"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-11",
     "eat": [
       {
         "name": {
