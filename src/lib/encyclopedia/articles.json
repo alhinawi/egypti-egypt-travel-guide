@@ -17429,18 +17429,118 @@
   },
   "port-said": {
     "history": {
-      "en": "Port Said was established in 1859 during construction of the Suez Canal. International shipping and trade shaped its mixed commercial communities and its distinctive buildings with large balconies. Its history is closely tied to the canal rather than an ancient settlement nucleus.",
-      "ar": "بورسعيد اتأسست سنة 1859 وقت حفر قناة السويس. الملاحة والتجارة الدولية شكّلوا مجتمعاتها التجارية المتنوعة ومبانيها المميزة بالبلكونات الكبيرة. تاريخها مرتبط بالقناة، مش بنواة مدينة أثرية قديمة.",
+      "en": "Port Said is a city the canal made at its Mediterranean mouth: about thirty kilometres of coast on the west bank of the channel's northern end, with Port Fuad facing it from the Asian side and ferries running between the two all day. Together they are the place where Africa and Asia are a short boat ride apart. Around 790,000 people live on the African side, in a governorate that is mostly this one city, and the town still earns its living from ships: bunkering, transhipment, fishing, chemicals and cigarettes.\n\nWhat makes it unlike any other Egyptian city is that it has no old nucleus at all. There is no mound, no medieval quarter, no earlier town underneath: everything here arrived by sea, including the stone and the drinking water, and the street plan was drawn by a canal company. Because it stands at the door of the canal it is also where the country's wars arrived first, and its population was emptied and replaced more than once inside a century. A visitor meets a city of arrivals that keeps rebuilding itself on the same sandbar.",
+      "ar": "بورسعيد مدينة القناة عملتها عند مدخلها الشمالي: حوالي تلاتين كيلومتر على الساحل على الضفة الغربية لآخر القناة، وبورفؤاد قصادها على الضفة الآسيوية، ومعديات شغالة بينهم طول اليوم. والاتنين مع بعض هما المكان اللي أفريقيا وآسيا فيه بينهم مشوار معدية قصير. حوالي 790 ألف نفس عايشين على الضفة الأفريقية، في محافظة هي في الأغلب المدينة دي لوحدها، والبلد لسه بتكسب من السفن: تموين، ونقل حاويات، وصيد، وكيماويات، وسجاير.\n\nواللي بيخليها مختلفة عن أي مدينة مصرية تانية إنها ما عندهاش نواة قديمة خالص. مفيش تلة ولا حي من العصور الوسطى ولا بلد أقدم تحتها: كل حاجة هنا وصلت من البحر، حتى الحجر ومية الشرب، وتخطيط الشوارع شركة قناة هي اللي رسمته. وعشان هي واقفة على باب القناة، هي كمان المكان اللي حروب البلد كانت بتوصل له الأول، وسكانها اتفضّوا واتبدلوا أكتر من مرة في أقل من قرن. فالزائر بيقابل مدينة وصول بتعمر نفسها من جديد على نفس الشريط الرملي.",
       "sources": [
         "https://en.wikipedia.org/wiki/Port_Said"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Port Said was founded on Easter Monday, 25 April 1859, when Ferdinand de Lesseps gave the first symbolic swing of the pickaxe, and the first problem was that ships had nothing to anchor to. A single rocky outcrop a few hundred metres offshore became the mooring, then a wooden jetty ran from it to the beach, and forty years later the monument to de Lesseps was put up on that same rock. Nothing could be built from what was here: wood, stone, machinery, food and drinking water all came by sea, houses arrived from northern Europe in kit form, and the jetties were sunk as prefabricated blocks of Coignet concrete mixed on the beach. The first 150 labourers camped in tents around a wooden shed; by the opening of the canal the permanent population was about 10,000.",
+            "ar": "بورسعيد اتأسست يوم 25 أبريل 1859، يوم شم النسيم، لما فرديناند ديليسبس ضرب أول فأس بشكل رمزي، وأول مشكلة كانت إن السفن مالقيتش حاجة تترسى عليها. صخرة واحدة على بعد شوية مئات من الأمتار في البحر بقت مربط السفن، وبعدها جسر خشبي وصلها بالشط، وبعد أربعين سنة اتحط تمثال ديليسبس على نفس الصخرة دي. وماكانش ينفع يتبنى حاجة من اللي موجود: الخشب والحجر والماكينات والأكل ومية الشرب كلهم وصلوا من البحر، والبيوت وصلت من شمال أوروبا جاهزة زي الطقم، والأرصفة اتحطت على شكل بلوكات خرسانة كوانيه جاهزة اتخلطت على الشط. أول 150 عامل عاشوا في خيام حوالين عشة خشب؛ ولحد افتتاح القناة كان العدد الثابت حوالي 10 آلاف نفس."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Port_Said"
+          ]
+        },
+        {
+          "text": {
+            "en": "The name is younger than the city it names. It first appears in 1855, chosen by an international committee of Britain, France, Russia, Austria, Spain and Piedmont: the French word for harbour, plus Said, the ruler who had granted de Lesseps the canal concession. Then came the boom years. In 1902 Egyptian cotton from Mataria began to be exported through the port, and in 1904 a standard-gauge railway reached Cairo, which brought a commercial community and a large Greek colony. By 1907 the city held about 50,000 people, 11,000 of them Europeans of all nations, and during the First World War it became an Allied hospital town for men wounded at Gallipoli. Kipling, who passed through, wrote that if you want to find someone who travels there were two places to sit and wait: the docks of London and Port Said.",
+            "ar": "الاسم أصغر من المدينة اللي بيسميها. ظهر أول مرة في 1855، واختارته لجنة دولية فيها بريطانيا وفرنسا وروسيا والنمسا وإسبانيا وبييمونتي: كلمة المينا بالفرنساوي، ومعاها سعيد، الوالي اللي إدا ديليسبس امتياز القناة. وبعدها جت سنين الانطلاق. في 1902 القطن المصري من مطارية بدأ يتصدّر من المينا، وفي 1904 وصل خط سكة حديد للقاهرة، وجاب معاه مجتمع تجاري وجالية يونانية كبيرة. ولحد 1907 كان في المدينة حوالي 50 ألف نفس، منهم 11 ألف أوروبي من كل بلد، وفي الحرب العالمية الأولى بقت مدينة مستشفيات للحلفا للجرحى اللي جايين من جاليبولي. وكيبلينج اللي عدّى من هنا كتب إن اللي عايز يلاقي حد مسافر عنده مكانين يقعد يستنى فيهم: أرصفة لندن وبورسعيد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Port_Said"
+          ]
+        },
+        {
+          "text": {
+            "en": "Port Fuad exists because the canal company needed somewhere to put its workers on the Asian bank. It was founded in December 1926 with 300 houses for labourers and functionaries, laid out and designed by the École des Beaux-Arts in Paris, so the streets follow a French model rather than an Egyptian one. The two cities grew into one metropolitan area of more than a million people split across two continents, and they are joined by free ferries that run through the day. Port Fuad never developed a town centre of its own: people cross for work, for school and for the beach, and the crossing is part of ordinary life rather than an excursion.",
+            "ar": "بورفؤاد موجودة عشان شركة القناة كانت محتاجة مكان تحط فيه عمالها على الضفة الآسيوية. اتأسست في ديسمبر 1926 وفيها 300 بيت للعمال والموظفين، ومدرسة الفنون الجميلة في باريس هي اللي رسمت تخطيطها، فالشوارع ماشية على نموذج فرنساوي مش مصري. والمدينتين كبروا لتجمع حضري واحد فيه أكتر من مليون نفس مقسومين على قارتين، وواصلة بينهم معديات مجانية شغالة طول اليوم. وبورفؤاد عمرها ما كان ليها وسط بلد خاص بيها: الناس بتعدي للشغل وللمدرسة وللبحر، والعدية جزء من الحياة العادية مش نزهة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Port_Said",
+            "https://en.wikipedia.org/wiki/Port_Fuad"
+          ]
+        },
+        {
+          "text": {
+            "en": "On 26 July 1956 Nasser nationalised the canal company, and on 6 November British troops landed in Port Said firing on the Egyptian military. The city was bombed, hundreds of civilians were killed, the street fighting was heavy and the resulting fires destroyed much of the town. The last foreign soldier left on 23 December 1956, and that date is still the city's national day. The cosmopolitan population did not survive the crisis: the French-speaking Europeans had already begun leaving in 1946, most of the rest left in its wake, and most of the Greek community was expelled or left under Nasser. The city that had been built by arrivals from the Mediterranean emptied out within a decade.",
+            "ar": "في 26 يوليو 1956 عبد الناصر أمّم شركة القناة، وفي 6 نوفمبر نزلت قوات بريطانية في بورسعيد وهي بتضرب نار على الجيش المصري. المدينة اتقصفِت، ومئات المدنيين ماتوا، والقتال في الشوارع كان عنيف، والحرايق اللي جت بعده خرّبت جزء كبير من البلد. وآخر عسكري أجنبي مشي يوم 23 ديسمبر 1956، والتاريخ ده لسه العيد القومي للمدينة. والسكان المتعددين ما عاشوش بعد الأزمة: الأوروبيين اللي بيتكلموا فرنساوي كانوا بدأوا يمشوا من 1946، وأغلب الباقي مشي ورا الأزمة، وأغلب الجالية اليونانية اتهجّرت أو مشيت في عهد عبد الناصر. والمدينة اللي بنتها وصولات من البحر المتوسط فضلت فاضية في أقل من عشر سنين."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Port_Said"
+          ]
+        },
+        {
+          "text": {
+            "en": "After the 1967 war the canal was closed by an Egyptian blockade until 5 June 1975, and the government evacuated the residents of Port Said to clear the city before the 1973 war. People came back once the fighting stopped and the waterway reopened, and in 1976 the city was declared a duty-free port, which pulled shoppers and traders in from all over Egypt and gave the place a second economy on top of shipping. That is the city you walk through today: not the cosmopolitan port of the first half of the century, but its rebuilt successor, with the same street plan and a very different population.",
+            "ar": "بعد حرب 1967 القناة اتقفلت بحصار مصري لحد 5 يونيو 1975، والحكومة فضّت سكان بورسعيد عشان تفضي المدينة قبل حرب 1973. والناس رجعت لما القتال وقف والمجرى رجع يفتح، وفي 1976 المدينة اتعملت مينا حرة، وده جاب متسوقين وتجار من كل مصر وخلق للمكان اقتصاد تاني فوق السفن. ودي المدينة اللي بتمشي فيها النهاردة: مش مينا العالم المتعدد بتاع النص الأول من القرن، لكن خليفتها المعمور، بنفس تخطيط الشوارع وسكان مختلفين خالص."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Port_Said"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "A Mediterranean port at the northern entrance to the Suez Canal.",
-      "ar": "مدينة ومينا على المتوسط عند المدخل الشمالي لقناة السويس.",
+      "en": "Port Said is a seaside city built for arrivals: a long corniche on the Mediterranean, the old commercial streets with their balconies behind it, the mouth of the canal at one end and the ferries to Port Fuad in the middle. It is a city to walk, eat fish in and watch ships from, not a monument to queue for.",
+      "ar": "بورسعيد مدينة بحر اتبنت للوصول: كورنيش طويل على البحر المتوسط، ورا منه الشوارع التجارية القديمة ببلكوناتها، وفم القناة على طرف، والمعديات لبورفؤاد في النص. دي مدينة تتمشى فيها وتاكل سمك وتتفرج على السفن، مش أثر بتقف له في طابور.",
       "sources": [
         "https://en.wikipedia.org/wiki/Port_Said",
         "https://sis.gov.eg/Story/68561/Port-Said-Governorate?lang=en-us"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The mouth of the canal is the reason the city exists, and it is a working entrance, not a viewpoint. Ships come in from the roads offshore, wait, and go through; the de Lesseps monument stands on the tourist jetty, on the rock where the first jetty was built, and the Suez Canal Authority headquarters building is the other landmark on the waterfront. Ask locally where you may stand and keep off anything marked as restricted, because this is a patrolled port area and photography rules are enforced.",
+            "ar": "فم القناة هو سبب وجود المدينة، وهو مدخل شغال مش مكان للتصوير. السفن بتيجي من البحر بره وتستنى وتعدي؛ وتمثال ديليسبس واقف على الجيتي السياحي، على نفس الصخرة اللي اتعمل عليها أول جسر، ومبنى هيئة قناة السويس هو العلامة التانية على الواجهة. اسأل الناس هناك فين مسموح تقف وابعد عن أي حاجة معلّمة إنها ممنوعة، لأن ده مينا عليه حراسة وقواعد التصوير بتتنفذ."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Port_Said"
+          ]
+        },
+        {
+          "text": {
+            "en": "The corniche is where the city takes its air, and the beaches are a real summer resort for Egyptians rather than a tourist strip. What you are swimming off is the approach to a working harbour at the mouth of a shipping lane, so the water is not the reason to come and it is worth asking before you go in. The nicer swimming is further west along the coast, towards Ashtoum el-Gamil and beyond.",
+            "ar": "الكورنيش هو المكان اللي المدينة بتاخد فيه هواها، والشواطئ مصيف حقيقي للمصريين مش شريط سياحي. واللي بتعوم فيه هو مدخل مينا شغال عند فم مجرى ملاحة، فالمية مش سبب الزيارة ويستاهل تسأل قبل ما تنزل. والعوم الأحلى أبعد شوية غرب على نفس الساحل، ناحية أشتوم الجميل وما بعدها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Port_Said"
+          ]
+        },
+        {
+          "text": {
+            "en": "The free ferries to Port Fuad are the cheapest crossing between two continents you will ever take, and the trip is worth it for the water and the view back at Port Said. Port Fuad itself is a garden suburb laid out on a French plan in 1926, with wide streets and no real centre: it is a place people live in, so walk it quietly rather than treating it as a sight. Ferries run through the day, but check the current arrangements at the terminal, since this is a working port crossing.",
+            "ar": "المعديات المجانية لبورفؤاد هي أرخص عدية بين قارتين هتعملها في حياتك، والمشوار يستاهل عشان المية والمنظر على بورسعيد من بعيد. وبورفؤاد نفسها ضاحية جنينة اتخططت على نموذج فرنساوي سنة 1926، شوارع واسعة ومافيش لها وسط حقيقي: دي مكان ناس عايشة فيه، فاتمشى فيها بهدوء بدل ما تتعامل معاها كأثر. المعديات شغالة طول اليوم، بس اتأكد من الترتيبات الحالية في المحطة، لأن دي عدية في مينا شغال."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Port_Said",
+            "https://en.wikipedia.org/wiki/Port_Fuad"
+          ]
+        },
+        {
+          "text": {
+            "en": "The older streets behind the corniche are the part of Port Said that survived the 1956 fires, with the grand balconies on every floor that give the city its look, and the markets and shops that the duty-free status built. The lighthouse at the end of the waterfront is the one original building still standing from the founding years, and the Martyrs Memorial is the obelisk-shaped monument to the dead of 1956 that the city gathers at.",
+            "ar": "الشوارع الأقدم ورا الكورنيش هي الجزء اللي نجا من حرايق 1956، بالبلكونات الكبيرة في كل دور اللي بتدي المدينة شكلها، والأسواق والمحلات اللي المينا الحرة بَنَتْها. والفنار في آخر الواجهة هو المبنى الأصلي الوحيد اللي لسه واقف من سنين التأسيس، ونصب الشهداء هو التمثال اللي على شكل مسلة للقتلى بتوع 1956 والمدينة بتتجمع عنده."
+          },
+          "note": {
+            "en": "The lighthouse and the concrete are claimed more strongly than the record supports. The reference page's economy section calls it the first building in the world built from reinforced concrete, while its history section says only that the same new concrete technique was used for it and that it is the only original building left. The page gives no engineer, no date and no source for the first-in-the-world part, so that claim is the page's and stays a claim.",
+            "ar": "الفنار والخرسانة فيهم كلام أقوى من اللي المصدر بيحمله. صفحة المرجع في جزء الاقتصاد بتقول إنه أول مبنى في العالم اتبنى بالخرسانة المسلحة، وفي جزء التاريخ بتقول بس إن نفس تقنية الخرسانة الجديدة استُخدمت فيه وإنه المبنى الأصلي الوحيد الباقي. والصفحة مابتديش مهندس ولا تاريخ ولا مصدر لجزئية أول مبنى في العالم، فالادعاء ده بتاع الصفحة ويفضل ادعاء."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Port_Said"
+          ]
+        },
+        {
+          "text": {
+            "en": "Seven kilometres west of the city, on the road to Damietta, Ashtoum el-Gamil is where Lake Manzala meets the sea and a protected area of about 180 square kilometres was set aside in 1988 for migratory birds. It is managed by the Egyptian Environmental Affairs Agency, and the draw is birds and lagoon rather than facilities: bring your own water and check access before setting out. Tennis island, in the lake, is the other local name people mention, an old town site the reference page says was destroyed in the crusades.",
+            "ar": "سبع كيلومتر غرب المدينة، على طريق دمياط، أشتوم الجميل هو المكان اللي بحيرة المنزلة بتقابل فيه البحر، ومحمية بحوالي 180 كيلومتر مربع اتعملت سنة 1988 للطيور المهاجرة. وبتديرها جهاز شؤون البيئة، والجاذب فيها طيور وبحيرة مش خدمات: خد ميتك معاك واتأكد من الدخول قبل ما تطلع. وجزيرة تنيس في البحيرة هي الاسم التاني اللي الناس بتذكره، موقع بلد قديم صفحة المرجع بتقول إنه اتدمر في الحروب الصليبية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Port_Said"
+          ]
+        }
       ]
     },
     "buy": [
@@ -17489,7 +17589,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/PortSaidElgamil_62332.csv"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-10",
     "eat": [
       {
         "name": {
