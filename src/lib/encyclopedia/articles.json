@@ -20000,18 +20000,111 @@
   },
   "hermopolis": {
     "history": {
-      "en": "The ancient city of Khemenu developed into the major Graeco-Roman city known as Hermopolis Magna and later an early Christian center. Its remains lie at modern el-Ashmunein in Minya.",
-      "ar": "مدينة خمنو القديمة اتطورت لمدينة كبيرة معروفة باسم هرموبوليس ماجنا في العصرين اليوناني والروماني، وبقت بعد كده مركز مسيحي مبكر. بقاياها في الأشمونين بالمنيا.",
+      "en": "Hermopolis is the ancient city the Greeks renamed after Hermes because its god was Thoth, and it lies in farmland beside a village in Minya with almost nothing standing above the height of a wall. That is the reason to go. This was the capital of the Hare nome, the border town where Upper Egypt began, second only to Thebes in its own day, and the place where a theology of eight primordial gods was worked out. What survives is a temple portico, a Christian basilica and a small open-air museum in a field, which is a great deal if you know what you are looking at and very little if you do not.",
+      "ar": "الأشمونين هي المدينة القديمة اللي اليونانيين سمّوها على هيرمس لأن إلهها كان تحوت، وهي واقفة في زراعة جنب قرية في المنيا ومفيش فيها حاجة واقفة أعلى من ارتفاع حيطة. وده سبب الزيارة. دي كانت عاصمة إقليم الأرنب، وبلد الحدود اللي منها يبدأ الصعيد، والتانية بعد طيبة في وقتها، والمكان اللي اتصاغ فيه كلام عن تمن آلهة أولية. واللي فاضل هو بوابة معبد وبازيليكا مسيحية ومتحف صغير في الهوا الطلق في أرض زراعية، وده كتير لو عارف بتتفرج على إيه وقليل خالص لو مش عارف.",
       "sources": [
         "https://en.wikipedia.org/wiki/Hermopolis"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Every name this place has had describes the same thing. The Egyptian name was Khemenu, which means Eight-Town, after the Ogdoad, the eight primordial deities whose cult was here. The Copts kept it as Shmun, and the Arabic al-Ashmunayn means the Two Shmun, a dual that nobody has fully explained. The Greeks called it the City of Hermes because they identified Hermes with Thoth, the god of writing, magic and healing who was the city's main cult, and they also knew him in inscriptions as the Lord of Eshmun, which is the Phoenician name for the same kind of god. Hermopolis Magna, the Great Hermopolis, is how the classical sources distinguish it from the smaller towns carrying the same name.",
+            "ar": "كل اسم للمكان ده بيوصف نفس الحاجة. الاسم المصري كان خمنو، ومعناه بلد التمانية، على التمن آلهة الأولية اللي كان ليها عبادة هنا. والأقباط حافظوا عليه شمون، والاسم العربي الأشمونين معناه الشمونين، ومحدش فسّر المثنى ده بشكل كامل. واليونانيين سموها مدينة هيرمس لأنهم سوّوا هيرمس بتحوت، إله الكتابة والسحر والشفا اللي كان العبادة الأساسية في البلد، وكانوا عارفينه في النقوش كمان بلقب سيد إشمون، وده الاسم الفينيقي لنفس نوع الإله. وهيرموبوليس ماجنا، هيرموبوليس الكبيرة، هي الطريقة اللي المصادر الكلاسيكية بتفرّق بيها بينها وبين البلدان الأصغر اللي شايلة نفس الاسم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hermopolis"
+          ]
+        },
+        {
+          "text": {
+            "en": "It was a provincial capital from the Old Kingdom and it stayed one, which is rare in Egypt. Hermopolis was the seat of the Hare nome, the fifteenth nome of Upper Egypt, in the district the Greeks called the Heptanomis, and because it stood on the boundary between Upper and Lower Egypt it was the place where the Thebaid began: a border town of resorts and money, ranked second to Thebes alone. Just south of the city stood its castle, where rivercraft coming down from the Thebaid paid their tolls, on the waterway the Arabic sources call the Bahr Yussef. Under Rome it was a significant city of the province of Thebais Prima, and a papyrus of the third century records high-rise buildings of seven storeys in the town, while the Arabic papyri in the John Rylands Library in Manchester carry its documents from the eighth to the eleventh centuries. The border position is why it mattered, and it is also why it was never allowed to disappear quietly.",
+            "ar": "كانت عاصمة إقليم من عهد الدولة القديمة وفضلت كده، وده نادر في مصر. الأشمونين كانت مقر إقليم الأرنب، الإقليم الخمستاشر في الصعيد، في المنطقة اللي اليونانيين سموها هيبتانوميس، وعشان كانت واقفة على الحد بين الصعيد والوجه البحري كانت هي المكان اللي منه يبدأ الصعيد: بلد حدود فيها مصالح وفلوس، والتانية بعد طيبة بس. وعلى جنوب المدينة بشوية كان قصرها، اللي المراكب الجاية من الصعيد كانت بتدفع فيه المكوس، على المجرى اللي المصادر العربية بتسميه بحر يوسف. وفي العهد الروماني كانت مدينة معتبرة في ولاية طيبة الأولى، وبردية من القرن التالت بتسجل عمارات عالية سبع أدوار في البلد، وبرديات عربية في مكتبة جون ريلاندز في مانشستر فيها ورقاتها من القرن التامن للحداشر. موقعها على الحد هو سبب أهميتها، وهو كمان سبب إنها عمرها ما اختفت بهدوء."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hermopolis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The gods here are the point of the place. The Ogdoad, the eight, were the primordial powers the city was named for, and Thoth was the god on every wall: ibis-headed, with the ibis and the cynocephalus baboon as his emblems, standing on the great portico of the temple. The other principal cult was Set, whom the Greeks called Typhon and showed as a hippopotamus with a hawk on its back fighting a serpent. One of the city's obelisks survives in London: Nectanebo II set it up at the doorway of the sanctuary of Thoth Thrice-Great, Lord of Hermopolis, and it is in the British Museum now. The Ptolemies built here on a large scale and the work is Egyptian in conception even when the money was Greek, which is why the portico that remains is the best thing on the site.",
+            "ar": "الآلهة هنا هي الموضوع. التمانية، التمن آلهة الأولية، كانوا القوى الأولية اللي البلد اتسمت عليهم، وتحوت كان الإله اللي على كل حيطة: براس أبو منجل، وأبو منجل والقرد البابون رموزه، واقف على بوابة المعبد الكبيرة. والعبادة التانية الأساسية كانت ست، اللي اليونانيين سموه تيفون ورسموه فرس النهر وعلى ضهره صقر بيتخانق مع تعبان. وواحد من مسلات البلد فاضل في لندن: نختنبو التاني نصبها على باب مقدس تحوت التلات مرات العظيم، سيد الأشمونين، وهي دلوقتي في المتحف البريطاني. والبطالمة بنوا هنا بمقاس كبير، والشغل مصري في تصوره حتى لما الفلوس كانت يونانية، وعشان كده البوابة اللي فاضلة هي أحسن حاجة في الموقع."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hermopolis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The dead of Hermopolis were buried across the river. The grottos of Beni Hasan, opposite Antinoopolis on the other bank, were the common cemetery of the city, because the western hills curve wide at that point and it was easier to ferry a body over the water than to carry it overland to the hills. That is why the city and its tombs are two separate visits today, with the river between them.",
+            "ar": "موتى الأشمونين كانوا بيتدفنوا ناحية التانية من النهر. مقابر بني حسن، قصاد أنطينوبوليس على الضفة التانية، كانت الجبانة المشتركة للمدينة، لأن الجبل الغربي بيلف واسع عند المكان ده وكان أسهل تعدّي الميت بالمركب من إنك تشيله بالبر للجبل. وعشان كده المدينة ومقابرها زيارتين منفصلتين النهارده، والنهر بينهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hermopolis"
+          ]
+        },
+        {
+          "text": {
+            "en": "It became an early Christian centre from the third century, and a Christian tradition holds that the Holy Family found refuge here during the flight into Egypt. Its bishops are recorded from about the year 250, with Conon, and through the fourth to the seventh centuries, under the metropolitan of Antinoe in the Patriarchate of Alexandria. After the Muslim conquest the city was abandoned and the bishopric faded, as most did. Its name lived on as a titular see: a Latin one revived in the eighteenth century and suppressed in 1949, and a Coptic Orthodox one led today from Mallawi.",
+            "ar": "بقت مركز مسيحي مبكر من القرن التالت، وفي تقليد مسيحي بيقول إن العيلة المقدسة لقت ملجأ هنا في هروبها لمصر. وأساقفتها مسجلين من حوالي سنة 250، مع كونون، ومن القرن الرابع للسابع، تحت مطران أنطينوي في بطريركية الإسكندرية. وبعد الفتح الإسلامي المدينة اتهجرت والأسقفية خفتت زي معظم الأسقفيات. واسمها فضل كأسقفية شرفية: لاتينية اتجددت في القرن التمنتاشر واتلغت سنة 1949، وقبطية أرثوذكسية لسه بتتقاد النهارده من ملوي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hermopolis"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "An ancient Egyptian city and later religious center in the Minya area.",
-      "ar": "مدينة مصرية قديمة ومركز ديني من فترات لاحقة في منطقة المنيا.",
+      "en": "Hermopolis is a site you read rather than tour: a portico, a basilica and two baboon statues in the fields beside el-Ashmunein, with the rest of the city under crops and houses. Come for the columns and the church, bring the story with you, and do not expect a monument quarter.",
+      "ar": "الأشمونين موقع بتقراه مش بتلف عليه: بوابة وبازيليكا وتمثالين بابون في الزراعة جنب قرية الأشمونين، وباقي المدينة تحت المحاصيل والبيوت. تعالا عشان الأعمدة والكنيسة، وخد الحكاية معاك، وما تتوقعش حي آثار.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Hermopolis",
-        "https://tourism.minya.gov.eg/about-us"
+        "https://en.wikipedia.org/wiki/Hermopolis"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Know where you are before you go. The ruins are near the modern village of el-Ashmunein, in the district of Mallawi in Minya Governorate, in farmland, and the living town is a separate place with its own streets. The ancient city is not the village: it lies under and around it, and what is visible is a few things in the open. Ask locally how to reach the site, and check the current position on access with the date of your visit in mind.",
+            "ar": "اعرف انت فين قبل ما تروح. الأطلال جنب قرية الأشمونين الحديثة، في مركز ملوي بمحافظة المنيا، في أرض زراعية، والبلد اللي فيها ناس مكان لوحده وشوارعه. والمدينة القديمة مش القرية: هي تحتها وحواليها، واللي بيبان شوية حاجات في الهوا الطلق. اسأل الناس هناك عن الطريق للموقع، وراجع الوضع الحالي للدخول على حسب يوم زيارتك."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hermopolis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The portico is the thing to look at. It is the only remnant of the great temple: a double row of pillars, six in each row, carrying architraves of five stones each, with a wider gap between the centre pair and a centre stone about 25 feet long. The columns were painted in alternate bands of yellow, red and blue. The shafts are not built of large horizontal drums but of irregular pieces fitted so closely the joins are hard to find, the bases are lotus leaves, and above them concentric rings and a bundle of reeds bound by horizontal bands. Each column is about 40 feet high. The page quotes these dimensions from an older description, so treat them as approximate.",
+            "ar": "البوابة هي اللي تتفرج عليها. هي الباقي الوحيد من المعبد الكبير: صفين أعمدة، ستة في كل صف، فوقهم عوارض من خمس أحجار، وفتحة أوسع بين العمودين اللي في النص، وحجر النص طوله حوالي 25 قدم. والأعمدة كانت مدهونة بشرايط متبادلة من الأصفر والأحمر والأزرق. والجسم مش مبني من طبول كبيرة أفقية لكن من قطع مش منتظمة متركبة على بعض لدرجة إن الوصلات صعب تتلقى، والقواعد أوراق لوتس، وفوقها حلقات متداخلة وحزمة بوص مربوطة بأحزمة أفقية. وكل عمود حوالي 40 قدم. والصفحة بتنقل الأبعاد دي من وصف قديم، فخدها على إنها تقريبية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hermopolis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Coptic basilica is the second reason to come, and it stands outside the temple area. It was built in the fifth century over earlier buildings and is one of the most impressive Coptic buildings: 55 metres long, with a colonnaded transept ending in exedras and side galleries, a nave and apse 14.7 metres wide and aisles 5.6 metres wide. It was found in 1942 by Moharam Kamal, cleaned by an Alexandria University expedition, and documented from 1987 to 1990 by a Polish and Egyptian team. It is a ruin of a church, not a working one, but it is a place where people have prayed, so keep your voice down.",
+            "ar": "البازيليكا القبطية هي سبب الزيارة التاني، وواقفة بره منطقة المعبد. اتبنت في القرن الخامس فوق مباني أقدم، وهي من أكتر المباني القبطية إثارة للإعجاب: طولها 55 متر، وفيها جناح مستعرض بأعمدة بينتهي بحنيات وممرات جانبية، والصحن والحنية عرضهم 14.7 متر والممرات 5.6 متر. اتلقت سنة 1942 على إيد محرم كمال، ونضفتها بعثة من جامعة الإسكندرية، ووثقتها من 1987 لحد 1990 بعثة بولندية مصرية. دي خرابة كنيسة مش كنيسة شغالة، لكنها مكان الناس صلت فيه، فاخفض صوتك."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hermopolis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The open-air museum is small and honest about it. Two massive statues of Thoth as a baboon worshipping the sun stand there, with a few carved blocks of masonry. Take the baboons seriously: they are the emblem the temple portico was carved with, and they are the clearest picture on the site of what the city worshipped. Do not expect labels or a visitor centre, and check the current position on what is open before you rely on seeing them.",
+            "ar": "المتحف المفتوح صغير وصريح في ده. فيه تمثالين ضخمين لتحوت على شكل قرد بابون بيعبد الشمس، ومعاهم كام كتلة حجر منحوتة. خد البابون بجدية: هم الرمز اللي كانت بوابة المعبد منحوتة بيه، وأوضح صورة في الموقع لإيه اللي المدينة كانت بتعبده. وما تتوقعش لافتات ولا مركز زوار، وراجع الوضع الحالي لإيه المفتوح قبل ما تعتمد إنك تشوفهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hermopolis"
+          ]
+        },
+        {
+          "text": {
+            "en": "Why so little is left is part of the visit. The city escaped most of the wars that devastated the region at the end of the Pharaonic and Roman eras, but under later rulers its stones were burned for lime or carried off as building material. The surviving portico is a reminder that a temple of this size became a quarry. Plan the visit as one stop with Beni Hasan, Amarna and Tuna el-Gebel, which this guide also covers, and check each route and its arrangements separately before you combine them.",
+            "ar": "ليه الباقي قليل كده جزء من الزيارة. المدينة نجت من معظم الحروب اللي خربت المنطقة في آخر العصر الفرعوني والروماني، لكن في عهود بعد كده حجارتها اتحرقت جير أو اتشالت مواد بنا. والبوابة اللي فاضلة بتفكرك إن معبد بالحجم ده بقى محجر. خطّط للزيارة كمحطة مع بني حسن وتل العمارنة وتونا الجبل، اللي الدليل بيغطيهم كمان، وراجع طريق كل واحدة وترتيباتها لوحدها قبل ما تجمعهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hermopolis"
+          ]
+        }
       ]
     },
     "wear": [
@@ -20050,7 +20143,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/Minya_62387.csv"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-12",
     "eat": [
       {
         "name": {
