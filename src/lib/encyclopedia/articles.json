@@ -14720,18 +14720,115 @@
   },
   "damietta": {
     "history": {
-      "en": "Damietta's position at a Nile mouth made it a strategic Mediterranean port. It was a major target during the Fifth and Seventh Crusades, with occupation and later rebuilding marking its medieval history. The present city is not an unchanged remnant of a single period.",
-      "ar": "موقع دمياط عند مصب النيل خلاها مينا استراتيجية على المتوسط. كانت هدف مهم في الحملتين الصليبيتين الخامسة والسابعة، والاحتلال وإعادة البناء من علامات تاريخها في العصور الوسطى. المدينة الحالية مش بقايا ثابتة من عصر واحد.",
+      "en": "Damietta is the city where the Nile's eastern branch reaches the sea, and for most of the Middle Ages it was Egypt's front door to the Mediterranean: the port every fleet bound for Egypt had to pass, which is why it was besieged, occupied, sacked, demolished and rebuilt a short way from its own ruins. What stands now is that rebuilt town, and it has never pretended to be medieval. It is a working city of furniture workshops, dairies and fishing boats, with a river corniche for a front room and a market quarter where the old city was.\n\nThat is the reason to come. Not a monument, but a place where the shape of a port still reads: the branch in front of you, the workshops behind it, and the sea a short run downstream.",
+      "ar": "دمياط هي المدينة اللي فرع النيل الشرقي بيوصل فيها للبحر، وكانت لقرون طويلة باب مصر على المتوسط: المينا اللي كل أسطول رايح مصر لازم يعدي عليها، وعشان كده اتحاصرت واتحلّت واتنهبت واتهدّت واتبنى بلد جديد على مسافة قصيرة من أطلالها. واللي واقف النهارده هو البلد الجديد ده، وعمره ما عمل نفسه من العصور الوسطى. دي مدينة شغالة فيها ورش نجارة ومعامل جبنة ومراكب صيد، وكورنيش النيل قعدتها، وحي السوق هو مكان المدينة القديمة.\n\nوده سبب الزيارة. مش نصب، لكن مكان لسه فيه شكل المينا: الفرع قصادك، والورش وراك، والبحر مشوار قصير تحت.",
       "sources": [
         "https://en.wikipedia.org/wiki/Damietta"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The name is a stack of guesses. The Copts called the town Tamiati, the Greeks Tamíathis, and the Italian form Damietta came from the Arabic Dumyat, which is what it has been called since the Arabs arrived. Al-Maqrizi thought the Arabic name came from Syriac; the Egyptologist Brugsch placed the town at an ancient Egyptian Het-nebset; the Geniza documents of medieval Cairo equate it with the biblical Caphtor and call it Kapotkya. The first writer to mention it is Stephanus of Byzantium in the sixth century, followed by George of Cyprus around 605, and a stone carrying the name of the emperor Domitian was still being reported in the town in the nineteenth century. What the guesses share is that nobody has found the ancient town itself.",
+            "ar": "الاسم طبقات من التخمين. الأقباط سموا البلد تامياتي، واليونانيين تامياثيس، والصيغة الإيطالية دمياط جاية من الاسم العربي دمياط اللي البلد بتتسمى بيه من أول ما العرب دخلوا. المقريزي كان شايف إن الاسم العربي جاي من السرياني، وعالم المصريات بروجش حطّ البلد على هت نبست المصرية القديمة، ووثائق الجنيزة في القاهرة الوسيطة بتساويها بكفتور التوراتية وتسميها كابوتكيا. وأول واحد كتب عنها هو استفانوس البيزنطي في القرن السادس، وبعده جورج القبرصي حوالي 605، وحجر عليه اسم الإمبراطور دوميتيان كان لسه بيتقال إنه موجود في البلد في القرن التسعتاشر. واللي بيجمع التخمينات دي إن محدش لقى المدينة القديمة نفسها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Damietta"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Arabs took it early, with Miqdad ibn Aswad, and it became a port worth attacking: the Byzantines raided it repeatedly between the eighth and the tenth centuries, and after a raid in the ninth the caliph al-Mutawakkil paid for walls. The Amr ibn al-As Mosque here is reported to be the second oldest mosque in Egypt, and the Qalandariyya Sufi order was founded in the thirteenth century between Damascus and this city by Jamal al-Din Saoji. Under the Abbasids, Damietta was one of four ports, with Alexandria, Aden and Siraf, used as the way in to India and Tang China, which tells you what kind of town it was: a customs house on the road to somewhere else. The Veil of St Anne, kept at Apt in France, was woven here in the years around the First Crusade.",
+            "ar": "العرب خدوها بدري مع المقداد بن الأسود، وبقت مينا يستاهل يتحارب: البيزنطيين هجموا عليها كذا مرة بين القرن التامن والعاشر، وبعد هجمة في القرن التاسع الخليفة المتوكل دفع تمن سور. وجامع عمرو بن العاص هنا بيتقال إنه تاني أقدم جامع في مصر، والطريقة القلندرية اتأسست في القرن التلتاشر بين دمشق والبلد دي على إيد جمال الدين ساوجي. وفي العباسي كانت دمياط واحدة من أربع منافذ مع الإسكندرية وعدن وسيراف للدخول على الهند والصين، وده بيقولك البلد دي كانت إيه: جمرك على طريق حاجة تانية. وحجاب القديسة حنة، اللي محفوظ في مدينة أبت في فرنسا، اتنسج هنا في السنين اللي حوالين الحملة الصليبية الأولى."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Damietta"
+          ]
+        },
+        {
+          "text": {
+            "en": "Control of Damietta meant control of the Nile, and the crusaders knew it. Amalric of Jerusalem failed to take it in 1169, and the walls were strengthened afterwards. The Fifth Crusade made the city its target in 1217, took it after a siege through 1218 and 1219, and looted it; the Catholic Encyclopedia's account, cited by the reference page, says 3,000 of the 70,000 inhabitants survived. Francis of Assisi came to the crusader camp that year to argue for a settlement with the sultan, and the army that marched inland towards Cairo in 1221 was destroyed by the Nile flood and the Egyptian defences rather than in a battle. The Seventh Crusade repeated the attempt: Louis IX took the fort in 1249 and refused to hand it to the nominal king of Jerusalem, and when he was captured with his army in 1250 he gave the city back as part of his ransom.",
+            "ar": "اللي يمسك دمياط يمسك النيل، والصليبيين كانوا عارفين كده. عموري الأول ملك القدس فشل في أخذها سنة 1169، والأسوار اتقوّت بعدها. والحملة الصليبية الخامسة حطّت البلد هدفها سنة 1217، وخدتها بعد حصار سنة 1218 و1219، ونهبتها؛ ورواية الموسوعة الكاثوليكية، اللي صفحة المرجع بتنقلها، بتقول إن 3000 من 70000 ساكن عاشوا. وفرنسيس الأسيزي جه معسكر الصليبيين السنة دي عشان يتكلم في صلح مع السلطان، والجيش اللي طلع ناحية القاهرة سنة 1221 خلص على فيضان النيل والدفاعات المصرية مش في معركة. والحملة السابعة كررت المحاولة: لويس التاسع خد الحصن سنة 1249 ورفض يسلّمه لملك القدس الاسمي، ولما اتأسر هو وجيشه سنة 1250 رجّع البلد جزء من الفدية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Damietta"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Mamluks destroyed the city in 1250 and founded a new town to the south, around an old mosque, which is why the modern centre is not the medieval port. Baybars had the branch blocked to seafaring ships, the work finished a few years later, so that no fleet could come up the river again; the sea trade moved to Alexandria and later to Port Said. The town then had a violent administrative life of its own: a governor who would let nobody enter or leave the port without his permission, according to Ibn Battuta; a governor killed in a riot of fishermen; a fire that took a third of the city; and a long career as a place of exile, from a deposed sultan to Umar Makram. Genoa attacked it twice, in 1384 and in 1412.",
+            "ar": "المماليك خربوا المدينة سنة 1250 وأسسوا بلد جديد على الجنوب حوالين جامع قديم، وده سبب إن المركز الحديث مش المينا الوسيطة. وبيبرس أمر بسد الفرع في وش المراكب البحرية، والشغل خلص بعد كام سنة، فمبقى فيش أسطول يطلع النيل تاني؛ والتجارة البحرية راحت للإسكندرية وبعدها لبورسعيد. وبعد كده البلد عاشت حياة إدارية عنيفة: والي مكانش يسمح لحد يدخل أو يطلع من المينا من غير إذنه، زي ما ابن بطوطة كتب، ووالي اتقتل في شغب صيادين، وحريقة خدت تلت البلد، ودور طويل كمنفى، من سلطان معزول لعمر مكرم. وجنوة هجمت عليها مرتين، سنة 1384 وسنة 1412."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Damietta"
+          ]
+        },
+        {
+          "text": {
+            "en": "For a long stretch the money came from what the town made and what passed through it. The shipping season of 1783 saw 498 ships, and in the decade before 1798 the customs here collected more than anywhere in Egypt except Alexandria and Cairo; the rice fields around it fed Ottoman Egypt. Then the Mahmudiyya Canal pulled the trade towards Alexandria and the Suez Canal finished the job, with the Egyptologist Budge blaming Port Said for the decline. What replaced the transit trade was manufacture: silk, with 166 workshops recorded in 1872 and more than 200 looms by 1919, one owner running 37 of them; then furniture, which is the city's name abroad now. The first case of the cholera epidemic of 1883, which killed 50,000 people in Egypt, was reported here in June, and the city had been a centre of the Urabi revolt before that.",
+            "ar": "لفترة طويلة الفلوس كانت جاية من اللي البلد بتصنعه واللي بيعدي عليها. موسم شحن سنة 1783 شاف 498 مركب، وفي العشر سنين اللي قبل 1798 الجمرك هنا جمع أكتر من أي حتة في مصر ما عدا الإسكندرية والقاهرة؛ والأرز حوالين البلد كان بيغذي مصر العثمانية. وبعدها ترعة المحمودية سحبت التجارة ناحية الإسكندرية، وقناة السويس كمّلت الشغل، وعالم المصريات بادج حمّل بورسعيد سبب التراجع. واللي عوّض تجارة العبور كان الصنعة: الحرير، وفيها 166 ورشة مسجلة سنة 1872، ولسنة 1919 بقى في أكتر من 200 نول، وواحد لوحده كان شغال على 37 نول؛ وبعدها الأثاث، اللي بقى اسم البلد بره. وأول حالة في وباء الكوليرا سنة 1883، اللي قتل 50000 في مصر، اتسجلت هنا في يونيو، والبلد كانت مركز ثورة عرابي قبل كده."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Damietta"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "A historic Nile-Delta port city known for furniture-making and food production.",
-      "ar": "مدينة ومينا تاريخية في الدلتا، معروفة بالأثاث وصناعات الأكل.",
+      "en": "Damietta is a river town with a working port habit: the branch runs through the middle of it, furniture workshops and dairies keep it busy, and the old centre is a market and mosque quarter rather than a museum. Come for the river and the workshops, and treat the mouth of the Nile as its own short trip.",
+      "ar": "دمياط بلد نيل عنده عادة مينا شغال: الفرع ماشي في نصها، وورش الأثاث ومعامل الجبنة مخلياها مشغولة، والمركز القديم حي سوق وجوامع مش متحف. تعالا عشان النهر والورش، وخد فم النيل كمشوار قصير لوحده.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Damietta",
-        "https://sis.gov.eg/Story/26537"
+        "https://en.wikipedia.org/wiki/Damietta"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start on the corniche, because the river is the reason the city exists. The branch is wide here, the far bank is farmland, and the fishing boats work along it; the land under your feet was built by the river silting up over the first millennium, which is why the whole place is only a couple of metres above the sea. Cairo is about 200 kilometres south, and the Mediterranean is a short run north, so the city sits in the last stretch of the Nile where it is still a working river rather than a resort.",
+            "ar": "ابدأ من الكورنيش، لأن النهر هو سبب وجود البلد. الفرع عريض هنا، والضفة التانية زراعة، ومراكب الصيد بتشتغل على طوله؛ والأرض اللي تحت رجلك النهر بناها بالطمي على مدى الألف سنة الأولى، وعشان كده البلد كلها على متر أو مترين فوق سطح البحر. والقاهرة على بعد حوالي 200 كيلومتر في الجنوب، والمتوسط مشوار قصير في الشمال، فالبلد واقفة في آخر جزء من النيل لسه نهر شغال مش مصيف."
+          },
+          "note": {
+            "en": "The reference page gives the distance to the sea twice and does not match itself: 15 kilometres from the Mediterranean in its introduction and 12 kilometres from the mouth of the branch in its geography section. Both figures are reproduced here as the page has them.",
+            "ar": "صفحة المرجع بتدي المسافة للبحر مرتين ومش متطابقة: 15 كيلومتر من المتوسط في المقدمة، و12 كيلومتر من فم الفرع في جزء الجغرافيا. الرقمين مذكورين هنا زي ما الصفحة فيهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Damietta"
+          ]
+        },
+        {
+          "text": {
+            "en": "The old city is a market quarter, not a set of monuments. Souk al-Hesba is the centre of it, and the Old Bridge belongs to the early twentieth century. The mosques carry the rest of the record: Amr ibn al-As, reported to be the second mosque built in Egypt, which the crusaders turned into a church twice and where Louis IX's son John Tristan was baptised by a legate of the pope; al-Bahr from the Ottoman period; al-Maainy from the reign of al-Nasir Muhammad ibn Qalawun; and al-Matbuly and al-Radwaniya from the Mamluk period. Walk it as a working market. People are shopping and praying in the buildings you are looking at, so dress for a place of worship and ask before a camera goes inside.",
+            "ar": "المدينة القديمة حي سوق مش مجموعة آثار. سوق الحسبة مركزه، والكوبري القديم من أول القرن العشرين. والجوامع شايلة باقي الحكاية: عمرو بن العاص، اللي بيتقال إنه تاني جامع اتبنى في مصر، والصليبيين حوّلوه كنيسة مرتين وفيه اتعمّد جون تريستان ابن لويس التاسع على إيد مندوب البابا؛ والبحر من العهد العثماني؛ والمعيني من عهد الناصر محمد بن قلاوون؛ والمتبولي والرضوانية من العهد المملوكي. امشي فيه كسوق شغال. الناس بتتسوق وبتصلي في المباني اللي بتتفرج عليها، فالبس لبس مكان عبادة واسأل قبل ما الكاميرا تدخل."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Damietta"
+          ]
+        },
+        {
+          "text": {
+            "en": "Furniture is what the city does, and it is visible from the street: workshops with their doors open, half-finished wardrobes on the pavement, vans loading. The trade grew out of the woodwork and inlay crafts and it now sells across the Arab world, Africa and Europe, which is why a Damietta address means something in a furniture shop. Walk the workshop streets behind the centre to see the making rather than the showroom. If a piece is what you came for, agree the wood, the dimensions, the finish and the delivery in writing with the maker before anything is paid.",
+            "ar": "الأثاث هو شغل البلد، وبيبان من الشارع: ورش أبوابها مفتوحة، ودواليب نص خلاص على الرصيف، وعربيات بتشيل. والصنعة طلعت من النجارة والتطعيم، ودلوقتي بتبيع في العالم العربي وأفريقيا وأوروبا، وعشان كده عنوان دمياط ليه وزن في محل أثاث. امشي شوارع الورش اللي ورا المركز عشان تشوف الصنعة مش المعرض. ولو القطعة هي سبب الزيارة، اتفق مع الصانع كتابةً على الخشب والمقاس والتشطيب والتوصيل قبل ما تدفع أي حاجة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Damietta"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mouth of the Nile is its own short trip out of town, and it is where the city's working life meets the sea. The container port is the modern replacement for the medieval harbour, and containers now travel down a canal link to the river and up the branch, which is the old story of this place in a new form. The fishing port and the boats that work the branch and the coastal water are the other half of it. Go in the morning when the boats are in and the light is on the water, and check the current position on access to the port area before you set out, because working ports change their rules without announcing it.",
+            "ar": "فم النيل مشوار قصير لوحده بره البلد، وهو المكان اللي حياة الشغل فيه بتقابل البحر. مينا الحاويات هو البديل الحديث للمينا الوسيطة، والحاويات بقت بتنزل على وصلة قناة للنهر وتطلع الفرع، ودي حكاية المكان دي بشكل جديد. ومينا الصيد والمراكب اللي بتشتغل في الفرع والمية الساحلية هما النص التاني. روح الصبح وقت ما المراكب راجعة والنور على المية، واسأل عن الوضع الحالي للدخول على منطقة المينا قبل ما تتحرك، لأن المواني الشغالة بتغيّر قواعدها من غير إعلان."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Damietta"
+          ]
+        },
+        {
+          "text": {
+            "en": "The practical fact about Damietta is the air, not the distance. Winds off the Mediterranean keep the summer from getting as hot as inland Egypt, at the price of humidity that sits around 80 per cent in winter, and they make the winter mild and wet rather than cold and dry: the rain falls almost entirely between November and February, and sleet and hail are normal enough to be mentioned. The city is one of the places in Egypt with the least temperature variation through the year, which makes it comfortable in the shoulder months and sticky in high summer. Take a layer for the evening sea wind even in summer, and check the current forecast before a day on the water.",
+            "ar": "الحقيقة العملية عن دمياط هي الهوا مش المسافة. رياح المتوسط بتمنع الصيف إنه يبقى حر زي الداخل، والتاريخ ده رطوبة بتوصل حوالي 80 في المية في الشتاء، وبتخلي الشتاء معتدل ومطير مش بارد وناشف: المطر بيقع كله تقريبًا بين نوفمبر وفبراير، والبرَد والزغابة بيحصلوا بشكل عادي لدرجة إنهم بيتذكروا. والبلد واحدة من الأماكن في مصر اللي درجة الحرارة فيها بتتغير أقل ما يمكن على مدار السنة، وده بيخليها مريحة في الشهور الوسطانية ورطبة في عز الصيف. خد حاجة زيادة للمسا اللي جاي من البحر حتى في الصيف، واسأل على توقعات الجو الحالية قبل يوم على المية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Damietta"
+          ]
+        }
       ]
     },
     "wear": [
@@ -14770,7 +14867,7 @@
         "https://en.wikipedia.org/wiki/Damietta"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-12",
     "eat": [
       {
         "name": {
