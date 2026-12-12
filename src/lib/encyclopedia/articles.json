@@ -19883,18 +19883,115 @@
   },
   "asyut": {
     "history": {
-      "en": "Modern Assiut stands near the ancient city of the same name. Its identity therefore combines a present-day Upper Egyptian regional center with a nearby ancient settlement landscape, rather than one single surviving ancient urban plan.",
-      "ar": "أسيوط الحديثة موجودة قرب المدينة القديمة اللي حملت نفس الاسم. هويتها بتجمع مركز إقليمي صعيدي حالي مع منطقة استيطان قديمة قريبة، مش مخطط مدينة أثرية واحد لسه باقي.",
+      "en": "Asyut is the big city of middle Upper Egypt, the capital of its governorate, and a place with two identities that do not overlap much: an ancient nome capital whose necropolis is cut into the cliffs on the west bank, and a working Egyptian provincial city on the east bank with a university, a barrage and a textile trade. The modern city sits close to the ancient one rather than on top of it, which is why the archaeology is a separate trip rather than a stop in the market.\n\nIt is also the most Coptic of the big Egyptian cities, and it has been the northern end of a desert road to Darfur since the Middle Ages. What a visitor gets is not a monument city: it is a city with a cliff full of tombs, a river, and a long habit of making things.",
+      "ar": "أسيوط هي المدينة الكبيرة في وسط الصعيد، عاصمة محافظتها، ومكان فيه هويتين مش متداخلين كتير: عاصمة إقليم قديم جبانتها محفورة في الجبل على الضفة الغربية، ومدينة أقاليم مصرية شغالة على الضفة الشرقية فيها جامعة وخزان وصناعة نسيج. والمدينة الحديثة قريبة من القديمة مش فوقها، وعشان كده الأثر مشوار لوحده مش وقفة في السوق.\n\nوهي كمان أكتر المدن المصرية الكبيرة فيها أقباط، وهي الطرف الشمالي لطريق صحراوي لدارفور من العصور الوسطى. واللي الزائر بيقابله مش مدينة نصب: دي مدينة فيها جبل مليان مقابر، ونهر، وعادة قديمة في الصنعة.",
       "sources": [
         "https://en.wikipedia.org/wiki/Asyut"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The name is a stack of languages. It comes from the ancient Egyptian zꜣwtj, which became Sioout in Coptic and means the guardian, of the northern approach of Upper Egypt, which is exactly what the town was. The Greeks called it Lycopolis, the wolf city, and there is a separate Coptic dialect named after it, Lycopolitan, also called Sub-Akhmimic or Assiutic. The Arabs kept the old name as Syout and later wrote it Asyut, and the medieval geographers describe the place by what it made: al-Ya'qubi calls it one of the principal cities of Upper Egypt where crimson carpets like Armenian ones are produced, and Yaqut quotes a list that includes Armenian and triangular Debequi fabrics, sugar, quince orchards and opium. Ali Pasha Mubarak, in the nineteenth century, found a town mostly of mud brick with solid mosques, baths, six olive oil presses and gardens of sycamore and palm along the Nile.",
+            "ar": "الاسم مركّب من لغات. جاي من المصري القديم زاوتي، اللي بقى سيوت في القبطي ومعناه الحارس، على المدخل الشمالي للصعيد، وده بالظبط اللي كانت البلد. واليونانيين سموها ليكوبوليس، مدينة الذيب، وفي لهجة قبطية اسمها عليها، الليكوبوليتانية، وبتتسمى كمان تحت الأخميمية أو الأسيوطية. والعرب حافظوا على الاسم القديم سيوت وبعدين كتبوه أسيوط، وجغرافيي العصور الوسطى بيوصفوا المكان باللي بيصنعه: اليعقوبي بيقول إنها واحدة من أكبر مدن الصعيد وفيها سجاد قرمزي زي الأرمني، وياقوت بينقل قايمة فيها أقمشة أرمنية ومثلثة دبقي وسكر وبساتين سفرجل وأفيون. وعلي باشا مبارك، في القرن التسعتاشر، لقى بلد أغلبها طوب طيني بجوامع متينة وحمامات وست معاصر زيت زيتون وجناين جميز ونخل على النيل."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Asyut"
+          ]
+        },
+        {
+          "text": {
+            "en": "Ancient Asyut was the capital of the thirteenth nome of Upper Egypt from about 3100 BC, on the west bank, and its two main gods were Anubis and Wepwawet, both funerary, which tells you what kind of town it was: a place that dealt with the dead. In the First Intermediate Period its rulers, Khety I, Tefibi and Khety II, backed the Herakleopolitan kings, whose southern border this nome was. The fight with the southern nomes under the Eleventh Dynasty ended with a Theban victory and Asyut's decline, and the skull of one of those rulers, Khety, is one of the objects that has survived from the period.",
+            "ar": "أسيوط القديمة كانت عاصمة الإقليم التلتاشر في الصعيد من حوالي 3100 قبل الميلاد، على الضفة الغربية، وإلهها الأساسيين أنوبيس ووبواوت، والاتنين آلهة جنائزية، وده بيقولك البلد دي كانت إيه: مكان شغله مع الموتى. وفي عصر الانتقال الأول حكامها، خيتي الأول وتفيبي وخيتي التاني، وقفوا مع ملوك هيراكليوبوليس، اللي كان الإقليم ده حدهم الجنوبي. والصراع مع الأقاليم الجنوبية تحت الأسرة الحداشر خلص بانتصار طيبة وتراجع أسيوط، وجمجمة واحد من الحكام دول، خيتي، واحدة من الحاجات اللي فضلت من الفترة دي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Asyut"
+          ]
+        },
+        {
+          "text": {
+            "en": "In the New Kingdom the town appears through its officials. A statue of the chief royal scribe Yuny of Asyut, with his wife Renenutet, dates from the early Nineteenth Dynasty, and the necropolis west of the modern city holds tombs from Dynasties Nine, Ten and Twelve as well as the Ramessid tombs of Siese and Amenhotep. That is the archaeology a visitor actually sees: rock-cut chambers in a cliff, not a temple. The tombs are also the reason the nome's history is known at all, because the inscriptions in them are the local record of a period when the country was not one country.",
+            "ar": "في الدولة الحديثة البلد بتظهر من خلال موظفيها. تمثال كبير كتبة القصر يوني الأسيوطي، ومعاه مراته رننوتت، تاريخه من أول الأسرة التسعتاشر، وجبانة غرب المدينة الحديثة فيها مقابر من الأسرات تسعة وعشرة واتناشر وكمان مقابر رعمسيسية لسيزي وأمنحتب. وده الأثر اللي الزائر بيشوفه فعلًا: حجرات محفورة في الجبل مش معبد. والمقابر كمان سبب إن تاريخ الإقليم معروف أصلاً، لأن النقوش اللي فيها هي السجل المحلي لفترة البلد ماكانتش بلد واحدة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Asyut"
+          ]
+        },
+        {
+          "text": {
+            "en": "Lycopolis, the wolf city, was a name with a story attached. The classical account says the rock chambers beside the town held mummies of wolves, which is how the Greek name was explained, and Diodorus Siculus preserved a tradition that an Ethiopian army invading Egypt was driven back beyond Elephantine by packs of wolves. Osiris was worshipped here under the symbol of a wolf, and a myth has him coming out of the shades as a wolf to help Isis and Horus against Typhon. In the Christian centuries the town had monasteries and churches, two monastery ruins are partly preserved on Gebel Asyut, and a large Byzantine treasure found near the city in the early twentieth century, some of the most elaborate late antique jewellery to survive, is now dispersed among museums in the West.",
+            "ar": "ليكوبوليس، مدينة الذيب، كان اسم وراه حكاية. الرواية الكلاسيكية بتقول إن الحجرات الصخرية جنب البلد كان فيها مومياوات ذئاب، وده اللي فسّر الاسم اليوناني، وديودوروس الصقلي حفظ تقليد إن جيش إثيوبي غزا مصر اترد ورا إلفنتين بأسراب ذئاب. وأوزوريس كان بيتعبد هنا تحت رمز الذيب، وأسطورة بتقول إنه طلع من الظلام في شكل ذيب يساعد إيزيس وحورس ضد تيفون. وفي القرون المسيحية كان في البلد أديرة وكنائس، وأطلال ديرين لسه محفوظة جزئيًا على جبل أسيوط، وكنز بيزنطي كبير اتلقى قريب من المدينة في أول القرن العشرين، ومن أرقى الحلي اللي فضلت من العصور القديمة المتأخرة، وهو دلوقتي متفرق في متاحف في الغرب."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Asyut"
+          ]
+        },
+        {
+          "text": {
+            "en": "Asyut was the northern end of the forty-day road, Darb al-Arba'in, which ran south through Selima and Kharga to Darfur, and the traffic was enormous: at its peak in the fourteenth century caravans of up to 12,000 camels came up it. The modern city grew on that trade and then on industry. The barrage across the Nile was built in 1902 and a hydroelectric plant was added in the 1980s; there is a university, a textile industry, pottery, inlaid woodwork and rugs, and Asyut is one of the only cities in the world that still makes silver appliqué-work shawls. A Coptic Catholic eparchy was established in 1947 with its see at the cathedral of the Mother of Divine Love, and the city is the terminus of the Ras Shukheir oil pipeline and the Cairo gas pipeline.",
+            "ar": "أسيوط كانت الطرف الشمالي لطريق الأربعين، اللي كان بيمشي جنوب عن طريق سليمة والخارجة لدارفور، والحركة كانت ضخمة: في قمتها في القرن الاربعتاشر كانت القوافل اللي بتطلع منه توصل 12 ألف جمل. والمدينة الحديثة كبرت على التجارة دي وبعدها على الصناعة. والخزان على النيل اتبنى سنة 1902 واتضاف له محطة كهرباء مائية في التمانينات؛ وفيها جامعة وصناعة نسيج وفخار وخشب مطعّم وسجاد، وأسيوط واحدة من المدن القليلة في العالم اللي لسه بتعمل شالات فضة بالتطبيق. وإيبارشية كاثوليكية قبطية اتعملت سنة 1947 كرسيها كاتدرائية أم النعم الإلهي، والمدينة آخر خط لأنبوب بترول راس شقير وخط غاز القاهرة."
+          },
+          "note": {
+            "en": "The reference page gives two different population figures for Asyut, about 490,000 in its infobox for 2024 and about 528,000 in its modern section, and it puts the Coptic share at roughly half the city without a source for that figure. This page therefore gives no number of its own: it says the city is large, that it has one of the highest Coptic concentrations in Egypt, and that the estimates in the source do not agree.",
+            "ar": "صفحة المرجع بتدي رقمين مختلفين لسكان أسيوط، حوالي 490 ألف في الجدول لسنة 2024 وحوالي 528 ألف في جزء المدينة الحديثة، وبتقول إن نصيب الأقباط حوالي نص المدينة من غير مصدر للرقم ده. فالصفحة دي مابتديش رقم من عندها: بتقول إن المدينة كبيرة، وإن فيها واحد من أعلى تركيزات الأقباط في مصر، وإن التقديرات في المصدر مش متطابقة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Asyut"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "A major Upper Egyptian city with a long history of regional trade.",
-      "ar": "مدينة كبيرة في الصعيد، ليها تاريخ طويل في التجارة الإقليمية.",
+      "en": "Asyut is a river city with a cliff beside it: the tombs are on the west bank, the life is on the east, and the two are a bridge apart. Come for the necropolis and the monasteries, stay for a working Upper Egyptian town that makes things, and do not expect a monument quarter, because there is not one.",
+      "ar": "أسيوط مدينة نهر وجنبها جبل: المقابر على الضفة الغربية والحياة على الشرقية، وبينهم كوبري. تعالا عشان الجبانة والأديرة، واقعد عشان بلد صعيدية شغالة بتصنع حاجات، وما تتوقعش حي آثار لأن مفيش.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Asyut",
-        "https://www.sis.gov.eg/Story/180455/Assiut-Governorate?lang=en-us"
+        "https://en.wikipedia.org/wiki/Asyut"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The necropolis on the west bank is the main archaeological site: rock-cut tombs from Dynasties Nine, Ten and Twelve and the Ramessid tombs of Siese and Amenhotep, in the cliff that faces the city across the river. It is a climb and a walk, not a museum, and there is no shade to speak of, so go early, take water, and expect a guardian rather than a ticket office. Ask locally about the current state of the site before you cross, because rock-cut tombs are exactly the kind of place that is closed for conservation without notice.",
+            "ar": "جبانة الضفة الغربية هي الموقع الأثري الأساسي: مقابر محفورة في الصخر من الأسرات تسعة وعشرة واتناشر ومقابر رعمسيسية لسيزي وأمنحتب، في الجبل اللي بيقابل المدينة على الناحية التانية من النهر. دي طلعة ومشوار مش متحف، ومفيش ضل يُذكر، فاطلع بدري وخد مية واتوقع غفير مش شباك تذاكر. واسأل الناس هناك عن حالة الموقع الحالية قبل ما تعدي، لأن المقابر المحفورة في الصخر بالظبط نوع المكان اللي بيتقفل للترميم من غير إعلان."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Asyut"
+          ]
+        },
+        {
+          "text": {
+            "en": "On Gebel Asyut the ruins of two monasteries are partly preserved, and the city below has the churches that go with the largest Coptic community of any big Egyptian city, including the cathedral of the Mother of Divine Love, which is the see of a Coptic Catholic eparchy set up in 1947. This is a living religious landscape rather than a heritage one: people are at prayer, so dress for it, do not walk into a service with a camera, and take the local custom on shoes and head covering as you find it.",
+            "ar": "على جبل أسيوط أطلال ديرين محفوظة جزئيًا، والمدينة اللي تحت فيها الكنايس اللي بتمشي مع أكبر تجمع أقباط في أي مدينة مصرية كبيرة، ومنها كاتدرائية أم النعم الإلهي، اللي هي كرسي إيبارشية كاثوليكية قبطية اتعملت سنة 1947. دي مشهد ديني حي مش مشهد تراثي: الناس بتصلي، فالبس اللي يناسب، وما تدخلش قداس بكاميرا، وخد العرف المحلي في الجزمة وتغطية الراس زي ما تلاقيه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Asyut"
+          ]
+        },
+        {
+          "text": {
+            "en": "The city's modern face is on the river: the barrage built in 1902 with its hydroelectric plant added in the 1980s, the corniche, and the university, one of the largest in Egypt. In town, the Alexan Pasha Palace and the Taggart Library are the two buildings people point at, and the statue known as the Mother of the Champion is the local landmark on the square. None of it is ancient, and all of it is the actual city, which is more interesting than a reconstruction would be.",
+            "ar": "وش المدينة الحديث على النهر: الخزان اللي اتبنى سنة 1902 ومعاه محطة كهرباء مائية اتضافت في التمانينات، والكورنيش، والجامعة اللي واحدة من أكبر جامعات مصر. وفي البلد، قصر ألكسان باشا ومكتبة تاجرت هما المبنيين اللي الناس بتشاور عليهم، والتمثال المعروف بأم البطل هو علامة المكان في الميدان. مفيش حاجة من دي قديمة، وكلها المدينة الفعلية، ودي أمتع من أي إعادة بناء."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Asyut"
+          ]
+        },
+        {
+          "text": {
+            "en": "Asyut makes things, and that is the reason to walk the markets rather than only the ruins. The city is one of the only places in the world still producing silver appliqué-work shawls, and it has a textile industry, fine pottery, inlaid woodwork and rugs. Ask where the workshops are rather than looking for a shop front, buy what you can carry, and treat any price you are quoted as a starting point in the ordinary Egyptian way.",
+            "ar": "أسيوط بتصنع حاجات، وده سبب إنك تتمشى في الأسواق مش في الآثار بس. المدينة واحدة من الأماكن القليلة في العالم اللي لسه بتعمل شالات فضة بالتطبيق، وفيها صناعة نسيج وفخار حلو وخشب مطعّم وسجاد. اسأل على الورش بدل ما تدور على واجهة محل، واشتري اللي تقدر تشيله، واتعامل مع أي سعر يتقالك كنقطة بداية بالطريقة المصرية العادية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Asyut"
+          ]
+        },
+        {
+          "text": {
+            "en": "The practical thing about Asyut is the climate, not the distance. It is the driest city in Egypt, with no measurable rain in an average month, and it sits between two mountain ranges about 600 metres high, which gives it a continental swing: the record high is 51 degrees and winter nights can drop below freezing with frost. Days and nights differ by around 16 degrees, which is the widest in the country, so a coat for the evening is not a joke in December. It is on the main Cairo to Aswan rail and road line; check current timings rather than trusting an old timetable.",
+            "ar": "الحاجة العملية في أسيوط هي الجو مش المسافة. هي أجف مدينة في مصر، مفيش فيها مطر يُقاس في الشهر المتوسط، وهي واقفة بين سلسلتين جبل بارتفاع حوالي 600 متر، وده بيديها تقلب قاري: أعلى درجة مسجلة 51، وليالي الشتا تنزل تحت الصفر بصقيع. والفرق بين النهار والليل حوالي 16 درجة، وهو الأوسع في البلد، فجاكتة لليل مش هزار في ديسمبر. وهي على خط القاهرة أسوان بالقطر والطريق؛ اتأكد من المواعيد الحالية بدل ما تثق في جدول قديم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Asyut"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -19931,7 +20028,7 @@
         "https://en.wikipedia.org/wiki/Asyut"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-12",
     "eat": [
       {
         "name": {
