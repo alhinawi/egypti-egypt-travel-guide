@@ -15833,11 +15833,74 @@
   },
   "tanta": {
     "see": {
-      "en": "Gharbia's capital, associated with commerce, sweets and the Ahmad al-Badawi Mosque.",
-      "ar": "عاصمة الغربية، ومرتبطة بالتجارة والحلويات والجامع الأحمدي.",
+      "en": "Tanta is a shrine town with a market around it: the Ahmadi Mosque in the middle, sweet shops and chickpea roasters in the streets behind it, and the Delta's farmland starting at the edge of the blocks. Come for the mosque, and for the mawlid week if you can, and treat the rest as an ordinary working Delta city rather than a monument.",
+      "ar": "طنطا بلد مقام وحواليه سوق: الجامع الأحمدي في النص، ومحلات حلويات وشوايات حمص في الشوارع اللي وراه، وزراعة الدلتا بتبدأ من آخر الشوارع. تعالا عشان الجامع، ولو قدرت عشان أسبوع المولد، وخد الباقي كمدينة دلتا شغالة عادية مش مدينة آثار.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Tanta",
-        "https://sis.gov.eg/Story/181712/Gharbia-Governorate?lang=en-us"
+        "https://en.wikipedia.org/wiki/Tanta"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The city sits in the middle of the Delta, 94 kilometres north of Cairo and 130 from Alexandria, on the same black alluvial soil as everything around it, with the Qasr Drain on the north and east sides and the Tanta Canal on the west and south. The old core is about three metres above the fields because it was built on ancient mounds, which is the closest you get to the ancient town: the tells are under the streets, and there is nothing to walk to. What you can read instead is the shape of a market town that grew outward from a shrine, absorbed the villages around it, and now has the farmland pushing against the last row of buildings.",
+            "ar": "المدينة واقفة في نص الدلتا، على 94 كيلومتر شمال القاهرة و130 من الإسكندرية، على نفس الطمي الأسود اللي حواليها، ومصرف القصر على الناحية الشمالية والشرقية وترعة طنطا على الغربية والجنوبية. والقلب القديم عالي حوالي تلاتة متر عن الأرض الزراعية لأنه اتبنى على تلال قديمة، وده أقرب حاجة للمدينة القديمة: التلال تحت الشوارع، ومفيش حاجة تتمشي لها. اللي تقدر تقراه بدل كده هو شكل بلد سوق كبرت من مقام، وضمت القرى اللي حواليها، ودلوقتي الزراعة بقت على آخر صف مباني."
+          },
+          "note": {
+            "en": "The reference page gives the population twice and does not agree with itself: 530,000 in 2024 with a ranking of seventh most populous city in Egypt, then 604,653 in January 2025 with a ranking of ninth-largest. Both figures and both rankings are reproduced as the page has them.",
+            "ar": "صفحة المرجع بتدي عدد السكان مرتين ومش متطابقة: 530000 سنة 2024 وترتيب سابع أكبر مدينة في مصر، وبعدها 604653 في يناير 2025 وترتيب تاسع أكبر مدينة. الرقمين والترتيبين مذكورين زي ما الصفحة فيهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tanta"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Ahmad al-Badawi Mosque is the reason to come, and it is a shrine before it is a monument. It covers about a feddan and a half in a square plan, with a domed courtyard ringed by four arcades, and the tombs of al-Badawi, his disciple Abdul-Mutal and Sheikh Mujahid along the southern side; there are seven entrances, four of them on the west. The building on the site started as a small zawiya of the Ahmadiyya order, the Mamluk sultan Qaitbay put a minaret and a dome over it, and Ali Bey al-Kabir built the present mosque with a public fountain, a school for orphans, a copper enclosure around the tomb and endowments of farmland to pay scholars, students and the poor. Later rulers kept adding to it, and the most recent renovation was completed in 2024. It is a working shrine, not a museum: take off your shoes, dress for a place of worship, and ask before a camera goes inside, especially on a Friday or during the mawlid.",
+            "ar": "الجامع الأحمدي هو سبب الزيارة، وهو مقام قبل ما يكون أثر. مساحته حوالي فدان ونص على مسقط مربع، وفيه صحن مسقوف بحوالي أربع بواكي، ومقامات البدوي وتابعه عبد المتعال والشيخ مجاهد على الناحية الجنوبية؛ وفيه سبع أبواب، أربعة منهم على الغرب. والمبني بدأ زاوية صغيرة للطريقة الأحمدية، والسلطان المملوكي قايتباي حطّ عليها مأذنة وقبة، وعلي بك الكبير بنى الجامع اللي واقف النهارده مع سبيل ومدرسة للأيتام وحجاب نحاسي على المقام وأوقاف زراعية تصرف على المشايخ والطلبة والفقرا. والحكام اللي بعده فضلوا يزوّدوا فيه، وآخر ترميم خلص سنة 2024. وهو مقام شغال مش متحف: اقلع جزمتك، والبس لبس مكان عبادة، واسأل قبل ما الكاميرا تدخل، خصوصًا يوم الجمعة أو في المولد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tanta"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mawlid is the week the city is built for. It runs for a week each October, under heavy security, with Sufi orders arriving from all over Egypt, dhikr gatherings at the mosque, and tents and fairs set up in the Sejer area south of the city. It is also a trading season: sugarcane, rice pudding, koshary, flags and everything else the crowd buys, with the sweet shops and cafes doing the business of a year in a few days. The railway made it national, and today the estimates run between one and three million visitors across the week. If you want to see it, book a bed well ahead, expect the roads around the mosque to be closed to cars, and keep your plans loose, because the crowd sets the pace. If you want the mosque without the crowd, come any other week.",
+            "ar": "المولد هو الأسبوع اللي المدينة مبنية عشانه. بيمشي أسبوع كل أكتوبر، بتأمين كثيف، والطرق الصوفية بتيجي من كل مصر، وحلقات ذكر في الجامع، وخيام ومولد بضائع في منطقة سجر جنوب البلد. وهو كمان موسم تجارة: قصب ورز بلبن وكشري وأعلام وكل حاجة الناس بتشتريها، ومحلات الحلويات والقهاوي بتعمل شغل سنة في كام يوم. والسكة الحديد خلّته مولود قومي، والنهارده التقديرات بين مليون و3 ملايين زائر على مدار الأسبوع. لو عايز تشوفه، احجز مكان النوم بدري، واتوقع إن شوارع الجامع تتقفل في وش العربيات، وسيب خطتك مرنة، لأن الزحمة هي اللي بتمشي الوقت. ولو عايز الجامع من غير الزحمة، تعالا أي أسبوع تاني."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tanta"
+          ]
+        },
+        {
+          "text": {
+            "en": "Around the shrine the city keeps a layer of older buildings that most visitors skip. The Al-Borsa Mosque is said to go back to a companion of the Prophet in the Rashidun period and is now known as the Muhammad Al-Bahi Mosque, where he is buried; Marzouk Al-Ghazi began as the Umayyad Mosque and got its present structure in 1578, renovated in 1927; Izz Al-Rijal, named for the Sufi Muhammad Izz Al-Din, was restored in 1894. Ali Bey's public fountain of 1770 was moved to Galaa Street in 1962 and still stands. The Tanta Museum, five floors of Islamic pieces, manuscripts, Greco-Roman and Coptic material and ancient Egyptian finds, opened in 1990, closed in 2000 and reopened in 2019 with about two thousand objects, so check the current position before you plan an hour there. St George's Coptic church, built by royal decree in 1934 and finished in 1939, is the largest church in the city, and it was bombed on Palm Sunday in 2017.",
+            "ar": "حوالين المقام المدينة محتفظة بطبقة مباني أقدم كتير من الزوار بيتخطوها. جامع البورصة بيتقال إنه بيرجع لصحابي في عهد الراشدين، ودلوقتي معروف بجامع محمد البهي المدفون فيه؛ ومرزوق الغازي بدأ جامع بني أمية وخد شكله الحالي سنة 1578 واترمم سنة 1927؛ وعز الرجال، المنسوب للصوفي محمد عز الدين، اترمم سنة 1894. وسبيل علي بك من 1770 اتنقل لشارع الجلاء سنة 1962 ولسه واقف. ومتحف طنطا، خمس أدوار فيها قطع إسلامية ومخطوطات وحاجات يونانية ورومانية وقبطية ولقى مصرية قديمة، فتح سنة 1990 واتقفل سنة 2000 وفتح تاني سنة 2019 بحوالي ألفين قطعة، فاسأل عن الوضع الحالي قبل ما تحسبله ساعة. وكنيسة مار جرجس القبطية، اللي اتبنت بمرسوم ملكي سنة 1934 وخلصت سنة 1939، أكبر كنيسة في المدينة، واتضربت بقنبلة يوم أحد السعف سنة 2017."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tanta"
+          ]
+        },
+        {
+          "text": {
+            "en": "The town's table is the reason people from other governorates know its name: sweet shops, roasted chickpeas sold by the bag, and the confection called Hab El-Aziz, plus the koshary and snack trade that feeds a market this size. Underneath the food is an industrial city that has been working for two centuries: karaka linen was the old export to Syria, and the industrial zone on Galaa Street now holds the Delta Spinning and Weaving Company, Misr Dairy and the Tanta Oil and Soap Company, with private plants making fertilizers, sweets, agricultural pesticides and food, and rice mills and cotton ginneries around them. Services employ most of the workforce, which is what a provincial capital does. The railway is the other half of the economy, and the station is where the Delta meets itself.",
+            "ar": "سفرة البلد هي سبب إن ناس من محافظات تانية تعرف اسمها: محلات حلويات، وحمص مشوي بيتشترى بالكيس، والحلوة اللي اسمها حب العزيز، وكمان الكشري وصناعة السناكس اللي بتغذي سوق بالحجم ده. وتحت الأكل فيه مدينة صناعية شغالة من قرنين: الكركا كان التصدير القديم لسوريا، والمنطقة الصناعية في شارع الجلاء فيها دلوقتي شركة الدلتا للغزل والنسيج ومصر للألبان وشركة طنطا للزيوت والصابون، ومعاها مصانع خاصة بتعمل أسمدة وحلويات ومبيدات زراعية وأغذية، ومطاحن أرز ومحالج قطن حواليها. والخدمات بتشغّل أغلب القوى العاملة، وده اللي بتعمله عاصمة محافظة. والسكة الحديد هي النص التاني من الاقتصاد، والمحطة هي المكان اللي الدلتا بتتقابل فيه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tanta"
+          ]
+        },
+        {
+          "text": {
+            "en": "The weather is Delta weather: a warm winter, a hot summer, and the Khamsin winds in spring, which arrive with the low-pressure systems that also bring the rain. Rainfall is small and falls between November and March, and the humidity is high enough that summer heat sits on you. The recorded extremes are the useful part: minus two degrees on 4 January 1937 and again on 9 February 1950, and 46.8 degrees on 10 May 1942, a day when the temperature rose fifteen degrees in a few hours as a low-pressure system passed over the city. Pack for a dry hot day and a cool night, and take the Khamsin seriously in spring if you are outdoors.",
+            "ar": "الجو جو دلتا: شتا معتدل وصيف حر ورياح خماسين في الربيع، وبتيجي مع منخفضات هي نفسها اللي بتجيب المطر. والمطر قليل وبيقع بين نوفمبر ومارس، والرطوبة عالية لدرجة إن حر الصيف بيلزق فيك. والدرجات المسجلة هي الجزء المفيد: سالب اتنين في 4 يناير 1937 وتاني في 9 فبراير 1950، و46.8 في 10 مايو 1942، يوم الحرارة طلعت خمستاشر درجة في كام ساعة ومنخفض عدّى على البلد. جهّز لبس ليوم ناشف حر وليلة ساقعة، وخد الخماسين بجدية في الربيع لو هتكون بره."
+          },
+          "note": {
+            "en": "The reference page gives the annual rainfall as 4.39 millimetres in its climate text and 53.2 millimetres in its climate table, which are not the same quantity. Both are reproduced here as the page has them.",
+            "ar": "صفحة المرجع بتدي المطر السنوي 4.39 مليمتر في نص الجو و53.2 مليمتر في جدول الجو، والرقمين مش نفس الحاجة. الاتنين مذكورين هنا زي ما الصفحة فيهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tanta"
+          ]
+        }
       ]
     },
     "wear": [
@@ -15876,12 +15939,59 @@
         "https://en.wikipedia.org/wiki/Tanta"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-12",
     "history": {
-      "en": "Tanta's prominence grew around Ahmad al-Badawi and the annual gathering associated with him from the medieval period onward. Religious patronage and trade helped shape the city before later nineteenth- and twentieth-century urban expansion.",
-      "ar": "مكانة طنطا كبرت حوالين السيد أحمد البدوي والتجمع السنوي المرتبط به من العصور الوسطى وما بعدها. الرعاية الدينية والتجارة ساعدوا في تشكيل المدينة قبل توسعها العمراني في القرنين التسعتاشر والعشرين.",
+      "en": "Tanta is the Delta's meeting point, and it has been for a long time: a shrine town where the country's most crowded festival happens, a market and railway junction on the line between Cairo and Alexandria, and a flat agricultural city of black silt with almost nothing ancient left above ground, because the old mounds are buried under the streets. That explains the shape of the place. A shrine in the middle, markets and sweet shops around it, and farmland starting at the end of the block.\n\nWhat a visitor gets is not antiquities. It is one of the biggest religious gatherings in Egypt, a working cotton and food town, and the most ordinary-looking city in the Delta that turns into something else for a week each autumn.",
+      "ar": "طنطا هي نقطة التقاء الدلتا، وهي كده من زمان: بلد مقام بيحصل فيها أكبر مولود في البلد، وسوق وملتقى سكك حديد على خط القاهرة والإسكندرية، ومدينة زراعية مسطحة على طمي أسود مفيهاش حاجة قديمة ظاهرة، لأن التلال القديمة مدفونة تحت الشوارع. وده بيفسر شكل المكان: مقام في النص، وسوق ومحلات حلويات حواليه، وزراعة بتبدأ من آخر الشارع.\n\nواللي الزائر بيقابله مش آثار. دي واحدة من أكبر التجمعات الدينية في مصر، وبلد شغال في القطن والأكل، وأكتر مدينة في الدلتا شكلها عادي وبتتحول لحاجة تانية أسبوع كل خريف.",
       "sources": [
         "https://en.wikipedia.org/wiki/Tanta"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The name has been through more hands than the town has. Its Coptic form was Tanitad, and every medieval geographer who wrote it down heard something slightly different: Ibn Hawqal has Tantata, al-Idrisi Tantana, Ibn Mamati and Ibn Jubayr Tandata, Yaqut al-Hamawi Tantathna, Ibn Duqmaq Tandata again. A red granite block carrying the name of the pharaoh Ahmose II was found beside the Ahmad al-Badawi Mosque, which is the only hint that the settlement may have been Tanasu in antiquity. Greek sources of the fourth century BC call it Tanitad, the Roman town Tantathna had a council of elders, the Egyptologist Daressy guessed at Tawa or Tafa for the Greek period, and in the Byzantine era it appears as Tou, seat of a bishopric. The city also carries the names City of Shaykh al-Arab and City of al-Badawi.",
+            "ar": "الاسم عدّى على إيدين أكتر من البلد نفسها. صيغته القبطية كانت تانيتاد، وكل جغرافي في العصور الوسطى كتبه سمع حاجة مختلفة شوية: ابن حوقل عنده طنطتا، والإدريسي طنطانة، وابن مأموني وابن جبير طندتا، وياقوت الحموي طنطثنا، وابن دقماق طندتا تاني. وحجر جرانيت أحمر عليه اسم الفرعون أحمس التاني اتلقى جنب الجامع الأحمدي، وده الإشارة الوحيدة إن البلد ممكن تكون كانت تاناسو في القدم. ومصادر يونانية من القرن الرابع قبل الميلاد بتسميها تانيتاد، ومدينة تانتاثنا الرومانية كان فيها مجلس شيوخ، وعالم المصريات دارسي خمّن تاوة أو تافا للعهد اليوناني، وفي العهد البيزنطي بانت باسم تو ومقر أسقفية. والمدينة شايلة كمان اسم مدينة شيخ العرب ومدينة البدوي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tanta"
+          ]
+        },
+        {
+          "text": {
+            "en": "For centuries it was a village on somebody else's map. It kept its name through the Muslim conquest and stayed small until the eleventh century, when it became the capital of the Tandtawi district under the Fatimid caliph al-Mustansir, who appointed a governor over it. Then the administration changed again and the place was folded into Gharbia, whose capital was at Mahalla. Under Saladin the village grew to about a hundred feddans, which is still a village by any measure that matters here. The turning point was not a battle or a canal. It was a person arriving.",
+            "ar": "ولقرون كانت قرية على خريطة حد تاني. حافظت على اسمها عبر الفتح الإسلامي وفضلت صغيرة لحد القرن الحداشر، لما بقت عاصمة مركز طندتاوي في عهد الخليفة الفاطمي المستنصر، اللي عيّن عليها والي. وبعدها الإدارة اتغيرت تاني والبلد اتضمت للغربية اللي عاصمتها كانت المحلة. وفي عهد صلاح الدين القرية كبرت لحوالي 100 فدان، وده لسه قرية بأي مقياس يهم هنا. ونقطة التحول مكانتش معركة ولا ترعة. كانت واحد وصل البلد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tanta"
+          ]
+        },
+        {
+          "text": {
+            "en": "Ahmad al-Badawi, a Sufi figure, settled here in the 1230s, and the town never looked back. His birthday festival turned a Delta village into a commercial hub, with the patronage of local rulers and of the Badawiyya order behind it, and the money that came with the pilgrims stayed. Ali Bey al-Kabir built the present mosque, paid the salaries of teachers and students, and put up shops and caravanserais; Indian textiles and Yemeni coffee became ordinary goods in the market. The mosque grew into a centre of Islamic learning with more than two thousand students and a sheikh with the standing of the Sheikh of al-Azhar, and it kept that prestige through the nineteenth century. The shrine is the reason the city is the size it is.",
+            "ar": "أحمد البدوي، واحد من رجالات التصوف، استقر هنا في تلاتينات القرن التلتاشر، والبلد ما رجعتش لورا بعدها. مولده حوّل قرية في الدلتا لمركز تجارة، وراه رعاية حكام محليين والطريقة البدوية، والفلوس اللي كانت بتيجي مع الزوار فضلت في البلد. وعلي بك الكبير بنى الجامع اللي واقف النهارده، ودفع مرتبات المشايخ والطلبة، وبنى دكاكين وخانات؛ والأقمشة الهندية والبن اليمني بقوا بضايع عادية في السوق. والجامع كبر وبقى مركز تعليم ديني فيه أكتر من ألفين طالب وشيخ ليه مكانة شيخ الأزهر، وفضلت المكانة دي معاه طول القرن التسعتاشر. والمقام هو سبب إن المدينة بالحجم ده."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tanta"
+          ]
+        },
+        {
+          "text": {
+            "en": "The French arrived in the middle of the festival. A battalion under General Le Fevre reached the town on 7 October 1798, when the pilgrims were already gathered, and the local governor, Salim al-Shurbagi, encouraged the crowd to resist; the worshippers pushed the French back for a moment. Three days later the French returned, besieged the town, shelled it and took it, then arrested the custodians of the shrine and fined both the shrine and the population. The occupation administration moved Tanta into Monufia. The French survey of the campaign put the population at about ten thousand people with twelve commercial agencies, and the Ottoman traveller Evliya Celebi, writing earlier, counted fifteen hundred houses, eight large mosques, thirty-two smaller ones, seven schools and seven caravanserais. The day of that resistance is still the national day of Gharbia.",
+            "ar": "الفرنسيين وصلوا في نص المولد. كتيبة بقيادة الجنرال لوفيفر وصلت البلد في 7 أكتوبر 1798، والزوار كانوا متجمعين خلاص، ووالي البلد سليم الشربجي شجّع الناس على المقاومة؛ والمصلين رجعوا الفرنسيين لورا شوية. وبعد تلات أيام الفرنسيين رجعوا وحاصروا البلد وقصفوها وخدوها، وقبضوا على القايمين على المقام وغرّموا المقام والناس. وإدارة الاحتلال ضمّت طنطا للمنوفية. ومسح الحملة الفرنسية قدّر السكان بحوالي عشرة آلاف نفس و12 وكالة تجارية، والرحالة العثماني أوليا جلبي، اللي كتب قبل كده، عدّ 1500 بيت وتامن جوامع كبيرة و32 جامع صغير وسبع مدارس وسبع خانات. ويوم المقاومة ده لسه العيد القومي للغربية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tanta"
+          ]
+        },
+        {
+          "text": {
+            "en": "Muhammad Ali put Tanta back in Gharbia in 1813, and in 1836 it replaced Mahalla as the provincial capital, with intervals between 1856 and 1874 when it governed a province that covered most of the Delta except Damietta. The cotton boom of the nineteenth century then did the rest: the town became an industrial and commercial centre and pulled in migrants from the Levant, Britain, Italy and France, and a Jewish community that counted 943 people in the 1926 census. Ali Mubarak, visiting in 1888, saw an overcrowded town of narrow streets and bad building; Khedive Ismail's administration answered with wider avenues, a municipal engineer and a health director, and the schools followed, including a convent school, an American missionary school and an Alliance Israelite Universelle school that opened with 220 pupils in 1905. Tanta's other modern identity is political: in 1919 British forces fired on demonstrators on 12 March and killed sixteen, and on 18 November some forty thousand people marched, after which the authorities demanded passports to enter the city; the students of the Ahmadi Institute led the 1935 protests, and the city turned out again in 2011 and 2013.",
+            "ar": "محمد علي رجّع طنطا للغربية سنة 1813، وفي 1836 بقت بدل المحلة عاصمة للمحافظة، مع فترات بين 1856 و1874 كانت فيها بتحكم ولاية شملت معظم الدلتا ما عدا دمياط. وبعدها طفرة القطن في القرن التسعتاشر عملت الباقي: البلد بقت مركز صناعة وتجارة وجذبت مهاجرين من الشام وبريطانيا وإيطاليا وفرنسا، وجالية يهودية وصلت 943 نفس في تعداد 1926. وعلي مبارك، لما زارها سنة 1888، شاف بلد مزنوقة وشوارع ضيقة ومباني وحشة؛ وإدارة الخديوي إسماعيل ردّت بشوارع أوسع ومهندس بلدية ومدير صحة، وبعدها المدارس، ومنها مدرسة راهبات ومدرسة أمريكية تبشيرية ومدرسة الاتحاد الإسرائيلي اللي فتحت سنة 1905 وفيها 220 تلميذ. والهوية الحديثة التانية لطنطا سياسية: في 1919 القوات البريطانية ضربت نار على المتظاهرين في 12 مارس وقتلت ستاشر، وفي 18 نوفمبر حوالي 40 ألف نفس مشيوا في مظاهرة، وبعدها السلطات طلبت جوازات دخول للمدينة؛ وطلبة المعهد الأحمدي قادوا احتجاجات 1935، والبلد خرجت تاني في 2011 و2013."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Tanta"
+          ]
+        }
       ]
     },
     "eat": [
