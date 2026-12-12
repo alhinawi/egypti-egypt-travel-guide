@@ -21461,11 +21461,57 @@
   },
   "dakhla-oasis": {
     "see": {
-      "en": "A Western Desert oasis with historic settlements and archaeological sites.",
-      "ar": "واحة في الصحراء الغربية، فيها تجمعات تاريخية ومواقع أثرية.",
+      "en": "Dakhla is not one site but a line of villages across a shallow depression, with al-Qasr at one end and the Roman temple out on the western edge. The thing to do is drive between them slowly and stop where people live, because here the old buildings are still houses.",
+      "ar": "الداخلة مش موقع واحد لكن سلسلة قرى على منخفض واطي، القصر على طرف والمعبد الروماني على الحرف الغربي. اللي تعمله إنك تمشي بينهم بالعربية على مهلك وتقف حيث الناس عايشة، لأن المباني القديمة هنا لسه بيوت.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Dakhla_Oasis",
-        "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/"
+        "https://en.wikipedia.org/wiki/Dakhla_Oasis"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Al-Qasr is the highlight and the easiest place to spend time: a fortified village of mud-brick lanes where the houses are up to four storeys and the doors are low and the turns are sharp because the plan was made for defence. Look for the hieroglyph blocks in the walls, taken from the Thoth temple at Amheida; the minaret; and the Nasr el-Din mosque. It is a lived-in village, so keep your voice down, ask before photographing people, and remember that a doorway is somebody's front door.",
+            "ar": "القصر هو أهم حاجة وأسهل مكان تقضي فيه وقت: قرية محصّنة بحواري طوب طيني، بيوتها توصل أربع أدوار، وبيبانها واطية واللفّات حادة لأن التخطيط اتعمل للدفاع. دوّر على أحجار الهيروغليفي في الحيطة، اللي جت من معبد تحوت في أمحيدة؛ وعلى المئذنة؛ وعلى جامع نصر الدين. ودي قرية مسكونة، فوطّي صوتك، واسأل قبل ما تصور الناس، وافتكر إن أي بوابة هي باب بيت حد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Dakhla_Oasis"
+          ]
+        },
+        {
+          "text": {
+            "en": "Deir el-Hagar sits about ten kilometres out on the western edge, a sandstone temple in the open with the gateway still standing and the reliefs still readable: a Roman emperor as pharaoh, offerings to Isis and Osiris, and the graffiti that travellers and soldiers left on the walls. It is the quietest of the oasis's monuments and the one where the setting does most of the work, because there is nothing around it but desert and palm. Go in the early morning or late afternoon and take water.",
+            "ar": "دير الحجر على حوالي عشرة كيلومتر على الحرف الغربي، معبد من الحجر الرملي في العراء والبوابة لسه واقفة والنقوش لسه تتقري: إمبراطور روماني زي فرعون، وقرابين لإيزيس وأوزوريس، والجرافيتي اللي سابه المسافرين والعساكر على الحيطة. وهو أهدى آثار الواحة وأكترها اللي المكان بيعمل فيها الشغل، لأن مفيش حواليه غير صحرا ونخل. روح بدري أو بعد العصر وخد مية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Dakhla_Oasis"
+          ]
+        },
+        {
+          "text": {
+            "en": "Mut is the working capital and Mut el-Kharab the ancient mound beside it, the Mothis of the Greek and Roman records. It is not a monument you visit so much as the place to buy what you need, eat, and understand that the oasis is a living economy of palms, wells and smallholdings rather than a heritage park. El-Masara is the other main settlement, and the smaller villages between them are where the oasis's ordinary life happens.",
+            "ar": "موط هي العاصمة الشغالة، وموط الخراب هي التل الأثري جنبها، اللي هو موثيس في السجلات اليونانية والرومانية. وهي مش نصب تتزار بقدر ما هي المكان اللي تشتري منه اللي محتاجه، وتاكل، وتفهم إن الواحة اقتصاد حي من نخل وآبار وحيازات صغيرة مش منتزه تراثي. والمسارة هي التجمع الرئيسي التاني، والقرى الأصغر بينهم هي اللي فيها حياة الواحة العادية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Dakhla_Oasis"
+          ]
+        },
+        {
+          "text": {
+            "en": "A large part of what is known about Dakhla comes out of excavations that are still running: Kellis at Ismant el-Kharab, Amheida, Balat, Bir esh-Shaghala and Deir Abu Metta among them, plus a rock-art survey that has mapped more than 1,300 panels of petroglyphs, from prehistory to the Islamic period, with animals, people, hieroglyphs and Bedouin markings. These are working archaeological sites, not visitor sites: some are fenced, some have a guard, and approaching an open trench is both dangerous and unwelcome.",
+            "ar": "جزء كبير من اللي معروف عن الداخلة جاي من حفريات لسه شغالة: كيليس في إسمنت الخراب، وأمحيدة، وبلاط، وبير الشغالة، ودير أبو مته بينهم، وكمان مسح للفن الصخري رسم أكتر من 1300 لوحة نقوش، من عصور ما قبل التاريخ للعصر الإسلامي، فيها حيوانات وناس وهيروغليفي وعلامات بدوية. دي مواقع أثرية شغالة مش مواقع زوار: بعضها مسيّج وبعضها عليه غفير، والاقتراب من حفرة مفتوحة خطر ومش مرحّب بيه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Dakhla_Oasis"
+          ]
+        },
+        {
+          "text": {
+            "en": "Getting to Dakhla means the oasis road: about 350 kilometres from the Nile, between Farafra to the north and Kharga to the south, and the oasis itself is roughly 80 kilometres across, so a car and a driver are not optional. There is no railway and no airport of any use for a visitor, distances between villages are longer than they look on a map, and the desert between oases is not a place to improvise a route. Check current road and fuel arrangements, carry water, and do not drive the desert tracks at night.",
+            "ar": "الوصول للداخلة معناه طريق الواحات: حوالي 350 كيلومتر من النيل، بين الفرافرة شمال والخارجة جنوب، والواحة نفسها عرضها حوالي 80 كيلومتر، فالعربية والسواق مش رفاهية. مفيش سكة حديد ولا مطار مفيد لزائر، والمسافات بين القرى أطول مما بتبان على الخريطة، والصحرا بين الواحات مش مكان تبتكر فيه طريق. اتأكد من ترتيبات الطريق والبنزين الحالية، وخد مية، وما تسوقش دروب الصحرا بالليل."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Dakhla_Oasis"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -21513,12 +21559,63 @@
         "https://en.wikipedia.org/wiki/Kharga_Oasis"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-12",
     "history": {
-      "en": "Dakhla preserves multiple settlement layers, including Old Kingdom administration at Ayn Asil, the Roman temple of Deir el-Hagar and the historic mud-brick town of al-Qasr. The oasis is a group of settlements, not a single monument from one period.",
-      "ar": "الداخلة فيها طبقات سكن متعددة، منها الإدارة في عين أصيل في الدولة القديمة، ومعبد دير الحجر الروماني، ومدينة القصر التاريخية بالطوب اللبن. الواحة مجموعة تجمعات، مش أثر واحد من عصر واحد.",
+      "en": "Dakhla is the inner oasis, the one furthest from the Nile and the most self-contained of the western oases: a depression about 80 kilometres across, with a string of villages in it and Mut as its modern capital. It is 350 kilometres from the river, between Farafra and Kharga, and the name the oasis carries in Arabic means exactly that, the inner one.\n\nWhat makes it worth a page is that the layers are still inhabited. The old administrative capital was at Balat, the Roman temple sits out on the western edge, and al-Qasr is a fortified medieval town that people still live in, with hieroglyphs from a nearby temple built into its houses. It is the one oasis where you can walk through four thousand years of occupation in a single afternoon, and it is also where a large part of the Western Desert's archaeology is still being dug.",
+      "ar": "الداخلة هي الواحة الداخلية، أبعد الواحات الغربية عن النيل وأكترها قايمة على نفسها: منخفض عرضه حوالي 80 كيلومتر، فيه سلسلة قرى وموط عاصمتها الحديثة. وهي على 350 كيلومتر من النهر، بين الفرافرة والخارجة، والاسم اللي شايلاه بالعربي معناه بالظبط كده، الداخلية.\n\nواللي بيخليها تستاهل صفحة إن الطبقات لسه مسكونة. العاصمة الإدارية القديمة كانت في بلاط، والمعبد الروماني واقف على الحرف الغربي، والقصر بلد محصّنة من العصور الوسطى والناس لسه عايشة فيها، وفي حيطانها أحجار هيروغليفية من معبد قريب. دي الواحة الوحيدة اللي تقدر تمشي فيها أربع تلاف سنة استيطان في بعد ضهر واحد، وهي كمان المكان اللي فيه جزء كبير من آثار الصحرا الغربية لسه بيتحفر.",
       "sources": [
         "https://en.wikipedia.org/wiki/Dakhla_Oasis"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "People have been in Dakhla for a very long time. The human history of the oasis begins in the Pleistocene, when nomadic groups settled here in wetter periods, and specialists think hunter-gatherers began to settle almost permanently around 12,000 years ago, during rare wetter episodes in the Holocene. The water that made it possible is the Nubian Aquifer, the largest body of subterranean water in the world, which sits under the southern Libyan Desert. In the third millennium BC the people living here were probably nomadic and are known as the Sheikh Muftah culture, and the first contacts between pharaonic power and the oases began around 2550 BC.",
+            "ar": "الناس في الداخلة من وقت طويل جدًا. تاريخ الإنسان في الواحة بيبدأ في العصر البليستوسيني، لما جماعات رحّالة استقرت هنا في فترات كان الجو فيها أرطب، والمتخصصين بيفتكروا إن الصيادين الجامعين بدأوا يستقروا بشكل شبه دايم حوالي 12 ألف سنة، في فترات مطر نادرة في الهولوسين. والمية اللي خلّت ده ممكن هي خزان النوبة الجوفي، أكبر كتلة مية جوفية في العالم، اللي قاعد تحت جنوب الصحرا الليبية. وفي الألفية التالتة قبل الميلاد كان اللي عايشين هنا على الأرجح رحّالة ومعروفين بثقافة الشيخ مفتاح، وأول اتصال بين السلطة الفرعونية والواحات بدأ حوالي 2550 قبل الميلاد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Dakhla_Oasis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The oldest archive in the oasis is made of clay. In the late Sixth Dynasty, scribes at Ayn Asil in Balat incised hieratic into clay tablets with a stylus, in the manner of cuneiform, and about five hundred of them have been found in the governor's palace there. They record inventories, name-lists, accounts and roughly fifty letters, which makes them an administrative file rather than a monument: a provincial governor's office keeping track of people, goods and correspondence. The reason they are clay is practical. Dakhla was far from anywhere papyrus was made, so the desert's administrators wrote on what the desert gave them.",
+            "ar": "أقدم أرشيف في الواحة معمول من طين. في أواخر الأسرة السادسة، الكتبة في عين أصيل في بلاط حفروا الهيراطيقي في ألواح طينية بقلم، على طريقة المسمارية، واتلقى منهم حوالي خمسميت لوح في قصر الوالي هناك. وبيسجلوا جرد وقوايم أسماء وحسابات وحوالي خمسين خطاب، وده بيخليهم ملف إداري مش نصب: مكتب والي إقليم بيحسب الناس والبضايع والمراسلات. وسبب إنهم طين عملي. الداخلة كانت بعيدة عن أي مكان بيتعمل فيه ورق بردي، فإداريين الصحرا كتبوا على اللي الصحرا إدتهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Dakhla_Oasis"
+          ]
+        },
+        {
+          "text": {
+            "en": "Deir el-Hagar is the oasis's Roman temple, a sandstone building on the western edge about ten kilometres from al-Qasr. It was erected during the reign of Nero and decorated under Vespasian, Titus and Domitian, and it was dedicated to the Theban triad of Amun-Ra, Mut and Khonsu and also to Seth, the main deity of this region, which is the interesting part: the Egyptian state's gods and the local one shared a sanctuary. The gateway still carries reliefs of a Roman emperor dressed as a pharaoh making offerings to Isis and Osiris, and one wall has the graffiti of a man named Sarapammon with a ram and a baboon.",
+            "ar": "دير الحجر هو معبد الواحة الروماني، مبنى من الحجر الرملي على الحرف الغربي على حوالي عشرة كيلومتر من القصر. اتبنى في عهد نيرون واتزخرف في عهد فسبازيان وتيتوس ودوميتيان، واتهدى لثالث طيبة أمن رع وموت وخنسو وكمان لست، الإله الأساسي في المنطقة، ودي الحتة المهمة: آلهة الدولة المصرية والإله المحلي اتشاركوا معبد واحد. والبوابة لسه عليها نقوش لإمبراطور روماني لابس زي فرعون بيقدم قرابين لإيزيس وأوزوريس، وفي حيطة منهم جرافيتي لواحد اسمه سرابامون مع كبش وقرد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Dakhla_Oasis"
+          ]
+        },
+        {
+          "text": {
+            "en": "Al-Qasr, or Qasr ad-Dakhla, is the reason to come. It is a fortified town built in the twelfth century by the Ayyubids on the remains of a Roman fort in the north-west of the oasis, and it is still lived in: lanes you can walk, houses up to four storeys tall in mud brick, Mamluk and Ottoman work, a mosque called Nasr el-Din, and lintels and wall blocks carved with hieroglyphs that were taken from the ancient Thoth temple at nearby Amheida and built into the houses. The minaret is three storeys and 21 metres high.",
+            "ar": "القصر، أو قصر الداخلة، هو سبب الزيارة. بلد محصّنة اتبنت في القرن الاتناشر على إيد الأيوبيين على بقايا حصن روماني في شمال غرب الواحة، ولسه مسكونة: حواري تتمشي فيها، وبيوت توصل أربع أدوار بالطوب الطيني، وشغل مملوكي وعثماني، وجامع اسمه نصر الدين، وأحجار سواكي وحيطان محفور عليها هيروغليفي اتاخدت من معبد تحوت القديم في أمحيدة القريبة واتحطت في البيوت. والمئذنة تلات أدوار وطولها 21 متر."
+          },
+          "note": {
+            "en": "The dating in the reference page does not quite meet. It says the Ayyubids built the fortified town in the twelfth century, and in the next sentence that the minaret is dated 924 CE, which is earlier than the town it stands in. The page gives no explanation, so the minaret is either older than the walls around it or one of the two dates is wrong; this page states both and does not choose.",
+            "ar": "التأريخ في صفحة المرجع مش متطابق تمامًا. بتقول إن الأيوبيين بنوا البلد المحصّنة في القرن الاتناشر، وفي الجملة اللي بعدها إن المئذنة تاريخها 924 ميلادي، وده أقدم من البلد اللي هي واقفة فيها. والصفحة مابتديش تفسير، فالمئذنة إما أقدم من الحيطة اللي حواليها أو واحد من التاريخين غلط؛ والصفحة دي بتقول الاتنين وما بتختارش."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Dakhla_Oasis"
+          ]
+        },
+        {
+          "text": {
+            "en": "Modern knowledge of Dakhla has a short history and a clear order. Archibald Edmonstone came in 1819, Friedrich Gerhard Rohlfs in 1873 and 1874, and it was not until 1908 that an Egyptologist, Herbert Winlock, looked at the monuments systematically. Ahmed Fakhry began detailed study in the 1950s, and from 1978 the Dakhleh Oasis Project, run by the Royal Ontario Museum and the Society for the Study of Egyptian Antiquities with Monash University from 1979, turned the oasis into one of the most intensively studied places in Egypt, alongside the French institute at Balat and New York University at Amheida. The digging has not stopped: in 2017 five mud-brick tombs about 2,000 years old were found at Bir esh-Shaghala with gilded masks, and in July 2026 an Egyptian mission uncovered a fourth-century Byzantine residential city with a basilica, watchtowers and more than 200 inscribed potsherds.",
+            "ar": "معرفة العصر الحديث بالداخلة تاريخها قصير وترتيبه واضح. أرشيبالد إدمونستون جه سنة 1819، وفريدريش جيرهارد رولفس في 1873 و1874، وماكانش قبل 1908 إن عالم آثار، هربرت وينلوك، بص على الآثار بشكل منظم. وأحمد فخري بدأ الدراسة المفصلة في الخمسينات، ومن 1978 مشروع واحة الداخلة، اللي بيديره متحف أونتاريو الملكي وجمعية دراسة الآثار المصرية ومعاهدة موناش من 1979، حوّل الواحة لواحدة من أكتر الأماكن المدروسة في مصر، جنب المعهد الفرنساوي في بلاط وجامعة نيويورك في أمحيدة. والحفر ما وقفش: في 2017 اتلقت خمس مقابر طوب طيني عمرها حوالي 2000 سنة في بير الشغالة بأقنعة مذهّبة، وفي يوليو 2026 بعثة مصرية كشفت مدينة سكنية بيزنطية من القرن الرابع فيها بازيليكا وأبراج مراقبة وأكتر من 200 شقفة مكتوبة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Dakhla_Oasis"
+          ]
+        }
       ]
     },
     "eat": [
