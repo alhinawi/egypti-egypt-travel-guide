@@ -21273,18 +21273,155 @@
   },
   "qena": {
     "history": {
-      "en": "Qena was known in antiquity by names including Kaine and Maximianopolis. The modern governorate capital on the east bank of the Nile continues a regional urban history distinct from the temple complex at nearby Dendera.",
-      "ar": "قنا اتعرفت قديمًا بأسامي منها كايني ومكسيميانوبوليس. عاصمة المحافظة الحديثة على البر الشرقي للنيل مكملة تاريخ عمراني إقليمي، وده مختلف عن مجمع المعابد في دندرة القريبة.",
+      "en": "Qena is a working Nile-valley city on the east bank, the capital of its governorate and the place where the river makes its sharpest turn in Upper Egypt while a dry valley opens east towards the Red Sea. Its standing has never come from ruins of its own: the ancient town lies under the streets, the temples that made the name famous stand across the water, and what gives the city its character is a saint's shrine in the middle of it, the cane fields around it and the clay in the cliffs above it.",
+      "ar": "قنا بلد شغالة على البر الشرقي للنيل، عاصمة محافظتها، والمكان اللي النهر بيلف فيه أشد لفة له في الصعيد وفي نفس الوقت وادي جاف بيتفتح ناحية الشرق على البحر الأحمر. مكانتها عمرها ما جات من أطلال ليها: البلد القديم تحت الشوارع، والمعابد اللي خلت الاسم مشهور واقفة على البر التاني، واللي بيدي المدينة طبعها هو مقام ولي في نصها، وزرع القصب حواليها، والطين اللي في الجبل فوقها.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Qena"
+        "https://en.wikipedia.org/wiki/Qena",
+        "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us",
+        "https://awkafonline.gov.eg/about/mosques/67/%D9%85%D8%B3%D8%AC%D8%AF-%D8%B3%D9%8A%D8%AF%D9%8A-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A6%D9%8A",
+        "https://muslimmaps.app/egypt/places/grave-of-abd-al-rahim-al-qinawi",
+        "https://www.mdpi.com/2078-2489/14/4/249"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The names come in layers and none of them is local. Greek speakers called the town Kaine, new, and Latin writers carried it as Caene; in the Roman period it appears as Maximianopolis, a name that belongs to the imperial house rather than to anything the town did. The older Egyptian name behind the place is usually given as Shabt, and the reference page prints the hieroglyphic spelling of it; that identification is Henri Gauthier's, made from name lists rather than from an inscription dug up in the town, so it is a scholar's argument and not a certainty. What people say in the street is Gena, with the hard Egyptian g, and the written Arabic Qina is the same word dressed for paper.",
+            "ar": "الأسماء جاية طبقات، ومفيش واحد منهم محلي. اليونانيين سموا البلد كايني، يعني الجديدة، واللاتين كتبوها كايني كمان، وفي العهد الروماني بانت باسم مكسيميانوبوليس، وده اسم بيتنسب لبيت الإمبراطور مش لحاجة البلد عملتها. والاسم المصري القديم اللي ورا المكان بيتقال عليه شابت، والصفحة المرجعية طابعة هجايته بالهيروغليفي؛ والتطابق ده بتاع هنري جوتييه، وصله من قوايم الأسماء مش من نقش اتلقى في البلد، فهو رأي عالم مش حقيقة مؤكدة. واللي الناس بتقوله في الشارع هو جينا بالجيم المصري، والمكتوب في الورق قنا هو نفس الكلمة ملبّسة للقراية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Qena"
+          ]
+        },
+        {
+          "text": {
+            "en": "The city's reason for existing is a piece of geography. At Qena the Nile swings east and then south again in the bend that carries the town's name, and opposite the town the floor of the Eastern Desert opens into Wadi Qena, a broad dry valley running north for a long way between the limestone plateau and the Red Sea hills. That gap is the shortest way from the valley to the sea, so the desert road east has always gone through here. The state information service records a Roman fort and station at al-Hayta on the old road between Qena and Abu Shaara on the coast, one of the chain of garrisons that guarded the crossing, while the older Qift to Quseir road left from Qift further south. The asphalt to Safaga follows the same logic, and the town's modern prosperity rests on it.",
+            "ar": "سبب وجود البلد كله حاجة في الجغرافيا. عند قنا النيل بيلف شرق وبعدين يرجع جنوب تاني في اللفة اللي شايلة اسم البلد، وقصاد البلد أرض الصحراء الشرقية بتتفتح على وادي قنا، وادي جاف عريض ماشي ناحية الشمال مسافة طويلة بين الهضبة الجيرية وجبال البحر الأحمر. الفتحة دي أقصر طريق من الوادي للبحر، فالطريق الصحراوي شرق عمره ما عدّى إلا من هنا. وجهة الاستعلامات المصرية بتسجل حصن ومحطة رومانية في الحيتا على الطريق القديم بين قنا وأبو شعرا على الساحل، واحد من سلسلة حصون كانت بتحرس العدية، وطريق قفط القصير الأقدم كان بيطلع من قفط تحت بشوية. والأسفلت اللي رايح سفاجا ماشي على نفس المنطق، ورخاء البلد الحديث قايم عليه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Qena",
+            "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us",
+            "https://www.mdpi.com/2078-2489/14/4/249"
+          ]
+        },
+        {
+          "text": {
+            "en": "The man the city is now inseparable from was not from here. Abd al-Rahim al-Qenawi was born in Targha, in the hills behind Ceuta in what is now Morocco, into a family that traced itself back to Husayn; he memorised the Quran as a child and was teaching and giving rulings before he was out of his teens. He went east to Mecca, and on the way home was pulled into Upper Egypt, first to Qus and then to Qena, where the Awqaf Ministry's account has him settling on the strength of visions and the Ayyubid prince of the day installing him as the town's shaykh. He taught there until his death in his seventies, his students buried him where he had taught, and Upper Egypt still calls him the lion of the south. The name he carries is simply the name of the town that adopted him.",
+            "ar": "الراجل اللي المدينة بقت متلزقة بيه مش من هنا. عبد الرحيم القنائي اتولد في ترغا، في الجبال ورا سبتة في المغرب اللي هو دلوقتي، في عيلة بترجع نسبها لحسين؛ حفظ القرآن صغير وكان بيعلم ويفتقي قبل ما يخرج من سن المراهقة. وراح الشرق لمكة، وفي رجوعه اتشد للصعيد، الأول لقوص وبعدين لقنا، وروايه وزارة الأوقاف بتقول إنه استقر هناك على حسب رؤى شافها، وإن الأمير الأيوبي بتاع الوقت نزّله شيخ على البلد. علّم هناك لحد ما مات وهو في السبعينات من عمره، وتلاميذه دفنوه في المكان اللي كان بيعلم فيه، والصعيد لسه بيسموه أسد الجنوب. والاسم اللي شايله هو ببساطة اسم البلد اللي تبنّته."
+          },
+          "source_urls": [
+            "https://awkafonline.gov.eg/about/mosques/67/%D9%85%D8%B3%D8%AC%D8%AF-%D8%B3%D9%8A%D8%AF%D9%8A-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A6%D9%8A",
+            "https://muslimmaps.app/egypt/places/grave-of-abd-al-rahim-al-qinawi"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mosque over his tomb is the biggest building in the town and the reason crowds arrive. Its first building is dated inconsistently even in official accounts: the Awqaf Ministry puts the first mosque sixty years before the saint's death, which would have made him a child, and the state information service says it was built after he died. The fabric standing now is not in dispute. It was rebuilt in the reign of King Farouk and enlarged between 2002 and 2006 to a prayer hall of about two thousand square metres, with four iwans around a courtyard, a pair of columns in front of each, the qibla iwan on the east as the largest, the minaret at the south-east corner and the domed tomb chamber in the north. Both dates for the first building are printed here as the two official pages print them.",
+            "ar": "الجامع اللي على ضريحه أكبر مبني في البلد وهو سبب الزحمة. وأول بناء فيه متأرخ بشكل مش متفق عليه حتى في الكلام الرسمي: وزارة الأوقاف بتحط أول جامع ستين سنة قبل وفاة الولي، وده كان هيخليه عيل صغير، وجهة الاستعلامات بتقول إنه اتبنى بعد ما مات. أما المبني الواقف دلوقتي فمفيش عليه خلاف. اتبنى من جديد في عهد الملك فاروق سنة 1948 واتوسّع بين 2002 و2006 لحد ما المصلى بقى حوالي ألفين متر مربع، بأربع إيوانات حوالين صحن، وقصاد كل واحد عمودين، وإيوان القبلة في الشرق هو الأكبر، والمئذنة في الركن الجنوبي الشرقي، وغرفة الضريح اللي عليها قبة في الشمال. والتاريخين بتوع أول بناء مكتوبين هنا زي ما الصفحتين الرسميتين كتبوهم."
+          },
+          "source_urls": [
+            "https://awkafonline.gov.eg/about/mosques/67/%D9%85%D8%B3%D8%AC%D8%AF-%D8%B3%D9%8A%D8%AF%D9%8A-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A6%D9%8A",
+            "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us"
+          ]
+        },
+        {
+          "text": {
+            "en": "Every year the square in front of that mosque fills for his mawlid, and the town changes shape for a fortnight. It runs from the first of Sha'ban to the middle of the month, with the closing night around the fourteenth; the Awqaf Ministry gives those dates, and the Cairo press puts the crowd in the hundreds of thousands, arriving from every governorate. A British official who catalogued Egypt's saints' days in the 1940s called it one of the leading moulids of the country and, among provincial feasts, second only to Tanta's. The programme is the usual Upper Egyptian one at a larger scale: processions, dhikr circles, stick-fighting matches, horse displays, and stalls selling sweets and toys to families who have come to sleep in the square.",
+            "ar": "كل سنة الميدان اللي قصاد الجامع ده بيتزحم عشان مولده، والبلد بتتغير شكلها اسبوعين. المولد بيبدأ من أول شعبان لحد نص الشهر، والليلة الختامية حوالي الرابع عشر؛ وزارة الأوقاف بتدي التواريخ دي، والصحافة المصرية بتحط العدد بالمئات من الألوف جايين من كل المحافظات. وموظف إنجليزي عمل كتالوج لأعياد الأولياء في مصر في الأربعينات وصفه بأنه من أكبر الموالد في البلد، وبين موالد الأقاليم التاني بعد مولد طنطا بس. والبرنامج هو نفسه بتاع الصعيد بس بمقاس أكبر: مواكب، وحلقات ذكر، ومباريات تحطيب، وعروض خيل، وبسطات بتبيع حلويات ولعب لعيال جايين يناموا في الميدان."
+          },
+          "source_urls": [
+            "https://awkafonline.gov.eg/about/mosques/67/%D9%85%D8%B3%D8%AC%D8%AF-%D8%B3%D9%8A%D8%AF%D9%8A-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A6%D9%8A",
+            "https://archive.org/stream/McGillLibrary-rbsc_isl_moulids-egypt_BP1893M31941-19744/rbsc_isl_moulids-egypt_BP1893M31941_djvu.txt",
+            "https://gate.ahram.org.eg/daily/news/204121/1179/854200/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9/%D9%85%D8%B9-%D8%B9%D9%88%D8%AF%D8%A9-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D9%84%D9%85%D8%B3%D8%AC%D8%AF%D9%87-%D9%88%D8%B6%D8%B1%D9%8A%D8%AD%D9%87-%D9%81%D9%89-%D9%82%D9%86%D8%A7%D8%B3%D9%8A%D8%B1%D8%A9-%D8%B3%D9%8A%D8%AF%D9%89-%D8%B9%D8%A8%D8%AF%D8%A7%D8%B1%D8%AD.aspx"
+          ]
+        },
+        {
+          "text": {
+            "en": "The city earns its living from cane, clay and the desert road, and it has never pretended otherwise. The governorate comes first in Egypt for sugar cane and for tomatoes, bananas, sesame and hibiscus, cane takes most of its cultivated land, and its sugar factories account for a majority of the country's sugar. The clay is the older industry: the marl beds in the cliffs above the town have been dug out for pottery since before the pharaohs, and the porous water jars fired from them were in every Egyptian kitchen before refrigeration. The aluminium complex at Nag Hammadi and two industrial zones added factory work to the fields, and the university campus added students. This is a provincial capital that makes things, and it looks and sounds like one.",
+            "ar": "البلد بتاكل عيش من القصب والطين والطريق الصحراوي، وعمرها ما ادّعت غير كده. المحافظة الأولى في مصر في قصب السكر وفي الطماطم والموز والسمسم والكركديه، والقصب واخد معظم الأرض المزروعة، ومصانع السكر بتاعتها بتطلع أغلبية سكر البلد. والطين هو الصنعة الأقدم: طبقات الطفلة في الجبل اللي فوق البلد بتتقلع للفخار من قبل الفراعنة، والقلل المسامية اللي بتتحرق منها كانت في كل مطبخ مصري قبل التلاجات. ومجمع الألومنيوم في نجح حمادي ومنطقتين صناعيتين زوّدوا شغل المصانع على الزرع، وفرع الجامعة زوّد الطلبة. دي عاصمة محافظة بتصنع حاجات، وشكلها وصوتها كده فعلًا."
+          },
+          "source_urls": [
+            "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us",
+            "https://en.wikipedia.org/wiki/Qena"
+          ]
+        },
+        {
+          "text": {
+            "en": "Qena's own moment in the record is a fight with the French. The governorate's national day falls on the third of March and commemorates the village of Baroud, where the people of the region stood up to Napoleon's army; the state information service gives 1801 for the victory and 1799 for the battle in the same paragraph, and both years are printed here as they are printed there. What is not in doubt is that the French held Upper Egypt for a few years, that the occupation was resisted in the villages and not only in Cairo, and that Qena keeps the memory as a public holiday rather than as a monument. There is nothing to visit for it, which is itself worth knowing before you go looking.",
+            "ar": "لحظة قنا المسجلة هي خناقة مع الفرنساويين. اليوم القومي للمحافظة بييجي في تالت مارس وبيحيي قرية بارود، اللي أهل المنطقة وقفوا فيها قصاد جيش نابليون؛ وجهة الاستعلامات بتدي 1801 للنصر و1799 للمعركة في نفس الفقرة، والسنتين مكتوبين هنا زي ما هما مكتوبين هناك. واللي مش محل شك إن الفرنساويين قعدوا في الصعيد كام سنة، وإن المقاومة كانت في القرى مش في القاهرة بس، وإن قنا حافظت على الذكرى كعيد رسمي مش كنصب تذكاري. ومفيش حاجة تتزار عشانها، وده في نفسه يستاهل تعرفه قبل ما تدور عليها."
+          },
+          "source_urls": [
+            "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "The governorate capital near the great bend in the Nile.",
-      "ar": "عاصمة المحافظة قرب انحناءة النيل الكبيرة.",
+      "en": "Qena is a town to visit for a working shrine, a river bend and a craft rather than for ruins: the ancient city is under the streets, nothing of it is on show, and the temples people associate with the name stand across the water at Dendera.",
+      "ar": "قنا بلد تتزار عشان مقام شغال وانحناءة نهر وحرفة أكتر من الأطلال: المدينة القديمة تحت الشوارع ومفيش منها حاجة معروضة، والمعابد اللي الناس بتربط الاسم بيها واقفة على البر التاني في دندرة.",
       "sources": [
         "https://en.wikipedia.org/wiki/Qena",
-        "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us"
+        "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us",
+        "https://awkafonline.gov.eg/about/mosques/67/%D9%85%D8%B3%D8%AC%D8%AF-%D8%B3%D9%8A%D8%AF%D9%8A-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A6%D9%8A",
+        "https://muslimmaps.app/egypt/places/grave-of-abd-al-rahim-al-qinawi",
+        "https://www.mdpi.com/2078-2489/14/4/249",
+        "https://doi.org/10.1016/j.ejrs.2021.11.005",
+        "https://www.elbalad.news/5342414",
+        "https://en.wataninet.com/features/will-garagos-pottery-survive-the-hard-times/16402/",
+        "https://moodle.unifr.ch/pluginfile.php/1096235/mod_resource/content/1/Nicholson%2C%20P.T.%20Pottery%20Production.%2009.09.2009.pdf",
+        "https://gate.ahram.org.eg/daily/news/204121/1179/854200/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9/%D9%85%D8%B9-%D8%B9%D9%88%D8%AF%D8%A9-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D9%84%D9%85%D8%B3%D8%AC%D8%AF%D9%87-%D9%88%D8%B6%D8%B1%D9%8A%D8%AD%D9%87-%D9%81%D9%89-%D9%82%D9%86%D8%A7%D8%B3%D9%8A%D8%B1%D8%A9-%D8%B3%D9%8A%D8%AF%D9%89-%D8%B9%D8%A8%D8%AF%D8%A7%D8%B1%D8%AD.aspx"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Get the geography straight before anything else. The town you walk in is the ancient town: Kaine is under these streets, nobody has opened it as a monument, and there is no archaeological park here to buy a ticket for. Dendera, the temple complex that brings most visitors to this stretch of the river, is on the west bank and is a separate entry in this guide; the state information service puts it about five kilometres from the city. The shrine, the market streets and the corniche are all inside the built-up town, close enough to walk between. Check the current position on opening and access before you build a day around any of it.",
+            "ar": "رتّب الجغرافيا في دماغك قبل أي حاجة. البلد اللي بتمشي فيها هي البلد القديمة: كايني تحت الشوارع دي، ومحدش فتحها كنصب، ومفيش هنا حديقة أثرية تشتري لها تذكرة. ودندرة، مجمع المعابد اللي بيجيب معظم الزوار للحتة دي من النهر، على البر الغربي ومكتوبة في الدليل ده لوحدها؛ وجهة الاستعلامات بتحطها على حوالي خمس كيلومتر من المدينة. والمقام وشوارع السوق والكورنيش كلهم جوه البلد المبني، قريبين من بعض مشي. وراجع الوضع الحالي للفتح والدخول قبل ما تبني يوم على أي حاجة منهم."
+          },
+          "source_urls": [
+            "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us",
+            "https://en.wikipedia.org/wiki/Qena"
+          ]
+        },
+        {
+          "text": {
+            "en": "Go into the mosque on the main square, and go in as a visitor to a working place of prayer rather than to a monument. Four iwans open onto a courtyard, each fronted by a pair of columns, the largest facing the qibla on the east side; the minaret stands at the south-east corner; the domed chamber in the north holds the tomb, with two of his companions buried at the door. The building you see is a twentieth-century reconstruction enlarged in the 2000s, so you are reading the plan of a saint's mosque rather than medieval stone. Dress modestly, take your shoes off at the threshold, keep your voice down, and step aside when the rows form.",
+            "ar": "ادخل الجامع اللي في الميدان الرئيسي، وادخل كزائر في مكان صلاة شغال مش كنصب تتفرج عليه. أربع إيوانات بتفتح على صحن، وقصاد كل واحد منهم عمودين، وأكبرها اللي على القبلة في الناحية الشرقية؛ والمئذنة واقفة في الركن الجنوبي الشرقي؛ والغرفة اللي عليها قبة في الشمال فيها الضريح، وعلى الباب اتدفن اتنين من أصحابه. والمبني اللي بتشوفه إعادة بناء من القرن العشرين اتوسّع في الألفينات، فاللي بتقراه هو تخطيط جامع ولي مش حجر من العصور الوسطى. البس محتشم، واقلع جزمتك عند الباب، واخفض صوتك، وابعد عن الطريق لما الصفوف تتكوّن."
+          },
+          "source_urls": [
+            "https://awkafonline.gov.eg/about/mosques/67/%D9%85%D8%B3%D8%AC%D8%AF-%D8%B3%D9%8A%D8%AF%D9%8A-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A6%D9%8A",
+            "https://muslimmaps.app/egypt/places/grave-of-abd-al-rahim-al-qinawi"
+          ]
+        },
+        {
+          "text": {
+            "en": "If your visit lands in Sha'ban, the mawlid is the thing you will remember and the thing that will inconvenience you. The square fills for the first fortnight of the month and the closing night is around the middle of it; crowds run into the hundreds of thousands, and hotels and the streets around the mosque fill with them. Expect processions, dhikr, stick-fighting and horse displays, and stalls selling sweets and toys. It is a religious festival with a fair attached, not a show put on for visitors: ask before you photograph anyone, keep out of the way of the processions, and do not plan to move quickly through the centre on the closing nights.",
+            "ar": "لو زيارتك وقعت في شعبان، المولد هو اللي هتفضل فاكره وهو اللي هيزعّجك. الميدان بيتزحم أول اسبوعين من الشهر والليلة الختامية حوالي نصه؛ والعدد بيوصل مئات الألوف، والفنادق والشوارع حوالين الجامع بتتملي بيهم. استنى مواكب وذكر وتحاتيب وعروض خيل، وبسطات بتبيع حلويات ولعب. ده مولد ديني معاه سوق، مش عرض معمول للزوار: اسأل قبل ما تصور حد، وابعد عن طريق المواكب، وما تخططش تتحرك بسرعة في نص البلد في الليالي الختامية."
+          },
+          "source_urls": [
+            "https://awkafonline.gov.eg/about/mosques/67/%D9%85%D8%B3%D8%AC%D8%AF-%D8%B3%D9%8A%D8%AF%D9%8A-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A6%D9%8A",
+            "https://gate.ahram.org.eg/daily/news/204121/1179/854200/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9/%D9%85%D8%B9-%D8%B9%D9%88%D8%AF%D8%A9-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D9%84%D9%85%D8%B3%D8%AC%D8%AF%D9%87-%D9%88%D8%B6%D8%B1%D9%8A%D8%AD%D9%87-%D9%81%D9%89-%D9%82%D9%86%D8%A7%D8%B3%D9%8A%D8%B1%D8%A9-%D8%B3%D9%8A%D8%AF%D9%89-%D8%B9%D8%A8%D8%AF%D8%A7%D8%B1%D8%AD.aspx"
+          ]
+        },
+        {
+          "text": {
+            "en": "Walk the corniche in the last hour of the day. The bend is what you are looking at: the river comes down from the north, turns east and then south again here, and the geomorphologists who study it still describe its formation as not fully understood, which is why the Qena Bend has its own literature. Look east from the water and you see the mouth of Wadi Qena between the limestone plateau and the red hills, and the strip of cane and banana the river pays for. The promenade is where the town takes its own air in the evening, and it is the cheapest hour in Qena.",
+            "ar": "اتمشى على الكورنيش في آخر ساعة في النهار. اللفة هي اللي بتتفرج عليها: النهر جاي من الشمال وبيلف شرق وبعدين يرجع جنوب تاني هنا، وأهل العلم اللي بيدرسوه لسه بيقولوا إن تكوّنه مش مفهوم بالكامل، وعشان كده لفة قنا ليها كلام مكتوب لوحدها. بُص شرق من الماية هتشوف فتحة وادي قنا بين الهضبة الجيرية والجبال الحمرا، والشريط بتاع القصب والموز اللي النهر دافع تمنه. والكورنيش هو المكان اللي البلد بتاخد فيه هواها بالليل، وهو أرخص ساعة في قنا."
+          },
+          "source_urls": [
+            "https://www.mdpi.com/2078-2489/14/4/249",
+            "https://doi.org/10.1016/j.ejrs.2021.11.005"
+          ]
+        },
+        {
+          "text": {
+            "en": "The craft to go looking for is pottery, and it is not in the centre. Potters work in villages around the governorate rather than on the main square, and the raw material comes out of the cliffs: the marl beds above the town are cut like rock, broken up and soaked before the wheel. What they make best is the qulla, the unglazed porous jar that cools water by evaporation, once in every Egyptian kitchen and now mostly sold to molasses makers and to people who do not trust plastic. The trade has shrunk hard against fridges and machine-made imitations, so the workshops that remain sell from their yards: ask before you turn up, buy something if you are shown round, and check the current position on which workshops are taking visitors.",
+            "ar": "الحرفة اللي تدور عليها هي الفخار، وهي مش في النص. الفخارين بيشتغلوا في قرى حوالين المحافظة مش في الميدان الرئيسي، والخامة بتطلع من الجبل: طبقات الطفلة اللي فوق البلد بتتقطع زي الصخر وتتكسر وتتنقع قبل الدولاب. وأحسن حاجة بيعملوها هي القلة، الجرة المسامية من غير جليز اللي بتبرّد الماية بالتبخير، وكانت زمان في كل مطبخ في مصر ودلوقتي أكتر اللي بيشتريها بتوع العسل الأسود والناس اللي ما بتثقش في البلاستيك. والحرفة خفت جامد قصاد التلاجات والتقليد بتاع المصانع، فالورش اللي فاضلة بتبيع من حوشها: اسأل قبل ما تروح، واشتري حاجة لو لفّوك في الورشة، وراجع الوضع الحالي عن الورش اللي بتقبل زوار."
+          },
+          "source_urls": [
+            "https://www.elbalad.news/5342414",
+            "https://en.wataninet.com/features/will-garagos-pottery-survive-the-hard-times/16402/",
+            "https://moodle.unifr.ch/pluginfile.php/1096235/mod_resource/content/1/Nicholson%2C%20P.T.%20Pottery%20Production.%2009.09.2009.pdf"
+          ]
+        }
       ]
     },
     "wear": [
@@ -21323,7 +21460,7 @@
         "https://en.wikipedia.org/wiki/Qena"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-13",
     "eat": [
       {
         "name": {
