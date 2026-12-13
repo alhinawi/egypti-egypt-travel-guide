@@ -6333,11 +6333,15 @@
           "precision_note": "Encyclopedia feature point, not necessarily an entrance or routing destination."
         },
         "summary": {
-          "en": "A Delta town with ancient roots and later religious heritage.",
-          "ar": "مدينة في الدلتا جذورها قديمة، وليها تراث ديني من فترات تانية.",
+          "en": "Samannud has no ancient monument to visit: the temple is in museums, the pharaohs' capital is under the streets, and what is left to see is a Delta town of churches and fields with a river bank and a market.",
+          "ar": "سمنود مفيش فيها أثر قديم تتزار: المعبد في المتاحف، وعاصمة الفراعنة تحت الشوارع، واللي فاضل تشوفه بلد دلتاوية فيها كنايس وزرع، وبر نهر وسوق.",
           "sources": [
             "https://en.wikipedia.org/wiki/Samannud",
-            "https://sis.gov.eg/Story/181712/Gharbia-Governorate?lang=en-us"
+            "https://sis.gov.eg/Story/181712/Gharbia-Governorate?lang=en-us",
+            "https://doi.org/10.1177/030751339908500105",
+            "https://ccdl.claremont.edu/digital/collection/cce/id/1700/",
+            "https://art.thewalters.org/object/22.119/",
+            "https://art.thewalters.org/object/22.5/"
           ]
         }
       }

@@ -16399,18 +16399,142 @@
   },
   "samannud": {
     "history": {
-      "en": "Known in classical antiquity as Sebennytos, Samannud is a Delta city with roots in ancient Egypt. Its modern streets occupy a place with a much longer settlement history than the present buildings alone suggest.",
-      "ar": "سمنود اتعرفت في العصور الكلاسيكية باسم سبنيتوس، وهي مدينة دلتاوية جذورها راجعة لمصر القديمة. شوارعها الحديثة موجودة في مكان تاريخه السكني أقدم بكتير من المباني الحالية.",
+      "en": "Samannud is a Delta market town with a capital city's past and a village's present. It was the seat of the last dynasty of native pharaohs and the home town of the priest whose king list is still how the world counts the kings of Egypt; the temple that stood here is now a set of blocks in museums, and the branch of the Nile that made the city has silted up. What remains is a working town in the middle of the Delta with a long Christian history, a handful of churches, and fields on every side.",
+      "ar": "سمنود بلد سوق في الدلتا ليها ماضي عاصمة وحاضر قرية. كانت مقر آخر أسرة من الفراعنة المصريين، وبلد الكاهن اللي لسته للملوك لسه هي الطريقة اللي العالم بيعد بيها ملوك مصر؛ والمعبد اللي كان هنا بقى شوية بلوكات في متاحف، وفرع النيل اللي عمل المدينة اطمّى. واللي فاضل بلد شغالة في نص الدلتا ليها تاريخ مسيحي طويل وكام كنيسة وزرع على كل ناحية. ومفيش فيها حاجة واقفة تحكي الحكاية دي، فالحكاية لازم تروح بيها معاك.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Samannud"
+        "https://en.wikipedia.org/wiki/Samannud",
+        "https://en.wikipedia.org/wiki/Manetho",
+        "https://doi.org/10.1177/030751339908500105",
+        "https://ccdl.claremont.edu/digital/collection/cce/id/1700/",
+        "https://art.thewalters.org/object/22.119/",
+        "https://art.thewalters.org/object/22.5/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The name is the oldest thing the town still carries. In Egyptian it was Tjebnetjer, city of the sacred calf, written with the sign for god and the sign for town, and the Copts kept it as Djemnouti, which is close to what people say today. The Greeks heard it as Sebennytos and used that for the whole district, the Sebennyte nome, of which the city was the capital, the twelfth of Lower Egypt. The city stood on the Sebennytic branch of the Nile, and that branch is the part of the story that ended: it silted up, the water moved, and a port that had its own arm of the river is now an inland town.",
+            "ar": "الاسم هو أقدم حاجة البلد لسه شايلاها. بالمصري كان تجبنتر، مدينة العجل المقدس، ومكتوب بعلامة الإله وعلامة البلد، والأقباط حافظوا عليه جمنوتي، وهو قريب من اللي الناس بتقوله النهارده. واليونانيين سمعوه سبنيتوس واستعملوه لكل الناحية، إقليم سبنيتوس، اللي المدينة كانت عاصمته، وهو الإقليم الاتناشر في الوجه البحري. والمدينة كانت واقفة على فرع النيل السبنيتي، والفرع ده هو الجزء اللي قصته خلصت: اطمّى، والماية اتنقلت، ومينا كان ليه فرع نيل بنفسه بقى بلد جوّه البر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Samannud"
+          ]
+        },
+        {
+          "text": {
+            "en": "For one generation this was the capital of Egypt. The Thirtieth Dynasty, the last family of native kings, had its seat at Sebennytos, and its last ruler, Nectanebo II, was a son of the town; when the Persians came back and then Alexander's generals took the country, the capital moved and the Delta city went back to being a district town. The dynasty left one thing that can still be measured: the temple of Onuris-Shu, the god of war and air, and his lioness-headed consort Mehyet, which was built between the Thirtieth Dynasty and the early Ptolemaic period, on the strength of the reliefs that survive from it.",
+            "ar": "لمدة جيل واحد كانت دي عاصمة مصر. الأسرة التلاتين، آخر أسرة من الملوك المصريين، كان مقرها في سبنيتوس، وآخر حكامها نختنبو التاني كان ابن البلد؛ ولما الفرس رجعوا وبعدين قواد إسكندر خدوا البلد، العاصمة اتنقلت ومدينة الدلتا رجعت بلد مركز. والأسرة سيبت حاجة واحدة لسه بتتقاس: معبد أنحور شو، إله الحرب والهوا، ومراته ميهيت اللي راسها راس لبؤة، اللي اتبنى بين الأسرة التلاتين وأول العهد البطلمي، على حسب النقوش اللي فاضلة منه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Samannud",
+            "https://doi.org/10.1177/030751339908500105"
+          ]
+        },
+        {
+          "text": {
+            "en": "The town's most influential son never built anything here. Manetho was a priest from Sebennytos who, in the first years of Ptolemaic rule, wrote a history of Egypt in Greek, the Aegyptiaca, for a Greek-speaking court that wanted to know what it had taken over. The work is lost: everything known of it comes from fragments quoted by later writers, and even the length and the shape of it are argued over. What survived is the frame. Manetho grouped the kings into dynasties and gave each a length of reign, and although Egyptologists have spent two centuries correcting him, the thirty dynasties and the numbers are still how the subject is organised. Every museum label that says Eighteenth Dynasty is using his scheme.",
+            "ar": "أشهر ابن للبلد عمره ما بنى فيها حاجة. مانيتون كان كاهن من سبنيتوس، وفي أول سنين الحكم البطلمي كتب تاريخ مصر باليوناني، اسمه إيجيبتياكا، لبلاط بيتكلم يوناني وكان عايز يعرف هو خد إيه. والكتاب ضاع: كل اللي معروف عنه جاي من شذرات نقلها كتاب بعده، وحتى طوله وشكله عليهم خلاف. واللي فضل هو الإطار. مانيتون قسّم الملوك أسرات وأدا كل واحدة مدة حكم، ومع إن علماء المصريات صرفوا قرنين يصححوه، التلاتين أسرة والأرقام لسه هي الطريقة اللي الموضوع منظم بيها. وكل لافتة في متحف بتقول الأسرة التمنتاشر بتستعمل نظامه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Manetho",
+            "https://en.wikipedia.org/wiki/Samannud"
+          ]
+        },
+        {
+          "text": {
+            "en": "The temple itself is best seen in Baltimore. A survey of the reliefs from the temple of Onuris-Shu at Samannud, published in the Journal of Egyptian Archaeology, records that they had recently been rehoused by the antiquities service, and that the remains include uninscribed pieces such as palmiform capitals, which is what is left of a sanctuary that has been destroyed. Two of the best blocks went abroad long ago and are in the Walters Art Museum: a temple relief of Nectanebo II, cut about the middle of the fourth century before Christ, showing gods carrying offering trays with the king's cartouches, and a corner block of red granite with Ptolemy the second before Onuris-Shu and Mehyet, the two patron deities of the town. The Walters gives Samannud as the place of origin of both.",
+            "ar": "المعبد نفسه أحسن مكان تشوفه فيه بالتيمور. مسح للنقوش بتاعة معبد أنحور شو في سمنود، اتنشر في مجلة الجمعية المصرية للآثار، بيسجل إنها كانت اتخزنت من جديد على إيد مصلحة الآثار، وإن الباقي فيه قطع من غير كتابة زي تيجان الأعمدة على شكل النخيل، وده اللي فاضل من مقدس اتهد. وأحسن بلوكين طلعوا بره من زمان وهما في متحف والترز: نقش معبد لنختنبو التاني، مقطوع في حدود نص القرن الرابع قبل الميلاد، فيه آلهة شايلة صواني قرابين وعليها خراطيش الملك، وبلوكة ركن من الجرانيت الأحمر عليها بطلميوس التاني قصاد أنحور شو وميهيت، إلهي البلد. والمتحف بيدي سمنود مكان الأصل للاتنين."
+          },
+          "source_urls": [
+            "https://doi.org/10.1177/030751339908500105",
+            "https://art.thewalters.org/object/22.119/",
+            "https://art.thewalters.org/object/22.5/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Christian history here is older and longer than the pharaonic one is famous. Athanasius reported a Melitian bishop in the town in the year 325, and the city turns up often in the early martyr stories; one of them has Saint Anub passing through on his way from Atrib and finding the churches pulled down and a temple built in their place, and by the time the Synaxarion was put together his body was kept here. There is still a church of Anub in Samannud. The bishopric went quiet after the Arab conquest, with the first bishop attested again only in the early eighth century, and the encyclopedia entry suggests that the strength of two rival factions in the Delta at that time is part of why the town drops out of Coptic Orthodox literature for a while. Three Coptic patriarchs came from Samannud: John the third, Cosmas the second and John the fifth.",
+            "ar": "التاريخ المسيحي هنا أقدم وأطول من اللي المدينة مشهورة بيه من العهد الفرعوني. أثناسيوس سجل أسقف ميليتي في البلد سنة 325، والمدينة بتظهر كتير في حكايات الشهداء الأولى؛ واحدة منهم بتحكي إن القديس أنوب عدّى عليها وهو جاي من أتريب ولقى الكنايس مهدودة ومعبد مبني مكانها، ووقت ما اتجمع السنكسار كان جسمه محفوظ هنا. ولسه فيه كنيسة لأنوب في سمنود. والأسقفية هديت بعد الفتح العربي، وأول أسقف مسجل تاني كان في أول القرن التامن، ومدخل الموسوعة بيقول إن قوة فئتين متنافستين في الدلتا وقتها جزء من سبب غياب البلد عن الأدب القبطي الأرثوذكسي فترة. وتلات بطاركة أقباط جايين من سمنود: يوحنا التالت وقزمان التاني ويوحنا الخامس."
+          },
+          "source_urls": [
+            "https://ccdl.claremont.edu/digital/collection/cce/id/1700/",
+            "https://en.wikipedia.org/wiki/Samannud"
+          ]
+        },
+        {
+          "text": {
+            "en": "The town's other famous churchman is the reason a Delta bishopric appears in the history of the Coptic language. John, bishop of Samannud from 1235 to 1257, was a writer: he copied manuscripts, composed hymns and wrote grammatical works, and he is the author of the first Coptic grammar and of a Coptic-Arabic dictionary arranged like a ladder, which is what its title means. In a century when Coptic was losing ground to Arabic, that was a rescue operation, and the scholars who work on the subject call him the founder of Coptic philology. It is a strange and rather good thing about this town that its two most quoted sons are a pagan priest who wrote in Greek and a Christian bishop who wrote grammars of a dying language.",
+            "ar": "راجل الكنيسة المشهور التاني في البلد هو سبب ظهور أسقفية دلتاوية في تاريخ اللغة القبطية. يوحنا، أسقف سمنود من 1235 إلى 1257، كان كاتب: نسخ مخطوطات ونظم تراتيل وكتب شغل نحوي، وهو صاحب أول قواعد للقبطي ومعجم قبطي عربي مرتب زي السلم، وده اللي عنوانه معناه. وفي قرن كانت القبطية بتخسر قدام العربي، ده كان عملية إنقاذ، والدارسين في الموضوع بيسموه مؤسس فقه اللغة القبطية. وفيه حاجة غريبة وحلوة عن البلد ده إن أشهر ولدين فيها كاهن وثني كتب باليوناني وأسقف مسيحي كتب قواعد للغة بتموت."
+          },
+          "source_urls": [
+            "https://ccdl.claremont.edu/digital/collection/cce/id/1700/",
+            "https://ccdl.claremont.edu/digital/collection/cce/id/2004/",
+            "https://en.wikipedia.org/wiki/Samannud"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "A Delta town with ancient roots and later religious heritage.",
-      "ar": "مدينة في الدلتا جذورها قديمة، وليها تراث ديني من فترات تانية.",
+      "en": "Samannud has no ancient monument to visit: the temple is in museums, the pharaohs' capital is under the streets, and what is left to see is a Delta town of churches and fields with a river bank and a market.",
+      "ar": "سمنود مفيش فيها أثر قديم تتزار: المعبد في المتاحف، وعاصمة الفراعنة تحت الشوارع، واللي فاضل تشوفه بلد دلتاوية فيها كنايس وزرع، وبر نهر وسوق.",
       "sources": [
         "https://en.wikipedia.org/wiki/Samannud",
-        "https://sis.gov.eg/Story/181712/Gharbia-Governorate?lang=en-us"
+        "https://doi.org/10.1177/030751339908500105",
+        "https://ccdl.claremont.edu/digital/collection/cce/id/1700/",
+        "https://art.thewalters.org/object/22.119/",
+        "https://art.thewalters.org/object/22.5/",
+        "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/gharbia-governorate/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Get the position right first. Samannud is a markaz town in Gharbia about eight kilometres east of El Mahalla El Kubra, in the flat middle of the Delta, and the ancient city is underneath it: the temple, the streets and the houses of Sebennytos are below the modern town, not beside it. There is no fenced site, no ticket office and no visitor centre, and the fields start at the edge of the last street. Check the current position before you plan to enter anything, because the things worth seeing here are a working church and a river bank rather than an attraction.",
+            "ar": "ظبّط موقعك الأول. سمنود بلد مركزية في الغربية على حوالي تمانية كيلومتر شرق المحلة الكبرى، في نص الدلتا المستوي، والمدينة القديمة تحتها: المعبد وشوارع سبنيتوس وبيوتها تحت البلد الحديث مش جانبها. ومفيش موقع مسوّر ولا شباك تذاكر ولا مركز زوار، والزرع بيبدأ من آخر شارع. راجع الوضع الحالي قبل ما تخطط تدخل أي حاجة، لأن اللي يستاهل هنا كنيسة شغالة وبر نهر مش معلم سياحي."
+          },
+          "source_urls": [
+            "https://ccdl.claremont.edu/digital/collection/cce/id/1700/",
+            "https://en.wikipedia.org/wiki/Samannud"
+          ]
+        },
+        {
+          "text": {
+            "en": "Do not come expecting columns. The temple of Onuris-Shu and Mehyet has been destroyed, and the antiquities service rehoused its reliefs; the pieces that remain in Egypt are in store or in museums, and the two best blocks left the country a century ago and are in the Walters in Baltimore. What an archaeologist would look for on the ground is uninscribed stone: palmiform capitals and fragments, the sort of thing that needs a specialist to read. If you want the temple, go to the museum labels and read them knowing where the stone came from; if you want the place, accept that the place is a town.",
+            "ar": "ما تيجيش وانت مستني أعمدة. معبد أنحور شو وميهيت اتهد، ومصلحة الآثار خزّنت نقوشه من جديد؛ والقطع اللي فاضلة في مصر في المخازن أو في المتاحف، وأحسن بلوكين طلعوا من البلد من قرن وهما في متحف والترز في بالتيمور. واللي عالم آثار يدور عليه على الأرض حجر من غير كتابة: تيجان أعمدة على شكل النخيل وشظايا، حاجات محتاجة متخصص يقراها. لو عايز المعبد، روح للافتات المتاحف واقراها وانت عارف الحجر جه منين؛ ولو عايز المكان، اقبل إن المكان بلد."
+          },
+          "source_urls": [
+            "https://doi.org/10.1177/030751339908500105",
+            "https://art.thewalters.org/object/22.119/",
+            "https://art.thewalters.org/object/22.5/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The one thing the town kept from its Christian past is a church. The Coptic Encyclopedia records that a church of Saint Anub still stands in Samannud, the martyr who, in the story, found the churches of the town destroyed and a temple built in their place; his body was kept here when the Synaxarion was compiled. It is a working church in a working town, so go in as a guest: shoes off, modest clothes, quiet, and ask before you take photographs. The churches are also where you will hear the town's own account of its history, which is worth more than the ruins.",
+            "ar": "الحاجة الوحيدة اللي البلد حافظت عليها من ماضيها المسيحي هي كنيسة. الموسوعة القبطية بتسجل إن كنيسة للقديس أنوب لسه واقفة في سمنود، الشهيد اللي في الحكاية لقى كنايس البلد مهدودة ومعبد مبني مكانها؛ وجسمه كان محفوظ هنا وقت ما اتجمع السنكسار. وهي كنيسة شغالة في بلد شغالة، فادخل كضيف: اقلع جزمتك، والبس محتشم، واخفض صوتك، واسأل قبل ما تصور. والكنايس كمان هي المكان اللي هتسمع فيه رواية البلد عن تاريخها، وهي أغلى من الأطلال."
+          },
+          "source_urls": [
+            "https://ccdl.claremont.edu/digital/collection/cce/id/1700/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The rest of the visit is the Delta itself, which is the thing most travellers never stop for. Walk to the river bank and look at the water: the branch that made this a port in antiquity has silted up and gone, and the channel the town uses now is a different one, so the geography you are standing in is a geography that changed. Then look at the fields, which in Gharbia means cotton, rice, wheat, fava beans, jasmine and potatoes for export, and at the market, which is where a town of eighty thousand people actually lives. This is the honest sight in Samannud, and it costs nothing.",
+            "ar": "باقي الزيارة هو الدلتا نفسها، وهي الحاجة اللي معظم المسافرين عمرهم ما وقفوا عشانها. اتمشى للبر وبُص على الماية: الفرع اللي عمل من البلد مينا في القدم اطمّى وراح، والمجرى اللي البلد بتستعمله دلوقتي مجرى تاني، فالجغرافيا اللي انت واقف فيها جغرافيا اتغيرت. وبعدين بُص على الزرع، اللي في الغربية معناه قطن ورز وقمح وفول وياسمين وبطاطس للتصدير، وعلى السوق، اللي هو المكان اللي بلد فيها تمانين ألف نفس بتعيش فيه فعلًا. ده المشهد الأمين في سمنود، وما بيكلفش حاجة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Samannud",
+            "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/gharbia-governorate/"
+          ]
+        },
+        {
+          "text": {
+            "en": "Plan it as half a day inside something bigger. Samannud is eight kilometres from El Mahalla El Kubra, which this guide also covers and which has the mill and the labour history, and it is a short drive from Tanta; on its own it is a couple of hours of walking, a church and a river bank. There is nowhere in town set up for visitors, so eat and stay where you are based rather than here. Check the current position on the church and on the state of the antiquities store before you go, and take the town as it is rather than as the capital it used to be.",
+            "ar": "خططها نص يوم جوه حاجة أكبر. سمنود على تمانية كيلومتر من المحلة الكبرى، اللي الدليل بيغطيها كمان وفيها المصنع وتاريخ العمال، وهي على مشوار قصير من طنطا؛ لوحدها هي كام ساعة مشي وكنيسة وبر نهر. ومفيش في البلد حاجة متجهزة للزوار، فكل وبات في المكان اللي انت قاعد فيه مش هنا. راجع الوضع الحالي للكنيسة ولحالة مخزن الآثار قبل ما تروح، وخد البلد زي ما هي مش زي العاصمة اللي كانت."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Samannud",
+            "https://ccdl.claremont.edu/digital/collection/cce/id/1700/"
+          ]
+        }
       ]
     },
     "wear": [
@@ -16449,7 +16573,7 @@
         "https://en.wikipedia.org/wiki/Tanta"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-13",
     "eat": [
       {
         "name": {
