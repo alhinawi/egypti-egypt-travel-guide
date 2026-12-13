@@ -21698,11 +21698,64 @@
   },
   "qus": {
     "see": {
-      "en": "A historic Upper Egyptian town with surviving Islamic heritage.",
-      "ar": "مدينة صعيدية تاريخية، فيها تراث إسلامي لسه باقي.",
+      "en": "Qus is a working town with its monuments inside it rather than beside it: the Fatimid mosque stands on the square of the old centre, the temple pylons stand among houses, and the medieval city is under the streets you walk.",
+      "ar": "قوص بلد شغالة وآثارها جواها مش جانبها: الجامع الفاطمي واقف على ميدان النص القديم، وبرجي المعبد واقفين بين البيوت، والمدينة الوسطى تحت الشوارع اللي بتمشي فيها.",
       "sources": [
         "https://en.wikipedia.org/wiki/Qus",
+        "https://ccdl.claremont.edu/digital/collection/cce/id/1650/",
+        "https://www.regions-in-flux.org/el-amri-mosque-qus/",
+        "https://awkafonline.gov.eg/about/mosques/55/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D9%8A-%D8%A8%D9%82%D9%88%D8%B5-%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D9%82%D9%86%D8%A7",
         "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "First, where you are. Qus is on the east bank about thirty kilometres south of Qena, and its monuments are inside the built-up town, not in a fenced site outside it: the mosque is on a square in the historic centre and the temple remains are among the houses. There is no archaeological park, no ticket office and no visitor centre, so what you see is a town going about its business with a thousand years of stone in it. Ask before you walk into anything that looks private, and check the current position on access and on whether the mosque is open to visitors before you plan the day around it.",
+            "ar": "الأول، انت فين. قوص على البر الشرقي على حوالي تلاتين كيلومتر جنوب قنا، وآثارها جوه البلد المبني مش في موقع مسوّر بره: الجامع على ميدان في النص القديم، وباقي المعبد بين البيوت. ومفيش حديقة أثرية ولا شباك تذاكر ولا مركز زوار، فاللي بتشوفه بلد شغالة شغلها وفيها ألف سنة حجر. اسأل قبل ما تدخل أي حاجة شكلها بيت ناس، وراجع الوضع الحالي للدخول وللجامع لو مفتوح للزوار قبل ما تخطط اليوم عليه."
+          },
+          "source_urls": [
+            "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us",
+            "https://en.wikipedia.org/wiki/Qus"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Amri mosque is the reason to come, and it is a museum of periods under one roof. The minbar is carved Indian teak dated 550 of the Hijra, one of the oldest pulpits in Egypt, with a commemorative inscription in Kufic; the mihrab in the qibla iwan is Mamluk, from the Nasirid period, in carved stucco with the Throne Verse around it; beside it stands a turned wooden maqsura with hexagonal panels, ivory and shell; the dome in the north-east corner is in the Ayyubid manner, on octagonal ribs with star-shaped windows; and the arches of the qibla iwan were rebuilt in the nineteenth century by Muhammad Bek Kahwaji, which is why the façade reads newer than the fittings. The mosque is said to carry more commemorative inscriptions than any other in Egypt, recording each restoration from the Fatimid vizier Salih Tala'i onward. It is a working mosque: shoes off, modest dress, quiet, and out of the way when people pray.",
+            "ar": "الجامع العمري هو سبب المجيء، وهو متحف عصور تحت سقف واحد. المنبر خشب ساج هندي محفور ومؤرخ بسنة 550 هجري، وهو من أقدم منابر مصر، وعليه نقش تذكاري بالخط الكوفي؛ والمحراب في إيوان القبلة مملوكي من العصر الناصري، جبس محفور وحواليه آية الكرسي؛ وجنبه مقصورة خشب مخروط بحشوات سداسية وعاج وصدف؛ والقبة في الركن الشمالي الشرقي على الطراز الأيوبي، على أضلاع تمانية ونوافذ بشكل نجمة؛ وعقود إيوان القبلة اتعمرت في القرن التسعتاشر على إيد محمد بك قهوجي، وعشان كده الواجهة بتبان أحدث من الفرش الداخلي. والجامع بيتقال عليه إنه فيه لوحات تذكارية أكتر من أي جامع في مصر، بتسجل كل تعمير من الوزير الفاطمي الصالح طلائع وطالع. وهو جامع شغال: اقلع جزمتك، والبس محتشم، واخفض صوتك، وابعد عن الطريق وقت الصلاة."
+          },
+          "source_urls": [
+            "https://awkafonline.gov.eg/about/mosques/55/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D9%8A-%D8%A8%D9%82%D9%88%D8%B5-%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D9%82%D9%86%D8%A7",
+            "https://www.regions-in-flux.org/el-amri-mosque-qus/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The temple is two pylons and no temple. They belonged to the temple of Haroeris, Horus the elder, and Heqet, the frog goddess, built in the Ptolemaic period; the gates still carry scenes of a Ptolemy harpooning hippopotami, presenting offerings to Horus and offering crowns to Horus and Heqet, and the cartouches of Ptolemy the ninth and his mother Cleopatra the third. A green basalt naos dedicated to Horus by Ptolemy the second was found near the site and is presumed to have come from this temple. Do not be surprised if the numbering of the Ptolemies in one source does not match another; the reference pages say so themselves and use two conventions. What you are looking at is the gateway of a temple whose body is under the town.",
+            "ar": "المعبد برجين ومفيش معبد. كانوا بتوع معبد حورس الأكبر وحقت، إلهة الضفدع، اللي اتبنى في العهد البطلمي؛ والبوابتين لسه عليهم مناظر لبطلميوس بيصطاد فرس النهر، وبيقدم قرابين لحورس، وبيقدم تيجان لحورس وحقت، وعليهم خراطيش بطلميوس التاسع وأمه كليوباترا التالتة. وفيه ناووس بازلت أخضر مهدى لحورس من بطلميوس التاني اتلقى قريب من الموقع وبيُفترض إنه جه من المعبد ده. وما تستغربش لو ترقيم البطالمة في مصدر مش زي التاني؛ الصفحات المرجعية بتقول كده بنفسها وبتستعمل اصطلاحين. واللي بتتفرج عليه هو بوابة معبد جسمه تحت البلد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Qus"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then walk the old centre and the river bank with the trade in your head. This was the port where the grain, cane and fruit of the fields around were loaded, and the place where pilgrims and merchants turned east for the desert crossing to Quseir and the Red Sea; the caravans, the warehouses and the customs of that traffic are gone, and what remains is the street pattern of a town that was built to move goods. Look at the height of the houses in the old centre and the way the market still runs through it. Half a day is enough for the mosque, the pylons and this walk, and the light on the river at the end of it is the reward.",
+            "ar": "بعد كده اتمشى في النص القديم وعلى البر بتاع النهر والتجارة في دماغك. ده كان المينا اللي بتتحمّل فيه الغلة والقصب والفاكهة بتاعة الأرض حواليها، والمكان اللي الحجاج والتجار كانوا بيلفوا فيه شرق للعدية الصحراوية للقصير والبحر الأحمر؛ القوايل والمخازن وجمارك الحركة دي راحت، واللي فاضل هو تخطيط شوارع بلد اتبنت عشان تحرّك بضايع. بُص على علو البيوت في النص القديم وعلى إزاي السوق لسه ماشي فيه. نص يوم يكفي للجامع والبرجين والمشية دي، والنور على النهر في آخرها هو المكافأة."
+          },
+          "source_urls": [
+            "https://ccdl.claremont.edu/digital/collection/cce/id/1650/",
+            "https://www.regions-in-flux.org/el-amri-mosque-qus/"
+          ]
+        },
+        {
+          "text": {
+            "en": "Qus is not set up for visitors, and it is worth knowing that before you arrive. It is a district town of half a million people whose living comes from the fields, the cane harvest and the sugar factory that runs through the crushing season, and whose hotels and restaurants are for the people who live there rather than for tourists. That is not a warning, it is the point: you will see a real Upper Egyptian market town rather than a restored one, and you will be the only visitor at the mosque. Plan it as a few hours inside a day based on Qena, and check the current position on the factory season and on what is open before you go.",
+            "ar": "قوص مش متجهزة للزوار، ويستاهل تعرف ده قبل ما توصل. دي بلد مركزية فيها نص مليون نفس، عيشتها من الزرع وموسم القصب ومصنع السكر اللي بيشتغل طول موسم العصر، وفنادقها ومطاعمها لأهلها مش للسياح. وده مش تحذير، ده الموضوع نفسه: هتشوف بلد سوق صعيدية حقيقية مش بلد مرمّمة، وهتكون انت الزائر الوحيد في الجامع. خططها كام ساعة جوه يوم قايم على قنا، وراجع الوضع الحالي لموسم المصنع ولللي مفتوح قبل ما تروح."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Qus"
+          ]
+        }
       ]
     },
     "buy": [
@@ -21752,12 +21805,65 @@
         "https://en.wikipedia.org/wiki/Qena"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-13",
     "history": {
-      "en": "Qus was known in Graeco-Roman times as Apollonopolis Parva. Its position on routes toward the Red Sea helped it grow into an important medieval commercial center, linking the Nile Valley with wider trading networks.",
-      "ar": "قوص اتعرفت في العصرين اليوناني والروماني باسم أبولونوبوليس بارفا. موقعها على طرق البحر الأحمر ساعدها تبقى مركز تجاري مهم في العصور الوسطى، بيربط وادي النيل بشبكات تجارة أوسع.",
+      "en": "Qus is a river town that was, for a stretch of the Middle Ages, the second city of Egypt, and is now a market town that travellers pass on the road south. Its fortune was never its own: it lived off the shortest desert crossing from the Nile to the Red Sea, and it lost the traffic when the caravans were sent another way. What it kept is a dense old centre with one of the finest old mosques in the country, two ruined temple pylons standing among houses, and a trading story that explains the shape of the whole town.",
+      "ar": "قوص بلد على النيل كانت في فترة من العصور الوسطى تاني أهم مدينة في مصر، ودلوقتي هي بلد سوق الناس بتعدي عليها وهي رايحة جنوب. حظها عمره ما كان منها: عاشت على أقصر عدية صحراوية من النيل للبحر الأحمر، وخسرت الحركة دي لما القوايل اتوجهت لمكان تاني. واللي فضل ليها نص بلد قديم متزحم، فيه واحد من أحسن الجوامع القديمة في البلد، وبرجين معبد خربانين واقفين بين البيوت، وحكاية تجارة بتفسر شكل البلد كله.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Qus"
+        "https://en.wikipedia.org/wiki/Qus",
+        "https://ccdl.claremont.edu/digital/collection/cce/id/1650/",
+        "https://www.regions-in-flux.org/el-amri-mosque-qus/",
+        "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The town has had a name in every language that passed through it. Egyptian texts call it Ksa or Ksi, the Greeks made it Apollonopolis Parva, the small city of Apollo, to tell it apart from the great one at Edfu, and the late Roman administration renamed it Diocletianopolis. The Copts knew it as Kos Berbir, which the Arabic sources carry as Qus Warwir, and by the sixth century the short form Qus was in use. One loose end is worth knowing: the reference pages also give Qus as, probably, the Maximianopolis of the later empire, and the same imperial name is claimed by Qena up the road. Both towns have a case and neither page settles it.",
+            "ar": "البلد ليها اسم في كل لغة عدّت عليها. النصوص المصرية بتسميها كسا أو كسي، واليونانيين عملوها أبولونوبوليس بارفا، مدينة أبولو الصغيرة، عشان يفرقوها عن الكبيرة في إدفو، والإدارة الرومانية المتأخرة سمّتها دقلديانوبوليس. والأقباط عرفوها كوس بربير، واللي المصادر العربية شايلاه قوص واروير، ومع القرن الساتت كان الاسم القصير قوص مستعمل. وفيه خيط سايب يستاهل تعرفه: الصفحات المرجعية بتدي قوص كمان على إنها، على الأرجح، مكسيميانوبوليس بتاعة الإمبراطورية المتأخرة، ونفس الاسم الإمبراطوري بتطالب بيه قنا اللي فوق منها. البلدين ليهم حجة والصفحتين مش بتحسموها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Qus",
+            "https://ccdl.claremont.edu/digital/collection/cce/id/1650/"
+          ]
+        },
+        {
+          "text": {
+            "en": "Qus did not invent its own importance; it inherited it from Qift. Under the Greek kings Qift was the town where the desert roads to the Red Sea ports began, and Qus grew in its shadow as the river port where the produce of the surrounding fields was loaded onto boats. That is the pattern for most of its history: the town was a hinge between the Nile and the desert, and whoever controlled the crossing controlled Qus. When the crossing moved, the town moved with it, up or down.",
+            "ar": "قوص ما اخترعتش أهميتها بنفسها؛ ورثتها من قفط. في عهد الملوك اليونانيين كانت قفط هي البلد اللي منها تبدأ طرق الصحرا لمواني البحر الأحمر، وقوص كبرت في ضلها كمينا على النهر بتتحمّل فيه محاصيل الأرض حواليها على المراكب. وده النمط في معظم تاريخها: البلد كانت مفصلة بين النيل والصحرا، واللي يمسك العدية يمسك قوص. ولما العدية تتنقل، البلد تتنقل معاها، فوق أو تحت."
+          },
+          "source_urls": [
+            "https://ccdl.claremont.edu/digital/collection/cce/id/1650/",
+            "https://en.wikipedia.org/wiki/Qus"
+          ]
+        },
+        {
+          "text": {
+            "en": "The town's great age came from a decision made in Cairo. The Fatimids wanted the Indian Ocean trade to reach the Mediterranean through Egypt rather than through Abbasid territory, so they pushed it back onto the Red Sea ports, and Aydhab, at the outlet of the Wadi Allaqi gold country, became a busy anchorage. Every Upper Egyptian town gained, and Qus gained most: after the crises of the eleventh century the Aydhab caravan route was diverted from Aswan to Qus, the officer who kept order in the Upper Said settled there, and the town became the administrative centre of the whole south. A mint was working in the town by 1122, and the military force at the governor's disposal made Qus the most important posting in the country after the vizierate itself.",
+            "ar": "عصر قوص الكبير جه من قرار اتاخد في القاهرة. الفاطميين كانوا عايزين تجارة المحيط الهندي توصل للبحر المتوسط عن طريق مصر مش عن طريق أرض العباسيين، فدفعوها ترجع لمواني البحر الأحمر، وعيذاب، عند مخرج بلاد دهب وادي العلاقي، بقت مرسى مشغول. وكل بلد في الصعيد كسب، وقوص كسبت أكتر: بعد أزمات القرن الحداشر اتحوّل طريق قافلة عيذاب من أسوان لقوص، والضابط اللي كان بيحفظ النظام في الصعيد الأعلى استقر هناك، والبلد بقت المركز الإداري للجنوب كله. وكان فيه دار ضرب شغالة في البلد سنة 1122، والقوة العسكرية اللي كانت تحت إيد الوالي خلت قوص أهم مركز في البلد بعد الوزارة نفسها."
+          },
+          "source_urls": [
+            "https://ccdl.claremont.edu/digital/collection/cce/id/1650/"
+          ]
+        },
+        {
+          "text": {
+            "en": "It is worth knowing that the Fatimids made their southern capital in a town that was mostly Christian. The Coptic Encyclopedia's account is that Muslims were few in Qus, that Sunnism was still the majority faith among them, and that a Shiite caliphate had reason to prefer a place where it had little to lose; it also argues that the trade enriched the Christian community, whose services to the authorities gave it its standing, and that this is when the dozen churches of Qus and its neighbourhood were built or rebuilt. A description of Egypt's churches compiled under the Ayyubids lists them, and treats Qus together with the opposite bank between Naqada and Qamula. The reading is the encyclopedia's and it is an argument, but it explains why a town this size carried so many churches.",
+            "ar": "يستاهل تعرف إن الفاطميين عملوا عاصمتهم الجنوبية في بلد معظمها مسيحي. حكاية الموسوعة القبطية إن المسلمين كانوا قليلين في قوص، وإن السنة كانوا لسه الأغلبية بينهم، وإن خلافة شيعية كان ليها سبب تفضّل مكان مفيش فيه حاجة تخسرها؛ وبتقول كمان إن التجارة غنّت المجتمع المسيحي، واللي خدماتهم للسلطة هي اللي أدّت لهم مكانتهم، وإن ده الوقت اللي اتبنت أو اتعمرت فيه دزينة الكنايس بتاعة قوص وجوارها. ووصف لكنايس مصر اتجمع في العهد الأيوبي بيسجلهم، وبيتعامل مع قوص مع البر التاني بين نقادة وقمولا. والقراية دي بتاعة الموسوعة وهي رأي، لكنها بتفسر ليه بلد بالحجم ده شايلة كنايس بالعدد ده."
+          },
+          "source_urls": [
+            "https://ccdl.claremont.edu/digital/collection/cce/id/1650/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The end came the same way the beginning did, with a route. For about two centuries the main pilgrim road from Egypt and North Africa ran up the Nile to Qus and then by camel or on foot to the Red Sea, and the town lived off the people and the goods that passed through it. Then the Mamluk sultan al-Zahir Baybars sent the pilgrim caravan to Mecca through Sinai instead, the traffic went with it, and Qus stopped being a capital and became what it is now: a market town in a province. The medieval city did not disappear so much as settle, and its stone is in the houses and the mosque walls.",
+            "ar": "النهاية جات بنفس الطريقة اللي جات بيها البداية: بطريق. لمدة قرنين تقريبًا كان طريق الحج الرئيسي من مصر وشمال أفريقيا بيطلع بالنيل لقوص وبعدين بالجمال أو على الرجلين للبحر الأحمر، والبلد عاشت على الناس والبضايع اللي بتعدي عليها. وبعدين السلطان المملوكي الظاهر بيبرس بعت قافلة الحج لمكة عن طريق سينا، والحركة راحت معاها، وقوص بطّلت تكون عاصمة وبقت اللي هي عليه دلوقتي: بلد سوق في ولاية. والمدينة الوسطى ما اختفتش، هي بس استقرت، وحجارتها في البيوت وحيطان الجامع."
+          },
+          "source_urls": [
+            "https://www.regions-in-flux.org/el-amri-mosque-qus/",
+            "https://en.wikipedia.org/wiki/Qus"
+          ]
+        }
       ]
     },
     "eat": [
