@@ -6285,11 +6285,14 @@
           "precision_note": "Encyclopedia feature point, not necessarily an entrance or routing destination."
         },
         "summary": {
-          "en": "A major Delta city closely associated with Egypt's textile industry.",
-          "ar": "مدينة كبيرة في الدلتا، مرتبطة بصناعة النسيج في مصر.",
+          "en": "El Mahalla El Kubra has no monument to visit: the city is the sight, and the sight is a working cotton mill with its own clock, the square named after the banker who built it, and a river bank where the Delta's water goes past.",
+          "ar": "المحلة الكبرى مفيش فيها أثر تتزار: المدينة هي اللي تتشاف، واللي يتشاف مصنع قطن شغال بساعته، والميدان اللي متسمي على اسم الصراف اللي بناه، وبر نهر بتمر عليه مية الدلتا.",
           "sources": [
             "https://en.wikipedia.org/wiki/El_Mahalla_El_Kubra",
-            "https://sis.gov.eg/Story/181712/Gharbia-Governorate?lang=en-us"
+            "https://sis.gov.eg/Story/181712/Gharbia-Governorate?lang=en-us",
+            "https://en.wikipedia.org/wiki/Misr_Spinning_and_Weaving_Company",
+            "https://www.egypttoday.com/Article/6/20815/Tanta-and-Mahalla-cities-of-trade-industry-and-agriculture",
+            "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/gharbia-governorate/"
           ]
         }
       },

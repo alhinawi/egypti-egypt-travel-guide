@@ -16068,18 +16068,134 @@
   },
   "el-mahalla-el-kubra": {
     "history": {
-      "en": "Textile manufacturing is central to modern Mahalla's identity, particularly the presence of the Misr Spinning and Weaving Company. The city is a place of industrial history, not simply a generic Delta stop.",
-      "ar": "صناعة النسيج في قلب هوية المحلة الحديثة، خصوصًا مع وجود شركة مصر للغزل والنسيج. المدينة ليها تاريخ صناعي واضح، مش مجرد محطة شبه غيرها في الدلتا.",
+      "en": "El Mahalla El Kubra is the largest city in Gharbia governorate, and it is a city that a cotton mill made. Before the mill it was a market town on the Damietta branch of the river; the mill turned it into the biggest industrial plant in the country, pulled peasants in from the villages around it, gave the town a company clock and a company football team, and then gave it the most stubborn tradition of labour protest in Egypt. There is no ancient monument here. What there is to see is an industrial city that is still working, and a square named after the banker who decided Egyptians could spin their own cotton.",
+      "ar": "المحلة الكبرى أكبر مدينة في محافظة الغربية، وهي مدينة عملها مصنع قطن. قبل المصنع كانت بلد سوق على فرع دمياط من النيل؛ والمصنع حوّلها لأكبر منشأة صناعية في البلد، وجاب لها فلاحين من القرى حواليها، وأداها ساعة الشركة وفريق كورة الشركة، وبعدين أداها أعرق تقليد عمالي في مصر. ومفيش هنا أثر قديم. اللي يتزار هو مدينة صناعية لسه شغالة، وميدان متسمي على اسم الصراف اللي قرر إن المصريين يقدروا يغزلوا قطنهم بنفسهم.",
       "sources": [
-        "https://en.wikipedia.org/wiki/El_Mahalla_El_Kubra"
+        "https://en.wikipedia.org/wiki/El_Mahalla_El_Kubra",
+        "https://en.wikipedia.org/wiki/Misr_Spinning_and_Weaving_Company",
+        "https://www.egypttoday.com/Article/6/20815/Tanta-and-Mahalla-cities-of-trade-industry-and-agriculture",
+        "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/gharbia-governorate/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The name is a description, not a name. Mahalla in Arabic is an encampment or a quarter, kubra is great, and the pair is probably a rough translation of the Coptic ti-Shairi, which means a residence or a place where people live together. The Chronicle of John of Nikiu calls the place Didouseya, after Theodosiou, and the Arabic sources also carry Mahalla Daqla. In 1844 the town absorbed two villages, Sandafa to the south and Hureyn Baharmis to the north, and the second of those names comes from the Coptic word for a port, which fits a town on the river bank; the same name appears in Demotic Egyptian sources. The hill of Didouseya is now the Suq al-Laban quarter. One claim on the reference page is marked as uncited and is worth treating that way: that the town was made capital of Gharbia in 1320 and lost the role to Tanta in 1836.",
+            "ar": "الاسم وصف مش اسم علم. المحلة في العربي معناها معسكر أو حارة، والكبرى يعني الكبيرة، والاتنين على الأرجح ترجمة تقريبية للقبطي تي شايري، اللي معناه مسكن أو مكان الناس بتعيش فيه مع بعض. وكرونيكل يوحنا النقيوسي بيسجل المكان باسم ديدوسيا، على اسم ثيودوسيو، والمصادر العربية كمان شايلة محلة دقلا. وفي 1844 البلد ضمت قريتين، صندفا في الجنوب وهورين بهرمس في الشمال، والتاني من الاسمين جاي من الكلمة القبطية بتاعة المينا، وده يليق ببلد على بر النهر؛ ونفس الاسم بيظهر في مصادر مصرية ديموطيقية. وتل ديدوسيا بقى دلوقتي حي سوق اللبن. وفيه ادعاء في الصفحة المرجعية متعَلّم عليه إنه من غير مصدر ويستاهل يتعامل كده: إن البلد بقت عاصمة الغربية سنة 1320 وخسرت الدور لطنطا سنة 1836."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/El_Mahalla_El_Kubra"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mill exists because a bank decided to prove a point. Long-staple cotton had been developed in Cairo in the 1820s and became the crop the Egyptian economy ran on, but the spinning and the weaving were done abroad. Bank Misr, founded as an Egyptian bank for Egyptians only, chose spinning and weaving as its flagship enterprise, and the company went up in 1927 on the square that now carries the name of Talaat Harb, the economist who helped establish it. The workforce came off the land: most of the first generation were peasants, many of them working temporarily to save money and carry it home to the village. That is how an agricultural market town became an industrial city in one generation.",
+            "ar": "المصنع موجود لأن بنك قرر يثبت حاجة. القطن طويل التيلة اتطوّر في القاهرة في عشرينات القرن التسعتاشر وبقى المحصول اللي اقتصاد مصر ماشي عليه، لكن الغزل والنسج كانوا بيتعملوا بره. وبنك مصر، اللي اتأسس كبنك مصري للمصريين بس، اختار الغزل والنسج كمشروعه الرئيسي، والشركة طلعت سنة 1927 على الميدان اللي شايل دلوقتي اسم طلعت حرب، الاقتصادي اللي ساعد في تأسيسها. والعمالة جات من الأرض: معظم الجيل الأول كانوا فلاحين، وكثير منهم بيشتغل مؤقت عشان يوفر فلوس وياخدها معاه للقرية. وده إزاي بلد سوق زراعية بقت مدينة صناعية في جيل واحد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Misr_Spinning_and_Weaving_Company"
+          ]
+        },
+        {
+          "text": {
+            "en": "The scale is the thing to hold in your head. By the mid-2000s the company was running eight spinning mills, ten weaving factories, processing units and laboratories, with about a fifth of the entire public textile labour force: 23,000 workers in 2004 and 26,000 in 2005, exporting tens of thousands of tons of yarn, 150 million square metres of fabric and five million garments a year, and still selling most of its output inside Egypt. It was nationalised in 1960, the first firm Nasser took, and it stayed public through the liberalisation of everything else. A garment unit was added in 1975; in 1976 an American development loan of 96 million dollars went into modernisation and caused a fight with American textile manufacturers; in the 1990s solar heat in the dye works was saving the plant thousands of barrels of oil a year. The town's older football club still carries the word for spinning in its name.",
+            "ar": "المقاس هو اللي تشيله في دماغك. في نص الألفينات كانت الشركة بتشغّل تمانية مصانع غزل وعشرة مصانع نسج ووحدات تصنيع ومعامل، وفيها حوالي خُمس العمالة في قطاع الغزل والنسج الحكومي كله: 23 ألف عامل سنة 2004 و26 ألف سنة 2005، وبتصدّر عشرات الآلاف من الأطنان غزل و150 مليون متر مربع قماش وخمسة ملايين قطعة ملابس في السنة، ولسه بتبيع معظم إنتاجها جوه مصر. واتأممت سنة 1960، أول شركة يأممها عبد الناصر، وفضلت حكومية وسط تحرير كل حاجة تانية. واتضافت وحدة ملابس سنة 1975؛ وفي 1976 دخل قرض تنمية أمريكي قيمته 96 مليون دولار في التحديث وعمل خناقة مع مصنّعي النسيج الأمريكيين؛ وفي التسعينات كان التسخين الشمسي في مصبغة الشركة بيوفر للمصنع آلاف البراميل بترول في السنة. وفريق الكورة الأقدم في البلد لسه شايل كلمة الغزل في اسمه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Misr_Spinning_and_Weaving_Company",
+            "https://www.egypttoday.com/Article/6/20815/Tanta-and-Mahalla-cities-of-trade-industry-and-agriculture"
+          ]
+        },
+        {
+          "text": {
+            "en": "The plant was a school for strikes long before it was famous for them. The first attempts to unionise it were led by Abbas Halim, a prince of the Muhammad Ali dynasty and a veteran of the German and Turkish armies, and they failed; the workers organised themselves instead. In 1938 they struck for an eight-hour day. In 1947 they struck over disciplinary rules and the government brought tanks into the town, killing three workers and wounding seventeen; the eight-hour day came in 1948 from a government commission, and strikes were put down by the army again in 1952. In May 1975, on wages of about twelve dollars a week, they demonstrated against the cost of living: one killed, dozens arrested, and an organisation of a few hundred members called Fagr, Dawn, publishing a paper of the same name. In 1984 a sit-in over price rises turned into a general strike in the town and the villages around it and forced the government to put the price of bread back down. Between 1986 and 1988 they struck for a raise from 26 to 30 dollars a month and put a picture of Mubarak in a coffin outside the factory wall.",
+            "ar": "المصنع كان مدرسة إضرابات قبل ما يشتهر بيها بكتير. أول محاولات التنظيم النقابي قادها عباس حليم، أمير من أسرة محمد علي ومحارب قديم في الجيشين الألماني والتركي، وفشلت؛ والعمال نظّموا نفسهم بدالها. في 1938 عملوا إضراب على يوم عمل تمان ساعات. وفي 1947 عملوا إضراب على لوايح الجزا، والحكومة جابت دبابات البلد وقتلت تلات عمال وجرحت سبعتاشر؛ ويوم التمان ساعات جه سنة 1948 من لجنة حكومية، والإضرابات اتحطت بالجيش تاني سنة 1952. وفي مايو 1975، على أجر حوالي اتناشر دولار في الأسبوع، عملوا مظاهرة على غلا المعيشة: واحد اتقتل وعشرات اتقبض عليهم، وجماعة فيها كام مية عضو اسمها فجر نشرت ورقة بنفس الاسم. وفي 1984 اعتصام على زيادة الأسعار بقى إضراب عام في البلد والقرى حواليها وأجبر الحكومة ترجّع سعر العيش تحت. وبين 1986 و1988 عملوا إضراب على زيادة من 26 إلى 30 دولار في الشهر وعلّقوا صورة مبارك في تابوت بره حيطة المصنع."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Misr_Spinning_and_Weaving_Company"
+          ]
+        },
+        {
+          "text": {
+            "en": "The strike wave that made the town a national name started in December 2006 with the women. Three thousand garment workers left their stations chanting that here were the women, where were the men, and twenty thousand workers, schoolchildren and students joined them until the security forces backed off; the dispute was over a bonus that had been promised as profit sharing and then cut. Through 2007, with food prices climbing, the plant was paying many workers the equivalent of 27 dollars a month and some as little as 18, while reporting large profits, and in September twenty to twenty-seven thousand struck for a week. On 6 April 2008 the workers promised a strike over pay and the ignored municipal elections; the police occupied the plant and arrested organisers, and the town fought back, burning tyres, cars and schools, pulling down a portrait of Mubarak and storming the city hall. Three hundred people were hurt in the first two days and three died; the government sent the prime minister to negotiate and offered thirty days of bonus. The Facebook group that supported the strike, set up by an engineer called Ahmed Maher, was one of the things that turned a wage dispute into a national movement.",
+            "ar": "موجة الإضرابات اللي خلت اسم البلد يوصل لكل مصر بدأت في ديسمبر 2006 بالستات. تلات آلاف عاملة في مصنع الملابس سابوا مكانهم وهما بينادوا إن الستات هنا فين الرجالة، وانضم ليهم عشرين ألف عامل وتلميذ وطالب لحد ما قوات الأمن رجعت لورا؛ والخناقة كانت على مكافأة اتوعدوا بيها كتوزيع أرباح وبعدين اتقصّت. وعلى طول 2007، مع طلوع أسعار الأكل، المصنع كان بيدي كثير من العمال ما يعادل 27 دولار في الشهر وبعضهم 18 بس، وفي نفس الوقت بيعلن أرباح كبيرة، وفي سبتمبر من عشرين إلى 27 ألف عملوا إضراب لمدة اسبوع. وفي 6 ابريل 2008 العمال وعدوا بإضراب على الأجور وعلى الانتخابات المحلية اللي الناس قاطعتها؛ والبوليس حاصر المصنع وقبض على المنظمين، والبلد ردّت، حرق كاوتش وعربيات ومدارس، وقلب صورة مبارك، واقتحم مجلس المدينة. وتلات مية واحد اتصابوا في أول يومين وتلاتة ماتوا؛ والحكومة بعتت رئيس الوزراء يتفاوض وعرضت تلاتين يوم مكافأة. وجروب الفيسبوك اللي دعم الإضراب، اللي عمله مهندس اسمه أحمد ماهر، كان واحد من الحاجات اللي حوّلت خناقة أجور لحركة على مستوى البلد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Misr_Spinning_and_Weaving_Company",
+            "https://en.wikipedia.org/wiki/El_Mahalla_El_Kubra"
+          ]
+        },
+        {
+          "text": {
+            "en": "The last act so far belongs to the revolution and to what came after it. In February 2011 the workers shut the factory and struck in solidarity with Tahrir Square, and when Mubarak fell they did not stop: they stayed out for wages and for the removal of the company's management, with a tank parked outside the main gate and the union federation's leadership in their sights. In July 2012 twenty-five thousand of them struck again, and workers at seven other textile factories joined; in December of that year, after clashes between supporters and opponents of the Muslim Brotherhood, the city declared itself autonomous, cut the rail lines, blocked the entrances and announced a revolutionary council in place of the city council. None of that is ancient history in Mahalla; it is the reason people there talk about the plant the way other towns talk about a castle.",
+            "ar": "آخر فصل لحد دلوقتي بتاع الثورة واللي جه بعدها. في فبراير 2011 العمال قفلوا المصنع وعملوا إضراب تضامن مع ميدان التحرير، ولما مبارك وقع ما وقفوش: فضلوا بره عشان الأجور وعشان تغيير إدارة الشركة، ودبابة واقفة على البوابة الرئيسية، وقادة اتحاد النقابات في مرمى نظرهم. وفي يوليو 2012 خمسة وعشرين ألف منهم عملوا إضراب تاني، وانضم ليهم عمال سبعة مصانع نسيج تانية؛ وفي ديسمبر من نفس السنة، بعد خناقات بين مؤيدين ومعارضين للإخوان، البلد أعلنت نفسها مستقلة، وقطعت خطوط السكة الحديد، وسدّت المداخل، وأعلنت مجلس ثوري بدل مجلس المدينة. ومفيش من ده حاجة تاريخ قديم في المحلة؛ ده السبب إن الناس هناك بتتكلم عن المصنع زي ما بلاد تانية بتتكلم عن قلعة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Misr_Spinning_and_Weaving_Company",
+            "https://en.wikipedia.org/wiki/El_Mahalla_El_Kubra"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "A major Delta city closely associated with Egypt's textile industry.",
-      "ar": "مدينة كبيرة في الدلتا، مرتبطة بصناعة النسيج في مصر.",
+      "en": "El Mahalla El Kubra has no monument to visit: the city is the sight, and the sight is a working cotton mill with its own clock, the square named after the banker who built it, and a river bank where the Delta's water goes past.",
+      "ar": "المحلة الكبرى مفيش فيها أثر تتزار: المدينة هي اللي تتشاف، واللي يتشاف مصنع قطن شغال بساعته، والميدان اللي متسمي على اسم الصراف اللي بناه، وبر نهر بتمر عليه مية الدلتا.",
       "sources": [
         "https://en.wikipedia.org/wiki/El_Mahalla_El_Kubra",
+        "https://en.wikipedia.org/wiki/Misr_Spinning_and_Weaving_Company",
+        "https://www.egypttoday.com/Article/6/20815/Tanta-and-Mahalla-cities-of-trade-industry-and-agriculture",
+        "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/gharbia-governorate/",
         "https://sis.gov.eg/Story/181712/Gharbia-Governorate?lang=en-us"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start with what the town is not. There is no archaeological site in El Mahalla El Kubra, no ticket office and nothing fenced off: it is a working city of more than half a million people in the middle of the Delta, on the western bank of the Damietta branch of the Nile, about eighty kilometres north of Cairo. Even the size is given two ways: the reference page calls it the largest city in the Delta, and a 2017 Egypt Today piece on Gharbia calls it the largest in the governorate and the second largest in the Delta. What both agree on is that Gharbia's biggest city is this one. Check the current position before you plan to enter any building, and do not expect a visitor infrastructure, because there is none.",
+            "ar": "ابدأ باللي البلد مش هي. مفيش في المحلة الكبرى موقع أثري، ولا شباك تذاكر، ولا حاجة مسوّرة: دي مدينة شغالة فيها أكتر من نص مليون نفس في نص الدلتا، على البر الغربي لفرع دمياط من النيل، على حوالي تمانين كيلومتر شمال القاهرة. وحتى الحجم بيتقال بطريقتين: الصفحة المرجعية بتسميها أكبر مدينة في الدلتا، ومقال في إيجيبت توداي سنة 2017 عن الغربية بيسميها الأكبر في المحافظة والتاني في الدلتا. واللي الاتنين متفقين عليه إن أكبر مدينة في الغربية هي دي. راجع الوضع الحالي قبل ما تخطط تدخل أي مبني، وما تتوقعش بنية للزوار، لأنها مش موجودة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/El_Mahalla_El_Kubra",
+            "https://www.egypttoday.com/Article/6/20815/Tanta-and-Mahalla-cities-of-trade-industry-and-agriculture"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mill is the thing to look at, from the street. The company's chimneys and its clock are the town's skyline, and the clock is the closest thing Mahalla has to a landmark: it is the one the photographers of Gharbia go and photograph. This is not a museum and there are no tours: it is a working factory with gates, security and shifts, and the honest way to see it is from the square and the surrounding streets. Ask before you lift a camera inside the gate, and if you are lucky enough to be there at a shift change, watch the crowd rather than the buildings, because that is the part of the plant that is still the town's life.",
+            "ar": "المصنع هو اللي تتفرج عليه، من الشارع. مداخن الشركة وساعتها هي أفق البلد، والساعة هي أقرب حاجة للمحلة من علامة مميزة: هي اللي مصورين الغربية بيروحوا يصوّروها. وده مش متحف ومفيش جولات: ده مصنع شغال ليه بوابات وأمن وورديات، والطريقة الأمينة إنك تشوفه من الميدان والشوارع حواليه. اسأل قبل ما ترفع كاميرا جوه البوابة، ولو حالفك الحظ وكنت هناك وقت تغيير الوردية، اتفرج على الزحمة مش على المباني، لأن ده الجزء اللي لسه حياة البلد."
+          },
+          "source_urls": [
+            "https://www.egypttoday.com/Article/6/20815/Tanta-and-Mahalla-cities-of-trade-industry-and-agriculture",
+            "https://en.wikipedia.org/wiki/Misr_Spinning_and_Weaving_Company"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then walk the square. The company was built facing what is now Talaat Harb Square, named for the economist who helped found the bank behind it, and that square with the streets off it is the town's centre: shops, cafes, the traffic, and the gate of the plant at one end. This is a Delta downtown of the twentieth century rather than an old town, and it is busy in the way that a city of half a million is busy. The value of the walk is that everything in Mahalla radiates from here: the housing the mill built, the workshops that served it, and the roads that carried its cloth out.",
+            "ar": "بعد كده اتمشى في الميدان. الشركة اتبنت قصاد اللي بقى دلوقتي ميدان طلعت حرب، المتسمي على اسم الاقتصادي اللي ساعد في تأسيس البنك اللي وراها، والميدان ده والشوارع اللي طالعة منه هو نص البلد: دكاكين وقهاوي وزحمة مرور وبوابة المصنع في طرفه. ده وسط بلد دلتاوي من القرن العشرين مش بلد قديمة، وهو زحمة بالطريقة اللي مدينة نص مليون نفس بتكون بيها زحمة. وقيمة المشية إن كل حاجة في المحلة طالعة من هنا: السكن اللي المصنع بناه، والورش اللي كانت بتخدمه، والطرق اللي كانت بتطلع القماش."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Misr_Spinning_and_Weaving_Company"
+          ]
+        },
+        {
+          "text": {
+            "en": "The river is the other half of the geography. Mahalla sits on the Damietta branch, which is one of the two arms the Nile splits into below Cairo, and the bank and the bridge are where the town goes to breathe in the evening. The old name of the northern village it absorbed carries the Coptic word for a port, which is a reminder that this was a river town before it was a mill town, and that the water was how the cotton and the cloth left. Walk the bank at the end of the day, look at the width of the branch and how much of the Delta's water is going past, and you have the other reason the mill was put here.",
+            "ar": "النهر هو النص التاني من الجغرافيا. المحلة واقفة على فرع دمياط، اللي هو واحد من الفرعين اللي النيل بيتقسم ليهم تحت القاهرة، والبر والكوبري هو المكان اللي البلد بتتنفس فيه بالليل. والاسم القديم للقرية الشمالية اللي ضمتها شايل الكلمة القبطية بتاعة المينا، وده يفكّرك إنها كانت بلد نهر قبل ما تكون بلد مصنع، وإن الماية كانت طريق خروج القطن والقماش. اتمشى على البر آخر النهار، وبُص على عرض الفرع وعلى قد إيه من مية الدلتا بيعدي، وهتلاقي السبب التاني اللي المصنع اتحط عشانه هنا."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/El_Mahalla_El_Kubra",
+            "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/gharbia-governorate/"
+          ]
+        },
+        {
+          "text": {
+            "en": "One warning about the labour history: as far as the sources for this guide go, none of it is marked. There is no museum of the strikes, no plaque on the factory wall, no trail through the events of 1947 or 2008, and no interpretation anywhere. If you want that story you have to bring it with you, which is what the history section above is for, and then ask people in the town, because the retirees of the plant are the archive. That also sets the length of the visit: half a day covers the mill, the square and the river, and Mahalla works best as a stop on the way to or from Tanta, which this guide also covers.",
+            "ar": "تحذير واحد عن تاريخ العمال: على قد ما المصادر بتاعة الدليل ده بتقول، مفيش منه حاجة متعلّم عليها. مفيش متحف للإضرابات، ولا لوحة على حيطة المصنع، ولا مسار بيعدي على أحداث 1947 أو 2008، ولا شرح في أي مكان. ولو عايز الحكاية دي لازم تجيبها معاك، وده اللي قسم التاريخ فوق معمول عشانه، وبعدين تسأل الناس في البلد، لأن متقاعدين المصنع هم الأرشيف. وده كمان بيحدد طول الزيارة: نص يوم بيغطي المصنع والميدان والنهر، والمحلة أحسن كمحطة وانت رايح أو جاي من طنطا، اللي الدليل بيغطيها كمان."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Misr_Spinning_and_Weaving_Company",
+            "https://en.wikipedia.org/wiki/El_Mahalla_El_Kubra"
+          ]
+        }
       ]
     },
     "wear": [
@@ -16118,7 +16234,7 @@
         "https://en.wikipedia.org/wiki/Tanta"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-13",
     "eat": [
       {
         "name": {
