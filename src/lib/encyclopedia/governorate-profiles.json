@@ -7352,11 +7352,14 @@
           "precision_note": "Encyclopedia feature point, not necessarily an entrance or routing destination."
         },
         "summary": {
-          "en": "A historic town on the Rosetta branch of the Nile.",
-          "ar": "مدينة تاريخية على فرع رشيد من النيل.",
+          "en": "Fuwwah is a living town you walk through rather than a site you visit: the monuments are in the streets, the looms are in the houses, and the best thing to look at on the way to the mosque is the brickwork.",
+          "ar": "فوه بلد شغالة بتمشي فيها مش موقع بتزوره: الآثار في الشوارع، والنول في البيوت، وأحسن حاجة تتفرج عليها وانت رايح للجامع هي شغلة الطوب.",
           "sources": [
             "https://en.wikipedia.org/wiki/Fuwwah",
-            "https://sis.gov.eg/Story/180185/Kafr-El-Sheikh-Governorate?lang=en-us"
+            "https://sis.gov.eg/Story/180185/Kafr-El-Sheikh-Governorate?lang=en-us",
+            "https://kfs.gov.eg/ar-fuwah/",
+            "https://gate.ahram.org.eg/daily/NewsPrint/1018158.aspx",
+            "https://see.news/from-oblivion-to-global-recognition-will-the-city-of-fuwwah-join-the-world-heritage-list"
           ]
         }
       }
