@@ -16763,18 +16763,134 @@
   },
   "buto": {
     "history": {
-      "en": "Known in ancient Egyptian as Per-Wadjet, Buto was a cult center of the cobra goddess Wadjet. Archaeology records settlement from the Predynastic period, with later periods of renewed occupation. Today the site is known as Tell el-Fara'in.",
-      "ar": "بوتو كان اسمها المصري القديم بر واجيت، وكانت مركز لعبادة الإلهة واجيت. الآثار بتسجل سكن من قبل الأسرات، وبعده فترات تانية رجع فيها العمران. الموقع معروف دلوقتي بتل الفراعين.",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Buto"
-      ]
-    },
-    "see": {
-      "en": "The archaeological site of an important ancient city in the northern Delta.",
-      "ar": "موقع أثري لمدينة قديمة مهمة في شمال الدلتا.",
+      "en": "Buto is a mound in the northern Delta where a city stood for most of Egyptian history and was empty for a great stretch of it. It gave its name to the prehistoric culture of Lower Egypt, it was the religious capital of the north in myth, and it was the home of the cobra goddess who sat on the king's brow beside the vulture of the south. What is there now is a hill of mudbrick and potsherds in farmland, with a temple enclosure, a cemetery and two settlement mounds, and almost nobody on it.",
+      "ar": "بوتو تل في شمال الدلتا وقفت عليه مدينة طول معظم التاريخ المصري وكانت فاضية لفترة طويلة منه. هي اللي إدّت اسمها لحضارة مصر السفلى قبل الأسرات، وكانت العاصمة الدينية للشمال في الحكاية، وبلد إلهة الكوبرا اللي كانت على جبهة الملك جنب نسر الجنوب. واللي موجود دلوقتي تل من الطوب اللبن والشقافة في الزرع، فيه حوش معبد وجبانة وتلين سكن، ومحدش عليه تقريبًا. والحكاية كلها مكتوبة في الأرض مش في المباني.",
       "sources": [
         "https://en.wikipedia.org/wiki/Buto",
         "https://sis.gov.eg/Story/180185/Kafr-El-Sheikh-Governorate?lang=en-us"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The site has more names than most because it was important for so long. The oldest recorded name is Djebaut, from the fourth millennium; the Egyptians of the historical period knew the place as Pe and Dep, the pair of towns that stood for the Delta in the national story, and from the late New Kingdom they called it Per-Wadjet, the house of the goddess Wadjet. She was also called Uto, so the house of Uto became the town's name, and that is the form the Greeks wrote down as Buto, with variants Butus and Butosus. The Arabic name is Tell el-Fara'in, the hill of the pharaohs. It was Flinders Petrie, on a short visit in 1886, who first suggested from the shape of the two mounds that this was Pe and Dep.",
+            "ar": "الموقع ليه أسماء أكتر من غيره لأنه كان مهم فترة طويلة. أقدم اسم مسجل هو جباو، من الألف الرابع؛ ومصريين العصور التاريخية عرفوا المكان باسم بي وديب، المدينتين اللي كانتا بتمثل الدلتا في الحكاية الوطنية، ومن آخر الدولة الحديثة سموه بر واجيت، بيت الإلهة واجيت. وهي كانت بتتسمى كمان أوتو، فبيت أوتو بقى اسم البلد، وده الشكل اللي اليونانيين كتبوه بوتو، وليه صيغ تانية زي بوتوس. والاسم العربي تل الفراعين. وفليندرز بيتري، في زيارة قصيرة سنة 1886، أول واحد قال من شكل التلين إن ده بي وديب."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Buto"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mound is the thing to understand before you go, because it explains why the site looks like nothing. It covers about a square kilometre, and it is made of two settlement mounds, Kom A in the north and Kom C in the south, standing as much as twenty metres above the fields, with the temple precinct, Kom B, lying low between them and a cemetery in the western part of Kom A that runs from the late first millennium before Christ into the Roman period. The hill is a heap of collapsed mudbrick and refuse built up over millennia, which is what a Delta town becomes: there is no stone to rob and nothing to rebuild, so the town melts back into the ground it was made of. It stands about fifteen kilometres east of the Rosetta branch of the Nile and thirty kilometres from the sea, and a Muslim cemetery and two modern villages sit right on its edge.",
+            "ar": "التل هو اللي لازم تفهمه قبل ما تروح، لأنه بيفسر ليه الموقع شكله مش حاجة. مساحته حوالي كيلومتر مربع، ومكوّن من تلين سكن، كوم أ في الشمال وكوم ج في الجنوب، واصلين عشرين متر فوق الزرع، وحوش المعبد، كوم ب، منخفض بينهم، وجبانة في الجزء الغربي من كوم أ بترجع من آخر الألف الأول قبل الميلاد للعهد الروماني. والتل كومة طوب لبن مهدود وزبالة اتبنت على مدى آلاف السنين، وده اللي بلد دلتاوية بتبقى عليه: مفيش حجر يتسرق ومفيش حاجة تتبني من جديد، فالبلد بتدوب في الأرض اللي اتعملت منها. وهو واقف على حوالي خمستاشر كيلومتر شرق فرع رشيد من النيل وتلاتين كيلومتر من البحر، وجبانة مسلمين وقريتين حديثين على حرفه بالظبط."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Buto"
+          ]
+        },
+        {
+          "text": {
+            "en": "The oldest layers at Buto are why the place is in every archaeology textbook. Occupation starts in the middle of the fourth millennium, at the same time as the Naqada culture of Upper Egypt but belonging to a different society, one first found at Maadi south of Cairo, so the archaeologists named it after both sites: Buto-Maadi. Its houses were wattle and daub, its toolkit was blades, and it had a little copper imported from the Arabah in what is now Jordan. The pottery tells a Delta story rather than a Nile Valley one: indented-rim bowls of a kind made in southern Palestine, white horizontal stripes on potsherds copied from northern Syria, and fired clay cones used to make wall mosaics of the kind found at Uruk in Mesopotamia. Later the Naqada style takes over completely; some read that as a conquest, and Thomas von der Way read it as assimilation. Either way, the Lower Egyptian culture that Buto names stops being visible.",
+            "ar": "أقدم طبقات بوتو هي سبب وجود المكان في كل كتب الآثار. السكن بيبدأ في نص الألف الرابع، في نفس وقت حضارة نقادة في الصعيد لكنه مجتمع تاني، اتلقى أول مرة في المعادي جنوب القاهرة، فالعلماء سمّوه على الاتنين: بوتو المعادي. بيوته كانت طين وعيدان، وأدواته شفرات، وكان عنده شوية نحاس مستورد من وادي عربة في الأردن دلوقتي. والفخار بيحكي حكاية دلتا مش حكاية وادي: سلاطين بحواف مضغوطة زي اللي بتتعمل في جنوب فلسطين، وخطوط أفقية بيضا على الشقافة ماخوذة من شمال سوريا، وأقماع طين محروقة بتتعمل بيها موزاييك زي اللي في أوروك في بلاد النهرين. وبعدها الطراز النقادي بياخد المكان كله؛ فيه ناس قرّت ده احتلال، وتوماس فون دير فاي قراه اندماج. وفي الحالتين، حضارة مصر السفلى اللي بوتو شايلة اسمها بتختفي من المشهد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Buto"
+          ]
+        },
+        {
+          "text": {
+            "en": "The most important building at Buto is a palace nobody can see. German excavations from the 1980s onward uncovered a series of buildings from the beginning of the first dynasty: rooms with fireplaces at first, then courtyards with ovens, bread installations, vats, grain stores and workshops, and then, in the second half of the first dynasty, a planned complex with a maze of small rooms that the excavators nicknamed the labyrinth building. It has a long narrow corridor leading to a reception hall, which Ulrich Hartung reads as deliberate, since it made a visitor walk before reaching the man in charge. Some rooms held drill heads for making stone vessels and others limestone slabs that may be statue bases, and seal impressions show an administration controlling goods. Hartung calls the whole thing an early dynastic palace. Around the middle of the second dynasty a fire destroyed much of it, and the ruins were later used as a dump and a quarry.",
+            "ar": "أهم مبني في بوتو قصر محدش يقدر يشوفه. الحفريات الألمانية من التمانينات وطالع كشفت سلسلة مباني من أول الأسرة الأولى: أوض فيها دوايات في الأول، وبعدين حوش فيه أفران وأماكن عيش وحلل ومخازن غلة وورش، وبعدين، في نص الأسرة الأولى التانية، مجمع مخطّط فيه متاهة أوض صغيرة الحفارين سمّوه مبني المتاهة. وفيه ممر طويل ضيق بيوصل لقاعة استقبال، و أولريش هارتونج بيقراه على إنه مقصود، لأنه كان بيخلي الزائر يمشي قبل ما يوصل للراجل المسؤول. وفي أوض كان فيها رؤوس حفر لصناعة أواني الحجر، وأوض تانية فيها بلاطات حجر جيري يمكن كانت قواعد تماثيل، وطبوع أختام بتوضح إدارة بتمسك البضايع. وهارتونج بيسمي الحكاية كلها قصر من عهد الأسرات الأولى. وحوالي نص الأسرة التانية حريقة خربت معظمه، وبعدين استعملوا الخرابة زبالة ومحجر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Buto"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the town went quiet for about fifteen hundred years, and the temple did not. Buto fades in the Old Kingdom, is not mentioned in any Middle Kingdom text, and turns up again in New Kingdom inscriptions, with no settlement layers in between that the excavators can find. The likely cause is environmental: flooding at the end of the Old Kingdom, and probably a shift in a branch of the Nile, left the site too wet or too far from water to live on, while the sanctuary of Wadjet stayed in use, with royal statues and a stela of Thutmose III turning up in the temple area. That is the odd shape of the place: a holy site with no town attached, kept going for a thousand years by a goddess and a reputation.",
+            "ar": "وبعدها البلد هديت حوالي ألف وخمسمية سنة، والمعبد ما هديش. بوتو بتخفت في الدولة القديمة، ومش مذكورة في أي نص من الدولة الوسطى، وبترجع تظهر في نقوش الدولة الحديثة، ومن غير طبقات سكن بينهم الحفارين يقدروا يلقوها. والسبب الأقرب بيئي: فيضان في آخر الدولة القديمة، وعلى الأرجح تحرك في فرع من فروع النيل، ساب الموقع غرقان أو بعيد عن الماية بزيادة عشان الناس تعيش فيه، في وقت فضل مقدس واجيت شغال، وتماثيل ملكية ولوحة لتتمس التالت طلعت في حوش المعبد. وده الشكل الغريب للمكان: موقع مقدس من غير بلد حواليه، عاش ألف سنة على إلهة وسمعة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Buto"
+          ]
+        },
+        {
+          "text": {
+            "en": "The temple enclosure is the largest thing left standing at Buto, and it is mostly wall. A mudbrick wall 300 by 200 metres encloses the precinct, standing more than ten metres high and between seventeen and twenty-five metres thick, and the enclosure is dated to the Late Period with structures inside it built in Ptolemaic times, including a double staircase down to two wells that may have worked as a nilometer. A stone pavement and an inner wall inside are thought to belong to the twenty-sixth dynasty, the Saite kings who also rebuilt the town. The stone that was found in the precinct is in museums now: the stela of Thutmose III, several large statues of Ramesses II, a granite head of a lioness goddess, statues of a hawk and two sphinxes, and a Late Period statue of a priest of Wadjet. The temple is last mentioned in the Satrap Stela and was taken apart in early Roman times, which is why the enclosure walls outlast the building they enclosed.",
+            "ar": "حوش المعبد أكبر حاجة واقفة في بوتو، وهو في معظمه حيطة. حيطة من الطوب اللبن 300 في 200 متر بتحوط الحوش، وارتفاعها أكتر من عشر متر وسُمكها بين سبعتاشر وخمسة وعشرين متر، والحوش بيتأرخ للعصر المتأخر وفيه مباني من العهد البطلمي، منها سلم مزدوج نازل لبيرين يمكن كانوا بيستعملوا كنيلمتر. وفي أرضية حجر وحيطة داخلية بيتقال إنهم بتوع الأسرة الستة وعشرين، ملوك العصر الصاوي اللي عمّروا البلد كمان. والحجر اللي اتلقى في الحوش دلوقتي في المتاحف: لوحة تحتمس التالت، وكام تمثال كبير لرمسيس التاني، وراس جرانيت لإلهة براس لبؤة، وتماثيل صقر وأبو الهول اتنين، وتمثال من العصر المتأخر لكاهن واجيت. وآخر ذكر للمعبد في لوحة الساتراب، واتفك في أول العهد الروماني، وعشان كده حيطان الحوش عاشت أكتر من المبني اللي كانت بتحوطه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Buto"
+          ]
+        },
+        {
+          "text": {
+            "en": "What the archaeologists are doing now is finding the site again without digging most of it. Petrie passed through in 1886, Currelly made the first test trenches in 1904, the Egypt Exploration Society dug from 1964 to 1969 under Veronica Seton-Williams and Dorothy Charlesworth and found a cylinder seal of an official of Dep, which pushed the site's date back, and the German Archaeological Institute has worked there since the early 1980s, with Thomas von der Way pumping water out to reach the earliest layers below the water table. Since 2018 Kafrelsheikh University has used radar satellite imagery and electrical resistivity to map buried walls before opening a trench, and its excavations have produced amulets of Isis, Horus, Taweret and Wadjet, a red faience figure of a lioness-headed goddess taken to be Wadjet, a copper alloy Horus child, and in 2022 a pillared hall inside the temple with three columns still in place.",
+            "ar": "اللي العلماء بيعملوه دلوقتي إنهم بيلاقوا الموقع تاني من غير ما يحفروا معظمه. بيتري عدّى سنة 1886، وكورلي عمل أول خنادق تجريب سنة 1904، وجمعية استكشاف مصر حفرت من 1964 لسنة 1969 تحت إشراف فيرونيكا سيتون ويليامز ودوروثي تشارلزوورث ولقت ختم أسطواني لموظف من ديب، وده رجّع تاريخ الموقع لورا، والمعهد الألماني للآثار بيشتغل هناك من أول التمانينات، وتوماس فون دير فاي كان بيشفط الماية عشان يوصل لأقدم الطبقات تحت مستوى الماية الجوفية. ومن 2018 جامعة كفر الشيخ بتستعمل صور رادار صناعي ومقاومة كهربية لرسم الحيطة المدفونة قبل ما تفتح خندق، وحفرياتها طلعت تمائم لإيزيس وحورس وتاورت وواجيت، وشكل فايانس أحمر لإلهة براس لبؤة بيتقال إنها واجيت، وتمثال نحاس لطفل حورس، وفي 2022 قاعة بأعمدة جوه المعبد تلات أعمدة منها لسه في مكانها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Buto"
+          ]
+        }
+      ]
+    },
+    "see": {
+      "en": "Buto is a mound of mudbrick in farmland with a temple enclosure, a cemetery and two settlement mounds on it, and the reason to go is that you can read a whole city's rise and abandonment in the shape of the ground.",
+      "ar": "بوتو تل من الطوب اللبن في الزرع عليه حوش معبد وجبانة وتلين سكن، وسبب الزيارة إنك تقدر تقرا قيام مدينة كلها وهجرها في شكل الأرض.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Buto",
+        "https://sis.gov.eg/Story/180185/Kafr-El-Sheikh-Governorate?lang=en-us"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Know where you are going. The site is Tell el-Fara'in, in Kafr el-Sheikh governorate, near the villages of Ibtu and Kom Butu and not far from the town of Desouk; the governorate's own page puts it nineteen kilometres east of Fuwwa and gives its area as about 172 acres. It is a tell in the middle of farmland, with a Muslim cemetery and two modern villages on its edge, so the archaeology and the living Delta are on top of each other. There is no reconstructed temple and no visitor centre described in the sources for this guide, so treat what you find as a field site rather than a monument, ask locally about access, and check the current position before you travel for it.",
+            "ar": "اعرف انت رايح فين. الموقع هو تل الفراعين، في محافظة كفر الشيخ، جنب قرى إبتو وكوم بوتو ومش بعيد عن دسوق؛ وصفحة المحافظة بتحطه على تسعتاشر كيلومتر شرق فوه وبتدي مساحته بحوالي 172 فدان. وهو تل في نص الزرع، وعليه جبانة مسلمين وقريتين حديثين على حرفه، فالآثار والدلتا اللي فيها ناس فوق بعض. ومفيش معبد متعمول من جديد ولا مركز زوار بتذكره مصادر الدليل ده، فخد اللي هتلاقيه كموقع ميداني مش كنصب، واسأل الناس عن الدخول، وراجع الوضع الحالي قبل ما تسافر عشانه."
+          },
+          "source_urls": [
+            "https://sis.gov.eg/Story/180185/Kafr-El-Sheikh-Governorate?lang=en-us",
+            "https://en.wikipedia.org/wiki/Buto"
+          ]
+        },
+        {
+          "text": {
+            "en": "What stands is wall, mound and potsherd. The mudbrick enclosure of the temple precinct, 300 by 200 metres and thick as a house, is the biggest single thing on the site; inside it the ground is low and the structures are foundations; the two settlement mounds rise around it, with collapsed mudbrick buildings visible on the northern one and a cemetery cut into its western side. Nothing is roofed, nothing is labelled in a way the sources describe, and the surface is covered in sherds, which is what you would expect of a town that has been dug over for a century and a half. Wear boots rather than trainers, carry water, and remember that there is no shade anywhere on a Delta tell in the middle of the day.",
+            "ar": "اللي واقف هو حيطة وتل وشقافة. حوش المعبد من الطوب اللبن، 300 في 200 متر وتخانة بيت، هو أكبر حاجة واحدة في الموقع؛ وجواه الأرض منخفضة والمباني أساسات؛ والتلين بيرتفعوا حواليه، ومباني طوب لبن مهدودة بتبان على التل الشمالي، وجبانة محفورة في ناحيته الغربية. ومفيش حاجة مسقوفة، ولا حاجة متعلّم عليها بالطريقة اللي المصادر بتوصفها، والسطح مغطى شقافة، وده اللي تتوقعه من بلد اتحفرت قرن ونص. البس جزمة جبل مش كوتشي، وشيل ماية، وافتكر إن مفيش ضل في أي حتة على تل دلتاوي في نص النهار."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Buto"
+          ]
+        },
+        {
+          "text": {
+            "en": "Two accounts of what this place was are worth having in your head at once. The governorate's page calls Tell el-Fara'in the location of Egypt's first capital, in the reign of Menes, and one of the oldest and most important sites in the north. The archaeology summarised in the excavation literature is more careful: Ulrich Hartung describes Buto as a cultural and religious site assumed to be the archaic capital of Lower Egypt, and the German excavation found an early dynastic building complex that he interprets as a palace, with an administration behind it. Both statements are printed here as they are made; the difference between a first capital of a unified country and a very old Delta capital with a palace is not something this guide will settle.",
+            "ar": "فيه روايتين عن المكان ده يستاهل تشيلهم في دماغك في نفس الوقت. صفحة المحافظة بتسمي تل الفراعين مكان أول عاصمة لمصر، في عهد مينا، وواحد من أقدم وأهم المواقع في الشمال. والآثار اللي ملخصة في كلام الحفريات أحوط من كده: أولريش هارتونج بيوصف بوتو كموقع ثقافي وديني بيفترض إنه العاصمة القديمة لمصر السفلى، والحفرية الألمانية لقيت مجمع مباني من عهد الأسرات الأولى بيفسره على إنه قصر، وراه إدارة. والكلامين مكتوبين هنا زي ما هما؛ والفرق بين أول عاصمة لبلد موحّد وعاصمة دلتاوية قديمة جدًا فيها قصر مش حاجة الدليل ده بيحسمها."
+          },
+          "source_urls": [
+            "https://sis.gov.eg/Story/180185/Kafr-El-Sheikh-Governorate?lang=en-us",
+            "https://en.wikipedia.org/wiki/Buto"
+          ]
+        },
+        {
+          "text": {
+            "en": "The goddess is the reason the site stayed holy after the town emptied. Wadjet was the cobra of Lower Egypt, paired with the vulture Nekhbet of Upper Egypt as the Two Ladies who stood on the king's brow for the rest of Egyptian history, and her oracle at Buto was famous enough that Greek writers recorded it, along with a temple they called monolithic and an annual festival in her honour. Plutarch, writing in Greek centuries later, has Isis leaving the infant Horus at Buto with Leto, who is Wadjet, while she went looking for the body of Osiris. The excavations keep producing her: amulets of Wadjet and of Isis, Horus and Taweret, and a red faience figure of a lioness-headed goddess taken to be Wadjet herself.",
+            "ar": "الإلهة هي سبب إن الموقع فضل مقدس بعد ما البلد فضيت. واجيت كانت كوبرا مصر السفلى، واتقرنت بنخبت نسر الصعيد كالسيدتين اللي وقفوا على جبهة الملك لبقية التاريخ المصري، ووحّتها في بوتو كانت مشهورة لدرجة إن كتاب يونانيين سجلوها، مع معبد وصفوه إنه من حجر واحد وموسم سنوي على شرفها. وبلوتارخ، وهو بيكتب باليوناني قرون بعدها، بيحكي إن إيزيس سابت حورس الطفل في بوتو عند ليتو، اللي هي واجيت، وهي رايحة تدور على جسم أوزوريس. والحفريات لسه بتطلعها: تمائم لواجيت ولإيزيس وحورس وتاورت، وشكل فايانس أحمر لإلهة براس لبؤة بيتقال إنها واجيت نفسها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Buto"
+          ]
+        },
+        {
+          "text": {
+            "en": "Plan the day around the fact that Buto is a field. It is in the northern Delta, close to Fuwwah, Desouk and Lake Burullus, all of which this guide also covers, and a half day is enough for the tell itself. Take the site as the archaeologists leave it rather than as a park, keep to the tracks between the fields, do not walk on the enclosure walls, and check the current position on access before you set out, because a working excavation can close an area without notice. Then go and look at the lake or the old houses of Fuwwah while you are in the north, because the Delta rewards the trip more than any single mound does.",
+            "ar": "خطط اليوم على أساس إن بوتو أرض زراعية. هي في شمال الدلتا، قريبة من فوه ودسوق وبحيرة البرلس، والدليل ده بيغطيهم كمان، ونص يوم يكفي للتل نفسه. خد الموقع زي ما الحفارين سايبينه مش زي حديقة، والزم الطرق بين الزرع، وما تمشيش على حيطان الحوش، وراجع الوضع الحالي للدخول قبل ما تطلع، لأن حفرية شغالة ممكن تقفل منطقة من غير إشعار. وبعدين روح بُص على البحيرة أو بيوت فوه القديمة وانت في الشمال، لأن الدلتا بتستاهل المشوار أكتر من أي تل لوحده."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Buto",
+            "https://sis.gov.eg/Story/180185/Kafr-El-Sheikh-Governorate?lang=en-us"
+          ]
+        }
       ]
     },
     "wear": [
@@ -16812,7 +16928,7 @@
         "https://en.wikipedia.org/wiki/Kafr_El_Sheikh"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-13",
     "eat": [
       {
         "name": {
