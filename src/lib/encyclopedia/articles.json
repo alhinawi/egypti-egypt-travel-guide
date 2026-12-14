@@ -18614,11 +18614,72 @@
   },
   "ain-sokhna": {
     "see": {
-      "en": "A Gulf of Suez beach destination within Suez Governorate.",
-      "ar": "وجهة بحر ومصايف على خليج السويس، وتبع محافظة السويس.",
+      "en": "Ain Sokhna is a beach base rather than a sight: mountains coming down to the gulf, warm water, coral close to the shore and a hot spring, with Cairo near enough that most people come for the day. Use it as the easy sea stop on a Cairo trip, and go on a weekday if you want the coast to yourself.",
+      "ar": "العين السخنة قاعدة بحر مش مكان تتفرج عليه: جبال بتنزل على الخليج وماية دافية وشعاب قريبة من الشط وعين سخنة، والقاهرة قريبة بالشكل اللي بيخلي معظم الناس تيجي يوم واحد. خدها كمحطة بحر سهلة في رحلة القاهرة، وروح في يوم أسبوع لو عايز الساحل يبقى لك لوحدك.",
       "sources": [
         "https://en.wikipedia.org/wiki/Ain_Sokhna",
-        "https://www.sis.gov.eg/Story/168167/Suez-Governorate?lang=en-us"
+        "https://www.sis.gov.eg/Story/168167/Suez-Governorate?lang=en-us",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D9%8A%D9%86_%D8%A7%D9%84%D8%B3%D8%AE%D9%86%D8%A9"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Place it before you arrive. The town sits on the western shore of the Gulf of Suez, 55 kilometres south of Suez city, and the distance to Cairo is given differently by the sources: the reference page puts it about 120 kilometres east of the capital, while the Arabic reference gives about 88 kilometres by the Cairo to Ain Sokhna road and about 140 in its tourism section. All three figures are printed here as they are given. The way in is the desert highway from Cairo, and the coast continues south along the gulf from here.",
+            "ar": "حددها قبل ما توصل. البلد قعدة على الشط الغربي لخليج السويس، 55 كيلومتر جنوب مدينة السويس، والمسافة للقاهرة المصادر بتديها مختلفة: الصفحة المرجعية بتحطها حوالي 120 كيلومتر شرق العاصمة، والمرجع العربي بيدي حوالي 88 كيلومتر على طريق القاهرة والعين السخنة وحوالي 140 في قسم السياحة عنده. والتلات أرقام مطبوعين هنا زي ما إدتهم. والطريق من القاهرة هو الصحراوي، والساحل بيكمل جنوب على الخليج من هنا."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ain_Sokhna",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D9%8A%D9%86_%D8%A7%D9%84%D8%B3%D8%AE%D9%86%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The reef is the reason to bring a mask. The state information service notes coral reefs in the area suitable for divers, and the sea temperature table on the reference page runs from about 21 degrees in winter to 28 in late summer, which is why the swimming season here is longer than on the Mediterranean. Most of the diving is reached through the resorts and dive centres along the strip, so ask what your place actually includes before you book it.",
+            "ar": "الشعاب هي سبب إنك تجيب نضارة غطس. خدمة المعلومات بتاعة الدولة بتذكر شعاب مرجانية في المنطقة مناسبة للغطس، وجدول حرارة البحر في الصفحة المرجعية بيمشي من حوالي 21 درجة في الشتا لحد 28 في آخر الصيف، وعشان كده موسم العوم هنا أطول من المتوسط. ومعظم الغطس بيتم من خلال المنتجعات ومراكز الغطس على الشريط، فاسأل مكانك بيشمل إيه قبل ما تحجز."
+          },
+          "source_urls": [
+            "https://www.sis.gov.eg/Story/168167/Suez-Governorate?lang=en-us",
+            "https://en.wikipedia.org/wiki/Ain_Sokhna"
+          ]
+        },
+        {
+          "text": {
+            "en": "Go and look at the spring itself. The state information service describes it as a limestone spring under the Ataqa mountain, water at about 40 degrees pouring directly into the gulf, with the mountain around it and coral nearby. It is a natural outflow rather than a built facility, so plan it as a place to look at and wade near, not as a spa with changing rooms and a schedule.",
+            "ar": "روح بص على العين نفسها. خدمة المعلومات بتاعة الدولة بتوصفها كعين جيرية تحت جبل عتاقة، مايتها على حوالي 40 درجة وبتصب على الخليج مباشرة، والجبل حواليها والشعاب قريبة. وهي فتحة طبيعية مش مرفق مبني، فخطط لها كمكان تبص عليه وتقرب منه، مش كسبا فيه غرف تغيير ومواعيد."
+          },
+          "source_urls": [
+            "https://www.sis.gov.eg/Story/168167/Suez-Governorate?lang=en-us"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mountain above the coast is the newest layer. The Arabic reference describes the Galala as an extension of Ain Sokhna: a city built on top of the plateau, with universities, hospitals and hotels, reached by a road that climbs the escarpment. The view from up there is the same gulf seen from high above the water, and it is the clearest sign that this coast is being built as infrastructure and not only as resorts.",
+            "ar": "الجبل اللي فوق الساحل هو أحدث طبقة. المرجع العربي بيوصف الجلالة كامتداد للعين السخنة: مدينة اتبنت على قمة الهضبة، فيها جامعات ومستشفيات وفنادق، وبتوصلها طريق بتطلع على الجبل. والمنظر من فوق هو نفس الخليج بس من علو، وهو أوضح دليل إن الساحل ده بيتبني كبنية تحتية مش منتجعات بس."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D9%8A%D9%86_%D8%A7%D9%84%D8%B3%D8%AE%D9%86%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Decide whether you are coming for a day or for a weekend, because the town is set up for both and they are different trips. Day access to beaches and pools is arranged by each place on its own terms, so check the current position at the one you pick rather than assuming a public beach along the strip; and the coast empties on weeknights, which is either the point or the problem depending on what you came for.",
+            "ar": "قرر إنت جاي يوم ولا ويك إند، لأن البلد متظبطة للتنتين وهما رحلتين مختلفتين. الدخول النهاري للشواطئ والحمامات كل مكان بيظبطه بشروطه، فراجع الوضع الحالي في المكان اللي تختاره وما تفترضش إن فيه شط عام على الشريط؛ والساحل بيفضى في ليالي الأسبوع، وده يا هو المقصود يا هو المشكلة على حسب إنت جاي ليه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ain_Sokhna",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D9%8A%D9%86_%D8%A7%D9%84%D8%B3%D8%AE%D9%86%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The ancient port is the thing almost nobody on the beach knows about. The site is in the Galala area, it is an archaeological site rather than a visitor attraction, and the reference pages do not describe public access or a museum on it, so the honest way to see it is to read what came out of it before you come and to ask locally whether anything is open. A resort coast with a pharaonic harbour under it is the most interesting fact about Ain Sokhna, and it is not on the signposts.",
+            "ar": "المينا القديمة هي الحاجة اللي تقريبا محدش على الشط يعرفها. الموقع في منطقة الجلالة، وهو موقع أثري مش مزار للزوار، والصفحات المرجعية ما بتوصفش دخول عام ولا متحف عليه، فالطريقة الصادقة إنك تقرا اللي خرج منه قبل ما تيجي وتسأل في البلد إن كان فيه حاجة مفتوحة. ساحل منتجعات تحته مينا فرعونية هو أطرف حقيقة في العين السخنة، وهي مش مكتوبة على اللافتات."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ain_Sokhna",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D9%8A%D9%86_%D8%A7%D9%84%D8%B3%D8%AE%D9%86%D8%A9"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -18654,12 +18715,62 @@
         "https://en.wikipedia.org/wiki/Suez"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-14",
     "history": {
-      "en": "Excavations in the Ain Sokhna area have identified an ancient port linked to expeditions across the Red Sea and to Sinai mining routes during the Old and Middle Kingdoms. This archaeological site is distinct from the modern resort coastline; public access to it is not established here.",
-      "ar": "حفائر منطقة العين السخنة كشفت مينا قديمة مرتبطة برحلات البحر الأحمر وطرق التعدين في سيناء في الدولتين القديمة والوسطى. الموقع الأثري ده غير شريط المنتجعات الحديث؛ والدخول له كزيارة عامة مش مثبت هنا.",
+      "en": "Ain Sokhna is the closest stretch of open Red Sea to Cairo, a strip of beach and resort between the Gulf of Suez and the mountains of the Eastern Desert, and the name tells you the main thing about it: the hot spring. It is a holiday town with a working port, and there is a pharaonic harbour underneath it, which is why the place is worth more than a beach day.",
+      "ar": "العين السخنة أقرب حتة بحر أحمر مفتوحة للقاهرة، شريط شط ومنتجعات بين خليج السويس وجبال الصحرا الشرقية، والاسم بيقولك أهم حاجة فيها: العين السخنة. هي بلد مصايف فيها ميناء شغال، وتحتها مينا فرعونية، وعشان كده المكان يستاهل أكتر من يوم شط. اللي بيميزها عن باقي ساحل البحر الأحمر إن كل حاجة فيها قريبة: البحر والجبل والميناء والأثر في نفس الكادر، والطريق من القاهرة قصير بالشكل اللي يخليها فسحة يوم مش رحلة طويلة. وده اللي بيخليها تستاهل وقفة أطول من اللي الناس عادة بتديها لها.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Ain_Sokhna"
+        "https://en.wikipedia.org/wiki/Ain_Sokhna",
+        "https://www.sis.gov.eg/Story/168167/Suez-Governorate?lang=en-us",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D9%8A%D9%86_%D8%A7%D9%84%D8%B3%D8%AE%D9%86%D8%A9"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The name is literal. The town is named for its hot sulphur springs, and the state information service describes the spring as a limestone one under the Ataqa mountain, with water at about 40 degrees that pours straight into the gulf. The Arabic reference says the springs were used for healing, which is why people came here before there were hotels. A hot spring running into the sea is the reason the place has a name at all.",
+            "ar": "الاسم حرفي. البلد متسمية على عيونها الكبريتية السخنة، وخدمة المعلومات بتاعة الدولة بتوصف العين بأنها عين جيرية تحت جبل عتاقة، مايتها على حوالي 40 درجة وبتصب على الخليج مباشرة. والمرجع العربي بيقول إن العيون كانت بتستخدم للاستشفاء، وعشان كده الناس كانت بتيجي هنا قبل ما يبقى فيه فنادق. عين سخنة بتصب في البحر هي سبب إن للمكان اسم من الأساس."
+          },
+          "source_urls": [
+            "https://www.sis.gov.eg/Story/168167/Suez-Governorate?lang=en-us",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D9%8A%D9%86_%D8%A7%D9%84%D8%B3%D8%AE%D9%86%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Under the resort strip there is a pharaonic harbour, and it is one of the more important finds of its kind. The site came to notice in 1999 through Mahmud Abd el Raziq, and French and Egyptian teams have worked it since; the port served expeditions to the Sinai mines, and the reference page compares it with Mersa Gawasis further south. The route it fed ran about 120 kilometres across the Eastern Desert to Memphis, carrying turquoise and copper.",
+            "ar": "تحت شريط المنتجعات فيه مينا فرعونية، وهي من أهم الاكتشافات من نوعها. الموقع لفت النظر سنة 1999 عن طريق محمود عبد الرازق، وبعثات فرنسية ومصرية بتشتغل فيه من وقتها؛ والمينا كانت بتخدم رحلات مناجم سينا، والصفحة المرجعية بتقارنها بمرسى جواسيس الأبعد جنوب. والطريق اللي كانت بتغذيه كان بيمشي حوالي 120 كيلومتر في الصحرا الشرقية لحد منف، شايل الفيروز والنحاس."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ain_Sokhna"
+          ]
+        },
+        {
+          "text": {
+            "en": "The inscriptions record the expeditions by name and by size: 3,000 men sent in the first year of Mentuhotep IV to bring back the products of the desert, and about 4,000 under Amenemhat I, with further expeditions in the ninth year of Senusret I and the second of Amenemhat II. An official called Ity, son of Isis, left inscriptions at both this port and Wadi Maghara in the same year. Ten galleries cut into the rock held boat planks, Twelfth Dynasty pottery and a gold pendant with parallels at Dahshur.",
+            "ar": "النقوش بتسجل الرحلات بالاسم والحجم: 3000 راجل اتبعتوا في السنة الأولى من حكم منتوحتب الرابع يجيبوا منتجات الصحرا، وحوالي 4000 في عهد أمنمحات الأول، ورحلات تانية في السنة التاسعة من سنوسرت الأول والتانية من أمنمحات التاني. وموظف اسمه إيتي بن إيزيس ساب نقوش في المينا دي وفي وادي المغارة في نفس السنة. وعشر حُجر محفورة في الصخر كان فيها ألواح مراكب وفخار من الأسرة التانية عشر ودلاية دهب ليها مثيل في دهشور."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ain_Sokhna"
+          ]
+        },
+        {
+          "text": {
+            "en": "The archaeology here keeps arriving by accident. The Arabic reference records a French mission finding a treasure from the Middle and New Kingdoms in the Galala area in 2006, and a German mission finding a colossal statue of Amenhotep III. Finds of that size are what turn a resort strip into a place that matters to Egyptology, and they came out of ground that had been treated as empty desert for a century.",
+            "ar": "الأثر هنا بيوصل بالصدفة. المرجع العربي بيسجل بعثة فرنسية لقيت كنز من الدولتين الوسطى والحديثة في منطقة الجلالة سنة 2006، وبعثة ألمانية لقيت تمثال ضخم لأمنحتب التالت. اكتشافات بالحجم ده هي اللي بتحول شريط منتجعات لمكان مهم في علم المصريات، وهي طلعت من أرض اتعاملت كصحرا فاضية لقرن."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D9%8A%D9%86_%D8%A7%D9%84%D8%B3%D8%AE%D9%86%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The modern town is a port as much as a beach. The Arabic reference gives the seaport at 22.3 square kilometres with an expected capacity of two million containers a year, and lists a sugar refinery, a vegetable oil plant and an ammonia plant beside it, with oil and gas fields in the area. That is why this coast is not one long resort: harbour, industry and holiday strip share the same shoreline, and you can see the cranes from the sand.",
+            "ar": "البلد الحديثة ميناء زي ما هي شط. المرجع العربي بيدي الميناء البحري بمساحة 22.3 كيلومتر مربع وبطاقة متوقعة 2 مليون حاوية في السنة، وبيعد جنبه مصفاة سكر ومصنع زيت نباتي ومصنع أمونيا، وحقول بترول وغاز في المنطقة. وعشان كده الساحل ده مش منتجعات على طول: الميناء والصناعة وشريط المصايف بيتشاركوا نفس الشط، وبتشوف الأوناش من على الرملة."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D9%8A%D9%86_%D8%A7%D9%84%D8%B3%D8%AE%D9%86%D8%A9"
+          ]
+        }
       ]
     },
     "eat": [
