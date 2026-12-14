@@ -37082,18 +37082,130 @@
   },
   "farafra-egypt": {
     "history": {
-      "en": "Archaeological evidence places people in the Farafra region in prehistoric times, and ancient Egyptian records knew the oasis by the Middle Kingdom. Its later story combines oasis agriculture, local building traditions and connections across the Western Desert.",
-      "ar": "الشواهد الأثرية بتحط وجود بشر في منطقة الفرافرة في عصور ما قبل التاريخ، والسجلات المصرية القديمة عرفتها بحلول الدولة الوسطى. حكايتها بعد كده بتجمع زراعة الواحات والبناء المحلي والاتصال عبر الصحرا الغربية.",
+      "en": "Farafra is the smallest and quietest of Egypt's Western Desert oases, a depression of palms and springs in the middle of the desert between Dakhla and Bahariya, and its town is a low, mud-coloured place where people still build and repair in the old way. What brings people out here is the desert around it, but what makes the stop worth more than a night is the oasis itself: the wells, the groves, a house turned into a museum of the life of the place, and a Bedouin town that has not been rebuilt as a stage set.",
+      "ar": "الفرافرة أصغر وأهدى واحات الصحرا الغربية في مصر، منخفض فيه نخل وعيون في نص الصحرا بين الداخلة والبحرية، وبلدتها واطية بلون الطين والناس لسه بتبني وتصلح بالطريقة القديمة. اللي بيجيب الناس هنا هو الصحرا اللي حواليها، بس اللي بيخلي الوقفة فيها تستاهل أكتر من ليلة هي الواحة نفسها: العيون والنخل وبيت اتحول لمتحف لحياة المكان وبلد بدوي ما اتبناش من تاني كديكور.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Farafra,_Egypt"
+        "https://en.wikipedia.org/wiki/Farafra%2C_Egypt",
+        "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/",
+        "https://www.masrawy.com/news/news_regions/details/2026/10/22/3066856/x"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The name is Arabic and it describes water. Al-Farafra is a broken plural of farfar, a fizzy spring, which is what a sulphur spring does when it comes up; the medieval form was al-Farfarun, and the ancient Egyptians knew the place as the land of cattle. A name that means bubbling water is a fair summary of why anyone is here at all, and it is the oldest thing about the town that still works.",
+            "ar": "الاسم عربي وبيوصف الماية. الفرافرة جمع تكسير لكلمة فرفر، يعني عين بتفوّر، وده اللي بيعمله النبع الكبريتي وهو طالع؛ والصيغة في العصور الوسطى كانت الفرفرون، والمصريين القديمين عرفوا المكان بأرض البقر. واسم معناه ماية بتفوّر تلخيص عادل لسبب وجود أي حد هنا، وهو أقدم حاجة في البلد لسه شغالة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Farafra%2C_Egypt"
+          ]
+        },
+        {
+          "text": {
+            "en": "People have been in this depression since the late Stone Age, and Egypt's own records pick the oasis up by the Middle Kingdom; under the Ptolemies it was administered from the Oxyrhynchite nome in the Nile Valley, which is a reminder that an oasis is never really separate from the valley that claims it. The prehistoric layers here are not a side note: the archaeology of the Western Desert oases has been one of the places where the story of how people moved between the Nile and the desert gets tested.",
+            "ar": "الناس موجودة في المنخفض ده من آخر العصر الحجري، وسجلات مصر نفسها بتذكر الواحة من الدولة الوسطى؛ وفي العصر البطلمي كانت بتدار من إقليم أوكسيرينخوس في وادي النيل، وده يفكرك إن الواحة عمرها ما كانت منفصلة عن الوادي اللي بيعتبرها تبعه. وطبقات ما قبل التاريخ هنا مش حاشية: أثر واحات الصحرا الغربية من الأماكن اللي اتحكيت فيها حكاية حركة الناس بين النيل والصحرا."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Farafra%2C_Egypt"
+          ]
+        },
+        {
+          "text": {
+            "en": "The oasis runs on wells: more than a hundred of them by the reference page's count, spread across the land, many of them natural, and most of them watering fields. The Roman spring of Ain Bishay on the northwest edge of town feeds a grove of date palms with citrus, olive, apricot and carob, tended by several families, and the account that describes it says to find someone and ask permission before walking around. That is the right rule for any working grove in the oasis, not only this one.",
+            "ar": "الواحة ماشية على العيون: أكتر من مية عين بحسب عد الصفحة المرجعية، منتشرة على أرضها، وكثير منها طبيعي، ومعظمها بيسقي زرع. وعين عين بيشاي الرومانية على الحد الشمالي الغربي للبلد بتسقي حتة نخل مع موالح وزيتون ومشمش وخروب، بيشتغل عليها كام عيلة، والوصف اللي بيحكي عنها بيقول دوّر على حد واسأله قبل ما تتمشى جواها. وده القاعدة الصح لأي حتة زرع شغالة في الواحة مش بس دي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Farafra%2C_Egypt"
+          ]
+        },
+        {
+          "text": {
+            "en": "The older quarters of the town are built in one material and one colour: mud, smoothed and left unadorned, and repaired with the same earth it was raised from. The reference page notes that the local building methods and the repair work have been supported by tourism, which is the honest way round: the craft survives because somebody pays for it, not because the town was pickled for visitors. Look at the walls closely and you can see where a repair stops and the old mud begins.",
+            "ar": "أحياء البلد القديمة مبنية من خامة واحدة ولون واحد: طين، ملس ومتساب من غير زينة، وبيتصلح بنفس التراب اللي اتبنى منه. والصفحة المرجعية بتقول إن طرق البناء المحلية وشغل الترميم اتسندت بالسياحة، وده الترتيب الصادق: الحرفة عايشة لأن فيه حد بيدفع، مش لأن البلد اتحنطت للزوار. وبص على الحيطة قريب وهتشوف فين بيقف الترميم وفين يبدأ الطين القديم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Farafra%2C_Egypt"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Badr museum in the old town is one man's archive of the oasis. Badr Abdel Moghny turned his house into a museum of Farafra's life, built of mud brick, sand, stone and palm fibre, with painted walls, tools, hunting and household gear, and a garden behind it full of figures carved from tree trunks and palm stems doing the work of the oasis: drawing a bucket from a well, waiting for a friend, planting. He told the Egyptian press that the museum is meant as a small oasis that sums the town up for a visitor with no time to walk all of it, and that he built it over three decades on his own effort.",
+            "ar": "متحف بدر في البلد القديمة أرشيف واحد راجل للواحة. بدر عبد المغني حوّل بيته لمتحف لحياة الفرافرة، مبني بالطوب اللبن والرمل والحجر والخوص، وفيه حيطان مرسومة وأدوات وصيد وأدوات بيت، وجنين وراه مليان مجسمات محفورة من جذوع الشجر وسعف النخل بتعمل شغل الواحة: حد بيسحب سطل من البير، وحد مستني صاحبه، وحد بيزرع. وقال للصحافة المصرية إن المتحف مقصوده واحة صغيرة تلخص البلد لزائر ما عندوش وقت يتمشى فيها كلها، وإنه بناه على مدى تلاتين سنة بمجهوده لوحده."
+          },
+          "source_urls": [
+            "https://www.masrawy.com/news/news_regions/details/2026/10/22/3066856/x",
+            "https://www.youm7.com/story/2024/1/5/%D9%81%D9%86%D8%A7%D9%86-%D8%A8%D8%A7%D9%84%D9%81%D8%B7%D8%B1%D8%A9-%D8%A8%D8%AF%D8%B1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%85%D8%BA%D9%86%D9%89-%D9%8A%D8%AE%D9%84%D8%AF-%D8%A7%D8%B3%D9%85%D9%87-%D8%A8%D9%85%D8%AA%D8%AD%D9%81-%D8%B4%D8%A7%D9%85%D9%84-%D8%B9%D9%86/6436562"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "An oasis settlement serving as a gateway to the White Desert area.",
-      "ar": "واحة ومدينة بتعتبر مدخل لمنطقة الصحراء البيضاء.",
+      "en": "Farafra is a stop between two deserts rather than a destination on its own: the town gives you wells, palm groves, mud lanes and a museum of oasis life, and the White Desert begins a short drive north. Give it a night at least, because the point of the place is its pace, and arrange the desert part before you arrive rather than at the edge of town.",
+      "ar": "الفرافرة محطة بين صحراوين مش مقصد لوحده: البلد بتديك عيون ونخل وحواري طين ومتحف لحياة الواحة، والصحرا البيضا بتبدأ على مشوار قصير ناحية الشمال. اديها ليلة على الأقل، لأن المقصود من المكان هو هدوءه، وظبط حتة الصحرا قبل ما توصل مش على أطراف البلد.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Farafra,_Egypt",
-        "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/"
+        "https://en.wikipedia.org/wiki/Farafra%2C_Egypt",
+        "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/",
+        "https://www.masrawy.com/news/news_regions/details/2026/10/22/3066856/x",
+        "https://www.youm7.com/story/2024/1/5/%D9%81%D9%86%D8%A7%D9%86-%D8%A8%D8%A7%D9%84%D9%81%D8%B7%D8%B1%D8%A9-%D8%A8%D8%AF%D8%B1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%85%D8%BA%D9%86%D9%89-%D9%8A%D8%AE%D9%84%D8%AF-%D8%A7%D8%B3%D9%85%D9%87-%D8%A8%D9%85%D8%AA%D8%AD%D9%81-%D8%B4%D8%A7%D9%85%D9%84-%D8%B9%D9%86/6436562"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Place the oasis before you arrive. Farafra is a depression of about 980 square kilometres in the Western Desert, roughly midway between Dakhla and Bahariya and inside New Valley governorate, whose capital is Kharga and which is the largest governorate in the country by area. The town is the only settlement of any size and the population is small, so the drive in is hours of empty desert on the oasis road: leave with a full tank, water and a plan for where you stop.",
+            "ar": "حدد الواحة قبل ما توصل. الفرافرة منخفض حوالي 980 كيلومتر مربع في الصحرا الغربية، في النص تقريبا بين الداخلة والبحرية وجوه محافظة الوادي الجديد، اللي عاصمتها الخارجة وأكبر محافظة في البلد مساحة. والبلد هي التجمع الوحيد اللي له حجم والسكان قليلين، فالدخول ساعات صحرا فاضية على طريق الواحات: اطلع بتانك مليان وماية وخطة لمكان الوقوف."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Farafra%2C_Egypt",
+            "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The White Desert is the reason most people come, and the distance to it is given differently by the sources: the reference page puts the national park about 45 kilometres north of town, while the state information service puts the reserve 38 kilometres out towards Bahariya with the protected area running 25 kilometres deep beside the asphalt road. Both figures are printed here as they are given. What it is: a field of chalk formations that sandstorms have carved into shapes that read as mushrooms, tents and animals, white to cream, and the light on them changes through the day.",
+            "ar": "الصحرا البيضا هي سبب مجيء معظم الناس، والمسافة ليها المصادر بتديها مختلفة: الصفحة المرجعية بتحط المنتزه على حوالي 45 كيلومتر شمال البلد، وخدمة المعلومات بتاعة الدولة بتحط المحمية على 38 كيلومتر ناحية البحرية والمحمية ماشية 25 كيلومتر جوه جنب الأسفلت. والرقمين مطبوعين هنا زي ما إدتهم. وأما هي إيه: أرض تكوينات طباشيرية الرمل حفرها لشكل يشبه عيش الغراب وخيام وحيوانات، لونها من الأبيض للكريمي، والنور عليها بيتغير على مدار اليوم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Farafra%2C_Egypt",
+            "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The springs are the oasis's other attraction and its whole water supply. Bir Sitta, the sixth well, Bir Sab'a and Well 22 are the ones people swim in, warm and slightly sulphurous, and Abu Nus, a lake about 15 kilometres north of the edge of town, is the other stop. These are irrigation wells first: the same water grows the dates and the groves, so treat a well as a farm facility that happens to have a swimming hole, and ask before you use one.",
+            "ar": "العيون هي متعة الواحة التانية ومصدر مايتها كله. بير ستة وبير سبعة وبير 22 هي اللي الناس بتعوم فيها، دافية وفيها نسبة كبريت خفيفة، وأبو نص، بحيرة على حوالي 15 كيلومتر شمال أطراف البلد، هي المحطة التانية. ودي عيون ري في الأصل: نفس الماية بتطلّع البلح والنخل، فاتعامل مع العين كحاجة زراعية شغالة فيها حتة سباحة، واسأل قبل ما تستخدمها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Farafra%2C_Egypt"
+          ]
+        },
+        {
+          "text": {
+            "en": "Walk the old town in the late afternoon. The lanes are low and mud-coloured, the houses are repaired with the earth they were built from, and the Badr museum sits among them: a house of mud brick and palm fibre holding paintings, carvings and collected tools, with a garden of carved figures behind it. It is a private place kept going by one man, so check the current position on whether it is open before you count on it, and go in as you would go into somebody's house.",
+            "ar": "اتمشى في البلد القديمة بعد العصر. الحواري واطية ولونها طين، والبيوت بتتصلح بنفس التراب اللي اتبنت منه، ومتحف بدر قاعد بينها: بيت من طوب لبن وخوص فيه لوحات وحفر وأدوات مجمعة، وجنين وراه فيه مجسمات محفورة. وهو مكان خاص راجل واحد ماشيه، فراجع الوضع الحالي إن كان مفتوح قبل ما تعتمد عليه، وادخل زي ما تدخل بيت حد."
+          },
+          "source_urls": [
+            "https://www.masrawy.com/news/news_regions/details/2026/10/22/3066856/x",
+            "https://en.wikipedia.org/wiki/Farafra%2C_Egypt"
+          ]
+        },
+        {
+          "text": {
+            "en": "The nights are the other half of the trip. The oasis sits far enough from the cities that the sky is the attraction, and the desert around it is used for camping, including on moonlit nights; the state information service describes areas north of the town with Roman springs and palms where visitors stay a night or more. Arrange the camping before you arrive rather than hoping to find it at the edge of town, and take layers, because desert nights are cold whatever the daytime temperature said.",
+            "ar": "الليالي هي النص التاني من الرحلة. الواحة بعيدة عن المدن بالشكل اللي بيخلي السما هي المتعة، والصحرا اللي حواليها بيتخيم فيها، وكمان في ليالي القمر؛ وخدمة المعلومات بتاعة الدولة بتوصف مناطق شمال البلد فيها عيون رومانية ونخل الزوار بيقعدوا فيها ليلة أو أكتر. ظبط التخييم قبل ما توصل مش على أمل إنك تلاقيه على أطراف البلد، وخد هدوم طبقات، لأن ليالي الصحرا برد مهما كانت حرارة النهار."
+          },
+          "source_urls": [
+            "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/",
+            "https://en.wikipedia.org/wiki/Farafra%2C_Egypt"
+          ]
+        },
+        {
+          "text": {
+            "en": "Eat and shop with the oasis, not around it. Dates are the governorate's main crop and Farafra's groves are part of that, the town has a small market, and the New Valley's crafts run to kilim, carpet, pottery and palm work. Buy from the maker where you can, ask what the material is, and do not expect a permanent line of stalls: a shop that opens when its owner is there is the normal arrangement out here.",
+            "ar": "كول واشتري من الواحة مش حواليها. البلح هو محصول المحافظة الأساسي ونخل الفرافرة جزء من ده، والبلد فيها سوق صغير، وحرف الوادي الجديد فيها كليم وسجاد وفخار وشغل خوص. اشتري من الصانع لو قدرت، واسأل الخامة إيه، وما تستناش صف دكاكين شغال دايم: دكان بيفتح لما صاحبه موجود هو الترتيب العادي هنا."
+          },
+          "source_urls": [
+            "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/"
+          ]
+        }
       ]
     },
     "weather": {
@@ -37152,6 +37264,6 @@
         ]
       }
     ],
-    "reviewedAt": "2026-11-15"
+    "reviewedAt": "2026-12-14"
   }
 }
