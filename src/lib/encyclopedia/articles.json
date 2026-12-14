@@ -15285,18 +15285,142 @@
   },
   "zagazig": {
     "history": {
-      "en": "Modern Zagazig developed in the nineteenth century on the site of an earlier village. It stands near ancient Bubastis, but the modern governorate capital and the older archaeological city are not the same historical foundation.",
-      "ar": "الزقازيق الحديثة اتطورت في القرن التسعتاشر في موقع قرية أقدم. هي قريبة من تل بسطة، لكن عاصمة المحافظة الحديثة والمدينة الأثرية الأقدم مش تأسيس تاريخي واحد.",
+      "en": "Zagazig is a Delta capital that was built rather than grown: a canal town on the eastern side of the delta that became the seat of Sharqia and the market for its cotton and grain, and it still works that way, with a university, a provincial bureaucracy and a trading centre around the water. It is a working city with an ancient capital on its edge, which is the honest reason to stop: the town shows you how the delta is run, and the ruins show you what was here before it.",
+      "ar": "الزقازيق عاصمة دلتا اتبنت ما كبرتش لوحدها: بلد على ترعة في شرق الدلتا بقت مقر الشرقية وسوق قطنها وغلالها، ولسه شغالة بالطريقة دي، فيها جامعة وبيروقراطية محافظة ومركز تجارة حوالين الماية. هي مدينة شغالة وعلى طرفها عاصمة قديمة، وده السبب الصادق للوقفة: البلد بيوريك الدلتا بتدار إزاي، والأطلال بتوريك اللي كان هنا قبلها. واللي يخليها تستاهل نص يوم إن كل حاجة فيها على مشوار قصير: السوق والجامعة والمتحف والأثر في نفس اليوم.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Zagazig"
+        "https://en.wikipedia.org/wiki/Zagazig",
+        "https://www.sis.gov.eg/Story/68564?lang=en-us",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%82%D8%A7%D8%B2%D9%8A%D9%82",
+        "https://en.wikipedia.org/wiki/Bubastis"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The name is a family name worn down into a place. The town grew on the site of a village called Nazlat az-Zaqaziq, named after the Zaqzuq family, and the family name comes from a dialect word, zaqzuq or ziqziq, for a small creature, a fish or a mouse, which the reference page traces to a Coptic word for an ant or another insect. So the governorate capital is named, at three removes, after an insect.",
+            "ar": "الاسم اسم عيلة اتآكل وبقى اسم مكان. البلد كبرت على موقع قرية اسمها نزلة الزقازيق، متسمية على عيلة زقزوق، واسم العيلة جاي من كلمة عامية، زقزوق أو زقزيق، معناها كائن صغير، سمكة أو فأر، والصفحة المرجعية بترجعها لكلمة قبطية معناها نملة أو حشرة تانية. يعني عاصمة المحافظة متسمية، على تلات وسايط، على حشرة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Zagazig"
+          ]
+        },
+        {
+          "text": {
+            "en": "The town exists because of irrigation. The Arabic reference puts the reason plainly: Muhammad Ali wanted canals and drainage for the lands of the Sharqia district, to improve the farmland and widen settlement, and Zagazig grew on Bahr Muweis as the works were built; the reference page dates the foundation to 1830. A city that started as a canal office is a very Delta thing, and it explains the shape of the centre.",
+            "ar": "البلد موجودة بسبب الري. المرجع العربي بيقول السبب صريح: محمد علي كان عايز ترع وصرف لأراضي مديرية الشرقية، عشان يصلح الزرع ويوسع العمران، والزقازيق كبرت على بحر مويس وهو بيتبني؛ والصفحة المرجعية بتحط التأسيس في 1830. مدينة بدأت مكتب ترع حاجة دلتا جدا، وده بيفسر شكل الوسط."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%82%D8%A7%D8%B2%D9%8A%D9%82",
+            "https://en.wikipedia.org/wiki/Zagazig"
+          ]
+        },
+        {
+          "text": {
+            "en": "The city's trade was the delta's trade. The reference page calls Zagazig a hub of the corn and cotton trade, and Sharqia is one of the largest agricultural governorates in the country, with cotton, wheat, rice, fava beans, sugar beet and barley among its crops, plus spinning and weaving, chemicals and building materials as industry. That combination, a market town with a textile industry, is why the place feels like a working capital rather than a backwater.",
+            "ar": "تجارة المدينة كانت تجارة الدلتا. الصفحة المرجعية بتسمي الزقازيق مركز لتجارة الغلال والقطن، والشرقية من أكبر محافظات الزراعة في البلد، وفيها قطن وقمح وأرز وفول وبنجر سكر وشعير، وكمان غزل ونسيج وكيماويات ومواد بناء كصناعة. الخلطة دي، سوق بلد مع صناعة نسيج، هي سبب إن المكان حاسس كعاصمة شغالة مش بلد على الهامش."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Zagazig",
+            "https://www.sis.gov.eg/Story/68564?lang=en-us"
+          ]
+        },
+        {
+          "text": {
+            "en": "Three kilometres southeast of town are the ruins of Bubastis, and the site matters more than the town's own history. Bubastis is the Greek form of Pr-Bastet, the house of the goddess Bastet, and it was the capital of Egypt in the Twenty-second and Twenty-third Dynasties; the remains include temples built by Osorkon II and Nectanebo II, and behind the remains of an Old Kingdom chapel of Pepi I there are catacombs where the sacred cats were buried.",
+            "ar": "تلات كيلومتر جنوب شرق البلد فيه أطلال بوباسطة، والموقع أهم من تاريخ البلد نفسها. بوباسطة هي الصيغة اليونانية لبر باستت، بيت الإلهة باستت، وكانت عاصمة مصر في الأسرتين التانية والعشرين والتالتة والعشرين؛ والأطلال فيها معابد بناها أوسركون التاني ونكتانبو التاني، ورا بقايا مقصورة من الدولة القديمة بتاع بيبي الأول فيه سراديب كانت بتتدفن فيها القطط المقدسة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Zagazig",
+            "https://en.wikipedia.org/wiki/Bubastis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The city holds two collections from that site. The Museum of Tal Basta Antiquities has archaeological exhibits, and the university's archaeological museum shows finds from Bubastis and from Kufur Nigm; the university itself was founded in 1974 and is one of the largest in the country. For a visitor that is the practical way into the ancient material: see it in a gallery in town first, then go and stand in the ruins outside it.",
+            "ar": "المدينة فيها مجموعتين من الموقع ده. متحف آثار تل بسطة فيه معروضات أثرية، ومتحف الجامعة الأثري بيعرض لقى من بوباسطة ومن كفر نجم؛ والجامعة نفسها اتأسست سنة 1974 وهي من أكبر جامعات البلد. وبالنسبة للزائر ده الطريق العملي للمادة القديمة: شوفها في قاعة في البلد الأول، وبعدين روح قف في الأطلال بره."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Zagazig"
+          ]
+        },
+        {
+          "text": {
+            "en": "Zagazig keeps Ahmed Orabi. The Arabic reference records a memorial at Hirriyat Razna about five kilometres from the city, marking the stand he took against the khedive Tewfik, and the city carries his name on a street and on a club. It is a local memory that is also a national one, and it sits oddly well in a city built by a nineteenth-century modernising state: the officer who stood against the khedive is remembered in the town the khedive's grandfather's works created.",
+            "ar": "الزقازيق محتفظة بأحمد عرابي. المرجع العربي بيسجل مقام في هرية رزنة على حوالي خمس كيلومتر من المدينة، بيخلد وقفته قدام الخديوي توفيق، والمدينة شايلة اسمه على شارع ونادي. دي ذكرى محلية وهي في نفس الوقت وطنية، وقعدتها غريبة شوية في بلد بناها دولة تحديث في القرن التسعتاشر: الضابط اللي وقف قدام الخديوي متذكر في البلد اللي شغل جد الخديوي هو اللي عملها."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%82%D8%A7%D8%B2%D9%8A%D9%82"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "The capital of Sharqia and a base for reaching nearby Bubastis.",
-      "ar": "عاصمة الشرقية، ومنها تقدر ترتب زيارة تل بسطة القريب.",
+      "en": "Zagazig is a stop for the working delta and for Bubastis: the city gives you a canal-side market town with a university and two museums, and the ruins of the ancient capital are three kilometres out. Give it half a day in town and half at the ruins, and use it as a base for the eastern delta rather than as a destination on its own.",
+      "ar": "الزقازيق محطة للدلتا الشغالة ولتل بسطة: المدينة بتديك بلد سوق على ترعة فيها جامعة ومتحفين، وأطلال العاصمة القديمة على تلات كيلومتر بره. اديها نص يوم في البلد ونص عند الأطلال، واتخذها قاعدة لشرق الدلتا مش مقصد لوحده.",
       "sources": [
         "https://en.wikipedia.org/wiki/Zagazig",
-        "https://www.sis.gov.eg/Story/68564?lang=en-us"
+        "https://www.sis.gov.eg/Story/68564?lang=en-us",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%82%D8%A7%D8%B2%D9%8A%D9%82",
+        "https://en.wikipedia.org/wiki/Bubastis"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Place it before you arrive. Zagazig sits in the eastern delta on Bahr Muweis, and it is the capital of Sharqia, one of the largest agricultural governorates in the country; the Arabic reference gives the city about 1.5 million people and the governorate about 8 million on a 2010 count. Trains from Cairo are the ordinary way in, and the centre is compact enough to walk once you are there.",
+            "ar": "حددها قبل ما توصل. الزقازيق قعدة في شرق الدلتا على بحر مويس، وهي عاصمة الشرقية، من أكبر محافظات الزراعة في البلد؛ والمرجع العربي بيدي المدينة حوالي 1.5 مليون نفس والمحافظة حوالي 8 مليون بحسب تعداد 2010. القطر من القاهرة هو الطريق العادي، والوسط مضغوط بالشكل اللي يخليك تمشي فيه وانت هناك."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%82%D8%A7%D8%B2%D9%8A%D9%82",
+            "https://en.wikipedia.org/wiki/Zagazig"
+          ]
+        },
+        {
+          "text": {
+            "en": "Give the ruins the morning. Tell Basta is three kilometres southeast of the centre, it is an open archaeological site with the temple remains and the catacombs, and the reference page describes ruins rather than a reconstructed complex, so go expecting foundations, blocks and a landscape rather than roofed halls. Check the current position on access before you set out, because arrangements at delta sites change.",
+            "ar": "ادي الأطلال الصبح. تل بسطة على تلات كيلومتر جنوب شرق الوسط، وهو موقع أثري مفتوح فيه بقايا المعبد والسراديب، والصفحة المرجعية بتوصفه كأطلال مش مجمع معاد بناه، فروح وانت متوقع أساسات وبلوكات ومنظر مش قاعات مسقوفة. راجع الوضع الحالي للدخول قبل ما تطلع، لأن ترتيبات مواقع الدلتا بتتغير."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Zagazig",
+            "https://en.wikipedia.org/wiki/Bubastis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The museums are where the objects are. The Museum of Tal Basta Antiquities in town holds archaeological exhibits, and the university's archaeological museum has finds from Bubastis and Kufur Nigm; between them they explain what came out of the ground you are about to walk. Check the current position on opening for both: a provincial museum's hours move with staffing, and a university museum keeps university time.",
+            "ar": "المتاحف هي اللي فيها الحاجات. متحف آثار تل بسطة في البلد فيه معروضات أثرية، ومتحف الجامعة الأثري فيه لقى من بوباسطة ومن كفر نجم؛ والاتنين بيشرحوا اللي خرج من الأرض اللي هتمشي عليها. راجع الوضع الحالي للمواعيد في الاتنين: مواعيد متحف إقليمي بتتحرك مع الكادر، ومتحف جامعة ماشي على وقت الجامعة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Zagazig"
+          ]
+        },
+        {
+          "text": {
+            "en": "Walk the centre for the market rather than for monuments. The trade that built the city was grain and cotton, the governorate still grows cotton, wheat, rice, fava beans, sugar beet and barley, and the streets around the middle are where that comes in; the reference page names Farouk Street, Government Street, Abu Hamad and El Kawmia Street as the main ones. It is a shopping centre for a farming province, which is a different thing from a tourist street.",
+            "ar": "اتمشى في الوسط عشان السوق مش عشان الآثار. التجارة اللي بناها البلد كانت الغلال والقطن، والمحافظة لسه بتزرع قطن وقمح وأرز وفول وبنجر سكر وشعير، والشوارع حوالين الوسط هي اللي بتيجي فيها؛ والصفحة المرجعية بتسمي شارع فاروق وشارع الحكومة وأبو حمد والقومية كأهم الشوارع. ده مركز تسوق لمحافظة زراعية، وده حاجة مختلفة عن شارع سياحي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Zagazig",
+            "https://www.sis.gov.eg/Story/68564?lang=en-us"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Orabi memorial is a short drive out at Hirriyat Razna, about five kilometres from the city, and it marks the stand Ahmed Orabi took against the khedive Tewfik; the city also carries his name on a street and a club. It is a small, very local site: worth the detour if you are already going out to the ruins, and not something to build a day around.",
+            "ar": "مقام عرابي على مشوار قصير في هرية رزنة، على حوالي خمس كيلومتر من المدينة، وبيخلد وقفة أحمد عرابي قدام الخديوي توفيق؛ والمدينة شايلة اسمه على شارع ونادي. وهو موقع صغير ومحلي جدا: يستاهل اللفة لو انت رايح الأطلال أصلا، ومش حاجة تبني عليها يوم."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%82%D8%A7%D8%B2%D9%8A%D9%82"
+          ]
+        },
+        {
+          "text": {
+            "en": "Eat with the province. Sharqia is duck country in the local telling, the state information service lists duck among the things the governorate is known for, and the market streets sell the vegetables it grows. Ask where the birds came from, eat what is in season, and do not expect a menu written for visitors.",
+            "ar": "كول مع المحافظة. الشرقية بلد بط في الحكي المحلي، وخدمة المعلومات بتاعة الدولة بتحط البط في اللي المحافظة معروفة بيه، وشوارع السوق بتبيع خضارها. اسأل الطير جاي منين، وكول اللي في موسمه، وما تستناش منيو مكتوب للزوار."
+          },
+          "source_urls": [
+            "https://www.sis.gov.eg/Story/68564?lang=en-us",
+            "https://en.wikipedia.org/wiki/Zagazig"
+          ]
+        }
       ]
     },
     "wear": [
@@ -15334,7 +15458,7 @@
         "https://en.wikipedia.org/wiki/Zagazig"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-14",
     "eat": [
       {
         "name": {
