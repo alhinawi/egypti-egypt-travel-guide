@@ -14570,11 +14570,76 @@
   },
   "banha": {
     "see": {
-      "ar": "لفتك في بنها ممكن تتمحور حوالين المدينة على فرع دمياط، وشوارعها ومشهد الجامعة. الهيئة العامة للاستعلامات بتوثق كمان العثور على تابوت حجري منقوش في شارع فريد ندا؛ المعلومة دي عن تاريخ الاكتشاف، مش إعلان عن متحف مفتوح في نفس الشارع.",
-      "en": "Explore Banha through its setting on the Damietta branch, its streets and university surroundings. The State Information Service also records the discovery of an inscribed limestone sarcophagus on Farid Nada Street. That is an archaeological discovery record, not a claim that an open museum occupies the street.",
+      "en": "Banha is a half day between trains rather than a destination: the Nile corniche and the villas quarter on the river, a downtown built for a farming province, the university that gives the town its evenings, and the mound of the ancient city a short ride from the centre. Come for the junction and the working capital, and take the archaeology as a walk through streets rather than a site you visit.",
+      "ar": "بنها نص يوم بين قطرين مش مقصد: كورنيش النيل وحي الفلل على الماية، ووسط اتبنى لمحافظة زراعية، وجامعة بتدي البلد مساءها، وتل المدينة القديمة على مشوار قصير من الوسط. روح عشان المفصل والعاصمة الشغالة، وخد الأثر كتمشية في شوارع مش كموقع بتزوره.",
       "sources": [
         "https://en.wikipedia.org/wiki/Banha",
+        "https://www.britannica.com/place/Banha",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D9%87%D8%A7",
+        "https://en.wikipedia.org/wiki/Athribis",
         "https://sis.gov.eg/en/egypt/system-of-government/executive-authority/qalyubia/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Place it before you arrive. Banha is about 48 km north of Cairo on the east bank of the Damietta branch, and it also sits on the Tawfiqi canal; the Arabic reference says water surrounds it on the south, east and west until the town is almost a peninsula. The population figures come from different counts at different times, so take the date with the number: the Arabic reference gives 188,940 for 2024, the English one 187,469 for 2023, and Britannica 157,701 for 2006. Trains are the way in, and the station is the reason the town exists at all.",
+            "ar": "حددها قبل ما توصل. بنها على حوالي 48 كيلومتر شمال القاهرة على الضفة الشرقية لفرع دمياط، وهي كمان على ترعة التوفيقية؛ والمرجع العربي بيقول إن الماية بتحيطها من الجنوب والشرق والغرب لحد ما البلد بقت شبه جزيرة. وأرقام السكان جاية من تعدادات مختلفة في تواريخ مختلفة، فخد التاريخ مع الرقم: المرجع العربي بيدي 188 ألف و940 نفس لسنة 2024، والإنجليزي 187 ألف و469 لسنة 2023، وبريتانيكا 157 ألف و701 لسنة 2006. والقطر هو الطريق، والمحطة هي سبب وجود البلد أصلا."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Banha",
+            "https://www.britannica.com/place/Banha",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D9%87%D8%A7"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Athribis mound is the one archaeological stop, and it is inside the built-up area rather than out in the fields. The Polish-Egyptian excavations that ran from 1957 to 1999 opened the foundations of temples of Taharqa and Amasis with their foundation deposits, a Roman bath complex, and on Kom Sidi Youssuf a residential quarter with pottery and faience workshops. What is there now is a mound among houses, with blocks and foundations, not a reconstructed temple, so check the current position on access before you set out.",
+            "ar": "تل أتريب هو الوقفة الأثرية الوحيدة، وهو جوه الكتلة السكنية مش في الأرض الزراعية. الحفريات البولندية المصرية اللي اشتغلت من 1957 لسنة 1999 فتحت أساسات معابد لتهرقا وأمازيس ومعاها ودائع الأساس، ومجمع حمامات روماني، وعلى كوم سيدي يوسف حي سكني فيه ورش فخار وخزف. واللي موجود دلوقتي تل وسط بيوت، فيه بلوكات وأساسات، مش معبد معاد بناؤه، فراجع الوضع الحالي للدخول قبل ما تطلع."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Athribis",
+            "https://www.britannica.com/place/Banha"
+          ]
+        },
+        {
+          "text": {
+            "en": "The river side is the villas quarter, and it is where the town goes to sit. The Nile corniche is there, with the children's Nile garden beside it and the Nasser mosque in the same district. Two bridges cross the branch: the old one in the town, which the Arabic reference notes was sung about by Dalida, and the newer one outside the built-up area. The corniche is a walk rather than an attraction, and it is at its best in the late afternoon, when the light comes off the water.",
+            "ar": "ناحية النيل هي حي الفلل، وهي اللي البلد بتقعد فيها. كورنيش النيل هناك، وحديقة النيل للطفل جنبه، ومسجد ناصر في نفس الحي. وفيه كوبريين على الفرع: القديم في البلد والمرجع العربي بيقول إن داليدا غنت له، والأحدث بره الكتلة السكنية. والكورنيش تمشية مش مزار، وأحسن وقت ليه آخر العصر، لما النور ييجي من ناحية الماية."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D9%87%D8%A7",
+            "https://en.wikipedia.org/wiki/Banha"
+          ]
+        },
+        {
+          "text": {
+            "en": "Downtown is a market built for a farming province, and the streets to walk are the ones the references name: Farid Nada Street, which the state information service also gives as the place an inscribed limestone sarcophagus was found, and the blocks around the middle where the cotton and grain trade was done. It is a shopping centre, not a tourist street, and the multi-storey bus terminal that ties the town to the rest of the country is part of the same picture. Look for the honey while you are in it.",
+            "ar": "وسط البلد سوق اتبنى لمحافظة زراعية، والشوارع اللي تتمشى فيها هي اللي المراجع بتسميها: شارع فريد ندا، واللي هيئة الاستعلامات بتديه كمان كمكان اتلقى فيه تابوت حجري منقوش، والبلوكات حوالين الوسط اللي كانت تجارة القطن والغلال بتتعمل فيها. ده مركز تسوق مش شارع سياحي، ومجمع المواقف متعدد الطوابق اللي بيربط البلد بباقي الجمهورية جزء من نفس الصورة. ودور على العسل وانت في الوسط."
+          },
+          "source_urls": [
+            "https://sis.gov.eg/en/egypt/system-of-government/executive-authority/qalyubia/",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D9%87%D8%A7"
+          ]
+        },
+        {
+          "text": {
+            "en": "The university is what gives Banha its evenings. It began as a branch of Zagazig University and became independent in 2005; the Arabic reference counts nineteen faculties and institutes, among them medicine, engineering at Shubra and at Banha, computers and information, applied arts, agriculture and law, and the faculty of medicine runs two main hospitals in the town. The campus is not a sight, but the students are the reason the centre has cafés and bookshops at all.",
+            "ar": "الجامعة هي اللي بتدي بنها مساءها. بدأت فرع من جامعة الزقازيق وبقت مستقلة سنة 2005؛ والمرجع العربي بيعد تسعتاشر كلية ومعهد، منهم الطب والهندسة بشبرا وببنها والحاسبات والمعلومات والفنون التطبيقية والزراعة والحقوق، وكلية الطب بتدير مستشفيين رئيسيين في البلد. والكامبس مش مزار، بس الطلبة هم سبب إن الوسط فيه قهاوي ومكتبات أصلا."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D9%87%D8%A7",
+            "https://en.wikipedia.org/wiki/Banha"
+          ]
+        },
+        {
+          "text": {
+            "en": "If you like working markets, the town holds the country's main poultry exchange, the one the Arabic reference uses for the national price of birds, and it is the centre of that trade. It is a market and not a visitor attraction: go early, keep clear of the loading, and do not expect anyone to show you round.",
+            "ar": "لو بتحب الأسواق الشغالة، البلد فيها بورصة الدواجن الرئيسية في الجمهورية، وهي اللي المرجع العربي بيستعملها لسعر الطيور على المستوى القومي، والبلد مركز التجارة دي. هي سوق مش مزار: روح بدري، وابعد عن طريق التحميل، ومتستناش حد يلف بيك."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D9%87%D8%A7"
+          ]
+        }
       ]
     },
     "wear": [
@@ -14613,15 +14678,101 @@
         "https://en.wikipedia.org/wiki/Banha"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-14",
     "history": {
-      "ar": "حكاية بنها مرتبطة بالنيل وبشبكة المواصلات في الدلتا. المدينة على الضفة الشرقية لفرع دمياط، واتحولت لنقطة مهمة في خطوط السكة الحديد الخارجة من القاهرة. ناحية شمالها موقع أتريب القديم، وده موقع أثري مختلف عن شوارع المدينة الحديثة.",
-      "en": "Banha’s story connects the Nile with the Delta’s transport network. The city stands on the east bank of the Damietta branch and became an important junction for railway lines from Cairo. Ancient Athribis lies to its north, a separate archaeological site rather than another name for the modern city.",
+      "en": "Banha is a Delta capital that took its position from two lines, the river and the railway: the Damietta branch gave it water, farmland and a crossing, and the Cairo lines made it the junction the delta is entered through. What makes it worth a stop is that a working provincial capital sits on top of an older city, and the older city is still there in mounds inside the modern streets. Nothing here is a monument you queue for; the interest is in how a town like this is run, and what it was built on.",
+      "ar": "بنها عاصمة محافظة في الدلتا خدت مكانتها من خطين، النيل والقطر: فرع دمياط إداها الماية والأرض الزراعية والمعبر، وخطوط القاهرة خلوها المفصل اللي الدلتا بتتدخل منه. واللي يخليها تستاهل وقفة إن عاصمة شغالة قاعدة فوق مدينة أقدم، والمدينة الأقدم لسه موجودة في تلال جوه الشوارع الحالية. مفيش هنا حاجة أثرية بتصطف لها في طابور؛ المتعة في إنك تشوف بلد زي دي بتدار إزاي، وعلى إيه اتبنت. وكل حاجة فيها على مشوار قصير في نفس اليوم، فمش محتاجة ترتيب كبير.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Banha"
+        "https://en.wikipedia.org/wiki/Banha",
+        "https://www.britannica.com/place/Banha",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D9%87%D8%A7",
+        "https://en.wikipedia.org/wiki/Athribis",
+        "https://sis.gov.eg/en/egypt/system-of-government/executive-authority/qalyubia/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The name is a tree. The Arabic reference takes Banha apart as be, for a house or an enclosure, and neha, for the sycamore fig, so the town is the sycamore enclosure; the older forms it gives, Per-neha in the ancient language and Panaho in Coptic, carry the same meaning, and the English reference and Britannica both trace the modern name back through the Coptic form. The sycamore was not a casual tree in Egypt: the Arabic reference notes that it was held sacred, and that its wood went into coffins, furniture and statues.",
+            "ar": "الاسم شجرة. المرجع العربي بيفكك بنها إلى بي، بمعنى بيت أو حظيرة، ونها، بمعنى شجر الجميز، يعني البلد حظيرة الجميز؛ والصيغ الأقدم اللي بيديها، بير نها بالمصرية القديمة وباناهو بالقبطية، شايلة نفس المعنى، والمرجع الإنجليزي وبريتانيكا بيرجعوا الاسم الحديث لنفس الصيغة القبطية. والجميز مكانش شجرة عادية في مصر: المرجع العربي بيقول إنها كانت مقدسة، وإن خشبها كان بيدخل في التوابيت والأثاث والتماثيل."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D9%87%D8%A7",
+            "https://en.wikipedia.org/wiki/Banha",
+            "https://www.britannica.com/place/Banha"
+          ]
+        },
+        {
+          "text": {
+            "en": "Banha is nicknamed for its honey, and the honey is older than the nickname. Britannica says the town has been known since the early Middle Ages for producing quality honey; the Arabic reference uses the name Banha of the honey and says the honey of Banha is counted among the best kinds. That reputation was built on the flowers of the farmland around it, and it is still the first thing a Cairene will tell you about the place.",
+            "ar": "بنها متلقبة على عسلها، والعسل أقدم من اللقب. بريتانيكا بتقول إن البلد معروفة من أوائل العصور الوسطى بإنتاج عسل كويس؛ والمرجع العربي بيستعمل اسم بنها العسل وبيقول إن عسل بنها بيتحسب من أجود الأنواع. السمعة دي اتبنت على زهور الزرع اللي حواليها، ولسه هي أول حاجة ابن القاهرة هيقولها لك عن البلد."
+          },
+          "source_urls": [
+            "https://www.britannica.com/place/Banha",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D9%87%D8%A7"
+          ]
+        },
+        {
+          "text": {
+            "en": "It became a capital by an order, not by growth. The Arabic reference has Qalyub holding the province, then the khedive Abbas Hilmi building his palace at Banha and ordering the provincial diwan moved there in 1850, when Banha still hung off the Tukh district; the town became the seat of the mudiriyya in 1913, once its own district existed, and of the governorate when the mudiriyya was turned into one in 1960. The English reference dates the founding of the city as a city to 1850, which is that same order. The palace still stands, and the Arabic reference hangs a violent story on it, recording that the khedive was killed in it by his servant and naming the servant; it gives that without a source of its own and does not settle which of the two khedives called Abbas Hilmi it means, so take it as an account the reference repeats.",
+            "ar": "بقت عاصمة بأمر مش بالنمو. المرجع العربي بيقول إن قليوب كانت شايلة المديرية، وبعدين الخديوي عباس حلمي بنى قصره في بنها وأمر بنقل ديوان المديرية ليها سنة 1850، ووقتها بنها كانت لسه تابعة لمركز طوخ؛ والبلد بقت مقر المديرية سنة 1913 لما اتعمل مركز بنها، وبقت مقر المحافظة لما المديرية اتحولت محافظة سنة 1960. والمرجع الإنجليزي بيحط تأسيس المدينة كمدينة في 1850، وهو نفس الأمر ده. والقصر لسه قايم، والمرجع العربي معلق عليه حكاية دامية، بيسجل إن الخديوي اتقتل فيه على إيد خادمه وبيسمي الخادم؛ بس بيدي الحكاية من غير مصدر خاص بيها ومش بيحدد أي واحد من الخديويين اللي اسمهم عباس حلمي يقصد، فخدها كحكاية المرجع بيكررها."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D9%87%D8%A7",
+            "https://en.wikipedia.org/wiki/Banha"
+          ]
+        },
+        {
+          "text": {
+            "en": "The railway made it the hinge of the delta. Britannica lays out the sequence: the town sat on the direct road from Cairo to Alexandria, which made it a road centre, and the same position later made it a principal rail focus, with lines running from Banha to Ismailia through Zagazig and to Alexandria through Tanta and Damanhur. The English reference calls its station the sixth biggest in Egypt and says the delta lines radiate from it; the Arabic reference says the branch to every delta town begins here, and records a newer bridge built outside the built-up area, five kilometres long. For a traveller that is the practical fact about Banha: almost every delta journey passes through it.",
+            "ar": "القطر خلاها مفصل الدلتا. بريتانيكا بتحكي التسلسل: البلد كانت على الطريق المباشر من القاهرة للإسكندرية، وده خلاها مركز طرق، ونفس الموقع بعدين خلاها محور سكة حديد رئيسي، بخطوط من بنها للإسماعيلية عن طريق الزقازيق وللإسكندرية عن طريق طنطا ودمنهور. والمرجع الإنجليزي بيسمي محطتها سادس أكبر محطة في مصر وبيقول إن خطوط الدلتا بتتفرع منها؛ والمرجع العربي بيقول إن التفرع لكل مدن الدلتا بيبدأ من هنا، وبيسجل كوبري أحدث اتبنى بره الكتلة السكنية بطول خمس كيلومتر. وبالنسبة للمسافر دي المعلومة العملية عن بنها: تقريبا كل مشوار في الدلتا بيعدي عليها."
+          },
+          "source_urls": [
+            "https://www.britannica.com/place/Banha",
+            "https://en.wikipedia.org/wiki/Banha",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D9%87%D8%A7"
+          ]
+        },
+        {
+          "text": {
+            "en": "The land around it is the industry. Britannica puts the town in the middle of a fertile cotton district and lists cotton ginning, cotton and flax textiles, vegetable processing, oranges and grapes; the English reference adds that canals off the Delta Barrage water the wheat and long-staple cotton, that Banha has been known since ancient times for attar of roses, and that it is today the centre of Egypt's electronics industry, which the Arabic reference ties to the Banha company for electronic industries. The Arabic reference adds the trade that explains the town's mornings: it holds the country's main poultry exchange.",
+            "ar": "الأرض اللي حواليها هي الصناعة. بريتانيكا بتحط البلد في نص منطقة قطن خصبة وبتعدد حلج القطن وغزل ونسيج القطن والكتان وتصنيع الخضار والبرتقان والعنب؛ والمرجع الإنجليزي بيضيف إن ترع القناطر بتسقي القمح والقطن طويل التيلة، وإن بنها معروفة من قديم بعطر الورد، وإنها النهارده مركز صناعة الإلكترونيات في مصر، والمرجع العربي بيربط ده بشركة بنها للصناعات الإلكترونية. والمرجع العربي بيضيف التجارة اللي بتفسر صبح البلد: إن فيها بورصة الدواجن الرئيسية في الجمهورية."
+          },
+          "source_urls": [
+            "https://www.britannica.com/place/Banha",
+            "https://en.wikipedia.org/wiki/Banha",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D9%87%D8%A7"
+          ]
+        },
+        {
+          "text": {
+            "en": "The older city is Athribis, and it is not a ruin you travel out to; it is in and beside the modern town. The reference on Athribis puts it at Tell Atrib on the hill of Kom Sidi Yusuf just northeast of Banha, capital of the tenth nome of Lower Egypt, occupied from the Old Kingdom and first mentioned in the Palermo Stone under Sahure; it was the birthplace of Amenhotep son of Hapu, the official and architect of Amenhotep III, and Ramesses II enlarged the temple there and set up two black granite obelisks that are now in the Egyptian Museum. Britannica and the Banha reference both note that the mounds were never systematically investigated, and the Athribis reference explains why the site keeps shrinking: farmers dig the ancient mudbrick for sebakh fertiliser.",
+            "ar": "المدينة الأقدم هي أتريب، وهي مش أطلال بتسافر لها؛ هي في البلد الحالي وجنبه. المرجع بتاع أتريب بيحطها في تل أتريب على كوم سيدي يوسف شمال شرق بنها، عاصمة الإقليم العاشر في الوجه البحري، وفيها سكن من الدولة القديمة وأول ذكر ليها في حجر باليرمو في عهد ساحورع؛ وكانت بلد ميلاد أمنحوتب بن حابو، الموظف والمعماري بتاع أمنحوتب التالت، ورعمسيس التاني كبّر المعبد هناك ونصب مسلتين من الجرانيت الأسود بقوا دلوقتي في المتحف المصري. وبريتانيكا ومرجع بنها الاتنين بيقولوا إن التلال دي ما اتنقبتش بشكل منظم، ومرجع أتريب بيشرح ليه الموقع بيفضل يصغر: الفلاحين بيحفروا الطوب اللبن القديم للسباخ."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Athribis",
+            "https://www.britannica.com/place/Banha",
+            "https://en.wikipedia.org/wiki/Banha"
+          ]
+        }
       ]
     },
     "eat": [
+      {
+        "name": {
+          "en": "Banha honey",
+          "ar": "عسل بنها"
+        },
+        "note": {
+          "en": "The town nickname is built on it, and Britannica dates the reputation to the early Middle Ages, when Banha was already known for quality honey. Buy it from a honey shop or the market rather than off a supermarket shelf.",
+          "ar": "لقب البلد متبني عليه، وبريتانيكا بترجع السمعة لأوائل العصور الوسطى، لما بنها كانت معروفة أصلا بعسل كويس. اشتريه من محل عسل أو من السوق مش من رف سوبر ماركت."
+        },
+        "venue": null,
+        "photo_id": null,
+        "source_urls": [
+          "https://www.britannica.com/place/Banha",
+          "https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D9%87%D8%A7"
+        ]
+      },
       {
         "name": {
           "en": "Qalyubia strawberries",
