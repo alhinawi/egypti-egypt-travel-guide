@@ -10901,11 +10901,13 @@
           "precision_note": "Encyclopedia feature point, not necessarily an entrance or routing destination."
         },
         "summary": {
-          "en": "The governorate capital on the Nile in northern Upper Egypt.",
-          "ar": "عاصمة المحافظة على النيل في شمال الصعيد.",
+          "en": "Beni Suef is a base rather than a sight. The city gives you the river, the market, the weaving workshops and a working provincial capital, and the monuments of the governorate are a short drive out in the fields; come for a day on the way north or south, use it as a base for the pyramid and the ancient capital, and do not expect the city itself to be laid out for visitors.",
+          "ar": "بني سويف قاعدة تنطلق منها أكتر من إنها مكان تتفرج عليه. المدينة بتديك النيل والسوق وورش النسيج وعاصمة محافظة شغالة، وآثار المحافظة على مشوار قصير بره في الأراضي؛ تعال يوم وانت طالع أو نازل، واتخذها قاعدة للهرم وللعاصمة القديمة، وما تستناش إن المدينة نفسها متظبطة للزوار.",
           "sources": [
             "https://en.wikipedia.org/wiki/Beni_Suef",
-            "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/beni-suef/"
+            "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/beni-suef/",
+            "https://en.wikipedia.org/wiki/Beni_Suef_Governorate",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D9%8A_%D8%B3%D9%88%D9%8A%D9%81"
           ]
         }
       },
