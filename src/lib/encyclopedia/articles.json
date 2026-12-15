@@ -37911,18 +37911,153 @@
   },
   "ezbet-el-borg": {
     "history": {
-      "en": "The town's name recalls a defensive tower that once stood here. Fishing, seafaring and boatbuilding later became central to its working identity at the mouth of the Damietta branch.",
-      "ar": "اسم المدينة بيفكر ببرج دفاعي كان موجود في المكان. وبعد كده الصيد والملاحة وصناعة المراكب بقوا في قلب هويتها المهنية عند مصب فرع دمياط.",
+      "en": "Ezbet El Borg is a fishing town at the mouth of the Nile's Damietta branch, and it is a working place rather than a resort: the boats go out from here, the hulls are built here by hand, and the fort above the water is the only thing in town that was built to be looked at. The name is a tower that is no longer there, and the economy is a fleet that still is.",
+      "ar": "عزبة البرج بلد صيد على فم فرع دمياط من النيل، وهي مكان شغل مش مصيف: المراكب بتطلع من هنا، والهياكل بتتبني هنا بالإيد، والطابية اللي فوق الماية هي الحاجة الوحيدة في البلد اللي اتبنت عشان تتشاف. الاسم برج مبقاش موجود، والاقتصاد أسطول لسه موجود. والبلد صغيرة ومضغوطة، فساعتين فيها بيغطوها. وأي زيارة ليها بتتقري من المينا والورش والطابية، مش من شارع سياحي، والبلد كلها على مسافة مشي من الفم.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Ezbet_El_Borg"
+        "https://en.wikipedia.org/wiki/Ezbet_El_Borg",
+        "https://ar.wikipedia.org/wiki/%D8%B9%D8%B2%D8%A8%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%AC",
+        "https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%A8%D9%8A%D8%A9_%D8%B9%D8%B1%D8%A7%D8%A8%D9%8A_(%D8%AF%D9%85%D9%8A%D8%A7%D8%B7)",
+        "https://sis.gov.eg/Story/26537",
+        "https://www.sis.gov.eg/Story/233694/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%AF%D9%85%D9%8A%D8%A7%D8%B7?lang=ar",
+        "https://u.aa.com.tr/ar/%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/%D8%B9%D8%B2%D8%A8%D8%A9-%D8%A7%D9%84%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%85%D8%AC%D8%B1%D9%89-%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%B3%D9%81%D9%86-%D9%88%D9%85%D8%B1%D8%B3%D8%A7%D9%87%D8%A7/1293658",
+        "https://www.youm7.com/story/2026/2/12/%E2%80%8B%D8%B7%D8%A7%D8%A8%D9%8A%D8%A9-%D8%B9%D8%B1%D8%A7%D8%A8%D9%89-%D8%A5%D8%B1%D8%AB-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%89-%D9%8A%D8%A8%D8%AD%D8%AB-%D8%B9%D9%86-%D8%A7%D9%84%D8%AA%D8%B1%D9%85%D9%8A%D9%85-%D9%88%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A7%D8%B3%D8%AA%D8%BA%D9%84%D8%A7%D9%84%D9%87-%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A%D8%A7/7302862"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The name is a tower that has gone under the water. The Arabic reference traces it to the eastern of two defensive towers that the Abbasid caliph al-Mutawakkil ordered built at the mouth of the Nile after a Byzantine raid, with an iron chain strung between them to close the river to raiders' ships; the town took its name from the eastern tower, and its trace is now a shallow spot in the riverbed that the Arabic reference calls an island of low water.",
+            "ar": "الاسم برج غرق تحت الماية. المرجع العربي بيرجعه للبرج الشرقي من برجين دفاعيين أمر الخليفة العباسي المتوكل ببنائهم على فم النيل بعد غارة بيزنطية، وكان بينهم سلسلة حديد بتتقفل على النيل وتمنع مراكب الغزاة؛ والبلد خدت اسمها من البرج الشرقي، وأثره دلوقتي حتة ضحلة في قاع النيل المرجع العربي بيسميها جزيرة مايتها ضحلة."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%A8%D9%8A%D8%A9_%D8%B9%D8%B1%D8%A7%D8%A8%D9%8A_(%D8%AF%D9%85%D9%8A%D8%A7%D8%B7)",
+            "https://en.wikipedia.org/wiki/Ezbet_El_Borg"
+          ]
+        },
+        {
+          "text": {
+            "en": "The fort's origin is told two ways. The Arabic reference says the French expedition demolished the village's houses in reprisal for a revolt in which villagers killed eight of its soldiers, and then built a military tabia on the site for fear of the Ottoman and British fleets; a Cairo newspaper account says the castle was already standing when the French arrived, that it became a centre of popular resistance, and that Napoleon ordered it demolished and then rebuilt on the ruins of the village. Both agree the French left a fort here; they disagree about whether they found one.",
+            "ar": "أصل الطابية بيتحكي بطريقتين. المرجع العربي بيقول إن الحملة الفرنسية هدّت بيوت القرية انتقاما لثورة قتل فيها الأهالي تمانية من عساكرها، وبعدين بنت طابية عسكرية على الموقع خوفا من الأسطولين العثماني والبريطاني؛ ومقال في جريدة قاهرية بيقول إن القلعة كانت قايمة أصلا لما الفرنسيين جم، وإنها بقت مركز مقاومة شعبية، وإن نابليون أمر بهدمها وبعدين بإعادة بنائها على أنقاض القرية. الاتنين متفقين إن الفرنسيين هم اللي سابوا طابية هنا، ومختلفين إذا كانوا لقوا واحدة."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%A8%D9%8A%D8%A9_%D8%B9%D8%B1%D8%A7%D8%A8%D9%8A_(%D8%AF%D9%85%D9%8A%D8%A7%D8%B7)",
+            "https://www.youm7.com/story/2026/2/12/%E2%80%8B%D8%B7%D8%A7%D8%A8%D9%8A%D8%A9-%D8%B9%D8%B1%D8%A7%D8%A8%D9%89-%D8%A5%D8%B1%D8%AB-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%89-%D9%8A%D8%A8%D8%AD%D8%AB-%D8%B9%D9%86-%D8%A7%D9%84%D8%AA%D8%B1%D9%85%D9%8A%D9%85-%D9%88%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A7%D8%B3%D8%AA%D8%BA%D9%84%D8%A7%D9%84%D9%87-%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A%D8%A7/7302862"
+          ]
+        },
+        {
+          "text": {
+            "en": "It is called after Orabi because of a stand, not a builder. During the British invasion in 1882 a force of Orabists under Admiral Abd al-Al Hilmi fortified the tabia to hold the Nile mouth; after the defeat at Tel el-Kebir and the surrender of the Tabia al-Gamil, a British force arrested him inside it when he refused to hand over, disarmed the garrison, destroyed the guns and pulled down the defences. Before that it was called Qal'at al-Izba, Tabiyat Izbet el-Borg and the Great Castle of Ezbet el-Borg; the name it kept is the one from the men who defended it.",
+            "ar": "اتسمت على اسم عرابي بسبب وقفة مش بسبب باني. في الغزو البريطاني سنة 1882 قوة من العرابيين بقيادة الأميرالاي عبد العال حلمي حصّنت الطابية عشان تمسك فم النيل؛ وبعد هزيمة التل الكبير وتسليم طابية الجميل، قوة بريطانية قبضت عليه جواها لما رفض التسليم، وسرّحت الحامية، ودمّرت المدافع، وهدّت التحصينات. وقبل كده كان اسمها قلعة العزبة، وطابية عزبة البرج، والقلعة الكبرى بعزبة البرج؛ والاسم اللي فضل هو بتاع الرجالة اللي دافعت عنها."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%A8%D9%8A%D8%A9_%D8%B9%D8%B1%D8%A7%D8%A8%D9%8A_(%D8%AF%D9%85%D9%8A%D8%A7%D8%B7)"
+          ]
+        },
+        {
+          "text": {
+            "en": "What is left is a plan you can still read. The Arabic reference describes two walls with a ditch fifteen metres wide between them, a rectangle about three hundred metres north to south by two hundred east to west, a large qishlaq built in the reign of Abbas Hilmi I, powder magazines, stores and a big cistern that supplied the garrison when the flood was low; a rectangular building with three massive stone buttresses on its rear and side walls is thought to have been a prison or a gallows. It was given a protected zone of twenty metres on every side by a decree in 1987.",
+            "ar": "اللي فضل تخطيط لسه يتقري. المرجع العربي بيوصف سورين بينهم خندق عرضه خمسة عشر متر، ومستطيل حوالي تلاتمية متر من الشمال للجنوب وميتين من الشرق للغرب، وقشلاق كبير اتبنى في عهد عباس حلمي الأول، ومخازن بارود ومهمات، وصهريج كبير كان بيمد الحامية وقت غياب الفيضان؛ ومبني مستطيل عليه تلات دعامات حجر ضخمة في حيطة وراه وجنبيه بيتصور إنه كان سجن أو مشنقة. واتعمله حرم أثري عشرين متر من كل ناحية بقرار سنة 1987."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%A8%D9%8A%D8%A9_%D8%B9%D8%B1%D8%A7%D8%A8%D9%8A_(%D8%AF%D9%85%D9%8A%D8%A7%D8%B7)"
+          ]
+        },
+        {
+          "text": {
+            "en": "The size depends on who is measuring. The Arabic reference and the newspaper give sixty thousand square metres, about fourteen feddans; the state information service gives 122,500 square metres for the same fort. Both are describing the same rectangle, so this page keeps both and lets the reader pick a source. In 1956 the fort was used to house families evacuated from the canal cities and a third floor was added to its buildings to fit them in, which is why some of what stands is not military at all.",
+            "ar": "المساحة بتعتمد على مين اللي بيقيس. المرجع العربي والجريدة بيدوا ستين ألف متر مربع، حوالي أربعتاشر فدان؛ وهيئة الاستعلامات بتدي 122,500 متر مربع لنفس الطابية. الاتنين بيوصفوا نفس المستطيل، فالصفحة دي بتحتفظ بالرقمين وتسيب القارئ يختار مصدره. وسنة 1956 الطابية استُخدمت لإيواء عيلات اتهجرت من مدن القناة، واتضاف دور تالت لمبانيها عشان تستوعبهم، وده سبب إن بعض اللي واقف مش عسكري أصلا."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%A8%D9%8A%D8%A9_%D8%B9%D8%B1%D8%A7%D8%A8%D9%8A_(%D8%AF%D9%85%D9%8A%D8%A7%D8%B7)",
+            "https://www.sis.gov.eg/Story/233694/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%AF%D9%85%D9%8A%D8%A7%D8%B7?lang=ar",
+            "https://www.youm7.com/story/2026/2/12/%E2%80%8B%D8%B7%D8%A7%D8%A8%D9%8A%D8%A9-%D8%B9%D8%B1%D8%A7%D8%A8%D9%89-%D8%A5%D8%B1%D8%AB-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%89-%D9%8A%D8%A8%D8%AD%D8%AB-%D8%B9%D9%86-%D8%A7%D9%84%D8%AA%D8%B1%D9%85%D9%8A%D9%85-%D9%88%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A7%D8%B3%D8%AA%D8%BA%D9%84%D8%A7%D9%84%D9%87-%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A%D8%A7/7302862"
+          ]
+        },
+        {
+          "text": {
+            "en": "The town is a fleet before it is anything else. The English reference counts about ten thousand fishermen, calls the town the base of Egypt's largest fishing boat fleet, notes that the boats work the eastern Mediterranean and the Red Sea, and lists a sardine cannery run by the Edfina company plus a ship and yacht building trade; a 2018 agency report describes yards of about forty thousand square metres with some five thousand workers building hulls by hand, a boat taking about twenty tons of wood and running between twelve and fifty-five metres. The state information service calls it the biggest fishing fleet in the Mediterranean and gives it half of Egypt's fleets; the agency says two thirds. The shares disagree; that it is the biggest does not.",
+            "ar": "البلد أسطول قبل أي حاجة. المرجع الإنجليزي بيعد حوالي عشرة آلاف صياد، وبيسمي البلد قاعدة أكبر أسطول مراكب صيد في مصر، وبيقول إن المراكب بتشتغل في شرق المتوسط والبحر الأحمر، وبيذكر مصنع سردين بتاع شركة إدفينا وصناعة بناء سفن ويخوت؛ وتقرير وكالة سنة 2018 بيوصف ورش بحوالي أربعين ألف متر مربع فيها حوالي خمسة آلاف عامل بيبنوا الهياكل بالإيد، والمركب بياخد حوالي عشرين طن خشب وطوله بين اتناشر وخمسة وخمسين متر. وهيئة الاستعلامات بتسميه أكبر أسطول صيد في المتوسط وبتديه نص أساطيل مصر؛ والوكالة بتقول التلتين. النسب مختلفة، وإنه الأكبر مش مختلف عليه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ezbet_El_Borg",
+            "https://u.aa.com.tr/ar/%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/%D8%B9%D8%B2%D8%A8%D8%A9-%D8%A7%D9%84%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%85%D8%AC%D8%B1%D9%89-%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%B3%D9%81%D9%86-%D9%88%D9%85%D8%B1%D8%B3%D8%A7%D9%87%D8%A7/1293658",
+            "https://sis.gov.eg/Story/26537"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "A fishing town by the Damietta branch near its Mediterranean mouth.",
-      "ar": "مدينة صيد عند فرع دمياط قرب مصبه في المتوسط.",
+      "en": "Ezbet El Borg is a working fishing town, and the honest way to see it is the water and the yards: boats coming in at the mouth of the branch, hulls being built by hand in the open, and a fort on the east bank that is the one historic building in town. Come for a couple of hours on the way to Ras el Bar, not for a day.",
+      "ar": "عزبة البرج بلد صيد شغالة، والطريقة الصادقة إنك تشوفها هي الماية والورش: مراكب راجعة على فم الفرع، وهياكل بتتبني بالإيد في الخلا، وطابية على الضفة الشرقية هي المبني التاريخي الوحيد في البلد. روح عشان كام ساعة وانت رايح رأس البر، مش عشان يوم كامل.",
       "sources": [
         "https://en.wikipedia.org/wiki/Ezbet_El_Borg",
-        "https://sis.gov.eg/Story/26537"
+        "https://ar.wikipedia.org/wiki/%D8%B9%D8%B2%D8%A8%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%AC",
+        "https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%A8%D9%8A%D8%A9_%D8%B9%D8%B1%D8%A7%D8%A8%D9%8A_(%D8%AF%D9%85%D9%8A%D8%A7%D8%B7)",
+        "https://sis.gov.eg/Story/26537",
+        "https://www.sis.gov.eg/Story/233694/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%AF%D9%85%D9%8A%D8%A7%D8%B7?lang=ar",
+        "https://u.aa.com.tr/ar/%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/%D8%B9%D8%B2%D8%A8%D8%A9-%D8%A7%D9%84%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%85%D8%AC%D8%B1%D9%89-%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%B3%D9%81%D9%86-%D9%88%D9%85%D8%B1%D8%B3%D8%A7%D9%87%D8%A7/1293658",
+        "https://www.youm7.com/story/2026/2/12/%E2%80%8B%D8%B7%D8%A7%D8%A8%D9%8A%D8%A9-%D8%B9%D8%B1%D8%A7%D8%A8%D9%89-%D8%A5%D8%B1%D8%AB-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%89-%D9%8A%D8%A8%D8%AD%D8%AB-%D8%B9%D9%86-%D8%A7%D9%84%D8%AA%D8%B1%D9%85%D9%8A%D9%85-%D9%88%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A7%D8%B3%D8%AA%D8%BA%D9%84%D8%A7%D9%84%D9%87-%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A%D8%A7/7302862"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Place it. The town is about 15 km north-east of Damietta and roughly 210 km from Cairo, on the east bank of the Nile at the mouth of the Damietta branch, facing Ras el Bar across the water; the two are a short crossing apart and are usually seen on the same trip. It is a town in its own right, with its own district administration, not a suburb of the resort.",
+            "ar": "حددها. البلد على حوالي 15 كيلومتر شمال شرق دمياط وحوالي 210 كيلومتر من القاهرة، على الضفة الشرقية للنيل عند فم فرع دمياط، في وش رأس البر على الناحية التانية من الماية؛ والبلدين بينهم معبر قصير وبيتزاروا في نفس المشوار عادة. وهي بلد لوحدها ليها إدارة مركز، مش ضاحية للمصيف."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ezbet_El_Borg",
+            "https://ar.wikipedia.org/wiki/%D8%B9%D8%B2%D8%A8%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%AC"
+          ]
+        },
+        {
+          "text": {
+            "en": "The boatyards are the sight. Hulls are still built by hand in the open, in yards of about forty thousand square metres, and a boat runs from twelve to fifty-five metres and takes about twenty tons of wood; the trade passes from father to son and exports to Arab and western markets, and the 2018 report records the builders' complaint that imported timber got dearer after the currency was floated in 2016. Ask before you walk into a yard or photograph, and stay out of the way of the work.",
+            "ar": "الورش هي المشهد. الهياكل لسه بتتبني بالإيد في الخلا، في ورش بحوالي أربعين ألف متر مربع، والمركب طوله من اتناشر لخمسة وخمسين متر وبياخد حوالي عشرين طن خشب؛ والصنعة بتتنقل من الأب للابن وبتصدّر لأسواق عربية وغربية، وتقرير 2018 بيسجل شكوى الصناع إن الخشب المستورد غلا بعد تحرير سعر الصرف سنة 2016. اسأل قبل ما تدخل ورشة أو تصور، وابعد عن طريق الشغل."
+          },
+          "source_urls": [
+            "https://u.aa.com.tr/ar/%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/%D8%B9%D8%B2%D8%A8%D8%A9-%D8%A7%D9%84%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%85%D8%AC%D8%B1%D9%89-%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%B3%D9%81%D9%86-%D9%88%D9%85%D8%B1%D8%B3%D8%A7%D9%87%D8%A7/1293658",
+            "https://en.wikipedia.org/wiki/Ezbet_El_Borg"
+          ]
+        },
+        {
+          "text": {
+            "en": "The harbour is the reason the town exists. This is the base of the country's largest fishing fleet, and the state information service calls it the biggest in the Mediterranean; the boats work the eastern Mediterranean and the Red Sea, and there is a sardine cannery in town. Come early, when the boats land, and expect a working quay rather than a promenade: ice, crates, diesel and shouting.",
+            "ar": "المينا هي سبب وجود البلد. دي قاعدة أكبر أسطول صيد في البلد، وهيئة الاستعلامات بتسميه الأكبر في المتوسط؛ والمراكب بتشتغل في شرق المتوسط والبحر الأحمر، وفيه مصنع سردين في البلد. روح بدري وقت ما المراكب بتنزل، واتوقع رصيف شغل مش كورنيش: تلج وأقفاص وسولار وزعيق."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ezbet_El_Borg",
+            "https://sis.gov.eg/Story/26537"
+          ]
+        },
+        {
+          "text": {
+            "en": "The fort is the one historic building, and it is not kept up for visitors. Tabiyat Orabi stands on the east bank facing Ras el Bar, with two walls, a wide ditch, a qishlaq, magazines and a cistern; the townspeople have campaigned for years to have it restored and opened, and the recent reporting on it is reporting about that campaign rather than about a visit. Look at it from outside, check the current position on whether any part is open, and do not expect an entrance or a guide.",
+            "ar": "الطابية هي المبني التاريخي الوحيد، ومش متظبطة للزوار. طابية عرابي على الضفة الشرقية في وش رأس البر، بسورين وخندق واسع وقشلاق ومخازن وصهريج؛ وأهل البلد بقالهم سنين بيطالبوا بترميمها وفتحها، والكتابة عنها قريب كانت عن المطالبة دي مش عن زيارة. بص عليها من بره، وراجع الوضع الحالي إذا كان أي جزء مفتوح، ومتستناش مدخل ولا مرشد."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%A8%D9%8A%D8%A9_%D8%B9%D8%B1%D8%A7%D8%A8%D9%8A_(%D8%AF%D9%85%D9%8A%D8%A7%D8%B7)",
+            "https://www.youm7.com/story/2026/2/12/%E2%80%8B%D8%B7%D8%A7%D8%A8%D9%8A%D8%A9-%D8%B9%D8%B1%D8%A7%D8%A8%D9%89-%D8%A5%D8%B1%D8%AB-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%89-%D9%8A%D8%A8%D8%AD%D8%AB-%D8%B9%D9%86-%D8%A7%D9%84%D8%AA%D8%B1%D9%85%D9%8A%D9%85-%D9%88%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A7%D8%B3%D8%AA%D8%BA%D9%84%D8%A7%D9%84%D9%87-%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A%D8%A7/7302862"
+          ]
+        },
+        {
+          "text": {
+            "en": "The water at the mouth is where the tower was. The Arabic reference says the old tower's trace is a shallow spot in the riverbed; the English reference adds that a 55-metre tower was built in 1869 to guide ships into the Mediterranean and that its site is now a shallow spot too, a claim that page marks as unsourced. Either way, do not go looking for a tower: what is there is water, a lighthouse on the Ras el Bar side, and the fort on this one.",
+            "ar": "الماية عند الفم هي مكان البرج. المرجع العربي بيقول إن أثر البرج القديم حتة ضحلة في قاع النيل؛ والمرجع الإنجليزي بيضيف إن برج ارتفاعه 55 متر اتبنى سنة 1869 عشان يرشد السفن في المتوسط وإن موقعه بقى حتة ضحلة هو كمان، وده كلام الصفحة نفسها معلّمة عليه إنه من غير مصدر. في الحالتين متروحش تدور على برج: اللي هناك ماية، ومنارة على ناحية رأس البر، والطابية على الناحية دي."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%A8%D9%8A%D8%A9_%D8%B9%D8%B1%D8%A7%D8%A8%D9%8A_(%D8%AF%D9%85%D9%8A%D8%A7%D8%B7)",
+            "https://en.wikipedia.org/wiki/Ezbet_El_Borg"
+          ]
+        },
+        {
+          "text": {
+            "en": "What to eat follows from what lands. This is a fishing town on the Mediterranean, so the fish is the point, and the governorate's industry list includes sardine and shrimp processing and canning; ask what came in that morning rather than ordering by habit, and check the current position on any particular place rather than trusting a list.",
+            "ar": "الأكل بيتبع اللي بينزل. دي بلد صيد على المتوسط، فالسمك هو الحكاية، وقائمة صناعة المحافظة فيها تصنيع وتعليب السردين والجمبري؛ اسأل اللي نزل الصبح بدل ما تطلب بالعادة، وراجع الوضع الحالي لأي مكان بعينه بدل ما تثق في لستة."
+          },
+          "source_urls": [
+            "https://sis.gov.eg/Story/26537",
+            "https://en.wikipedia.org/wiki/Ezbet_El_Borg"
+          ]
+        }
       ]
     },
     "weather": {
@@ -37961,7 +38096,7 @@
         ]
       }
     ],
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-15",
     "eat": [
       {
         "name": {
