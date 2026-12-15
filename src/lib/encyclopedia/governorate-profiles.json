@@ -4707,11 +4707,12 @@
           "precision_note": "Encyclopedia feature point, not necessarily an entrance or routing destination."
         },
         "summary": {
-          "en": "A Mediterranean summer resort beside the mouth of the Damietta Nile branch.",
-          "ar": "مصيف على المتوسط جنب مصب فرع دمياط.",
+          "en": "Ras el-Bar is a beach town with two shores: the Nile on the east, the Mediterranean on the west, and the Lessan at the tip where the fresh water meets the salt. Come in summer for the sea and the crowds, or off season for an empty grid of numbered streets and a lighthouse; do not come for antiquities, because there are none.",
+          "ar": "رأس البر بلد شط بناحيتين: النيل من الشرق، والمتوسط من الغرب، واللسان عند الطرف اللي الماية العذبة بتقابل فيه المالحة. روح في الصيف عشان البحر والزحمة، أو بره الموسم عشان شبكة شوارع مرقمة فاضية وفنار؛ ومتجيلهاش عشان آثار، لأن مفيش.",
           "sources": [
             "https://en.wikipedia.org/wiki/Ras_el-Barr",
-            "https://sis.gov.eg/Story/26537"
+            "https://sis.gov.eg/Story/26537",
+            "https://ar.wikipedia.org/wiki/%D8%B1%D8%A3%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1"
           ]
         }
       },
