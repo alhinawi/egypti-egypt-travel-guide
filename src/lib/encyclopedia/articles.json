@@ -19057,6 +19057,13 @@
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Port_Fuad": "Port Fuad, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF": "بورفؤاد, Arabic Wikipedia",
+      "https://gate.ahram.org.eg/daily/news/204132/1155/855438/%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A7%D9%84%D8%B5%D9%88%D8%B1/%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF-%D9%87%D9%86%D8%A7-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D9%8A%D8%AD%D9%83%D9%89.aspx": "Al-Ahram, on the town's opening",
+      "https://gate.ahram.org.eg/daily/news/205023/1179/959849/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9/%C2%AB%D8%A7%D9%84%D9%82%D8%A7%D8%B6%D9%89%C2%BB-%D9%8A%D8%A4%D8%B1%D8%AE-%D9%84%D9%87%D8%A7-%D9%81%D9%89-%D9%85%D9%88%D8%B3%D9%88%D8%B9%D8%AA%D9%87%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF--%C2%AB%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%A7%D9%84%D8%B5%D8%BA.aspx": "Al-Ahram, on the town's history",
+      "https://books.openbookpublishers.com/10.11647/obp.0412/ch11.xhtml": "Hussein, Port Said urban heritage"
     }
   },
   "port-said": {
