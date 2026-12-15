@@ -18832,18 +18832,173 @@
   },
   "port-fuad": {
     "history": {
-      "en": "Port Fuad was established in 1926 and named after King Fuad I. Its modern history is tied to the Suez Canal and the expansion of the Port Said urban area onto the canal's eastern bank.",
-      "ar": "بورفؤاد اتأسست سنة 1926 واتسمت على اسم الملك فؤاد الأول. تاريخها الحديث مرتبط بقناة السويس وامتداد العمران في منطقة بورسعيد للبر الشرقي للقناة.",
+      "en": "Port Fuad is a company town on the Asian bank of the canal, built by the Suez Canal Company for its own staff and set directly opposite Port Said, which makes it the part of an African governorate that stands in Asia. It was designed as somewhere to live rather than somewhere to visit, and it still is. The interest is in the plan, the villas and the water in between.",
+      "ar": "بورفؤاد مدينة عملتها شركة قناة السويس لناسها، على البر الآسيوي للقناة قصاد بورسعيد بالظبط، فبقت الجزء اللي بتاع محافظة أفريقية وواقف في آسيا. المدينة دي حالة نادرة في مصر: مكان اتبنى مرة واحدة على مزاج شركة، مش قرية كبرت لوحدها على مهلها. اتبنت عشان تتعاش مش عشان تتزار، ولسه كده. الحكاية كلها في التخطيط والفيلات والمية اللي بين الضفتين، مش في آثار ولا في متاحف، ولا في شارع سياحي فيه كافيهات.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Port_Fouad"
+        "https://en.wikipedia.org/wiki/Port_Fuad",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF",
+        "https://gate.ahram.org.eg/daily/news/204132/1155/855438/%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A7%D9%84%D8%B5%D9%88%D8%B1/%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF-%D9%87%D9%86%D8%A7-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D9%8A%D8%AD%D9%83%D9%89.aspx",
+        "https://gate.ahram.org.eg/daily/news/205023/1179/959849/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9/%C2%AB%D8%A7%D9%84%D9%82%D8%A7%D8%B6%D9%89%C2%BB-%D9%8A%D8%A4%D8%B1%D8%AE-%D9%84%D9%87%D8%A7-%D9%81%D9%89-%D9%85%D9%88%D8%B3%D9%88%D8%B9%D8%AA%D9%87%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF--%C2%AB%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%A7%D9%84%D8%B5%D8%BA.aspx",
+        "https://books.openbookpublishers.com/10.11647/obp.0412/ch11.xhtml"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Port_Fuad",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF",
+        "https://gate.ahram.org.eg/daily/news/204132/1155/855438/%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A7%D9%84%D8%B5%D9%88%D8%B1/%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF-%D9%87%D9%86%D8%A7-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D9%8A%D8%AD%D9%83%D9%89.aspx",
+        "https://gate.ahram.org.eg/daily/news/205023/1179/959849/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9/%C2%AB%D8%A7%D9%84%D9%82%D8%A7%D8%B6%D9%89%C2%BB-%D9%8A%D8%A4%D8%B1%D8%AE-%D9%84%D9%87%D8%A7-%D9%81%D9%89-%D9%85%D9%88%D8%B3%D9%88%D8%B9%D8%AA%D9%87%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF--%C2%AB%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%A7%D9%84%D8%B5%D8%BA.aspx",
+        "https://books.openbookpublishers.com/10.11647/obp.0412/ch11.xhtml"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The town exists because the canal company ran out of room. After the First World War the Suez Canal Company needed more workshops and housing for its employees, and it built a new quarter on the eastern bank opposite Port Said. The Egyptian government's approval was published in the Official Gazette on 1 May 1925, and an agreement between the government and the company followed on 11 October 1925, covering a town of five inner quarters.",
+            "ar": "المدينة اتعملت لأن شركة القناة مبقاش عندها مكان. بعد الحرب العالمية الأولى احتاجت الشركة ورش ومكان تسكن فيه موظفيها، فبنت حي جديد على البر الشرقي قصاد بورسعيد. موافقة الحكومة المصرية اتنشرت في الجريدة الرسمية في أول مايو 1925، وبعدها اتفاق بين الحكومة والشركة في 11 أكتوبر 1925، حدد مدينة من خمس أحياء جوانية."
+          },
+          "source_urls": [
+            "https://books.openbookpublishers.com/10.11647/obp.0412/ch11.xhtml",
+            "https://gate.ahram.org.eg/daily/news/205023/1179/959849/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9/%C2%AB%D8%A7%D9%84%D9%82%D8%A7%D8%B6%D9%89%C2%BB-%D9%8A%D8%A4%D8%B1%D8%AE-%D9%84%D9%87%D8%A7-%D9%81%D9%89-%D9%85%D9%88%D8%B3%D9%88%D8%B9%D8%AA%D9%87%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF--%C2%AB%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%A7%D9%84%D8%B5%D8%BA.aspx"
+          ]
+        },
+        {
+          "text": {
+            "en": "Port Said did not want it. Residents feared the new town would take trade and value from Port Said, and associations covering every nationality, trade and property owner campaigned against the project; the municipal council took it up at a session on 21 November 1920. Local accounts put the first building at 1920, with a plan for only 300 houses, while the English reference gives 1926 as the founding date. The opening on 21 December 1926 is the date every account shares, with King Fuad I present along with the British high commissioner Lord Lloyd, the prime minister Adly Yakan and the company's director general M. Guinard.",
+            "ar": "بورسعيد نفسها ما كانتش عايزة المدينة. الناس خافت إن البلدة الجديدة تاخد من بورسعيد تجارتها وقيمتها، فاتجمعت جمعيات بكل الجنسيات والطوايف والتجار وأصحاب العقارات للوقوف ضد المشروع، ومجلس بلدية بورسعيد ناقشه في جلسة 21 نوفمبر 1920. الحسابات المحلية بتحط أول بنا سنة 1920 بمخطط 300 مسكن بس، والمرجع الإنجليزي بيحط التأسيس سنة 1926. التاريخ اللي كل الحسابات متفقين عليه هو الافتتاح في 21 ديسمبر 1926، والملك فؤاد الأول كان حاضر مع المندوب السامي البريطاني لورد لويد ورئيس الوزراء عدلي يكن ومدير الشركة مسيو جونار."
+          },
+          "source_urls": [
+            "https://gate.ahram.org.eg/daily/news/204132/1155/855438/%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A7%D9%84%D8%B5%D9%88%D8%B1/%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF-%D9%87%D9%86%D8%A7-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D9%8A%D8%AD%D9%83%D9%89.aspx",
+            "https://gate.ahram.org.eg/daily/news/205023/1179/959849/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9/%C2%AB%D8%A7%D9%84%D9%82%D8%A7%D8%B6%D9%89%C2%BB-%D9%8A%D8%A4%D8%B1%D8%AE-%D9%84%D9%87%D8%A7-%D9%81%D9%89-%D9%85%D9%88%D8%B3%D9%88%D8%B9%D8%AA%D9%87%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF--%C2%AB%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%A7%D9%84%D8%B5%D8%BA.aspx",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF",
+            "https://en.wikipedia.org/wiki/Port_Fuad"
+          ]
+        },
+        {
+          "text": {
+            "en": "The plan was a garden city. Its master plan took large boulevards, diagonal streets and generous green areas from the Garden City movement, and the workers' villas were modelled on housing in the mining village of Dourges in northern France, adapted to the Egyptian climate and faced in red fired brick in a Neo-Moorish style. Port Fuad and the European quarter of Port Said also became testing grounds for Art Deco, in reinforced concrete with clean, unornamented fronts. Local accounts add the planting: roses and rare trees brought in from French Madagascar, and a casino with diving slides built by an Italian, M. Simonini.",
+            "ar": "التخطيط كان مدينة حدائق. المخطط خد شوارع واسعة وطرق مايلة ومساحات خضرا كبيرة من فكرة الحدائق، وفيلات العمال اتبنت على مثال بيوت قرية التعدين دورج في شمال فرنسا، بس متظبطة على جو مصر ومكسّية طوب أحمر محروق بطراز نيو موريش. بورفؤاد والحي الأوروبي في بورسعيد كانوا كمان أرض تجارب للآرت ديكو، خرسانة مسلحة وواجهات نضيفة من غير زخرفة. الحسابات المحلية بتضيف الزرع: ورد ورياحين وأشجار نادرة جت من مدغشقر الفرنسية، وكازينو وزحاليق غطس عملهم الإيطالي مسيو سيمونيني."
+          },
+          "source_urls": [
+            "https://books.openbookpublishers.com/10.11647/obp.0412/ch11.xhtml",
+            "https://gate.ahram.org.eg/daily/news/205023/1179/959849/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9/%C2%AB%D8%A7%D9%84%D9%82%D8%A7%D8%B6%D9%89%C2%BB-%D9%8A%D8%A4%D8%B1%D8%AE-%D9%84%D9%87%D8%A7-%D9%81%D9%89-%D9%85%D9%88%D8%B3%D9%88%D8%B9%D8%AA%D9%87%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF--%C2%AB%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%A7%D9%84%D8%B5%D8%BA.aspx"
+          ]
+        },
+        {
+          "text": {
+            "en": "The streets were a ranking as well as a plan. The northern quarter, facing the Mediterranean, was reserved for the company's senior management; the foreign communities, Italian and Greek among them, took the middle; the quarter for Egyptians came last. The prettiness did not flatten that hierarchy, it mapped it. At the entrance, past the ferry square, the Mixed Courts building went up in an Andalusian style and became a heritage building in its own right once the Mixed Courts were abolished.",
+            "ar": "الشوارع كانت ترتيب طبقات كمان، مش تخطيط بس. الحي الشمالي اللي بيطل على البحر المتوسط كان لكبار قيادات الهيئة، وبعده الجاليات الأجنبية الإيطالية واليونانية، وفي الآخر الحي اللي سكنه المصريين. الجمال ما لغاش الترتيب ده، هو رسمه. عند مدخل المدينة، بعد ميدان المعديات، اتبنى مبنى المحاكم المختلطة بطراز أندلسي، وبعد إلغاء المحاكم المختلطة بقى مبنى تراثي بيتزار."
+          },
+          "source_urls": [
+            "https://gate.ahram.org.eg/daily/news/205023/1179/959849/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9/%C2%AB%D8%A7%D9%84%D9%82%D8%A7%D8%B6%D9%89%C2%BB-%D9%8A%D8%A4%D8%B1%D8%AE-%D9%84%D9%87%D8%A7-%D9%81%D9%89-%D9%85%D9%88%D8%B3%D9%88%D8%B9%D8%AA%D9%87%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF--%C2%AB%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%A7%D9%84%D8%B5%D8%BA.aspx"
+          ]
+        },
+        {
+          "text": {
+            "en": "For most of its life the town was reached by boat. The first idea was a cable car over the canal, like the ones above the Alps, dropped as impractical; the company then had ferries built in France. Three ferry lines ran, from Port Said and from Port Said East, and until 2016 the ferry was the only way in. That year a floating bridge opened and the crossing became a drive.",
+            "ar": "سنين طويلة المدينة كانت بتوصل بالمعدية بس. أول فكرة كانت تلفريك فوق القناة زي اللي في جبال الألب، واترفضت لأنها مش عملية، فالهيئة جابت معديات اتعملت مخصوص في فرنسا. تلات خطوط معديات كانت شغالة من بورسعيد ومن شرق بورسعيد، ولحد سنة 2016 المعدية كانت الطريق الوحيد. السنة دي اتفتح الكوبري العائم، والعبور بقى بالسواقة."
+          },
+          "source_urls": [
+            "https://gate.ahram.org.eg/daily/news/205023/1179/959849/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9/%C2%AB%D8%A7%D9%84%D9%82%D8%A7%D8%B6%D9%89%C2%BB-%D9%8A%D8%A4%D8%B1%D8%AE-%D9%84%D9%87%D8%A7-%D9%81%D9%89-%D9%85%D9%88%D8%B3%D9%88%D8%B9%D8%AA%D9%87%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF--%C2%AB%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%A7%D9%84%D8%B5%D8%BA.aspx",
+            "https://en.wikipedia.org/wiki/Port_Fuad"
+          ]
+        },
+        {
+          "text": {
+            "en": "War made the town strategic. After 1967 Port Fuad was the only piece of Sinai Egypt still held; Israel tried to take it at Ras al Aish during the War of Attrition and failed, and Sinai came back after the 1973 war and the Camp David accords of 1978. It stayed a residential zone: the Suez Canal Authority is the main employer, there is one general hospital and no real downtown. In March 2010 a prime ministerial decree, 651 of 2010, made it a city in its own right instead of the seventh district of Port Said.",
+            "ar": "الحرب خلت المدينة مهمة. بعد 1967 بورفؤاد كانت الجزء الوحيد من سينا اللي فضل في إيد مصر؛ إسرائيل حاولت تاخدها في رأس العش وقت حرب الاستنزاف وما نجحتش، وسينا رجعت بعد حرب 1973 واتفاقية كامب ديفيد سنة 1978. فضلت مدينة سكنية: هيئة قناة السويس أكبر مشغّل، وفيها مستشفى عام واحد ومفيش وسط بلد حقيقي. في مارس 2010 قرار من رئيس الوزراء رقم 651 لسنة 2010 خلاها مدينة لوحدها بدل ما كانت الحي السابع لبورسعيد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Port_Fuad",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "The canal-side city on the eastern side of Port Said Governorate.",
-      "ar": "مدينة على الناحية الشرقية للقناة ضمن محافظة بورسعيد.",
+      "en": "A planned garden town on the Asian bank of the canal, where the canal authority's brick villas still line wide planted streets and the crossing from Port Said is a short ferry ride or a drive over the floating bridge.",
+      "ar": "مدينة حدائق مخططة على البر الآسيوي للقناة، فيلات الهيئة الطوبية لسه على شوارع واسعة ومزروعة، والعبور من بورسعيد إما معدية قصيرة أو سواقة على الكوبري العائم.",
       "sources": [
         "https://en.wikipedia.org/wiki/Port_Fuad",
-        "https://sis.gov.eg/Story/68561/Port-Said-Governorate?lang=en-us"
+        "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF",
+        "https://gate.ahram.org.eg/daily/news/204132/1155/855438/%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A7%D9%84%D8%B5%D9%88%D8%B1/%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF-%D9%87%D9%86%D8%A7-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D9%8A%D8%AD%D9%83%D9%89.aspx",
+        "https://gate.ahram.org.eg/daily/news/205023/1179/959849/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9/%C2%AB%D8%A7%D9%84%D9%82%D8%A7%D8%B6%D9%89%C2%BB-%D9%8A%D8%A4%D8%B1%D8%AE-%D9%84%D9%87%D8%A7-%D9%81%D9%89-%D9%85%D9%88%D8%B3%D9%88%D8%B9%D8%AA%D9%87%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF--%C2%AB%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%A7%D9%84%D8%B5%D8%BA.aspx",
+        "https://books.openbookpublishers.com/10.11647/obp.0412/ch11.xhtml"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Port_Fuad",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF",
+        "https://gate.ahram.org.eg/daily/news/204132/1155/855438/%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A7%D9%84%D8%B5%D9%88%D8%B1/%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF-%D9%87%D9%86%D8%A7-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D9%8A%D8%AD%D9%83%D9%89.aspx",
+        "https://gate.ahram.org.eg/daily/news/205023/1179/959849/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9/%C2%AB%D8%A7%D9%84%D9%82%D8%A7%D8%B6%D9%89%C2%BB-%D9%8A%D8%A4%D8%B1%D8%AE-%D9%84%D9%87%D8%A7-%D9%81%D9%89-%D9%85%D9%88%D8%B3%D9%88%D8%B9%D8%AA%D9%87%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF--%C2%AB%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%A7%D9%84%D8%B5%D8%BA.aspx",
+        "https://books.openbookpublishers.com/10.11647/obp.0412/ch11.xhtml"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start with the crossing. The town is on the Sinai side, opposite Port Said, and the two banks are close enough that you read the far shore with your own eyes. Ferries still run and the floating bridge carries cars, so check the current position on both before you plan around either one.",
+            "ar": "ابدأ بالعبور. المدينة على ناحية سينا قصاد بورسعيد، والضفتين قريبين من بعض لدرجة إنك تشوف البر التاني بعينك. المعديات لسه شغالة والكوبري العائم بيشيل عربيات، فاسأل على الوضع الحالي للاتنين قبل ما تخطط على واحد منهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Port_Fuad",
+            "https://gate.ahram.org.eg/daily/news/205023/1179/959849/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9/%C2%AB%D8%A7%D9%84%D9%82%D8%A7%D8%B6%D9%89%C2%BB-%D9%8A%D8%A4%D8%B1%D8%AE-%D9%84%D9%87%D8%A7-%D9%81%D9%89-%D9%85%D9%88%D8%B3%D9%88%D8%B9%D8%AA%D9%87%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF--%C2%AB%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%A7%D9%84%D8%B5%D8%BA.aspx"
+          ]
+        },
+        {
+          "text": {
+            "en": "Walk the villa streets. The canal authority's houses are the reason to come: red brick, Neo-Moorish detail, verandas and gardens on a grid of wide streets, with the best of them facing the sea in the northern quarter. Some are still company property and looked after; others have been pulled down or left to decay. Cabinet decrees in 2009 and 2011 registered 644 buildings in Port Said as historic, 139 of them in Port Fuad, and demolition has continued since.",
+            "ar": "اتمشى في شوارع الفيلات. بيوت الهيئة هي سبب الزيارة: طوب أحمر وتفاصيل نيو موريش وشرفات وجناين على شبكة شوارع واسعة، وأحسنها بيطل على البحر في الحي الشمالي. فيه منها لسه ملك الهيئة وبيتتابع، وفيه اللي اتهد أو اتهمل. قرارات مجلس الوزراء سنة 2009 و2011 سجّلت 644 مبنى في بورسعيد كمباني تاريخية، منهم 139 في بورفؤاد، والهدم كمّل بعد كده."
+          },
+          "source_urls": [
+            "https://books.openbookpublishers.com/10.11647/obp.0412/ch11.xhtml",
+            "https://gate.ahram.org.eg/daily/news/205023/1179/959849/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9/%C2%AB%D8%A7%D9%84%D9%82%D8%A7%D8%B6%D9%89%C2%BB-%D9%8A%D8%A4%D8%B1%D8%AE-%D9%84%D9%87%D8%A7-%D9%81%D9%89-%D9%85%D9%88%D8%B3%D9%88%D8%B9%D8%AA%D9%87%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF--%C2%AB%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%A7%D9%84%D8%B5%D8%BA.aspx"
+          ]
+        },
+        {
+          "text": {
+            "en": "The two waterfronts are different water. The northern and western edges face the Mediterranean and the canal at once, so a walk along the shore has shipping on one side and open sea on the other. The canal company laid out the town's beaches with changing cabins and amusements, and the sand still runs along the Mediterranean edge.",
+            "ar": "الواجهتين المائية مش نفس المية. الحدود الشمالية والغربية بتطل على البحر المتوسط والقناة في نفس الوقت، فالمشية على الشط فيها سفن من ناحية وبحر مفتوح من الناحية التانية. شركة القناة ظبطت شطوط المدينة بوحدات تغيير ملابس وترفيه، والرملة لسه ماشية على ناحية المتوسط."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Port_Fuad",
+            "https://gate.ahram.org.eg/daily/news/205023/1179/959849/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9/%C2%AB%D8%A7%D9%84%D9%82%D8%A7%D8%B6%D9%89%C2%BB-%D9%8A%D8%A4%D8%B1%D8%AE-%D9%84%D9%87%D8%A7-%D9%81%D9%89-%D9%85%D9%88%D8%B3%D9%88%D8%B9%D8%AA%D9%87%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF--%C2%AB%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%A7%D9%84%D8%B5%D8%BA.aspx"
+          ]
+        },
+        {
+          "text": {
+            "en": "The salt works still run. Shallow basins are flooded with sea water and left for the sun to dry, and the salt is gathered out of them; the Arabic reference puts the salt pans at about 7,000 feddans. It is working ground rather than a sight, so look from the road and keep out of the basins.",
+            "ar": "الملاحات لسه بتشتغل. أحواض ضحلة بتتملي مية بحر وتتساب للشمس تجففها، والملح بيتلم منها؛ المرجع العربي بيحط مساحة الملاحات حوالي 7 آلاف فدان. دي أرض شغل مش معلم، فاتفرج من الطريق وما تدخلش الأحواض."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Grand Mosque, or Islamic complex, is the first mosque built in the town, and the Arabic reference gives its minaret as 160 metres; it stands on the canal opposite the canal authority building. By the ferry square the old Mixed Courts building is the other piece of period architecture visitors are pointed to.",
+            "ar": "الجامع الكبير أو المجمع الإسلامي أول جامع اتبنى في المدينة، والمرجع العربي بيقول إن منارته 160 متر، وواقف على القناة قصاد مبنى هيئة قناة السويس. جنب ميدان المعديات مبنى المحاكم المختلطة القديم هو الحتة التانية من عمارة الفترة اللي بيتوجه ليها الزوار."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF",
+            "https://gate.ahram.org.eg/daily/news/205023/1179/959849/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9/%C2%AB%D8%A7%D9%84%D9%82%D8%A7%D8%B6%D9%89%C2%BB-%D9%8A%D8%A4%D8%B1%D8%AE-%D9%84%D9%87%D8%A7-%D9%81%D9%89-%D9%85%D9%88%D8%B3%D9%88%D8%B9%D8%AA%D9%87%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF--%C2%AB%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%A7%D9%84%D8%B5%D8%BA.aspx"
+          ]
+        },
+        {
+          "text": {
+            "en": "The population counts do not agree. The English reference gives 81,591 for 2015; the Arabic reference gives 109,788 for July 2024, citing the statistics agency; a 2024 centenary feature gives more than 200,000. Each figure carries its own source and date, and they are not measuring the same thing.",
+            "ar": "أرقام السكان مش متفقين عليها. المرجع الإنجليزي بيحط 81,591 سنة 2015، والمرجع العربي بيحط 109,788 في يوليو 2024 عن جهاز الإحصاء، وموضوع في الأهرام سنة 2024 عن المئوية بيقول أكتر من 200 ألف. كل رقم جنبه مصدره وسنته، ومش كلهم بيقيسوا نفس الحاجة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Port_Fuad",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF",
+            "https://gate.ahram.org.eg/daily/news/205023/1179/959849/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9/%C2%AB%D8%A7%D9%84%D9%82%D8%A7%D8%B6%D9%89%C2%BB-%D9%8A%D8%A4%D8%B1%D8%AE-%D9%84%D9%87%D8%A7-%D9%81%D9%89-%D9%85%D9%88%D8%B3%D9%88%D8%B9%D8%AA%D9%87%D8%A8%D9%88%D8%B1%D9%81%D8%A4%D8%A7%D8%AF--%C2%AB%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%A7%D9%84%D8%B5%D8%BA.aspx"
+          ]
+        },
+        {
+          "text": {
+            "en": "Plan a half day, not a holiday. Port Fuad is a residential town with few visitor facilities and no real downtown; the pleasure is the streets, the water and the quiet, and the seafood and the rest of the city are one crossing away in Port Said.",
+            "ar": "خطط لنص يوم مش لإجازة. بورفؤاد مدينة سكنية فيها خدمات زوار قليلة ومفيش وسط بلد حقيقي؛ المتعة في الشوارع والمية والهدوء، والسمك وباقي المدينة على الضفة التانية في بورسعيد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Port_Fuad"
+          ]
+        }
       ]
     },
     "wear": [
@@ -18881,7 +19036,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/PortSaidElgamil_62332.csv"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-16",
     "eat": [
       {
         "name": {
