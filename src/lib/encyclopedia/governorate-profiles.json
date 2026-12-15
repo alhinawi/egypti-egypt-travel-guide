@@ -4728,11 +4728,13 @@
           "precision_note": "Encyclopedia feature point, not necessarily an entrance or routing destination."
         },
         "summary": {
-          "en": "A historic Damietta mosque, also known as Abu'l-Ma'ati Mosque.",
-          "ar": "جامع تاريخي في دمياط، معروف كمان باسم جامع أبو المعاطي.",
+          "en": "The mosque is one stop inside the town rather than a site of its own: a courtyard with a domed fountain, four arcades on Roman columns, and a floor raised over an older one. Go for the layers, and go knowing it is a working mosque rather than a monument with a ticket.",
+          "ar": "الجامع وقفة واحدة جوه البلد مش موقع لوحده: صحن فيه فسقية بقبة، وأربع أروقة على أعمدة رومانية، وأرضية اترفعت فوق أرضية أقدم. روح عشان الطبقات، وروح وانت عارف إنه جامع شغال مش أثر بتذكرة.",
           "sources": [
             "https://en.wikipedia.org/wiki/Amr_ibn_al-As_Mosque_(Damietta)",
-            "https://sis.gov.eg/Story/26537"
+            "https://sis.gov.eg/Story/26537",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5_(%D8%AF%D9%85%D9%8A%D8%A7%D8%B7)",
+            "https://awkafonline.gov.eg/about/mosques/76/%D9%85%D8%B3%D8%AC%D8%AF-%D8%B9%D9%85%D8%B1%D9%88-%D8%A8%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5-%D8%A8%D8%AF%D9%85%D9%8A%D8%A7%D8%B7"
           ]
         }
       },
