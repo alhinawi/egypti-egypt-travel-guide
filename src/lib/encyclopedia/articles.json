@@ -16889,10 +16889,73 @@
   },
   "shibin-el-kom": {
     "see": {
-      "ar": "بص للمدينة من خلال شوارع المركز ومحيط الجامعة والمشهد العمراني المرتبط بالمجرى المائي. صفحة المحافظة بتكمل الصورة بحكايات المنوفية وحرفها، بينما شبين نفسها هي المركز الإداري.",
-      "en": "Read the city through its central streets, university surroundings and waterside urban setting. The governorate profile adds the wider history and crafts of Monufia, while Shibin itself is its administrative center.",
+      "en": "Shibin El Kom is a working capital you pass through rather than a place you visit: one long street along the canal, a mosque from the last century of the old regime, a university that fills the town in term time, a textile works at the edge, and a museum for an incident that happened in a village nearby. Give it an afternoon on the way to somewhere else, and use it to see how a Delta province is run.",
+      "ar": "شبين الكوم عاصمة شغالة بتعدي عليها مش مكان بتزوره: شارع طويل على الترعة، وجامع من القرن اللي فات، وجامعة بتملا البلد في وقت الدراسة، ومصنع غزل على الطرف، ومتحف لحادثة حصلت في قرية قريبة. اديها عصرية وانت رايح حتة تانية، واستغلها تشوف محافظة دلتا بتدار إزاي.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Shibin_El_Kom"
+        "https://en.wikipedia.org/wiki/Shibin_El_Kom",
+        "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%8A%D9%86_%D8%A7%D9%84%D9%83%D9%88%D9%85",
+        "https://www.britannica.com/place/Shibin-al-Kawm",
+        "https://en.wikipedia.org/wiki/Monufia_Governorate",
+        "https://en.wikipedia.org/wiki/Denshawai_incident"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Place it first. Britannica puts the city 60 km north-west of Cairo, with its centre 16 km east of the Rosetta branch of the Nile, on the west side of the Shibin canal that runs north from the Delta Barrage to water the cotton, flax and cereals of the province. The population counts come from different years, so take the date with the figure: 177,112 in 2006, 239,624 in 2017, and 283,531 in a 2025 estimate.",
+            "ar": "حددها الأول. بريتانيكا بتحط المدينة على 60 كيلومتر شمال غرب القاهرة، ومركزها على 16 كيلومتر شرق فرع رشيد من النيل، على الناحية الغربية لترعة شبين اللي بتيجي من قناطر الدلتا وتسقي قطن المحافظة وكتانها وغلالها. وأرقام السكان من سنين مختلفة، فخد التاريخ مع الرقم: 177,112 سنة 2006، و239,624 سنة 2017، و283,531 في تقدير 2025."
+          },
+          "source_urls": [
+            "https://www.britannica.com/place/Shibin-al-Kawm",
+            "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%8A%D9%86_%D8%A7%D9%84%D9%83%D9%88%D9%85"
+          ]
+        },
+        {
+          "text": {
+            "en": "The city is one street before it is anything else. Gamal Abdel Nasser Street, also called El-Geish, runs parallel to Bahr Shibin from the faculty of engineering to the silos mill, and Talaat Harb crosses it and ties the west of the town to the east and on to the Quesna road; a branch off El-Geish runs to Sadat City, and the other streets that matter are Mostafa Kamel, Mohamed Farid and Saad Zaghloul. Walk that spine and you have seen the town's economy in order.",
+            "ar": "المدينة شارع واحد قبل أي حاجة تانية. شارع جمال عبد الناصر، المعروف كمان بالجيش، ماشي موازي لبحر شبين من كلية الهندسة لمطحن الصوامع، وشارع طلعت حرب بيقطعه وبيوصل غرب البلد بشرقه وبعدين بطريق قويسنا؛ ومن الجيش فيه فرع رايح مدينة السادات، والشوارع المهمة التانية مصطفى كامل ومحمد فريد وسعد زغلول. اتمشى العمود ده وهتكون شفت اقتصاد البلد بالترتيب."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%8A%D9%86_%D8%A7%D9%84%D9%83%D9%88%D9%85"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mosque to see is the Abbasi, built in 1911 and, the Arabic reference says, still in the state it was built in: a sunken courtyard with a wooden lantern above it, four arcades around it, the largest of them the qibla arcade standing on fifteen marble columns, seven chandeliers of clear crystal from Najaf and thirty lamps lighting the decorated sides. The town's other mosques and shrines carry older-sounding names, al-Mutawalli, al-Minshawi, Sidi Lashin, Abu al-Makarim and others, but the Abbasi is the one with a date and a description.",
+            "ar": "الجامع اللي تشوفه هو العباسي، اللي اتبنى سنة 1911، والمرجع العربي بيقول إنه لسه على حالته اللي اتبنى عليها: صحن منخفض وعليه خشخيشة خشب، وحواليه أربع أروقة أكبرها رواق القبلة على خمسة عشر عمود رخام، وسبع قطع نجف من الكريستال الصافي من النجف وتلاتين قنديل بينوروا الجنابات المزخرفة. وجوامع البلد ومقاماتها التانية عليها أسماء أقدم، المتولي والمنشاوي وسيدي لاشين وأبو المكارم وغيرهم، بس العباسي هو اللي عليه تاريخ ووصف."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%8A%D9%86_%D8%A7%D9%84%D9%83%D9%88%D9%85"
+          ]
+        },
+        {
+          "text": {
+            "en": "The university is the town's second economy. Menoufia University was created by a presidential decree in 1976 out of the faculties Tanta University ran at Shibin El Kom and Menouf, and it now runs fourteen faculties and an institute across those two towns and Ashmoun; Al-Azhar has a branch here with three faculties founded in 1978. The campus is not a sight, but term time is why the centre has bookshops and cafés, and why the streets are full at ten at night.",
+            "ar": "الجامعة هي الاقتصاد التاني للبلد. جامعة المنوفية اتعملت بقرار جمهوري سنة 1976 من الكليات اللي كانت جامعة طنطا بتديرها في شبين الكوم ومنوف، وهي دلوقتي بتدير أربعتاشر كلية ومعهد في البلدين وأشمون؛ والأزهر ليه فرع هنا بتلات كليات اتأسست سنة 1978. والكامبس مش مزار، بس وقت الدراسة هو سبب إن الوسط فيه مكتبات وقهاوي، وإن الشوارع مليانة الساعة عشرة بالليل."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%8A%D9%86_%D8%A7%D9%84%D9%83%D9%88%D9%85",
+            "https://en.wikipedia.org/wiki/Monufia_Governorate"
+          ]
+        },
+        {
+          "text": {
+            "en": "The one museum in town is the Denshway, and it is there because of the village. It commemorates the 1906 incident, the shooting party, the scuffle, the trial and the hangings, which turned a local quarrel into a national grievance and is still on the governorate's emblem as a burning pigeon tower. Check the current position on opening before you go: a single-subject provincial museum keeps its own hours.",
+            "ar": "المتحف الوحيد في البلد هو دنشواي، وهو موجود بسبب القرية. بيكرّم حادثة 1906، رحلة الصيد والمشادة والمحاكمة والشنق، اللي حولت خناقة محلية لجرح وطني ولسه على شعار المحافظة في شكل برج حمام بيحترق. راجع الوضع الحالي للمواعيد قبل ما تروح: متحف إقليمي بموضوع واحد بيمشي على مواعيده."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Denshawai_incident",
+            "https://en.wikipedia.org/wiki/Monufia_Governorate"
+          ]
+        },
+        {
+          "text": {
+            "en": "The water side is where the town relaxes. Bahr Shibin runs through it, three bridges carry the streets across, and at the northern end the Qasid canal splits off the Menoufi canal; on the banks there are two farm-style resort villages, which the Arabic reference names, one of them overlooking the bahr, and they are where families from Cairo come for a weekend. They are commercial operations, so check the current position rather than turning up.",
+            "ar": "ناحية الماية هي اللي البلد بترتاح فيها. بحر شبين بيعدي في نصها، وتلات كباري بتنقل الشوارع من ناحية لناحية، وفي الطرف الشمالي ترعة القاصد بتتفرع من الترعة المنوفي؛ وعلى الشط فيه قريتين سياحة ريفية، والمرجع العربي بيسميهم بالاسم، واحدة منهم بتطل على البحر، وهي اللي عيلات من القاهرة بتيجي فيها الويك إند. دي مشاريع تجارية، فراجع الوضع الحالي بدل ما تروح على العمياني."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%8A%D9%86_%D8%A7%D9%84%D9%83%D9%88%D9%85"
+          ]
+        }
       ]
     },
     "wear": [
@@ -16931,12 +16994,75 @@
         "https://en.wikipedia.org/wiki/Shibin_El_Kom"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-15",
     "history": {
-      "ar": "شبين الكوم مدينة قديمة في الدلتا وعاصمة المنوفية. دورها الإداري والتعليمي بقى جزء أساسي من شخصيتها: فيها المصالح الحكومية الرئيسية وفروع جامعة المنوفية. وده بيخلي حكايتها أقرب لحياة مدينة جامعة ومركز خدمات، مش لموقع أثري واحد تقدر تختصرها فيه.",
-      "en": "Shibin El Kom is a long-established Delta city and Monufia’s capital. Administration and education are central to its identity, with major government offices and branches of Menoufia University. Its story is that of a working university and service city, rather than a place defined by one archaeological monument.",
+      "en": "Shibin El Kom is a Delta capital that was put where it is for convenience: it sits in the middle of its province, which is why the administration was moved to it, and the town has been a service centre ever since, carrying the government offices, the university and the weaving works a provincial capital needs. Its history is not in one monument. It is in how a market town became an administrative machine, and in the fact that the province's most famous event happened in a village, not in its capital.",
+      "ar": "شبين الكوم عاصمة دلتا اتحطت في مكانها للسهولة: هي في نص محافظتها، وده سبب نقل الإدارة ليها، والبلد فضلت مركز خدمات من ساعتها، شايلة المصالح الحكومية والجامعة ومصانع الغزل اللي عاصمة محافظة محتاجة لهم. تاريخها مش في أثر واحد. هو في إزاي بلد سوق بقت ماكينة إدارية، وفي إن أشهر حادثة في المحافظة حصلت في قرية مش في العاصمة. والمدينة نفسها صغيرة ومضغوطة، فتقدر تقراها في نص يوم.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Shibin_El_Kom"
+        "https://en.wikipedia.org/wiki/Shibin_El_Kom",
+        "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%8A%D9%86_%D8%A7%D9%84%D9%83%D9%88%D9%85",
+        "https://www.britannica.com/place/Shibin-al-Kawm",
+        "https://en.wikipedia.org/wiki/Monufia_Governorate",
+        "https://en.wikipedia.org/wiki/Denshawai_incident"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The name is older than the town's present shape. The Arabic reference has it recorded as Shaybin as-Sarya, which it also gives as Shaybin el-Kom; the English one traces the first element to a word for grey or old and then to a Latin word for veterans, and suggests the place was one of the Roman military camps of the delta, on the model of Shaybin al-Qasr, whose Latin name means the tents of veterans. French scholars who passed through during their campaign recorded quantities of ruins and rubble and guessed at an ancient city underneath. What is certain is smaller than what is suggested: an old mound with a shrine on it, and a name that has been worn down.",
+            "ar": "الاسم أقدم من شكل البلد الحالي. المرجع العربي بيسجله شيبين السرى، وبيقول إنه هو نفسه شيبين الكوم، والمرجع الإنجليزي بيرجع الجزء الأول لكلمة معناها أشيب أو قديم، وبعدين لكلمة لاتينية معناها قدامى المحاربين، وبيّرجح إن المكان كان واحد من معسكرات الجيش الروماني في الدلتا، على مثال شيبين القصر اللي اسمها اللاتيني معناه خيام المحاربين القدامى. والعلماء الفرنساويين اللي عدوا على البلد في حملتهم سجلوا أطلال وخرايب كتير وحدسوا إن تحتها مدينة قديمة. واللي مؤكد أصغر من اللي مقترح: كوم قديم عليه مقام، واسم اتآكل مع الوقت."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%8A%D9%86_%D8%A7%D9%84%D9%83%D9%88%D9%85",
+            "https://en.wikipedia.org/wiki/Shibin_El_Kom"
+          ]
+        },
+        {
+          "text": {
+            "en": "It became the capital because it was in the middle. The Arabic reference dates the move to 1826, when the town was made the seat of the Monufia administration for its central position in the province, apart from the period when a separate province was carved out with Tanta as its capital, and it became the seat of its own district in 1829. The old mound at the centre, about 19.5 metres high with the shrine of Sidi Abu al-Ghar in the middle of it, is why the streets wrap around that point the way they do.",
+            "ar": "بقت العاصمة لأنها في النص. المرجع العربي بيحط النقلة في سنة 1826، لما البلد بقت مقر إدارة المنوفية لتوسطها في المديرية، ما عدا الفترة اللي اتشكلت فيها مديرية تانية عاصمتها طنطا، وبقت مقر مركزها سنة 1829. والكوم القديم في الوسط، اللي ارتفاعه حوالي 19.5 متر وعليه مقام سيدي أبو الغار، هو سبب إن الشوارع بتلف حوالين النقطة دي بالشكل ده."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%8A%D9%86_%D8%A7%D9%84%D9%83%D9%88%D9%85"
+          ]
+        },
+        {
+          "text": {
+            "en": "A modernising state built its first works here. The Arabic reference records that Muhammad Ali put up a plant for weaving cotton and flax in the town with seventy spinning wheels and thirty combs, a tarboosh factory, steam works for ginning cotton and milling grain, an oil press and a school for pupils; the gins and mills went to the eastern edge of the old town, where the railway and the water already were. That is the start of the town's industrial character, and it is why textiles are still the biggest employer in the province.",
+            "ar": "دولة حديثة بنت أول مصانعها هنا. المرجع العربي بيسجل إن محمد علي أنشأ في البلد مصنع لنسج القطن والكتان فيه سبعين دولاب غزل وتلاتين مشط، ومصنع طربوش، ووابورات لحلج القطن وطحن الغلال، ومعصرة زيت، ومكتب لتعليم التلاميذ؛ والمحالج والمطاحن راحت على الطرف الشرقي من البلد القديم، اللي كان فيه السكة الحديد والماية أصلا. دي بداية الطابع الصناعي للبلد، وهي سبب إن الغزل والنسيج لسه أكبر مشغل في المحافظة."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%8A%D9%86_%D8%A7%D9%84%D9%83%D9%88%D9%85",
+            "https://en.wikipedia.org/wiki/Monufia_Governorate"
+          ]
+        },
+        {
+          "text": {
+            "en": "The city has a shape you can read. It lies on both sides of Bahr Shibin el-Kom with a long axis about twice its width, and for a long time it was pinned between the canal on the east and the Cairo to Tanta railway on the west; the government buildings went up at the station, the gins and factories at the eastern edge, and the built area grew from 210 feddans in 1924 to about 2,563 by 2010, absorbing the villages of Mit Khaqan and Kafr al-Masilha in 1973. Two thirds of that expansion went to the western side, which is where the schools and hospitals are.",
+            "ar": "المدينة ليها شكل تقدر تقرا منه. هي على ناحيتين من بحر شبين الكوم بمحور طولي حوالي ضعف العرض، وفضلت فترة طويلة محصورة بين الترعة من الشرق وسكة القاهرة طنطا من الغرب؛ والمباني الحكومية طلعت عند المحطة، والمحالج والمصانع على الطرف الشرقي، والكتلة العمرانية كبرت من 210 فدان سنة 1924 لحوالي 2563 سنة 2010، وضمت قريتي ميت خاقان وكفر المصيلحة سنة 1973. وتلتين التوسع راحوا على الناحية الغربية، اللي فيها المدارس والمستشفيات."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%8A%D9%86_%D8%A7%D9%84%D9%83%D9%88%D9%85"
+          ]
+        },
+        {
+          "text": {
+            "en": "The town has its own chapter in the nationalist movement. The Arabic reference records that on 13 November 1935 the primary and secondary pupils struck and marched through the streets chanting for Saad Zaghloul and for the national covenant, that the police met them with batons and were answered with stones, that the strike repeated over the following days and widened when the agricultural school came out, and that a small army unit was sent in before the town settled at the end of December. A provincial capital where the schools were the engine of politics is a very Egyptian thing.",
+            "ar": "البلد ليها فصل خاص بيها في الحركة الوطنية. المرجع العربي بيسجل إن يوم 13 نوفمبر 1935 تلاميذ الابتدائي والثانوي أضربوا وطافوا شوارع البلد وهم يهتفوا بسعد زغلول وبالعهد الوطني، وإن البوليس قابلهم بالعصي فردوا عليه بالحجار، وإن الإضراب اتكرر في الأيام اللي بعده واتوسع لما خرجت مدرسة الزراعة، وإن قوة صغيرة من الجيش وصلت قبل ما البلد تهدى في آخر ديسمبر. عاصمة محافظة تكون المدارس فيها محرك السياسة حاجة مصرية جدا."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%8A%D9%86_%D8%A7%D9%84%D9%83%D9%88%D9%85"
+          ]
+        },
+        {
+          "text": {
+            "en": "The province's most famous event did not happen in the capital. In June 1906 five British officers went pigeon shooting at Denshawai, a village in the same governorate; villagers who raised the pigeons as food objected, a scuffle followed, a gun went off and wounded four Egyptians, and an officer who walked back to camp died, most likely of heatstroke. A villager who tried to help him was killed by soldiers who assumed he had murdered him. Fifty-two men were arrested and tried on 24 June under a decree meant for crimes against British servicemen, with no minutes taken and thirty-four minutes of testimony in total: four were hanged, among them the owner of the pigeons, hanged in front of his own house, eight were flogged fifty lashes each, and the rest were imprisoned. The Denshway Museum in Shibin El Kom commemorates it, and the governorate's emblem carries a burning pigeon tower.",
+            "ar": "أشهر حادثة في المحافظة ما حصلتش في العاصمة. في يونيو 1906 خمس ضباط إنجليز راحوا يصطادوا حمام في دنشواي، قرية في نفس المحافظة؛ والفلاحين اللي كانوا بيربوا الحمام للأكل اعترضوا، وحصلت مشادة، وطلقت نار جرحت أربع مصريين، وضابط مشي راجع للمعسكر ومات، والأرجح من ضربة شمس. وفلاح لقاه وحاول يساعده قتلوه العساكر لأنهم افتكروا إنه هو اللي قتله. اتقبض على 52 واحد، واتحاكموا يوم 24 يونيو بقرار مخصص لجرائم المصريين ضد العسكريين الإنجليز، من غير محضر ومن غير وقت، واتسمعوا أربعة وتلاتين دقيقة على بعض: أربعة اتشنقوا، منهم صاحب الحمام اللي اتشنق قدام بيته، وتانية اتجلدوا خمسين جلدة لكل واحد، والباقي اتسجن. ومتحف دنشواي في شبين الكوم بيكرّم الحادثة، وشعار المحافظة نفسه فيه برج حمام بيحترق."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Denshawai_incident",
+            "https://en.wikipedia.org/wiki/Monufia_Governorate"
+          ]
+        }
       ]
     },
     "eat": [
