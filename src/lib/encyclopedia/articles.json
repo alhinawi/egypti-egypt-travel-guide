@@ -19087,11 +19087,76 @@
   },
   "suez-port": {
     "see": {
-      "en": "A port at the southern approach to the Suez Canal.",
-      "ar": "مينا عند منطقة المدخل الجنوبي لقناة السويس.",
+      "en": "Port Tewfik is a working port quarter, not a sight: the canal's southern mouth, the docks behind it, the shipyard, and the streets of the old company town where the managers and the workers were housed apart. Come to watch the water and the ships, to walk the quarter, and to see what the canal actually is; do not come expecting a visitor centre, a ticket or a tour.",
+      "ar": "بورتوفيق حي مينا شغال مش مزار: مدخل القناة الجنوبي، والأرصفة اللي وراه، وورش السفن، وشوارع بلد الشركة القديمة اللي كان فيها سكن الإدارة وسكن العمال منفصلين. روح تبص على الماية والسفن، وتتمشى في الحي، وتشوف القناة إيه بالحقيقة؛ ومتجيلهاش وانت مستني مركز زوار ولا تذكرة ولا جولة.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Suez_Port",
+        "https://en.wikipedia.org/wiki/Port_Suez",
+        "https://en.wikipedia.org/wiki/Suez",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%B1_%D8%AA%D9%88%D9%81%D9%8A%D9%82",
+        "https://en.wikipedia.org/wiki/Suez_Canal_Authority",
+        "https://en.wikipedia.org/wiki/Port_Tewfik_Memorial",
         "https://www.sis.gov.eg/Story/168167/Suez-Governorate?lang=en-us"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Place it inside the city, not outside it. Port Tawfik is a neighbourhood of Suez on the canal side, and the port sits within the Suez district's perimeter next to the two refineries, El-Nasr and Suez Petroleum; the city's other ports are al-Adabiya and al-Zaytiya, and the Ahmed Hamdi road tunnel under the canal, 1,640 metres long, is how the city connects to Sinai. This is not a trip out of town: it is the eastern edge of it.",
+            "ar": "حطها جوه المدينة مش براها. بورتوفيق حي من أحياء السويس على ناحية القناة، والمينا جوه حدود حي السويس جنب مصفاة النصر ومصفاة السويس للبترول؛ ومواني المدينة التانية هي الأدبية والزيتية، ونفق أحمد حمدي تحت القناة، اللي طوله 1640 متر، هو اللي بيوصل المدينة بسينا. يعني دي مش طلعة بره البلد: دي الحرف الشرقي بتاعه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Suez",
+            "https://en.wikipedia.org/wiki/Port_Suez"
+          ]
+        },
+        {
+          "text": {
+            "en": "What you get is the mouth of the canal and the traffic in it. There is no visitor centre and no arranged tour of the docks; the shipyard and the terminals are working areas with security, and the honest way to see the port is from the water side of the quarter, watching what comes in and out of the canal. Check the current position on access to the waterfront before you go, and do not plan a day around it.",
+            "ar": "اللي هتاخده هو فم القناة والحركة اللي فيه. مفيش مركز زوار ولا جولة منظمة في الأرصفة؛ ورش السفن والأرصفة مناطق شغل ليها تأمين، والطريقة الصادقة إنك تشوف المينا من ناحية الماية في الحي، وتبص على اللي داخل وخارج القناة. راجع الوضع الحالي للدخول على الواجهة قبل ما تروح، ومتخططش يوم كامل عليها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Port_Suez",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%B1_%D8%AA%D9%88%D9%81%D9%8A%D9%82"
+          ]
+        },
+        {
+          "text": {
+            "en": "Walk Port Tawfik for the housing. It is the affluent part of the city, with older houses from the occupation period still standing, and it is where the company's managers lived while the Egyptian workers lived elsewhere; the two grids are the history. The quarter also has the refineries on its edge, so these are working streets rather than a promenade.",
+            "ar": "اتمشى بورتوفيق عشان السكن. هو الجزء الميسور من المدينة، ولسه فيه بيوت أقدم من فترة الاحتلال، وهو اللي كان سكن إدارة الشركة في حين إن العمال المصريين كانوا ساكنين في حتة تانية؛ والشبكتين هما التاريخ. والحي كمان على طرفه المصافي، فالشوارع دي شوارع شغل مش كورنيش."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Suez",
+            "https://en.wikipedia.org/wiki/Port_Suez"
+          ]
+        },
+        {
+          "text": {
+            "en": "The thing worth timing is a ship. The canal is a conveyor: vessels come up from the Red Sea, wait, and go north, and the southern entrance is where you can watch the sequence without a ticket. Ask locally about when convoys move rather than trusting a schedule you found, and keep clear of anything marked as a port area.",
+            "ar": "الحاجة اللي تستاهل توقيت هي سفينة. القناة سير متحرك: سفن بتطلع من البحر الأحمر، بتستنى، وبتطلع شمال، والمدخل الجنوبي هو اللي تقدر تشوف فيه التسلسل من غير تذكرة. اسأل في البلد عن ميعاد تحرك القوافل بدل ما تثق في جدول لقيته، وابعد عن أي حاجة متعلّمة إنها منطقة مينا."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Port_Suez",
+            "https://en.wikipedia.org/wiki/Suez_Canal_Authority"
+          ]
+        },
+        {
+          "text": {
+            "en": "If you came for the Indian war memorial, it is in Cairo. The panels of the Port Tewfik Memorial, which commemorated about 4,000 men of the Indian Army, are at the Heliopolis War Cemetery after the original was destroyed in 1967; the site by the canal has not been a memorial for two generations. Worth knowing before you spend a morning looking for a monument that moved a hundred and fifty kilometres.",
+            "ar": "لو جاي عشان نصب الحرب الهندي، فهو في القاهرة. ألواح نصب بورتوفيق، اللي كان بيكرّم حوالي 4000 من الجيش الهندي، موجودة في مقابر الحرب في مصر الجديدة بعد ما الأصل اتدمر سنة 1967؛ والموقع على القناة مبقاش نصب من جيلين. ده يستاهل تعرفه قبل ما تصرف صبحية تدور على نصب اتنقل مية وخمسين كيلومتر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Port_Tewfik_Memorial"
+          ]
+        },
+        {
+          "text": {
+            "en": "The last thing to understand is that the governorate's ports are not one place. Suez Port, al-Adabiya and al-Zaytiya serve the canal and the refineries, and the fishing port at Attaka, in the Ataqah district toward Ain Sokhna, is where the city's fish actually comes ashore. If you want to see a port working rather than a canal, that is the one with activity you can stand near.",
+            "ar": "آخر حاجة تفهمها إن مواني المحافظة مش مكان واحد. ميناء السويس والأدبية والزيتية بيخدموا القناة والمصافي، ومينا الصيد في عتاقة، في حي عتاقة ناحية العين السخنة، هو اللي سمك المدينة بينزل فيه فعلا. لو عايز تشوف مينا شغالة مش قناة، ده اللي فيه حركة تقدر تقف جنبها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Suez",
+            "https://en.wikipedia.org/wiki/Port_Suez"
+          ]
+        }
       ]
     },
     "wear": [
@@ -19128,12 +19193,76 @@
         "https://en.wikipedia.org/wiki/Suez"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-15",
     "history": {
-      "en": "Port Tewfik developed as a Suez Canal Company port town during the nineteenth century. Its planned buildings and housing reflected the company's organization of work and residence at the canal's southern entrance.",
-      "ar": "بورتوفيق اتطور كمدينة مينا تابعة لشركة قناة السويس في القرن التسعتاشر. مبانيه ومساكنه المخططة عكست تنظيم الشركة للشغل والسكن عند مدخل القناة الجنوبي.",
+      "en": "The southern mouth of the canal has a company town attached to it, and the town is the story: a port built by the canal company to serve its own waterway, laid out with a branch office, a shipyard and two standards of housing, then wrecked in the wars fought over that water. What stands now is a working port quarter inside the city, and its interest is in how the canal is worked rather than in anything built to be looked at.",
+      "ar": "المدخل الجنوبي للقناة وراه بلد شركة، والبلد هو الحكاية: مينا بنته شركة القناة عشان تخدم مياهها، متقسم مكتب فرع وورش سفن وسكن على مستويين، وبعدين اتهد في الحروب اللي اتعملت على نفس الماية. اللي واقف دلوقتي حي مينا شغال جوه المدينة، واللي فيه يستاهل إنك تشوف القناة بتشتغل إزاي مش إنك تبص على حاجة اتبنت تتفرج عليها. والحي صغير، فأي زيارة ليه بتخلص في نص يوم وبتتقري من الشارع.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Suez_Port"
+        "https://en.wikipedia.org/wiki/Port_Suez",
+        "https://en.wikipedia.org/wiki/Suez",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%B1_%D8%AA%D9%88%D9%81%D9%8A%D9%82",
+        "https://en.wikipedia.org/wiki/Suez_Canal_Authority",
+        "https://en.wikipedia.org/wiki/Port_Tewfik_Memorial",
+        "https://www.sis.gov.eg/Story/168167/Suez-Governorate?lang=en-us"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "It was built as a company town and named after a khedive. The canal company put the port up in 1867 and called it Port Tewfik after the ruler of the day; it was the third town the company built along the canal, after Port Said and Ismailia, and like the others it had a company branch, a shipyard and separate housing, with the European management and the Egyptian workers kept apart in quarters designed and built by French architects and contractors. That layout is the most legible thing about the place: you can still read who was expected to live where.",
+            "ar": "اتبنى بلد شركة واتسمى على اسم خديوي. شركة القناة عملت المينا سنة 1867 وسمته بورتوفيق على اسم حاكم وقتها؛ وكان تالت بلد تبنيه الشركة على القناة، بعد بورسعيد والإسماعيلية، وزيه زي التانيين كان فيه مكتب فرع وورش سفن وسكن منفصل، الإدارة الأوروبية والعمال المصريين في حتتين بعيد عن بعض، بتصميم وتنفيذ معماريين ومقاولين فرنساويين. والتقسيم ده أوضح حاجة في المكان: لسه تقدر تقرا مين كان المفروض يسكن فين."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Port_Suez"
+          ]
+        },
+        {
+          "text": {
+            "en": "The port exists because the canal has to start somewhere. It sits at the northern tip of the Gulf of Suez, at the southern entrance of the canal, and the city behind it is the successor of Clysma, the Red Sea port of the early Islamic centuries; the town's importance as a port grew after the canal opened in 1869, and the two have worked as one machine since. When people say the canal is Egypt's income, this is the end of it where the ships come in from the Red Sea.",
+            "ar": "المينا موجودة لأن القناة لازم تبدأ من حتة. هو على الطرف الشمالي لخليج السويس، عند المدخل الجنوبي للقناة، والمدينة اللي وراه هي خليفة القلزم، مينا البحر الأحمر بتاع القرون الإسلامية الأولى؛ وأهمية البلد كمينا كبرت بعد ما القناة اتفتحت سنة 1869، والاتنين بيشتغلوا كأنهم ماكينة واحدة من ساعتها. ولما حد يقول القناة دخل مصر، دي الحتة اللي السفن بتدخل منها من البحر الأحمر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Port_Suez",
+            "https://en.wikipedia.org/wiki/Suez"
+          ]
+        },
+        {
+          "text": {
+            "en": "Two different bodies run the water and the quay. The port belongs to the Ministry of Transport's General Authority of Red Sea Ports, while the canal belongs to the Suez Canal Authority, the state body created when the canal was nationalised in 1956, with its headquarters at Ismailia; the port is also where the authority's shipyards sit. The Arabic reference gives the port's working numbers: a boundary running from Ras Masalla to Ras al-Sadat, a total area of about 158 million square metres, a capacity of 3.5 million tons a year, and operations around the clock in three shifts.",
+            "ar": "جهتين مختلفتين بيديروا الماية والرصيف. المينا بتاعة الهيئة العامة لموانئ البحر الأحمر في وزارة النقل، والقناة بتاعة هيئة قناة السويس، الجهة الحكومية اللي اتعملت لما القناة اتأممت سنة 1956 ومقرها الإسماعيلية؛ والمينا هي كمان مكان ورش الهيئة. والمرجع العربي بيدي أرقام شغل المينا: حدود من راس مسلة لراس السادات، ومساحة كلية حوالي 158 مليون متر مربع، وطاقة 3.5 مليون طن في السنة، وشغل على مدار الساعة في تلات فترات."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Port_Suez",
+            "https://en.wikipedia.org/wiki/Suez_Canal_Authority",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%B1_%D8%AA%D9%88%D9%81%D9%8A%D9%82"
+          ]
+        },
+        {
+          "text": {
+            "en": "The port is several docks with different jobs. Port Tewfik, west of the canal entrance, works the enclosed Ibrahim Dock; the Petroleum Dock sits on the east side; the fishing port at Attaka is bounded by the breakwaters; and Adabiya and the new petroleum berth are part of the same system, with everything outside those boundaries falling under the canal's jurisdiction. The artificial bay enclosed by the breakwaters is called El Mira-El Gedda. A visitor sees one entrance and assumes one port; it is a set of terminals sharing a mouth.",
+            "ar": "المينا كذا رصيف بشغل مختلف. بورتوفيق، غرب مدخل القناة، بيشتغل على حوض إبراهيم المسقوف؛ وحوض البترول على الناحية الشرقية؛ ومينا الصيد في عتاقة محدد بالحاجز؛ وعدبية والرصيف البترولي الجديد جزء من نفس المنظومة، وكل اللي بره الحدود دي واقع تحت ولاية القناة. والخليج الصناعي اللي الحواجز بتقفله اسمه الميرة الجديدة. الزائر بيشوف مدخل واحد ويفتكر مينا واحدة؛ هي مجموعة أرصفة بتشترك في فم واحد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Port_Suez"
+          ]
+        },
+        {
+          "text": {
+            "en": "The quarter was wrecked, and not long ago. The city was virtually destroyed in the fighting of the late 1960s and early 1970s and was deserted after 1967; reconstruction began only when the canal reopened after the 1973 war, and the newer districts date from that rebuilding, while Port Tawfik kept some of the older houses from the period of the British occupation. That is why the place reads in layers: a colonial company town, a war ruin and a rebuilt working quarter, inside a few streets.",
+            "ar": "الحي اتهد، ومش من زمان. المدينة اتدمّرت تقريبا في القتال في آخر الستينات وأول السبعينات وفضلت مهجورة بعد 1967؛ وإعادة البناء ما بدأتش غير لما القناة اتفتحت تاني بعد حرب 1973، والأحياء الأحدث جاية من إعادة البناء دي، وبورتوفيق فضل فيه شوية بيوت أقدم من فترة الاحتلال البريطاني. وده اللي بيخلي المكان يتقري طبقات: بلد شركة استعمارية، وخرابة حرب، وحي شغال معاد بناؤه، في كام شارع."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Suez"
+          ]
+        },
+        {
+          "text": {
+            "en": "The memorial that belonged here is not here. The Port Tewfik Memorial was unveiled in 1926 for the Imperial War Graves Commission, commemorating about 4,000 officers and men of the Indian Army who died in the Sinai and Palestine campaign of the First World War; it was designed by John James Burnet and Thomas Tait with sculpture by Charles Sargeant Jagger, it was destroyed after the 1967 war, and its panels now stand at the Heliopolis War Cemetery in Cairo. Go to the port looking for it and you will not find it; the place to see it is a Cairo cemetery.",
+            "ar": "النصب اللي كان بتاع المكان ده مش موجود فيه. نصب بورتوفيق اتكشف سنة 1926 لهيئة مقابر الحرب الإمبراطورية، وبيكرّم حوالي 4000 ضابط وجندي من الجيش الهندي ماتوا في حملة سينا وفلسطين في الحرب العالمية الأولى؛ صممه جون جيمس بيرنت وتوماس تيت والنحت بتاع تشارلز سارجنت جاجر، واتدمر بعد حرب 1967، وألواحه دلوقتي في مقابر الحرب في مصر الجديدة في القاهرة. فروح المينا تدور عليه ومش هتلاقيه؛ المكان اللي تشوفه فيه مقابر في القاهرة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Port_Tewfik_Memorial"
+          ]
+        }
       ]
     },
     "eat": [
