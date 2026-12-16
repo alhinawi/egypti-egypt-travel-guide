@@ -13777,21 +13777,137 @@
   },
   "bab-al-nasr": {
     "history": {
-      "en": "Built by Badr al-Jamali in 1087, this stone gate replaced an earlier brick entrance in Cairo’s northern defenses. It opens onto Al-Gamaliya Street and is distinguished by its square towers.",
-      "ar": "البوابة الحجر دي بناها بدر الجمالي سنة 1087 بدل مدخل أقدم بالطوب في تحصينات شمال القاهرة. بتفتح على شارع الجمالية، ومميزة ببرجيها المربعين.",
-      "items": [],
-      "source_urls": [
+      "en": "A Fatimid gate built as the city's shield, still standing at the top of Cairo's old spine with a street of shops running under its arch. It is the piece of the Fatimid wall you can still walk through, and the reason it reads as a gate rather than a ruin is that the street never stopped using it.",
+      "ar": "بوابة فاطمية اتبنت عشان تكون درع المدينة، ولسه واقفة في أول شارع القاهرة القديم والشارع بيعدي من تحت قوسها زي ما كان بيعمل من قرون. دي الحتة من سور المدينة القديم اللي لسه بتدخل منها وتخرج، والسبب إنها لسه شايفة كبوابة مش خرابة هو إن الناس ما بطلوش يستخدموها. الحجر نفسه بيقول مين بناها وإمتى، والنقش لسه مقروء على الواجهة فوق الدروع. وهي من الحتت القليلة في القاهرة اللي عمارتها اتولدت عسكرية بحتة، مش جامع ولا مقبرة اتحولوا بالاستخدام بعدين.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%86%D8%B5%D8%B1_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)",
         "https://egymonuments.gov.eg/en/monuments/bab-al-nasr"
-      ]
-    },
-    "see": {
-      "en": "Architectural details worth looking for, subject to current visitor access.",
-      "ar": "تفاصيل معمارية تستاهل تبص عليها، حسب إتاحة الزيارة الحالية.",
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%86%D8%B5%D8%B1_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)",
+        "https://egymonuments.gov.eg/en/monuments/bab-al-nasr"
+      ],
       "items": [
         {
           "text": {
-            "en": "The pair of square towers and the entrance set between them.",
-            "ar": "البرجين المربعين والمدخل اللي بينهم."
+            "en": "The gate you see is the second one. Cairo was laid out in 969 with a brick gate on this line, built by Jawhar al-Siqilli for the caliph al-Mu'izz. A century later the vizier Badr al-Jamali, working for Caliph al-Mustansir, enlarged the city, rebuilt its walls in stone and put a new gate further north. He called it Bab al-'Izz, the gate of power; the city kept calling it Bab al-Nasr, the gate of victory, and the old name won. The Arabic reference's opening line gives the stone gate to Jawhar, while the ministry and the English reference both give the present gate to Badr in 1087.",
+            "ar": "البوابة اللي بتشوفها هي التانية. القاهرة اتخططت سنة 969 وبابها هنا كان بالطوب، بناه جوهر الصقلي للخليفة المعز. بعد حوالي قرن الوزير بدر الجمالي، شغال للخليفة المستنصر، كبّر المدينة وبنا سورها بالحجر وحط بوابة جديدة على الشمال. سماها باب العز، والمدينة فضلت تسميها باب النصر، والاسم القديم كسب. المرجع العربي في أول سطر بينسب البوابة الحجرية لجوهر، لكن الوزارة والمرجع الإنجليزي بينسبوا البوابة الحالية لبدر سنة 1087."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%86%D8%B5%D8%B1_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)",
+            "https://egymonuments.gov.eg/en/monuments/bab-al-nasr"
+          ]
+        },
+        {
+          "text": {
+            "en": "It is dated on its own face. A long inscription runs across the facade above the shields, naming Caliph al-Mustansir and Badr al-Jamali, praising Badr at length and recording that the work began in Muharram of the year 480, which is April or May 1087. A smaller panel above the arch carries a Shi'i shahada with Ali named after the Prophet, the Fatimid state's own statement of what it held.",
+            "ar": "تاريخها مكتوب على وشها. شريط كتابة طويل بيعدي على الواجهة فوق الدروع، فيه اسم الخليفة المستنصر وبدر الجمالي، ومدح طويل لبدر، ومكتوب إن الشغل بدأ في محرم سنة 480، يعني أبريل أو مايو 1087. وفوق القوس لوحة أصغر فيها الشهادة بالصيغة الشيعية ومعاها اسم علي بعد النبي، وده كلام الدولة الفاطمية عن نفسها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)",
+            "https://egymonuments.gov.eg/en/monuments/bab-al-nasr"
+          ]
+        },
+        {
+          "text": {
+            "en": "It was built to be defended from, not admired. Arrow slits look down on the approach, the towers project so defenders could shoot along the wall, and inside there are guard rooms and living quarters joined by vaulted passages. The stairways are cut as helicoidal vaults, the earliest of their kind in this setting, and a stone stair climbs to the roof and to the rooms that keep the best of the gate's vaults.",
+            "ar": "اتبنت عشان يتدافع منها، مش عشان تتفرج عليها. مزاغل السهام بتبص على الطريق، والأبراج خارجة عشان المدافعين يضربوا على طول السور، وجوه فيه حجرات حراسة وسكن متوصلة بممرات معقودة. السلالم معمولة بعقود حلزونية، وهي أقدم حاجة من نوعها في السياق ده، وسلم حجري بيطلع للسطح وللحجرات اللي فيها أحسن عقود البوابة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%86%D8%B5%D8%B1_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+          ]
+        },
+        {
+          "text": {
+            "en": "The army came home through it. Egyptian sultans entered the city by this gate with their prisoners, Baybars, Qalawun, al-Ashraf Khalil and al-Nasir Qalawun among them, and the popular sira of Baybars has him coming into Cairo through it for the first time in his life. A gate that armies marched through as winners is a gate whose name people were not going to change.",
+            "ar": "الجيش كان بيرجع منها. سلاطين مصر دخلوا المدينة من البوابة دي بأسرى حروبهم، منهم الظاهر بيبرس والمنصور قلاوون والأشرف خليل والناصر قلاوون، والسيرة الشعبية لبيبرس بتخليه يدخل القاهرة من هنا أول مرة في حياته. بوابة بتدخل منها الجيوش منتشرة، اسم النصر فيها مش هيتغير."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%86%D8%B5%D8%B1_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+          ]
+        },
+        {
+          "text": {
+            "en": "Napoleon's officers left their names on it. The French expedition named the towers of the north wall after the officers responsible for their security and carved the names near the top; the east tower is still called Tour Courbin and the west Tour Julien, after Bonaparte's aide-de-camp Thomas-Prosper Julien. It is a small detail that shows how many hands have used this gate.",
+            "ar": "ظباط نابليون سابوا أسماءهم عليها. حملة الفرنساويين سمّت أبراج السور الشمالي على أسماء الضباط المسؤولين عن أمنها ونقشت الأسماء قريب من القمة؛ البرج الشرقي لسه اسمه برج كوربان والغربي برج جوليان، على اسم توماس بروسبر جوليان من مساعدي بونابرت. تفصيلة صغيرة بتوضح كام إيد استخدمت البوابة دي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)"
+          ]
+        },
+        {
+          "text": {
+            "en": "What survives is a fragment of a system. Bab al-Nasr and Bab al-Futuh a short way west are what is left of the Fatimid northern wall; the rest of the circuit is under the living city, and the gate now opens onto al-Gamaliya street rather than onto open ground.",
+            "ar": "اللي فضل حتة من منظومة. باب النصر وباب الفتوح على بعد مشوار قصير على الغرب هما اللي فضلوا من السور الشمالي الفاطمي؛ باقي السور تحت المدينة اللي عايشة، والبوابة دلوقتي بتفتح على شارع الجمالية مش على أرض فاضية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)",
+            "https://egymonuments.gov.eg/en/monuments/bab-al-nasr"
+          ]
+        }
+      ]
+    },
+    "see": {
+      "en": "Two square towers, an arch between them and a street of shops running through it. Read the gate from the outside first, then step into the passage, where the stone ceilings and the guard rooms still make sense of what the building was for.",
+      "ar": "برجين مربعين وقوس بينهم وشارع دكاكين بيعدي من تحتهم. بص على البوابة من بره الأول، وبعدها ادخل الممر، هناك السقف الحجري وحجرات الحراسة بيوضحوا البنا ده كان ليه.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%86%D8%B5%D8%B1_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)",
+        "https://egymonuments.gov.eg/en/monuments/bab-al-nasr"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%86%D8%B5%D8%B1_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)",
+        "https://egymonuments.gov.eg/en/monuments/bab-al-nasr"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Read it from the street first. Two square towers flank a semicircular arch, and the face is covered in shields carved in raised relief on the flanks and the fronts of the towers. The ministry reads them as the city's shields, which is what the gate was for.",
+            "ar": "اقراها من الشارع الأول. برجين مربعين على جنب قوس نص دايرة، والوش مغطى بدروع منحوتة بارزة على الجنابين ووشوش الأبراج. الوزارة بتقراها كدروع المدينة، وده فعلًا اللي البوابة كانت معمولة عشانه."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/bab-al-nasr",
+            "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then read the writing. The band above the shields is the foundation inscription; the panel over the arch is the shahada. Both are legible from the ground with some patience, and they are why this gate can be dated to a month rather than to a century.",
+            "ar": "وبعدها اقرا الكتابة. الشريط اللي فوق الدروع هو نص التأسيس، واللوحة اللي فوق القوس هي الشهادة. الاتنين يتقروا من الأرض لو عندك صبر، وهما السبب إن البوابة متأرخة بشهر مش بقرن."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)"
+          ]
+        },
+        {
+          "text": {
+            "en": "Walk through, not past. The passage is short, but it is the point: vaulted stone overhead, guard rooms off the sides and a stone stair climbing into the towers when it is open.",
+            "ar": "اعدّي من جوه، مش من جنبها. الممر قصير بس هو المقصد: سقف حجري معقود فوق دماغك، وحجرات حراسة على الجنابين، وسلم حجري بيطلع للأبراج لما يبقى مفتوح."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%86%D8%B5%D8%B1_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+          ]
+        },
+        {
+          "text": {
+            "en": "Look west for the comparison. Bab al-Futuh is a few minutes along the same wall, and its towers are round where these are square; the pair shows the same builder varying one wall rather than two different periods.",
+            "ar": "بص على الغرب للمقارنة. باب الفتوح على بعد دقايق على نفس السور، وأبراجه مدورة في حين إن دول مربعة؛ الاتنين بيوضحوا إن الباني واحد وهو اللي غيّر الشكل على نفس السور، مش عصريين مختلفين."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)",
+            "https://egymonuments.gov.eg/en/monuments/bab-al-nasr"
+          ]
+        },
+        {
+          "text": {
+            "en": "The gate is in a working street, not a site. Walking through the arch is part of the street and not a ticketed visit; access to the towers and the upper rooms is a separate matter and changes, so check the current position before you plan on climbing.",
+            "ar": "البوابة في شارع شغال، مش موقع مقفول. العبور من تحت القوس جزء من الشارع ومش زيارة بتذكرة؛ أما الأبراج والحجرات العلوية فحكاية تانية وبتتغير، فاسأل على الوضع الحالي قبل ما تخطط تطلع."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/bab-al-nasr"
@@ -13799,25 +13915,13 @@
         },
         {
           "text": {
-            "en": "The carved shields decorating the gate and tower façades.",
-            "ar": "الدروع المنحوتة اللي بتزيّن واجهات البوابة والبرجين."
-          },
-          "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/bab-al-nasr"
-          ]
-        },
-        {
-          "text": {
-            "en": "The contrast with nearby Bab al-Futuh’s rounded towers.",
-            "ar": "الفرق بينها وبين الأبراج الدائرية لباب الفتوح القريب."
+            "en": "Come early or late. The street is at its most usable before the shops open and after the worst of the afternoon heat; the middle of the day brings crowds and a narrow pavement between the stalls.",
+            "ar": "روح بدري أو بعد العصر. الشارع بيبقى أهدى قبل ما الدكاكين تفتح وبعد ما الحر يهدى؛ نص النهار بيجيب زحمة ورصيف ضيق بين البضايع."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/bab-al-nasr"
           ]
         }
-      ],
-      "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/bab-al-nasr"
       ]
     },
     "nearby": {
@@ -14046,7 +14150,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-16",
     "photos": {
       "khan-photo-3": {
         "file": "khan-photo-3",
@@ -14241,7 +14345,12 @@
           "https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security"
         ]
       }
-    ]
+    ],
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)": "Bab al-Nasr, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%86%D8%B5%D8%B1_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)": "باب النصر, Arabic Wikipedia",
+      "https://egymonuments.gov.eg/en/monuments/bab-al-nasr": "Ministry of Tourism and Antiquities, Bab al-Nasr"
+    }
   },
   "bab-zuweila": {
     "history": {
