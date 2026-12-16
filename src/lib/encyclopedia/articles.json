@@ -32013,21 +32013,56 @@
   },
   "baron-empain-palace": {
     "history": {
-      "en": "Built for Belgian businessman Edouard Empain in 1907-1911, the palace is a distinctive landmark of Heliopolis. French architect Alexandre Marcel designed its Indian-inspired exterior and prominent tower.",
-      "ar": "القصر اتبنى لرجل الأعمال البلجيكي إدوار إمبان بين 1907 و1911، وبقى معلم مميز لمصر الجديدة. المهندس الفرنسي ألكسندر مارسيل صمم واجهته المستوحاة من العمارة الهندية وبرجه البارز.",
-      "items": [],
+      "en": "A Belgian industrialist's private house built in the shape of a Hindu temple, standing in the desert suburb he invented and then filled with streets, gardens and hotels. It is the one building in Cairo that looks like nothing else, and what makes it more than a photograph is that the suburb around it is the rest of the same idea.",
+      "ar": "قصر خاص لمليونير بلجيكي اتبنى على شكل معبد هندوسي، واقف في الضاحية اللي هو نفسه اخترعها في الصحرا وبعدها عمّرها بشوارع وجناين وفنادق وشبكها بالقاهرة. ده المبنى الوحيد في القاهرة اللي شكله مش زي أي حاجة تانية، واللي بيخليه يستاهل أكتر من صورة إن الضاحية اللي حواليه هي باقي نفس الفكرة، مش مجرد خلفية للقصر. وحكايته نفسها فيها أسطورة وحقيقة متلخبطين، واللي بيدخل بيفرّق بينهم.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Baron_Empain_Palace",
+        "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%88%D9%86_%D8%A5%D9%85%D8%A8%D8%A7%D9%86",
+        "https://egymonuments.gov.eg/monuments/baron-empain-palace",
+        "https://english.ahram.org.eg/News/373255.aspx"
+      ],
       "source_urls": [
-        "https://egymonuments.gov.eg/monuments/baron-empain-palace"
-      ]
-    },
-    "see": {
-      "en": "Look for these features where current access permits.",
-      "ar": "دور على التفاصيل دي في الأجزاء المتاحة للزيارة.",
+        "https://en.wikipedia.org/wiki/Baron_Empain_Palace",
+        "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%88%D9%86_%D8%A5%D9%85%D8%A8%D8%A7%D9%86",
+        "https://egymonuments.gov.eg/monuments/baron-empain-palace",
+        "https://english.ahram.org.eg/News/373255.aspx"
+      ],
       "items": [
         {
           "text": {
-            "en": "The sculpted exterior and tower.",
-            "ar": "الواجهة المنحوتة والبرج."
+            "en": "The suburb came first. Édouard Empain, a Belgian engineer and industrialist with tramway interests, arrived in Egypt at the end of the nineteenth century and proposed a new district in the desert east of Cairo, which he named Heliopolis. The Arabic reference says he bought the land at a pound a feddan because it had no services or transport, then laid a metro line into Cairo and built the hotels and houses that would make the place worth living in.",
+            "ar": "الضاحية جت الأول. إدوار إمبان، مهندس وصناعي بلجيكي ليه مصالح في الترام، وصل مصر في آخر القرن التسعتاشر واقترح حي جديد في صحرا شرق القاهرة سمّاه هيليوبوليس. المرجع العربي بيقول إنه اشترى الأرض بجنيه للفدان لأنها كانت من غير مرافق ولا مواصلات، وبعدها مدّ خط مترو للقاهرة وبنا الفنادق والبيوت اللي تخلي المكان يستاهل السكن."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%88%D9%86_%D8%A5%D9%85%D8%A8%D8%A7%D9%86",
+            "https://en.wikipedia.org/wiki/Baron_Empain_Palace"
+          ]
+        },
+        {
+          "text": {
+            "en": "The design was picked from an exhibition. Empain chose a scheme the French architect Alexandre Marcel had shown at a Paris exhibition in 1905: an exterior modelled on Hindu temples, with Angkor Wat in Cambodia and the temples of Odisha among the models, and interiors in a European medieval style, with the decoration entrusted to Georges-Louis Claude. The frame is reinforced concrete, which was a luxury material at the time rather than a cheap one.",
+            "ar": "التصميم اتختار من معرض. إمبان اختار مشروع عمله المهندس الفرنسي ألكسندر مارسيل في معرض في باريس سنة 1905: واجهة على مثال المعابد الهندوسية، ومن أمثلتها أنكور وات في كمبوديا ومعابد أوديشا، وداخل على الطراز الأوروبي الوسيط، والزخرفة اتسلمت لجورج لويس كلود. الهيكل خرسانة مسلحة، وكانت وقتها مادة رفاهية مش مادة رخيصة."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%88%D9%86_%D8%A5%D9%85%D8%A8%D8%A7%D9%86",
+            "https://en.wikipedia.org/wiki/Baron_Empain_Palace"
+          ]
+        },
+        {
+          "text": {
+            "en": "The dates do not line up across the references. The ministry and the English reference date the build to 1907 to 1911 and the opening to 1911; the Arabic reference starts it in 1906, and the English article also gives 1905 in its opening line. What everyone agrees on is the inauguration year, 1911, and that the building took about five years.",
+            "ar": "التواريخ مش متطابقة بين المراجع. الوزارة والمرجع الإنجليزي بيحددوا البنا من 1907 إلى 1911 والافتتاح في 1911؛ المرجع العربي بيبدأ البنا في 1906، والمقال الإنجليزي نفسه بيحط 1905 في أول سطر. اللي الكل متفق عليه هو سنة الافتتاح 1911، وإن البنا خد حوالي خمس سنين."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/monuments/baron-empain-palace",
+            "https://en.wikipedia.org/wiki/Baron_Empain_Palace",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%88%D9%86_%D8%A5%D9%85%D8%A8%D8%A7%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "What is inside is a family house, not a state palace. The basement held the servants' quarters, the ground floor a reception room, a dining room and a billiard room, and the first floor four bedrooms, each with its own balcony and bathroom; the roof opens on one side of the tower. A spiral staircase and an elevator, early for Cairo, connect every floor including the basement.",
+            "ar": "اللي جوه بيت عيلة مش قصر دولة. البدروم كان سكن الخدم، والدور الأرضي فيه قاعة استقبال وغرفة سفرة وغرفة بلياردو، والدور الأول فيه أربع أوض نوم كل واحدة بشرفة وحمام، والسطح مفتوح على ناحية من البرج. سلم حلزوني وأسانسير، وكان حاجة بدري على القاهرة، بيوصلوا كل الأدوار بالبدروم."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/monuments/baron-empain-palace"
@@ -32035,8 +32070,47 @@
         },
         {
           "text": {
-            "en": "The palace layout and balconies, in the areas currently open.",
-            "ar": "تخطيط القصر والبلكونات، في الأجزاء المفتوحة حاليًا."
+            "en": "The legends arrived later. The widely repeated stories say a daughter was kept out of sight and that a suicide happened in the house, which is where the haunted reputation and the ghost tourism came from. Empain died in Belgium in 1929 and was buried, as his will asked, in Egypt, in the Heliopolis basilica; after the 1952 revolution the house was left empty, and in the 1990s it was trespassed on and vandalised, with rumours about what the trespassers were doing.",
+            "ar": "الأساطير جت بعدين. الحكايات المتكررة بتقول إن بنت كانت متخبية عن الناس وإن انتحار حصل في البيت، ومن هنا جت سمعة إنه مسكون والسياحة اللي ورا الأشباح. إمبان مات في بلجيكا سنة 1929 واتدفن زي ما وصّى في مصر، في بازيليك مصر الجديدة؛ وبعد ثورة 1952 البيت فضل فاضي، وفي التسعينات اتعدّى عليه واتخرب، ومعاها كلام كتير عن اللي كان بيعمله اللي بيدخلوه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Baron_Empain_Palace",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%88%D9%86_%D8%A5%D9%85%D8%A8%D8%A7%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "It was bought, restored and reopened. The government bought the palace in 2005 for the centenary of Heliopolis and listed it as a monument in 2007, and a 2012 agreement with Belgium set up a joint restoration. Work began at the end of 2017 under the Armed Forces Engineering Authority with the Arab Contractors, with a Belgian contribution, and the palace reopened on 29 June 2020 as an exhibition on the history of Heliopolis. Ahram reported a budget of more than a hundred million pounds; the ministry's own newsletter gives 175 million including sixteen million from Belgium.",
+            "ar": "اتشرى واترمم واتفتح. الحكومة اشترت القصر سنة 2005 بمناسبة مئوية مصر الجديدة وسجلته أثر في 2007، واتفاق مع بلجيكا سنة 2012 عمل ترميم مشترك. الشغل بدأ في آخر 2017 تحت إشراف هيئة الهندسة للقوات المسلحة مع المقاولون العرب وبمساهمة بلجيكية، والقصر اتفتح في 29 يونيو 2020 كمعرض بيحكي تاريخ مصر الجديدة. الأهرام كتبت عن ميزانية أكتر من مية مليون جنيه؛ ونشرة الوزارة بتقول 175 مليون منها ستاشر مليون من بلجيكا."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%88%D9%86_%D8%A5%D9%85%D8%A8%D8%A7%D9%86",
+            "https://en.wikipedia.org/wiki/Baron_Empain_Palace",
+            "https://english.ahram.org.eg/News/373255.aspx"
+          ]
+        }
+      ]
+    },
+    "see": {
+      "en": "The house is small for a palace and strange for a villa: a tower, a garden and sculpture on every surface. Read it from the garden first, then take the rooms in order, and finish on the roof, where the view explains why the Baron put his house here.",
+      "ar": "البيت صغير على إنه قصر وغريب على إنه فيلا: برج وجنية ونحت على كل حاجة. اقراه من الجنية الأول، وبعدها خد الأوض بالترتيب، واختم بالسطح، من هناك المنظر بيشرح ليه البارون حط بيته هنا.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Baron_Empain_Palace",
+        "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%88%D9%86_%D8%A5%D9%85%D8%A8%D8%A7%D9%86",
+        "https://egymonuments.gov.eg/monuments/baron-empain-palace",
+        "https://english.ahram.org.eg/News/373255.aspx"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Baron_Empain_Palace",
+        "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%88%D9%86_%D8%A5%D9%85%D8%A8%D8%A7%D9%86",
+        "https://egymonuments.gov.eg/monuments/baron-empain-palace",
+        "https://english.ahram.org.eg/News/373255.aspx"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Stand in the garden first. The tower is what you see from the street, and up close the colour and the density of the carving take over; this is a house built to be looked at from outside before it is a house you go into.",
+            "ar": "قف في الجنية الأول. البرج هو اللي بتشوفه من الشارع، ولما تقرب اللون وكثافة النحت بياخدوا المكان؛ ده بيت اتبنى عشان يتشاف من بره قبل ما يكون بيت تتفرج عليه من جوه."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/monuments/baron-empain-palace"
@@ -32044,16 +32118,49 @@
         },
         {
           "text": {
-            "en": "Its setting in the planned district of Heliopolis.",
-            "ar": "موقعه في حي مصر الجديدة المخطّط."
+            "en": "Then read the sculpture. The ornament runs to monkeys, elephants, lions and snakes, with Buddha, Shiva and Krishna among the figures; the balustrade carries Shiva on a naga, and the door is guarded by lions in a Khmer style. It is decorative rather than devotional, which is part of what makes it odd.",
+            "ar": "وبعدها اقرا النحت. الزخرفة فيها قرود وفيلة وأسود وتعابين، وفيها بوذا وشيفا وكريشنا؛ والدرابزين فيه شيفا على ناجا، والباب محروس بأسود بطراز خميري. النحت زخرفي مش تعبدي، وده جزء من غرابة المكان."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Baron_Empain_Palace"
+          ]
+        },
+        {
+          "text": {
+            "en": "Take the rooms in order. Basement for the servants, ground floor for receiving, dining and billiards, first floor for the four bedrooms and their balconies; the spiral stair and the elevator are the working parts worth noticing, because they were unusual in a Cairo house of the period.",
+            "ar": "خد الأوض بالترتيب. بدروم للخدم، وأرضي للاستقبال والسفرة والبلياردو، وأول لأربع أوض بشرفاتها؛ والسلم الحلزوني والأسانسير هما الأجزاء الشغالة اللي تستاهل نظرة، لأنهم كانوا حاجة غير عادية في بيت قاهري من الفترة دي."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/monuments/baron-empain-palace"
+          ]
+        },
+        {
+          "text": {
+            "en": "Finish on the roof. The panorama is the payoff and it is sold as its own ticket, so check the current position before you count on it; from up there the grid of Heliopolis and the reason for the site make sense together.",
+            "ar": "اختم بالسطح. البانوراما هي المكافأة وبتتباع بتذكرة لوحدها، فاسأل على الوضع الحالي قبل ما تعتمد عليها؛ من فوق شبكة شوارع مصر الجديدة وسبب اختيار المكان بيبقوا مفهومين مع بعض."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/monuments/baron-empain-palace"
+          ]
+        },
+        {
+          "text": {
+            "en": "The exhibition is about the suburb, not only the house. The palace now tells the story of Heliopolis, and the garden holds a restored tram car from the neighbourhood's own line along with cars of the kind that ran in Cairo in the twenties and thirties, which is the clearest picture of what the Baron was selling.",
+            "ar": "المعرض عن الضاحية مش عن البيت بس. القصر دلوقتي بيحكي تاريخ مصر الجديدة، والجنية فيها عربة ترام مرممة من خط الحي نفسه وعربيات من اللي كانت بتجري في القاهرة في العشرينات والتلاتينات، ودي أوضح صورة للحاجة اللي البارون كان بيبيعها."
+          },
+          "source_urls": [
+            "https://english.ahram.org.eg/News/373255.aspx"
+          ]
+        },
+        {
+          "text": {
+            "en": "Practical. It sits on El-Orouba street in the middle of Heliopolis, and it is ticketed with the roof as a separate ticket; hours and the visitor arrangements have changed more than once since the reopening, so confirm both before you go rather than trusting an old page.",
+            "ar": "عملي. القصر على شارع العروبة في قلب مصر الجديدة، وليه تذكرة والسطح بتذكرة تانية؛ المواعيد وترتيبات الزيارة اتغيرت أكتر من مرة من الافتتاح، فاتأكد من الاتنين قبل ما تروح بدل ما تعتمد على صفحة قديمة."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/monuments/baron-empain-palace"
           ]
         }
-      ],
-      "source_urls": [
-        "https://egymonuments.gov.eg/monuments/baron-empain-palace"
       ]
     },
     "nearby": {
@@ -32363,7 +32470,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-16",
     "photos": {
       "cairo-food-koshary": {
         "file": "cairo-food-koshary",
@@ -32401,6 +32508,12 @@
           "https://egymonuments.com/details/BaronEmpainPalace"
         ]
       }
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Baron_Empain_Palace": "Baron Empain Palace, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%88%D9%86_%D8%A5%D9%85%D8%A8%D8%A7%D9%86": "قصر البارون, Arabic Wikipedia",
+      "https://egymonuments.gov.eg/monuments/baron-empain-palace": "Ministry of Tourism and Antiquities, Baron Empain Palace",
+      "https://english.ahram.org.eg/News/373255.aspx": "Ahram Online, the 2020 reopening"
     }
   },
   "museum-islamic-art": {
