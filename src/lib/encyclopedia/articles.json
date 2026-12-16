@@ -27860,21 +27860,116 @@
   },
   "rhoda-nilometer": {
     "history": {
-      "en": "Commissioned by the Abbasid caliph al-Mutawakkil in 861, the Rawda Nilometer measured the annual Nile flood. Flood levels helped guide canal and dyke preparation and the assessment of agricultural taxation.",
-      "ar": "مقياس النيل بالروضة اتبنى بأمر الخليفة العباسي المتوكل سنة 861. كان بيقيس الفيضان السنوي، ومنسوب المية كان بيساعد في تجهيز الترع والجسور وتقدير الضرائب الزراعية.",
-      "items": [],
+      "en": "A building whose only job was to turn the river into a number: how high the flood had come, and therefore how much the country would eat and how much it would pay in tax. Nothing about it is decorative. It is a measuring instrument built in stone, and the whole state waited on the reading.",
+      "ar": "مبنى وظيفته الوحيدة إنه يحوّل النهر لرقم: الفيضان وصل لكام، وبالتالي البلد هتاكل كام وهتدفع كام ضرايب. مفيش فيه حاجة للزينة. ده جهاز قياس مبني بالحجر، والدولة كلها كانت مستنية القراية. وعشان كده هو من أقدم المباني اللي باقية من بعد الفتح العربي، ولسه واقف بنفس تخطيطه في مكانه على النيل. واللي بيميّزه إن القياس نفسه كان شغل دولة: اللي بيقيس واللي بيراقب واللي بيدفع كانوا كلهم واقفين على نفس الرقم، وده اللي خلى المكان يتبني بالحجر ويتفضل واقف.",
+      "sources": [
+        "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer",
+        "https://egymonuments.gov.eg/ar/monuments/rawda-island-nilometer",
+        "https://en.wikipedia.org/wiki/Nilometer",
+        "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D9%8A%D8%A7%D8%B3_%D8%A7%D9%84%D9%86%D9%8A%D9%84",
+        "https://en.wikipedia.org/wiki/Roda_Island"
+      ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer"
-      ]
-    },
-    "see": {
-      "en": "Details to look for, subject to the areas open during your visit.",
-      "ar": "تفاصيل تستاهل تشوفها، حسب الأجزاء المفتوحة وقت زيارتك.",
+        "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer",
+        "https://egymonuments.gov.eg/ar/monuments/rawda-island-nilometer",
+        "https://en.wikipedia.org/wiki/Nilometer",
+        "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D9%8A%D8%A7%D8%B3_%D8%A7%D9%84%D9%86%D9%8A%D9%84",
+        "https://en.wikipedia.org/wiki/Roda_Island"
+      ],
       "items": [
         {
           "text": {
-            "en": "The graduated octagonal marble column inside the measuring well.",
-            "ar": "العمود الرخام المثمّن وعلامات القياس جوّه البئر."
+            "en": "A nilometer measured the flood, and the flood decided the year. Too little water meant hunger and too much meant destruction, so the readings guided how dykes and canals were prepared and how the harvest was taxed. The English reference sets out the three designs in use, all calibrated in Egyptian cubits: a vertical column standing in the water, a stairway of steps down to the river with depth marks along the walls, and a deep well fed by a culvert from the bank. Rawda is the first kind, housed in an elaborate stone structure.",
+            "ar": "مقياس النيل كان بيقيس الفيضان، والفيضان هو اللي بيحدد السنة. مية قليلة معناها جوع ومية كتير معناها خراب، فالقراية كانت بتوجّه تجهيز الجسور والترع وتقدير ضريبة المحصول. المرجع الإنجليزي بيشرح تلات تصاميم كانت مستخدمة، كلها متعيرة بالذراع المصري: عمود رأسي واقف في المية، وسلم درج بينزل للنهر وعليه علامات العمق على الحيطة، وبئر عميقة بيوصلها مجرى من البر. والروضة من النوع الأول، جوّه مبنى حجر مشغول."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Nilometer",
+            "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer"
+          ]
+        },
+        {
+          "text": {
+            "en": "There was a nilometer on this island before the one standing now. The English reference on the island dates the first to 715, built by Usama ibn Zayd ibn Adi at the southern tip opposite the mouth of the Khalij canal during the reign of the Umayyad caliph Sulayman ibn Abd al-Malik, and says Maqrizi put its cost at 24,000 dirhams; it was rebuilt in the following year after its builder reported it dilapidated.",
+            "ar": "كان في مقياس على الجزيرة دي قبل اللي واقف دلوقتي. المرجع الإنجليزي عن الجزيرة بيحدد الأول بسنة 715، بناه أسامة بن زيد بن عدي على الطرف القبلي قصاد فم خليج أمير المؤمنين في عهد الخليفة الأموي سليمان بن عبد الملك، وبيقول إن المقريزي حسب تكلفته 24 ألف درهم؛ واتبنى تاني في السنة اللي بعدها بعد ما اللي بناه بلّغ إنه بقى متهالك."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Roda_Island",
+            "https://en.wikipedia.org/wiki/Nilometer"
+          ]
+        },
+        {
+          "text": {
+            "en": "The structure you see is the one the Abbasid caliph al-Mutawakkil ordered in 247 AH, 861 AD, and the ministry calls it the oldest building put up after the Arab conquest that survives in its original form. The references differ on who built it: the English reference names the astronomer al-Farghani as supervisor, sent from Baghdad, and says Ibn Khallikan gives Ahmad ibn Muhammad al-Hasib as the architect, with Creswell and Wiet arguing the two are the same man. Yaqut adds that al-Mutawakkil ordered the measuring taken away from the Christians and given to a man from Basra.",
+            "ar": "المبنى اللي قدامك هو اللي أمر بيه الخليفة العباسي المتوكل سنة 247 هجري، 861 ميلادي، والوزارة بتقول إنه أقدم مبنى اتبنى بعد الفتح العربي وفضل بنفس تخطيطه الأصلي. المراجع مش متفقين على مين اللي بناه: المرجع الإنجليزي بيسمي العالم الفلكي الفرغاني مشرف على البناء واتبعت من بغداد، وبيقول إن ابن خلكان بيسمي أحمد بن محمد الحاسب مهندس، وإن كريسول وفيت بيرجّحوا إنهم نفس الشخص. وياقوت بيضيف إن المتوكل أمر إن قياس النيل يتاخد من النصارى ويتسلم لواحد من البصرة."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer",
+            "https://en.wikipedia.org/wiki/Nilometer"
+          ]
+        },
+        {
+          "text": {
+            "en": "Ibn Tulun interfered with the inscription. The English reference dates his restoration to 872 to 873 and puts his spending at a thousand dinars, and records that al-Mutawakkil's name was removed from the Kufic inscription; Creswell is quoted saying there is little doubt Ibn Tulun had it taken out, and that he did not put his own name in its place, perhaps because he did not feel secure enough to do it.",
+            "ar": "ابن طولون تدخّل في النقش. المرجع الإنجليزي بيحدد ترميمه بسنتي 872 و873 وبيحط مصروفه بألف دينار، وبيذكر إن اسم المتوكل اتشال من النقش الكوفي؛ وبيستشهد بكريسول وهو بيقول إنه مفيش شك إن ابن طولون هو اللي شاله، وإنه ماحطّش اسمه هو مكانه، يمكن لأنه ماكانش حاسس إنه أمّن نفسه كفاية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Nilometer"
+          ]
+        },
+        {
+          "text": {
+            "en": "The readings had meaning at every level. The English reference records Amr ibn al-As reporting to the caliph Umar that fourteen cubits gave a sufficient harvest, sixteen an abundant one and seventeen the best of all, while eighteen meant a quarter of Egypt under water and usually plague, and it gives the Baghdad doctor Abd al-Latif al-Baghdadi the same scale a few centuries later, with the well left dry in the low years of 1201 and 1202. The ministry describes the other side of the reading: a seven-day celebration of the flood attended by the sultan and his senior officials, held from the medieval period to the end of the nineteenth century.",
+            "ar": "القراية كان لها معنى على كل المستويات. المرجع الإنجليزي بينقل عن عمرو بن العاص إنه كتب للخليفة عمر إن 14 ذراع محصول كفاية، و16 محصول كتير، و17 أحسن حاجة، و18 معناها ربع مصر تحت المية وغالبا وباء، وبيحط للطبيب البغدادي عبد اللطيف البغدادي نفس المقياس بعدها بكام قرن، والبئر فضل ناشف في سنين القلة 1201 و1202. والوزارة بتوصف الناحية التانية من القراية: احتفال سبع تيام بالفيضان بحضور السلطان وكبار المسؤولين، من العصور الوسطى لحد آخر القرن التسعتاشر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Nilometer",
+            "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the job ended. The English reference says the Aswan dams first cut the annual flood and then removed it, which left every nilometer without a purpose, and it records that draining and excavating the Rawda well began in 1937 under Kamil Bey Ghalib of the public works ministry. What is left is a monument on an island that is now an ordinary Cairo neighbourhood: the reference on the island calls it a bustling neighbourhood of Cairo, with the Manasterly Palace built in 1851 at the same southern tip on the ruins of an Ayyubid palace that stood near the nilometer.",
+            "ar": "وبعدها الشغل خلص. المرجع الإنجليزي بيقول إن سدود أسوان قلّلت الفيضان الأول وبعدها شالته، فكل مقاييس النيل بقت من غير وظيفة، وبيذكر إن تنشيف وحفر بئر الروضة بدأ سنة 1937 على إيد كامل بك غالب من وزارة الأشغال. اللي فضل أثر في جزيرة بقت حي قاهري عادي: المرجع بتاع الجزيرة بيوصفها بأنها حي مليان حركة في القاهرة، وقصر المانسترلي اتبنى سنة 1851 على نفس الطرف القبلي فوق أطلال قصر أيوبي كان جنب المقياس."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Nilometer",
+            "https://en.wikipedia.org/wiki/Roda_Island"
+          ]
+        }
+      ]
+    },
+    "see": {
+      "en": "You are looking at an instrument, not a monument: a well, a column with marks on it, and a stair that goes down to the water. Read it from the top before you go down, and look at the walls, because the decoration here is a set of numbers and a prayer about water.",
+      "ar": "اللي قدامك جهاز قياس مش أثر للفرجة: بئر وعمود عليه علامات وسلم بينزل للمية. اقرا المكان من فوق قبل ما تنزل، وبص على الحيطة، لأن الزينة هنا أرقام ودعاء عن المية.",
+      "sources": [
+        "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer",
+        "https://egymonuments.gov.eg/ar/monuments/rawda-island-nilometer",
+        "https://en.wikipedia.org/wiki/Nilometer",
+        "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D9%8A%D8%A7%D8%B3_%D8%A7%D9%84%D9%86%D9%8A%D9%84",
+        "https://en.wikipedia.org/wiki/Roda_Island"
+      ],
+      "source_urls": [
+        "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer",
+        "https://egymonuments.gov.eg/ar/monuments/rawda-island-nilometer",
+        "https://en.wikipedia.org/wiki/Nilometer",
+        "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D9%8A%D8%A7%D8%B3_%D8%A7%D9%84%D9%86%D9%8A%D9%84",
+        "https://en.wikipedia.org/wiki/Roda_Island"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start at the top and look down. The ministry describes a marble column, octagonal and nineteen cubits long, standing in the middle of a stone-lined well that is rectangular at the top and circular at the bottom; what you see from outside is the cover over the well, so the shaft is the thing to find.",
+            "ar": "ابدأ من فوق وبص لتحت. الوزارة بتوصف عمود رخام مثمّن طوله تسعتاشر ذراع، واقف في وسط بئر مبطنة بالحجر، قمتها مستطيلة وقاعها مستدير؛ واللي بتشوفه من بره هو الغطا بتاع البئر، فالعمود هو اللي تستاهل تدوّر عليه."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer",
+            "https://en.wikipedia.org/wiki/Nilometer"
+          ]
+        },
+        {
+          "text": {
+            "en": "Find the marks on the column. They are the instrument: graduations cut into the marble so that the height of the flood could be read as the water climbed the well, and they are what makes this a measuring device rather than a shaft.",
+            "ar": "دوّر على العلامات اللي على العمود. دي الجهاز نفسه: تدريجات محفورة في الرخام عشان يتقرا منسوب الفيضان وهو طالع في البئر، وهي اللي بتخلي المكان جهاز قياس مش مجرد بئر."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer"
@@ -27882,8 +27977,18 @@
         },
         {
           "text": {
-            "en": "Stone walls with inscriptions relating to water, vegetation and prosperity.",
-            "ar": "الحيطان الحجر والنقوش المرتبطة بالمية والنبات والخير."
+            "en": "Read the walls. The ministry says the well is carved with Qur'anic texts about water, vegetation and prosperity, which is the other half of what the building was for: the reading was a matter of the country's food and its taxes, and the walls say so.",
+            "ar": "اقرا الحيطة. الوزارة بتقول إن البئر منقوشة عليها آيات قرآنية عن المية والنبات والرخاء، ودي النص التاني من وظيفة المبنى: القراية كانت مرتبطة بأكل البلد وضرايبها، والحيطة بتقول كده."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer",
+            "https://egymonuments.gov.eg/ar/monuments/rawda-island-nilometer"
+          ]
+        },
+        {
+          "text": {
+            "en": "Take the stair down if it is open. A spiral stairway winds round the well to the bottom, which is how the reader got to the water and the marks; the ministry and the article's own visiting note both leave it open whether the stair is available on the day, so ask on site rather than planning on it.",
+            "ar": "انزل بالسلم لو مفتوح. في سلم حلزوني بيلف حوالين البئر لحد القاع، وده اللي كان بيوصّل اللي بيقيس للمية والعلامات؛ والوزارة وملاحظة الزيارة في المقال سايبين الموضوع مفتوح إن كان السلم متاح في اليوم، فاسأل في المكان بدل ما تعتمد عليه."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer"
@@ -27891,16 +27996,23 @@
         },
         {
           "text": {
-            "en": "The stair descending around the well; access is subject to site instructions.",
-            "ar": "السلم النازل حوالين البئر، حسب تعليمات وإتاحة المكان."
+            "en": "Look for the inscription and the missing name. The English reference records that al-Mutawakkil's name was cut out of the Kufic inscription, and that the ruler who removed it did not replace it with his own; the lettering on the structure is therefore part of the story, not background decoration.",
+            "ar": "دوّر على النقش والاسم الناقص. المرجع الإنجليزي بيذكر إن اسم المتوكل اتشال من النقش الكوفي، وإن اللي شاله ماحطّش اسمه مكانه؛ فالحروف اللي على المبنى جزء من الحكاية مش زينة في الخلفية."
           },
           "source_urls": [
+            "https://en.wikipedia.org/wiki/Nilometer"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then place it. The structure sits at the southern tip of Roda Island, an island neighbourhood inside Cairo's Old Cairo district in the middle of the Nile, with the Manasterly Palace next door and the churches of Old Cairo on the far bank; you reach it through a working residential quarter, not a museum park. Hours and tickets have their own published panel on this page, and the site has been through closures and works, so check the current position before you cross the river for it.",
+            "ar": "وبعدها حدد مكانك. المبنى على الطرف القبلي لجزيرة الروضة، وهي جزيرة سكنية جوه حي مصر القديمة في وسط النيل، وجنبها قصر المانسترلي وكنائس مصر القديمة على البر التاني؛ ووصلتك بتبقى من خلال حي سكني شغّال مش حديقة متحف. المواعيد والتذاكر ليها لوحة منشورة في الصفحة دي، والمكان عدّى بغلق وأعمال، فاسأل على الوضع الحالي قبل ما تعدّي النيل عشانه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Roda_Island",
             "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer"
           ]
         }
-      ],
-      "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer"
       ]
     },
     "nearby": {
@@ -28212,7 +28324,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-17",
     "photos": {
       "cairo-food-koshary": {
         "file": "cairo-food-koshary",
@@ -28249,6 +28361,13 @@
           "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer"
         ]
       }
+    },
+    "sourceLabels": {
+      "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer": "Ministry of Tourism and Antiquities, Rawda Island Nilometer",
+      "https://egymonuments.gov.eg/ar/monuments/rawda-island-nilometer": "مقياس النيل بالروضة, Arabic ministry page",
+      "https://en.wikipedia.org/wiki/Nilometer": "Nilometer, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D9%8A%D8%A7%D8%B3_%D8%A7%D9%84%D9%86%D9%8A%D9%84": "مقياس النيل, Arabic Wikipedia",
+      "https://en.wikipedia.org/wiki/Roda_Island": "Roda Island, English Wikipedia"
     }
   },
   "manial-palace": {
