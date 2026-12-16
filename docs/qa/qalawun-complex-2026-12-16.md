@@ -29,3 +29,6 @@ The stub had one line about a complex of 1284-1285 with a madrasa, mausoleum and
 
 ## Checks
 build, npm test 965 pass; live canonical fetch and live screenshots.
+
+## Follow-up, same day
+The Arabic first item read "قاعة كانت ملك السيدة الملك سُت الملك", which stacks two honorifics on the name. It now reads "قاعة كانت ملك سُت الملك بنت الخليفة العزيز".
