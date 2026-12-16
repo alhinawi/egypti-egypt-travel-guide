@@ -12957,47 +12957,177 @@
   },
   "bayt-al-suhaymi": {
     "history": {
-      "en": "The house in Darb al-Asfar joins an earlier section founded in 1648 with a later addition from 1796. It takes its name from its last resident, Shaykh Muhammad Amin al-Suhaymi, an al-Azhar scholar.",
-      "ar": "البيت في الدرب الأصفر بيجمع جزء أقدم اتبنى سنة 1648 مع إضافة من سنة 1796. واخد اسمه من آخر ساكن ليه، الشيخ محمد أمين السحيمي، أحد علماء الأزهر.",
-      "items": [],
+      "en": "A house that shows how a well-off Cairene family handled the two things this city makes hard, privacy and heat, using wood, water and the shape of the building itself. It survived because it kept being lived in and then kept being used, and it is still in use, which is why it is worth walking through rather than past.",
+      "ar": "بيت بيوضّح إزاي عيلة قاهرية ميسورة كانت بتتعامل مع حاجتين المدينة دي بتصعّبهم، الخصوصية والحر، بالخشب والماية وشكل المبنى نفسه. البيت فضل واقف لأنه فضل مسكون وبعدها فضل مستخدم، ولسه مستخدم لحد النهارده، وعشان كده يستاهل تدخله وتلف فيه مش تعدّي عليه. واللي بيميّزه إن الحلول اللي فيه مش زينة، دي حاجات اتعملت عشان تشتغل، ولسه باين منها إزاي كانت بتشتغل وسط البيت.",
+      "sources": [
+        "https://egymonuments.gov.eg/en/monuments/bayt-al-suhaymi-house-of-suhaymi",
+        "https://egymonuments.gov.eg/ar/monuments/bayt-al-suhaymi-house-of-suhaymi",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D8%B3%D8%AD%D9%8A%D9%85%D9%8A",
+        "https://en.wikipedia.org/wiki/Bayt_al_Suhaymi",
+        "https://www.archnet.org/sites/2195",
+        "https://dailynewsegypt.com/2023/08/01/bayt-al-suhaymi-all-you-need-to-know-about-cairos-unique-heritage-site/",
+        "https://www.cairo.gov.eg/en/culture/cultural-destinations/culture-houses-and-palaces/el-suhaymi-house/"
+      ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/bayt-al-suhaymi-house-of-suhaymi"
-      ]
-    },
-    "see": {
-      "en": "Architectural details worth looking for, subject to current visitor access.",
-      "ar": "تفاصيل معمارية تستاهل تبص عليها، حسب إتاحة الزيارة الحالية.",
+        "https://egymonuments.gov.eg/en/monuments/bayt-al-suhaymi-house-of-suhaymi",
+        "https://egymonuments.gov.eg/ar/monuments/bayt-al-suhaymi-house-of-suhaymi",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D8%B3%D8%AD%D9%8A%D9%85%D9%8A",
+        "https://en.wikipedia.org/wiki/Bayt_al_Suhaymi",
+        "https://www.archnet.org/sites/2195",
+        "https://dailynewsegypt.com/2023/08/01/bayt-al-suhaymi-all-you-need-to-know-about-cairos-unique-heritage-site/",
+        "https://www.cairo.gov.eg/en/culture/cultural-destinations/culture-houses-and-palaces/el-suhaymi-house/"
+      ],
       "items": [
         {
           "text": {
-            "en": "The courtyard and façades fitted with wooden mashrabiyya screens.",
-            "ar": "الفناء والواجهات اللي فيها المشربيات الخشب."
+            "en": "The house stands in Darb al-Asfar, a lane off Al-Muizz Street in al-Gamaliyya, in the part of the old city the English reference calls a very prestigious and expensive address. Shaykh Abd al-Wahhab al-Tablawi built the first, southern section in 1058 AH, 1648 AD, and the Arabic reference says the date was written on a wooden beam on one of the walls, which is how it is still known.",
+            "ar": "البيت في حارة الدرب الأصفر، حارة فرعية من شارع المعز في الجمالية، في الجزء اللي المرجع الإنجليزي بيوصفه بأنه عنوان مرموق وغالي في القاهرة القديمة. الشيخ عبد الوهاب الطبلاوي بنى القسم الأول القبلي سنة 1058 هجري، 1648 ميلادي، والمرجع العربي بيقول إن التاريخ مكتوب على طراز خشبي على حيطة من حيطان البيت، وده اللي خلاه معروف لحد النهارده."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/bayt-al-suhaymi-house-of-suhaymi"
+            "https://egymonuments.gov.eg/en/monuments/bayt-al-suhaymi-house-of-suhaymi",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D8%B3%D8%AD%D9%8A%D9%85%D9%8A",
+            "https://en.wikipedia.org/wiki/Bayt_al_Suhaymi"
           ]
         },
         {
           "text": {
-            "en": "The maqad, or seated balcony, and the reception hall.",
-            "ar": "المقعد، أو البلكونة المخصصة للقعدة، وقاعة الاستقبال."
+            "en": "Haj Ismail Shalaby built the second, northern section and joined it to the first so the two became one house. The ministry, the Cairo governorate portal and a 2023 Daily News Egypt feature date that section to 1211 AH, 1796 AD; the Arabic reference gives 1797.",
+            "ar": "الحاج إسماعيل شلبي بنى القسم الثاني البحري ووصله بالأول فبقوا بيت واحد. الوزارة وبوابة محافظة القاهرة وموضوع في ديلي نيوز إيجيبت سنة 2023 بيحددوا القسم ده بسنة 1211 هجري، 1796 ميلادي؛ والمرجع العربي بيقول 1797."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/bayt-al-suhaymi-house-of-suhaymi"
+            "https://egymonuments.gov.eg/en/monuments/bayt-al-suhaymi-house-of-suhaymi",
+            "https://www.cairo.gov.eg/en/culture/cultural-destinations/culture-houses-and-palaces/el-suhaymi-house/",
+            "https://dailynewsegypt.com/2023/08/01/bayt-al-suhaymi-all-you-need-to-know-about-cairos-unique-heritage-site/",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D8%B3%D8%AD%D9%8A%D9%85%D9%8A"
           ]
         },
         {
           "text": {
-            "en": "The household water and service features described by the ministry, including wells and surviving waterwheel gear.",
-            "ar": "عناصر المية والخدمات المنزلية اللي بتذكرها الوزارة، ومنها الآبار والتروس الباقية من الساقية."
+            "en": "The house carries the name of the scholar who lived in it last, and the references do not name the same man. The ministry gives Shaykh Muhammad Amin al-Suhaymi, a senior al-Azhar scholar and the shaykh of the Turkish riwaq in the Ottoman period. The Cairo governorate portal and Daily News Egypt give Sheikh Shihab al-Din Ahmad al-Suhaymi, who the portal says bought the house in 1228 AH, 1813 AD, while the English reference puts a purchase by Sheikh Ahmed al-Suhaymi in 1796. Both names are given here rather than one being picked.",
+            "ar": "البيت شايل اسم العالم اللي سكنه آخر واحد، والمراجع مش بتقول نفس الرجل. الوزارة بتقول الشيخ محمد أمين السحيمي، من كبار علماء الأزهر وشيخ رواق الأتراك في العصر العثماني. بوابة محافظة القاهرة وديلي نيوز إيجيبت بيقولوا الشيخ شهاب الدين أحمد السحيمي، والبوابة بتقول إنه اشترى البيت سنة 1228 هجري، 1813 ميلادي، والمرجع الإنجليزي بيحط شراء الشيخ أحمد السحيمي في 1796. الاتنين مكتوبين هنا بدل ما واحد يتختار."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/bayt-al-suhaymi-house-of-suhaymi"
+            "https://egymonuments.gov.eg/en/monuments/bayt-al-suhaymi-house-of-suhaymi",
+            "https://www.cairo.gov.eg/en/culture/cultural-destinations/culture-houses-and-palaces/el-suhaymi-house/",
+            "https://dailynewsegypt.com/2023/08/01/bayt-al-suhaymi-all-you-need-to-know-about-cairos-unique-heritage-site/",
+            "https://en.wikipedia.org/wiki/Bayt_al_Suhaymi"
+          ]
+        },
+        {
+          "text": {
+            "en": "In 1349 AH, 1931 AD, the Suhaymi heirs sold the house to the Committee for the Preservation of Arab Antiquities for six thousand pounds, which is where its life as a protected monument begins; the ministry and the Arabic reference give the same sum.",
+            "ar": "في 1349 هجري، 1931 ميلادي، ورثة السحيمي باعوا البيت للجنة حفظ الآثار العربية بستة آلاف جنيه، ومن هنا بدأت حياته أثر محمي؛ الوزارة والمرجع العربي بيدوا نفس المبلغ."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/bayt-al-suhaymi-house-of-suhaymi",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D8%B3%D8%AD%D9%8A%D9%85%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "The restoration ran from 1996 to 2000 as a five-year project of documentation, restoration and development that covered the lane and not only the house, on a grant from the Arab Fund for Economic Development. The Arabic reference puts the cost at ten million pounds and names Dr Asaad Nadim as head of the project, and the English reference lists the Mostafa Ga'afar, Sabil Qitas and Kharazaty houses as part of the same complex.",
+            "ar": "الترميم اشتغل من 1996 إلى 2000 كمشروع خمس سنين للتوثيق والترميم والتنمية شمل الحارة مش البيت بس، وبمنحة من الصندوق العربي للإنماء الاقتصادي. المرجع العربي بيحط التكلفة عشرة ملايين جنيه وبيسمي الدكتور أسعد نديم رئيس المشروع، والمرجع الإنجليزي بيذكر بيوت مصطفى جعفر وسبيل قيطاس والخرزاتي كجزء من نفس المجموعة."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D8%B3%D8%AD%D9%8A%D9%85%D9%8A",
+            "https://en.wikipedia.org/wiki/Bayt_al_Suhaymi"
+          ]
+        },
+        {
+          "text": {
+            "en": "After the restoration the house was turned into a centre for artistic creativity under the Cultural Development Fund, and it has been used since as an open museum of Islamic architectural arts and as a place to perform: music troupes, the Aragouz puppet, shadow play, with workshops for young people, and the Sunday shows the Arabic reference describes. Programmes change, so check what is on rather than counting on a particular performance.",
+            "ar": "بعد الترميم البيت اتحول لمركز للإبداع الفني تابع لصندوق التنمية الثقافية، ومن ساعتها بيتستخدم كمتحف مفتوح لفنون العمارة الإسلامية وكمكان للعرض: فرق موسيقى والأراجوز وخيال الظل، مع ورش للشباب، وعروض يوم الأحد المرجع العربي بيذكرها. البرامج بتتغير، فاسأل على اللي شغال بدل ما تعتمد على عرض معين."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D8%B3%D8%AD%D9%8A%D9%85%D9%8A",
+            "https://dailynewsegypt.com/2023/08/01/bayt-al-suhaymi-all-you-need-to-know-about-cairos-unique-heritage-site/"
           ]
         }
+      ]
+    },
+    "see": {
+      "en": "The house is a set of answers to heat and to being seen, and both are built in wood and water. Come in through the passage, stop in the courtyard, then go up, because the rooms above are where the answers get cleverest.",
+      "ar": "البيت مجموعة حلول للحر ولنظرة الناس، والاتنين مبنيين في الخشب والماية. ادخل من المجاز، قف في الصحن، وبعدها اطلع فوق، لأن الأوض اللي فوق هي اللي فيها الحلول الأشطر.",
+      "sources": [
+        "https://egymonuments.gov.eg/en/monuments/bayt-al-suhaymi-house-of-suhaymi",
+        "https://egymonuments.gov.eg/ar/monuments/bayt-al-suhaymi-house-of-suhaymi",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D8%B3%D8%AD%D9%8A%D9%85%D9%8A",
+        "https://en.wikipedia.org/wiki/Bayt_al_Suhaymi",
+        "https://www.archnet.org/sites/2195",
+        "https://dailynewsegypt.com/2023/08/01/bayt-al-suhaymi-all-you-need-to-know-about-cairos-unique-heritage-site/",
+        "https://www.cairo.gov.eg/en/culture/cultural-destinations/culture-houses-and-palaces/el-suhaymi-house/"
       ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/bayt-al-suhaymi-house-of-suhaymi"
+        "https://egymonuments.gov.eg/en/monuments/bayt-al-suhaymi-house-of-suhaymi",
+        "https://egymonuments.gov.eg/ar/monuments/bayt-al-suhaymi-house-of-suhaymi",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D8%B3%D8%AD%D9%8A%D9%85%D9%8A",
+        "https://en.wikipedia.org/wiki/Bayt_al_Suhaymi",
+        "https://www.archnet.org/sites/2195",
+        "https://dailynewsegypt.com/2023/08/01/bayt-al-suhaymi-all-you-need-to-know-about-cairos-unique-heritage-site/",
+        "https://www.cairo.gov.eg/en/culture/cultural-destinations/culture-houses-and-palaces/el-suhaymi-house/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Come in through the passage, not the street. A bent entrance leads from the lane into the courtyard, and the courtyard is the house's first machine: a planted open space that holds the cool of the night and gives it back to the rooms through the day. The front courtyard was the garden, with a takhtabush, a raised wooden bench, in the middle, and two trees the Arabic reference says were planted when the house was built, an olive and a sidr.",
+            "ar": "ادخل من المجاز مش من الشارع. مدخل مايل بيوصلك من الحارة للصحن، والصحن أول ماكينة في البيت: فضاء مفتوح مزروع بيحفظ برودة الليل ويرجّعها للأوض في النهار. الصحن الأمامي كان الجنية، وفي وسطه التختبوش، دكة خشب عالية، وشجرتين المرجع العربي بيقول إنهم اتزرعوا وقت بناء البيت، زيتونة وسدرة."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D8%B3%D8%AD%D9%8A%D9%85%D9%8A",
+            "https://www.archnet.org/sites/2195"
+          ]
+        },
+        {
+          "text": {
+            "en": "Read the screens. The façades are covered in mashrabiyya, the turned-wood lattice windows, and they do two jobs at once: they let air through and they let the household look out without being seen. Archnet is specific about the second: the private upper section of the house overlooks the courtyard through screens, so the women of the household could watch what went on below without the guests seeing them.",
+            "ar": "اقرا المشربيات. الواجهات مليانة مشربيات، شبابيك من الخشب المشغول بالخرط، وبتعمل شغلتين مع بعض: بتدخّل الهوا وبتخلي أهل البيت يبصوا من غير ما حد يشوفهم. أركنت بيشرح التانية بالتفصيل: القسم العلوي الخاص بيطل على الصحن من ورا المشربيات، عشان ستات البيت يشوفوا اللي بيحصل تحت من غير ما الضيوف يشوفوهم."
+          },
+          "source_urls": [
+            "https://www.archnet.org/sites/2195",
+            "https://egymonuments.gov.eg/en/monuments/bayt-al-suhaymi-house-of-suhaymi"
+          ]
+        },
+        {
+          "text": {
+            "en": "The ground floor is a sequence of reception spaces with different jobs at different hours. Archnet has the timetable: the takhtabush, open to the courtyard, was the cool place to sit and do business in the morning; the maq'ad, the loggia on the floor above, faces north to catch the prevailing wind and was used in the evening; the qa'a was the formal indoor hall, and it could be heated in winter.",
+            "ar": "الدور الأرضي سلسلة قاعات استقبال لكل واحدة شغل في وقت مختلف. أركنت عنده الجدول: التختبوش، المفتوح على الصحن، كان المكان البارد للقعدة والشغل الصبح؛ والمقعد، البلكونة اللي فوق، وشه على الشمال عشان ياخد الهوا الغالب وكان للقعدة بالليل؛ والقاعة كانت قاعة الاستقبال الرسمية من جوه، وكان ممكن تتدفى في الشتا."
+          },
+          "source_urls": [
+            "https://www.archnet.org/sites/2195"
+          ]
+        },
+        {
+          "text": {
+            "en": "Look up in the qa'a. The middle of the hall is sunk below the two iwans and paved in coloured marble, the ceiling is painted wood, and a band of inscription runs round the walls with verses from Nahj al-Burda. Above the middle sits a small wooden dome pierced with openings, the shukhsheikha, which lets hot air out and light in; Archnet adds the rest of the cooling system, a fountain below the opening and a malqaf, a wind catcher, that pushes cool air into the inner rooms.",
+            "ar": "بص لفوق في القاعة. وسط القاعة أوطى من الإيوانين ومفروش رخام ملوّن، والسقف خشب مرسوم، وحوالين الحيطة شريط كتابة فيه أبيات من نهج البردة. وفوق الوسط قبة خشب صغيرة فيها فتحات، الشخشيخة، بتطلّع الهوا السخن وتدخّل النور؛ وأركنت بيضيف باقي نظام التبريد: فسقية تحت الفتحة وملقف بيزق الهوا البارد لجوّه الأوض."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D8%B3%D8%AD%D9%8A%D9%85%D9%8A",
+            "https://www.archnet.org/sites/2195"
+          ]
+        },
+        {
+          "text": {
+            "en": "The back courtyard is the working half. It held a water basin, a saqiya whose wooden gear the ministry says still survives, and a grain mill turned by a bull, with pottery and stone jars for storing grain; the ministry counts three wells serving the house. Inside are the pieces that make it a household rather than a hall: the traditional bath with a domed ceiling pierced by openings of coloured glass, a stove for heating water and a basin cut from a single block of marble, and the birthing chair.",
+            "ar": "الصحن الخلفي هو النص الشغّال. فيه حوض مية وساقية الوزارة بتقول إن ترسها الخشبي لسه موجود، وطاحونة حبوب بتدار بثور، مع أواني فخار وحجر لتخزين الحبوب؛ والوزارة بتعدّ تلات آبار بتخدم البيت. ومن جوه الحاجات اللي بتخليه بيت مش قاعة: الحمام التقليدي بسقف مقبب فيه فتحات من زجاج ملوّن، وموقد لتسخين المية وحوض منحوت من قطعة رخام واحدة، وكرسي الولادة."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/bayt-al-suhaymi-house-of-suhaymi",
+            "https://egymonuments.gov.eg/ar/monuments/bayt-al-suhaymi-house-of-suhaymi",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D8%B3%D8%AD%D9%8A%D9%85%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then go up and then out. The upper floor belongs to the family and has its own stair from the courtyard, with rooms full of mashrabiyya windows and no beds, because the household slept on mattresses; one room in the northern section is lined in blue tiles and was used for preparing food. Outside the door the lane is a working street in al-Gamaliyya, not a museum forecourt: the house covers about half a feddan in the middle of a packed residential quarter a few minutes from Bab al-Nasr, so you arrive through the life of the neighbourhood. Hours, tickets and evening programmes have changed over the years, so check the current position before you set out.",
+            "ar": "وبعدها اطلع فوق وبعدين اطلع بره. الدور العلوي بتاع العيلة وليه سلم لوحده من الصحن، وفيه أوض مليانة مشربيات ومن غير سراير، لأن أهل البيت كانوا بيناموا على مرتبات؛ وأودة في القسم البحري حوائطها مكسية بلاط أزرق وكانت لتحضير الأكل. وبره الباب الحارة شارع شغّال في الجمالية، مش ساحة متحف: البيت على حوالي نص فدان في وسط حي سكني مزحوم وعلى دقايق من باب النصر، فوصلتك بتبقى من خلال حياة الحي. المواعيد والتذاكر وبرامج الليل اتغيرت على مدى السنين، فاسأل على الوضع الحالي قبل ما تنزل."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D8%B3%D8%AD%D9%8A%D9%85%D9%8A",
+            "https://egymonuments.gov.eg/en/monuments/bayt-al-suhaymi-house-of-suhaymi",
+            "https://www.cairo.gov.eg/en/culture/cultural-destinations/culture-houses-and-palaces/el-suhaymi-house/"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -13226,7 +13356,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-16",
     "photos": {
       "khan-photo-3": {
         "file": "khan-photo-3",
@@ -13421,7 +13551,16 @@
           "https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security"
         ]
       }
-    ]
+    ],
+    "sourceLabels": {
+      "https://egymonuments.gov.eg/en/monuments/bayt-al-suhaymi-house-of-suhaymi": "Ministry of Tourism and Antiquities, Bayt al-Suhaymi",
+      "https://egymonuments.gov.eg/ar/monuments/bayt-al-suhaymi-house-of-suhaymi": "وزارة السياحة والآثار، بيت السحيمي",
+      "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D8%B3%D8%AD%D9%8A%D9%85%D9%8A": "بيت السحيمي، ويكيبيديا العربية",
+      "https://en.wikipedia.org/wiki/Bayt_al_Suhaymi": "Bayt al-Suhaymi, English Wikipedia",
+      "https://www.archnet.org/sites/2195": "Archnet, Bayt al-Suhaymi",
+      "https://dailynewsegypt.com/2023/08/01/bayt-al-suhaymi-all-you-need-to-know-about-cairos-unique-heritage-site/": "Daily News Egypt, 1 August 2023",
+      "https://www.cairo.gov.eg/en/culture/cultural-destinations/culture-houses-and-palaces/el-suhaymi-house/": "Cairo Governorate portal, El-Suhaymi House"
+    }
   },
   "bab-al-futuh": {
     "history": {
