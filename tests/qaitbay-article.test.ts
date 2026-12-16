@@ -1,0 +1,71 @@
+import{test}from'node:test';import assert from'node:assert/strict';import articles from'../src/lib/encyclopedia/articles.json';import profiles from'../src/lib/encyclopedia/governorate-profiles.json';
+const a=(articles as any)['qaitbay'];
+const itemTexts=(k:string)=>a[k].items.map((i:any)=>i.text.en).join(' ');
+const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar;
+
+test('the Qaitbay history runs from the lighthouse to the restorations',()=>{
+  assert.equal(a.history.items.length,6);
+  const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
+  for(const s of['882 ah','1477','1303','1323','qagmas al-eshaqy','hundred thousand gold dinars','qansuh al-ghuri','1798','1805','11 july 1882','cassas','1984','2003','seventy buildings','rosetta'])assert.ok(t.includes(s),'history copy misses '+s);
+  assert.ok(a.history.ar.length>350,'Arabic history lead is thin');
+});
+
+test('the Qaitbay leads carry no years, so the items own the timeline',()=>{
+  for(const s of[a.history.en,a.history.ar,a.see.en,a.see.ar])assert.doesNotMatch(s,/\b1[6-9]\d\d\b|\b20\d\d\b/);
+});
+
+test('the history lead does not retell the item facts',()=>{
+  assert.doesNotMatch(a.history.en,/Memphis|Qagmas|Qansuh|Napoleon|Muhammad Ali|Cassas|Timonium|Antirhodos/i);
+});
+
+test('every history and see item is bilingual and sourced to https',()=>{
+  for(const k of['history','see']){
+    for(const i of a[k].items){
+      assert.ok(i.text.en&&i.text.ar&&i.text.en.length>80&&i.text.ar.length>80,k+' item is thin');
+      assert.ok(Array.isArray(i.source_urls)&&i.source_urls.length>=1);
+      assert.ok(i.source_urls.every((u:string)=>u.startsWith('https://')));
+    }
+  }
+});
+
+test('the fort is described by its measurements and its rooms',()=>{
+  const see=itemTexts('see');
+  for(const s of['17,550 square metres','30 metre side','17 metres of height','4.5 metres thick','sultan\u2019s seat'.replace('\u2019',"'"),'bread oven','grain mill'])assert.ok(see.includes(s),'see copy misses '+s);
+  assert.match(a.see.en,/best place in Alexandria/);
+  assert.match(arAll('see'),/قلعة مملوكية/);
+});
+
+test('the visitor centre and the harbour are both in the see copy',()=>{
+  const see=itemTexts('see');
+  for(const s of['Études Alexandrines','visitor centre','Timonium','Antirhodos','shipyards','eastern harbour'])assert.ok(see.includes(s),'see copy misses '+s);
+});
+
+test('no prices or hours are stated as current',()=>{
+  const see=itemTexts('see');
+  assert.match(see,/Check the current position/i);
+  assert.doesNotMatch(see,/EGP|ticket price|opening hours|entrance fee|per person|\d\d:\d\d/i);
+});
+
+test('the Arabic copy is clean of Latin, hyphen ranges, tatweel and foreign letters',()=>{
+  const all=[arAll('history'),arAll('see')].join(' ');
+  assert.doesNotMatch(all,/[A-Za-z]{1,}/);
+  assert.doesNotMatch(all,/\d-\d/);
+  assert.doesNotMatch(all,/ـ/);
+  assert.doesNotMatch(all,/[\u06a9\u06cc\u06af]/);
+  assert.doesNotMatch(all,/[٠-٩]/);
+});
+
+test('the Alexandria profile carries the see lead for the citadel',()=>{
+  const kp=(profiles as any)['alexandria'].key_places.find((x:any)=>x.place_id==='citadel-of-qaitbay');
+  assert.ok(kp);
+  for(const lang of ['en','ar'] as const){
+    assert.ok(kp.summary[lang].length>=90);
+    assert.ok(a.see[lang].includes(kp.summary[lang]));
+  }
+  assert.ok(kp.summary.sources.length>=1);
+  assert.ok(kp.summary.sources.every((u:string)=>u.startsWith('https://')));
+});
+
+test('reviewedAt records this pass',()=>{
+  assert.equal(a.reviewedAt,'2026-12-16');
+});

@@ -1438,11 +1438,13 @@
           "precision_note": "Encyclopedia map point, not necessarily an entrance or routing destination."
         },
         "summary": {
-          "en": "A fifteenth-century fortress overlooking Alexandria's Eastern Harbour.",
-          "ar": "قلعة من القرن الخامس عشر بتطل على المينا الشرقي في إسكندرية.",
+          "en": "A Mamluk fortress on the rock where the lighthouse stood, with walls you can walk, a tower you can climb and a working harbour in front of it. It is the best place in Alexandria to see the ancient port and the medieval one at the same time.",
+          "ar": "قلعة مملوكية على الصخر اللي كانت عليه المنارة، بأسوار تمشي عليها وبرج تطلع فوقه ومينا شغال قدامك. أحسن مكان في إسكندرية تشوف فيه المينا القديم والمينا الوسيط في نفس اللحظة.",
           "sources": [
             "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay",
-            "https://www.experienceegypt.eg/en/city/27/alexandria"
+            "https://www.experienceegypt.eg/en/city/27/alexandria",
+            "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%8A",
+            "https://egymonuments.gov.eg/en/monuments/qaitbay-fort"
           ]
         }
       },

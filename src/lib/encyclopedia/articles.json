@@ -3440,11 +3440,77 @@
   },
   "qaitbay": {
     "see": {
-      "ar": "قلعة من القرن الخامس عشر بتطل على المينا الشرقي في إسكندرية.",
-      "en": "A fifteenth-century fortress overlooking Alexandria's Eastern Harbour.",
+      "en": "A Mamluk fortress on the rock where the lighthouse stood, with walls you can walk, a tower you can climb and a working harbour in front of it. It is the best place in Alexandria to see the ancient port and the medieval one at the same time.",
+      "ar": "قلعة مملوكية على الصخر اللي كانت عليه المنارة، بأسوار تمشي عليها وبرج تطلع فوقه ومينا شغال قدامك. أحسن مكان في إسكندرية تشوف فيه المينا القديم والمينا الوسيط في نفس اللحظة.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay",
+        "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%8A",
+        "https://egymonuments.gov.eg/en/monuments/qaitbay-fort",
+        "https://egymonuments.gov.eg/ar/news/opening-of-the-qaitbay-citadel-visitor-center-in-alexandria"
+      ],
       "source_urls": [
         "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay",
-        "https://www.experienceegypt.eg/en/city/27/alexandria"
+        "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%8A",
+        "https://egymonuments.gov.eg/en/monuments/qaitbay-fort",
+        "https://egymonuments.gov.eg/ar/news/opening-of-the-qaitbay-citadel-visitor-center-in-alexandria"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start outside. The fort takes its shape from the rock: an outer wall with towers on all four sides, an inner wall around the courtyard holding barracks and stores, and the main tower at the northwest corner, square, three floors, with half-round towers at its corners carrying projecting balconies. The ministry gives the walled area as about 17,550 square metres; the Arabic reference gives the main tower a 30 metre side, 17 metres of height and walls 4.5 metres thick.",
+            "ar": "ابدأ من بره. القلعة واخدة شكلها من الصخر: سور خارجي بأبراج على الجهات الأربع، وسور داخلي حوالين الفناء فيه ثكنات ومخازن، والبرج الرئيسي في الركن الشمالي الغربي، مربع وتلات طوابق، وفي أركانه أبراج نص دايرة بشرفات بارزة. الوزارة بتحط المساحة المسوّرة بحوالي 17,550 متر مربع، والمرجع العربي بيقول إن ضلع البرج الرئيسي 30 متر وارتفاعه 17 متر وسُمك الأسوار 4.5 متر."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/qaitbay-fort",
+            "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "Climb the tower. The first floor holds the fort's mosque, a courtyard and four rooms with passages cut for the defenders, its minaret long since collapsed. The second floor is halls and rooms; the third holds the sultan's seat, a vaulted room where he sat to watch ships a day's sail out, with a bread oven and a grain mill alongside for the garrison.",
+            "ar": "اطلع البرج. الطابق الأول فيه جامع القلعة، فناء وأربع حجرات وممرات دفاع، ومنارته وقعت من زمان. الطابق التاني قاعات وحجرات، والتالت فيه مقعد السلطان قايتباي، قبة متقاطعة كان بيقعد تحتها يشوف السفن على مسيرة يوم من إسكندرية، وجنبها فرن للعيش وطاحونة للغلال للعساكر."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "Look at the water from the top, then read what is under it. The visitor centre inside one of the main tower's halls, set up with the French Centre d'Études Alexandrines, explains the royal port, the Timonium, the island of Antirhodos, the quays and the shipyards, on bilingual panels with a film about the old lighthouse site. The English reference also describes the fort as converted into a maritime museum.",
+            "ar": "بص على المية من فوق، وبعدها اقرا اللي تحتها. مركز الزوار اللي اتفتح في قاعة من قاعات البرج الرئيسي، بالتعاون مع المركز الفرنسي للدراسات السكندرية، بيشرح المينا الملكي ومبنى التيمونيوم وجزيرة أنترودوس والأرصفة وأحواض بناء السفن، بلوحات عربي وإنجليزي وفيلم عن موقع الفنار القديم. المرجع الإنجليزي كمان بيوصف القلعة كمتحف بحري."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/ar/news/opening-of-the-qaitbay-citadel-visitor-center-in-alexandria",
+            "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay"
+          ]
+        },
+        {
+          "text": {
+            "en": "The harbour in front is working water. The fort stands at the mouth of the eastern harbour, and the fishing boats and the corniche traffic are the newest layer on the same water the lighthouse once guided in.",
+            "ar": "المينا اللي قدامك شغالة. القلعة واقفة على فم المينا الشرقي، ومراكب الصيد والكورنيش هما أحدث طبقة على نفس المية اللي كان الفنار بيهديها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay"
+          ]
+        },
+        {
+          "text": {
+            "en": "Prepare for the sun. Almost all of the visit is outdoors, so carry water and sun protection; the tower is the only real shade, and in summer the walls are punishing in the middle of the day.",
+            "ar": "جهز نفسك للشمس. أغلب الزيارة بره في الهوا، فخد مية وحماية من الشمس، والبرج هو الظل الحقيقي الوحيد، وفي الصيف الأسوار بتبقى قاسية في نص النهار."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/qaitbay-fort"
+          ]
+        },
+        {
+          "text": {
+            "en": "Check the current position before you go. The site is ticketed and keeps its own hours, both of which change, so confirm them rather than planning around a figure from an old page. Weekends and holidays bring school groups and long queues at the gate.",
+            "ar": "اتأكد من الوضع الحالي قبل ما تروح. الموقع متذاكر وليه مواعيد، والاتنين بيتغيروا، فاسأل عليهم بدل ما تخطط على رقم من صفحة قديمة. الويكند والأعياد بيجيبوا رحلات مدرسية وطوابير طويلة على البوابة."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/qaitbay-fort"
+          ]
+        }
       ]
     },
     "wear": [
@@ -3556,7 +3622,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/AlexandriaNouzha_62318.csv"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-16",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
@@ -3584,10 +3650,81 @@
       }
     ],
     "history": {
-      "en": "Sultan Qaitbay built this coastal fortress between 1477 and 1479. Its position on the Pharos headland guarded the entrance to Alexandria's harbor, reflecting the city's long maritime role.",
-      "ar": "السلطان قايتباي بنى القلعة الساحلية بين 1477 و1479. موقعها على طرف فاروس كان لحماية مدخل مينا إسكندرية، وبيوضح ارتباط المدينة الطويل بالبحر.",
+      "en": "A Mamluk fortress standing on the rock where the ancient lighthouse stood, built to watch the mouth of the harbour and still the most complete piece of medieval military building on this coast. What makes it worth the walk is that one site carries three Alexandrias at once, and you can see all three from the top of the tower.",
+      "ar": "قلعة مملوكية واقفة على الصخر اللي كانت عليه منارة الإسكندرية القديمة، اتبنت عشان تراقب فم المينا ولسه أكمل بناء عسكري من العصور الوسطى على الساحل ده. اللي بيخليها تستاهل المشوار إن المكان الواحد شايل تلات إسكندرية مع بعض: المينا البطلمي، ودولة المماليك، والبحر اللي بنشوفه النهارده. وهي مش أثر مقفول ورا حبل، دي مبنى عسكري لسه واقف بحجره وشروخه ومداخله الضيقة.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay"
+        "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay",
+        "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%8A",
+        "https://egymonuments.gov.eg/en/monuments/qaitbay-fort",
+        "https://egymonuments.gov.eg/ar/news/opening-of-the-qaitbay-citadel-visitor-center-in-alexandria"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay",
+        "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%8A",
+        "https://egymonuments.gov.eg/en/monuments/qaitbay-fort",
+        "https://egymonuments.gov.eg/ar/news/opening-of-the-qaitbay-citadel-visitor-center-in-alexandria"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The fort replaced a ruin. The lighthouse of Alexandria, one of the seven wonders, lost part of its octagon to an earthquake in the eleventh century and was finished off by two more, in 1303 and 1323; the base survived and served as a watchtower with a small mosque on top. Sultan al-Ashraf Qaitbay visited the site in 882 AH, which is 1477, and ordered a fortress built on the old foundations. The work took about two years and was finished in 884 AH.",
+            "ar": "القلعة اتبنت مكان خرابة. منارة الإسكندرية، اللي كانت واحدة من عجايب الدنيا السبع، اتهد جزء منها بزلزال في القرن الحداشر، وبعدها زلزالين مدمرين سنة 1303 و1323 خلصوا عليها. اللي فضل كان القاعدة بس، واتحولت لبرج مراقبة وعليه جامع صغير. السلطان الأشرف قايتباي زار المكان سنة 882 هجري، يعني 1477، وأمر يتبني حصن على الأساس القديم، والشغل خد حوالي سنتين وخلص سنة 884 هجري."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay",
+            "https://egymonuments.gov.eg/en/monuments/qaitbay-fort"
+          ]
+        },
+        {
+          "text": {
+            "en": "The stone was recycled. The Arabic reference says the fortress was built with some of the fallen lighthouse's stones, not only on its site, and that the lighthouse itself had been built with stone carried from older Egyptian cities, Memphis and Thebes among them. The architect was Qagmas al-Eshaqy, the sultan's chief of works, who later became viceroy of Alexandria, and the English reference says Qaitbay spent more than a hundred thousand gold dinars on the building.",
+            "ar": "الحجر اتعاد استخدامه. المرجع العربي بيقول إن القلعة اتبنت ببعض أحجار المنارة اللي وقعت، مش على مكانها بس، وإن المنارة نفسها كانت مبنية بحجر اتشال من مدن مصرية أقدم زي منف وطيبة. المهندس كان قجماس الإسحاقي، اللي كان رأس العمارة عند السلطان وبعدها بقى والي إسكندرية، والمرجع الإنجليزي بيقول إن قايتباي دفع على البنا أكتر من مية ألف دينار دهب."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%8A",
+            "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay"
+          ]
+        },
+        {
+          "text": {
+            "en": "Before it was a monument it was a gun platform. Qaitbay built it as part of a chain of coastal defences against the Ottomans, and his successor Qansuh al-Ghuri kept it stocked, strengthened the garrison and used its prison for princes who had fallen out of favour. The Ottoman conquest turned it into an Ottoman garrison; by the time the French arrived in 1798 the guard had thinned enough that Napoleon's troops took it along with Alexandria.",
+            "ar": "قبل ما تكون أثر، كانت منصة مدفع. قايتباي بناها ضمن سلسلة تحصينات ساحلية ضد العثمانيين، وخليفته قانصوه الغوري حافظ عليها وزوّد الحامية واستخدم سجنها لأمراء وقعوا من نظر السلطان. الفتح العثماني خلاها حامية عثمانية، ولما وصل الفرنساويين سنة 1798 كانت الحامية خفيفة لدرجة إن نابليون خدها مع إسكندرية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay",
+            "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "Muhammad Ali put it back to work. He repaired the walls, renewed the buildings and mounted coastal guns, as part of the same programme that dotted the northern coast with forts and batteries; the English reference dates his work to 1805.",
+            "ar": "محمد علي رجّعها للخدمة. ظبط الأسوار وجدد المباني وركّب مدافع ساحلية، ضمن برنامج حصّن بيه الساحل الشمالي كله بالطوابي والحصون؛ والمرجع الإنجليزي بيأرّخ شغله فيها بسنة 1805."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%8A",
+            "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay"
+          ]
+        },
+        {
+          "text": {
+            "en": "The British bombardment broke it. Alexandria was shelled on 11 July 1882 during the Orabi revolt and the citadel was damaged and cracked, then left in that state until the Comité de conservation des monuments de l'art arabe took it in hand in 1904, working from the Description de l'Égypte and from Cassas's drawings of 1799. Restoration continued through the twentieth century, the Egyptian antiquities organisation ran a major campaign in 1984, and the ministry records further conservation in 2003.",
+            "ar": "ضرب الإنجليز خرّبها. إسكندرية اتضربت في 11 يوليو 1882 وقت الثورة العرابية، والقلعة اتخربت وظهرت فيها شروخ، وفضلت كده لحد ما لجنة حفظ الآثار العربية خدتها سنة 1904 وبدأت إصلاحات على أساس دراسات علماء الحملة الفرنسية في كتاب وصف مصر ورسومات كاساس سنة 1799. الترميم كمّل في القرن العشرين، والهيئة المصرية للآثار عملت حملة كبيرة سنة 1984، ووزارة السياحة والآثار بتسجل شغل حفاظ كمان سنة 2003."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%8A",
+            "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay",
+            "https://egymonuments.gov.eg/en/monuments/qaitbay-fort"
+          ]
+        },
+        {
+          "text": {
+            "en": "Qaitbay built at scale. The English reference counts about seventy buildings in Egypt attributed to him, among them mosques, madrasas, agencies, sabils, kuttabs and houses, along with work in Mecca, Medina and Jerusalem and the two coastal citadels at Alexandria and Rosetta. This fort was one line in a large programme, not a single idea that arrived once.",
+            "ar": "قايتباي بنا كتير. المرجع الإنجليزي بيعد حوالي سبعين مبنى في مصر منسوب ليه، فيهم جومات ومدارس ووكالات وأسبلة وكتاتيب وبيوت، وشغل في مكة والمدينة والقدس، والقلعتين الساحليتين في إسكندرية ورشيد. القلعة هنا كانت سطر في مشروع كبير، مش فكرة جت مرة واحدة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -3607,6 +3744,12 @@
         }
       ],
       "scope": "regional"
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay": "Citadel of Qaitbay, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%8A": "قلعة قايتباي, Arabic Wikipedia",
+      "https://egymonuments.gov.eg/en/monuments/qaitbay-fort": "Ministry of Tourism and Antiquities, Qaitbay Fort",
+      "https://egymonuments.gov.eg/ar/news/opening-of-the-qaitbay-citadel-visitor-center-in-alexandria": "Ministry of Tourism and Antiquities, visitor centre"
     }
   },
   "bibliotheca": {
