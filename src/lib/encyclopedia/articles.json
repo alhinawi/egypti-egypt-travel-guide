@@ -11438,47 +11438,156 @@
   },
   "qalawun-complex": {
     "history": {
-      "en": "Sultan al-Mansur Qalawun commissioned this complex in 1284-1285 at Bayn al-Qasrayn. It combined religious teaching, commemoration and medical charity through its madrasa, mausoleum and bimaristan.",
-      "ar": "السلطان المنصور قلاوون أنشأ المجموعة دي في بين القصرين بين 1284 و1285. جمعت التعليم الديني والتخليد والعمل الخيري الطبي من خلال المدرسة والضريح والبيمارستان.",
-      "items": [],
+      "en": "A sultan's tomb, school and hospital on the street that was Cairo's ceremonial spine, and the building most often used to explain what a Mamluk complex was. What makes it more than a handsome facade is that all three parts survive and can still be read: the dome, the teaching hall and the hospital behind them.",
+      "ar": "مجموعة سلطانية فيها ضريح ومدرسة وبيمارستان على الشارع اللي كان قلب القاهرة الرسمي، وهي المبنى اللي بيتشرح بيه شكل المجمع المملوكي. اللي بيخليها أكتر من واجهة حلوة إن التلات أجزاء لسه موجودة وتقدر تقراها: القبة، وقاعة التدريس، والبيمارستان اللي وراهم. وكل حاجة فيها ليها حكاية، من الحجر اللي اتشال من مكانه، للسرعة اللي اتبنت بيها، للقبة اللي اتبدلت قبلنا.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Complex_of_Sultan_Qalawun",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D9%82%D9%84%D8%A7%D9%88%D9%88%D9%86",
+        "https://egymonuments.gov.eg/monuments/madrasa-mausaleum-and-bimaristan-of-al-mansur-qalawun/",
+        "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Beg%3BMon01%3B15%3Ben",
+        "https://www.archnet.org/sites/1551"
+      ],
       "source_urls": [
-        "https://en.wikipedia.org/wiki/Qalawun_complex"
-      ]
-    },
-    "see": {
-      "en": "Architectural details worth looking for, subject to current visitor access.",
-      "ar": "تفاصيل معمارية تستاهل تبص عليها، حسب إتاحة الزيارة الحالية.",
+        "https://en.wikipedia.org/wiki/Complex_of_Sultan_Qalawun",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D9%82%D9%84%D8%A7%D9%88%D9%88%D9%86",
+        "https://egymonuments.gov.eg/monuments/madrasa-mausaleum-and-bimaristan-of-al-mansur-qalawun/",
+        "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Beg%3BMon01%3B15%3Ben",
+        "https://www.archnet.org/sites/1551"
+      ],
       "items": [
         {
           "text": {
-            "en": "The long street façade, its windows, inscriptions and entrance portal.",
-            "ar": "واجهة الشارع الطويلة بشبابيكها وكتاباتها وبوابة الدخول."
+            "en": "It replaced a palace. The complex stands on Bayn al-Qasrayn, the street between the Fatimid palaces, on ground that belonged to the Western Palace, and the hospital went onto a hall that had been the property of Sitt al-Mulk, a daughter of the caliph al-Aziz, and later of Mu'anisa Khatun. Qalawun did not build on coming to power: he waited until he had fought off the Mongols and settled his rule.",
+            "ar": "اتبنت مكان قصر. المجموعة واقفة في بين القصرين، الشارع اللي بين قصور الفاطميين، على أرض كانت من القصر الغربي، والبيمارستان اتحط في قاعة كانت ملك السيدة الملك سُت الملك بنت الخليفة العزيز، وبعدها ملك معانسة خاتون. قلاوون ما بناش أول ما مسك الحكم: استنى لحد ما خلص حرب المغول وظبط ملكه."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Qalawun_complex"
+            "https://en.wikipedia.org/wiki/Complex_of_Sultan_Qalawun",
+            "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Beg%3BMon01%3B15%3Ben"
           ]
         },
         {
           "text": {
-            "en": "The mausoleum’s marble and stucco decoration and its column-supported dome space.",
-            "ar": "زخارف الرخام والجص في الضريح وفراغ القبة المحمول على الأعمدة."
+            "en": "It went up in thirteen months, and the speed is the scandal. The whole complex was under construction from 1284 to August 1285, with the hospital finished in under six months and the mausoleum and madrasa in about four each. The supervisor, Amir Alam al-Din Sanjar al-Shuja'i, used forced labour, builders and passers-by and Mongol prisoners among them, seized property and evicted the people living on it; al-Maqrizi records the abuse, and some scholars called for complexes built that way to be boycotted.",
+            "ar": "اتبنت في تلاتاشر شهر، والسرعة دي هي الفضيحة. المجموعة كلها كانت تحت الإنشاء من 1284 لحد أغسطس 1285، والبيمارستان خلص في أقل من ست شهور، والضريح والمدرسة في حوالي أربع شهور لكل واحد. المشرف، الأمير علم الدين سنجر الشجاعي، استخدم عمالة بالسخرة، بنائين وعابرين في الشارع وأسرى مغول، واستولى على أملاك وطلّع الناس اللي كانوا ساكنين فيها؛ المقريزي سجل التجاوزات دي، وفقهاء طالبوا بمقاطعة المجمعات اللي اتبنت بالطريقة دي."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Qalawun_complex"
+            "https://en.wikipedia.org/wiki/Complex_of_Sultan_Qalawun"
           ]
         },
         {
           "text": {
-            "en": "The madrasa and its decorated mihrab; do not assume all remains of the former hospital are accessible.",
-            "ar": "المدرسة ومحرابها المزخرف؛ ما تفترضش إن كل بقايا البيمارستان القديم متاحة للزيارة."
+            "en": "The stone came from somewhere else. Historians say the granite and marble columns of the mausoleum were taken from the palace and citadel of al-Salih, Qalawun's old master, on Roda island. Reusing imperial stone was ordinary practice in Cairo, and this is one of the clearest cases of it in a Mamluk building.",
+            "ar": "الحجر جه من مكان تاني. المؤرخين بيقولوا إن أعمدة الجرانيت والرخام في الضريح اتشالت من قصر وقلعة الصالح، أستاذ قلاوون، في جزيرة الروضة. إعادة استخدام حجر المباني السلطانية كانت عادة في القاهرة، ودي من أوضح الحالات في مبنى مملوكي."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Qalawun_complex"
+            "https://en.wikipedia.org/wiki/Complex_of_Sultan_Qalawun"
+          ]
+        },
+        {
+          "text": {
+            "en": "It was damaged and patched. An earthquake in 1302 brought down much of Cairo, and al-Nasir Muhammad, Qalawun's son, rebuilt the complex and its minaret. In 1776 Abd al-Rahman Katkhuda put an Ottoman sabil across the street, and in the nineteenth century Pascal Coste, working for Muhammad Ali, surveyed the building from 1817 and used it in his book on Arab architecture.",
+            "ar": "اتخربت واترممت. زلزال سنة 1302 هد حاجات كتير في القاهرة، والناصر محمد بن قلاوون رمم المجموعة ومنارتها. وفي 1776 عبد الرحمن كتخدا عمل سبيل عثماني على الضفة التانية من الشارع، وفي القرن التسعتاشر باسكال كوست، وهو شغال لمحمد علي، رفع مقاسات المبنى من 1817 وحطه في كتابه عن العمارة العربية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Complex_of_Sultan_Qalawun"
+          ]
+        },
+        {
+          "text": {
+            "en": "The dome you see is a twentieth-century replacement. The medieval dome was lost in the eighteenth century, and Max Herz Bey, the architect who restored much of Cairo's Islamic fabric, built the present concrete dome in 1903, copying the dome over the tomb of al-Ashraf Khalil, Qalawun's son, which survives from 1288.",
+            "ar": "القبة اللي بتشوفها بديل من القرن العشرين. القبة القديمة اتلاشت في القرن التمنتاشر، وماكس هرتس بك، المهندس اللي رمم جزء كبير من عمارة القاهرة الإسلامية، بنى القبة الخرسانية الحالية سنة 1903 على مثال قبة ضريح الأشرف خليل بن قلاوون، اللي لسه موجودة من 1288."
+          },
+          "source_urls": [
+            "https://www.archnet.org/sites/1551"
+          ]
+        },
+        {
+          "text": {
+            "en": "The family it commemorates ran Egypt for a century. Qalawun took the throne in 1279 and his line held it until 1382, his son al-Nasir Muhammad ruling three times and buried beside him. The building is treated as the start of the Mamluk complex as a type, the tomb, school and hospital combination that the next century repeated up this street.",
+            "ar": "العيلة اللي بتحكي عنها حكمت مصر قرن. قلاوون مسك الحكم سنة 1279 ونسله فضل فيه لحد 1382، وابنه الناصر محمد حكم تلات مرات واتدفن جنبه. المبنى بيتعامل معاه كبداية المجمع المملوكي كنوع، تركيبة الضريح والمدرسة والبيمارستان اللي اتكررت في الشارع ده بعد كده."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D9%82%D9%84%D8%A7%D9%88%D9%88%D9%86",
+            "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Beg%3BMon01%3B15%3Ben"
           ]
         }
+      ]
+    },
+    "see": {
+      "en": "The facade is long and the entrance is low and dark, and the payoff is the dome chamber, where marble, mother-of-pearl and gilding are stacked on each other. Go in knowing what the three parts were for and the visit stops being a walk past a wall.",
+      "ar": "الواجهة طويلة والمدخل واطي ومظلم، والمكافأة جوه قبة الضريح، حيث الرخام والصدف والدهب فوق بعض. ادخل وانت عارف التلات أجزاء كانت ليه، والزيارة ما تبقاش مشية جنب حيطة.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Complex_of_Sultan_Qalawun",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D9%82%D9%84%D8%A7%D9%88%D9%88%D9%86",
+        "https://egymonuments.gov.eg/monuments/madrasa-mausaleum-and-bimaristan-of-al-mansur-qalawun/",
+        "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Beg%3BMon01%3B15%3Ben",
+        "https://www.archnet.org/sites/1551"
       ],
       "source_urls": [
-        "https://en.wikipedia.org/wiki/Qalawun_complex"
+        "https://en.wikipedia.org/wiki/Complex_of_Sultan_Qalawun",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D9%82%D9%84%D8%A7%D9%88%D9%88%D9%86",
+        "https://egymonuments.gov.eg/monuments/madrasa-mausaleum-and-bimaristan-of-al-mansur-qalawun/",
+        "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Beg%3BMon01%3B15%3Ben",
+        "https://www.archnet.org/sites/1551"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start with the street wall. The facade runs about 67 metres and rises to 20, in stone, with tall arched recesses carried on marble columns and an inscription band in thuluth naming the builder, his titles and the date. It is one of the longest medieval fronts in Cairo, and the door you actually enter by is deliberately small against it.",
+            "ar": "ابدأ بحيطة الشارع. الواجهة طولها حوالي 67 متر وارتفاعها 20، بالحجر، فيها دخلات مقوسة طويلة محمولة على أعمدة رخام، وشريط كتابة بالخط الثلث فيه اسم الباني وألقابه وتاريخ البنا. دي واحدة من أطول واجهات القاهرة القديمة، والباب اللي بتدخل منه فعلًا صغير قصادها بقصد."
+          },
+          "source_urls": [
+            "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Beg%3BMon01%3B15%3Ben",
+            "https://en.wikipedia.org/wiki/Complex_of_Sultan_Qalawun"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the dome chamber. The mausoleum is a square of about 35 metres with four granite pillars with gilded capitals, and the octagon above them carries the dome on an octagonal drum. The walls are marble revetment inlaid with mother-of-pearl, and the mihrab is among the largest in Egyptian Islamic architecture. The Arabic reference repeats the popular claim that it is the second most beautiful tomb in the world after the Taj Mahal.",
+            "ar": "وبعدها قبة الضريح. الضريح مربع ضلعه حوالي 35 متر، فيه أربع أعمدة جرانيت برؤوس مدهبة، وفوقهم التمانية اللي شايلة القبة على رقبة تمانية. الحيطة رخام مطعّم بالصدف، والمحراب من أكبر محاريب العمارة الإسلامية في مصر. والمرجع العربي بيكرر الكلام المتداول إنه تاني أجمل ضريح في العالم بعد تاج محل."
+          },
+          "source_urls": [
+            "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Beg%3BMon01%3B15%3Ben",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D9%82%D9%84%D8%A7%D9%88%D9%88%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "The school is mostly gone, and that is the interesting part. The madrasa was cruciform, four iwans around an open court, and only the qibla iwan survives, opening onto the court through three arches. Four Sunni schools of law were taught here, and medicine as well, with the practical side taught in the hospital next door.",
+            "ar": "المدرسة اتبقى منها القليل، وده الجزء المثير. المدرسة كانت على شكل صليب، أربع إيوانات حوالين صحن مكشوف، واللي فضل هو إيوان القبلة اللي بيفتح على الصحن بتلات عقود. كان بيتدرس فيها المذاهب الأربعة، والطب كمان، والجزء العملي كان بيتعلم في البيمارستان اللي جنبها."
+          },
+          "source_urls": [
+            "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Beg%3BMon01%3B15%3Ben",
+            "https://en.wikipedia.org/wiki/Complex_of_Sultan_Qalawun"
+          ]
+        },
+        {
+          "text": {
+            "en": "The hospital is the reason it exists. Qalawun fell seriously ill in Syria and was treated with medicines sent from Nur al-Din's hospital in Damascus; when he recovered he visited that hospital, was impressed, and vowed to build one in Cairo. His maristan ran with doctors of every specialism, nurses, instruments and medicines, and it was the charitable engine of the whole foundation.",
+            "ar": "البيمارستان هو سبب البنا. قلاوون مرض مرض خطير في الشام واتعالج بأدوية جت من بيمارستان نور الدين في دمشق؛ ولما خف زار البيمارستان ده واتأثر بيه ونذر يبني واحد في القاهرة. البيمارستان بتاعه كان فيه أطباء من كل التخصصات وتمريض وأدوات وأدوية، وكان هو المحرك الخيري للمجموعة كلها."
+          },
+          "source_urls": [
+            "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Beg%3BMon01%3B15%3Ben"
+          ]
+        },
+        {
+          "text": {
+            "en": "Part of it is still a hospital. The ministry's own entry says the bimaristan treated nervous and psychological conditions and that the building now serves as an eye and dentistry hospital, which makes this one of the few medieval monuments in Cairo with a working clinic inside it.",
+            "ar": "جزء منه لسه مستشفى. الوزارة في صفحتها بتقول إن البيمارستان كان بيعالج أمراض الأعصاب والنفسية، وإن المبنى دلوقتي مستشفى عيون وأسنان، وده بيخليه من الحاجات القليلة في القاهرة القديمة اللي فيها عيادة شغالة جواه."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/monuments/madrasa-mausaleum-and-bimaristan-of-al-mansur-qalawun/"
+          ]
+        },
+        {
+          "text": {
+            "en": "Practical. The complex sits on al-Mu'izz street inside the walled stretch, and the ministry sells an inclusive ticket covering this group of monuments and several neighbours; check the current position on what the ticket covers and on the hours, and expect a security gate and crowds on holidays.",
+            "ar": "عملي. المجموعة على شارع المعز جوه الجزء المسوّر، والوزارة بتبيع تذكرة شاملة بتغطي مجموعة الآثار دي وجيرانها؛ اتأكد من الوضع الحالي للتذكرة والمواعيد، واعمل حساب بوابة أمن وزحمة في الأعياد."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/monuments/madrasa-mausaleum-and-bimaristan-of-al-mansur-qalawun/"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -11707,7 +11816,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-16",
     "photos": {
       "khan-photo-3": {
         "file": "khan-photo-3",
@@ -11902,7 +12011,14 @@
           "https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security"
         ]
       }
-    ]
+    ],
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Complex_of_Sultan_Qalawun": "Qalawun complex, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D9%82%D9%84%D8%A7%D9%88%D9%88%D9%86": "مجموعة قلاوون, Arabic Wikipedia",
+      "https://egymonuments.gov.eg/monuments/madrasa-mausaleum-and-bimaristan-of-al-mansur-qalawun/": "Ministry of Tourism and Antiquities, Qalawun complex",
+      "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Beg%3BMon01%3B15%3Ben": "Museum With No Frontiers",
+      "https://www.archnet.org/sites/1551": "Archnet"
+    }
   },
   "sultan-barquq-complex": {
     "history": {
