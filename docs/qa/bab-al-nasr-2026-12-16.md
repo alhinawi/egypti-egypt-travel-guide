@@ -26,3 +26,6 @@ The stub described a gate of 1087 with square towers. What it left out is the pa
 
 ## Checks
 build, npm test 955 pass; live canonical fetch and live screenshots.
+
+## Follow-up, same day
+The list of sultans who entered with prisoners read "Baybars, Qalawun, al-Ashraf Khalil and al-Nasir Qalawun", which looks like a duplicate to anyone who does not know that the last is al-Nasir Muhammad ibn Qalawun. Both languages now name him in full: al-Nasir Muhammad, الناصر محمد بن قلاوون.
