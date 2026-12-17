@@ -6012,11 +6012,86 @@
   },
   "el-gouna": {
     "see": {
-      "ar": "مدينة ومنتجع سياحي على البحر الأحمر شمال الغردقة.",
-      "en": "A purpose-built Red Sea resort town north of Hurghada.",
+      "en": "The sight is the town itself, so walk it as a plan rather than looking for one monument: the lagoon grid, the three centres, the marina, and the desert immediately behind. Look at how the buildings meet the water, then at what a town needs when people live in it all year rather than for a season.",
+      "ar": "المكان اللي بتتفرج عليه هو البلد نفسها، فامشيها كتخطيط بدل ما تدور على أثر واحد: شبكة البحيرات، والتلات مراكز، والمارينا، والصحرا اللي وراها على طول. بص على المباني وهي بتقابل المية، وبعدين بص على اللي المدينة بتحتاجه لما الناس تسكن فيها طول السنة مش موسم بس.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/El_Gouna",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D9%88%D9%86%D8%A9",
+        "https://www.experienceegypt.eg/en/city/24/el-gouna",
+        "https://www.experienceegypt.eg/en/region/13/the-red-sea",
+        "https://www.elgouna.com/",
+        "https://www.dailynewsegypt.com/2024/06/27/el-gouna-city-unveils-fanadir-marina-becoming-egypts-largest-private-yacht-operator/"
+      ],
       "source_urls": [
         "https://en.wikipedia.org/wiki/El_Gouna",
-        "https://www.experienceegypt.eg/en/region/13/the-red-sea"
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D9%88%D9%86%D8%A9",
+        "https://www.experienceegypt.eg/en/city/24/el-gouna",
+        "https://www.experienceegypt.eg/en/region/13/the-red-sea",
+        "https://www.elgouna.com/",
+        "https://www.dailynewsegypt.com/2024/06/27/el-gouna-city-unveils-fanadir-marina-becoming-egypts-largest-private-yacht-operator/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Get the position first. The English reference puts the town 20 kilometres north of Hurghada and 25 kilometres from Hurghada International Airport, the Egyptian tourism authority describes it as 25 kilometres north of Hurghada, and the Arabic reference puts the airport at 22 kilometres and Cairo at 470. The figures are given as each source states them, and the road takes its own time on the day.",
+            "ar": "اعرف المكان الأول. المرجع الإنجليزي بيحط البلد 20 كيلومتر شمال الغردقة و25 كيلومتر من مطار الغردقة الدولي، وهيئة تنشيط السياحة بتوصفها إنها 25 كيلومتر شمال الغردقة، والمرجع العربي بيحط المطار على 22 كيلومتر والقاهرة على 470. والأرقام مكتوبة هنا زي ما كل مصدر بيقولها، والطريق بياخد وقته في اليوم نفسه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/El_Gouna",
+            "https://www.experienceegypt.eg/en/city/24/el-gouna",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D9%88%D9%86%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Abu Tig Marina is one of the town's three main areas in the English reference and the one the town's own site leads with: restaurants, cafes and bars on the waterfront, a dining scene that runs from local to international, and the yachts moored in front of it. This is the part of El Gouna that works like a promenade.",
+            "ar": "مارينا أبو تيج واحدة من التلات مناطق الرئيسية في المرجع الإنجليزي، وهي اللي موقع البلد نفسه بيبدأ بيها: مطاعم وكافيهات وبارات على المية، ومطبخ من المحلي للعالمي، واليخوت راكنة قصادها. وده الجزء اللي بيشتغل في الجونة زي كورنيش."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/El_Gouna",
+            "https://www.elgouna.com/"
+          ]
+        },
+        {
+          "text": {
+            "en": "Downtown and Tamr Henna Square are the other two areas the English reference names, and the Egyptian tourism authority sends visitors to Downtown for the evening. The three together are the town's centres, and walking between them is the quickest way to see how the plan was put together.",
+            "ar": "وسط البلد وميدان تمر حنة هما المنطقتين التانيين اللي المرجع الإنجليزي بيسميهم، وهيئة تنشيط السياحة بتوجه الزائر لوسط البلد بالليل. والتلاتة مع بعض هما مراكز البلد، والمشوار بينهم أسرع طريقة تشوف بيها التخطيط اتعمل إزاي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/El_Gouna",
+            "https://www.experienceegypt.eg/en/city/24/el-gouna"
+          ]
+        },
+        {
+          "text": {
+            "en": "The lagoons are why the water sports are here: shallow water and steady wind, with the tourism authority describing dozens of kiting stations and the sources naming kitesurfing, windsurfing and sailing. Water and wind conditions on the day are their own question, and air temperatures do not answer it.",
+            "ar": "البحيرات هي سبب الرياضات المائية: مية ضحلة وريح ثابتة، وهيئة تنشيط السياحة بتتكلم عن عشرات محطات الكايت، والمصادر بتذكر الكايت سيرف والويند سيرف والإبحار. وظروف المية والريح في اليوم نفسه سؤال لوحده، وحرارة الجو مش بترد عليه."
+          },
+          "source_urls": [
+            "https://www.experienceegypt.eg/en/city/24/el-gouna",
+            "https://en.wikipedia.org/wiki/El_Gouna"
+          ]
+        },
+        {
+          "text": {
+            "en": "The beaches are attached to hotels and properties rather than forming one public front, and the English reference names Zeytuna Beach on its own island along with Mangroovy and Moods. Swimming can be in a lagoon or in open water, which are two different seas in the same town.",
+            "ar": "الشواطئ مرتبطة بالفنادق والوحدات مش واجهة عامة واحدة، والمرجع الإنجليزي بيسمي شاطئ زيتونة على جزيرته لوحده، ومعاه مانجروفي ومودز. والعوم ممكن يكون في بحيرة أو في مية مفتوحة، ودول بحرين مختلفين في نفس البلد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/El_Gouna",
+            "https://www.experienceegypt.eg/en/city/24/el-gouna"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then look inland, because the town ends quickly. The English reference records a mosque and a Coptic Orthodox church, the Church of St. Mary and the Archangels, and the desert starts behind the last street, which is where the safaris, the cycling, the tennis and the flying in the town's own activity list happen.",
+            "ar": "وبعدين بص ورا، لأن البلد بتخلص بسرعة. المرجع الإنجليزي بيسجل جامع وكنيسة قبطية أرثوذكسية، كنيسة العذراء ورؤساء الملائكة، والصحرا بتبدأ ورا آخر شارع، وهناك الرحلات الصحراوية والعجل والتنس والطيران اللي في قايمة أنشطة البلد نفسها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/El_Gouna",
+            "https://www.elgouna.com/things-to-do"
+          ]
+        }
       ]
     },
     "wear": [
@@ -6128,7 +6203,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/HurghadaAP_62463.csv"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-17",
     "map": {
       "lat": 27.385,
       "lon": 33.67916667,
@@ -6151,10 +6226,91 @@
       }
     ],
     "history": {
-      "en": "El Gouna is a planned modern resort development associated with Orascom, rather than an ancient town. Its lagoon-and-island layout and later film festival belong to this recent development history.",
-      "ar": "الجونة تطوير سياحي حديث مخطط ومرتبط بأوراسكوم، مش مدينة أثرية قديمة. تخطيط البحيرات والجزر ومهرجان السينما اللي جه بعد كده جزء من تاريخ التطوير الحديث ده.",
+      "en": "A town that was designed rather than grown: lagoons cut into a desert shore, islands set inside them, and a plan laid out around water instead of a single strip of hotels along the sand. The reason to go is that the design is still legible. Read the town as planning and it stops being a resort and becomes an argument about how to live on the Red Sea coast.",
+      "ar": "مدينة اتخططت ما اتبنتش لوحدها: بحيرات مقطوعة في ساحل صحراوي، وجزر جواها، وتخطيط اتعمل حوالين المية بدل ما يمشي شريط فندقي واحد على الرمل. وسبب الزيارة إن التخطيط لسه مقروء. اقرا البلد كتخطيط وهتلاقيها بطلت منتجع وبقت كلام عن إزاي تعيش على ساحل البحر الأحمر، وإزاي مكان بدأ مصيف يبقى مدينة ناس ساكنة فيه طول السنة. والحكاية كلها في تلات حاجات: المية اللي اتخططت، والمباني اللي اتعملت بشكل البلد المصرية، والناس اللي جت بعد كده تسكن وتشتغل.",
       "sources": [
-        "https://en.wikipedia.org/wiki/El_Gouna"
+        "https://en.wikipedia.org/wiki/El_Gouna",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D9%88%D9%86%D8%A9",
+        "https://www.experienceegypt.eg/en/city/24/el-gouna",
+        "https://www.experienceegypt.eg/en/region/13/the-red-sea",
+        "https://www.elgouna.com/",
+        "https://www.dailynewsegypt.com/2024/06/27/el-gouna-city-unveils-fanadir-marina-becoming-egypts-largest-private-yacht-operator/"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/El_Gouna",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D9%88%D9%86%D8%A9",
+        "https://www.experienceegypt.eg/en/city/24/el-gouna",
+        "https://www.experienceegypt.eg/en/region/13/the-red-sea",
+        "https://www.elgouna.com/",
+        "https://www.dailynewsegypt.com/2024/06/27/el-gouna-city-unveils-fanadir-marina-becoming-egypts-largest-private-yacht-operator/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The town is recent and its origin is on the record. The English reference gives El Gouna as created in 1990 and owned and developed by Samih Sawiris's Orascom Development, and the Arabic reference gives the same year and the same company, dating the start to Orascom Hotels and Development laying the resort out on a group of islands on the Red Sea coast.",
+            "ar": "البلد حديثة وأصلها متسجل. المرجع الإنجليزي بيقول إن الجونة اتعملت سنة 1990 وإن أوراسكوم للتنمية بتاعة سميح ساويرس بتملكها وبتطورها، والمرجع العربي بيدي نفس السنة ونفس الشركة، وبيأرخ البداية لما أوراسكوم للفنادق والتنمية خططت المنتجع على مجموعة جزر على ساحل البحر الأحمر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/El_Gouna",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D9%88%D9%86%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The shape is the idea. The English reference gives the town 10 kilometres of coastline and 20 islands surrounded by lagoons, and the Arabic reference gives the built area as 36.8 square kilometres, which is the scale to keep in mind: this is a piece of coast rearranged around water, not a strip of hotels set back from a beach.",
+            "ar": "الشكل هو الفكرة. المرجع الإنجليزي بيدي البلد 10 كيلومترات ساحل و20 جزيرة حوالينها بحيرات، والمرجع العربي بيدي المساحة 36.8 كيلومتر مربع، وده المقياس اللي تمسكه في دماغك: ده جزء من الساحل اتعاد ترتيبه حوالين المية، مش شريط فنادق متأخر عن الشط."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/El_Gouna",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D9%88%D9%86%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The buildings were drawn by European and American architects, among them Alfredo Freda and Michael Graves, and were made to look like the Egyptian countryside and Nubian villages rather than like an international hotel type. The result is a Red Sea town built to read as a village, which is the choice the whole place is organised around.",
+            "ar": "المباني رسمها معماريين أوروبيين وأمريكان، منهم ألفريدو فريدا ومايكل جريفز، واتعملت بشكل يشد لريف مصر ولقرى النوبة مش لشكل فندق عالمي. والنتيجة مدينة على البحر الأحمر مبنية عشان تتقرا قرية، وده الاختيار اللي المكان كله متظبط حواليه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/El_Gouna"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Egyptian tourism authority describes it as a town rather than a hotel zone: a growing multicultural residential community with a fully equipped hospital, international schools, a football team, a conference hall and transport around the town. That list is the difference between a resort and a place where people live through the year.",
+            "ar": "هيئة تنشيط السياحة بتوصفها كمدينة مش منطقة فنادق: مجتمع سكاني متعدد الجنسيات وبيكبر، وفيه مستشفى مجهز بالكامل ومدارس دولية وفريق كورة وقاعة مؤتمرات ومواصلات جوه البلد. والقايمة دي هي الفرق بين منتجع ومكان ناس عايشة فيه طول السنة."
+          },
+          "source_urls": [
+            "https://www.experienceegypt.eg/en/city/24/el-gouna"
+          ]
+        },
+        {
+          "text": {
+            "en": "The cultural layer came with the plan, not after it: the same authority lists a branch of the Bibliotheca Alexandrina, a cinema, and a satellite campus of the Technische Universität Berlin that stages concerts and screens live performances from the Met, all of them things a visitor can use rather than amenities for residents only.",
+            "ar": "الطبقة الثقافية جت مع التخطيط مش بعده: نفس الهيئة بتعدّ فرع لمكتبة الإسكندرية، وسينما، وفرع لجامعة برلين التقنية بيعمل حفلات وبينقل عروض مباشرة من المتروبوليتان، وكلها حاجات الزائر يقدر يستخدمها مش خدمات للسكان بس."
+          },
+          "source_urls": [
+            "https://www.experienceegypt.eg/en/city/24/el-gouna"
+          ]
+        },
+        {
+          "text": {
+            "en": "The film festival arrived later and is a separate institution from the town: the English reference records it as founded in 2017 by Naguib Sawiris, whose brother Samih built the resort, with Amr Mansi and others, and set up CineGouna to support Egyptian and Arab filmmakers. The same reference records the 2022 edition cancelled and the 2023 edition moved to December, so the calendar is worth checking before planning a trip around it.",
+            "ar": "مهرجان السينما جه بعد كده وهو مؤسسة منفصلة عن البلد: المرجع الإنجليزي بيسجل إنه اتأسس سنة 2017 بمشاركة نجيب ساويرس، أخو سميح اللي بنى المنتجع، ومعاه عمرو منسي وغيره، وإن سين جونة اتعملت لدعم صناع الأفلام المصريين والعرب. ونفس المرجع بيسجل إن دورة 2022 اتلغت وإن دورة 2023 اتأجلت لشهر ديسمبر، فالتقويم يستاهل تتأكد منه قبل ما تخطط رحلة عليه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/El_Gouna_Film_Festival",
+            "https://en.wikipedia.org/wiki/El_Gouna"
+          ]
+        },
+        {
+          "text": {
+            "en": "The marinas are the part that keeps growing. The Egyptian press recorded Fanadir Marina opening in 2024 with 80 berths across 30,600 square metres, which took the town to four working marinas and more than 680 berths, a figure the town's chief executive described as making it the largest private marina operator in Egypt.",
+            "ar": "المارينا هي الجزء اللي بيفضل يكبر. الصحافة المصرية سجلت افتتاح مارينا فنادير سنة 2024، وفيها 80 مرسى على مساحة 30,600 متر مربع، وده خلّى البلد عندها أربع مارينا شغالة وأكتر من 680 مرسى، وهو رقم المدير التنفيذي للمدينة وصفه بإنه بيخليها أكبر مشغل مارينا خاص في مصر."
+          },
+          "source_urls": [
+            "https://www.dailynewsegypt.com/2024/06/27/el-gouna-city-unveils-fanadir-marina-becoming-egypts-largest-private-yacht-operator/"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -6172,6 +6328,16 @@
         }
       ],
       "scope": "regional"
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/El_Gouna": "El Gouna, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D9%88%D9%86%D8%A9": "الجونة, Arabic Wikipedia",
+      "https://en.wikipedia.org/wiki/El_Gouna_Film_Festival": "El Gouna Film Festival, English Wikipedia",
+      "https://www.experienceegypt.eg/en/city/24/el-gouna": "Experience Egypt, Al Gouna (Egyptian Tourism Authority)",
+      "https://www.experienceegypt.eg/en/region/13/the-red-sea": "Experience Egypt, the Red Sea",
+      "https://www.elgouna.com/": "El Gouna official town website",
+      "https://www.elgouna.com/things-to-do": "El Gouna official site, things to do",
+      "https://www.dailynewsegypt.com/2024/06/27/el-gouna-city-unveils-fanadir-marina-becoming-egypts-largest-private-yacht-operator/": "Daily News Egypt, Fanadir Marina opening"
     }
   },
   "marsa-alam": {
