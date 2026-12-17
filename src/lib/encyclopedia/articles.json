@@ -37593,18 +37593,159 @@
   },
   "shubra-el-kheima": {
     "history": {
-      "en": "Muhammad Ali began a palace retreat near the riverside village in 1808. During the twentieth century, industrial growth and workers' housing transformed the area into part of the continuous Greater Cairo cityscape.",
-      "ar": "محمد علي بدأ مقر للاستراحة قرب القرية النيلية سنة 1808. وفي القرن العشرين، نمو الصناعة ومساكن العمال غيّروا المنطقة لجزء من الكتلة العمرانية المتصلة للقاهرة الكبرى.",
+      "en": "A village on the Nile that turned into the fourth-largest city in Egypt, and the palace that started it, still standing inside the built-up city with its wall, its lake and its painted halls. The reason to go is the collision: a garden built to get away from Cairo, now surrounded by the city that grew out of it.",
+      "ar": "قرية على النيل بقت رابع أكبر مدينة في مصر، والقصر اللي بدأ الحكاية لسه واقف جوه المدينة المبنيّة، بسوره وبحيرته وقاعاته المرسومة. وسبب الزيارة هو التصادم: جنينة اتبنت عشان تهرب من القاهرة، وبقت محاطة بالمدينة اللي طلعت منها. والمكان بيشرح نفسه لو قريته بالترتيب: السور الأول، وبعده الحوش والفسقية، وبعدها المدينة اللي بره السور. والحكاية كلها في اسمين، اسم قديم على النيل واسم جديد طلع من قصر، والمكان بيحكي الاتنين مع بعض.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Shubra_El_Kheima"
+        "https://egymonuments.gov.eg/en/monuments/muhammad-ali-palace-in-shubra/",
+        "https://egymonuments.gov.eg/ar/monuments/muhammad-ali-palace-in-shubra/",
+        "https://en.wikipedia.org/wiki/Shubra_El_Kheima",
+        "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D8%B1%D8%A7_%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9",
+        "https://www.aljazeera.net/culture/2024/3/23/200-%d8%b9%d8%a7%d9%85%d8%a7-%d9%88%d9%85%d8%a7%d8%b2%d8%a7%d9%84-%d9%82%d8%b5%d8%b1-%d9%85%d8%ad%d9%85%d8%af-%d8%b9%d9%84%d9%8a-%d9%81%d9%8a-%d8%b4%d8%a8%d8%b1%d8%a7-%d9%8a%d8%ad%d9%83%d9%8a"
+      ],
+      "source_urls": [
+        "https://egymonuments.gov.eg/en/monuments/muhammad-ali-palace-in-shubra/",
+        "https://egymonuments.gov.eg/ar/monuments/muhammad-ali-palace-in-shubra/",
+        "https://en.wikipedia.org/wiki/Shubra_El_Kheima",
+        "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D8%B1%D8%A7_%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9",
+        "https://www.aljazeera.net/culture/2024/3/23/200-%d8%b9%d8%a7%d9%85%d8%a7-%d9%88%d9%85%d8%a7%d8%b2%d8%a7%d9%84-%d9%82%d8%b5%d8%b1-%d9%85%d8%ad%d9%85%d8%af-%d8%b9%d9%84%d9%8a-%d9%81%d9%8a-%d8%b4%d8%a8%d8%b1%d8%a7-%d9%8a%d8%ad%d9%83%d9%8a"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The place is older than the palace. The Arabic reference records the old name Shubru, the form al-Maqdisi used when he wrote about the region around 990, and traces it to a Coptic word for the mound; it also quotes al-Idrisi, writing around 1165, describing Shubra as a village with estates like a city where the famous honey drink was made and where the Bashans tent stood, and finds the name Shubra al-Kheima in Ibn Mammati around 1182 and Shubri al-Kheima in Ibn al-Ji'an around 1480.",
+            "ar": "المكان أقدم من القصر. المرجع العربي بينقل الاسم القديم شبرو، وهو الشكل اللي كتب بيه المقدسي عن المنطقة حوالي سنة 990، وبيوصله بكلمة قبطية معناها الكوم؛ وبيستشهد بالإدريسي وهو بيكتب حوالي 1165 وهو بيوصف شبرا إنها قرية وضياع كالمدينة بيتعمل فيها شراب العسل المشهور وإن فيها خيمة البشنس، وبيطلع اسم شبرا الخيمة عند ابن مماتي حوالي 1182 وشبرى الخيمة عند ابن الجيعان حوالي 1480."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D8%B1%D8%A7_%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The name has a story attached. The Arabic reference quotes Maqrizi explaining Shubra al-Kheima, or Shubra al-Shahid, from a Christian festival of the martyr held on the eighth of Bashans, in mid-May, when a finger of the community's dead was put in a box and thrown into the Nile, since they held that the river would not rise otherwise, and tents were pitched and the night celebrated, until al-Nasir Muhammad ibn Qalawun abolished the practice in 1303. It is given here as Maqrizi's account of the name, not as the settled etymology.",
+            "ar": "الاسم وراه حكاية. المرجع العربي بينقل عن المقريزي إن شبرا الخيمة أو شبرا الشهيد جاي من عيد مسيحي للشهيد يوم تمانية بشنس، في نص مايو، كانوا بيحطوا فيه صباع من موتاهم في صندوق ويرموه في النيل، لأنهم كانوا شايفين إن النهر مايفيضش غير كده، وكانوا بيضربوا خيام ويحتفلوا بالليل، لحد ما الناصر محمد بن قلاوون أبطل العادة سنة 1303. والحكاية مكتوبة هنا كرواية المقريزي عن الاسم، مش كأصل نهائي ليه."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D8%B1%D8%A7_%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The palace came first and the city followed. The ministry dates the start of building to 1808, when Muhammad Ali set about making Shubra the northern promenade of Cairo, and completion to 1821; it puts the estate at fifty acres on the east bank of the Nile, on ground that is now Shubra al-Kheima. A 2024 Al Jazeera feature on the palace gives seventy feddans running from the Nile bank to Birket al-Hajj, says he took several villages and estates to assemble it, and explains the motive: a first palace away from Cairo, where he could be quiet and out of reach of the Mamluks, built just before the 1811 Citadel massacre. It also notes that the Shubra bank had been a promenade since the Mamluk period, with mamluks building their own palaces there.",
+            "ar": "القصر جه الأول والمدينة بعده. الوزارة بتحط بداية البناء في 1808، لما محمد علي بدأ يعمل شبرا متنزه القاهرة الشمالي، والانتهاء في 1821؛ وبتحدد المساحة بخمسين فدان على الضفة الشرقية للنيل، في الأرض اللي بقت شبرا الخيمة. وفي موضوع للجزيرة نت سنة 2024 عن القصر بيقول سبعين فدان من شط النيل لحد بركة الحاج، وإنه استولى على كذا قرية وإقطاعية عشان يجمّعها، وبيشرح الدافع: قصر أول بعيد عن القاهرة يقعد فيه هادي وبعيد عن مماليكها، واتبنى قبل مذبحة القلعة سنة 1811 بشوية. وبيذكر كمان إن شط شبرا كان متنزه من العصر المملوكي، وفيه مماليك بنوا قصورهم."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/muhammad-ali-palace-in-shubra/",
+            "https://www.aljazeera.net/culture/2024/3/23/200-%d8%b9%d8%a7%d9%85%d8%a7-%d9%88%d9%85%d8%a7%d8%b2%d8%a7%d9%84-%d9%82%d8%b5%d8%b1-%d9%85%d8%ad%d9%85%d8%af-%d8%b9%d9%84%d9%8a-%d9%81%d9%8a-%d8%b4%d8%a8%d8%b1%d8%a7-%d9%8a%d8%ad%d9%83%d9%8a"
+          ]
+        },
+        {
+          "text": {
+            "en": "What was inside is a group of buildings, not one house. The ministry lists the residence palace, the fountain palace, the Jabaliya kiosk, a bird tower, a boat harbour, the saqiyas that watered the garden and supplied the palace, and the large stable known as the Shubra stables; it says the paintings are in the Italian and French manner of the nineteenth century, and that this was the first building in Egypt to have a modern lighting system, installed by the English engineer Galloway at Muhammad Ali's order. Al Jazeera adds that he brought artists from France, Italy, Greece and Armenia, and that the palace was built in the spirit of a mosque, with four porticoes round a great fountain as around a mosque courtyard.",
+            "ar": "اللي كان جوه مجموعة مباين مش بيت واحد. الوزارة بتعدّ سراي الإقامة وسراي الفسقية وكشك الجبلاية وبرج الطيور ومرسى المراكب والسواقي اللي كانت بتروي الجنية وتغذي القصر، والإسطبل الكبير المعروف بإسطبل شبرا؛ وبتقول إن اللوحات على الطابع الإيطالي والفرنسي في القرن التسعتاشر، وإن ده أول مبنى في مصر فيه نظم إضاءة حديثة، ركّبها المهندس الإنجليزي جالوي بأمر محمد علي. والجزيرة نت بتضيف إنه جاب فنانين من فرنسا وإيطاليا واليونان وأرمينيا، وإن القصر اتبنى بروح الجامع، بأربع ظلات حوالين فسقية كبيرة زي باحة جامع."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/muhammad-ali-palace-in-shubra/",
+            "https://www.aljazeera.net/culture/2024/3/23/200-%d8%b9%d8%a7%d9%85%d8%a7-%d9%88%d9%85%d8%a7%d8%b2%d8%a7%d9%84-%d9%82%d8%b5%d8%b1-%d9%85%d8%ad%d9%85%d8%af-%d8%b9%d9%84%d9%8a-%d9%81%d9%8a-%d8%b4%d8%a8%d8%b1%d8%a7-%d9%8a%d8%ad%d9%83%d9%8a"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the city swallowed it. The Arabic reference records that a Shubra administrative centre was set up in 1871 with Shubra al-Kheima as its base, and the English reference gives 1832 as the establishment date and describes what it became: the fourth-largest city in Egypt after Cairo, Giza and Alexandria, part of the Greater Cairo conurbation, with a 2021 population figure of about 1.24 million and a 2017 census that split it into two districts and five shiakhas. The same reference says the twentieth century made it a major industrial hub inhabited mainly by workers and their families, and that the Cairo Metro's second line ends there.",
+            "ar": "وبعدها المدينة بلعت المكان. المرجع العربي بيذكر إن مركز شبرا اتأسس سنة 1871 وشبرا الخيمة بقت قاعدته، والمرجع الإنجليزي بيحط سنة 1832 تاريخ تأسيس وبينقل اللي بقت عليه: رابع أكبر مدينة في مصر بعد القاهرة والجيزة والإسكندرية، وجزء من القاهرة الكبرى، بعدد سكان حوالي 1.24 مليون في 2021 وتعداد 2017 قسّمها ناحيتين وخمس شياخات. ونفس المرجع بيقول إن القرن العشرين خلاها مركز صناعي كبير ساكنه الأساسي عمال وأسرهم، وإن الخط التاني للمترو بينتهي فيها."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D8%B1%D8%A7_%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9",
+            "https://en.wikipedia.org/wiki/Shubra_El_Kheima"
+          ]
+        },
+        {
+          "text": {
+            "en": "The palace has been closed, opened and closed again. The ministry records a restoration that ended with a reopening in 2005, after which it hosted official delegations; it was closed after 2011, and work resumed in 2018 under the Ministry of Tourism and Antiquities with the Armed Forces Engineering Authority, covering floors and walls, the lake, the inscriptions and decoration, and a link from the palace down to the Nile pier for visitors. That sequence is the reason to check the current position on opening before travelling for it.",
+            "ar": "القصر اتقفل واتفتح واتقفل تاني. الوزارة بتذكر ترميم انتهى بافتتاح سنة 2005، وبعدها استقبل وفود رسمية؛ واتقفل بعد 2011، والشغل رجع سنة 2018 بوزارة السياحة والآثار مع هيئة الهندسة للقوات المسلحة، وشمل الأرضيات والحيطان والبحيرة والنقوش والزخارف، وربط القصر بالمرسى النيلي عشان الزوار. والسلسلة دي هي السبب إن لازم تسأل على الوضع الحالي في المواعيد قبل ما تسافر عشانه."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/muhammad-ali-palace-in-shubra/"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "A major city of Qalyubia within the Greater Cairo urban area.",
-      "ar": "مدينة كبيرة في القليوبية وجزء من عمران القاهرة الكبرى.",
+      "en": "The palace is a walled garden with separate buildings scattered inside it, so read it as a garden before you read it as a house: the wall and its few doors, the lake, the fountain court, then the painted halls. Then walk out and look at what surrounds it, because the city is the other half of the story.",
+      "ar": "القصر جنينة مسوّرة فيها مباين متفرقة، فاقراه كجنينة قبل ما تقراه كبيت: السور وأبوابه القليلة، والبحيرة، وحوش الفسقية، وبعدها القاعات المرسومة. وبعدها اطلع بره وبص على اللي حواليه، لأن المدينة هي النص التاني من الحكاية.",
       "sources": [
+        "https://egymonuments.gov.eg/en/monuments/muhammad-ali-palace-in-shubra/",
+        "https://egymonuments.gov.eg/ar/monuments/muhammad-ali-palace-in-shubra/",
         "https://en.wikipedia.org/wiki/Shubra_El_Kheima",
-        "https://sis.gov.eg/en/egypt/system-of-government/executive-authority/qalyubia/"
+        "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D8%B1%D8%A7_%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9",
+        "https://www.aljazeera.net/culture/2024/3/23/200-%d8%b9%d8%a7%d9%85%d8%a7-%d9%88%d9%85%d8%a7%d8%b2%d8%a7%d9%84-%d9%82%d8%b5%d8%b1-%d9%85%d8%ad%d9%85%d8%af-%d8%b9%d9%84%d9%8a-%d9%81%d9%8a-%d8%b4%d8%a8%d8%b1%d8%a7-%d9%8a%d8%ad%d9%83%d9%8a"
+      ],
+      "source_urls": [
+        "https://egymonuments.gov.eg/en/monuments/muhammad-ali-palace-in-shubra/",
+        "https://egymonuments.gov.eg/ar/monuments/muhammad-ali-palace-in-shubra/",
+        "https://en.wikipedia.org/wiki/Shubra_El_Kheima",
+        "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D8%B1%D8%A7_%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9",
+        "https://www.aljazeera.net/culture/2024/3/23/200-%d8%b9%d8%a7%d9%85%d8%a7-%d9%88%d9%85%d8%a7%d8%b2%d8%a7%d9%84-%d9%82%d8%b5%d8%b1-%d9%85%d8%ad%d9%85%d8%af-%d8%b9%d9%84%d9%8a-%d9%81%d9%8a-%d8%b4%d8%a8%d8%b1%d8%a7-%d9%8a%d8%ad%d9%83%d9%8a"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start with the wall. The ministry describes a vast garden holding clusters of buildings inside a great enclosing wall, and Al Jazeera calls the type a garden palace, the model that was common on the Bosphorus, with a big garden wall and only a few doors in it; the enclosure is the building, so walk the inside edge before going into anything.",
+            "ar": "ابدأ بالسور. الوزارة بتوصف جنينة شاسعة فيها مجموعات مباين جوه سور ضخم، والجزيرة نت بتسمي النوع ده قصور الجناين، الموديل اللي كان شائع على البوسفور، بسور جنينة كبير وفيه أبواب قليلة؛ والسور هو المبنى نفسه، فلف على الحرف الداخلي قبل ما تدخل أي حاجة."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/muhammad-ali-palace-in-shubra/",
+            "https://www.aljazeera.net/culture/2024/3/23/200-%d8%b9%d8%a7%d9%85%d8%a7-%d9%88%d9%85%d8%a7%d8%b2%d8%a7%d9%84-%d9%82%d8%b5%d8%b1-%d9%85%d8%ad%d9%85%d8%af-%d8%b9%d9%84%d9%8a-%d9%81%d9%8a-%d8%b4%d8%a8%d8%b1%d8%a7-%d9%8a%d8%ad%d9%83%d9%8a"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the fountain palace, which is the best of them. Al Jazeera says it took its name from the great fountain inside it, and describes the plan as four porticoes round that fountain the way a mosque courtyard is ringed; the ministry's list gives it as one of the original three structures, with the residence palace and the Jabaliya kiosk.",
+            "ar": "وبعدها قصر الفسقية، وهو أحسنهم. الجزيرة نت بتقول إنه واخد اسمه من الفسقية الكبيرة اللي جواه، وبتوصف التخطيط بأربع ظلات حوالين الفسقية زي ما باحة الجامع بتتحاط؛ وقايمة الوزارة بتحطه كواحد من التلاتة الأصليين، مع سراي الإقامة وكشك الجبلاية."
+          },
+          "source_urls": [
+            "https://www.aljazeera.net/culture/2024/3/23/200-%d8%b9%d8%a7%d9%85%d8%a7-%d9%88%d9%85%d8%a7%d8%b2%d8%a7%d9%84-%d9%82%d8%b5%d8%b1-%d9%85%d8%ad%d9%85%d8%af-%d8%b9%d9%84%d9%8a-%d9%81%d9%8a-%d8%b4%d8%a8%d8%b1%d8%a7-%d9%8a%d8%ad%d9%83%d9%8a",
+            "https://egymonuments.gov.eg/en/monuments/muhammad-ali-palace-in-shubra/"
+          ]
+        },
+        {
+          "text": {
+            "en": "Find the water. The garden was fed by saqiyas that also supplied the palace, and the ministry's restoration included raising the efficiency of the lake, which is the calmest part of the visit; the boat harbour on the Nile side is part of the original arrangement, and the palace is now linked down to the Nile pier for visitors.",
+            "ar": "دوّر على المية. الجنية كانت بتتروى بسواقي وكانت هي كمان بتغذي القصر، وترميم الوزارة شمل رفع كفاءة البحيرة، وهي أهدى جزء في الزيارة؛ والمرسى على ناحية النيل جزء من التخطيط الأصلي، والقصر بقى متوصل بالمرسى النيلي للزوار."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/muhammad-ali-palace-in-shubra/"
+          ]
+        },
+        {
+          "text": {
+            "en": "Look at the walls and the ceiling, then look for the light. The ministry describes paintings in the Italian and French manner of the nineteenth century, and Al Jazeera records that artists came from France, Italy, Greece and Armenia to decorate it; the same ministry entry says this was the first building in Egypt with a modern lighting system, fitted by the English engineer Galloway, so the fittings are as much a part of the monument as the paint.",
+            "ar": "بص على الحيطة والسقف، وبعدها دوّر على النور. الوزارة بتوصف لوحات على الطابع الإيطالي والفرنسي في القرن التسعتاشر، والجزيرة نت بتذكر إن فنانين جم من فرنسا وإيطاليا واليونان وأرمينيا يزخرفوه؛ ونفس صفحة الوزارة بتقول إن ده أول مبنى في مصر فيه نظام إضاءة حديث، ركّبه المهندس الإنجليزي جالوي، فالتجهيزات جزء من الأثر زي الرسم بالظبط."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/muhammad-ali-palace-in-shubra/",
+            "https://www.aljazeera.net/culture/2024/3/23/200-%d8%b9%d8%a7%d9%85%d8%a7-%d9%88%d9%85%d8%a7%d8%b2%d8%a7%d9%84-%d9%82%d8%b5%d8%b1-%d9%85%d8%ad%d9%85%d8%af-%d8%b9%d9%84%d9%8a-%d9%81%d9%8a-%d8%b4%d8%a8%d8%b1%d8%a7-%d9%8a%d8%ad%d9%83%d9%8a"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then count what is left of the rest. The residence palace, the Jabaliya kiosk, the bird tower, the boat harbour and the Shubra stables are all in the ministry's description of the original layout, and not all of them survive in the same condition; a 2024 feature notes that what is there is a group of palaces built at different times, begun by Muhammad Ali and continued by those who came after him, which is the honest way to read the site.",
+            "ar": "وبعدها عدّ اللي فاضل من الباقي. سراي الإقامة وكشك الجبلاية وبرج الطيور والمرسى وإسطبل شبرا كلهم في وصف الوزارة للتخطيط الأصلي، ومش كلهم فاضلين بنفس الحالة؛ وموضوع من 2024 بيقول إن اللي موجود مجموعة قصور اتبنت في أوقات مختلفة، بدأها محمد علي وكمّلها اللي جم بعده، ودي الطريقة الصادقة لقراية المكان."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/muhammad-ali-palace-in-shubra/",
+            "https://www.aljazeera.net/culture/2024/3/23/200-%d8%b9%d8%a7%d9%85%d8%a7-%d9%88%d9%85%d8%a7%d8%b2%d8%a7%d9%84-%d9%82%d8%b5%d8%b1-%d9%85%d8%ad%d9%85%d8%af-%d8%b9%d9%84%d9%8a-%d9%81%d9%8a-%d8%b4%d8%a8%d8%b1%d8%a7-%d9%8a%d8%ad%d9%83%d9%8a"
+          ]
+        },
+        {
+          "text": {
+            "en": "Finally, step out of the wall. The palace stands inside Shubra al-Kheima, a city of over a million people at the northern edge of Cairo and the end of the metro's second line, so the garden is a green island inside a dense working city rather than a park on its outskirts; the contrast is the point of the visit. The palace has been closed and reopened more than once since 2005, so check the current opening arrangements before you set out rather than trusting an old page.",
+            "ar": "وأخيراً اطلع بره السور. القصر واقف جوه شبرا الخيمة، مدينة فيها أكتر من مليون نسمة على الحد الشمالي للقاهرة وفي آخر الخط التاني للمترو، فالجنية جزيرة خضرا جوه مدينة شغّالة مزحومة مش حديقة على أطرافها؛ والتناقض ده هو سبب الزيارة. والقصر اتقفل واتفتح أكتر من مرة من 2005، فاسأل على ترتيبات الفتح الحالية قبل ما تنزل بدل ما تعتمد على صفحة قديمة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Shubra_El_Kheima",
+            "https://egymonuments.gov.eg/en/monuments/muhammad-ali-palace-in-shubra/"
+          ]
+        }
       ]
     },
     "weather": {
@@ -37643,7 +37784,7 @@
         ]
       }
     ],
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-17",
     "eat": [
       {
         "name": {
@@ -37664,6 +37805,13 @@
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
+    },
+    "sourceLabels": {
+      "https://egymonuments.gov.eg/en/monuments/muhammad-ali-palace-in-shubra/": "Ministry of Tourism and Antiquities, Muhammad Ali Palace in Shubra",
+      "https://egymonuments.gov.eg/ar/monuments/muhammad-ali-palace-in-shubra/": "قصر محمد علي بشبرا, Arabic ministry page",
+      "https://en.wikipedia.org/wiki/Shubra_El_Kheima": "Shubra El Kheima, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D8%B1%D8%A7_%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9": "شبرا الخيمة, Arabic Wikipedia",
+      "https://www.aljazeera.net/culture/2024/3/23/200-%d8%b9%d8%a7%d9%85%d8%a7-%d9%88%d9%85%d8%a7%d8%b2%d8%a7%d9%84-%d9%82%d8%b5%d8%b1-%d9%85%d8%ad%d9%85%d8%af-%d8%b9%d9%84%d9%8a-%d9%81%d9%8a-%d8%b4%d8%a8%d8%b1%d8%a7-%d9%8a%d8%ad%d9%83%d9%8a": "Al Jazeera, the Shubra palace in 2024"
     }
   },
   "hawara": {
