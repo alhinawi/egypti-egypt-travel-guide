@@ -18264,18 +18264,158 @@
   },
   "menouf": {
     "history": {
-      "en": "Menouf gave Monufia Governorate its name and served as its capital until 1826. The city is one of the governorate's settlements with an ancient Egyptian history.",
-      "ar": "منوف هي اللي ادّت محافظة المنوفية اسمها، وكانت عاصمتها لحد سنة 1826. وهي من مدن المحافظة اللي ليها تاريخ راجع لمصر القديمة.",
+      "en": "An old Delta town that is not a monument and does not present itself as one: a market and workshop town on a canal bed, with a few stones from older cities still standing in its streets. The reason to go is that everything the place used to be is still legible in the layout. Read the canal, the rails and the mosques in that order and the town explains how it lost a capital and kept a life.",
+      "ar": "بلد قديمة في الدلتا، مش أثر ومش عارفة نفسها كأثر: بلد سوق وورش على مجرى ترعة، وكام حجر من مدن أقدم واقف في شوارعها. وسبب الزيارة إن كل اللي البلد كانت عليه لسه مقروء في تخطيطها. اقرا الترعة والقضبان والجوامع بالترتيب ده وهتلاقي البلد بتحكيلك إزاي خسرت مقر الحكم وفضلت عايشة. والحكاية كلها في اسم قديم اتقلب على كذا لسان، وفي مدينة كانت عاصمة إقليم وبقت قاعدة مركز، وفي ناس ساكنة فيها النهارده أكتر من أي وقت.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Menouf"
+        "https://en.wikipedia.org/wiki/Menouf",
+        "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%88%D9%81",
+        "https://sis.gov.eg/Story/180527/Menofia-Governorate?lang=en-us"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Menouf",
+        "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%88%D9%81",
+        "https://sis.gov.eg/Story/180527/Menofia-Governorate?lang=en-us"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The name has been through several languages and the sources read it in two ways. The English reference takes it from Coptic Panouf, itself from Ancient Egyptian pꜣ-jw-nfr, 'the good island', and records the older Arabic form Minuf al-Ulyah, 'the upper Menouf', used to separate it from Minuf as-Sufli, the lower one, which is modern Mahallat Menouf; the Greek name was Onouphis. The Arabic reference instead explains the older name as Bir Nub, 'the house of gold', and takes the modern form from the Coptic and Greek through Manoufis after the Islamic conquest, reading it as 'the good land'. The island and the land are both given as their sources have them.",
+            "ar": "الاسم عدّى على كذا لغة والمراجع بتقراه بطريقتين. المرجع الإنجليزي بياخده من القبطي بانوف، وهو من المصري القديم بمعنى الجزيرة الطيبة، وبيسجل الشكل العربي الأقدم منوف العليا، اللي كان بيفرقه عن منوف السفلي، وهي محلة منوف النهارده؛ والاسم اليوناني كان أونوفيس. أما المرجع العربي فبيشرح الاسم القديم بير نوب، بيت الذهب، وبياخد الشكل الحديث من القبطي واليوناني عن طريق مانوفيس بعد الفتح الإسلامي، ويقراه بمعنى الأرض الطيبة. والجزيرة والأرض مكتوبين هنا زي ما كل مصدر بيقولهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Menouf",
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%88%D9%81"
+          ]
+        },
+        {
+          "text": {
+            "en": "There is older stone in the town and the Arabic reference lists it piece by piece: an inscription from the Thirtieth Dynasty carrying religious scenes, offering lists and a display of the geography of the Libyan nome, set out in columns read from left to right; a block of black granite with sunk hieroglyphic and Greek inscriptions that the scholars of the French expedition recorded; two alabaster column bases and two limestone capitals from the Greek and Roman period found in front of the al-Jayyar mosque; and a pink granite column in al-Gindi street.",
+            "ar": "في البلد حجر أقدم، والمرجع العربي بيعدّه حتة حتة: نقش من الأسرة الثلاثين عليه مناظر دينية وقوايم قرابين وعرض لجغرافية المقاطعة الليبية، مكتوب بأعمدة تتقرا من الشمال لليمين؛ وكتلة من الجرانيت الأسود عليها نقوش غايصة بالهيروغليفي وباليوناني سجلها علماء الحملة الفرنسية؛ وقاعدتين لعمودين من الألبستر وتاجين من الحجر الجيري من العصر اليوناني الروماني اتلقوا قدام جامع الجيار؛ وعمود من الجرانيت الوردي في شارع الجندي."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%88%D9%81"
+          ]
+        },
+        {
+          "text": {
+            "en": "The town was a Christian centre before it was anything else in the record: the English reference has Panouf as a bishopric by the middle of the fourth century, evidenced by Bishop Adelphis of Onouphis attending a synod in Alexandria in 362, and the Arabic reference notes that the fifty-second patriarch of Alexandria, Joseph I, came from Menouf. The same two references follow the town through the Heraclean revolt, when it was held at first by the party loyal to Phocas, General Bonasus fought the rebels east of Panouf and beat them, and Nicetas took the city shortly after.",
+            "ar": "البلد كانت مركز مسيحي قبل أي حاجة تانية في السجل: المرجع الإنجليزي بيحط بانوف كراسي أسقفية في نص القرن الرابع، والدليل حضور أسقف أونوفيس أدلفيس سينودس في الإسكندرية سنة 362، والمرجع العربي بيذكر إن البطريرك الثاني والخمسين للإسكندرية، يوساب الأول، من منوف. والمرجعين بيمشوا ورا البلد في ثورة هرقل، لما سيطر عليها الأول أنصار فوقاس، وحارب القائد بونوسوس الثوار شرق بانوف وغلبه، وبعدها بشوية دخلها نيقتاس."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Menouf",
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%88%D9%81"
+          ]
+        },
+        {
+          "text": {
+            "en": "The medieval geographers left descriptions that are unusually specific. Ibn Hawqal, in the Arabic reference's quotation from Surat al-Ard, calls it a great and wide city, rich in produce and in flax, with a governor, baths, a congregational mosque, many good markets and sixteen saqs of its own; the same reference records it in Ibn Mammati and in the Tuhfa and Taj al-Arus as Menouf al-Ulya, to separate it from the lower town, and the English reference gives the same distinction through the Coptic forms.",
+            "ar": "جغرافيي العصور الوسطى سابوا وصف محدد بشكل غير عادي. ابن حوقل، في نقل المرجع العربي عن صورة الأرض، بيسميها مدينة كبيرة عظيمة واسعة الغلات والخيرات والكتان، وفيها وال وحاكم وحمامات وجامع وأسواق كثيرة حسنة وستة عشر سقساً بترسمها؛ ونفس المرجع بيسجلها عند ابن مماتي وفي التحفة وتاج العروس باسم منوف العليا تمييزاً لها عن السفلى، والمرجع الإنجليزي بيدي نفس التمييز عن طريق الأشكال القبطية."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%88%D9%81",
+            "https://en.wikipedia.org/wiki/Menouf"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Ottoman traveller Evliya Celebi is the best witness to the town at its height: the Arabic reference records that he counted 320 villages attached to it, and in the town itself 18 quarters, three congregational mosques, three madrasas, seven khans, 400 shops and two baths. A town of that size in the Delta was a provincial capital in practice, whatever the registers called it.",
+            "ar": "الرحالة العثماني أوليا جلبي أحسن شاهد على البلد في وقت عزها: المرجع العربي بيسجل إنه عدّ 320 قرية تابعة لها، وفي البلد نفسه 18 محلة وتلات جوامع وتلات مدارس وسبع خانات و400 دكان وحمامين. بلد بالحجم ده في الدلتا كانت عاصمة إقليم بالفعل، مهما كان اسمها في الدفاتر."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%88%D9%81"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the capital moved. The English and Arabic references both have Menouf as the seat of the Monufia administration from the Fatimid period until Muhammad Ali moved it to Shibin El Kom in 1826, on the argument that Shibin El Kom sat more centrally among the district's towns; the Arabic reference also lists the town in its infobox as the former capital of al-Munufiyyatayn, of the Monufia amal and of the Monufia province, which is three different administrative shapes over the same seat. What the town kept after the move was its position on the railway, which is the next thing to look at.",
+            "ar": "وبعدها اتنقل مقر الحكم. المرجع الإنجليزي والعربي الاتنين بيقولوا إن منوف كانت مقر إدارة المنوفية من العصر الفاطمي لحد ما محمد علي نقلها لشبين الكوم سنة 1826، بحجة إن شبين الكوم كانت في نص بلاد المديرية؛ والمرجع العربي كمان بيحطها في صندوق المعلومات كعاصمة سابقة للمنوفيتين وللأعمال المنوفية ولولاية المنوفية، ودي تلات أشكال إدارية مختلفة على نفس المقر. واللي فضل للبلد بعد النقل هو موقعها على السكة الحديد، ودي الحاجة اللي بعدها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Menouf",
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%88%D9%81"
+          ]
+        },
+        {
+          "text": {
+            "en": "The nineteenth-century picture is grim in both references and specific in one. The scholars of the French expedition recorded low houses of mud brick, narrow streets, and mounds of rubble and ruins around the town, and an economy of spinning linen, pressing flax, coloured pottery and mats sent to Cairo and exported; the English reference sums the same century up as a decline, with no gardens, small badly built houses and the people drinking Nile water.",
+            "ar": "صورة القرن التسعتاشر قاتمة في المرجعين ومحددة في واحد منهم. علماء الحملة الفرنسية سجلوا بيوت منخفضة من الطوب اللبن وشوارع ضيقة وأكوام خرائب وأنقاض حوالين البلد، واقتصاد قايم على غزل الكتان وعصره والفخار الملون والحصر اللي بتتبعت للقاهرة وبتتصدر؛ والمرجع الإنجليزي بيلخص نفس القرن بإنه انحدار، من غير جناين وبيوت صغيرة مبنية وحش والناس بتشرب من مية النيل."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%88%D9%81",
+            "https://en.wikipedia.org/wiki/Menouf"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "The historic town from which Monufia takes its name.",
-      "ar": "المدينة التاريخية اللي اسم المنوفية جاي منها.",
+      "en": "There is no single sight to queue for, so treat the town as a walk with four things to look for: the bed of the old canal, the railway junction, the mosques with their domes, and the older stone reused in the streets. Everything else is a working Delta town, which is the point, and the mosques are places of worship in use rather than monuments with opening times.",
+      "ar": "مفيش أثر واحد تصطف له، فخد البلد مشوار وفيه أربع حاجات تدور عليها: مجرى الترعة القديمة، وملتقى السكة الحديد، والجوامع وقبابها، والحجر الأقدم اللي اتعاد استخدامه في الشوارع. والباقي بلد دلتا شغالة، ودي هي الفكرة، والجوامع أماكن عبادة شغالة مش آثار ليها مواعيد.",
       "sources": [
         "https://en.wikipedia.org/wiki/Menouf",
+        "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%88%D9%81",
         "https://sis.gov.eg/Story/180527/Menofia-Governorate?lang=en-us"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Menouf",
+        "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%88%D9%81",
+        "https://sis.gov.eg/Story/180527/Menofia-Governorate?lang=en-us"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start with where it is, because the position explains the town. The Arabic reference puts Menouf about 60 kilometres from Cairo and 20 from Shibin El Kom, on the bed of the Bahr al-Fara'iniyya, the canal that once carried water from the Damietta branch to the Rosetta branch before Muhammad Ali dammed it. The canal is the reason the town had water and traffic in the first place, and its line is still in the street pattern.",
+            "ar": "ابدأ من المكان، لأن الموقع بيشرح البلد. المرجع العربي بيحط منوف على حوالي 60 كيلومتر من القاهرة و20 من شبين الكوم، على مجرى بحر الفرعونية، الترعة اللي كانت بتنقل المية من فرع دمياط لفرع رشيد قبل ما محمد علي يسدها. والترعة هي سبب إن البلد كان عندها مية وحركة من الأول، وخطها لسه باين في تخطيط الشوارع."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%88%D9%81"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the rails, because Menouf is a junction and not a stop. The same reference describes the Cairo-Qanater-Menouf-Tanta line running through the town from south to north and connecting it with Ashmoun, Shibin El Kom and Tala, with a 27 kilometre branch east to Banha through Sirs and al-Bagur and a 50 kilometre branch to Kafr el-Zayat through al-Shuhada. That junction is what kept a former capital economically alive after it stopped being one.",
+            "ar": "وبعدين القضبان، لأن منوف ملتقى مش محطة. نفس المرجع بيوصف خط القاهرة والقناطر ومنوف وطنطا وهو بيقطع البلد من الجنوب للشمال وبيوصلها بأشمون وشبين الكوم وتلا، ومعاه وصلة 27 كيلومتر شرقاً لبنها عن طريق سرس والباجور، ووصلة 50 كيلومتر لكفر الزيات عن طريق الشهداء. والملتقى ده هو اللي خلّى عاصمة سابقة عايشة اقتصادياً بعد ما بطلت عاصمة."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%88%D9%81"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mosques are the town's standing architecture and the reference names them one by one: Zawin Zayn al-Din, which holds the tomb of the man the mosque is named for and a library with rare books, then the mosques of Abdullah al-Israili, Dawood ibn al-Raddad, Hassan al-Mansub, Sheikh Khalif, Sidi Muhammad al-Gayushi, Sidi Muhammad al-Darghami with its minaret, and al-Sayyida Aisha al-Mukhalisa, with the domes of Ramadan al-Ash'ath and Sidi Hassan al-Maqri besides. They are working mosques, so the visit is a visit to a place of worship.",
+            "ar": "الجوامع هي عمارة البلد القايمة، والمرجع بيسميها واحدة واحدة: زوين زين الدين، وفيه قبر صاحب الجامع ومكتبة فيها كتب نادرة، وبعده جوامع عبد الله الإسرائيلي وداود بن الرداد وحسن المنسوب والشيخ خليف وسيدي محمد الجيوشي وسيدي محمد الضرغامي بمنارته والسيدة عائشة المخالصة، وكمان قبتي رمضان الأشعثي وسيدي حسن المقري. ودي جوامع شغالة، فالزيارة زيارة مكان عبادة."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%88%D9%81"
+          ]
+        },
+        {
+          "text": {
+            "en": "Look for the older stone where it was reused rather than in a museum case: the alabaster bases and limestone capitals in front of the al-Jayyar mosque, the pink granite column in al-Gindi street, the limestone column the reference places elsewhere in the town, and the black granite block with hieroglyphic and Greek inscriptions that the French expedition recorded. None of it is presented, labelled or fenced, which is exactly what makes it worth looking for.",
+            "ar": "دوّر على الحجر الأقدم في مكان ما اتعاد استخدامه مش في فترينة: قواعد الألبستر والتيجان الجيرية قدام جامع الجيار، وعمود الجرانيت الوردي في شارع الجندي، وعمود الحجر الجيري اللي المرجع بيحطه في مكان تاني في البلد، وكتلة الجرانيت الأسود بالنقوش الهيروغليفية واليونانية اللي سجلتها الحملة الفرنسية. ومفيش حاجة منها معروضة بلوحة أو مسوّرة، وده بالظبط اللي يخليها تستاهل تدور عليها."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%88%D9%81"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the workshops, which are the town's actual present. The Arabic reference counts cotton ginning, 398 furniture and iron workshops, and other workshops for tiles, bricks, furniture and mats, with about 2,984 feddans cultivated around the town. Menouf is a small industrial and craft centre in an agricultural governorate, and that is the life the visitor walks through between one stone and the next.",
+            "ar": "وبعدين الورش، وهي حاضر البلد الحقيقي. المرجع العربي بيعد حلج الأقطان و398 ورشة للأثاث والحديد وورش تانية للبلاط والطوب والأثاث والحصر، وحوالي 2,984 فدان مزروع حوالين البلد. ومنوف مركز صناعي وحرفي صغير في محافظة زراعية، ودي الحياة اللي الزائر بيمشي فيها بين حجر وحجر."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%88%D9%81"
+          ]
+        },
+        {
+          "text": {
+            "en": "The town has also grown, and the counts are worth reading as a series rather than a number: the Arabic reference gives 16,293 in 1882, 112,423 in 2017 and an estimate of 133,015 for July 2025, split into 67,110 men and 65,905 women, while its own infobox gives 211,635 for 2025 and the English reference gives 125,707 for 2021, which is what different boundaries do to the same town. The Faculty of Electronic Engineering of Menoufia University is in the city, so the population is not only a market population.",
+            "ar": "البلد كبرت كمان، والتعدادات تستاهل تتقرا كسلسلة مش رقم: المرجع العربي بيدي 16,293 سنة 1882 و112,423 سنة 2017 وتقدير 133,015 في يوليو 2025، منهم 67,110 راجل و65,905 ست، في حين إن صندوق المعلومات في نفس الصفحة بيدي 211,635 لسنة 2025 والمرجع الإنجليزي بيدي 125,707 لسنة 2021، وده اللي بتعمله الحدود المختلفة بنفس البلد. وكلية الهندسة الإلكترونية بجامعة المنوفية في المدينة، فالسكان مش سكان سوق بس."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%88%D9%81",
+            "https://en.wikipedia.org/wiki/Menouf"
+          ]
+        }
       ]
     },
     "wear": [
@@ -18314,7 +18454,7 @@
         "https://en.wikipedia.org/wiki/Shibin_El_Kom"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-18",
     "eat": [
       {
         "name": {
@@ -18335,6 +18475,16 @@
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Menouf": "Menouf, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%88%D9%81": "منوف, Arabic Wikipedia",
+      "https://sis.gov.eg/Story/180527/Menofia-Governorate?lang=en-us": "State Information Service, Menofia Governorate"
+    },
+    "map": {
+      "lat": 30.465839,
+      "lon": 30.930805,
+      "source": "https://en.wikipedia.org/wiki/Menouf"
     }
   },
   "buto": {
