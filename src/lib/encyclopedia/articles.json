@@ -13691,47 +13691,155 @@
   },
   "bab-al-futuh": {
     "history": {
-      "en": "Badr al-Jamali built this northern gate in 1087 during the reign of the Fatimid caliph al-Mustansir. Although its foundation inscription names Bab al-Iqbal, the older name Bab al-Futuh remained in use.",
-      "ar": "بدر الجمالي بنى البوابة الشمالية دي سنة 1087 في عهد الخليفة الفاطمي المستنصر. رغم إن نص التأسيس بيسميها باب الإقبال، اسم باب الفتوح الأقدم فضل مستخدم.",
-      "items": [],
+      "en": "A gate the state named and the city renamed back. Everything on it is doing two jobs at once, keeping people out and telling them who is in charge, and the gap between those two jobs is the whole pleasure of standing in front of it.",
+      "ar": "بوابة الدولة سمّتها باسم، والمدينة رجّعتها لاسمها القديم. كل حاجة عليها بتعمل شغلين في نفس الوقت، تمنع الناس وتقولهم مين صاحب البلد، والفرق بين الشغلين هو متعة الوقوف قدامها. والحجر هنا مش ساكت: فيه نحت وعلامات وشبابيك رمي، وكله اتعمل عشان يتشاف من تحت قبل ما حد يفكر يقرب. والبوابة دي من الأماكن القليلة اللي الدولة فيها بتكلم الناس وهما ماشيين في حالهم، وكل واحد بيعدي من تحت العقد بيبقى واقف جوه الرسالة، وده اللي بيخلي الوقوف عندها يستاهل.",
+      "sources": [
+        "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/",
+        "https://egymonuments.gov.eg/ar/monuments/bab-al-futuh/",
+        "https://en.wikipedia.org/wiki/Bab_al-Futuh",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%81%D8%AA%D9%88%D8%AD_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+      ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/"
-      ]
-    },
-    "see": {
-      "en": "Architectural details worth looking for, subject to current visitor access.",
-      "ar": "تفاصيل معمارية تستاهل تبص عليها، حسب إتاحة الزيارة الحالية.",
+        "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/",
+        "https://egymonuments.gov.eg/ar/monuments/bab-al-futuh/",
+        "https://en.wikipedia.org/wiki/Bab_al-Futuh",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%81%D8%AA%D9%88%D8%AD_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+      ],
       "items": [
         {
           "text": {
-            "en": "The gate’s two rounded-front towers and the passage between them.",
-            "ar": "البرجين بواجهاتهم الدائرية والممر اللي بينهم."
+            "en": "Cairo was founded with brick walls. The English reference dates the founding to 969, by the Fatimid general Jawhar on behalf of the caliph al-Mu'izz, with walls in brick pierced by gates; under al-Mustansir the vizier and army commander Badr al-Jamali rebuilt the walls and gates in stone, and the present gate was completed in 1087 together with Bab al-Nasr. The ministry counts the three survivors, Bab al-Nasr, Bab al-Futuh and Bab Zuwayla of 1092, among the rare examples of military architecture in the Islamic world before the Crusades.",
+            "ar": "القاهرة اتأسست بسور طوب. المرجع الإنجليزي بيحدد التأسيس بسنة 969، على إيد القائد الفاطمي جوهر الصقلي باسم الخليفة المعز، بسور من الطوب فيه أبواب؛ وفي عهد المستنصر الوزير وقائد الجيوش بدر الجمالي بنى السور والأبواب تاني بالحجر، والبوابة الحالية خلصت سنة 1087 مع باب النصر. والوزارة بتعدّ التلاتة الباقيين، باب النصر وباب الفتوح وباب زويلة اللي سنة 1092، من أندر أمثلة العمارة العسكرية في العالم الإسلامي قبل الحروب الصليبية."
           },
           "source_urls": [
+            "https://en.wikipedia.org/wiki/Bab_al-Futuh",
             "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/"
           ]
         },
         {
           "text": {
-            "en": "The decorated arch and the carved corbels above it.",
-            "ar": "العقد المزخرف والكوابيل المنحوتة اللي فوقه."
+            "en": "The gate has two names. The foundation inscription calls it Bab al-Iqbal, the gate of prosperity, but the ministry says the people of Cairo kept calling it by the name of the older gate it replaced, Bab al-Futuh, the gate the army passed through on its way to its conquests. The Arabic reference gives the stories that grew around the name and marks them as stories: that armies left through this gate and came back victorious through Bab al-Nasr, that the name came from Maghribi traders who entered here, and that four Cairene gate names match gates in Fes.",
+            "ar": "للبوابة اسمين. نقش التأسيس بيسميها باب الإقبال، بوابة الخير، لكن الوزارة بتقول إن أهل القاهرة فضلوا يسمّوها باسم البوابة الأقدم اللي حلت مكانها، باب الفتوح، اللي الجيش كان بيخرج منه للفتوحات. والمرجع العربي بينقل الحكايات اللي اتعملت حوالين الاسم وبيقول إنها حكايات: إن الجيوش كانت بتخرج من البوابة دي وترجع منتصرة من باب النصر، وإن الاسم جايب من تجار مغاربة دخلوا من هنا، وإن أربع أسماء أبواب في القاهرة ليها زي في أبواب مدينة فاس."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/"
+            "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%81%D8%AA%D9%88%D8%AD_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
           ]
         },
         {
           "text": {
-            "en": "The relationship between the gate, the northern wall and Al-Muizz Street.",
-            "ar": "علاقة البوابة بالسور الشمالي وبداية شارع المعز."
+            "en": "It is a big piece of stonework. The English reference gives it as twenty-two metres tall and twenty-three wide, with the lower two-thirds in solid stone and the upper third rubble cased in finely dressed stone, and it notes that the decoration and the craftsmanship are more extensive and of better quality than at nearby Bab al-Nasr. The same reference says the stonework suggests the hand of northern Syrian or Byzantine traditions or craftsmen, which is the kind of claim that makes a gate more interesting than its dimensions.",
+            "ar": "ده شغل حجر كبير. المرجع الإنجليزي بيقول إن ارتفاعها اتنين وعشرين متر وعرضها تلاتة وعشرين، والتلتين اللي تحت من حجر مصمت والتلت اللي فوق من حجر ركام مغلف بحجر منحوت ناعم، وبيذكر إن الزخرفة والصنعة فيها أوسع وأحسن من باب النصر اللي جنبها. ونفس المرجع بيقول إن الحجر بيوحي بأيدٍ من تقاليد الشام الشمالي أو بيزنطة أو صنّاع منها، وده النوع من الكلام اللي بيخلي البوابة أهم من مقاساتها."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/"
+            "https://en.wikipedia.org/wiki/Bab_al-Futuh"
+          ]
+        },
+        {
+          "text": {
+            "en": "The face is the argument. The entrance is under a splayed arch covered in a carved lattice of lozenges, each holding a rosette or a cross; above it, between the two towers, an overhanging section projects out from the wall, which the English reference calls a predecessor of the machicoulis, carried on stone brackets, two of them carved as rams' heads, the symbol of Mars, known in Arabic as al-Qahir, the name given to the city itself. Between the brackets are carved panels with vegetal designs and an eight-pointed star, and along the top of the façade runs a molding of two parallel lines with loops between them, which the same reference calls the earliest example of a decorative feature that later became common in Mamluk building.",
+            "ar": "الواجهة هي الكلام. المدخل تحت عقد واسع مفتوح مغطى بشبكة محفورة من معينات، كل واحدة فيها وردة أو صليب؛ وفوقه، بين البرجين، جزء بارز خارج من السور، والمرجع الإنجليزي بيسميه سلف للمشربيات الدفاعية اللي جت بعده، شايله كوابيل حجر، اتنين منهم محفورين على شكل راس كبش، رمز المريخ، المعروف بالعربي بالقاهر، وهو نفس الاسم اللي اتسمى بيه المدينة. وبين الكوابيل لوحات محفورة فيها زخارف نباتية ونجمة تمانية، وعلى طول أعلى الواجهة شريط من خطين متوازيين بينهم لفات، ونفس المرجع بيقول إنه أقدم مثال لزخرفة بقت شائعة بعدها في العمارة المملوكية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bab_al-Futuh"
+          ]
+        },
+        {
+          "text": {
+            "en": "The defences were not only symbolic. The ministry describes shafts cut in the floor of the platform between the towers, through which boiling oil could be poured on anyone who got that far; the English reference adds the inside: a vestibule under a shallow dome carried on pendentives, a device it calls more typical of Byzantine building, a doorway on the east side into the tomb of an unidentified figure known as Sidi Zouk, and a doorway on the west into a long vaulted chamber. The Arabic reference says the gate was joined to Bab al-Nasr by two routes, one running over the wall and one under it.",
+            "ar": "الدفاع ماكانش رمز بس. الوزارة بتوصف فتحات في أرضية المصطبة اللي بين البرجين، كان الزيت المغلي بيتصب منها على أي حد يوصل لهناك؛ والمرجع الإنجليزي بيضيف اللي من جوه: دركاة تحت قبة ضحلة شايلها مقرنصات، وبيوصفها بأنها أقرب لعمارة بيزنطة، وباب في الناحية الشرقية على تربة شخص مش معروف اسمه بيتسمى سيدي زوك، وباب في الناحية الغربية على قاعة طويلة بعقد. والمرجع العربي بيقول إن البوابة كانت متوصلة بباب النصر بطريقين، واحد فوق السور وواحد تحته."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/",
+            "https://en.wikipedia.org/wiki/Bab_al-Futuh",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%81%D8%AA%D9%88%D8%AD_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+          ]
+        },
+        {
+          "text": {
+            "en": "It has had a second life as an image. The English reference notes that the gate's own façade carries no inscription, and that the nearest one, in floriated Kufic, is east of it on the wall salient around the northern minaret of the al-Hakim Mosque; it also records that Vittore Carpaccio put the gate into his painting of Saint George and the Dragon in 1502, which is how a Fatimid gate in Cairo ended up in a Venetian picture.",
+            "ar": "ولها حياة تانية كصورة. المرجع الإنجليزي بيذكر إن واجهة البوابة نفسها مفيهاش نقش، وإن أقرب نقش، بالخط الكوفي المورق، شرقها على السور البارز حوالين مئذنة جامع الحاكم الشمالية؛ وبيذكر كمان إن فيتوريه كرباتشيو حط البوابة في لوحته عن القديس جرجس والتنين سنة 1502، وكده بوابة فاطمية في القاهرة وصلت للوحة في البندقية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bab_al-Futuh"
           ]
         }
+      ]
+    },
+    "see": {
+      "en": "Stand back first and read the face, then the arch, then the overhang, then walk through and look at the floor. The gate is small enough to take in one go, so take it in order.",
+      "ar": "قف بعيد الأول واقرا الواجهة، وبعدها العقد، وبعدها الجزء البارز، وبعدها ادخل وبص على الأرض. البوابة صغيرة تخلصها مرة واحدة، فخدها بالترتيب.",
+      "sources": [
+        "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/",
+        "https://egymonuments.gov.eg/ar/monuments/bab-al-futuh/",
+        "https://en.wikipedia.org/wiki/Bab_al-Futuh",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%81%D8%AA%D9%88%D8%AD_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
       ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/"
+        "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/",
+        "https://egymonuments.gov.eg/ar/monuments/bab-al-futuh/",
+        "https://en.wikipedia.org/wiki/Bab_al-Futuh",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%81%D8%AA%D9%88%D8%AD_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Stand back and take the whole face. Two towers with rounded fronts are joined by a platform, and the English reference gives the height as twenty-two metres; from a few steps away you can see that the decoration is denser and finer than at Bab al-Nasr down the street.",
+            "ar": "قف بعيد وخد الواجهة كلها. برجين بواجهات مدورة بيوصلهم مصطبة، والمرجع الإنجليزي بيقول الارتفاع اتنين وعشرين متر؛ ومن كام خطوة بعيد تقدر تشوف إن الزخرفة أكثف وأنضف من باب النصر اللي في نفس الشارع."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bab_al-Futuh"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the arch. It is splayed rather than round, and the whole surface is a carved lattice of lozenges, each with a rosette or a cross inside it, which is the detail most photographs of the gate are actually of.",
+            "ar": "وبعدها العقد. مفتوح مش مدور، والسطح كله شبكة محفورة من معينات، في كل واحدة وردة أو صليب، وده التفصيل اللي معظم صور البوابة بتكون عنه فعلاً."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bab_al-Futuh",
+            "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/"
+          ]
+        },
+        {
+          "text": {
+            "en": "Look up at the overhang. The section that juts out between the towers is held on stone brackets, and two of them are carved as rams' heads; the English reference ties the ram to Mars, al-Qahir in Arabic, the name the Fatimids gave the city. Between the brackets are carved panels, and the eight-pointed star among them is worth finding.",
+            "ar": "بص لفوق على الجزء البارز. القطعة اللي خارجة بين البرجين شايلاها كوابيل حجر، واتنين منهم محفورين على شكل راس كبش؛ والمرجع الإنجليزي بيربط الكبش بالمريخ، القاهر بالعربي، الاسم اللي الفاطميين سموا بيه المدينة. وبين الكوابيل لوحات محفورة، والنجمة التمانية اللي بينهم تستاهل تدوّر عليها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bab_al-Futuh"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the towers themselves. Their inner faces carry large blind arches with cushion-shaped voussoirs, their fronts carry shallower blind arches, and above those are recessed panels pierced by arrow slits; along the top runs the looped molding that the English reference calls the earliest example of a motif Mamluk builders later used everywhere.",
+            "ar": "وبعدها البرجين نفسهم. الوش الداخلي فيهم عليه عقود مقفولة كبيرة بحجر وسادي الشكل، ووشهم من بره عليه عقود مقفولة أضحل، وفوقهم مساحات غاطسة فيها فتحات رمي؛ وعلى طول الأعلى الشريط الملفوف اللي المرجع الإنجليزي بيقول إنه أقدم مثال لزخرفة استخدمها المعماريين المماليك بعدها في كل حاجة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bab_al-Futuh"
+          ]
+        },
+        {
+          "text": {
+            "en": "Walk through and look down. The passage floor has the shafts the ministry describes for pouring boiling oil on attackers, and inside there is a small vestibule under a shallow dome on pendentives, with a door east to the tomb called Sidi Zouk and a door west to a long vaulted chamber; whether those spaces are open on the day is a separate question, so ask rather than assume.",
+            "ar": "ادخل وبص على الأرض. أرضية الممر فيها الفتحات اللي الوزارة بتوصفها لصب الزيت المغلي على المهاجمين، ومن جوه في دركاة صغيرة تحت قبة ضحلة على مقرنصات، وباب شرق على التربة اللي اسمها سيدي زوك وباب غرب على قاعة طويلة بعقد؛ أما إن كان الأماكن دي مفتوحة في اليوم فده سؤال تاني، فاسأل بدل ما تفترض."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/",
+            "https://en.wikipedia.org/wiki/Bab_al-Futuh"
+          ]
+        },
+        {
+          "text": {
+            "en": "Finally, place it. The gate is the northern doorway of Al-Muizz Street, with the al-Hakim Mosque alongside and the street running south to Bab Zuwayla; the Arabic reference says it was linked to Bab al-Nasr by a route over the wall and another under it. People use it as a street rather than an exhibit, which is the best thing about it, and access to the towers, the wall walk and the rooms inside is worth checking on the day.",
+            "ar": "وأخيراً حدد مكانك. البوابة هي المدخل الشمالي لشارع المعز، وجامع الحاكم جنبها والشارع ماشي جنوباً لحد باب زويلة؛ والمرجع العربي بيقول إنها كانت متوصلة بباب النصر بطريق فوق السور وطريق تحته. والناس بتستخدمها كشارع مش كمعروض، وده أحسن حاجة فيها، وإتاحة البرجين والممشى فوق السور والأوض اللي جوه تستاهل تسأل عليها في اليوم نفسه."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%81%D8%AA%D9%88%D8%AD_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)",
+            "https://en.wikipedia.org/wiki/Bab_al-Futuh"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -13960,7 +14068,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-17",
     "photos": {
       "khan-photo-3": {
         "file": "khan-photo-3",
@@ -14155,7 +14263,13 @@
           "https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security"
         ]
       }
-    ]
+    ],
+    "sourceLabels": {
+      "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/": "Ministry of Tourism and Antiquities, Bab al-Futuh",
+      "https://egymonuments.gov.eg/ar/monuments/bab-al-futuh/": "باب الفتوح, Arabic ministry page",
+      "https://en.wikipedia.org/wiki/Bab_al-Futuh": "Bab al-Futuh, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%81%D8%AA%D9%88%D8%AD_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)": "باب الفتوح, Arabic Wikipedia"
+    }
   },
   "bab-al-nasr": {
     "history": {
