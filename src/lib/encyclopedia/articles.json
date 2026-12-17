@@ -12022,47 +12022,167 @@
   },
   "sultan-barquq-complex": {
     "history": {
-      "en": "Built for Sultan al-Zahir Barquq in 1384-1386, the complex combined a madrasa for the four Sunni legal schools, a mosque, a Sufi khanqah and a mausoleum for members of his family.",
-      "ar": "المجموعة اتبنت للسلطان الظاهر برقوق بين 1384 و1386، وجمعت مدرسة للمذاهب السنية الأربعة وجامع وخانقاه صوفية وضريح لأفراد من أسرته.",
-      "items": [],
+      "en": "A building put up to answer a question: whether a new ruler with no inherited claim could make himself look like the continuation of the old one. The answer is in the street, because he built directly beside the monuments of the sultans he had displaced, and it is in the detail, because nothing on this facade was left plain.",
+      "ar": "مبنى اتبنى عشان يجاوب على سؤال: هل حاكم جديد من غير حق موروث يقدر يخلي شكله امتداد للي قبله. الإجابة في الشارع، لأنه بنى جنب آثار السلاطين اللي شالهم بالظبط، وفي التفاصيل، لأن مفيش حاجة على الواجهة دي اتسابت سادة. واللي بيميّز المكان إنه مش أثر لوحده: مجموعة بتعمل شغل مدرسة وجامع وبيت صوفية وتربة في نفس الوقت، وكل وظيفة ليها حيزها. وفي كل حيز تفصيلة اتعملت عشان تتشاف، من الباب النحاس للسقف المذهب، ودي اللي بتخلي الزيارة قراية مش مرور.",
+      "sources": [
+        "https://egymonuments.gov.eg/en/monuments/madrasa-and-khanaqah-of-sultan-al-zahir-barquq",
+        "https://egymonuments.gov.eg/ar/monuments/madrasa-and-khanaqah-of-sultan-al-zahir-barquq",
+        "https://en.wikipedia.org/wiki/Funerary_complex_of_Sultan_Barquq",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1_%D8%A8%D8%B1%D9%82%D9%88%D9%82",
+        "https://www.archnet.org/sites/2217"
+      ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/madrasa-and-khanaqah-of-sultan-al-zahir-barquq"
-      ]
-    },
-    "see": {
-      "en": "Architectural details worth looking for, subject to current visitor access.",
-      "ar": "تفاصيل معمارية تستاهل تبص عليها، حسب إتاحة الزيارة الحالية.",
+        "https://egymonuments.gov.eg/en/monuments/madrasa-and-khanaqah-of-sultan-al-zahir-barquq",
+        "https://egymonuments.gov.eg/ar/monuments/madrasa-and-khanaqah-of-sultan-al-zahir-barquq",
+        "https://en.wikipedia.org/wiki/Funerary_complex_of_Sultan_Barquq",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1_%D8%A8%D8%B1%D9%82%D9%88%D9%82",
+        "https://www.archnet.org/sites/2217"
+      ],
       "items": [
         {
           "text": {
-            "en": "The open courtyard and the four surrounding iwans.",
-            "ar": "الصحن المكشوف والإيوانات الأربعة اللي حواليه."
+            "en": "Barquq was a Circassian mamluk bought by the emir Yalbugha al-Umari, trained in the barracks of the citadel, and he took the throne in 1382 by deposing a child sultan, then filled the state with mamluks of his own origin. The English reference explains the name of his line: because they lived and trained in the towers of the citadel they were called Burji, mamluks of the tower. Archnet adds how he set about looking legitimate: he married Baghdad Khatun, a widow of Sultan Sha'ban and a descendant of Qalawun, and chose a site on Al-Muizz Street beside the monuments of Qalawun and al-Nasir Muhammad.",
+            "ar": "برقوق كان مملوك جركسي اشتراه الأمير يلبغا العمري، واتدرّب في طوابق القلعة، ووصل للسلطنة سنة 1382 بعد ما شال سلطان طفل، وبعدها ملي الدولة بمماليك من أصله. المرجع الإنجليزي بيشرح اسم دولته: لأنهم عاشوا واتدربوا في أبراج القلعة اتسموا برجية، مماليك البرج. وأركنت بيضيف إزاي حاول يبان شرعي: اتجوز بغداد خاتون، أرملة السلطان شعبان ومن نسل قلاوون، واختار مكان في شارع المعز جنب آثار قلاوون والناصر محمد."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/madrasa-and-khanaqah-of-sultan-al-zahir-barquq"
+            "https://en.wikipedia.org/wiki/Funerary_complex_of_Sultan_Barquq",
+            "https://www.archnet.org/sites/2217"
           ]
         },
         {
           "text": {
-            "en": "The marble mihrab, wooden pulpit and colored marble surfaces in the prayer iwan.",
-            "ar": "المحراب الرخام والمنبر الخشب وكسوات الرخام الملوّن في إيوان القبلة."
+            "en": "The plot was not empty. The Arabic reference says a funduq known as Khan al-Zakat stood there, owned by the heirs of al-Nasir Muhammad ibn Qalawun, and that Barquq bought it from them on 12 Rajab 786, in 1384, began demolition on 24 Rajab and laid the foundation stone in Shawwal; it also records the huge blocks brought for the walls, known as al-Ajali. The English reference adds that Mamluk monuments were often built with forced labour, prisoners or corvee, but that this one was reported to have used paid workers only.",
+            "ar": "المكان ماكانش فاضي. المرجع العربي بيقول إنه كان فيه فندق معروف بخان الزكاة، مملوك لورثة الناصر محمد بن قلاوون، وإن برقوق اشتراه منهم في 12 رجب سنة 786، يعني 1384، وبدأ الهدم في 24 رجب وحط حجر الأساس في شوال؛ وبيذكر كمان الحجارة الضخمة اللي جابت للحيطان، المعروفة بالعجالي. والمرجع الإنجليزي بيضيف إن آثار المماليك كانت بتتبني كتير بالسخرة والأسرى، لكن ده اتبنى حسب اللي اتكتب بعمال بأجر بس."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/madrasa-and-khanaqah-of-sultan-al-zahir-barquq"
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1_%D8%A8%D8%B1%D9%82%D9%88%D9%82",
+            "https://en.wikipedia.org/wiki/Funerary_complex_of_Sultan_Barquq"
           ]
         },
         {
           "text": {
-            "en": "The entrance façade, Mamluk minaret and carved inscriptions.",
-            "ar": "واجهة المدخل والمئذنة المملوكية والكتابات المنحوتة."
+            "en": "The foundation deed sets out what the building was for. The English reference reads it as a Friday mosque, a madrasa teaching the four Sunni schools to 125 students, and a khanqah for sixty Sufis, with a domed tomb attached; the ministry lists the service spaces that came with it, rooms for students, classes for the Sufis, a kitchen, a latrine and a stable for animals. Archnet adds Behrens-Abouseif's reading of the deed's vocabulary, that it calls the complex a madrasa-khanqah and its living units bayt rather than the tabaqa of an ordinary apartment block, and that putting a Sufi programme into a madrasa shows Sufism moving into ordinary urban life.",
+            "ar": "وثيقة الوقف بتحدد المبنى اتعمل لإيه. المرجع الإنجليزي بيقراها كجامع للجمعة، ومدرسة بتدرّس المذاهب السنية الأربعة وفيها 125 طالب، وخانقاه لستين صوفي، ومعاها قبة ضريحية؛ والوزارة بتعدّ الخدمات اللي اتبنت معاها، أوض للطلبة وطبقات للصوفية ومطبخ ودورة مياه وحظيرة للدواب. وأركنت بينقل قراءة بهرنس أبو سيف لمصطلحات الوثيقة، إنها بتسمي المجموعة مدرسة خانقاه وبتسمي وحدات السكن فيها بيت مش طبقة زي العمارات العادية، وإن وجود برنامج صوفي جوه مدرسة بيوضّح إن التصوف بقى جزء من حياة المدينة."
           },
           "source_urls": [
+            "https://en.wikipedia.org/wiki/Funerary_complex_of_Sultan_Barquq",
+            "https://egymonuments.gov.eg/en/monuments/madrasa-and-khanaqah-of-sultan-al-zahir-barquq",
+            "https://www.archnet.org/sites/2217"
+          ]
+        },
+        {
+          "text": {
+            "en": "Two men did the work and both are named. The English reference gives the architect as Ahmad al-Tuluni, a master builder from a family of carpenters and stone-cutters who reached unusual standing for his trade, with Barquq marrying two of his female relatives and al-Tuluni later building himself a tomb in the Southern Cemetery; the supervisor was the emir Jarkas al-Khalili, the sultan's master of the stables, who also built the khan that gave Khan al-Khalili its name. Archnet notes that Jarkas's name appears in the inauguration inscription on the facade and in the courtyard, and the Arabic reference records the opening in 1386: the school furnished with mats, the fountain filled with sugar, the sultan present, and the first Friday prayer held that Ramadan.",
+            "ar": "اتنين عملوا الشغل واسمهم مكتوب. المرجع الإنجليزي بيقول إن المهندس أحمد الطولوني، معلم من عيلة نجارين وحجّارين ووصل لمكانة مش عادية لأهل صنعته، وبرقوق جوّز اتنين من قريباته، والطولوني بعدها بنى لنفسه تربة في الصحراء الجنوبية؛ والمشرف كان الأمير جركس الخليلي، أمير آخور السلطان، وهو نفسه اللي بنى الخان اللي خد اسمه خان الخليلي. وأركنت بيذكر إن اسم جركس موجود في نقش الافتتاح على الواجهة وفي الصحن، والمرجع العربي بينقل افتتاح 1386: المدرسة اتفرشت بالحصر، والفسقية اتملت سكر، والسلطان حضر، وأول جمعة اتصلت فيها في رمضان."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Funerary_complex_of_Sultan_Barquq",
+            "https://www.archnet.org/sites/2217",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1_%D8%A8%D8%B1%D9%82%D9%88%D9%82"
+          ]
+        },
+        {
+          "text": {
+            "en": "The dome was meant for the sultan and it did not get him. The ministry says it held his father, a number of his wives and his sons; the English reference says the chamber holds the tomb of one of his daughters, Fatima, and that Barquq moved his father's remains into it when the complex was finished. Both references agree that Barquq himself died in 1399 and was buried elsewhere: the Arabic reference says in the Mamluks' desert, today's Abbasiya, and that his son Faraj built the tomb he had asked for there, while the English reference says he wished to be buried in a new mausoleum in the Northern Cemetery, a task his son completed.",
+            "ar": "القبة كانت للسلطان وماخدتهوش. الوزارة بتقول إنها فيها والده وعدد من زوجاته وأبنائه؛ والمرجع الإنجليزي بيقول إن القبة فيها قبر واحدة من بناته، فاطمة، وإن برقوق نقل رفات والده ليها لما المجموعة خلصت. والمرجعين متفقين إن برقوق نفسه مات سنة 1399 واتدفن في مكان تاني: المرجع العربي بيقول في صحراء المماليك، العباسية دلوقتي، وإن ابنه فرج بنى له هناك التربة اللي وصّى بيها، والمرجع الإنجليزي بيقول إنه طلب يتدفن في تربة جديدة في الصحراء الشرقية وابنه كمّل الموضوع."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/madrasa-and-khanaqah-of-sultan-al-zahir-barquq",
+            "https://en.wikipedia.org/wiki/Funerary_complex_of_Sultan_Barquq",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1_%D8%A8%D8%B1%D9%82%D9%88%D9%82"
+          ]
+        },
+        {
+          "text": {
+            "en": "The fabric has been repaired, robbed and reused. The Arabic reference records the committee for the preservation of Arab antiquities rebuilding the dome in 1893 to an old image, keeping its gilded muqarnas, and putting up the courtyard fountain's dome in 1896 in place of an earlier one of which only the spout survived; it also records that the pulpit in the prayer hall is not the original, but a simple wooden one added by Sultan Jaqmaq with his name carved on it. The English reference notes that the original minbar was stolen and replaced, and that ornaments were taken from the minbar and the door in 2012 and 2013; it also records a lesser-known use, as a shelter for evicted families in the 1970s.",
+            "ar": "المبنى اترمم واتسرق واستخدم من تاني. المرجع العربي بيذكر إن لجنة حفظ الآثار العربية بنت القبة سنة 1893 على صورة قديمة وحافظت على مقرنصها المذهب، وعملت قبة فسقية الصحن سنة 1896 بدل واحدة قديمة مافضلش منها غير الفوارة؛ وبيذكر كمان إن المنبر اللي في إيوان القبلة مش الأصلي، ده منبر خشب بسيط ضافه السلطان جقمق واسمه محفور عليه. والمرجع الإنجليزي بيذكر إن المنبر الأصلي اتسرق واتبدّل، وإن زخارف اتاخدت من المنبر والباب في 2012 و2013؛ وبيذكر كمان استخدام أقل شهرة، إن المكان استضاف أسر اتشردت في السبعينات."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1_%D8%A8%D8%B1%D9%82%D9%88%D9%82",
+            "https://en.wikipedia.org/wiki/Funerary_complex_of_Sultan_Barquq"
+          ]
+        }
+      ]
+    },
+    "see": {
+      "en": "Read the facade first, then the door, then the turn into the courtyard, and leave the tomb for last. The decoration is the argument, so look at it in the order a person walking in from the street would have met it.",
+      "ar": "اقرا الواجهة الأول، وبعدها الباب، وبعدها الدخلة اللي بتلف على الصحن، وسيب القبة لآخر حاجة. الزخرفة هنا هي الكلام نفسه، فبص عليها بالترتيب اللي أي داخل من الشارع كان بيقابله.",
+      "sources": [
+        "https://egymonuments.gov.eg/en/monuments/madrasa-and-khanaqah-of-sultan-al-zahir-barquq",
+        "https://egymonuments.gov.eg/ar/monuments/madrasa-and-khanaqah-of-sultan-al-zahir-barquq",
+        "https://en.wikipedia.org/wiki/Funerary_complex_of_Sultan_Barquq",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1_%D8%A8%D8%B1%D9%82%D9%88%D9%82",
+        "https://www.archnet.org/sites/2217"
+      ],
+      "source_urls": [
+        "https://egymonuments.gov.eg/en/monuments/madrasa-and-khanaqah-of-sultan-al-zahir-barquq",
+        "https://egymonuments.gov.eg/ar/monuments/madrasa-and-khanaqah-of-sultan-al-zahir-barquq",
+        "https://en.wikipedia.org/wiki/Funerary_complex_of_Sultan_Barquq",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1_%D8%A8%D8%B1%D9%82%D9%88%D9%82",
+        "https://www.archnet.org/sites/2217"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Read the facade as a wall in a competition. The English reference describes the portal projecting from the street at the southern corner, the foundation inscription running below a band of muqarnas, a second Qur'anic inscription lower down around the doorway in a calligraphy whose top strokes join into flower-like knots, and two round windows that mark the positions of the madrasa's mihrab and the tomb's; the minaret sits at the far northern corner so that it reads against the dome.",
+            "ar": "اقرا الواجهة كأنها حيطة في مسابقة. المرجع الإنجليزي بيوصف المدخل البارز من الشارع عند الطرف القبلي، ونقش التأسيس ماشي تحت شريط مقرنصات، ونقش قرآن تاني أوطى حوالين الباب بخط بيوصل رؤوس حروفه في عقد زي الورد، وشباكين مدورين بيحددوا مكان محراب المدرسة ومحراب القبة؛ والمئذنة في الطرف البحري البعيد عشان تتقري قصاد القبة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Funerary_complex_of_Sultan_Barquq",
+            "https://www.archnet.org/sites/2217"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the door. The English reference describes bronze doors worked in geometric patterns of eighteen- and twelve-pointed stars with another inscription, and a large inlaid marble panel above them, possibly brought from Syria; the Arabic reference says the leaves are plated in bronze pierced with fine ornament and inlaid with silver, and calls them the closest in resemblance to Sultan Hassan's doors, which are now in the mosque of al-Mu'ayyad Shaykh.",
+            "ar": "وبعدها الباب. المرجع الإنجليزي بيوصف مصاريع نحاس مشغولة بأشكال هندسية من نجوم 18 و12 ضلع ومعاها نقش تاني، ولوح رخام مطعّم كبير فوقهم، يمكن جايبينه من الشام؛ والمرجع العربي بيقول إن المصاريع مغشية بالنحاس المفرغ بنقوش دقيقة ومكفتة بالفضة، وبيوصفها إنها أقرب المصاريع شبه بمصاريع السلطان حسن اللي بقت دلوقتي في جامع المؤيد شيخ."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Funerary_complex_of_Sultan_Barquq",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1_%D8%A8%D8%B1%D9%82%D9%88%D9%82"
+          ]
+        },
+        {
+          "text": {
+            "en": "Take the turn. Inside, a square vestibule sits under a small octagonal dome clad in red and white stone, and from it a bent corridor paved with discs of coloured marble leads into the courtyard, which is the ordinary Mamluk way of taking a visitor out of the noise of the street before showing him the building.",
+            "ar": "خد اللفة. من جوه في دركاة مربعة تحت قبة صغيرة مثمنة مكسية بحجر أحمر وأبيض، ومنها دهليز مايل مفروش بدواير رخام ملوّن بيوصلك للصحن، ودي الطريقة المملوكية المعتادة إنها تطلع الزائر من دوشة الشارع قبل ما توريه المبنى."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1_%D8%A8%D8%B1%D9%82%D9%88%D9%82",
+            "https://en.wikipedia.org/wiki/Funerary_complex_of_Sultan_Barquq"
+          ]
+        },
+        {
+          "text": {
+            "en": "In the courtyard, take the four iwans in order. The walls alternate coloured stone, and the qibla iwan, the largest, is carried on granite columns with heavy capitals; in it are the mihrab clad in black marble cut into crenellated shapes over a white ground with shell, turquoise and red inlays, the marble bench of the muezzin, and the Qur'an chair with its sides inlaid with ivory. The fountain under its dome in the middle is a nineteenth-century replacement for an earlier one, so do not read it as Mamluk.",
+            "ar": "في الصحن خد الإيوانات الأربعة بالترتيب. الحيطة فيها حجر ملوّن بالتبادل، وإيوان القبلة، وهو الأكبر، شايله أعمدة جرانيت بتيجان تقيلة؛ وفيه المحراب المكسّي رخام أسود مقطوع على شكل شرفات على أرضية بيضا فيها فصوص صدفية وفيروزية وحمرا، ودكة المبلغ من الرخام، وكرسي المصحف اللي جوانبه مطعّمة بالسن. والفسقية اللي تحت قبتها في الوسط بديل من القرن التسعتاشر لواحدة أقدم، فمتحسبهاش مملوكية."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1_%D8%A8%D8%B1%D9%82%D9%88%D9%82",
+            "https://en.wikipedia.org/wiki/Funerary_complex_of_Sultan_Barquq"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then look up and then look down. The English reference calls the wooden roof over the qibla iwan the largest single wooden roof in Mamluk architecture, painted and carved and gilt in patterns close to the illumination of Qur'ans of the period; the Arabic reference says the ceiling is flat with a carved boss at its centre and gilded ornament, and that al-Ashraf Barsbay copied it later in his madrasa. On the floor, at the foot of the qibla wall, are mihrab-shaped marble mosaics, which the English reference calls a rare and unusual detail.",
+            "ar": "بعدها بص لفوق وبعدها لتحت. المرجع الإنجليزي بيسمي السقف الخشب فوق إيوان القبلة أكبر سقف خشب واحد في العمارة المملوكية، مرسوم ومنقوش ومذهب بنقوش قريبة من تذهيب المصاحف في الفترة دي؛ والمرجع العربي بيقول إن السقف مستوي وفي وسطه سرة مخوصة وزخارف مذهبة، وإن الأشرف برسباي حاكاه بعدها في مدرسته. وعلى الأرض، عند رجل حيطة القبلة، في فصوص رخام على شكل محاريب، والمرجع الإنجليزي بيوصفها بأنها تفصيلة نادرة وغريبة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Funerary_complex_of_Sultan_Barquq",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1_%D8%A8%D8%B1%D9%82%D9%88%D9%82"
+          ]
+        },
+        {
+          "text": {
+            "en": "Finish in the tomb, then behind it. The chamber sits beside the prayer hall behind its own wall, under the dome, with wooden pendentives carved in muqarnas and gilded; its mihrab is noticeably narrower than the one in the prayer hall, and the English reference suggests the reason, that the flanking windows were left wide enough for Qur'an reciters to sit in and be heard from the street. Behind the western iwan are the remains of the khanqah, four parallel blocks of Sufi cells four storeys high with marble thresholds still in place. The complex stands in the stretch of Al-Muizz Street known as al-Nahhasin, the coppersmiths, in a street that is still a working market rather than a museum corridor, a few minutes from Bab al-Nasr; the ministry sells a combined ticket covering several monuments on this stretch, so check the current position on hours and what the ticket covers before you go.",
+            "ar": "اختم بالقبة، وبعدها اللي وراها. القبة جنب إيوان القبلة ورا حيطة لوحدها، وتحت القبة مقرنصات خشب منقوشة ومذهبة؛ ومحرابها أضيق بشكل واضح من محراب الإيوان، والمرجع الإنجليزي بيقترح السبب، إن الشبابيك اللي على الجانبين اتسابت واسعة عشان يقعد فيها قرّاء القرآن ويتسمعوا من الشارع. وورا الإيوان الغربي بقايا الخانقاه، أربع مجموعات متوازية من خلاوي الصوفية بأربع طوابق ولبادها الرخام لسه موجود. والمجموعة واقفة في الجزء المعروف بالنحاسين من شارع المعز، في شارع لسه سوق شغّال مش ممر متحف، وعلى دقايق من باب النصر؛ والوزارة بتبيع تذكرة مجمعة بتشمل كذا أثر في الجزء ده، فاسأل على الوضع الحالي في المواعيد وفي اللي التذكرة بتشمله قبل ما تروح."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Funerary_complex_of_Sultan_Barquq",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1_%D8%A8%D8%B1%D9%82%D9%88%D9%82",
             "https://egymonuments.gov.eg/en/monuments/madrasa-and-khanaqah-of-sultan-al-zahir-barquq"
           ]
         }
-      ],
-      "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/madrasa-and-khanaqah-of-sultan-al-zahir-barquq"
       ]
     },
     "nearby": {
@@ -12291,7 +12411,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-17",
     "photos": {
       "khan-photo-3": {
         "file": "khan-photo-3",
@@ -12486,7 +12606,14 @@
           "https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security"
         ]
       }
-    ]
+    ],
+    "sourceLabels": {
+      "https://egymonuments.gov.eg/en/monuments/madrasa-and-khanaqah-of-sultan-al-zahir-barquq": "Ministry of Tourism and Antiquities, Madrasa and Khanqah of Sultan Barquq",
+      "https://egymonuments.gov.eg/ar/monuments/madrasa-and-khanaqah-of-sultan-al-zahir-barquq": "مدرسة وخانقاة السلطان الظاهر برقوق, Arabic ministry page",
+      "https://en.wikipedia.org/wiki/Funerary_complex_of_Sultan_Barquq": "Funerary complex of Sultan Barquq, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1_%D8%A8%D8%B1%D9%82%D9%88%D9%82": "مجموعة السلطان الظاهر برقوق, Arabic Wikipedia",
+      "https://www.archnet.org/sites/2217": "Archnet, Masjid al-Sultan Barquq"
+    }
   },
   "al-aqmar-mosque": {
     "history": {
