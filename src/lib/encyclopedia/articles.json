@@ -38844,18 +38844,180 @@
   },
   "baltim": {
     "history": {
-      "en": "Medieval accounts identify Baltim as an administrative center of the Burullus district. Its history therefore belongs to the settled Delta coast as well as its later role as a seaside destination.",
-      "ar": "روايات العصور الوسطى بتذكر بلطيم كمركز إداري لإقليم البرلس. تاريخها جزء من عمران ساحل الدلتا، جنب دورها اللي جه بعد كده كمصيف.",
+      "en": "A Delta town that comes in two pieces: a working town on the shore of a brackish lake and, five kilometres north of it, a summer resort laid along the Mediterranean. The reason to go is that the two halves explain each other. One lives off the water all year, the other fills up for a season, and the road between them is short enough to walk the difference.",
+      "ar": "مدينة في الدلتا بتيجي على قطعتين: بلد شغالة على شط بحيرة مالحة، وعلى بعد خمس كيلومتر شمالها مصيف متفرش على المتوسط. وسبب الزيارة إن القطعتين بيشرحوا بعض. واحدة عايشة من المية طول السنة، والتانية بتتملي موسم، والطريق بينهم قصير تخلصه وتشوف الفرق. والحكاية كلها في اسم قديم على لسان مؤرخين مختلفين، وفي بحيرة هي اللي عملت البلد، وفي مصيف اتبنى بعد كده على البحر بشط طويل.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Baltim"
+        "https://en.wikipedia.org/wiki/Baltim",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%B7%D9%8A%D9%85",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D9%8A%D9%81_%D8%A8%D9%84%D8%B7%D9%8A%D9%85_(%D9%85%D8%AF%D9%8A%D9%86%D8%A9)",
+        "https://en.wikipedia.org/wiki/Lake_Burullus",
+        "https://rsis.ramsar.org/ris/408",
+        "https://sis.gov.eg/Story/180185/Kafr-El-Sheikh-Governorate?lang=en-us",
+        "https://www.elbalad.news/4028024"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Baltim",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%B7%D9%8A%D9%85",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D9%8A%D9%81_%D8%A8%D9%84%D8%B7%D9%8A%D9%85_(%D9%85%D8%AF%D9%8A%D9%86%D8%A9)",
+        "https://en.wikipedia.org/wiki/Lake_Burullus",
+        "https://rsis.ramsar.org/ris/408",
+        "https://sis.gov.eg/Story/180185/Kafr-El-Sheikh-Governorate?lang=en-us",
+        "https://www.elbalad.news/4028024"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The name is older than the town's own record of itself, and the references do not agree on where it comes from. The English reference says the second part of the name preserves Ancient Egyptian tm.t, 'end, furthest part of Egypt', which fits a place at the top of the Delta; the Arabic reference gives the village's original name at the Islamic conquest as Atoum and then follows it as Baltim through the medieval registers; an Egyptian newspaper account instead derives the name from Ptolemy and says the Ptolemies first founded the town. The three are given as each source has them.",
+            "ar": "الاسم أقدم من سجل البلد عن نفسه، والمراجع مش متفقين على أصله. المرجع الإنجليزي بيقول إن الجزء التاني من الاسم محتفظ بالمصري القديم بمعنى آخر مصر وأقصاها، وده يناسب مكان في قمة الدلتا؛ والمرجع العربي بيدي الاسم الأصلي للقرية وقت الفتح الإسلامي أتوم وبعدها بيمشي وراه باسم بلطيم في دفاتر العصور الوسطى؛ وفي رواية في صحيفة مصرية بترجع الاسم لبطليموس وبتقول إن البطالمة هما اللي أسسوا المدينة الأول. والتلاتة مكتوبين زي ما كل مصدر بيقولهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Baltim",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%B7%D9%8A%D9%85",
+            "https://www.elbalad.news/4028024"
+          ]
+        },
+        {
+          "text": {
+            "en": "The medieval record is administrative, and it is dense. The Arabic reference finds Baltim in Ibn Mammati's register of the Salah al-Din survey within the Nastarawiyya district, again in Ibn al-Ji'an's register of the Nasir survey, in the Ottoman count of 1527 within the Gharbia province, and in the 1813 count after Muhammad Ali's survey. The English reference adds two other facts of standing: a tax reduction under Sultan Barquq, and Ibn Battuta noting Baltim as the capital of the Burullus district, a position the reference says it held into the late 1800s.",
+            "ar": "سجل العصور الوسطى إداري وكثيف. المرجع العربي بيلاقي بلطيم في دفتر ابن مماتي لروك صلاح الدين جوه أعمال النستراوية، وتاني في دفتر ابن الجيعان لروك الناصر، وفي تربيع سنة 1527 جوه ولاية الغربية، وفي تعداد 1813 بعد مسح محمد علي. والمرجع الإنجليزي بيضيف حاجتين تانيين: تخفيف ضريبة في عهد السلطان برقوق، وإن ابن بطوطة ذكر بلطيم كقاعدة لإقليم البرلس، والمرجع بيقول إنها فضلت كده لحد آخر التسعتاشر."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%B7%D9%8A%D9%85",
+            "https://en.wikipedia.org/wiki/Baltim"
+          ]
+        },
+        {
+          "text": {
+            "en": "The counts are on the record and the gap between them is the story. The 1885 census of Egypt recorded Baltim as a village in the Burullus district of Gharbia with 4,286 people, 2,182 men and 2,104 women; the Arabic reference gives 48,015 for 2018 and the English one 51,280 for 2021, which is the difference between a Delta village and a district capital in a century and a half.",
+            "ar": "التعدادات متسجلة والفرق بينها هو الحكاية. تعداد مصر سنة 1885 سجل بلطيم قرية في إقليم البرلس بالغربية بعدد 4,286 نفس، 2,182 راجل و2,104 ست؛ والمرجع العربي بيدي 48,015 سنة 2018 والإنجليزي بيدي 51,280 سنة 2021، وده الفرق بين قرية في الدلتا وقاعدة مركز في قرن ونص."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Baltim",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%B7%D9%8A%D9%85"
+          ]
+        },
+        {
+          "text": {
+            "en": "The lake is the reason the town is where it is. Burullus is a shallow brackish lagoon separated from the Mediterranean by a strip of land about 5.5 kilometres wide, joined to the sea by an outlet channel some 250 metres wide and 5 metres deep, and it has been a Ramsar wetland since 1988 at 46,200 hectares, added to the Montreux Record in 1990. The English reference counts about 50 islands in it and the Arabic one about 28, so the count is given as each has it.",
+            "ar": "البحيرة هي سبب إن البلد مكانها هنا. البرلس بحيرة ضحلة مالحة بيفصلها عن المتوسط شريط أرض عرضه حوالي 5.5 كيلومتر، ومتصلة بالبحر بقناة عرضها حوالي 250 متر وعمقها 5 متر، وهي أرض رطبة مسجلة في رامسار من سنة 1988 بمساحة 46,200 هكتار، واتضافت لسجل مونترو سنة 1990. المرجع الإنجليزي بيعد حوالي 50 جزيرة جواها والعربي بيعد حوالي 28، فالعدد مكتوب زي ما كل واحد بيقوله."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Lake_Burullus",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D8%B3",
+            "https://rsis.ramsar.org/ris/408"
+          ]
+        },
+        {
+          "text": {
+            "en": "The lake is also the town's economy, and it has been changing. The English reference records 33 species of fish, 23 of reptiles, 112 of birds and 18 of mammals in and around the lake on the Egyptian environmental agency's count, and notes that fish species had fallen from 52 recorded at the start of the twentieth century, mostly because agricultural drainage lowered the salinity. The Arabic reference puts the fishing villages on the lake shore at the base of the fishery and names the boat-building trade there.",
+            "ar": "البحيرة كمان اقتصاد البلد، وبتتغير. المرجع الإنجليزي بيسجل 33 نوع سمك و23 نوع زواحف و112 نوع طير و18 نوع من الثدييات في البحيرة وحواليها على حساب جهاز شئون البيئة، وبيذكر إن أنواع السمك نزلت من 52 نوع مسجلين في أول القرن العشرين، والسبب الأكبر صرف زراعي قلل الملوحة. والمرجع العربي بيحط قرى الصيد على شط البحيرة كأساس الثروة السمكية وبيذكر صناعة مراكب الصيد هناك."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Lake_Burullus",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D8%B3"
+          ]
+        },
+        {
+          "text": {
+            "en": "The second half of the town is modern and administrative. The Arabic reference gives the resort city, Masyaf Baltim, an establishment date of 2007, and describes it as the northernmost urban area in Egypt, on 11 kilometres of Mediterranean coast, with seven beaches, three hotels and the international coastal road passing 1.5 kilometres away. That is the piece that turns a fishing town into a summer destination.",
+            "ar": "النص التاني من البلد حديث وإداري. المرجع العربي بيدي مدينة مصيف بلطيم تاريخ تأسيس 2007، وبيوصفها إنها أكثر مناطق مصر تطرفاً للشمال، على 11 كيلومتر من ساحل المتوسط، وفيها سبع شواطئ وتلات فنادق والطريق الدولي الساحلي بيعدي على بعد 1.5 كيلومتر. وده الجزء اللي حوّل بلد صيد لمقصد مصيف."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D9%8A%D9%81_%D8%A8%D9%84%D8%B7%D9%8A%D9%85_(%D9%85%D8%AF%D9%8A%D9%86%D8%A9)"
+          ]
+        },
+        {
+          "text": {
+            "en": "The town keeps one date that is not about either water. The Arabic newspaper account records the national day of the Burullus district and of Kafr el-Sheikh governorate as 4 November, marking the naval action of 1956 off Burj al-Burullus, when Egyptian torpedo boats engaged a French warship, and says an historic cannon attributed to Orabi stands on the resort's Fanar beach. The date belongs to the district rather than to Baltim alone, and the account of the cannon is that paper's.",
+            "ar": "البلد محتفظة بتاريخ واحد مش عن أي مية. الرواية الصحفية المصرية بتسجل إن العيد القومي لمركز البرلس ولمحافظة كفر الشيخ هو 4 نوفمبر، ذكرى المعركة البحرية سنة 1956 قدام برج البرلس، لما زوارق الطوربيد المصرية اشتبكت مع بارجة فرنسية، وبتقول إن مدفع أثري بينسب لعرابي واقف على شاطئ الفنار في المصيف. والتاريخ ده بتاع المركز مش بلطيم لوحدها، والرواية عن المدفع رواية الصحيفة دي."
+          },
+          "source_urls": [
+            "https://www.elbalad.news/4028024",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D8%B3"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "A northern-Delta town associated with the nearby Mediterranean resort coast.",
-      "ar": "مدينة في شمال الدلتا، مرتبطة بمنطقة المصيف على المتوسط.",
+      "en": "Read the town as two halves and the visit makes sense: the lake side, where the boats, the fish and the market are, and the sea side, where the beaches and the summer streets are. Then look at what sits between them, because the five kilometres in the middle is the part that tells you how the place actually lives.",
+      "ar": "اقرا البلد نصين والزيارة تبقى منطقية: ناحية البحيرة، وفيها المراكب والسمك والسوق، وناحية البحر، وفيها الشواطئ وشوارع المصيف. وبعدين بص على اللي بينهم، لأن الخمس كيلومتر اللي في النص هي اللي بتقولك البلد عايشة إزاي.",
       "sources": [
         "https://en.wikipedia.org/wiki/Baltim",
-        "https://sis.gov.eg/Story/180185/Kafr-El-Sheikh-Governorate?lang=en-us"
+        "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%B7%D9%8A%D9%85",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D9%8A%D9%81_%D8%A8%D9%84%D8%B7%D9%8A%D9%85_(%D9%85%D8%AF%D9%8A%D9%86%D8%A9)",
+        "https://en.wikipedia.org/wiki/Lake_Burullus",
+        "https://rsis.ramsar.org/ris/408",
+        "https://sis.gov.eg/Story/180185/Kafr-El-Sheikh-Governorate?lang=en-us",
+        "https://www.elbalad.news/4028024"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Baltim",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%B7%D9%8A%D9%85",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D9%8A%D9%81_%D8%A8%D9%84%D8%B7%D9%8A%D9%85_(%D9%85%D8%AF%D9%8A%D9%86%D8%A9)",
+        "https://en.wikipedia.org/wiki/Lake_Burullus",
+        "https://rsis.ramsar.org/ris/408",
+        "https://sis.gov.eg/Story/180185/Kafr-El-Sheikh-Governorate?lang=en-us",
+        "https://www.elbalad.news/4028024"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Get the two positions straight first. The resort sits five kilometres north of Baltim town, which is the district capital and the working town on the lake; the Arabic reference puts the resort 80 kilometres from Kafr el-Sheikh and 105 from Desouk, with the coastal road 1.5 kilometres off. Both are in the same district, and the road between them is the whole geography of the visit.",
+            "ar": "رتّب المكانين الأول. المصيف بيقع على خمس كيلومتر شمال مدينة بلطيم، وهي قاعدة المركز والبلد الشغالة على البحيرة؛ والمرجع العربي بيحط المصيف على 80 كيلومتر من كفر الشيخ و105 من دسوق، والطريق الساحلي على بعد 1.5 كيلومتر. والاتنين في نفس المركز، والطريق بينهم هو جغرافيا الزيارة كلها."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D9%8A%D9%81_%D8%A8%D9%84%D8%B7%D9%8A%D9%85_(%D9%85%D8%AF%D9%8A%D9%86%D8%A9)",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%B7%D9%8A%D9%85"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the lake side, which is the older and the busier of the two. The Arabic reference describes summer boat trips out to the islands, and birdwatchers visiting in winter, and the shore villages as the base of the fishery; the Ramsar listing gives the same water as a site of international importance for wintering, staging and breeding birds.",
+            "ar": "وبعدين ناحية البحيرة، وهي الأقدم والأكثر شغل من الاتنين. المرجع العربي بيوصف رحلات مراكب في الصيف للجزر، وإن هواة صيد الطيور بيروحوها في الشتا، وإن قرى الشط هي أساس الثروة السمكية؛ وتسجيل رامسار بيدي نفس المية كموقع ذو أهمية دولية للطيور اللي بتشتّي وبتستريح وبتفرّخ."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D9%8A%D9%81_%D8%A8%D9%84%D8%B7%D9%8A%D9%85_(%D9%85%D8%AF%D9%8A%D9%86%D8%A9)",
+            "https://rsis.ramsar.org/ris/408"
+          ]
+        },
+        {
+          "text": {
+            "en": "The sea side is a single long beach broken into named pieces. The Arabic reference gives the resort 11 kilometres of shore and seven beaches, then names six of them: Fanar, al-Nargis, al-Zahraa, al-Salam, al-Amal and al-Fayruz. The count and the list are both given as the reference has them.",
+            "ar": "ناحية البحر شط طويل واحد متقسم بأسماء. المرجع العربي بيدي المصيف 11 كيلومتر شط وسبع شواطئ، وبعدها بيسمي ستة منهم: الفنار والنرجس والزهراء والسلام والأمل والفيروز. والعدد والقايمة مكتوبين زي ما المرجع بيديهم."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D9%8A%D9%81_%D8%A8%D9%84%D8%B7%D9%8A%D9%85_(%D9%85%D8%AF%D9%8A%D9%86%D8%A9)"
+          ]
+        },
+        {
+          "text": {
+            "en": "Behind the beach the ground changes. The same reference describes the Nargis hills along the resort, where narcissus grows on its own, and says the hills around it produce black grapes, figs and watermelon on rain water rather than irrigation, which is why it singles out their taste; palms and fresh vegetables are part of the same picture, and the fish come out of the lake and the sea.",
+            "ar": "ورا الشط الأرض بتتغير. نفس المرجع بيوصف تلال النرجس على طول المصيف، والنرجس بينبت فيها لوحده، وبيقول إن التلال اللي حواليها بتطلع عنب أسود وتين وبطيخ على مية المطر مش الري، وعشان كده بيميز طعمهم؛ والنخل والخضار الطازة جزء من نفس الصورة، والسمك طالع من البحيرة والبحر."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D9%8A%D9%81_%D8%A8%D9%84%D8%B7%D9%8A%D9%85_(%D9%85%D8%AF%D9%8A%D9%86%D8%A9)"
+          ]
+        },
+        {
+          "text": {
+            "en": "What to do with a day is a choice between two waters rather than a list of sights: a boat out on the lake in the morning and the beach in the afternoon is the shape the sources describe, and the walk between the two halves is the other thing worth doing, because a fishing town and a summer resort five kilometres apart look nothing alike in the same afternoon.",
+            "ar": "تعمل إيه في اليوم اختيار بين ميتين مش قايمة آثار: مركب في البحيرة الصبح وشط بعد الضهر هو الشكل اللي المصادر بتوصفه، والمشوار بين القطعتين هو الحاجة التانية اللي تستاهل، لأن بلد صيد ومصيف على بعد خمس كيلومتر مش شبه بعض في نفس بعد الضهر."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D9%8A%D9%81_%D8%A8%D9%84%D8%B7%D9%8A%D9%85_(%D9%85%D8%AF%D9%8A%D9%86%D8%A9)",
+            "https://en.wikipedia.org/wiki/Lake_Burullus"
+          ]
+        },
+        {
+          "text": {
+            "en": "Check the season before you build a trip around it. The resort is described as a family summer destination and the lake trips are summer trips, while the birdwatching is a winter activity, so the same town offers two different visits depending on the month, and neither the beaches nor the boats are things this page can confirm are running on a given day.",
+            "ar": "اتأكد من الموسم قبل ما تبني عليه رحلة. المصيف متوصف كمقصد صيف للعيلة ورحلات البحيرة رحلات صيف، في حين إن صيد الطيور نشاط شتا، فالبلد نفسها بتقدم زيارتين مختلفتين حسب الشهر، ومش الشواطئ ولا المراكب حاجة الصفحة دي تقدر تأكد إنها شغالة في يوم معين."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D9%8A%D9%81_%D8%A8%D9%84%D8%B7%D9%8A%D9%85_(%D9%85%D8%AF%D9%8A%D9%86%D8%A9)",
+            "https://rsis.ramsar.org/ris/408"
+          ]
+        }
       ]
     },
     "weather": {
@@ -38892,7 +39054,7 @@
         ]
       }
     ],
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-17",
     "eat": [
       {
         "name": {
@@ -38928,6 +39090,21 @@
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Baltim": "Baltim, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%B7%D9%8A%D9%85": "بلطيم, Arabic Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D9%8A%D9%81_%D8%A8%D9%84%D8%B7%D9%8A%D9%85_(%D9%85%D8%AF%D9%8A%D9%86%D8%A9)": "مصيف بلطيم, Arabic Wikipedia",
+      "https://en.wikipedia.org/wiki/Lake_Burullus": "Lake Burullus, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D8%B3": "بحيرة البرلس, Arabic Wikipedia",
+      "https://rsis.ramsar.org/ris/408": "Ramsar Sites Information Service, Lake Burullus",
+      "https://sis.gov.eg/Story/180185/Kafr-El-Sheikh-Governorate?lang=en-us": "State Information Service, Kafr El-Sheikh Governorate",
+      "https://www.elbalad.news/4028024": "El Balad, the story of the name Baltim"
+    },
+    "map": {
+      "lat": 31.59916667,
+      "lon": 31.09166667,
+      "source": "https://en.wikipedia.org/wiki/Baltim"
     }
   },
   "faiyum-oasis": {
