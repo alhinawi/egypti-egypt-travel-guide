@@ -6346,11 +6346,79 @@
   },
   "hurghada": {
     "see": {
-      "ar": "عاصمة محافظة البحر الأحمر، ومدينة سياحية كبيرة على الساحل.",
-      "en": "The capital of Red Sea Governorate and a major coastal resort city.",
+      "en": "Read the city in two passes: the old centre first, where the market and the working streets are, then the resort line along the beach, and notice that they are different places with different hours. Then go out on the water, because the reef is the thing that made the town, and the desert behind it is the thing that shows how thin the whole arrangement is.",
+      "ar": "اقرا البلد على مرتين: الوسط القديم الأول، حيث السوق وشوارع الشغل، وبعدها خط المنتجعات على الشط، وخد بالك إنهم مكانين مختلفين بساعات مختلفة. وبعدها اطلع على المية، لأن الشعاب هي اللي عملت البلد، والصحرا اللي وراها هي اللي بتوريك قد إيه الترتيب كله رقيق.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hurghada",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+        "https://www.experienceegypt.eg/en/city/23/hurghada",
+        "https://www.experienceegypt.eg/en/region/13/the-red-sea"
+      ],
       "source_urls": [
         "https://en.wikipedia.org/wiki/Hurghada",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+        "https://www.experienceegypt.eg/en/city/23/hurghada",
         "https://www.experienceegypt.eg/en/region/13/the-red-sea"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start with the old centre, because it is where the town still works. The English reference names El Dahar, El Saqqala and El Ahyaa as the main districts and notes that the newer hotels and shops line the coast; the tourism authority points visitors to the traditional markets, the marina and the cultural spots. The gap between the two is the most useful thing to see in Hurghada, and it takes one taxi ride.",
+            "ar": "ابدأ بالوسط القديم، لأنه المكان اللي البلد لسه بتشتغل فيه. المرجع الإنجليزي بسمي الدهار والسقالة والأحياء كأحياء رئيسية وبيذكر إن الفنادق والمحلات الأحدث على طول الساحل؛ وهيئة تنشيط السياحة بتوجه الزائر للأسواق التقليدية والمارينا والأماكن الثقافية. والفرق بين الاتنين هو أنفع حاجة تتشاف في الغردقة، وبياخد مشوار تاكسي واحد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hurghada",
+            "https://www.experienceegypt.eg/en/city/23/hurghada"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the water, which is the actual reason the city exists. The English reference names diving sites around Giftun, Abu Ramada and Fanadir where wrecks such as El Mina and the Rosalie Moller can be seen, and describes the water as clear and calm for most of the year; the tourism authority puts diving, snorkelling and water sports at the centre of its page. Conditions change day to day, and this page cannot tell you what the sea is doing on yours.",
+            "ar": "وبعدها المية، وهي السبب الحقيقي لوجود المدينة. المرجع الإنجليزي بسمي مواقع غوص حوالين جفتون وأبو رمادة وفنادير فيها حطام زي المينا وروزالي مولر، وبيوصف المية إنها صافية وهادية معظم السنة؛ وهيئة تنشيط السياحة بتحط الغوص والسنوركل والرياضات المائية في قلب صفحتها. والظروف بتتغير يوم بيوم، والصفحة دي مش بتقدر تقولك البحر عامل إيه في يومك."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hurghada",
+            "https://www.experienceegypt.eg/en/city/23/hurghada"
+          ]
+        },
+        {
+          "text": {
+            "en": "The islands are a separate outing and they are named. The English reference lists Giftun, Umm Qamar, Magawish, Abu Ramada, Abu Minqar, Fanadir and Shadwan among the city's islands; the tourism authority singles out the Giftun Islands for their white sand and blue water and suggests dolphin watching on a boat around them. Which of these you can reach on a given day depends on the operators running and the sea, so ask locally.",
+            "ar": "الجزر خروجة لوحدها وليها أسماء. المرجع الإنجليزي بيعد جفتون وأم قمر ومجاويش وأبو رمادة وأبو منقار وفنادير وشادوان من جزر المدينة؛ وهيئة تنشيط السياحة بتخص جزر جفتون بالذكر عشان رملها الأبيض وميتها الزرقا، وبتقترح مشاهدة الدلافين من مركب حوالينها. وأنهي واحدة تقدر توصلها في يوم معين بيعتمد على المشغلين والبحر، فاسأل في المكان."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hurghada",
+            "https://www.experienceegypt.eg/en/city/23/hurghada"
+          ]
+        },
+        {
+          "text": {
+            "en": "Two indoor stops are worth knowing about, because they are what the town offers when the wind is up. The English reference records the Hurghada Museum as the first antiquities museum in the Red Sea Governorate, holding 2,000 objects, and the Grand Aquarium as opened in 2015, the largest in Egypt and the second largest in Africa; it also mentions Al Mina Mosque with its two 40 metre minarets as the largest mosque in the governorate, a claim that reference itself does not source.",
+            "ar": "فيه وقفتين من جوه يستاهلوا تعرفهم، لأنهم اللي البلد بتقدمه لما الريح تعلى. المرجع الإنجليزي بيسجل متحف الغردقة كأول متحف آثار في محافظة البحر الأحمر، وفيه 2,000 قطعة، والأكواريوم الكبير إنه اتفتح سنة 2015 وإنه الأكبر في مصر والتاني في أفريقيا؛ وبيذكر كمان جامع المينا بمنارتيه اللي ارتفاعهم 40 متر كأكبر جامع في المحافظة، وده كلام المرجع نفسه ما وثقش مصدره."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hurghada"
+          ]
+        },
+        {
+          "text": {
+            "en": "The desert behind the town is the third thing, and it is closer than it looks. The tourism authority suggests camel rides along the shore with a Bedouin guide, longer trips to a nearby Bedouin village, and the sand dunes as land activities; the English reference notes the city stretches along the coast but does not reach far into the desert behind it. That is the shape to keep in mind: a long thin town with a very large emptiness behind it.",
+            "ar": "الصحرا اللي ورا البلد هي الحاجة التالتة، وهي أقرب مما بتبان. هيئة تنشيط السياحة بتقترح ركوب جمال على الشط مع مرشد بدوي، ورحلات أطول لقرية بدوية قريبة، والكثبان كأنشطة برية؛ والمرجع الإنجليزي بيذكر إن المدينة متمددة على الساحل بس مش بتوغل كتير في الصحرا اللي وراها. وده الشكل اللي تمسكه في دماغك: بلد طويلة رفيعة وراها فراغ كبير جداً."
+          },
+          "source_urls": [
+            "https://www.experienceegypt.eg/en/city/23/hurghada",
+            "https://en.wikipedia.org/wiki/Hurghada"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then go back to the reef with the numbers in mind. The English reference records a study finding the reefs down 50 percent in three decades and names oil spills, pollution, sewage and dredging among the causes. Whatever you do in the water, the reef is the thing that made the town and the thing the town has been hardest on, and both facts belong in the same sentence.",
+            "ar": "وبعدين ارجع للشعاب والأرقام في دماغك. المرجع الإنجليزي بيسجل دراسة لقيت الشعاب نزلت 50 في المية في تلات عقود، وبسمي بقع البترول والتلوث والصرف الصحي والتكريك من الأسباب. ومهما عملت في المية، الشعاب هي اللي عملت البلد وهي اللي البلد قسيت عليها أكتر، والحقيقتين مكانهم في نفس الجملة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hurghada"
+          ]
+        }
       ]
     },
     "wear": [
@@ -6462,7 +6530,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/HurghadaAP_62463.csv"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-18",
     "map": {
       "lat": 27.25777778,
       "lon": 33.81166667,
@@ -6485,10 +6553,85 @@
       }
     ],
     "history": {
-      "en": "Hurghada grew from a fishing settlement into a major Red Sea resort city. Its modern urban history is tied to the growth of beach and diving tourism, alongside its role as the governorate capital.",
-      "ar": "الغردقة كبرت من تجمع للصيد لمدينة سياحية كبيرة على البحر الأحمر. تاريخها العمراني الحديث مرتبط بنمو سياحة البحر والغوص، جنب دورها كعاصمة المحافظة.",
+      "en": "A fishing village that turned into a resort strip, and the interesting part is what is left of the village. The town has an old centre where people live and work, a resort line along the beach, and a desert immediately behind both, and the three do not meet. The reason to go is the reef, which is also the reason the place changed, and the reason to read the town carefully is that the change is visible in its street plan.",
+      "ar": "قرية صيد بقت شريط منتجعات، والحاجة المثيرة هي اللي فضل من القرية. البلد فيها وسط قديم الناس عايشة وبتشتغل فيه، وخط منتجعات على الشط، وصحرا على طول ورا الاتنين، والتلاتة مش بيتقابلوا. وسبب الزيارة هو الشعاب، وهي نفسها سبب تغير المكان، وسبب إنك تقرا البلد بهدوء إن التغير باين في تخطيط شوارعها. والحكاية كلها في اسم جاي من نبات، وفي حصن روماني قديم على نفس الساحل، وفي بترول قبل السياحة، وفي مدينة بقت أكبر من إن حد يوصفها بجملة.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Hurghada"
+        "https://en.wikipedia.org/wiki/Hurghada",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+        "https://www.experienceegypt.eg/en/city/23/hurghada",
+        "https://www.experienceegypt.eg/en/region/13/the-red-sea"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Hurghada",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+        "https://www.experienceegypt.eg/en/city/23/hurghada",
+        "https://www.experienceegypt.eg/en/region/13/the-red-sea"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The name comes from a plant. The English reference derives Hurghada from the Arabic name of the Nitraria, gharqad, shifted to ghardaq under the influence of the Beja language as spoken in the Ababda tribe's dialect, and from that to ghardaqa; the English form follows the same root. That is a good first fact about the town, because it puts the plant, the tribe and the coast in one word.",
+            "ar": "الاسم جاي من نبات. المرجع الإنجليزي بيشتق الغردقة من الاسم العربي لنبات الغرقد، اللي اتحول لغرقد بتأثير لغة البجا زي ما بتتكلم بيها قبيلة العبابدة، ومنها لغرقدة؛ والشكل الإنجليزي ماشي على نفس الجذر. ودي أول حقيقة كويسة عن البلد، لأنها بتحط النبات والقبيلة والساحل في كلمة واحدة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hurghada"
+          ]
+        },
+        {
+          "text": {
+            "en": "There was a settlement on this coast long before the fishing village. The English reference records Abu Sha'ar, about 20 kilometres north of the modern city, founded as a Roman military fort for the Ala Nova Maximiana unit between 309 and 311 and turned into a Christian community around 400, with the fort repurposed as a church and inscriptions, graffiti, a fifth-century papyrus and a tapestry with a cross left behind; the settlement declined after the conquest of Egypt. The town people visit today is not the first thing built on this shore.",
+            "ar": "كان في استيطان على الساحل ده قبل قرية الصيد بزمن. المرجع الإنجليزي بيسجل أبو شعر، على حوالي 20 كيلومتر شمال المدينة الحالية، اللي اتأسس حصن عسكري روماني لوحدة ألا نوفا مكسيميانا بين 309 و311 واتحول لمجتمع مسيحي حوالي 400، والحصن اتعاد استخدامه كنيسة، وفضل مكانه نقوش وكتابات وورقة بردي من القرن الخامس ومشمع عليه صليب؛ والمكان انحدر بعد الفتح. البلد اللي الناس بتزورها النهارده مش أول حاجة اتبنت على الشط ده."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hurghada"
+          ]
+        },
+        {
+          "text": {
+            "en": "The modern town starts with fishermen and a harbour. The English reference records that the area was settled as a fishing village by Ababda fishermen along a natural harbour in the Sekalla area in the late nineteenth century, and that the city was officially established in 1905, which is the date its own infobox carries. The tourism authority's page uses the same frame from the other end, calling Hurghada the small fishing village that became a global destination.",
+            "ar": "البلد الحديثة بتبدأ بصيادين ومينا. المرجع الإنجليزي بيسجل إن المنطقة اتسكنت كقرية صيد على إيد صيادين من العبابدة على مينا طبيعي في منطقة السقالة في آخر القرن التسعتاشر، وإن المدينة اتأسست رسمياً سنة 1905، وهو التاريخ اللي في صندوق معلوماته. وصفحة هيئة تنشيط السياحة بتستخدم نفس الإطار من الناحية التانية، وبتسمي الغردقة القرية الصغيرة اللي بقت مقصد عالمي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hurghada",
+            "https://www.experienceegypt.eg/en/city/23/hurghada"
+          ]
+        },
+        {
+          "text": {
+            "en": "Before the tourists there was oil. The English reference records that oil was discovered in the area in 1913 by Anglo-Egyptian Oilfields, which makes the town's first modern industry a mineral one and not a beach one. That order matters when you look at the city today: the resort came last, and it came because the coast and the airport made it possible, not because the place had always been a holiday town.",
+            "ar": "قبل السياح كان في بترول. المرجع الإنجليزي بيسجل إن البترول اتكشف في المنطقة سنة 1913 على إيد شركة أنجلو إجبشن أويلفيلدز، وده بيخلي أول صناعة حديثة في البلد معدنية مش شاطئية. والترتيب ده مهم وانت بتبص على المدينة النهارده: المنتجع جه في الآخر، وجه لأن الساحل والمطار خلوا ده ممكن، مش لأن المكان كان مصيف من الأول."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hurghada"
+          ]
+        },
+        {
+          "text": {
+            "en": "The resort turn is recent and it is measured in decades, not centuries. The English reference dates the growth into a major resort to Egyptian and foreign investment that began in the 1980s, and gives the result as a coastline of close to 40 kilometres in one place and about 36 kilometres in another, so both figures are given here as that reference has them. The same reference gives 214,247 people in 2023 and more than 9 million visitors a year as of 2024.",
+            "ar": "التحول للمنتجعات حديث وبيتقاس بعقود مش بقرون. المرجع الإنجليزي بيرجع النمو لمقصد كبير لاستثمار مصري وأجنبي بدأ في التمانينات، وبيدي النتيجة كساحل قريب من 40 كيلومتر في مكان و36 كيلومتر في مكان تاني، فالرقمين مكتوبين هنا زي ما المرجع بيديهم. ونفس المرجع بيدي 214,247 نفس سنة 2023 وأكتر من 9 مليون زائر في السنة بحلول 2024."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hurghada"
+          ]
+        },
+        {
+          "text": {
+            "en": "The city has a shape and the shape is the story. The English reference names the main districts as El Dahar, El Saqqala and El Ahyaa, and lists the islands in the city's ambit: Giftun, Umm Qamar, Magawish, Abu Ramada, Abu Minqar, Fanadir and Shadwan. It also places the town 455 kilometres from Cairo on the Sokhna road, calls the airport Egypt's second busiest, and notes that the newer hotels, restaurants and shops are along the coast while the older town sits back from it.",
+            "ar": "للمدينة شكل، والشكل هو الحكاية. المرجع الإنجليزي بسمي الأحياء الرئيسية الدهار والسقالة والأحياء، وبيعد الجزر اللي في نطاق المدينة: جفتون وأم قمر ومجاويش وأبو رمادة وأبو منقر وفنادير وشادوان. وبيحط البلد على 455 كيلومتر من القاهرة على طريق السخنة، وبيسمي المطار تاني أنشط مطار في مصر، وبيذكر إن الفنادق والمطاعم والمحلات الأحدث على طول الساحل في حين إن البلد القديمة متأخرة عنه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hurghada"
+          ]
+        },
+        {
+          "text": {
+            "en": "The bill for all of this is in the water. The English reference records that tourism has had a negative impact on the reefs, that a study found the reefs had declined by 50 percent in three decades, and that the causes include oil spills, pollution, sewage and dredging. That is not a reason to stay away; it is the reason the reef is the part of the visit worth treating carefully, and the reason a page about Hurghada should say so plainly rather than selling the beach.",
+            "ar": "فاتورة كل ده في المية. المرجع الإنجليزي بيسجل إن السياحة كان ليها أثر سلبي على الشعاب، وإن دراسة لقيت إن الشعاب نزلت 50 في المية في تلات عقود، وإن الأسباب منها بقع بترول وتلوث وصرف صحي وتكريك. وده مش سبب تبعد؛ ده سبب إن الشعاب هي الجزء اللي يستاهل تتعامل معاه بحرص، وسبب إن صفحة عن الغردقة لازم تقول كده بصراحة بدل ما تبيع الشط."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hurghada"
+          ]
+        }
       ]
     },
     "buy": [
@@ -6517,6 +6660,12 @@
         }
       ],
       "scope": "regional"
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Hurghada": "Hurghada, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9": "الغردقة, Arabic Wikipedia",
+      "https://www.experienceegypt.eg/en/city/23/hurghada": "Experience Egypt, Hurghada (Egyptian Tourism Authority)",
+      "https://www.experienceegypt.eg/en/region/13/the-red-sea": "Experience Egypt, the Red Sea"
     }
   },
   "el-gouna": {
