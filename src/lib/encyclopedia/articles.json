@@ -4465,11 +4465,81 @@
   },
   "luxor-temple": {
     "see": {
-      "ar": "معبد على البر الشرقي في قلب مدينة الأقصر الحالية.",
-      "en": "An east-bank temple at the heart of modern Luxor.",
-      "source_urls": [
+      "en": "Walk it along its axis rather than round it: the pylon and the obelisks, the courtyard, the long colonnade, then the dark rooms at the back where the barque shrines are. Look up at the mosque on the pylon on the way in, and look down at the street level you came from on the way out, because the whole temple was buried to the capitals a century and a half ago.",
+      "ar": "امشيه على محوره مش حواليه: الصرح والمسلتين، وبعده الصالة المكشوفة، وبعدها ممر الأساطين الطويل، وفي الآخر الاوض المظلمة اللي فيها مقاصير المراكب. بص فوق على الجامع اللي على الصرح وأنت داخل، وبص تحت على مستوى الشارع اللي جيت منه وأنت خارج، لأن المعبد كله كان مدفون لحد التيجان قبل قرن ونص.",
+      "sources": [
+        "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
+        "https://egymonuments.gov.eg/ar/monuments/luxor-temple/",
         "https://en.wikipedia.org/wiki/Luxor_Temple",
-        "https://www.experienceegypt.eg/en/city/22/luxor"
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1",
+        "https://whc.unesco.org/en/list/87/"
+      ],
+      "source_urls": [
+        "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
+        "https://egymonuments.gov.eg/ar/monuments/luxor-temple/",
+        "https://en.wikipedia.org/wiki/Luxor_Temple",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1",
+        "https://whc.unesco.org/en/list/87/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start outside and get the axis straight. The temple stands about three kilometres south of Karnak on the same line, and the processional way that joined them was bordered with sphinxes and ram-headed sphinxes, which is why the building does not face the river like the rest of the east bank. You are standing on a road that was a route for gods.",
+            "ar": "ابدأ من بره وظبط المحور. المعبد واقف على حوالي تلات كيلومتر جنوب الكرنك على نفس الخط، والطريق المسير اللي كان بيوصلهم كان محدد بتماثيل أبو الهول وأبو الهول براس كبش، وعشان كده المبنى مش متجه للنيل زي باقي البر الشرقي. انت واقف على شارع كان يوم من الأيام طريق آلهة."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
+            "https://egymonuments.gov.eg/ar/monuments/luxor-temple/"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the pylon, which is the part everyone photographs and the part with the best story. Ramesses II's two towers, his colossal statues in front of them, and the pair of obelisks 25 metres high: one is still there, the other has stood in the Place de la Concorde in Paris since 1836. The English reference notes that the two were never the same height and that the layout was cut so they would look it, which is a good thing to test with your own eye from the far end of the court.",
+            "ar": "وبعدها الصرح، وهو الجزء اللي كل الناس بتصوره والجزء اللي حكايته أحسن. برجي رمسيس الثاني، وتماثيله الضخمة قدامهم، وزوج المسلات اللي ارتفاعهم 25 متر: واحدة لسه في مكانها، والتانية واقفة في ميدان الكونكورد في باريس من سنة 1836. والمرجع الإنجليزي بيذكر إن الاتنين ما كانوش نفس الطول أصلاً وإن التخطيط اتقطع بطريقة تخليهم يبانوا زي بعض، ودي حاجة حلوة تجربها بعينك من آخر الصالة."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
+            "https://en.wikipedia.org/wiki/Luxor_Temple"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Great Colonnade is the walk between the courtyard and the dark rooms, and it is the best place to look up. Two rows of seven colossal columns, with the Opet Festival scenes that were finished under Tutankhamun and Horemheb rather than under the king who began the colonnade, which is worth knowing because the decoration is what most people read as one hand.",
+            "ar": "ممر الأساطين الكبير هو المشوار بين الصالة والاوض المظلمة، وهو أحسن مكان تبص فيه لفوق. صفين في كل صف سبع أساطين ضخمة، ومناظر عيد الأوبت اكتملت في عهد توت عنخ آمون وحور محب مش في عهد الملك اللي بدأ الممر، وده يستاهل تعرفه لأن الزينة هي اللي معظم الناس بتقراها كإيد واحدة."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/luxor-temple/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The rooms at the back are the quietest and the strangest. The ministry's description runs from the Divine Birth scenes, where Amun-Ra fathers the king in the shape of Thutmose IV, to the barque shrines where the god's boat was set down during the festival; the Arabic reference describes the same rooms as the place the sacred barque rested. This is the part of the visit where the temple stops being a facade and becomes a set of small dark boxes built for one purpose.",
+            "ar": "الاوض اللي في الآخر هي أهدى وأغرب حاجة. وصف الوزارة بيمشي من مناظر الولادة الإلهية، اللي آمون رع فيها بيبقى أبو الملك في شكل تحتمس الرابع، لحد مقاصير المراكب اللي مركب المعبود كانت بتتحط فيها وقت العيد؛ والمرجع العربي بيوصف نفس الاوض كمكان استراحة المركب المقدسة. وده الجزء اللي المعبد فيه بيبطل واجهة ويبقى مجموعة علب صغيرة مظلمة اتعملت لغرض واحد."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
+            "https://egymonuments.gov.eg/ar/monuments/luxor-temple/",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then look up, because the mosque is the strangest fact about the place. The English reference records a working mosque inside the temple that was never removed during the excavation, and the clearance around it, which means the building has been in continuous use by the neighbourhood for centuries and is still in use now. That is not a curiosity at the edge of the visit; it is the reason the temple survived as a building rather than as a ruin.",
+            "ar": "وبعدين بص فوق، لأن الجامع أغرب حقيقة في المكان. المرجع الإنجليزي بيسجل جامع شغال جوه المعبد ما اتشالش وقت الحفر، والحفر حواليه، ومعنى ده إن المبنى فضل مستخدم من الحتة اللي حواليه لقرون ولسه مستخدم دلوقتي. وده مش طرفة على هامش الزيارة؛ ده السبب إن المعبد فضل مبنى مش خرابة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Luxor_Temple"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Roman paint is the layer most visitors miss. The ministry records that the legionary camp's builders plastered the pharaonic reliefs and painted Diocletian with three of his co-rulers over them, and that the paintings have largely gone, with work under way to bring them back. When you find a patch of colour that does not belong to a pharaoh, that is what you are looking at.",
+            "ar": "الدهان الروماني هو الطبقة اللي أكتر الزوار بيفوتوها. الوزارة بتسجل إن بناة الثكنة غطوا النقوش الفرعونية بالجص ورسموا فوقها دقلديانوس وتلات من ولاة عهده، وإن الرسومات اختفت في معظمها والشغل مستمر على إرجاعها. لما تلاقي بقعة لون مش بتاعة فرعون، دي هي الحاجة اللي بتبص عليها."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/luxor-temple/"
+          ]
+        }
       ]
     },
     "wear": [
@@ -4581,7 +4651,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/Luxor_62405.csv"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-18",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
@@ -4599,10 +4669,94 @@
       }
     ],
     "history": {
-      "en": "The east-bank temple developed mainly under New Kingdom rulers including Amenhotep III and Ramesses II. It was associated with the renewal of kingship and later acquired Roman and Christian layers. Its history is therefore wider than the pharaonic facade alone.",
-      "ar": "معبد البر الشرقي اتطور أساسًا في الدولة الحديثة، ومن أبرز ملوكه أمنحتب التالت ورمسيس التاني. ارتبط بتجديد الملكية، وبعد كده اتضافت له استخدامات رومانية ومسيحية. تاريخه أوسع من الواجهة الفرعونية لوحدها.",
+      "en": "A temple that is still part of the town around it: it stands in the middle of the living city, and the street runs along what used to be its front. The reason to go is that it is the best-preserved complete temple in Egypt, and the one whose purpose was unusual. It was not built for a god's cult image in the ordinary sense; it was built for the renewal of kingship, and the walls were cut to say so.",
+      "ar": "معبد لسه جزء من البلد اللي حواليه: واقف في نص المدينة اللي الناس عايشة فيها، والشارع ماشي على طول اللي كان قدامه. وسبب الزيارة إنه أحسن معبد كامل محفوظ في مصر، وإن وظيفته كانت غريبة. ما اتبناش لصورة معبود تتعبَد بالمعنى العادي، اتبنى لتجديد الملكية، وحيطانه محفورة عشان تقول كده. والحكاية كلها في محور ممدود ناحية الكرنك، وفي ملوك كل واحد زوّد حاجة، وفي مدينة لسه بتستخدم المكان لحد النهارده.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Luxor_Temple"
+        "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
+        "https://egymonuments.gov.eg/ar/monuments/luxor-temple/",
+        "https://en.wikipedia.org/wiki/Luxor_Temple",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1",
+        "https://whc.unesco.org/en/list/87/"
+      ],
+      "source_urls": [
+        "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
+        "https://egymonuments.gov.eg/ar/monuments/luxor-temple/",
+        "https://en.wikipedia.org/wiki/Luxor_Temple",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1",
+        "https://whc.unesco.org/en/list/87/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The name and the purpose are the first thing to get right. The Egyptians called it Ipet-resyt, the southern sanctuary, because it stood at the southern end of Thebes, and the ministry's page gives the reason for its unusual layout: unlike most Egyptian temples it does not face east and west but points north towards Karnak. The English reference adds the part that surprises people: it was not dedicated to a cult god or to a dead pharaoh but to the renewal of kingship, and the Epigraphic Survey's reading of the temple goes further, arguing that it served the cult of the royal ka, the king's divine component. The Arabic reference gives the founding motive from the other side, that Amenhotep III needed to prove a legitimacy the usual rules did not give him, so he had his divine birth carved on the walls and dedicated the temple to Amun.",
+            "ar": "الاسم والوظيفة أول حاجة تتظبط. المصريين سموه إيبت رسيت، الحرم الجنوبي، لأنه كان في آخر طيبة من ناحية الجنوب، وصفحة الوزارة بتدي سبب تخطيطه الغريب: مش زي معظم المعابد المصرية مش متجه شرق وغرب، لكنه متجه شمال ناحية الكرنك. والمرجع الإنجليزي بيضيف الجزء اللي بيفاجئ الناس: ما اتكرسش لمعبود بالمعنى العادي ولا لفرعون ميت، لكن لتجديد الملكية، وقراءة هيئة المسح الأثري للنقوش بتروح أبعد وبتقول إنه كان لعبادة الكا الملكية، الجزء الإلهي في الملك. والمرجع العربي بيدي دافع التأسيس من الناحية التانية، إن أمنحتب الثالث كان محتاج يثبت شرعية القواعد المعتادة ما كانتش بتديها له، فنقش ولادته الإلهية على الحيطة وكرس المعبد لآمون."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
+            "https://en.wikipedia.org/wiki/Luxor_Temple",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "No single king built it, and the ministry's sequence is the clearest: the oldest structure still standing is a shrine of Hatshepsut, the core of the temple is Amenhotep III's, and the Arabic reference names the architect behind that core as Amenhotep son of Hapu, the same man credited with the Colossi of Memnon across the river. The Arabic reference also records the chapels for the Theban triad that Hatshepsut and Thutmose III built, and says Ramesses II later took them down and rebuilt them in his own name, which is one way to read the whole temple.",
+            "ar": "مفيش ملك واحد بناه، وتسلسل الوزارة أوضح حاجة: أقدم مبنى لسه واقف مقصورة لحتشبسوت، وقلب المعبد بتاع أمنحتب الثالث، والمرجع العربي بسمي المهندس ورا القلب ده أمنحتب بن حابو، نفس الراجل المنسوب له تماثيل ممنون على البر التاني. والمرجع العربي بيسجل كمان المقاصير اللي بناها حتشبسوت وتحتمس الثالث لثالوث طيبة، وبيقول إن رمسيس الثاني بعد كده شالها وبنى مكانها باسمه، ودي طريقة لقراءة المعبد كله."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "Amenhotep III's contribution is the theological core and it is worth reading slowly. The ministry describes an inner room with the scenes known as the Divine Birth, which tell how the king's real father was Amun-Ra disguised as Thutmose IV, and then the columned hall and courtyard in front of it, and the Great Colonnade beyond, two rows of seven colossal columns whose Opet Festival scenes were finished under Tutankhamun and Horemheb. The Arabic reference points to the same room as the birth room, and adds that the temple was laid out on one north-south axis to line up with Karnak and the sphinx road between them.",
+            "ar": "مساهمة أمنحتب الثالث هي القلب اللاهوتي وتستاهل قراءة بطيئة. الوزارة بتوصف اوضة داخلية فيها المناظر المعروفة بالولادة الإلهية، وبتقول إنها بتحكي إن أبو الملك الحقيقي هو آمون رع متنكر في شكل تحتمس الرابع، وبعدها صالة الأعمدة والصالة المكشوفة اللي قدامها، وبعدهم ممر الأساطين الكبير، صفين في كل صف سبع أساطين ضخمة اكتملت مناظر عيد الأوبت عليه في عهد توت عنخ آمون وحور محب. والمرجع العربي بيشاور على نفس الاوضة كاوضة الولادة، وبيضيف إن المعبد اتخطط على محور واحد من الشمال للجنوب عشان يبقى على خط واحد مع الكرنك وطريق الكباش اللي بينهم."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "Ramesses II is the second half of the building and the reason the entrance looks the way it does. The ministry gives his additions in order: a peristyle courtyard in front of the Great Colonnade, then the massive pylon with its two towers, colossal statues, and a pair of obelisks 25 metres high, of which one still stands and the other has been in the Place de la Concorde in Paris since 1836. The Arabic reference adds the height of the pylon, 24 metres, and the reliefs on it: Ramesses's military victories, Kadesh above all, with later pharaohs adding their own, including the Twenty-Fifth Dynasty.",
+            "ar": "رمسيس الثاني هو النص التاني من المبنى وسبب شكل المدخل. الوزارة بتدي إضافاته بالترتيب: صالة أعمدة قدام ممر الأساطين، وبعدها الصرح الضخم ببرجيه، وتماثيل ضخمة، وزوج مسلات ارتفاعها 25 متر، واحدة لسه واقفة والتانية في ميدان الكونكورد في باريس من سنة 1836. والمرجع العربي بيضيف ارتفاع الصرح، 24 متر، والنقوش اللي عليه: انتصارات رمسيس العسكرية، قادش قبل غيرها، وملوك بعد كده سجلوا انتصاراتهم، ومنهم الأسرة الخامسة والعشرين."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The festival is the reason the temple points north. The ministry describes the Opet Festival as the main event of the year: the cult images of Amun, his wife Mut and their son Khonsu were carried from their temples at Karnak in a grand procession to Luxor, so they could visit the god who lives there, Amenemopet, along a processional way bordered with sphinxes about three kilometres long. The English reference gives the older reading of what the festival was for, the fertility of Amun-Ra and the pharaoh, and then records that the Epigraphic Survey's study of the scenes supports a different one, the renewal of the royal ka. The two readings are given as they stand.",
+            "ar": "العيد هو سبب اتجاه المعبد ناحية الشمال. الوزارة بتوصف عيد الأوبت كأهم حدث في السنة: صور عبادة آمون وزوجته موت وابنهما خونسو كانت بتتنقل من معابدهم في الكرنك في موكب مهيب لمعبد الأقصر عشان يزوروا المعبود اللي ساكن هناك، آمون إم أوبت، على طريق مسير محدد بتماثيل أبو الهول طوله حوالي تلات كيلومتر. والمرجع الإنجليزي بيدي القراءة الأقدم لهدف العيد، خصوبة آمون رع والفرعون، وبعدها بيسجل إن دراسة هيئة المسح الأثري للمناظر بتدعم قراءة تانية، تجديد الكا الملكية. والقراءتين مكتوبين زي ما هما."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
+            "https://en.wikipedia.org/wiki/Luxor_Temple"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the temple stopped being a temple and became a fort, a chapel and a church in turn. The ministry records that in the late third century the Romans built a military camp round it, plastered over the original wall reliefs and painted scenes in the Graeco-Roman style showing Diocletian and three of his co-rulers, and that those paintings have largely disappeared although work continues to bring them back. The English reference follows one room through the sequence: a chapel to Mut, then a Tetrarchy cult chapel, then a church.",
+            "ar": "وبعدها المعبد بطل معبد وبقى حصن، وبعدها مقصورة، وبعدها كنيسة. الوزارة بتسجل إن الرومان في آخر القرن التالت بنوا حواليه ثكنة عسكرية، وغطوا النقوش الأصلية بالجص، ورسموا مناظر على الطراز اليوناني الروماني بتبين دقلديانوس وتلات من ولاة عهده، وإن الرسومات دي اختفت في معظمها رغم إن الشغل مستمر على إرجاعها. والمرجع الإنجليزي بيمشي ورا اوضة واحدة في السلسلة: مقصورة لموت، وبعدها مقصورة عبادة للرباعية، وبعدها كنيسة."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
+            "https://en.wikipedia.org/wiki/Luxor_Temple"
+          ]
+        },
+        {
+          "text": {
+            "en": "The last layer is the one that explains the visit: the temple was buried, and people lived on top of it. The English reference records that from the Middle Ages the population of Luxor settled in and around the temple at its southern end, that rubble piled up into an artificial hill 14.5 to 15 metres high, and that three quarters of the building, including the courts and colonnades, lay under the Arab half of the village. Excavation began under Gaston Maspero after 1884, was sporadic until 1960, and had to clear barracks, stores, houses, huts and pigeon towers, with compensation negotiated for the land; the mosque inside the temple was never removed and is still working. UNESCO inscribed the temple in 1979 as part of Ancient Thebes, reference 87-002.",
+            "ar": "الطبقة الأخيرة هي اللي بتشرح الزيارة: المعبد كان مدفون والناس عايشة فوقه. المرجع الإنجليزي بيسجل إن سكان الأقصر من العصور الوسطى استقروا في المعبد وحواليه من ناحية الجنوب، وإن الأنقاض كوّمت تل صناعي ارتفاعه من 14.5 إلى 15 متر، وإن تلات تربع المبنى، ومنهم الصالات والأعمدة، كان تحت النص العربي من القرية. والحفر بدأ على إيد جاستون ماسبيرو بعد 1884، وكان متقطع لحد 1960، وكان لازم يشيل ثكنات ومخازن وبيوت وأكواخ وأبراج حمام، مع تعويضات اتعملت للأرض؛ والجامع اللي جوه المعبد ما اتشالش ولسه شغال. واليونسكو سجلت المعبد سنة 1979 كجزء من طيبة القديمة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Luxor_Temple",
+            "https://whc.unesco.org/en/list/87/"
+          ]
+        }
       ]
     },
     "buy": [
@@ -4633,6 +4787,18 @@
         }
       ],
       "scope": "regional"
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Luxor_Temple": "Luxor Temple, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1": "معبد الأقصر, Arabic Wikipedia",
+      "https://whc.unesco.org/en/list/87/": "UNESCO World Heritage Centre, Ancient Thebes with its Necropolis",
+      "https://egymonuments.gov.eg/en/monuments/luxor-temple/": "Ministry of Tourism and Antiquities, Luxor Temple",
+      "https://egymonuments.gov.eg/ar/monuments/luxor-temple/": "معبد الأقصر, Arabic ministry page"
+    },
+    "map": {
+      "lat": 25.7,
+      "lon": 32.63917,
+      "source": "https://en.wikipedia.org/wiki/Luxor_Temple"
     }
   },
   "valley-kings": {
