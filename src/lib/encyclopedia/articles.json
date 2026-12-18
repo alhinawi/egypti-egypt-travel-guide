@@ -5033,11 +5033,93 @@
   },
   "philae": {
     "see": {
-      "ar": "مجمع معابد جزيرة فيلة، المرتبط بإيزيس واللي اتنقل لموقعه الحالي لحمايته من المياه.",
-      "en": "The relocated island temple complex closely associated with the goddess Isis.",
+      "en": "Read the complex in the order it was built and the visit holds together: the approach over water, the first pylon and its colonnade, the sanctuary of Isis with the birth room beside it, then the kiosk and the smaller temples round the edge, and finally the Christian layer on top of all of it. Then remember that the ground under you was shaped by engineers, and look at the water instead, because the original island is still out there under it.",
+      "ar": "اقرا المجموعة بالترتيب اللي اتبنت بيه والزيارة هتتماسك: الوصول على المية، وبعدها البوابة الأولى وأعمدتها، وبعدها قدس أقداس إيزيس وحجرة الولادة جنبه، وبعدها المقصورة والمعابد الصغيرة على الحواف، وفي الآخر الطبقة المسيحية فوق كل ده. وبعدين افتكر إن الأرض اللي تحت رجلك مهندسين هما اللي شكلوها، وبص على المية بدلها، لأن الجزيرة الأصلية لسه هناك تحتها.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Philae_temple_complex",
+        "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9",
+        "https://whc.unesco.org/en/list/88/",
+        "https://egymonuments.gov.eg/en/archaeological-sites/philae",
+        "https://egymonuments.gov.eg/ar/archaeological-sites/philae"
+      ],
       "source_urls": [
         "https://en.wikipedia.org/wiki/Philae_temple_complex",
-        "https://www.experienceegypt.eg/en/city/9/aswan-abu-simbel"
+        "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9",
+        "https://whc.unesco.org/en/list/88/",
+        "https://egymonuments.gov.eg/en/archaeological-sites/philae",
+        "https://egymonuments.gov.eg/ar/archaeological-sites/philae"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start with the water, because it is the whole reason you are standing where you are. The complex sits on Agilkia, an island in the reservoir of the Aswan Low Dam, and the original Philae island is a few hundred metres away under the same water. The Arabic reference records the engineering in detail, including the 3,000 steel plates and the sand washed in from the cataract quarries five kilometres off, which is worth knowing before you look at a temple that appears to have always been there.",
+            "ar": "ابدأ بالميه، لأنها سبب وقوفك في المكان ده. المجموعة على أجيليكا، جزيرة في بحيرة سد أسوان الأول، وجزيرة فيلة الأصلية على بعد كام مية متر تحت نفس المية. والمرجع العربي بيسجل الهندسة بالتفصيل، ومنها 3,000 لوح صلب والرمل اللي اتغسل من محاجر الشلال على بعد خمس كيلومتر، وده يستاهل تعرفه قبل ما تبص لمعبد شكله كأنه كان هنا من الأول."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Philae_temple_complex",
+            "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the first pylon and the colonnade behind it, which is where the site announces itself. The English reference records Latin inscriptions left at the first pylon by three Romans, perhaps ambassadors, in the summer of 116 BC, the oldest known Latin inscriptions in Egypt, and notes that Nectanebo I's gateway was later built into that same pylon, so the entrance carries four centuries of building in one wall.",
+            "ar": "وبعدها البوابة الأولى والأعمدة اللي وراها، وهنا المكان بيعلن عن نفسه. المرجع الإنجليزي بيسجل نقوش لاتينية سابها عند البوابة الأولى تلات رومان، يمكن سفراء، في صيف سنة 116 قبل الميلاد، وهي أقدم نقوش لاتينية معروفة في مصر، وبيذكر إن بوابة نختنبو الأول اتحطت بعد كده في نفس البوابة، فالمدخل شايل أربع قرون من البناء في حيط واحد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Philae_temple_complex"
+          ]
+        },
+        {
+          "text": {
+            "en": "The sanctuary of Isis is the heart of it, and the birth room beside it is the part most people walk past. The ministry describes the temple as begun by Ptolemy II for Isis, mother of Horus, and points to the mammisi scene where Isis suckles her son in the marshes, which is the theological point of the whole complex: kingship, birth and protection in one room. Read the wall for that scene before reading it for decoration.",
+            "ar": "قدس أقداس إيزيس هو القلب، وحجرة الولادة جنبه هي الجزء اللي أغلب الناس بتعديه. الوزارة بتوصف المعبد إنه بدأه بطلميوس الثاني لإيزيس أم حورس، وبتشاور على منظر الماميزي اللي إيزيس فيه بترضع ابنها في الأحراش، ودي النقطة اللاهوتية للمجموعة كلها: الملكية والولادة والحماية في أوضة واحدة. اقرا الحيط عشان المنظر ده قبل ما تقراه كزينة."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/archaeological-sites/philae",
+            "https://egymonuments.gov.eg/ar/archaeological-sites/philae"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Kiosk of Trajan is the structure that fronted the complex and the one travellers kept drawing. The ministry describes it as still standing without its roof, with a regular arrangement of columns that made it an aesthetic favourite and had it described and depicted by visitors to the island, and reads its reliefs as the emperor making offerings to Isis, Osiris and Horus; the Arabic reference calls the same building the pharaoh's resting place and notes it was built under Trajan. It is the one part of the group that reads as a pavilion rather than a wall.",
+            "ar": "مقصورة تراجان هي المبنى اللي كان قدام المجموعة واللي الرحالة فضلوا يرسموه. الوزارة بتوصفها إنها لسه واقفة من غير سقف، وبترتيب أعمدة منتظم خلاها المفضلة جمالياً وخلّى زوار الجزيرة يوصفوها ويرسموها، وبتقرا نقوشها كتقديم الإمبراطور القرابين لإيزيس وأوزوريس وحورس؛ والمرجع العربي بيسمي نفس المبنى مضجع فرعون وبيذكر إنه اتبنى في عهد تراجان. وهي الجزء الوحيد في المجموعة اللي بيتقرا كجناح مش كحيط."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/archaeological-sites/philae",
+            "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The smaller temples round the edge are where the group stops being one building: the ministry gives a temple of Hathor built by Ptolemy VI Philometor and Augustus, the Arabic reference adds the temples of Arensnuphis, Mandulis and Imhotep and the colonnades from the Roman period, and the English reference places the Nubian and Roman additions in the same ring. Walk the edge rather than only the axis, because the edge is where the different periods sit next to each other without a label.",
+            "ar": "المعابد الصغيرة على الحواف هي المكان اللي المجموعة فيه بتبطل مبنى واحد: الوزارة بتدي معبد لحتحور بناه بطلميوس السادس فيلوماتور وأغسطس، والمرجع العربي بيضيف معابد أرنسنوفيس وماندوليس وإمحوتب والأعمدة الرومانية، والمرجع الإنجليزي بيحط الإضافات النوبية والرومانية في نفس الحلقة. لف على الحواف مش على المحور بس، لأن الحواف هي اللي العصور المختلفة فيها بتقعد جنب بعض من غير لوحة."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/archaeological-sites/philae",
+            "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9",
+            "https://en.wikipedia.org/wiki/Philae_temple_complex"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then look for the church, because the Christian layer is not hidden away in a corner. The ministry says the temple was converted into a church and many inscriptions were deliberately destroyed; the English reference records a Christian altar in the first hypostyle hall and a petition from a bishop of Syene in the mid fifth century showing several churches working on the island alongside the temples; the Arabic reference describes the colonnade hall being adapted and stone taken from older structures to build churches. The damage and the reuse are the same fact seen twice.",
+            "ar": "وبعدين دوّر على الكنيسة، لأن الطبقة المسيحية مش مستخبية في ركن. الوزارة بتقول إن المعبد اتحول لكنيسة وإن نقوش كتير اتمحيت عن قصد؛ والمرجع الإنجليزي بيسجل مذبح مسيحي في قاعة الأعمدة الأولى وعرايض من أسقف أسوان في نص القرن الخامس بتبين كنايس كتير شغالة على الجزيرة جنب المعابد؛ والمرجع العربي بيوصف قاعة الأعمدة وهي بتتظبط والحجر اللي اتاخد من مباين أقدم لبناء الكنايس. والتخريب وإعادة الاستخدام حقيقة واحدة بتتشاف مرتين."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/archaeological-sites/philae",
+            "https://en.wikipedia.org/wiki/Philae_temple_complex",
+            "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The last thing to do is walk to the water's edge and look back at the whole island as a piece of engineering. The English reference says Agilkia had its top removed and was levelled to match the old contours of Philae as closely as possible, which means the shoreline you are looking at is a drawing made in the 1970s of a shore that no longer exists. That is not a reason to value the place less; it is the most interesting thing about it.",
+            "ar": "آخر حاجة تعملها تمشي على حرف المية وتبص على الجزيرة كلها كعمل هندسي. المرجع الإنجليزي بيقول إن قمة أجيليكا اتشالت واتسوّت عشان تطابق خطوط فيلة القديمة على أقرب ما يمكن، ومعنى ده إن الشط اللي بتبص عليه رسم اتعمل في السبعينات لشط مابقاش موجود. وده مش سبب تقلل من قيمة المكان، ده أكتر حاجة مثيرة فيه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Philae_temple_complex"
+          ]
+        }
       ]
     },
     "wear": [
@@ -5149,7 +5231,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/Asswan_62414.csv"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-18",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
@@ -5167,10 +5249,93 @@
       }
     ],
     "history": {
-      "en": "The monuments now stand on Agilkia Island after an international rescue project moved them from Philae, where dam construction threatened repeated flooding. The relocation is part of the site's modern history, alongside its ancient religious story.",
-      "ar": "الآثار موجودة دلوقتي على جزيرة أجيليكا بعد مشروع إنقاذ دولي نقلها من فيلة، اللي كانت مهددة بالغرق بسبب السدود. النقل جزء من تاريخ المكان الحديث، جنب حكايته الدينية القديمة.",
+      "en": "A temple complex that was taken apart and put back together somewhere else, which is the first thing to understand about it: what you walk on is a reconstruction of an island that is now under water a few hundred metres away. The reason to go is that the move did not empty the place. It is still the best complete Ptolemaic temple group in Egypt, and the last place where the old religion was practised, which is why its walls carry the final inscriptions in the old scripts.",
+      "ar": "مجموعة معابد اتفككت واتجمعت تاني في مكان تاني، ودي أول حاجة تفهمها عنها: اللي بتمشي عليه إعادة بناء لجزيرة بقت تحت المية على بعد كام مية متر. وسبب الزيارة إن النقل ما فرّغش المكان. لسه أحسن مجموعة معابد بطلمية كاملة في مصر، وآخر مكان اتعبست فيه الديانة القديمة، وعشان كده حيطانه شايلة آخر النقوش بالخطوط القديمة. والحكاية كلها في اسم اتفسر بأكتر من طريقة، وفي معبد كبير اتبني على مدى قرون، وفي كنيسة اتبنت جوه المعبد، وفي عملية إنقاذ اتعملت على مراحل.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Philae_temple_complex"
+        "https://en.wikipedia.org/wiki/Philae_temple_complex",
+        "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9",
+        "https://whc.unesco.org/en/list/88/",
+        "https://egymonuments.gov.eg/en/archaeological-sites/philae",
+        "https://egymonuments.gov.eg/ar/archaeological-sites/philae"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Philae_temple_complex",
+        "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9",
+        "https://whc.unesco.org/en/list/88/",
+        "https://egymonuments.gov.eg/en/archaeological-sites/philae",
+        "https://egymonuments.gov.eg/ar/archaeological-sites/philae"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The name has three readings and none of them settles the others. The English reference gives the ancient Egyptian name of the smaller island as meaning 'boundary', which fits a place at the southern edge of the country; the Arabic reference gives the Egyptian name as Bilak or Bilakh with the same sense, the limit or the end, and gives the Greek Philai as 'the beloved'; it also records the Arabic name Anas al-Wujud, taken from the hero of a tale in the Thousand and One Nights, which is a story about the name rather than an etymology. All three are given as their sources have them.",
+            "ar": "الاسم ليه تلات قراءات ومفيش واحدة فيهم بتحسم التانية. المرجع الإنجليزي بيدي الاسم المصري القديم للجزيرة الصغيرة بمعنى الحد، وده يناسب مكان على آخر البلد من ناحية الجنوب؛ والمرجع العربي بيدي الاسم المصري بيلاك أو بيلاخ بنفس المعنى، الحد أو النهاية، وبييدي اليوناني فيلاي بمعنى الحبيبة؛ وبيعرض كمان الاسم العربي أنس الوجود، مأخوذ من بطل حكاية في ألف ليلة وليلة، ودي حكاية عن الاسم مش أصل لغوي. والتلاتة مكتوبين زي ما كل مصدر بيقولهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Philae_temple_complex",
+            "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The first buildings are older than the Ptolemaic temple everyone comes for. The English reference has a shrine built by Taharqa of the Twenty-Fifth Dynasty as the first religious structure on the island, probably for Amun and known only from blocks reused in later walls, and then a kiosk of Psamtik II as the oldest temple certainly there and the first evidence of Isis worship, followed by work under Amasis II and Nectanebo I, of which two pieces survive: a kiosk that was the vestibule of the old Isis temple and a gateway later built into the first pylon. The Arabic reference instead calls the temples of Thutmose III the oldest on the island, so the two references start the sequence at different points and both are given.",
+            "ar": "أول المباني أقدم من المعبد البطلمي اللي الناس بتروح عشانه. المرجع الإنجليزي بيحط ضريح بناه طهرقا من الأسرة الخامسة والعشرين كأول مبنى ديني على الجزيرة، وغالباً كان للإله آمون ومعروف بس من بلوكات اتعاد استخدامها في حيطان أحدث، وبعده مقصورة لبسماتيك الثاني كأقدم معبد مؤكد عليها وأول دليل على عبادة إيزيس، وبعدهم شغل في عهد أحمس الثاني ونختنبو الأول، فضل منه حاجتين: مقصورة كانت مدخل معبد إيزيس القديم، وبوابة اتحطت بعد كده في البوابة الأولى. أما المرجع العربي فبيسمي معابد تحتمس الثالث أقدم اللي على الجزيرة، فالمرجعين بيبدأوا السلسلة من نقط مختلفة والاتنين مكتوبين."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Philae_temple_complex",
+            "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Most of what stands is Ptolemaic, and the ministry's page names the beginning: a temple begun by Ptolemy II Philadelphus and dedicated to Isis, the mother of Horus, with a birth room whose scene shows Isis suckling her son in the marshes. The English reference puts more than two thirds of the surviving structures in the Ptolemaic period, and says the island became a pilgrimage site not only for Egyptians and Nubians but for people from Anatolia, Crete and the Greek mainland, overtaking Elephantine as the most important sanctuary in the south.",
+            "ar": "معظم اللي واقف بطلمي، وصفحة الوزارة بتسمي البداية: معبد بدأه بطلميوس الثاني فيلادلفوس واتكرس لإيزيس أم حورس، وفيه حجرة ولادة منظرها بيبين إيزيس وهي بترضع ابنها في الأحراش. والمرجع الإنجليزي بيحط أكتر من تلتي المباني الباقية في العصر البطلمي، وبيقول إن الجزيرة بقت مقصد حج مش للمصريين والنوبيين بس، وكمان لناس من الأناضول وكريت واليونان، وسبقت إلفنتين كأهم مقصد في الجنوب."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/archaeological-sites/philae",
+            "https://en.wikipedia.org/wiki/Philae_temple_complex"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Ptolemies were not the only builders and the island's politics are visible in its stone. The English reference records contributions from the Nubian king Arqamani to the temple of Arensnuphis and the birth room, and a stela of his successor Adikhalamani, and says experts read those additions two ways: as collaboration between the Nubian and Ptolemaic governments, or as a Nubian occupation of the region enabled by the revolt in Upper Egypt. Arqamani's cartouches were later erased by Ptolemy V and Adikhalamani's stela ended up as filling under the floor of the pronaos, which is a fair summary of how the argument went.",
+            "ar": "البطالمة ما كانوش البناة الوحيدين، وسياسة الجزيرة باينة في حجرها. المرجع الإنجليزي بيسجل مشاركات من الملك النوبي أرقاماني في معبد أرنسنوفيس وحجرة الولادة، ولوحة لخليفته أدخالاماني، وبيقول إن الخبراء بيقروا الإضافات دي بطريقتين: تعاون بين الحكومتين النوبية والبطلمية، أو احتلال نوبي للمنطقة استغله ثورة الصعيد. وخراطيش أرقاماني اتمحيت بعد كده على إيد بطلميوس الخامس، ولوحة أدخالاماني خلصت ردْم تحت أرضية الصالة، وده تلخيص عادل للخلاف."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Philae_temple_complex"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Roman layer is the last building phase and the beginning of the end. The English reference records additions down to Caracalla and a triple arch built by Diocletian, and the political fact behind the architecture: in 298 Diocletian ceded Roman territory south of the First Cataract to the Nobades and pulled the frontier back to about Philae itself, after which the Kushite king Yesebokheamani made a pilgrimage there and may have taken over the Roman position. A relief in the so-called Meroitic chamber shows a Kushite delegation in two processions, which is the island still working as a diplomatic meeting point.",
+            "ar": "الطبقة الرومانية هي آخر مرحلة بناء وبداية النهاية. المرجع الإنجليزي بيسجل إضافات لحد كاراكلا وقوس تلاتي بناه دقلديانوس، والحقيقة السياسية ورا العمارة: سنة 298 دقلديانوس تنازل عن الأرض الرومانية جنوب الشلال الأول للنوباديين ورقّم الحدود لحد فيلة نفسها، وبعدها الملك الكوشي يسيبوخياماني عمل حج هناك ويمكن خد مكان الرومان. وفي نقش في الحجرة المعروفة بالمروية بعثة كوشية في موكبين، وده بيبين الجزيرة لسه شغالة كنقطة لقاء دبلوماسي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Philae_temple_complex"
+          ]
+        },
+        {
+          "text": {
+            "en": "The cult ended here later than anywhere else in Egypt, and the evidence is on the walls. The ministry's page names the priest Esmet-Akhom as the man who carved the last dated hieroglyphic inscription, in 394, and says the temple kept functioning until Justinian I ordered the pagan temples closed; the English reference adds the last known Demotic inscription, in 452, and the conversion of the building into a church, with many inscriptions deliberately destroyed. The Arabic reference describes the same turn from the other side: the cult held out against the decree of Theodosius, Christianity arrived in the sixth century, the colonnade hall was adapted for the new religion, stone was taken from older structures for churches, and a village grew around the temple.",
+            "ar": "العبادة خلصت هنا متأخر عن أي مكان تاني في مصر، والدليل على الحيطان. صفحة الوزارة بتسمي الكاهن اسمت-أخوم كاللي نقش آخر نص هيروغليفي بتاريخ، سنة 394، وبتقول إن المعبد فضل شغال لحد ما جستنيان الأول أمر بإغلاق المعابد الوثنية؛ والمرجع الإنجليزي بيضيف آخر نص ديموطيقي معروف، سنة 452، وتحويل المبنى لكنيسة، ومحو نقوش كتير عن قصد. والمرجع العربي بيوصف نفس التحول من الناحية التانية: العبادة قاومت مرسوم ثيودوسيوس، والمسيحية وصلت في القرن السادس، وقاعة الأعمدة اتظبطت للديانة الجديدة، وحجر اتاخد من مباين أقدم لبناء كنايس، وقرية كبرت حوالين المعبد."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/archaeological-sites/philae",
+            "https://en.wikipedia.org/wiki/Philae_temple_complex",
+            "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the water arrived and the complex was moved. The Arabic reference dates the trouble to the first Aswan dam, completed in 1902, after which the Nile surrounded the island for most of the year, and explains why the High Dam made it worse: the island sat between the two dams and would be partly drowned all year, with daily turbine drawdowns moving the water about three metres and damaging the stone quickly. The English reference describes the rescue: UNESCO's campaign from 1960, a coffer dam of two rows of steel plates with a million cubic metres of sand between them, photogrammetric measurement, dismantling into about 40,000 units of 2 to 25 tons, and reassembly on Agilkia about 500 metres away, with the island levelled to match the old contours and the transfer running between 1977 and 1979. UNESCO lists the result with Abu Simbel as site 88, inscribed in 1979 on criteria i, iii and vi.",
+            "ar": "وبعدها المية وصلت والمجموعة اتنقلت. المرجع العربي بيرجع المشكلة لسد أسوان الأول اللي خلص سنة 1902، وبعده النيل بقى بيحيط الجزيرة معظم السنة، وبيشرح ليه السد العالي زوّدها: الجزيرة بقت بين السدين وكانت هتغرق جزئياً طول السنة، وسحب التوربينات اليومي بيحرك المية حوالي تلاتة متر وبيهلك الحجر بسرعة. والمرجع الإنجليزي بيوصف الإنقاذ: حملة اليونسكو من سنة 1960، وسد مؤقت من صفين ألواح صلب بينهم مليون متر مكعب رمل، وقياس فوتوجرامتري، وتفكيك لحوالي 40,000 وحدة من 2 إلى 25 طن، وتجميع على أجيليكا على بعد حوالي 500 متر، مع تسوية الجزيرة على نفس خطوط الأصل، والنقل اتم بين 1977 و1979. واليونسكو مسجلة النتيجة مع أبو سمبل كموقع 88، اتسجل سنة 1979 بمعايير اليونسكو اللي منها المعيار الأول والتالت والسادس."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9",
+            "https://en.wikipedia.org/wiki/Philae_temple_complex",
+            "https://whc.unesco.org/en/list/88/"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -5220,7 +5385,19 @@
           "https://www.unesco.org/en/creative-cities/aswan"
         ]
       }
-    ]
+    ],
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Philae_temple_complex": "Philae temple complex, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9": "فيلة, Arabic Wikipedia",
+      "https://whc.unesco.org/en/list/88/": "UNESCO World Heritage Centre, Nubian Monuments from Abu Simbel to Philae",
+      "https://egymonuments.gov.eg/en/archaeological-sites/philae": "Ministry of Tourism and Antiquities, Philae",
+      "https://egymonuments.gov.eg/ar/archaeological-sites/philae": "فيلة, Arabic ministry page"
+    },
+    "map": {
+      "lat": 24.02083333,
+      "lon": 32.88944444,
+      "source": "https://en.wikipedia.org/wiki/Philae_temple_complex"
+    }
   },
   "abu-simbel": {
     "see": {
