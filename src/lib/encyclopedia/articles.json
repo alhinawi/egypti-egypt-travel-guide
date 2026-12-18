@@ -7489,11 +7489,90 @@
   },
   "dahab": {
     "see": {
-      "ar": "مدينة على خليج العقبة معروفة بالغطس والويند سيرف وأجوائها الهادية.",
-      "en": "A Gulf of Aqaba coastal town associated with diving, windsurfing and a slower pace.",
+      "en": "Walk the town before you get in the water: the bay with the lighthouse street, the lagoon with the only sandy beach, and the Bedouin side where most of the people actually live. Then take the dive sites in order of what they ask of you, because Dahab's sites are not interchangeable and one of them is famous for the wrong reason.",
+      "ar": "امشي البلد قبل ما تدخل المية: الخليج اللي فيه شارع الفنار، واللاجونا اللي فيها الشط الرملي الوحيد، وناحية العيلة اللي معظم الناس ساكنة فيها فعلاً. وبعدين خد مواقع الغوص بترتيب اللي بتطلبه منك، لأن مواقع دهب مش بدايل لبعضها وواحد منهم مشهور لسبب غلط.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dahab",
+        "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8",
+        "https://www.experienceegypt.eg/en/city/33/dahab",
+        "https://beta.sis.gov.eg/en/egypt/tourism/famous-cities/dahab/",
+        "https://en.wikipedia.org/wiki/Blue_Hole_(Red_Sea)"
+      ],
       "source_urls": [
         "https://en.wikipedia.org/wiki/Dahab",
-        "https://www.experienceegypt.eg/en/city/16/sharm-al-sheikh"
+        "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8",
+        "https://www.experienceegypt.eg/en/city/33/dahab",
+        "https://beta.sis.gov.eg/en/egypt/tourism/famous-cities/dahab/",
+        "https://en.wikipedia.org/wiki/Blue_Hole_(Red_Sea)"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Get the town's spine first, because it is two bays and not one beach. The Arabic reference describes the Lagoon, also called Ghazala, with the only sandy beach in the town, and al-Qura in the middle of it, with the resorts strung along the shore between them in wooden and palm-frond kiosks built for guests. The tourism authority's page sells the same shape as beachfront cafes with the mountains behind.",
+            "ar": "خد عمود البلد الأول، لأنه خليجين مش شط واحد. المرجع العربي بيوصف اللاجونا، والمعروفة كمان بغزالة، واللي فيها الشط الرملي الوحيد في البلد، والقورة في وسطها، والمنتجعات ممدودة على الشط بينهم في أكشاك خشب وجريد نخل متجهزة للسايحين. وصفحة هيئة تنشيط السياحة بتبيع نفس الشكل كافيهات على الشط والجبال وراها."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8",
+            "https://www.experienceegypt.eg/en/city/33/dahab"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the Bedouin side, which is the part most visitors walk past. The Arabic reference says al-Asala holds about 75 percent of the town's residents and splits into three areas, Madinat Mubarak, al-Zarnouq and al-Asala. That single figure is the most useful thing on this page for understanding Dahab: the tourist strip is the minority of the town, not the town.",
+            "ar": "وبعدين ناحية العيلة، وهي الجزء اللي معظم الزوار بيعدوا جنبه. المرجع العربي بيقول إن العسلة فيها حوالي 75 في المية من سكان البلد وبتنقسم لتلات مناطق، مدينة مبارك والزرنوق والعسلة. والرقم الواحد ده أنفع حاجة في الصفحة دي لفهم دهب: الشريط السياحي أقلية البلد، مش البلد."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8"
+          ]
+        },
+        {
+          "text": {
+            "en": "Masbat is where the town works as a tourist place, and the reference lists it street by street: it starts with Sharia al-Fanar, the lighthouse street, then Masbat bay, and it holds the shops, the dive clubs, the cafes, the camps and the hotels. The Arabic reference also names the Lighthouse, the Eel Garden and the Oasis among the town's areas, and Mashraba as the place with the largest number of cafes and dive centres.",
+            "ar": "المسبط هو المكان اللي البلد بتشتغل فيه كمكان سياحي، والمرجع بيسرده شارع شارع: بيبدأ بشارع الفنار، وبعدها خليج المسبط، وفيه المحلات ونوادي الغوص والمقاهي والمخيمات والفنادق. والمرجع العربي كمان بسمي لايت هاوس وإيل جاردن والواحة من مناطق البلد، والمشربة كأكتر مكان فيه مقاهي ومراكز غوص."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Blue Hole is the site everyone has heard of, and the numbers explain why it has two reputations. The English reference on the site gives a hole just over 100 metres deep, a shallow opening called the saddle around 6 metres, and a 26 metre tunnel called the Arch whose ceiling sits at 55 metres and whose floor falls away to about 120 on the seaward side, with the seabed dropping past 1,000 metres beyond. It also records the site as reputed to have the most diver fatalities in the world, and a Dahab technical diver's 2012 estimate of more than 130 deaths there in the previous 15 years; the same page says the hole itself is no more dangerous than any other Red Sea site and that the Arch is the part that kills people.",
+            "ar": "البلو هول هو الموقع اللي كل الناس سمعت عنه، والأرقام بتشرح ليه له سمعتين. المرجع الإنجليزي عن الموقع بيدي حفرة عمقها أكتر من 100 متر بشوية، وفتحة ضحلة اسمها السرج على عمق حوالي 6 متر، ونفق طوله 26 متر اسمه القوس سقفه على عمق 55 متر وأرضيته بتنزل لحوالي 120 متر من ناحية البحر، وقاع البحر بينزل تحت الألف متر بره. وبيسجل كمان إن الموقع مشهور بأنه أكتر مكان في العالم فيه وفيات غواصين، وتقدير غواص تقني من دهب سنة 2012 بأكتر من 130 حالة موت هناك في 15 سنة قبلها؛ ونفس الصفحة بتقول إن الحفرة نفسها مش أخطر من أي موقع تاني في البحر الأحمر وإن القوس هو الجزء اللي بيقتل."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Blue_Hole_(Red_Sea)"
+          ]
+        },
+        {
+          "text": {
+            "en": "The rest of the diving is a different kind of day and the references treat it that way. The Arabic reference names the Canyon as excellent diving and the Blue Hole as world-famous, and the tourism authority points to shallow water for beginners and deeper, secluded lagoons for the experienced, with dozens of centres and schools running trips. The Bells, the shore entry further along from the Blue Hole, is the route recreational divers actually take to finish across the saddle, according to the English reference.",
+            "ar": "باقي الغوص يوم من نوع تاني والمراجع بتتعامل معاه كده. المرجع العربي بسمي الكانيون كغوص ممتاز والبلو هول كمشهور عالمياً، وهيئة تنشيط السياحة بتشاور على مية ضحلة للمبتدئين وبحيرات أعمق ومعزولة للخبرة، وعشرات المراكز والمدارس بتشغل رحلات. والبيلز، المدخل من الشط على مسافة من البلو هول، هو الطريق اللي الغواصين الترفيهيين بيمشوه فعلاً وينتهي بقطع السرج، على حسب المرجع الإنجليزي."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8",
+            "https://www.experienceegypt.eg/en/city/33/dahab",
+            "https://en.wikipedia.org/wiki/Blue_Hole_(Red_Sea)"
+          ]
+        },
+        {
+          "text": {
+            "en": "Behind the town the mountains are the other half of the trip. The tourism authority lists canyon exploration, camping, hiking, rock climbing, bonfire nights and stargazing as the mountain activities, and the Arabic reference records the protectorates at either end: Ras Abu Galum, declared in 1992, with its desert and marine ecosystems, and Nabq to the south with flat reefs, sea caves and the mangrove that grows in the salt water. Those are managed areas, so the arrangements for entering them are their own question.",
+            "ar": "ورا البلد الجبال هي النص التاني من الرحلة. هيئة تنشيط السياحة بتعد استكشاف الوديان والتخييم والمشي وتسلق الصخور وليالي النار ومشاهدة النجوم كأنشطة جبلية، والمرجع العربي بيسجل المحميتين على الطرفين: رأس أبو جالوم، اللي اتعلنت سنة 1992، بنظمها الصحراوية والبحرية، ونبق في الجنوب بشعابها المسطحة وكهوفها البحرية والمانجروف اللي بينمو في المية المالحة. ودول مناطق مُدارة، فترتيبات الدخول ليها سؤال لوحده."
+          },
+          "source_urls": [
+            "https://www.experienceegypt.eg/en/city/33/dahab",
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8"
+          ]
+        },
+        {
+          "text": {
+            "en": "The one piece of old fabric in the town is easy to miss and the reference is clear about it: Mashraba holds Tell al-Mashraba, described as the only antiquity there, the storerooms of one of the old ports. Given the Nabataean port history, that is the one place where the town's trading past is still a thing on the ground rather than a paragraph in a book.",
+            "ar": "القطعة القديمة الوحيدة في البلد سهل تفوتك والمرجع واضح فيها: المشربة فيها تل المشربة، والمتوصف إنه الأثر الوحيد هناك، مخازن خاصة بواحد من المواني القديمة. وبالنظر لتاريخ المينا النبطي، ده المكان الوحيد اللي فيه ماضي البلد التجاري لسه حاجة على الأرض مش فقرة في كتاب."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -7621,7 +7700,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/SharmElSheikhAP_62460.csv"
       ]
     },
-    "reviewedAt": "2026-11-18",
+    "reviewedAt": "2026-12-19",
     "map": {
       "lat": 28.49305556,
       "lon": 34.50472222,
@@ -7649,10 +7728,96 @@
       }
     ],
     "history": {
-      "en": "Dahab developed from a Bedouin fishing village into a coastal town associated with diving, windsurfing and longer stays. That transition is central to its modern history, while the local Bedouin community remains part of the town's identity.",
-      "ar": "دهب اتطورت من قرية صيد بدوية لمدينة ساحلية مرتبطة بالغوص وركوب الرياح والإقامات الطويلة. التحول ده في قلب تاريخها الحديث، والمجتمع البدوي المحلي لسه جزء من هويتها.",
+      "en": "A Bedouin fishing village that became a diving town without becoming a resort: the streets are still low, the camps are still on the beach, and the people who live there are still mostly from the families that were there before. The reason to go is the water, and the second reason is the shape of the place: a town strung along two bays with mountains behind it and no room to grow inland, which is why it still feels like a village with a dive industry attached.",
+      "ar": "قرية صيد بدوية بقت بلد غوص من غير ما تبقى منتجع: الشوارع لسه واطية، والمخيمات لسه على الشط، والناس اللي ساكنة فيها أغلبهم من العيل اللي كانت هنا قبل كده. وسبب الزيارة هو المية، والتاني هو شكل المكان: بلد ممدودة على خليجين وراها جبال ومفيش مكان تكبر فيه لجوه، وعشان كده لسه حاسة إنها قرية اتركب عليها صناعة غوص. والحكاية كلها في اسم جاي من لون الرمل، وفي مينا قديم كان بيخدم تجارة، وفي قرية الحكومة التفتت ليها في التسعينات، وفي بلد انقسمت نصين واحد للسكان وواحد للسايحين.",
       "sources": [
-        "https://www.experienceegypt.eg/en/city/33/dahab"
+        "https://en.wikipedia.org/wiki/Dahab",
+        "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8",
+        "https://www.experienceegypt.eg/en/city/33/dahab",
+        "https://beta.sis.gov.eg/en/egypt/tourism/famous-cities/dahab/",
+        "https://en.wikipedia.org/wiki/Blue_Hole_(Red_Sea)"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Dahab",
+        "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8",
+        "https://www.experienceegypt.eg/en/city/33/dahab",
+        "https://beta.sis.gov.eg/en/egypt/tourism/famous-cities/dahab/",
+        "https://en.wikipedia.org/wiki/Blue_Hole_(Red_Sea)"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The name is the easy part and even that has two accounts. The English reference gives Dahab as Arabic for gold and records the old suggestion that it is the place called Di Zahab in Deuteronomy, which Gesenius took to be the same Dehab on the gulf shore; the Arabic reference and the state information service both say the town was named for the golden colour of its sand. A name from gold, whether the metal or the beach, is what everyone agrees on.",
+            "ar": "الاسم أسهل حاجة، وحتى هو له روايتين. المرجع الإنجليزي بيدي دهب بمعنى الذهب وبيعرض الاقتراح القديم إنها المكان المذكور باسم دي ذهب في سفر التثنية، واللي جيزينيوس اعتبره نفس دهب على شط الخليج؛ والمرجع العربي وجهاز الاستعلامات الاتنين بيقولوا إن المدينة اتسمت على لون رملها الذهبي. اسم من الذهب، سواء المعدن أو الشط، هو اللي الكل متفق عليه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Dahab",
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8",
+            "https://beta.sis.gov.eg/en/egypt/tourism/famous-cities/dahab/"
+          ]
+        },
+        {
+          "text": {
+            "en": "Before it was a fishing village it was a port, and the Arabic reference is the one that carries this. It records that Dahab was known as a sea port on the Gulf of Aqaba used by the Nabataean Arabs from the second century BC until 106 AD to store their goods before moving them overland to Suez through the Sinai valleys, which gave them control of the trade route between east and west across Sinai and the port of Dahab. The English reference does not mention the Nabataean phase at all, so it is given here as the Arabic reference has it.",
+            "ar": "قبل ما تبقى قرية صيد كانت مينا، والمرجع العربي هو اللي شايل الحكاية دي. بيسجل إن دهب كانت معروفة كمينا بحري على خليج العقبة استخدمه العرب الأنباط من القرن التاني قبل الميلاد لحد سنة 106 لتخزين بضاعتهم قبل نقلها براً للسويس عبر أودية سيناء، وده خلاهم يتحكموا في طريق التجارة بين الشرق والغرب عبر سيناء ومينا دهب. والمرجع الإنجليزي ما بيذكرش المرحلة النبطية خالص، فهي مكتوبة هنا زي ما المرجع العربي بيقولها."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8"
+          ]
+        },
+        {
+          "text": {
+            "en": "The modern town's own story starts small and turns in the 1990s. The Arabic reference and the state information service give the same sequence: a small fishing village, then fame in the 1990s after the Egyptian government gave it particular attention and hotels and tourist villages were built in the middle of it, with some Bedouin still living there. The tourism authority's page describes the same place from the visitor's side, calling it formerly a Bedouin fishing village and now one of the country's top diving and windsurfing spots.",
+            "ar": "حكاية البلد الحديثة بتبدأ صغيرة وبتتقلب في التسعينات. المرجع العربي وجهاز الاستعلامات بيدوا نفس الترتيب: قرية صيد صغيرة، وبعدها شهرة في التسعينات بعد ما الحكومة المصرية اهتمت بيها وبنَت فنادق وقرى سياحية في قلبها، ولسه فيه بدو ساكنين فيها. وصفحة هيئة تنشيط السياحة بتوصف نفس المكان من ناحية الزائر، وبتسميه قرية صيد بدوية سابقاً ومكان من أهم أماكن الغوص والركمجة في البلد دلوقتي."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8",
+            "https://beta.sis.gov.eg/en/egypt/tourism/famous-cities/dahab/",
+            "https://www.experienceegypt.eg/en/city/33/dahab"
+          ]
+        },
+        {
+          "text": {
+            "en": "The town only became a town in 1982, and the Arabic reference is specific about what was there: after the October 1973 war and the liberation of Sinai, Egypt received Dahab back from the Israeli side in 1982, and at that point it was only the old market and a limited number of chalets. Everything a visitor sees along the water apart from those is younger than the peace treaty, which is worth remembering when the place is described as old.",
+            "ar": "البلد ما بقتش بلد غير سنة 1982، والمرجع العربي محدد في اللي كان موجود: بعد حرب أكتوبر 1973 وتحرير سيناء، مصر استلمت دهب من الجانب الإسرائيلي سنة 1982، وكان فيها ساعتها السوق القديم وعدد محدود من الشاليهات بس. وكل حاجة الزائر بيشوفها على المية غير دول أحدث من معاهدة السلام، وده يستاهل تفتكره وانت بتسمع إن المكان قديم."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8"
+          ]
+        },
+        {
+          "text": {
+            "en": "The districts are where the references disagree, and the disagreement is worth reporting rather than smoothing. The English reference puts Masbat, which includes the Bedouin village of Asalah, in the north, with Mashraba south of Masbat and Medina in the southwest. The Arabic reference and the state information service instead put the Bedouin village, al-Asala, in the south and the commercial and administrative half in the north. What both agree on is that the town is two things side by side: a Bedouin village and a tourist strip.",
+            "ar": "الأحياء هي المكان اللي المراجع بتختلف فيه، والخلاف يستاهل يتقال مش يتنعّم. المرجع الإنجليزي بيحط المسبط، اللي فيه قرية العسلة البدوية، في الشمال، والمشربة جنوب المسبط ومدينة في الجنوب الغربي. أما المرجع العربي وجهاز الاستعلامات فبيحطوا قرية العسلة في الجنوب والنص التجاري والإداري في الشمال. واللي الاتنين متفقين عليه إن البلد حاجتين جنب بعض: قرية بدوية وشريط سياحي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Dahab",
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8",
+            "https://beta.sis.gov.eg/en/egypt/tourism/famous-cities/dahab/"
+          ]
+        },
+        {
+          "text": {
+            "en": "What the town is famous for is not in doubt. The English reference calls Dahab the diving capital of South Sinai and one of the most famous diving destinations in the world, and says it is world-renowned for windsurfing; the tourism authority says the town has dozens of dive centres and schools and names both diving and windsurfing as the reasons people come. That reputation is recent, and it is the thing that turned the fishing village into a place with an airport transfer and a high street.",
+            "ar": "اللي البلد مشهورة بيه مش محل شك. المرجع الإنجليزي بسمي دهب عاصمة الغوص في جنوب سيناء وواحد من أشهر مقاصد الغوص في العالم، وبيقول إنها مشهورة عالمياً بالركمجة؛ وهيئة تنشيط السياحة بتقول إن البلد فيها عشرات مراكز ومدارس الغوص وبتسمي الغوص والركمجة كأسباب الزيارة. والشهرة دي حديثة، وهي اللي حولت قرية الصيد لمكان فيه نقل من مطار وشارع رئيسي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Dahab",
+            "https://www.experienceegypt.eg/en/city/33/dahab"
+          ]
+        },
+        {
+          "text": {
+            "en": "The numbers are small and the distances are not agreed. The English reference gives 3,169 people in 2023, an area of 1,083 square kilometres and an elevation of 21 metres; the Arabic reference gives 4,479 for November 2006. The distance to Sharm el-Sheikh comes out as about 80 kilometres in the English reference, 81 in the state information service's page, 90 in the tourism authority's and 100 in the Arabic reference, so all four are recorded here as their sources state them.",
+            "ar": "الأرقام صغيرة والمسافات مش متفق عليها. المرجع الإنجليزي بيدي 3,169 نفس سنة 2023، ومساحة 1,083 كيلومتر مربع، وارتفاع 21 متر؛ والمرجع العربي بيدي 4,479 في نوفمبر 2006. والمسافة لشرم الشيخ بتطلع حوالي 80 كيلومتر في المرجع الإنجليزي، و81 في صفحة جهاز الاستعلامات، و90 في هيئة تنشيط السياحة، و100 في المرجع العربي، فالأربعة متسجلين هنا زي ما مصادرهم بتقولهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Dahab",
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8",
+            "https://beta.sis.gov.eg/en/egypt/tourism/famous-cities/dahab/",
+            "https://www.experienceegypt.eg/en/city/33/dahab"
+          ]
+        }
       ]
     },
     "buy": [
@@ -7665,7 +7830,14 @@
           "https://english.ahram.org.eg/News/547087.aspx"
         ]
       }
-    ]
+    ],
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Dahab": "Dahab, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8": "دهب, Arabic Wikipedia",
+      "https://www.experienceegypt.eg/en/city/33/dahab": "Experience Egypt, Dahab (Egyptian Tourism Authority)",
+      "https://beta.sis.gov.eg/en/egypt/tourism/famous-cities/dahab/": "State Information Service, Dahab",
+      "https://en.wikipedia.org/wiki/Blue_Hole_(Red_Sea)": "Blue Hole (Red Sea), English Wikipedia"
+    }
   },
   "saint-catherine-s-monastery": {
     "see": {
