@@ -7612,11 +7612,79 @@
   },
   "mount-sinai": {
     "see": {
-      "ar": "جبل مرتبط دينيًا بالنبي موسى، وبيزوره محبي المشي والزيارات الروحية.",
-      "en": "A mountain traditionally associated with Moses and visited by hikers and pilgrims.",
+      "en": "Decide the climb before you decide anything else: which of the two paths, and whether you want sunrise or the quieter afternoon. Then read the summit as a built place rather than a peak, because the chapel, the cave and the mosque are what people have made of it, and the view is the bonus.",
+      "ar": "قرر الطلعة قبل أي حاجة: أي طريق من الاتنين، وانت عايز الشمس وهي طالعة ولا بعد الضهر الهادي. وبعدين اقرا القمة كمكان مبني مش كقمة، لأن الكنيسة والكهف والجامع هو اللي الناس عملوه منها، والمنظر بونس.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mount_Sinai",
+        "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%85%D9%88%D8%B3%D9%89_(%D9%85%D8%B5%D8%B1)",
+        "https://whc.unesco.org/en/list/954/",
+        "https://egymonuments.gov.eg/en/archaeological-sites/saint-catherine-s-monastery/"
+      ],
       "source_urls": [
         "https://en.wikipedia.org/wiki/Mount_Sinai",
-        "https://www.experienceegypt.eg/en/city/16/sharm-al-sheikh"
+        "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%85%D9%88%D8%B3%D9%89_(%D9%85%D8%B5%D8%B1)",
+        "https://whc.unesco.org/en/list/954/",
+        "https://egymonuments.gov.eg/en/archaeological-sites/saint-catherine-s-monastery/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Pick the path first, because the two are different climbs. The English reference gives the longer and shallower route, Siket El Bashait, as about two and a half hours on foot with camels available, and the steeper direct one, Siket Sayidna Musa, as the 3,750 steps of penitence in the ravine behind the monastery. The same reference says a guide is required and can be hired at the start of the trails, which is the kind of arrangement that changes, so check it locally rather than relying on this page.",
+            "ar": "اختار الطريق الأول، لأن الاتنين طلعتين مختلفتين. المرجع الإنجليزي بيدي الطريق الأطول والأقل ميلاً، سكة الباشا، بحوالي ساعتين ونص على الرجلين مع إمكانية استخدام الجمال، والطريق الأقصر والأشد، سكة سيدنا موسى، اللي فيها 3,750 درجة توبة في الشعب اللي ورا الدير. ونفس المرجع بيقول إن الدليل مطلوب وإنه بيتأجر عند بداية الدروب، وده نوع من الترتيبات بيتغير، فاسأل في المكان بدل ما تعتمد على الصفحة دي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mount_Sinai"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then decide the time, because the mountain is climbed for two different things. The English reference records that many tours ascend after midnight in the dark to be on the summit for sunrise, and that the afternoon climb is quieter for sunset; it also records a small camp below the summit with mattresses and blankets, and café stalls along the trail selling warm drinks and snacks. It gives no prices and neither does this page, because they change.",
+            "ar": "وبعدين قرر الوقت، لأن الجبل بيتصعد لحاجتين مختلفتين. المرجع الإنجليزي بيسجل إن كتير من الرحلات بتطلع بعد نص الليل في الضلمة عشان تكون على القمة وقت الشروق، وإن طلعة بعد الضهر أهدى للغروب؛ وبيسجل كمان مخيم صغير تحت القمة فيه مراتب وبطاطين، وأكشاك على الدرب بتبيع مشروبات سخنة وحاجات خفيفة. المرجع ما بيديش أسعار والصفحة دي كمان ما بتديهاش، لأنها بتتغير."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mount_Sinai"
+          ]
+        },
+        {
+          "text": {
+            "en": "At the top, look at what is built rather than only at the view. The chapel on the summit is not open to the public, and the Arabic reference adds the small mosque beside it; the English reference places the rock held to be the source of the Tablets inside the chapel and Moses' cave on the summit. Whatever you believe about the identification, the arrangement tells you who has been coming here and for how long.",
+            "ar": "على القمة، بص على اللي اتبنى مش على المنظر بس. الكنيسة اللي على القمة مش مفتوحة للجمهور، والمرجع العربي بيضيف الجامع الصغير جنبها؛ والمرجع الإنجليزي بيحط الصخرة اللي بيتقال إن منها جت الألواح جوه الكنيسة وكهف موسى على القمة. ومهما كان اعتقادك في التحديد، الترتيب ده بيقولك مين كان بييجي هنا ومن إمتى."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mount_Sinai",
+            "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%85%D9%88%D8%B3%D9%89_(%D9%85%D8%B5%D8%B1)"
+          ]
+        },
+        {
+          "text": {
+            "en": "The view is the reason most people climb, and it is a view of a mountain range rather than of a valley. The English reference has Mount Sinai surrounded on all sides by higher peaks, with Mount Catherine next to it at 2,629 metres, the highest point in Egypt; the Arabic reference describes the ring of South Sinai peaks around it. From the top you are looking at the highest ground in the country, which is not something the Nile Valley prepares you for.",
+            "ar": "المنظر هو سبب صعود معظم الناس، وهو منظر سلسلة جبال مش وادي. المرجع الإنجليزي بيحط جبل موسى محاط من كل ناحية بقمم أعلى، وجبل كاترين جنبه على 2,629 متر وهو أعلى نقطة في مصر؛ والمرجع العربي بيوصف حلقة قمم جنوب سيناء حواليه. من فوق انت بتبص على أعلى أرض في البلد، وده حاجة وادي النيل مش بيهيأك ليها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mount_Sinai",
+            "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%85%D9%88%D8%B3%D9%89_(%D9%85%D8%B5%D8%B1)"
+          ]
+        },
+        {
+          "text": {
+            "en": "Take the weather seriously, because the mountain is high and dry and it snows. The Arabic reference records snow falling on the mountain in winter, and the English reference describes the range as surrounded by higher peaks with little year-round rain in this part of Egypt. That combination is the practical warning: cold and wind at the top, sun and exposure on the way up, and no water on the route beyond what the stalls sell.",
+            "ar": "خد الجو بجدية، لأن الجبل عالي وجاف وفيه تلج. المرجع العربي بيسجل إن التلج بينزل على الجبل في الشتا، والمرجع الإنجليزي بيوصف السلسلة إنها محاطة بقمم أعلى ومعظم السنة مفيش مطر في الجزء ده من مصر. والتركيبة دي هي التحذير العملي: برد وريح فوق، وشمس وتعرض في الطلوع، ومفيش مية على الطريق غير اللي الأكشاك بتبيعه."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%85%D9%88%D8%B3%D9%89_(%D9%85%D8%B5%D8%B1)",
+            "https://en.wikipedia.org/wiki/Mount_Sinai"
+          ]
+        },
+        {
+          "text": {
+            "en": "Start and finish at the monastery, because that is the trailhead and the reason the paths exist. The ministry records monks in Sinai from the fourth century and Justinian's building between 548 and 565, and the English reference puts the monastery immediately north of the mountain with the steep path behind it. The monastery has its own history and its own page in this guide; here it is the place the climb begins and the place you come down to.",
+            "ar": "ابدأ وخلّص عند الدير، لأنه بداية الدرب وسبب وجود الدروب. الوزارة بتسجل رهبان في سيناء من القرن الرابع ومبنى جستنيان بين 548 و565، والمرجع الإنجليزي بيحط الدير شمال الجبل على طول والطريق الشديد وراه. والدير له تاريخه وصفحته في الدليل ده؛ وهنا هو المكان اللي الطلعة بتبدأ منه واللي بتنزل عليه."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/archaeological-sites/saint-catherine-s-monastery/",
+            "https://en.wikipedia.org/wiki/Mount_Sinai"
+          ]
+        }
       ]
     },
     "wear": [
@@ -7630,10 +7698,10 @@
         ]
       }
     ],
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-18",
     "map": {
-      "lat": 28.53941667,
-      "lon": 33.97541667,
+      "lat": 28.539417,
+      "lon": 33.975417,
       "source": "https://en.wikipedia.org/wiki/Mount_Sinai"
     },
     "eat_note": {
@@ -7653,10 +7721,80 @@
       }
     ],
     "history": {
-      "en": "Jabal Musa is traditionally identified with the mountain where Moses received the commandments. This is a religious identification shared in local pilgrimage traditions, not an archaeological proof of a single agreed biblical location.",
-      "ar": "جبل موسى مرتبط تقليديًا بالجبل اللي تلقى عنده موسى الوصايا. ده تعريف ديني حاضر في تقاليد الحج للمكان، مش إثبات أثري لموقع كتابي واحد متفق عليه.",
+      "en": "A mountain that is a route before it is a view: two paths up, a summit with a chapel and a mosque on it, and a monastery at the foot where the climb starts. The reason to go is not the altitude. It is that this is one of several places claimed for the giving of the law, and the claim has been lived in for centuries rather than proved, which makes the mountain a record of belief as much as of rock.",
+      "ar": "جبل هو طريق قبل ما يكون منظر: طريقين لطلوعه، وقمة عليها كنيسة وجامع، ودير عند رجله المشوار بيبدأ منه. وسبب الزيارة مش الارتفاع. السبب إن ده واحد من كذا مكان بينسبوا لإعطاء الوصايا، والنسبة اتعاشت قرون بدل ما تتثبت، فالجبل سجل للاعتقاد زي ما هو سجل للصخر. والحكاية كلها في اسم له كذا شكل، وفي ناس صعدوا قبل الفجر عشان يشوفوا الشمس، وفي قمة اتبنت عليها حاجات صغيرة.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Mount_Sinai"
+        "https://en.wikipedia.org/wiki/Mount_Sinai",
+        "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%85%D9%88%D8%B3%D9%89_(%D9%85%D8%B5%D8%B1)",
+        "https://whc.unesco.org/en/list/954/",
+        "https://egymonuments.gov.eg/en/archaeological-sites/saint-catherine-s-monastery/"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Mount_Sinai",
+        "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%85%D9%88%D8%B3%D9%89_(%D9%85%D8%B5%D8%B1)",
+        "https://whc.unesco.org/en/list/954/",
+        "https://egymonuments.gov.eg/en/archaeological-sites/saint-catherine-s-monastery/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The mountain has more than one name and the names carry an argument. The Arabic reference lists Jabal Musa, Jabal Sinai, al-Tur and Horeb, and records that most scholars treat Sinai and Horeb as two names for one place while a minority read them as two different places; it also gives the older readings, Calvin's view that the eastern side was Sinai and the western Horeb, and Ibn Ezra's that there was one mountain with two peaks bearing the two names. It then records the etymological suggestions, that Horeb means glow or heat and that Sinai may come from Sin, the Mesopotamian moon god, which would make them the mountain of the sun and the mountain of the moon. Those are suggestions and are given as such.",
+            "ar": "الجبل له أكتر من اسم والأسماء شايلة خلاف. المرجع العربي بيعد جبل موسى وجبل سيناء والطور وحوريب، وبيسجل إن معظم العلماء بيعتبروا سيناء وحوريب اسمين لمكان واحد وفيه أقلية بتقراهم مكانين مختلفين؛ وبيقدم القراءات الأقدم، رأي كالفن إن الناحية الشرقية سيناء والغربية حوريب، ورأي ابن عزرا إن في جبل واحد له قمتين شايلين الاسمين. وبعدها بيسجل الاشتقاقات المقترحة، إن حوريب معناها التوهج أو الحرارة وإن سيناء يمكن جاية من سين إله القمر، وساعتها يبقوا جبل الشمس وجبل القمر. ودي اقتراحات ومكتوبة كاقتراحات."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%85%D9%88%D8%B3%D9%89_(%D9%85%D8%B5%D8%B1)"
+          ]
+        },
+        {
+          "text": {
+            "en": "The identification is tradition, and the sources say so plainly. The English reference calls the mountain one of several locations claimed as the biblical Mount Sinai, and notes that Jewish views on the exact location vary and that the traditional site in the peninsula may not be the mountain of the text; the Arabic reference says the location of Horeb is disputed and that Christian tradition holds Horeb to be the peak beside Saint Catherine's Monastery. The stub this article replaces already said the identification was a religious tradition rather than an archaeological proof, and that stands.",
+            "ar": "التحديد تقليد، والمراجع بتقول كده بصراحة. المرجع الإنجليزي بيسمي الجبل واحد من كذا مكان بينسبوا لجبل سيناء الكتابي، وبيذكر إن الآراء اليهودية في الموقع الدقيق مختلفة وإن الموقع التقليدي في سيناء يمكن مش هو جبل النص؛ والمرجع العربي بيقول إن موقع حوريب متنازع عليه وإن التقليد المسيحي بيعتبر حوريب القمة اللي جنب دير سانت كاترين. والمقال اللي بيتعاد بناؤه هنا كان أصلاً بيقول إن التحديد تقليد ديني مش إثبات أثري، والكلام ده قايم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mount_Sinai",
+            "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%85%D9%88%D8%B3%D9%89_(%D9%85%D8%B5%D8%B1)"
+          ]
+        },
+        {
+          "text": {
+            "en": "All three Abrahamic faiths hold the mountain, and each holds it differently. The English reference sets out the Jewish reading, the giving of the Ten Commandments and the rest of the Torah, with Shavuot as the festival of the giving of the Torah; the Christian one, with the monastery immediately north of the mountain and the summit chapel; and the Islamic one, where the mountain is associated with Musa ibn Imran and appears in the Quran as Tur Sina, Tur Sinin, al-Tur and al-Jabal, with the adjacent Wadi Tuwa held sacred and part of it called the blessed place. UNESCO's own listing makes the same point about the area as a whole: it is sacred to three religions at once.",
+            "ar": "التلات ديانات بتحمل الجبل، وكل واحدة بتحمله بطريقتها. المرجع الإنجليزي بيحط القراءة اليهودية، إعطاء الوصايا العشر وباقي التوراة، وعيد شافوعوت كعيد إعطاء التوراة؛ والمسيحية، والدير شمال الجبل على طول والكنيسة على القمة؛ والإسلامية، والجبل فيها مرتبط بموسى بن عمران وبيظهر في القرآن كطور سينا وطور سينين والطور والجبل، والوادي المجاور، وادي طوى، متاخد مقدس وجزء منه اسمه البقعة المباركة. وتسجيل اليونسكو بيقول نفس المعنى عن المنطقة كلها: مقدسة لتلات ديانات في نفس الوقت."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mount_Sinai",
+            "https://whc.unesco.org/en/list/954/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The summit is a built place and the building has its own history. The English reference records a Greek Orthodox chapel constructed in 1934 on the ruins of a sixteenth-century church, not open to the public, enclosing the rock held to be the source of the Tablets of Stone, and Moses' cave where the prophet is held to have waited; the Arabic reference adds a small mosque on the summit beside the church, and notes that the mountain is one of the highest in Sinai, that thousands visit it, and that snow falls on it in winter. A mountain with a chapel, a mosque and a cave on top is a place people have arranged, not just climbed.",
+            "ar": "القمة مكان مبني والبناء له تاريخه. المرجع الإنجليزي بيسجل كنيسة يونانية أرثوذكسية اتبنت سنة 1934 على أنقاض كنيسة من القرن الستاشر، ومش مفتوحة للجمهور، وبتضم الصخرة اللي بيتقال إن منها جت ألواح الوصايا، وكهف موسى اللي بيتقال إن النبي استنى فيه؛ والمرجع العربي بيضيف جامع صغير على القمة جنب الكنيسة، وبيذكر إن الجبل من أعلى جبال سيناء وإن الآلاف بيزوروه، وإن التلج بينزل عليه في الشتا. جبل عليه كنيسة وجامع وكهف ده مكان الناس ظبطوه، مش مكان اتصعد بس."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mount_Sinai",
+            "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%85%D9%88%D8%B3%D9%89_(%D9%85%D8%B5%D8%B1)"
+          ]
+        },
+        {
+          "text": {
+            "en": "The rock is worth one look with the geology in mind. The English reference describes Mount Sinai's rocks as formed in the late stage of the Arabian-Nubian Shield, a ring complex of alkaline granites intruded into other rock types including volcanics, with the granite running from syenogranite to alkali feldspar granite; the Arabic reference describes the mountain as surrounded by other South Sinai peaks. The heights are given as each reference has them: 2,285 metres in the English reference and in the Arabic reference's text, against 2,287 metres in the Arabic reference's infobox, and Mount Catherine next door is 2,629 metres, the highest point in Egypt.",
+            "ar": "الصخر يستاهل نظرة واحدة والجيولوجيا في دماغك. المرجع الإنجليزي بيوصف صخور جبل موسى إنها اتكونت في المرحلة المتأخرة من الدرع العربي النوبي، مجمع حلقي من الجرانيت القلوي متداخل في أنواع صخور تانية منها بركانية، والجرانيت بيتدرج من السيانو جرانيت لحد جرانيت الفلسبار القلوي؛ والمرجع العربي بيوصف الجبل إنه محاط بقمم تانية في جنوب سيناء. والارتفاعات مكتوبة زي ما كل مرجع بيديها: 2,285 متر في المرجع الإنجليزي وفي نص المرجع العربي، مقابل 2,287 متر في صندوق معلومات المرجع العربي، وجبل كاترين جنبه 2,629 متر وهو أعلى نقطة في مصر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mount_Sinai",
+            "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%85%D9%88%D8%B3%D9%89_(%D9%85%D8%B5%D8%B1)"
+          ]
+        },
+        {
+          "text": {
+            "en": "The monastery at the foot is why the mountain has a base at all. The ministry's page records that it was built by order of Justinian I between 548 and 565 to house monks who had been living in Sinai since the fourth century, and that the saint whose name it carries was found on the neighbouring Mount Saint Catherine in the ninth century; the English reference simply places it immediately north of the mountain. The climb starts behind it, which is why the two are impossible to separate in practice even though they are different places with different histories.",
+            "ar": "الدير اللي عند الرجل هو سبب إن للجبل قاعدة أصلاً. صفحة الوزارة بتسجل إنه اتبني بأمر جستنيان الأول بين 548 و565 عشان يسكن فيه رهبان كانوا عايشين في سيناء من القرن الرابع، وإن القديسة اللي شايل اسمه اتلقت على جبل سانت كاترين المجاور في القرن التاسع؛ والمرجع الإنجليزي بيحطه ببساطة شمال الجبل على طول. والطلعة بتبدأ من وراه، وعشان كده الاتنين مستحيل يتفصلوا في الواقع رغم إنهم مكانين مختلفين بتاريخ مختلف."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/archaeological-sites/saint-catherine-s-monastery/",
+            "https://en.wikipedia.org/wiki/Mount_Sinai"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -7681,6 +7819,12 @@
       "sources": [
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/SharmElSheikhAP_62460.csv"
       ]
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Mount_Sinai": "Mount Sinai, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%85%D9%88%D8%B3%D9%89_(%D9%85%D8%B5%D8%B1)": "جبل موسى, Arabic Wikipedia",
+      "https://whc.unesco.org/en/list/954/": "UNESCO World Heritage Centre, Saint Catherine Area",
+      "https://egymonuments.gov.eg/en/archaeological-sites/saint-catherine-s-monastery/": "Ministry of Tourism and Antiquities, Saint Catherine's Monastery"
     }
   },
   "grand-egyptian-museum": {
