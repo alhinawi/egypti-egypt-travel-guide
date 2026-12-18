@@ -4803,11 +4803,81 @@
   },
   "valley-kings": {
     "see": {
-      "ar": "وادي المقابر الملكية في البر الغربي، من عصر الدولة الحديثة.",
-      "en": "The west-bank royal burial valley used by rulers of Egypt's New Kingdom.",
-      "source_urls": [
+      "en": "Start with the landscape before you go into anything: stand at the head of the valley, find the peak over it, and see how the branch hides itself from the river. Then take the tombs as three questions rather than a list: what the walls say, what the robbers left, and what the bad rock did to the plan.",
+      "ar": "ابدأ بالمنظر قبل ما تدخل أي حاجة: قف على راس الوادي، وشوف القمة اللي فوقه، واعرف إزاي الفرع بيستخبى عن النهر. وبعدين خد المقابر كتلات أسئلة مش كقايمة: الحيطة بتقول إيه، والحرامية سابوا إيه، والصخر الوحش عمل إيه في التخطيط.",
+      "sources": [
+        "https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings",
+        "https://egymonuments.gov.eg/ar/archaeological-sites/valley-of-the-kings",
         "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
-        "https://www.experienceegypt.eg/en/city/22/luxor"
+        "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83",
+        "https://whc.unesco.org/en/list/87/"
+      ],
+      "source_urls": [
+        "https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings",
+        "https://egymonuments.gov.eg/ar/archaeological-sites/valley-of-the-kings",
+        "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+        "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83",
+        "https://whc.unesco.org/en/list/87/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Get the shape of the place first. The English reference describes a wadi on the west bank opposite Luxor with two branches, the East Valley where most of the royal tombs are and the West Valley, also called the Valley of the Monkeys, which has only a handful; the ministry gives the same division and says the western one holds few tombs. Most visits happen entirely in the East Valley, and knowing there is a second one changes how you read the first.",
+            "ar": "خد شكل المكان الأول. المرجع الإنجليزي بيوصف وادي على الضفة الغربية قصاد الأقصر بفرعين، الوادي الشرقي اللي فيه معظم المقابر الملكية والوادي الغربي، المعروف كمان بوادي القرود، وفيه كام مقبرة بس؛ والوزارة بتدي نفس التقسيم وبتقول إن الغربي فيه مقابر قليلة. معظم الزيارات بتحصل في الوادي الشرقي بالكامل، ومعرفة إن في وادي تاني بتغير قراءتك للأول."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+            "https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then look up at the peak and read the site as a choice. The ministry's account is the clearest on this: the pyramid shape meant rebirth, a natural pyramid was a sign of the divine, and the whole area with the peak was sacred to a funerary aspect of Hathor, the Mistress of the West. The English reference adds the practical side, that the isolation cut access and let the Medjay guard the tombs. The valley is not a quarry that happened to have kings in it; it is a piece of landscape read as a promise.",
+            "ar": "وبعدين بص فوق على القمة واقرا المكان كاختيار. حساب الوزارة أوضح حاجة في النقطة دي: شكل الهرم كان يعني البعث، والهرم الطبيعي كان علامة إلهية، والمنطقة كلها بالقمة كانت مقدسة لوجه جنائزي من حتحور، سيدة الغرب. والمرجع الإنجليزي بيضيف الناحية العملية، إن العزلة قطعت الوصول وخلا المدجاى يحراس المقابر. الوادي مش محجر صادف إن فيه ملوك؛ ده جزء من منظر اتقرا كوعد."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings",
+            "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
+          ]
+        },
+        {
+          "text": {
+            "en": "Inside, look at the walls rather than for objects. The English reference describes the royal tombs as carrying traditional scenes from Egyptian mythology that record funerary practice and beliefs about the afterlife, which is what the decoration was for: it is a script for the journey, not a gallery. The same reference notes the range in scale, from a plain pit to KV5 with more than 120 chambers for the sons of Ramesses II, so the size of what you are standing in is itself information about who was buried there.",
+            "ar": "من جوه، بص على الحيطة مش على الحاجات. المرجع الإنجليزي بيوصف المقابر الملكية إنها شايلة مناظر تقليدية من الميثولوجيا المصرية بتسجل مراسم الدفن ومعتقدات الآخرة، وده اللي الزينة كانت عشانه: نص للرحلة، مش جاليري. ونفس المرجع بيذكر تفاوت الحجم، من حفرة عادية لمقبرة 5 بأكتر من 120 حجرة لأبناء رمسيس الثاني، فحجم اللي انت واقف فيه معلومة عن اللي اتدفن."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then take in how empty they are, and why. The English reference says almost all of the tombs seem to have been opened and robbed in antiquity; the Arabic reference says the same and adds that what remains still shows the power and wealth of the kings. That is the honest frame for a visit: you are reading walls that survived the theft, and the fact that the theft happened early is part of why the painting is still legible.",
+            "ar": "وبعدين خد بالك من فراغهم ومن السبب. المرجع الإنجليزي بيقول إن كل المقابر تقريباً بانت مفتوحة ومنهوبة في العصور القديمة؛ والمرجع العربي بيقول نفس الكلام وبيضيف إن اللي فضل لسه بيبين قوة الملوك وغناهم. وده الإطار الأمين للزيارة: انت بتقرا حيطان عدّت السرقة، وإن السرقة حصلت بدري جزء من سبب إن الرسم لسه مقروء."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+            "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83"
+          ]
+        },
+        {
+          "text": {
+            "en": "Look at the walls as engineering too. The English reference describes limestone with marl and shale layers, the shale expanding when wet and prising the stone apart, and builders changing the shape and size of tombs to suit the rock they met, with Setnakhte abandoning a cutting after breaking into someone else's tomb and Ramesses II returning to a bent axis because of the shale. Once you know that, a crooked corridor stops looking like a mistake.",
+            "ar": "بص على الحيطة كهندسة كمان. المرجع الإنجليزي بيوصف حجر جيري مع طبقات مارل وطفل صفحي، والطفل بيتمدد مع المية ويفرّق الحجر، والبناة بيغيروا شكل المقبرة وحجمها حسب الصخر اللي قابلوه، وست نخت ساب حفرة بعد ما اخترق مقبرة غيره، ورمسيس الثاني رجع لمحور مقوس بسبب الطفل. لما تعرف ده، ممر مايل بيبطل يبان غلطة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
+          ]
+        },
+        {
+          "text": {
+            "en": "The last thing to do is to separate the find from the story about the find. The English reference dates the attention to the discovery of Tutankhamun's tomb in 1922 and records that work and a new visitor centre continue; the Arabic reference records the same discovery and notes the stories about a curse that attached to it. The curse is a story people told about the excavation, not a finding of it, and the valley is still being dug and still being repaired.",
+            "ar": "آخر حاجة تعملها تفصل الاكتشاف عن الحكاية اللي اتعملت عنه. المرجع الإنجليزي بيرجع الانتباه لاكتشاف مقبرة توت عنخ آمون سنة 1922 وبيسجل إن الشغل ومركز زوار جديد لسه مكملين؛ والمرجع العربي بيسجل نفس الاكتشاف وبيذكر الحكايات عن لعنة اتعلقت بيه. واللعنة حكاية الناس قالوها عن الحفر، مش نتيجة من نتايجه، والوادي لسه بيتحفر ولسه بيتصلح."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+            "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83"
+          ]
+        }
       ]
     },
     "wear": [
@@ -4919,7 +4989,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/Luxor_62405.csv"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-18",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
@@ -4937,10 +5007,94 @@
       }
     ],
     "history": {
-      "en": "During the New Kingdom, rulers and elite figures were buried in rock-cut tombs in this west-bank valley. Painted funerary texts and scenes express beliefs about the afterlife. The discovery of Tutankhamun's tomb in 1922 brought the valley a new wave of international attention.",
-      "ar": "في الدولة الحديثة، ملوك وشخصيات كبيرة اتدفنوا في مقابر محفورة في صخر الوادي على البر الغربي. النصوص والمناظر الجنائزية بتعبر عن معتقدات العالم الآخر. واكتشاف مقبرة توت عنخ آمون سنة 1922 رجّع اهتمام عالمي كبير بالمكان.",
+      "en": "A dry river valley that was chosen for what it looks like from inside: a hidden branch in the cliffs with a pyramid-shaped peak over it, which is why the kings of the New Kingdom were buried here instead of under pyramids. The reason to go is that the tombs are a written argument about death, cut into bad rock by people who knew the rock was bad, and almost everything in them was taken long before anyone came to look.",
+      "ar": "وادي نهر جاف اتختار عشان شكله من جوه: فرع مستخبي في الجرف وفوقه قمة على شكل هرم، وعشان كده ملوك الدولة الحديثة اتدفنوا هنا بدل ما يتبنوا أهرام. وسبب الزيارة إن المقابر حجة مكتوبة عن الموت، محفورة في صخر وحش على إيد ناس عارفين إنه وحش، وإن كل اللي كان فيها اتاخد قبل ما حد يجي يبص بزمن طويل. والحكاية كلها في مكان اتختار لسبب، وفي مقابر مش كلها لملوك، وفي نقوش هي اللي فضلت بعد ما الذهب مشي.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
+        "https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings",
+        "https://egymonuments.gov.eg/ar/archaeological-sites/valley-of-the-kings",
+        "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+        "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83",
+        "https://whc.unesco.org/en/list/87/"
+      ],
+      "source_urls": [
+        "https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings",
+        "https://egymonuments.gov.eg/ar/archaeological-sites/valley-of-the-kings",
+        "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+        "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83",
+        "https://whc.unesco.org/en/list/87/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The valley is a geological accident that was read as a sign. The ministry's page gives the reasoning: the sun dies in the west and is reborn in the east, so the west bank was the side for the dead, and the kings were buried under a pyramid-shaped peak rising out of the cliffs, because the pyramid meant rebirth and a natural one was taken as a sign of the divine. The English reference names the peak as al-Qurn, which the Egyptians called ta dehent, the Peak, and notes that its isolation also made it easier to guard, which is why a tomb police, the Medjay, could watch the necropolis.",
+            "ar": "الوادي مصادفة جيولوجية اتقرت كعلامة. صفحة الوزارة بتدي المنطق: الشمس بتموت في الغرب وبتتولد تاني في الشرق، فالضفة الغربية كانت ناحية الموتى، والملوك اتدفنوا تحت قمة على شكل هرم طالعة من الجرف، لأن الهرم كان يعني البعث والهرم الطبيعي اتقرا كعلامة إلهية. والمرجع الإنجليزي بسمي القمة القرنة، اللي المصريين سموها القمة، وبيذكر إن عزلة المكان كمان سهّلت حراسته، وعشان كده كان في شرطة مقابر، المدجاى، بتراقب الجبانة."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings",
+            "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
+          ]
+        },
+        {
+          "text": {
+            "en": "The first royal burial is documented by the man who dug it. The ministry and the English reference both give Thutmose I as the first New Kingdom ruler confirmed in the valley, and both quote his official Ineni, who wrote that he supervised the cutting of the tomb in private, no one seeing and no one hearing. The English reference adds that the identification of Thutmose's own tomb is not certain, that an earlier burial of Amenhotep I is disputed, and that the valley was used for primary burials from about 1539 to 1075 BC.",
+            "ar": "أول دفنة ملكية موثقة على لسان اللي حفرها. الوزارة والمرجع الإنجليزي الاتنين بيحطوا تحتمس الأول كأول حاكم من الدولة الحديثة متأكد دفنه في الوادي، والاتنين بينقلوا كلام مسؤوله إيني، اللي كتب إنه أشرف على حفر المقبرة في خصوصية، لا أحد يرى ولا أحد يسمع. والمرجع الإنجليزي بيضيف إن تحديد مقبرة تحتمس نفسه مش مؤكد، وإن دفنة أقدم لأمنحتب الأول عليها خلاف، وإن الوادي استخدم للدفن الأساسي من حوالي 1539 إلى 1075 قبل الميلاد."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings",
+            "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
+          ]
+        },
+        {
+          "text": {
+            "en": "The place had a name of its own and it was not a modest one. The English reference gives the official ancient title, the Great and Majestic Necropolis of the Millions of Years of the Pharaoh, Life, Strength, Health, in the West of Thebes, and the shorter Ta-sekhet-ma'at, the Great Field. The modern name is the one that has travelled, and the same reference records the older English form, the Valley of the Gates of the Kings, which is closer to what the Arabic name says.",
+            "ar": "المكان كان له اسمه، وما كانش اسم متواضع. المرجع الإنجليزي بيدي اللقب الرسمي القديم، الجبانة العظيمة الجليلة لملايين سنين الفرعون، حياة وقوة وصحة، في غرب طيبة، والاسم الأقصر تا سخمت ماعت، الحقل الكبير. والاسم الحديث هو اللي انتشر، ونفس المرجع بيسجل الشكل الإنجليزي الأقدم، وادي أبواب الملوك، وهو أقرب للي الاسم العربي بيقوله."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+            "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83"
+          ]
+        },
+        {
+          "text": {
+            "en": "Not everyone in the valley was a king, and the count is not settled. The ministry says the name is not entirely accurate, because members of the royal family and a few very senior non-royal people were buried there too; the English reference says only about twenty of the tombs actually hold the remains of kings, the rest being nobles, royal family, unmarked pits and embalming caches. On the total the references differ and each is given as it stands: the English reference's summary counts 65 tombs and chambers while its own history section says at least 63, and the Arabic reference gives 63.",
+            "ar": "مش كل اللي في الوادي كانوا ملوك، والعدد مش محسوم. الوزارة بتقول إن الاسم مش دقيق تماماً، لأن أفراد من العيلة المالكة وكام واحد غير ملكي بس رفيع المستوى اتدفنوا فيه كمان؛ والمرجع الإنجليزي بيقول إن حوالي عشرين مقبرة بس فيها رفات ملوك، والباقي نبلاء وعيلة مالكة وحفر من غير علامة ومخازن تحنيط. وفي الإجمالي المراجع مختلفة وكل واحد مكتوب زي ما هو: المرجع الإنجليزي بيعد في ملخصه 65 مقبرة وحجرة، وفي قسم التاريخ عنده بيقول 63 على الأقل، والمرجع العربي بيدي 63."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings",
+            "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+            "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83"
+          ]
+        },
+        {
+          "text": {
+            "en": "The tombs are cut, not built, and their decoration is a programme rather than ornament. The English reference describes the range: from a simple pit like KV54 to KV5, which has more than 120 chambers cut for the sons of Ramesses II, and says the royal tombs carry traditional scenes from Egyptian mythology that record funerary practice and beliefs about the afterlife. It also says almost all of them were opened and robbed in antiquity, which is the single most useful thing to know before you walk into one expecting treasure.",
+            "ar": "المقابر محفورة مش مبنية، وزينتها برنامج مش زخرفة. المرجع الإنجليزي بيوصف المدى: من حفرة بسيطة زي مقبرة 54 لحد مقبرة 5 اللي فيها أكتر من 120 حجرة محفورة لأبناء رمسيس الثاني، وبيقول إن المقابر الملكية شايلة مناظر تقليدية من الميثولوجيا المصرية بتسجل مراسم الدفن ومعتقدات الآخرة. وبيقول كمان إن كلها تقريباً اتفتحت واتنهبت في العصور القديمة، ودي أهم حاجة تعرفها قبل ما تدخل واحدة وانت مستني كنز."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
+          ]
+        },
+        {
+          "text": {
+            "en": "The rock fought back, and the plans show it. The English reference describes the geology as over a thousand feet of limestone with marl and shale layers, the shale expanding when wet and forcing the stone apart, and says some tombs were altered in shape and size according to the rock the builders met. It gives two examples that make the point better than any explanation: Setnakhte began KV11, broke into the tomb of Amenmesse by accident, abandoned it and took over Twosret's KV14 instead, and Ramesses III later extended his father's abandoned cutting; Ramesses II's tomb went back to the early bent-axis plan, probably because of the shale.",
+            "ar": "الصخر قاوم، والتخطيطات بتوضح كده. المرجع الإنجليزي بيوصف الجيولوجيا بأكتر من ألف قدم من الحجر الجيري مع طبقات مارل وطفل صفحي، والطفل بيتمدد مع المية ويفرّق الحجر، وبيقول إن بعض المقابر اتغير شكلها وحجمها حسب الصخر اللي البناة قابلوه. وبييدي مثالين بيوضحوا أكتر من أي شرح: ست نخت بدأ مقبرة 11، واخترق بالغلط مقبرة آمون مسو، وسابها وخد مقبرة توسرت 14 بدلها، وبعدها رمسيس الثالث كمّل حفر أبوه المهجور؛ ومقبرة رمسيس الثاني رجعت لتخطيط المحور المقوس القديم، والسبب على الأغلب الطفل الصفحي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+            "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83"
+          ]
+        },
+        {
+          "text": {
+            "en": "The modern history of the valley begins with a hole in the ground and one boy carrying water. The English reference records that the valley has drawn Egyptologists since the end of the eighteenth century, that the discovery of Tutankhamun's tomb in 1922 brought it worldwide attention, and that exploration, excavation and conservation continue, with a new visitor centre opened recently; the Arabic reference records the same discovery and adds the stories about a curse that grew around it, which belong to the reception of the find rather than to the find. UNESCO inscribed the valley with the rest of the Theban Necropolis in 1979.",
+            "ar": "تاريخ الوادي الحديث بيبدأ بخرم في الأرض وواد بيشيل مية. المرجع الإنجليزي بيسجل إن الوادي بيجذب علماء المصريات من آخر القرن التمنتاشر، وإن اكتشاف مقبرة توت عنخ آمون سنة 1922 جاب له انتباه العالم، وإن الكشف والحفر والترميم لسه شغالين، وإن مركز زوار جديد اتفتح قريب؛ والمرجع العربي بيسجل نفس الاكتشاف وبيضيف الحكايات عن اللعنة اللي كبرت حواليه، وهي بتخص استقبال الناس للاكتشاف مش الاكتشاف نفسه. واليونسكو سجلت الوادي مع باقي جبانة طيبة سنة 1979."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+            "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83",
+            "https://whc.unesco.org/en/list/87/"
+          ]
+        }
       ]
     },
     "buy": [
@@ -4971,6 +5125,18 @@
         }
       ],
       "scope": "regional"
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Valley_of_the_Kings": "Valley of the Kings, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83": "وادي الملوك, Arabic Wikipedia",
+      "https://whc.unesco.org/en/list/87/": "UNESCO World Heritage Centre, Ancient Thebes with its Necropolis",
+      "https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings": "Ministry of Tourism and Antiquities, Valley of the Kings",
+      "https://egymonuments.gov.eg/ar/archaeological-sites/valley-of-the-kings": "وادي الملوك, Arabic ministry page"
+    },
+    "map": {
+      "lat": 25.74025,
+      "lon": 32.602358,
+      "source": "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83"
     }
   },
   "hatshepsut": {
