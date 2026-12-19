@@ -40552,18 +40552,175 @@
   },
   "faiyum-oasis": {
     "history": {
-      "en": "Fayoum's history is closely tied to water from the Nile brought through Bahr Yussef. The region contains early farming evidence, Middle Kingdom royal-building landscapes and Graeco-Roman settlements. The famous mummy portraits belong to the Roman-period layer of that history.",
-      "ar": "تاريخ الفيوم مرتبط بمياه النيل اللي بتوصل عبر بحر يوسف. المنطقة فيها شواهد زراعة مبكرة وآثار بناء ملكي من الدولة الوسطى وتجمعات يونانية ورومانية. وبورتريهات المومياوات المشهورة من طبقة العصر الروماني في التاريخ ده.",
+      "en": "A depression in the desert that is green because a canal brings the Nile into it, which makes it the one oasis in Egypt that is not fed by springs. The reason to go is the layering: a lake below sea level, farms on Nile silt, a town on the ridge where the crocodile god was worshipped, and villages at the edge that were abandoned with their papyri still in the ground.",
+      "ar": "منخفض في الصحرا خضر لأن ترعة بتوصل النيل جوّه، وده اللي بيخليه الواحة الوحيدة في مصر اللي مش مياهها من عيون. وسبب الزيارة هو الطبقات: بحيرة تحت سطح البحر، وزرع على طمي النيل، وبلد على الحافة اتعبد فيها معبود التمساح، وقرى على الأطراف اتهجرت وبردياتها لسه في الأرض. والحكاية كلها في المية: اللي دخل من النيل هو اللي عمل كل حاجة هنا.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Faiyum_Oasis"
+        "https://en.wikipedia.org/wiki/Faiyum_Oasis",
+        "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%AE%D9%81%D8%B6_%D8%A7%D9%84%D9%81%D9%8A%D9%88%D9%85",
+        "https://www.sis.gov.eg/Story/68572"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Faiyum_Oasis",
+        "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%AE%D9%81%D8%B6_%D8%A7%D9%84%D9%81%D9%8A%D9%88%D9%85",
+        "https://www.sis.gov.eg/Story/68572"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The shape of the ground is erosion, not a crack in the earth. The Arabic reference works through the structural reasons: the area was originally a very gentle dome, the layers of the Western Desert dip north at a slight angle and differ in hardness, the rock types vary a lot in how well they resist erosion, and small faults cut the area as a secondary factor. Wind did the last part of the digging, because wind can cut below sea level and carry the debris out of the basin. On the size, the English reference estimates the basin at between 1,270 and 1,700 square kilometres, while the Arabic one gives it as 1,700.",
+            "ar": "شكل الأرض ده تعرية مش شق في الأرض. المرجع العربي بيمشي على الأسباب البنيوية: المنطقة أصلاً قبة خفيفة جداً، وطبقات الصحرا الغربية مايلة ناحية الشمال بميل بسيط ودرجات صلابتها مختلفة، وأنواع الصخور بتختلف كتير في مقاومتها للتعرية، وفيه انكسارات صغيرة في المنطقة كعامل ثانوي. والريح عملت الجزء الأخير من الحفر، لأن الريح هي اللي تقدر تحفر تحت سطح البحر وتشيل الفتات بره المنخفض. وفي المساحة، المرجع الإنجليزي بيقدر المنخفض بين 1,270 و1,700 كيلومتر مربع، والعربي بيديه 1,700."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%AE%D9%81%D8%B6_%D8%A7%D9%84%D9%81%D9%8A%D9%88%D9%85",
+            "https://en.wikipedia.org/wiki/Faiyum_Oasis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The water is the whole reason there is anything here. The English reference records the lake first appearing around 3000 BC, about the time of Narmer, with Neolithic settlements along its shore and the town of Crocodilopolis growing on the south side where higher ground made a ridge; it also records that for most of the time the hollow only filled with high flood water.",
+            "ar": "المية هي سبب إن فيه أي حاجة هنا. المرجع الإنجليزي بيسجل إن البحيرة ظهرت أول مرة حوالي سنة 3000 قبل الميلاد، في حدود زمن نارمر، ومعاها تجمعات من العصر الحجري الحديث على شطها، ومدينة كروكوديلوبوليس كبرت على الناحية الجنوبية حيث الأرض الأعلى عملت حافة؛ وبيسجل كمان إن المنخفض في أغلب الوقت ما كان بيتمايل غير بمية الفيضان العالي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Faiyum_Oasis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The canal is ancient engineering that still works. The English reference records that in 2300 BC the waterway joining the Nile to the natural lake was widened and deepened into what is now the Bahr Yussef, and that it served three purposes at once: controlling Nile flooding, keeping the river's level through the dry season, and irrigating the land around it. Twelfth Dynasty pharaohs used the lake as a reservoir for surplus water, and the scale of that work gave classical geographers and travellers the impression that the lake had been dug by hand. The lake was eventually let go as the nearest branch of the Nile shrank from 230 BC.",
+            "ar": "الترعة هندسة قديمة ولسه شغالة. المرجع الإنجليزي بيسجل إنه في سنة 2300 قبل الميلاد الترعة اللي بتربط النيل بالبحيرة الطبيعية اتوسعت واتعمقت وبقت اللي اسمه دلوقتي بحر يوسف، وإنها كانت بتخدم تلات أغراض مرة واحدة: التحكم في فيضان النيل، والحفاظ على منسوب النهر في الجفاف، وري الأرض حواليها. وملوك الأسرة الاتناشر استخدموا البحيرة خزان لمية زيادة، وحجم الشغل ده خلّى الجغرافيين والرحالة القدام يفتكروا إن البحيرة محفورة بإيد البشر. والبحيرة في الآخر اتحل عنها لما أقرب فرع من النيل ضعف من سنة 230 قبل الميلاد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Faiyum_Oasis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The names stack the way they do everywhere in Egypt. The English reference gives the region as the twenty-first nome of Upper Egypt, Atef-Pehu, northern sycamore, with its capital at Shedyt, which the Greeks called Crocodilopolis and which the reference says Ptolemy II Philadelphus renamed Arsinoe; that last step is marked in the reference as needing a source, so it is given here as that reference has it.",
+            "ar": "الأسماء بتتراكم زي ما بيحصل في مصر كلها. المرجع الإنجليزي بيدي المنطقة كالإقليم الحادي والعشرين في الصعيد، أتف بحو، أي الجميزة الشمالية، وعاصمته شديت، اللي اليونان سمّوها كروكوديلوبوليس واللي المرجع بيقول إن بطليموس التاني فيلادلفوس سمّاها أرسينوي؛ والخطوة الأخيرة معلّمة في المرجع إنها محتاجة مصدر، فهي مكتوبة هنا زي ما المرجع بيقولها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Faiyum_Oasis"
+          ]
+        },
+        {
+          "text": {
+            "en": "What the water made possible is farming, and it started early. The English reference records the earliest evidence for farming in Egypt in this region, royal pyramid and tomb building in the Twelfth Dynasty, the same again under the Ptolemies, and the basin becoming one of the breadbaskets of the Roman world. It also notes that villages carrying names borrowed from towns elsewhere in Egypt, and from places outside it, show how much land was brought into cultivation in the Greek and Roman periods.",
+            "ar": "اللي المية خلتله مجال هو الزرع، وبدأ بدري. المرجع الإنجليزي بيسجل أقدم شواهد الزراعة في مصر في المنطقة دي، وبناء أهرامات ومقابر ملكية في الأسرة الاتناشر، ونفس الحاجة في العهد البطلمي، والمنخفض بقى من سلال الخبز في العالم الروماني. وبيسجل كمان إن قرى شايلة أسامي مستعارة من بلدات تانية في مصر ومن بره مصر بتوضح قد إيه أرض دخلت الزراعة في العصرين اليوناني والروماني."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Faiyum_Oasis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The crocodile god is the religious layer and it is the reason for the town's Greek name. The English reference records the Faiyum as a centre of the cult of Sobek, with temples in many settlements dedicated to local forms of the god, and the priests of Sobek as major players in social and economic life, organising festivals and buying from local producers. It names Bakchias, Narmouthis, Soknopaiou Nesos, Tebtunis and Theadelphia as the places where the papyri, ostraca and inscriptions make that daily life readable.",
+            "ar": "معبود التمساح هو الطبقة الدينية وهو سبب اسم البلد اليوناني. المرجع الإنجليزي بيسجل الفيوم كمركز لعبادة سوبك، ومعابد في تجمعات كتير مكرسة لأشكال محلية من المعبود، وكهنة سوبك كلاعبين كبار في الحياة الاجتماعية والاقتصادية، بينظموا أعياد وبيشتروا من المنتجين المحليين. وبسمي بخياس ونارموثيس وسوكنوبايوس نيسوس وتيبتونيس وثيادلفيا كالأماكن اللي فيها البرديات والشقفات والنقوش بتخلي الحياة اليومية دي مقروءة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Faiyum_Oasis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The portraits are the layer most people know without knowing where they come from. The English reference records that for the first three centuries AD people in the Faiyum and elsewhere in Roman Egypt embalmed their dead and placed a portrait over the face of the wrappings, shroud or case, keeping the Egyptian burial practice against the Roman preference for cremation; the dry desert preserved them, and the reference calls them the richest body of portraiture to survive from antiquity, painted on wood in pigmented wax, encaustic, and showing a society of Egyptians, Greeks, Romans, Syrians, Libyans and others. It also records the later contraction: the arable area shrank in the late first millennium, settlements on the rim were abandoned, Karanis among them, and the villages turned out papyri in Latin, Greek and Egyptian scripts.",
+            "ar": "البورتريهات هي الطبقة اللي ناس كتير تعرفها من غير ما تعرف جت منين. المرجع الإنجليزي بيسجل إن الناس في الفيوم وغيرها في مصر الرومانية، في القرون التلاتة الأولى الميلادية، كانوا بيحنطوا موتاهم وبيحطوا بورتريه على وش اللفايف أو الكفن أو التابوت، ومحتفظين بالدفن المصري رغم إن الرومان كانوا بيفضلوا الحرق؛ والصحرا الجافة حفظتهم، والمرجع بيسميهم أغنى مجموعة بورتريه فضلت من العصور القديمة، مرسومة على خشب بالشمع الملوّن، الإنكوستيك، وبتوضح مجتمع فيه مصريين ويونان ورومان وسوريين وليبيين وغيرهم. وبيسجل كمان الانكماش اللي بعدها: الرقعة الزراعية قلت في آخر الألفية الأولى، والتجمعات على الحافة اتهجرت، وكارانيس منهم، والقرى طلعت برديات باللاتيني واليوناني والمصري."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Faiyum_Oasis"
+          ]
+        },
+        {
+          "text": {
+            "en": "There is a modern chapter with numbers in it, and the English reference takes it from the Encyclopaedia Britannica eleventh edition: by 1910 over 1,000 square kilometres of the basin was cultivated, mostly cereals and cotton, and the completion of the Aswan Low Dam brought water to 20,000 acres that had been unirrigated and untaxed, put under cultivation in the years 1903 to 1905, with three crops in twenty months. The province was known for figs, grapes and olives, and most of Egypt's attar of roses was made there. The state information service gives the present cultivated area of the governorate as 445,210 feddans, with grapes, figs, wheat, cotton, rice, maize, sugar beet and sunflower among the crops.",
+            "ar": "فيه فصل حديث فيه أرقام، والمرجع الإنجليزي واخده من الطبعة الحادية عشرة من الموسوعة البريطانية: بحلول سنة 1910 كان أكتر من 1000 كيلومتر مربع من المنخفض مزروع، أغلبهم حبوب وقطن، واكتمال خزان أسوان المنخفض وصّل مية إلى 20,000 فدان كانوا بدون ري وبدون ضرائب، ودخلوا الزراعة في السنين من 1903 إلى 1905، بتلات محاصيل في عشرين شهر. والمحافظة كانت معروفة بالتين والعنب والزيتون، وأغلب عطر الورد في مصر كان بيتصنع فيها. وجهاز الاستعلامات بيدي المساحة المزروعة الحالية للمحافظة 445,210 فدان، وفي المحاصيل العنب والتين والقمح والقطن والأرز والذرة وبنجر السكر وعباد الشمس."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Faiyum_Oasis",
+            "https://www.sis.gov.eg/Story/68572"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "The cultivated depression and lake landscape around Fayoum.",
-      "ar": "منخفض الفيوم الزراعي والبيئة المرتبطة بالبحيرة.",
+      "en": "Take the basin as a ring rather than a list. The city of Fayoum sits at its south-eastern edge, the lake at the north-west, the canal comes in from the east through the gap at Lahun, and the ruins and the escarpments are strung along the rim between them. The governorate lies about 90 kilometres south-west of Cairo, and it is one of the governorates of northern Upper Egypt, which is why the accent and the crops feel like the valley rather than the desert.",
+      "ar": "خد المنخفض كدايرة مش لستة. مدينة الفيوم على حافتها الجنوبية الشرقية، والبحيرة في الشمال الغربي، والترعة داخلة من الشرق من فتحة اللاهون، والآثار والجروف متوزعة على الحافة بينهم. والمحافظة على حوالي 90 كيلومتر جنوب غرب القاهرة، وهي من محافظات شمال الصعيد، وعشان كده اللهجة والزرع قريبين من الوادي أكتر من الصحرا.",
       "sources": [
         "https://en.wikipedia.org/wiki/Faiyum_Oasis",
+        "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%AE%D9%81%D8%B6_%D8%A7%D9%84%D9%81%D9%8A%D9%88%D9%85",
         "https://www.sis.gov.eg/Story/68572"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Faiyum_Oasis",
+        "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%AE%D9%81%D8%B6_%D8%A7%D9%84%D9%81%D9%8A%D9%88%D9%85",
+        "https://www.sis.gov.eg/Story/68572"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start with the ring and the water. The basin is a desert hollow that the Nile fills through the Bahr Yussef, and the English reference gives the canal as 24 kilometres from El Lahun to the city of Fayoum, with canals branching off along the way to irrigate the governorate and the drainage running into the lake. The Arabic reference describes the same entry more precisely: the basin joins the Nile through a natural gap called the Lahun gap, at Hawara, and its soil is Nile silt like the valley and the delta, which is why it is the one depression in the Western Desert that is farmed like the valley.",
+            "ar": "ابدأ بالدايرة والمية. المنخفض حفرة صحراوية النيل بيملاها من بحر يوسف، والمرجع الإنجليزي بيدي الترعة 24 كيلومتر من اللاهون لمدينة الفيوم، وترع بتتفرع في الطريق لري المحافظة والصرف بيروح للبحيرة. والمرجع العربي بيوصف نفس المدخل بدقة أكتر: المنخفض بيتصل بالنيل عن طريق فتحة طبيعية اسمها فتحة اللاهون، عند الهوارة، وتربته طمي نيل زي الوادي والدلتا، وعشان كده هو المنخفض الوحيد في الصحرا الغربية اللي بيتزرع زي الوادي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Faiyum_Oasis",
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%AE%D9%81%D8%B6_%D8%A7%D9%84%D9%81%D9%8A%D9%88%D9%85"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the lake, which is the reason the ring exists. The English reference gives Lake Moeris, Birket Qarun, as a large saltwater lake that was freshwater in prehistory, fed by the drainage of the basin and a source of tilapia and other fish for the area. The Arabic reference puts the lake in the northern part of the basin and 45 metres below sea level.",
+            "ar": "وبعدين البحيرة، وهي سبب إن الدايرة موجودة. المرجع الإنجليزي بيدي بحيرة قارون كبحيرة كبيرة مالحة كانت عذبة في عصور ما قبل التاريخ، بيصب فيها صرف المنخفض وهي مصدر بلطي وأسماك تانية للمنطقة. والمرجع العربي بيحط البحيرة في الجزء الشمالي من المنخفض وعلى 45 متر تحت سطح البحر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Faiyum_Oasis",
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%AE%D9%81%D8%B6_%D8%A7%D9%84%D9%81%D9%8A%D9%88%D9%85"
+          ]
+        },
+        {
+          "text": {
+            "en": "The town is at the south-eastern edge and it is where people actually live, which changes how the day works: the basin is not a site you enter, it is a district you drive through with stops. The English reference places Crocodilopolis, the later Arsinoe, on the south side of the lake area on the ridge, and records that the mounds north of the present city of Fayoum mark the ancient site.",
+            "ar": "البلد على الحافة الجنوبية الشرقية وهي اللي الناس عايشة فيها فعلاً، وده بيغير شكل اليوم: المنخفض مش موقع بتدخله، هو مركز بتعدي فيه وبتقف. المرجع الإنجليزي بيحط كروكوديلوبوليس، أرسينوي بعدها، على الناحية الجنوبية من منطقة البحيرة على الحافة، وبيسجل إن التلال شمال مدينة الفيوم الحالية هي اللي بتحدد الموقع القديم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Faiyum_Oasis"
+          ]
+        },
+        {
+          "text": {
+            "en": "Karanis is the ruin to build a stop around, and it comes with a warning. The English reference names it as one of the best-preserved sites of the late Roman Empire in the basin, and adds in the same breath that recent redevelopment has greatly reduced the archaeological features, which is the honest way to plan it: go for what is left and for the setting, not for a reconstructed town.",
+            "ar": "كارانيس هي الأثر اللي تتبني عليه وقفة، ومعاها تحذير. المرجع الإنجليزي بيسميها من أحسن المواقع المحفوظة من أواخر الإمبراطورية الرومانية في المنخفض، وبيضيف في نفس النفس إن التطوير الحديث قلل معالم الموقع بشكل كبير، ودي الطريقة الأمينة للتخطيط: روح لللي فاضل وللمكان نفسه، مش لمدينة معاد بناؤها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Faiyum_Oasis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The portraits themselves are in museums, not in the fields, so plan them as a museum stop rather than an archaeological one. The English reference describes the technique and the mix of people they show, and the point worth carrying is that they were made for ordinary burials in this basin, not for a court: they are the reason a Roman Fayyum face is familiar to people who have never been to Egypt.",
+            "ar": "البورتريهات نفسها في متاحف مش في الحقول، فخطط لها كوقفة متحف مش وقفة أثر. المرجع الإنجليزي بيوصف التقنية وخلطة الناس اللي بيظهروها، والنقطة اللي تستاهل تتشال إنها اتعملت لدفنات عادية في المنخفض ده مش لبلاط ملكي: هي سبب إن وش روماني من الفيوم مألوف لناس عمرها ما راحت مصر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Faiyum_Oasis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The rim is where the walking is. The Arabic reference describes three main escarpments, the highest to the north at 254 metres, called Alouh Hayalla, made of alternating sandstone and marl; the two southern escarpments in Eocene formations, lower and badly cut up; and isolated mesas left standing on the flats, Qarat al-Gindi at 106 metres rising about 50 metres above the plain, Qarat al-Harsha at 53 and Qarat al-Faras at 78. It also gives Gebel Qatrani at 300 metres, reaching 350 in its eastern part, about 400 metres above Lake Qarun although the mountain is no more than 15 kilometres from it, capped with basalt, with the Qasr al-Sagha escarpment running parallel to it 8 to 10 kilometres north of the lake.",
+            "ar": "الحافة هي مكان المشي. المرجع العربي بيوصف تلات جروف رئيسية، أعلاها شمالاً على 254 متر واسمها علوه حيالله، ومكوّنة من تبادل حجر رملي ومارل؛ والجرفين الجنوبيين في تكوينات الإيوسين، أوطى ومقطعين بشدة؛ وميسات واقفة لوحدها في السهول، قارة الجندي على 106 متر بترتفع حوالي 50 متر فوق السهل، والقارة الحرشة على 53 وقارة الفرس على 78. وبيدي جبل قطراني على 300 متر، وبيوصل 350 في جزئه الشرقي، أي حوالي 400 متر فوق بحيرة قارون رغم إن المسافة بين الجبل والبحيرة ما تزيدش عن 15 كيلومتر، ومتوج بالبازلت، وجرف قصر الصاغة ماشي موازي له على مسافة 8 إلى 10 كيلومتر شمال البحيرة."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%AE%D9%81%D8%B6_%D8%A7%D9%84%D9%81%D9%8A%D9%88%D9%85"
+          ]
+        },
+        {
+          "text": {
+            "en": "Leave the day's shape open, because the basin's neighbours are their own places. Wadi al-Hitan and Wadi el-Rayan have their own entries in this guide and their own arrangements, and the lake and the rim can fill a day on their own. The basin is also one of the governorates of northern Upper Egypt rather than the Delta, which is why the food, the accent and the harvest calendar here read as the valley.",
+            "ar": "سيب شكل اليوم مفتوح، لأن جيران المنخفض أماكن لوحدها. وادي الحيتان ووادي الريان ليهم مدخلاتهم في الدليل ده وترتيباتهم، والبحيرة والحافة يقدروا يملاوا يوم لوحدهم. والمنخفض كمان من محافظات شمال الصعيد مش الدلتا، وعشان كده الأكل واللهجة وتقويم الحصاد هنا بيتقروا كالوادي."
+          },
+          "source_urls": [
+            "https://www.sis.gov.eg/Story/68572",
+            "https://en.wikipedia.org/wiki/Faiyum_Oasis"
+          ]
+        }
       ]
     },
     "weather": {
@@ -40601,7 +40758,7 @@
         ]
       }
     ],
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-19",
     "eat": [
       {
         "name": {
@@ -40685,7 +40842,17 @@
           "http://www.visitfayoum.net/wherego_en.aspx"
         ]
       }
-    ]
+    ],
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Faiyum_Oasis": "Faiyum Oasis, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%AE%D9%81%D8%B6_%D8%A7%D9%84%D9%81%D9%8A%D9%88%D9%85": "منخفض الفيوم, Arabic Wikipedia",
+      "https://www.sis.gov.eg/Story/68572": "State Information Service, Fayoum Governorate"
+    },
+    "map": {
+      "lat": 29.45361111,
+      "lon": 30.58083333,
+      "source": "https://en.wikipedia.org/wiki/Faiyum_Oasis"
+    }
   },
   "heracleopolis-magna": {
     "history": {
