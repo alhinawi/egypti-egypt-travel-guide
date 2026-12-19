@@ -4101,11 +4101,67 @@
   },
   "montazah": {
     "see": {
-      "ar": "منطقة قصر وحدايق ملكية على ساحل إسكندرية.",
-      "en": "A royal palace landscape associated with gardens on Alexandria's coast.",
+      "en": "Plan it as a half day at the eastern end of the city rather than a stop in the centre: the gardens are large enough to walk, the two palaces are a museum and a hotel, and the beaches below are part of the same ground. Alexandria is the second largest city in Egypt and Egyptians call it the bride of the Mediterranean, so the park is where the city goes to breathe rather than a monument in the middle of traffic.",
+      "ar": "خطط لها نص يوم على الطرف الشرقي من المدينة مش وقفة في النص: الحدايق كبيرة تكفي مشي، والقصرين واحد متحف وواحد فندق، والشواطئ اللي تحت جزء من نفس الأرض. وإسكندرية تاني أكبر مدينة في مصر والمصريين بيسموها عروسة البحر المتوسط، فالجنينة دي مكان المدينة بتتنفس فيه مش أثر في نص الزحمة.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Montaza_Palace",
+        "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B2%D9%87",
+        "https://www.experienceegypt.eg/en/city/27/alexandria"
+      ],
       "source_urls": [
         "https://en.wikipedia.org/wiki/Montaza_Palace",
+        "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B2%D9%87",
         "https://www.experienceegypt.eg/en/city/27/alexandria"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The two palaces are now two different visits and neither is a ruin. The English reference records the Haramlek as a public museum of the Muhammad Ali dynasty's family history and objets d'art, and the Salamlek as an adjacent hotel. So the palace people come to see is the museum, and the palace people photograph from outside is the one they cannot walk into, which is worth knowing before promising anybody a tour of both.",
+            "ar": "القصرين بقوا زيارتين مختلفتين ومفيش واحد منهم أطلال. المرجع الإنجليزي بيسجل الحرملك كمتحف عام لتاريخ عيلة محمد علي والتحف الفنية، والسلاملك كفندق مجاور. يعني القصر اللي الناس بتيجي تشوفه هو المتحف، والقصر اللي الناس بتصوّره من بره هو اللي مش هتقدر تدخله، وده يستاهل تعرفه قبل ما توعد حد بجولة في الاتنين."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Montaza_Palace"
+          ]
+        },
+        {
+          "text": {
+            "en": "The gardens are the actual visit and they are bigger than they look on a map. The English reference gives the former royal gardens as 300 acres, about 120 hectares, open as a public landscape park and forest reserve, and the Arabic reference lists what is scattered through them: the royal greenhouse, the windmill, the water reservoir, the clock tower, the tea kiosk and the music kiosk, and an artificial lake. Walk it as a park with monuments in it rather than as a monument with a garden.",
+            "ar": "الحدايق هي الزيارة الحقيقية وهي أكبر من شكلها على الخريطة. المرجع الإنجليزي بيدي الحدايق الملكية السابقة 300 فدان، حوالي 120 هكتار، مفتوحة كمتنزه عام ومحمية غابات، والمرجع العربي بيسرد اللي متوزع فيها: الصوبة الملكية، وطاحونة الهوا، وصهريج المية، وبرج الساعة، وكشك الشاي، وكشك الموسيقى، وبحيرة صناعية. امشيها كجنينة فيها آثار مش كأثر حواليه جنينة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Montaza_Palace",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B2%D9%87"
+          ]
+        },
+        {
+          "text": {
+            "en": "The beaches are part of the same ground and they have names. The Arabic reference gives five: Aida, Cleopatra, Venice and Semiramis, plus a private beach belonging to the Helnan Palestine hotel with a water-sports and diving centre. That is the practical shape of the day: gardens, then a beach, and the sea is the reason the whole place was built here rather than anywhere else on the coast.",
+            "ar": "الشواطئ جزء من نفس الأرض وليها أسامي. المرجع العربي بيدي خمسة: عايدة وكليوباترا وفينيسيا وسميراميس، وشاطئ خاص بفندق هلنان فلسطين فيه مركز ألعاب مائية وغوص. وده الشكل العملي لليوم: حدايق، وبعدها شط، والبحر هو سبب إن المكان كله اتبنى هنا مش في أي حتة تانية على الساحل."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B2%D9%87"
+          ]
+        },
+        {
+          "text": {
+            "en": "The lighthouse and the clock tower are the two things everybody uses to find their way back to the gate. The Arabic reference lists the Montaza lighthouse and the clock tower among the structures inside the walls, and the clock tower appears in its photographs as the landmark of the gardens. They are not antiquities and they are not the reason to come; they are how you keep your bearings in a park this size.",
+            "ar": "الفنار وبرج الساعة هما الحاجتين اللي الناس بتستخدمهم يرجعوا بيهم للبوابة. المرجع العربي بيسجل فنار المنتزه وبرج الساعة ضمن المنشآت جوّه الأسوار، وبرج الساعة ظاهر في صوره كعلامة الحدايق. هما مش آثار ومش سبب الزيارة؛ هما الطريقة اللي تحافظ بيها على اتجاهك في جنينة بالحجم ده."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B2%D9%87"
+          ]
+        },
+        {
+          "text": {
+            "en": "Put the place in the city before you go, because that is what decides the timing. Alexandria is the second largest city in Egypt and the one Egyptians call the bride of the Mediterranean, and Montaza sits at its eastern end rather than in its centre. That means the trip is a direction, not a stop: go out in the morning, walk the gardens before the heat, and treat the beaches as the second half rather than the reason for the first.",
+            "ar": "حط المكان في المدينة قبل ما تروح، لأن ده اللي بيحدد التوقيت. إسكندرية تاني أكبر مدينة في مصر واللي المصريين بيسموها عروسة البحر المتوسط، والمنتزه على طرفها الشرقي مش في نصها. وده معناه إن المشوار اتجاه مش وقفة: اطلع الصبح، امشي الحدايق قبل الحر، وخد الشواطئ كنص اليوم التاني مش كسبب للأول."
+          },
+          "source_urls": [
+            "https://www.experienceegypt.eg/en/city/27/alexandria",
+            "https://en.wikipedia.org/wiki/Montaza_Palace",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B2%D9%87"
+          ]
+        }
       ]
     },
     "wear": [
@@ -4217,7 +4273,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/AlexandriaNouzha_62318.csv"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-19",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
@@ -4245,10 +4301,78 @@
       }
     ],
     "history": {
-      "en": "Montaza developed as a royal seaside estate under Khedive Abbas Hilmi II in the late nineteenth century, with later royal additions. The estate includes more than one palace and extensive gardens; the whole landscape should not be confused with access to a palace interior.",
-      "ar": "المنتزه اتطور كمقر ملكي صيفي على البحر في عهد الخديوي عباس حلمي التاني أواخر القرن التسعتاشر، وبعده إضافات ملكية تانية. المكان فيه أكتر من قصر وجناين واسعة؛ دخول المنطقة مش معناه تلقائيًا دخول جوه القصور.",
+      "en": "A royal summer place on the eastern edge of Alexandria that is now a public park with two palaces inside it, one a museum and one a hotel. The reason to go is that the layers are still standing next to each other: the hunting lodge of a khedive, the summer palace of a king, the gardens both of them used, and the beach the whole thing was built to face.",
+      "ar": "مكان صيفي ملكي على الطرف الشرقي من إسكندرية وبقى جنينة عامة جواها قصرين، واحد متحف وواحد فندق. وسبب الزيارة إن الطبقات لسه واقفة جنب بعضها: استراحة خديوي، وقصر صيفي لملك، والحدايق اللي الاتنين استخدموها، والشط اللي كل ده اتبنى عشانه. والحكاية كلها إن اللي كان مقفول على عيلة واحدة بقى مفتوح للناس، والقصرين فضلوا في مكانهم.",
       "sources": [
-        "https://www.sis.gov.eg/Story/168344/El-Montaza-palace?lang=en-us"
+        "https://en.wikipedia.org/wiki/Montaza_Palace",
+        "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B2%D9%87",
+        "https://www.experienceegypt.eg/en/city/27/alexandria"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Montaza_Palace",
+        "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B2%D9%87",
+        "https://www.experienceegypt.eg/en/city/27/alexandria"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start with what the place is now, because the name covers three things. The English reference describes Montaza as a palace, museum and extensive gardens in the Montaza district of Alexandria, built on a low plateau east of central Alexandria overlooking a beach on the Mediterranean; the Arabic reference puts the whole complex at 370 feddans in the second Montaza district on the eastern side of the city. The area is given as 300 acres, about 120 hectares, by the English reference for the park, which is not the same figure as the Arabic one, and both are reported here.",
+            "ar": "ابدأ بالمكان دلوقتي إيه، لأن الاسم بيغطي تلات حاجات. المرجع الإنجليزي بيوصف المنتزه كقصر ومتحف وحدايق واسعة في حي المنتزه في إسكندرية، مبنية على هضبة واطية شرق وسط إسكندرية وبتطل على شط على البحر المتوسط؛ والمرجع العربي بيحط المجمع كله على 370 فدان في حي ثان المنتزه في الناحية الشرقية من المدينة. والمساحة متقالة 300 فدان، حوالي 120 هكتار، في المرجع الإنجليزي للجنينة، وده مش نفس رقم العربي، والاتنين مكتوبين هنا."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Montaza_Palace",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B2%D9%87"
+          ]
+        },
+        {
+          "text": {
+            "en": "The first building is a khedive's rest house and it comes with a story. The English reference records the Salamlek Palace as built in 1892 by Khedive Abbas II, the last of the Muhammad Ali dynasty to hold the khedive title, and used as a hunting lodge and a residence for his companion. The Arabic reference tells the same origin in more detail: he liked the area while walking its shore with a musical band playing, decided it should hold a palace and summer gardens, supervised the layout of the garden himself, and gave the palace and the garden the single name Salamlek. It also names the companion as a Hungarian countess, May Torok von Szondo, whom he later married and who became known as Guedan Hanam.",
+            "ar": "أول مبنى هو استراحة خديوي ومعاها حكاية. المرجع الإنجليزي بيسجل قصر السلاملك إنه اتبنى سنة 1892 على إيد الخديوي عباس حلمي التاني، آخر من حمل لقب الخديوي من أسرة محمد علي، وإنه استخدم كاستراحة صيد ومقر إقامة لصاحبته. والمرجع العربي بيحكي نفس الأصل بتفصيل أكتر: إنه عجبته المنطقة وهو بيتنزه على شطها وفرقة موسيقية بتعزف، وقرر إنها تضم قصر وحدايق للاصطياف، وأشرف بنفسه على تنظيم الجنينة، وسمّى القصر والجنينة باسم واحد هو السلاملك. وبسمي صاحبته كونتيسة مجرية، ماي توروك هون زندو، اتجوزها بعد كده وعرفت باسم جويدان هانم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Montaza_Palace",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B2%D9%87"
+          ]
+        },
+        {
+          "text": {
+            "en": "The second palace is the one people photograph, and its date is not agreed. The English reference says King Fuad I built the larger Haramlek Palace and the royal gardens as a summer palace in 1932, in a mixture of Ottoman and Florentine styles with two towers, one rising distinctly high with Italian Renaissance details, and long open arcades facing the sea along each floor. The Arabic reference gives the year as 1925, on the Italian style, by the Italian engineer Ferrucci and the Egyptian engineer Hassan Pasha El-Adawi, built as the royal family's summer residence alongside the Salamlek. Both years are here as their sources have them.",
+            "ar": "القصر التاني هو اللي الناس بتصوّره، وسنته مش متفق عليها. المرجع الإنجليزي بيقول إن الملك فؤاد الأول بنى قصر الحرملك الأكبر والحدايق الملكية كقصر صيفي سنة 1932، بخليط من الطراز العثماني والفلورنطي ببرجين، واحد منهم عالي بشكل واضح بتفاصيل إيطالية من عصر النهضة، وأروقة مفتوحة طويلة على البحر في كل دور. والمرجع العربي بيدي السنة 1925، على الطراز الإيطالي، على إيد المهندس الإيطالي فيروتشي والمهندس المصري حسن باشا العدوي، واتبنى كمقر الإقامة الصيفية للعيلة المالكة جنب السلاملك. والسنتين مكتوبين هنا زي ما مصادرهم قالتهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Montaza_Palace",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B2%D9%87"
+          ]
+        },
+        {
+          "text": {
+            "en": "What happened after the monarchy is the part that explains why you can walk in. The Arabic reference records that the gardens and beaches were opened to the public after the 23 July revolution, that the Salamlek became a hotel, and that the Haramlek was opened to visitors and then joined the group of presidential palaces, where Egypt's guests among presidents and kings stayed. The English reference records that President Anwar El-Sadat renovated the Salamlek as an official presidential residence and that it was most recently used by Hosni Mubarak, and its infobox lists the President of Egypt as the current tenant.",
+            "ar": "اللي حصل بعد الملكية هو الجزء اللي بيشرح ليه تقدر تمشي جوّه. المرجع العربي بيسجل إن الحدايق والشواطئ اتفتحت للناس بعد ثورة 23 يوليو، وإن السلاملك بقى فندق، وإن الحرملك اتفتح للزوار وبعدها انضم لمجموعة قصور رئاسة الجمهورية، وكان بيقيم فيه ضيوف مصر من الرؤساء والملوك. والمرجع الإنجليزي بيسجل إن الرئيس أنور السادات جدّد السلاملك كمقر رئاسي رسمي وإنه كان آخر من استخدمه حسني مبارك، وجدوله بيحط رئيس مصر كالمستأجر الحالي."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B2%D9%87",
+            "https://en.wikipedia.org/wiki/Montaza_Palace"
+          ]
+        },
+        {
+          "text": {
+            "en": "The 1960s added a hotel that carried a political moment. The Arabic reference records the Palestine Hotel built in 1964 overlooking the bay, a five-star hotel owned by the Egyptian General Company for Tourism and Hotels, and the second Arab summit held in Alexandria from 5 to 11 September 1964 with the hotel as its setting, after the first summit in Cairo on 13 January of the same year. That is the clearest sign of what the place became: a royal garden turned into the stage the state uses when it wants to look its best.",
+            "ar": "الستينات ضافت فندق شال لحظة سياسية. المرجع العربي بيسجل فندق فلسطين اللي اتبنى سنة 1964 وبيطل على الخليج، فندق خمس نجوم مملوك للشركة المصرية العامة للسياحة والفنادق، والقمة العربية التانية اللي اتعملت في إسكندرية من 5 إلى 11 سبتمبر 1964 والفندق كان مكانها، بعد القمة الأولى في القاهرة يوم 13 يناير من نفس السنة. وده أوضح دليل على اللي المكان بقى: جنينة ملكية بقت المسرح اللي الدولة بتستخدمه لما تحب تظهر بأحسن شكل."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B2%D9%87"
+          ]
+        },
+        {
+          "text": {
+            "en": "The date of the clock tower, the greenhouse and the rest is not given by either reference, and that is worth saying instead of inventing a sequence. What the Arabic reference does give is a list of what stands inside the walls: the two palaces, the Palestine Hotel, the Montaza lighthouse, the royal greenhouse, a windmill, the water reservoir, the clock tower, a tea kiosk and a music kiosk, several beaches, an artificial lake and the garage of the royal train. The English reference adds that the park is a public landscape park and forest reserve, which is the status to keep in mind when walking it.",
+            "ar": "تاريخ برج الساعة والصوبة الملكية والباقي مش موجود في أي من المرجعين، وده يستاهل يتقال بدل ما نألف ترتيب. اللي المرجع العربي بيديه هو ليستة اللي واقف جوّه الأسوار: القصرين، وفندق فلسطين، وفنار المنتزه، والصوبة الملكية، وطاحونة هوا، وصهريج المية، وبرج الساعة، وكشك شاي، وكشك موسيقى، وكذا شاطئ، وبحيرة صناعية، وجراج القطار الملكي. والمرجع الإنجليزي بيضيف إن الجنينة متنزه عام ومحمية غابات، وده الوضع اللي تفتكره وإنت بتمشي."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B2%D9%87",
+            "https://en.wikipedia.org/wiki/Montaza_Palace"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -4268,6 +4392,16 @@
         }
       ],
       "scope": "regional"
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Montaza_Palace": "Montaza Palace, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B2%D9%87": "قصر المنتزه, Arabic Wikipedia",
+      "https://www.experienceegypt.eg/en/city/27/alexandria": "Experience Egypt, Alexandria"
+    },
+    "map": {
+      "lat": 31.2886,
+      "lon": 30.0159,
+      "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B2%D9%87"
     }
   },
   "karnak": {
