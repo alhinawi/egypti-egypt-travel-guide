@@ -23155,11 +23155,76 @@
   },
   "lake-bardawil": {
     "see": {
-      "en": "A shallow coastal lagoon on the northern Sinai shore.",
-      "ar": "بحيرة ساحلية ضحلة على شاطئ شمال سينا.",
+      "en": "Plan it as a stop on the north Sinai road, not a beach day: the lake lies inside Bir al-Abd's administrative area, the Zaranik reserve holds its eastern part, and the Arish to Qantara road runs along its southern side. That means a car, a pair of binoculars and a short walk at the reserve edge, and the rest of the day belongs to Arish or the coast rather than to the water.",
+      "ar": "خطط لها كوقفة على طريق شمال سينا مش يوم شط: البحيرة جوّه النطاق الإداري لبئر العبد، ومحمية الزرانيق شايلة الجزء الشرقي منها، وطريق العريش القنطرة ماشي على جانبها الجنوبي. ودي يعني عربية ونظارة ميدان ومشية قصيرة على طرف المحمية، وباقي اليوم للعريش أو الساحل مش للمية.",
       "sources": [
         "https://en.wikipedia.org/wiki/Lake_Bardawil",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%AF%D9%88%D9%8A%D9%84",
         "https://www.sis.gov.eg/Story/171927/North-Sinai?lang=en"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Lake_Bardawil",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%AF%D9%88%D9%8A%D9%84",
+        "https://www.sis.gov.eg/Story/171927/North-Sinai?lang=en"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The reserve is the eastern part of the lake and it has clear edges. The state information service describes the Zaraniq reserve as 250 square kilometres on the Mediterranean coast of North Sinai including the eastern part of Lake Bardawil, bordered to the north by the Mediterranean, to the south by the Arish to Qantara highway and to the west by the lake. That is the practical map: you do not enter from the sea side, and the road is the boundary you drive along.",
+            "ar": "المحمية هي الجزء الشرقي من البحيرة وليها حدود واضحة. جهاز الاستعلامات بيوصف محمية الزرانيق إنها 250 كيلومتر مربع على ساحل شمال سينا على البحر المتوسط وبتشمل الجزء الشرقي من بحيرة البردويل، وبيحدها من الشمال البحر المتوسط، ومن الجنوب طريق العريش القنطرة، ومن الغرب البحيرة. ودي الخريطة العملية: مش بتدخل من ناحية البحر، والطريق هو الحد اللي بتمشي عليه."
+          },
+          "source_urls": [
+            "https://www.sis.gov.eg/Story/171927/North-Sinai?lang=en"
+          ]
+        },
+        {
+          "text": {
+            "en": "The birds are the reason the reserve exists and the numbers are specific. The English reference records the Ramsar listing with its large population of little tern, and the state information service records Zaraniq as an important breeding site for species such as the Kentish plover. The English reference also gives the wider count: 30 percent of the species recorded on the Mediterranean coast of Sinai are in Lake Bardawil.",
+            "ar": "الطيور هي سبب وجود المحمية والأرقام محددة. المرجع الإنجليزي بيسجل تسجيل رامسار مع تجمع كبير من الخرشنة الصغيرة، وجهاز الاستعلامات بيسجل الزرانيق كموقع تعشيش مهم لأنواع زي زقزاق كنت. والمرجع الإنجليزي بيدي كمان الرقم الأوسع: 30 في المية من الأنواع المسجلة على ساحل سينا المتوسطي موجودة في بحيرة البردويل."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Lake_Bardawil",
+            "https://www.sis.gov.eg/Story/171927/North-Sinai?lang=en"
+          ]
+        },
+        {
+          "text": {
+            "en": "The habitats are counted and that is what makes it a wetland rather than a pond. The English reference lists six: open water, wet salt marshes, saline sand flats with nebkas, stabilized sand dunes, interdune depressions and mobile sand dunes. It also records six threatened plant species near the lake, Iris mariae among them, four of which it gives as endemic, and notes that the Zaranik protectorate is known for its insect diversity as well as its waterbirds.",
+            "ar": "البيئات معدودة وده اللي بيخليها أرض رطبة مش بركة. المرجع الإنجليزي بيسرد ستة: مية مفتوحة، وسبخات مالحة رطبة، وسهول رملية مالحة فيها نبكات، وكثبان رملية ثابتة، ومنخفضات بين الكثبان، وكثبان رملية متحركة. وبيسجل كمان ست أنواع نبات مهددة جنب البحيرة، منهم آيريس ماريا، وأربعة منهم بيديهم كأنواع مستوطنة، وبيذكر إن محمية الزرانيق معروفة بتنوع حشراتها زي طيورها المائية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Lake_Bardawil"
+          ]
+        },
+        {
+          "text": {
+            "en": "The animals in the water are the part that needs care in how it is told. The English reference records sea turtles and bottlenose dolphins in the area and, in the same breath, that a high mortality rate among sea turtles has been concerning, with the lake described in one study's title as a safe haven or a deadly trap for them. That is not a reason to stay away; it is the reason to go with a guide who knows the rules and not to treat the lagoon as a swimming pool.",
+            "ar": "الحيوانات اللي في المية هي الجزء اللي محتاج حرص في حكيه. المرجع الإنجليزي بيسجل سلاحف بحرية ودلافين ذات الأنف الزجاجي في المنطقة، وفي نفس النفس، إن نسبة نفوق عالية بين السلاحف البحرية كانت مقلقة، والبحيرة موصوفة في عنوان دراسة كملجأ آمن أو فخ قاتل ليها. وده مش سبب تبعد؛ هو سبب تروح مع مرشد عارف القواعد ومتعاملش البحيرة كحمام سباحة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Lake_Bardawil"
+          ]
+        },
+        {
+          "text": {
+            "en": "The fishery is the living side and it is why the lake matters to people rather than to birds only. The Arabic reference gives the production figures, 2,000 to 3,000 tons and 4,000 tons in 2021, and the state information service records that the fish on North Sinai's governorate emblem refers to fishing in the Mediterranean and in Lake Bardawil. That is a clearer statement of the lake's place in the province than any description of its scenery.",
+            "ar": "الصيد هو الجانب الحي وعشانه البحيرة مهمة للناس مش للطيور بس. المرجع العربي بيدي أرقام الإنتاج، من 2,000 إلى 3,000 طن و4,000 طن سنة 2021، وجهاز الاستعلامات بيسجل إن السمكة اللي على شعار محافظة شمال سينا بتشير للصيد في البحر المتوسط وفي بحيرة البردويل. وده أوضح تعبير عن مكانة البحيرة في المحافظة من أي وصف لمنظرها."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%AF%D9%88%D9%8A%D9%84",
+            "https://www.sis.gov.eg/Story/171927/North-Sinai?lang=en"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then hold the expectation: this is a lagoon you look at, not one you swim in. The English reference records that it is shrinking as sand moves and turning from a lake into a playa or sabkha, and the Arabic one gives the same three metres of depth and the same sandbar. A shallow, hypersaline, shrinking lagoon with a protected eastern end is a place for binoculars, a slow drive and a walk at the reserve edge, and the day is better for being planned that way.",
+            "ar": "وبعدين امسك التوقع: دي بحيرة بتتفرج عليها مش بتتعوم فيها. المرجع الإنجليزي بيسجل إنها بتصغر مع حركة الرمل وبتتحول من بحيرة لأرض ملح، والعربي بيدي نفس التلات متر ونفس الحاجز الرملي. بحيرة ضحلة شديدة الملوحة وبتصغر وطرفها الشرقي محمي هي مكان لنظارة ميدان ومشية على طرف المحمية وسواقة هادية، واليوم بيبقى أحسن لما يتخطط كده."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Lake_Bardawil",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%AF%D9%88%D9%8A%D9%84"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -23195,12 +23260,79 @@
         "https://en.wikipedia.org/wiki/Arish"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-19",
     "history": {
-      "ar": "البردويل اتسجلت كموقع رامسار رقم 407 يوم 9 سبتمبر 1988. سجل الاتفاقية بيصف بحيرتين شديدتي الملوحة متصلتين، بجزر وألسنة أرضية، وليهم دور في تكاثر الأسماك وهجرة الطيور. الوصف البيئي في السجل تاريخي، وآخر ورقة معلومات منشورة فيه راجعة لسنة 1994.",
-      "en": "Bardawil was designated Ramsar site 407 on 9 September 1988. The convention’s register describes two interconnected hypersaline lagoons with islands and peninsulas, important for fish spawning and migrating birds. The register’s ecological account is historical: its latest published information sheet dates to 1994.",
+      "en": "A shallow lagoon on the north Sinai shore that is more salt than water and more bird reserve than beach. The reason to go is that it is a working fishery and a protected wetland at the same time: a sandbar holding the sea out, six kinds of habitat inside, and a road along it that people cross on the way to Arish without knowing what they are passing.",
+      "ar": "بحيرة ضحلة على شط شمال سينا أقرب للملح من المية وأقرب لمحمية طيور من الشط. وسبب الزيارة إنها مصيدة سمك شغالة ومحمية أرض رطبة في نفس الوقت: حاجز رملي بيمنع البحر، وستة أنواع بيئات جوّاها، وطريق على طولها الناس بتعديه في السكة للعريش من غير ما تعرف إنها بتعدي على إيه. والحكاية كلها إن البحيرة بتصغر: الرمل بيتحرك وهي بتتحول لأرض ملح.",
       "sources": [
-        "https://rsis.ramsar.org/ris/407"
+        "https://en.wikipedia.org/wiki/Lake_Bardawil",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%AF%D9%88%D9%8A%D9%84",
+        "https://www.sis.gov.eg/Story/171927/North-Sinai?lang=en"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Lake_Bardawil",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%AF%D9%88%D9%8A%D9%84",
+        "https://www.sis.gov.eg/Story/171927/North-Sinai?lang=en"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start with what kind of water this is. The English reference calls Lake Bardawil a large, very saline lagoon on the north coast of the Sinai Peninsula, and lists it as one of the three major lakes of Sinai along with the Great Bitter Lake and the Little Bitter Lake; it also places it in a line of three sabkhas between Port Said and Rafah, with Sabkhat El Malaha, which is Lake Fouad, to the west and Sabkhat El Sheikh Zawayed to the east. The Arabic reference puts the lake inside the administrative area of Bir al-Abd.",
+            "ar": "ابدأ بنوع المية دي إيه. المرجع الإنجليزي بيسمي بحيرة البردويل بحيرة كبيرة شديدة الملوحة على ساحل شمال سينا، وبيحطها واحدة من تلات بحيرات كبيرة في سينا مع البحيرة المرة الكبيرة والبحيرة المرة الصغيرة؛ وبيحطها كمان في خط من تلات سبخات بين بورسعيد ورفح، مع سبخة الملاحة، اللي هي بحيرة فؤاد، غرب، وسبخة الشيخ زويد شرق. والمرجع العربي بيحط البحيرة جوّه النطاق الإداري لبئر العبد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Lake_Bardawil",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%AF%D9%88%D9%8A%D9%84"
+          ]
+        },
+        {
+          "text": {
+            "en": "The measurements disagree and the disagreement is worth stating. The English reference gives the lake as about 30 kilometres long and 14 wide at its widest, with a surface area of 59,500 hectares, which is the figure the Ramsar listing uses with a designation date of 9 September 1988 and reference 407. The Arabic reference gives about 90 kilometres long, about 22 wide and an area of about 700 square kilometres. Both are in the copy as their sources have them.",
+            "ar": "القياسات مش متفق عليها والخلاف يستاهل يتقال. المرجع الإنجليزي بيدي البحيرة حوالي 30 كيلومتر طول و14 عرض عند أوسع نقطة، ومساحة 59,500 هكتار، وده الرقم اللي استخدمه تسجيل رامسار بتاريخ 9 سبتمبر 1988 ورقم 407. والمرجع العربي بيدي حوالي 90 كيلومتر طول و22 عرض ومساحة حوالي 700 كيلومتر مربع. والاتنين في المقال زي ما مصادرهم قالتهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Lake_Bardawil",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%AF%D9%88%D9%8A%D9%84"
+          ]
+        },
+        {
+          "text": {
+            "en": "The physics of the place is a sandbar and three metres of water. The English reference records a shallow lake reaching about 3 metres deep, separated from the Mediterranean by a narrow sandbar with sea water often finding its way in, which is what keeps it saline; it also records that the lake continues to shrink as sand moves and is becoming more of a playa or sabkha than a lake. The Arabic reference gives the same depth and the same sandbar, which is the one fact both sources agree on without argument.",
+            "ar": "فيزياء المكان حاجز رملي وتلات متر مية. المرجع الإنجليزي بيسجل بحيرة ضحلة عمقها حوالي 3 متر، بيفصلها عن البحر المتوسط حاجز رملي ضيق ومية البحر بتلاقي طريقها جوّه كتير، وده اللي بيخليها مالحة؛ وبيسجل كمان إن البحيرة بتفضل تصغر مع حركة الرمل وبتتحول لأرض ملح أكتر من بحيرة. والمرجع العربي بيدي نفس العمق ونفس الحاجز، وهي الحقيقة الوحيدة اللي المصدرين متفقين عليها من غير خلاف."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Lake_Bardawil",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%AF%D9%88%D9%8A%D9%84"
+          ]
+        },
+        {
+          "text": {
+            "en": "The name is a Crusader's. The English reference records that the Bardawil lagoons are named after Baldwin I, the Crusader king based in Jerusalem who raided Egypt to secure his kingdom, fell ill while fishing in the Nile, and died at El-Arish in 1118 while being carried back to Jerusalem. That is the whole connection between a king who never ruled here and a lagoon that carries his name in Arabic to this day.",
+            "ar": "الاسم بتاع صليبي. المرجع الإنجليزي بيسجل إن سبخات البردويل اتسمت على اسم بلدوين الأول، ملك صليبي مقره القدس كان بيغير على مصر لتثبيت مملكته، ومرض وهو بيصطاد في النيل، ومات في العريش سنة 1118 وهو بيتنقل راجع للقدس. وده كل الصلة بين ملك عمره ما حكم هنا وبحيرة شايلة اسمه بالعربي لحد النهارده."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Lake_Bardawil"
+          ]
+        },
+        {
+          "text": {
+            "en": "Older names are attached to it as suggestions, not as facts. The English reference records that some students of the Hebrew Exodus place the fourth station, Pi-Hahiroth, just west of the lake's western tip, and that it may be what Herodotus described as the Serbonian Bog between Damietta and Mount Casius in his Histories of about 430 BC. Both are carried as what those writers propose, which is the only honest way to state them.",
+            "ar": "أسامي أقدم متعلقة بيها كاقتراحات مش كحقائق. المرجع الإنجليزي بيسجل إن بعض دارسي خروج بني إسرائيل من مصر بيحطوا المحطة الرابعة، فم الحيروث، غرب طرف البحيرة الغربي بشوية، وإنها يمكن تكون اللي هيرودوت وصفها كمستنقع سيربونيس بين دمياط وجبل قاسيوس في تاريخه حوالي 430 قبل الميلاد. والاتنين مكتوبين كاقتراح أصحابهم، ودي الطريقة الأمينة الوحيدة لقولهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Lake_Bardawil"
+          ]
+        },
+        {
+          "text": {
+            "en": "Two modern attempts to use the water are on the record. The English reference records that during the Sinai and Palestine campaign of the First World War, Allied soldiers of the Canterbury Mounted Rifles tried to cut a canal from the sea to the western end of the lake in order to flood it and stop the Central Powers attacking Romani from the north, and that they failed. The Arabic reference gives the other use, the one that still runs: fish production of 2,000 to 3,000 tons, reaching 4,000 tons in 2021.",
+            "ar": "محاولتين حديثين لاستخدام المية مسجلين. المرجع الإنجليزي بيسجل إنه في حملة سينا وفلسطين في الحرب العالمية الأولى، جنود من الحلفا من كتيبة كانتربري المدفعية حاولوا يحفروا ترعة من البحر للطرف الغربي للبحيرة عشان يغرّقوها ويمنعوا قوات المحور من مهاجمة الروماني من الشمال، وإنهم فشلوا. والمرجع العربي بيدي الاستخدام التاني اللي لسه شغال: إنتاج سمك من 2,000 إلى 3,000 طن، ووصل 4,000 طن سنة 2021."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Lake_Bardawil",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%AF%D9%88%D9%8A%D9%84"
+          ]
+        }
       ]
     },
     "eat": [
@@ -23239,6 +23371,16 @@
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Lake_Bardawil": "Lake Bardawil, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%AF%D9%88%D9%8A%D9%84": "بحيرة البردويل, Arabic Wikipedia",
+      "https://www.sis.gov.eg/Story/171927/North-Sinai?lang=en": "State Information Service, North Sinai"
+    },
+    "map": {
+      "lat": 31.190483,
+      "lon": 33.162231,
+      "source": "https://en.wikipedia.org/wiki/Lake_Bardawil"
     }
   },
   "wadi-al-hitan": {
