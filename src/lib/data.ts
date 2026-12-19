@@ -3,7 +3,7 @@ import atlasPlaces from './atlas-places.json';
 import programs from './programs.json';
 export type Lang='ar'|'en';
 export type Bilingual={ar:string;en:string};
-export type Category='culture'|'sea'|'nature'|'city';
+export type Category='culture'|'sea'|'nature'|'city'|'religious';
 export interface Destination {id:string;name:Bilingual;kicker:Bilingual;description:Bilingual;source:string;photo:string;photoAlt:Bilingual;credit:string;photoSource:string;license:string;licenseUrl:string;}
 export const checkedAt='2026-11-15';
 export const destinations:Destination[]=[
@@ -86,6 +86,6 @@ export const itineraries:Itinerary[]=[
 {id:'aswan-three-days',destination:'aswan',title:{ar:'أسوان والجزر',en:'Aswan & its islands'},days:[{title:{ar:'تراث النوبة',en:'Nubian heritage'},places:['nubian-museum','unfinished-obelisk'],note:{ar:'اتأكد من المواعيد وخلي فيه وقت راحة.',en:'Check hours and leave room for breaks.'}},{title:{ar:'زيارة فيلة',en:'Visit Philae'},places:['philae'],note:{ar:'رتّب القارب والنقل، واعرف كل تكلفة لوحدها.',en:'Arrange the boat and transfers and confirm each cost separately.'}},{title:{ar:'جزيرة إلفنتين',en:'Elephantine Island'},places:['elephantine'],note:{ar:'أبو سمبل مش ضمن الخطة دي؛ ليه رحلة منفصلة.',en:'Abu Simbel is not part of this outline. It needs a separate excursion.'}}]},
 {id:'dahab-three-days',destination:'dahab',title:{ar:'كام يوم على رواقة في دهب',en:'A few slow days in Dahab'},days:[{title:{ar:'تعرّف على المكان',en:'Get your bearings'},places:['lighthouse'],note:{ar:'ابدأ بمشوار على البر، مش بنشاط مائي غير متأكد منه.',en:'Start with a waterfront walk, not an unassessed water activity.'}},{title:{ar:'بحر حسب الظروف',en:'Sea, if conditions allow'},places:['eel-garden'],note:{ar:'أي نشاط مائي بعد تقييم مركز مرخّص لمهارتك والجو.',en:'Any water activity requires a licensed centre’s assessment of your ability and conditions.'}},{title:{ar:'وقت مرن',en:'Keep it flexible'},places:['friday-market'],note:{ar:'السوق اقتراح لو موعده مناسب لإقامتك؛ غيره لو مش الجمعة أو مفيش إقامة للسوق.',en:'The market is an option only if its current schedule fits your stay. Change the plan otherwise.'}}]}
 ];
-export const categoryNames:Record<Category,Bilingual>={culture:{ar:'آثار وثقافة',en:'Culture'},sea:{ar:'بحر',en:'Sea'},nature:{ar:'طبيعة',en:'Nature'},city:{ar:'تمشية وأسواق',en:'City & markets'}};
+export const categoryNames:Record<Category,Bilingual>={culture:{ar:'آثار وثقافة',en:'Culture'},sea:{ar:'بحر',en:'Sea'},nature:{ar:'طبيعة',en:'Nature'},city:{ar:'تمشية وأسواق',en:'City & markets'},religious:{ar:'مواقع دينية',en:'Religious sites'}};
 export const destinationById=(id:string)=>destinations.find(d=>d.id===id)!;
 export const placeById=(id:string)=>places.find(p=>p.id===id)!;
