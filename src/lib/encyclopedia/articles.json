@@ -5892,11 +5892,83 @@
   },
   "elephantine": {
     "see": {
-      "ar": "جزيرة في النيل جنب أسوان، فيها آثار ومجتمعات عايشة لحد النهارده.",
-      "en": "A Nile island beside Aswan with ancient remains and living communities.",
-      "source_urls": [
+      "en": "Take the island in two halves and do not mix them: the ruins and the nilometer at the southern tip, and the two Nubian villages in the middle where people live and work. Then stand on the bank and look at the river, because the whole reason for everything built here is the cataract just upstream.",
+      "ar": "خد الجزيرة نصين وماتخلطهمش: الآثار ومقياس النيل في الطرف الجنوبي، والقريتين النوبيتين في النص اللي الناس عايشة وبتشتغل فيه. وبعدين قف على الشط وبص على النهر، لأن سبب كل حاجة اتبنت هنا هو الشلال اللي فوق شوية.",
+      "sources": [
+        "https://egymonuments.gov.eg/en/archaeological-sites/elephantine-1",
+        "https://egymonuments.gov.eg/ar/archaeological-sites/elephantine-1",
         "https://en.wikipedia.org/wiki/Elephantine",
-        "https://www.experienceegypt.eg/en/city/9/aswan-abu-simbel"
+        "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86",
+        "https://whc.unesco.org/en/list/88/"
+      ],
+      "source_urls": [
+        "https://egymonuments.gov.eg/en/archaeological-sites/elephantine-1",
+        "https://egymonuments.gov.eg/ar/archaeological-sites/elephantine-1",
+        "https://en.wikipedia.org/wiki/Elephantine",
+        "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86",
+        "https://whc.unesco.org/en/list/88/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Get the geography before the archaeology. The island sits in the Nile at Aswan, with the corniche on the east bank and the Old Cataract Hotel facing its southern tip; the ministry describes it as the archaeological island that was the gateway for traders from Nubia. The size is given as each reference has it: about 1.6 kilometres long and 450 metres wide at its widest in the English reference, against roughly 1,500 metres by 500 in the Arabic one.",
+            "ar": "خد الجغرافيا قبل الآثار. الجزيرة في نص النيل عند أسوان، والكورنيش على البر الشرقي وفندق كاتاركت القديم قصاد طرفها الجنوبي؛ والوزارة بتوصفها كالجزيرة الأثرية اللي كانت بوابة التجار الجايين من النوبة. والمساحة مكتوبة زي ما كل مرجع بيديها: حوالي 1.6 كيلومتر طول و450 متر عرض عند أوسع نقطة في المرجع الإنجليزي، مقابل حوالي 1,500 متر في 500 في العربي."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/archaeological-sites/elephantine-1",
+            "https://en.wikipedia.org/wiki/Elephantine",
+            "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the villages, because they are the part that is alive. The Arabic reference gives the island 5,800 residents, overwhelmingly Nubian, living in two villages in the middle of the island called Siyu and Kuti, working mostly in handicrafts, farming and tourism, and keeping the Nubian character of sandy streets and coloured houses. The English reference records the same continuity from the other side, noting that the island's population lives among the ruins rather than beside them.",
+            "ar": "وبعدين القرى، لأنها الجزء الحي. المرجع العربي بيدي الجزيرة 5,800 ساكن، أغلبيتهم الساحقة نوبيين، عايشين في قريتين في وسط الجزيرة اسمهم سيو وكوتي، وبيشتغلوا أغلبهم في الصناعات اليدوية والزراعة والسياحة، ومحتفظين بالطابع النوبي في شوارع رملية وبيوت ملونة. والمرجع الإنجليزي بيسجل نفس الاستمرارية من الناحية التانية، وبيذكر إن سكان الجزيرة عايشين بين الآثار مش جنبها."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86",
+            "https://en.wikipedia.org/wiki/Elephantine"
+          ]
+        },
+        {
+          "text": {
+            "en": "The ruins are at the southern tip and they are older than anything else standing. The English reference describes the Temple of Khnum's remains as the oldest ruins still standing on the island, made up of a granite step pyramid from the Third Dynasty and a small temple built for the Sixth Dynasty nomarch Heqaib, with statues and shrines dedicated into the temple by Middle Kingdom officials such as the governors Sarenput I and Heqaib III. The Arabic reference adds the chapels for the memory of Elephantine's governors, Heqaib the most prominent among them.",
+            "ar": "الآثار في الطرف الجنوبي وهي أقدم من أي حاجة واقفة. المرجع الإنجليزي بيوصف بقايا معبد خنوم كأقدم أطلال لسه واقفة على الجزيرة، مكوّنة من هرم مدرج من الجرانيت من الأسرة التالتة ومعبد صغير اتبنى لحكام الأسرة السادسة، ومنسوب له تماثيل ومقاصير من موظفين في الدولة الوسطى زي الحكام سارينبوت الأول وحقا إيب الثالث. والمرجع العربي بيضيف المقاصير اللي لتخليد حكام إلفنتين، وأشهرهم حقا إيب."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Elephantine",
+            "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "The nilometer is the one thing on the island that is a machine rather than a monument. The English reference gives the corridor nilometer with its descending staircase and 90 steps cut with Arabic, Roman and hieroglyphic numerals, last rebuilt in Roman times and still in use in the nineteenth century, and places it with the temple of Satet. It is worth the walk because it is the clearest surviving instrument of the thing that made Egypt possible: measuring the flood.",
+            "ar": "مقياس النيل هو الحاجة الوحيدة على الجزيرة اللي آلة مش أثر. المرجع الإنجليزي بيدي مقياس الممر بسلمه النازل و90 درجة محفور عليها أرقام عربية ورومانية وهيروغليفية، وآخر إعادة بناء في العصر الروماني، وفضل مستخدم في القرن التسعتاشر، وبيحطه مع معبد ساتت. ويستاهل المشوار لأنه أوضح أداة فضلت من الحاجة اللي خلت مصر ممكنة: قياس الفيضان."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Elephantine"
+          ]
+        },
+        {
+          "text": {
+            "en": "The museum is small and it is on the island, which is the reason to go in. The ministry points visitors to it as the place where the German mission's finds are displayed, and the English reference records that the German Archaeological Institute and the Swiss Institute Cairo have uncovered material including a mummified ram of Khnum, that prehistoric material has come from the island, and that a rare calendar of Thutmose III, the Elephantine Calendar of Things, was found there in fragments.",
+            "ar": "المتحف صغير وهو على الجزيرة، وده سبب تدخله. الوزارة بتوجه الزائر ليه كمكان بيعرض نتايج البعثة الألمانية، والمرجع الإنجليزي بيسجل إن المعهد الألماني للآثار والمعهد السويسري في القاهرة كشفوا مواد منها كبش محنط لخنوم، وإن مواد من عصور ما قبل التاريخ طلعت من الجزيرة، وإن تقويم نادر لتحتمس الثالث، تقويم إلفنتين، اتلقى هناك على شقفات."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/archaeological-sites/elephantine-1",
+            "https://en.wikipedia.org/wiki/Elephantine"
+          ]
+        },
+        {
+          "text": {
+            "en": "Leave time for the crossing and the bank. The island is reached over water, and the view back at Aswan from it is the best way to see where the cataract sits relative to the town, which is the fact that explains the fort, the customs post, the temples and the quarry all at once. The island has been on the UNESCO list since 1979 as part of the Nubian Monuments from Abu Simbel to Philae, which is an odd fit, as the English reference itself points out, since Elephantine is neither Nubian nor between those two places.",
+            "ar": "سيب وقت للعدية والشط. الجزيرة بتتوصل من على المية، والمنظر راجع على أسوان منها أحسن طريقة تشوف بيها الشلال فين بالنسبة للبلد، وهي الحقيقة اللي بتشرح الحصن والجمارك والمعابد والمحجر مرة واحدة. والجزيرة على قايمة اليونسكو من سنة 1979 كجزء من معالم النوبة من أبو سمبل لفيلة، وده تصنيف غريب زي ما المرجع الإنجليزي نفسه بيشاور، لأن إلفنتين مش نوبية ومش بين المكانين دول."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Elephantine",
+            "https://whc.unesco.org/en/list/88/"
+          ]
+        }
       ]
     },
     "wear": [
@@ -6008,7 +6080,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/Asswan_62414.csv"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-19",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
@@ -6026,10 +6098,91 @@
       }
     ],
     "history": {
-      "en": "Excavations and the Elephantine papyri reveal a long history of settlement and religious life on the island. Aramaic documents record a community living here during the Persian period, alongside Egyptian traditions. The island is both an archaeological landscape and a place where people live today.",
-      "ar": "الحفريات وبرديات إلفنتين بيكشفوا تاريخ طويل للسكن والحياة الدينية على الجزيرة. وثائق آرامية بتسجل مجتمع عاش هنا في العصر الفارسي، جنب التقاليد المصرية. والجزيرة منطقة آثار ومكان ناس عايشة فيه لحد النهارده.",
+      "en": "An island in the middle of the Nile at Aswan that was a border post, a trading quay, a temple town and a quarry, and that still has people living on it. The reason to go is that all of those layers are on one small piece of ground: the ruins at one end, the villages in the middle, and the river on every side.",
+      "ar": "جزيرة في نص النيل عند أسوان كانت نقطة حدود ومينا تجارة وبلد معابد ومحجر، ولسه فيها ناس ساكنة. وسبب الزيارة إن الطبقات دي كلها على قطعة أرض صغيرة: الآثار في ناحية، والقرى في النص، والنيل حوالين كل حاجة. والحكاية كلها في اسم معناه الفيل، وفي موقع على أول الشلال، وفي معبدين اتغيروا على مدى تلات آلاف سنة، وفي ناس لسه عايشة على الجزيرة.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Elephantine"
+        "https://egymonuments.gov.eg/en/archaeological-sites/elephantine-1",
+        "https://egymonuments.gov.eg/ar/archaeological-sites/elephantine-1",
+        "https://en.wikipedia.org/wiki/Elephantine",
+        "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86",
+        "https://whc.unesco.org/en/list/88/"
+      ],
+      "source_urls": [
+        "https://egymonuments.gov.eg/en/archaeological-sites/elephantine-1",
+        "https://egymonuments.gov.eg/ar/archaeological-sites/elephantine-1",
+        "https://en.wikipedia.org/wiki/Elephantine",
+        "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86",
+        "https://whc.unesco.org/en/list/88/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The name is about elephants and there are two explanations for it. The English reference gives the ancient Egyptian name as ꜣbw, meaning an elephant, passing through Middle and Late Egyptian to the Coptic form, and notes that the island may have been named for its shape in aerial view, like an elephant tusk, or for the rounded rocks along its banks; the Arabic reference gives the same name as Abu and ties it to the island's role as the port that received African ivory from elephant tusks, and adds the same alternative, that the shape of the island resembles a ram's horn or a tusk. The Greek Elephantine carries the ivory sense.",
+            "ar": "الاسم عن الفيلة وله تفسيرين. المرجع الإنجليزي بيدي الاسم المصري القديم بمعنى الفيل، وبيوضح إنه عدّى على المصري الوسيط والمتأخر لحد الشكل القبطي، وبيذكر إن الجزيرة يمكن اتسمت على شكلها من فوق زي ناب الفيل، أو على الحجارة المدورة على شطها؛ والمرجع العربي بيدي نفس الاسم أبو وبيوصله بدور الجزيرة كمينا كان بيستقبل العاج الأفريقي من أنياب الفيلة، وبيضيف نفس البديل، إن شكل الجزيرة شبه قرن كبش أو ناب. والاسم اليوناني إلفنتين شايل معنى العاج."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Elephantine",
+            "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "The position is the whole story. The English reference puts the island just downstream of the First Cataract, at the southern border of Upper Egypt with Lower Nubia, which made it a natural transfer point for river trade and the place where ivory came through; it records a fort built there around 3000 BC in the First Dynasty, on ground occupied earlier, and notes that the island was also a quarry, supplying granite for monuments across Egypt. The ministry's page sums the same thing up in one line: the gateway into Egypt for every trader coming from Nubia.",
+            "ar": "الموقع هو الحكاية كلها. المرجع الإنجليزي بيحط الجزيرة على طول تحت الشلال الأول، على الحد الجنوبي للصعيد مع النوبة السفلى، وده خلاها نقطة تحويل طبيعية لتجارة النهر والمكان اللي كان العاج بيعدي منه؛ وبيسجل حصن اتبنى هناك حوالي سنة 3000 قبل الميلاد في الأسرة الأولى على أرض كانت مسكونة قبل كده، وبيذكر إن الجزيرة كانت محجر كمان، بتوفر الجرانيت لمباين في مصر كلها. وصفحة الوزارة بتلخص نفس الحاجة في سطر: بوابة الدخول لمصر لكل تاجر جاي من النوبة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Elephantine",
+            "https://egymonuments.gov.eg/en/archaeological-sites/elephantine-1"
+          ]
+        },
+        {
+          "text": {
+            "en": "Two temples carry the island's religious history and both were rebuilt many times. The English reference gives the temple of Satet as founded around 3000 BC and enlarged and renovated over the next three thousand years, and records a temple to Khnum from as early as the Third Dynasty, completely rebuilt in the Thirtieth Dynasty just before the Greek period; the Arabic reference gives the sequence of Satet's temples as four, the first in the First and Second Dynasties around 2800 BC, the second at the start of the Sixth around 2250, the third under Senusret I around 1950 and the fourth under Hatshepsut around 1480. It also records that the Khnum temple's stone was looted later and that only the two columns of its main entrance remain, with a ram cemetery beside it.",
+            "ar": "معبدين شايلين تاريخ الجزيرة الديني والاتنين اتعاد بناؤهم مرات كتير. المرجع الإنجليزي بيدي معبد ساتت إنه اتأسس حوالي سنة 3000 قبل الميلاد واتوسع واتجدد على مدى التلات آلاف سنة اللي بعدها، وبيسجل معبد لخنوم من بداية الأسرة التالتة، واتعاد بناؤه بالكامل في الأسرة الثلاثين قبل العصر اليوناني بشوية؛ والمرجع العربي بيدي تسلسل معابد ساتت أربعة، الأول في الأسرتين الأولى والتانية حوالي 2800 قبل الميلاد، والتاني في بداية السادسة حوالي 2250، والتالت في عهد سنوسرت الأول حوالي 1950، والرابع في عهد حتشبسوت حوالي 1480. وبيسجل كمان إن حجر معبد خنوم اتنهب بعد كده وإن اللي فضل عمودين المدخل الرئيسي، ومعاهم مقبرة كباش جنبه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Elephantine",
+            "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "The triad is the theological reason for the temples. The English reference names Khnum, Satet and Anuket as the Elephantine triad, describes Khnum as the ram-headed god of the cataracts who controlled the Nile's waters from caves beneath the island, and Satet as a war goddess and protector of this frontier who also personified the flood; it records that it is debated whether Anuket is the daughter of Khnum and Satet or the sister of Satet. The Arabic reference makes Satet the goddess of the region and especially of the floods, which is why successive dynasties built for her.",
+            "ar": "التالوث هو السبب اللاهوتي للمعابد. المرجع الإنجليزي بسمي خنوم وساتت وأنوكت كتالوث إلفنتين، وبيوصف خنوم إنه المعبود براس الكبش بتاع الشلالات اللي كان بيتحكم في مية النيل من كهوف تحت الجزيرة، وساتت إنها معبودة حرب وحامية للحد ده وكتير بتشخص الفيضان؛ وبيسجل إن فيه خلاف إن أنوكت بنت خنوم وساتت ولا أخت ساتت. والمرجع العربي بيخلي ساتت معبودة المنطقة وخصوصاً الفيضانات، وعشان كده أسر متتالية بنت ليها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Elephantine",
+            "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "The island's most surprising archive is a Jewish one. The English reference records Aramaic papyri and ostraca found on Elephantine between 1893 and 1910, documenting a mercenary community with its own temple to Yahweh that coexisted and conflicted with local Egyptian religion and was destroyed in 410 BC, and notes that the finds are split between Berlin, Brooklyn, Cairo, London, Munich and Paris, with the largest collection in Berlin. The ministry's page points visitors to the museum on the island, where the finds of the German mission working there are displayed.",
+            "ar": "أغرب أرشيف على الجزيرة أرشيف يهودي. المرجع الإنجليزي بيسجل برديات وشقفات آرامية اتلقت على إلفنتين بين 1893 و1910، وبتوثق مجتمع مرتزقة عنده معبد لربه يهوه عاش جنب الديانة المصرية المحلية واتخانق معاها واتدمر سنة 410 قبل الميلاد، وبيذكر إن المكتشفات متقسمة بين برلين وبروكلين والقاهرة ولندن وميونخ وباريس، وأكبر مجموعة في برلين. وصفحة الوزارة بتوجه الزائر للمتحف اللي على الجزيرة، حيث معروض نتايج البعثة الألمانية اللي بتشتغل هناك."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Elephantine",
+            "https://egymonuments.gov.eg/en/archaeological-sites/elephantine-1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The nilometers are the island's practical instrument and one of them is unusually legible. The English reference gives two: the corridor nilometer associated with the temple of Satet, with a stone staircase descending the corridor and 90 steps marked in Arabic, Roman and hieroglyphic numerals, one of the oldest in Egypt, last rebuilt in Roman times and still in use as late as the nineteenth century; and a rectangular basin at the southern tip near the Khnum temple, opposite the Old Cataract Hotel, which it calls the older of the two and identifies with the one Strabo mentions. It also deals with the popular claim that the Well of Eratosthenes was here: Strabo's well was at Aswan, not Elephantine, and neither nilometer on the island would serve the purpose.",
+            "ar": "مقاييس النيل هي أداة الجزيرة العملية وواحد منهم مقروء بشكل غير عادي. المرجع الإنجليزي بيدي اتنين: مقياس الممر المرتبط بمعبد ساتت، بسلم حجر بينزل في الممر و90 درجة عليها أرقام عربية ورومانية وهيروغليفية، وهو من أقدم المقاييس في مصر، وآخر إعادة بناء له في العصر الروماني، وفضل مستخدم لحد القرن التسعتاشر؛ وحوض مستطيل في الطرف الجنوبي جنب معبد خنوم، قصاد فندق كاتاركت القديم، وبيسميه الأقدم وبيعتبره اللي سترابون ذكره. وبيتعامل كمان مع الكلام الشائع إن بئر إراتوستينس كان هنا: بئر سترابون كان في أسوان مش إلفنتين، ومفيش مقياس من الاتنين ينفع للغرض ده."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Elephantine"
+          ]
+        },
+        {
+          "text": {
+            "en": "The island also lost buildings in the modern period. The English reference records that temples to Thutmose III and Amenhotep III stood on the island until 1822, when they were destroyed during Muhammad Ali's campaign to conquer Sudan, and that both were relatively intact before the demolition; it marks that statement as unsourced, so it is given here as that reference has it rather than as established fact.",
+            "ar": "الجزيرة كمان خسرت مباين في العصر الحديث. المرجع الإنجليزي بيسجل إن معابد لتحتمس الثالث وأمنحتب الثالث كانت على الجزيرة لحد سنة 1822، لما اتدمرت في حملة محمد علي على السودان، وإن الاتنين كانوا شبه سليمين قبل الهدم؛ والمرجع بيعلّم الكلام ده كغير موثق، فهو مكتوب هنا زي ما المرجع بيقوله مش كحقيقة مثبتة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Elephantine"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -6079,7 +6232,19 @@
           "https://www.unesco.org/en/creative-cities/aswan"
         ]
       }
-    ]
+    ],
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Elephantine": "Elephantine, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86": "جزيرة إلفنتين, Arabic Wikipedia",
+      "https://egymonuments.gov.eg/en/archaeological-sites/elephantine-1": "Ministry of Tourism and Antiquities, Elephantine",
+      "https://egymonuments.gov.eg/ar/archaeological-sites/elephantine-1": "جزيرة إلفنتين, Arabic ministry page",
+      "https://whc.unesco.org/en/list/88/": "UNESCO World Heritage Centre, Nubian Monuments from Abu Simbel to Philae"
+    },
+    "map": {
+      "lat": 24.09,
+      "lon": 32.89,
+      "source": "https://en.wikipedia.org/wiki/Elephantine"
+    }
   },
   "kom-ombo-temple": {
     "see": {
