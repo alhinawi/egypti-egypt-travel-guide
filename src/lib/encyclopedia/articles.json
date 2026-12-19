@@ -22820,18 +22820,146 @@
   },
   "lake-timsah": {
     "history": {
-      "en": "Lake Timsah became part of the Suez Canal waterway during its nineteenth-century construction. Its story connects a natural basin with the engineering project that transformed navigation between the Mediterranean and Red Seas.",
-      "ar": "بحيرة التمساح بقت جزء من المجرى الملاحي لقناة السويس وقت حفرها في القرن التسعتاشر. حكايتها بتربط منخفض طبيعي بمشروع هندسي غيّر الملاحة بين البحر المتوسط والبحر الأحمر.",
+      "en": "The lake that Ismailia was built on, in the middle of the Suez Canal, shallow enough to walk across in places and old enough to have carried a canal four thousand years ago. The reason to go is that the city and the water are one thing: the corniche, the beaches and the canal all face it, and the whole modern town exists because this was the halfway point of the canal.",
+      "ar": "البحيرة اللي الإسماعيلية اتبنت عليها، في نص قناة السويس، ضحلة لدرجة إن فيه أماكن تنفع تعديها مشي، وقديمة لدرجة إن ترعة عدت فيها من أربع آلاف سنة. وسبب الزيارة إن المدينة والمية حاجة واحدة: الكورنيش والشواطئ والقناة كلهم في وشها، والبلد الحديثة كلها موجودة لأن ده كان نص الطريق في القناة. والحكاية كلها إن بحيرة ضحلة اتقفل عليها التاريخ: ترعة فرعونية، وقناة حديثة، ومدينة اتأسست على شطها.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Lake_Timsah"
+        "https://en.wikipedia.org/wiki/Lake_Timsah",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%AA%D9%85%D8%B3%D8%A7%D8%AD"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Lake_Timsah",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%AA%D9%85%D8%B3%D8%A7%D8%AD"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start with where it sits, because the position is the reason for the city. The English reference places Lake Timsah in Ismailia governorate, in a basin developed along a fault that runs from the Mediterranean to the Gulf of Suez through the Bitter Lakes region, inside a depression spanning the isthmus between the two seas whose lowest points form shallow natural lakes; the Arabic reference names it as one of four salt lakes the Suez Canal passes through, in order from north to south Manzala, Timsah, the Great Bitter Lake and the Little Bitter Lake.",
+            "ar": "ابدأ بمكانها، لأن الموقع هو سبب المدينة. المرجع الإنجليزي بيحط بحيرة التمساح في محافظة الإسماعيلية، في حوض اتكوّن على صدع ماشي من البحر المتوسط لخليج السويس عبر منطقة البحيرات المرة، جوّه منخفض بيغطي البرزخ بين البحرين وأوطى نقط فيه بتعمل بحيرات طبيعية ضحلة؛ والمرجع العربي بسميها واحدة من أربع بحيرات مالحة قناة السويس بتعدي فيها، بالترتيب من الشمال للجنوب: المنزلة، والتمساح، والمرة الكبرى، والمرة الصغرى."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Lake_Timsah",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%AA%D9%85%D8%B3%D8%A7%D8%AD"
+          ]
+        },
+        {
+          "text": {
+            "en": "The numbers are small and both references agree on them, which is rare enough to say. The English reference gives the lake a surface area of 14 square kilometres and a volume of 80 million cubic metres, and records that most of the lake is marshy and that the depth rarely exceeds about 0.91 metres; the Arabic reference gives the same 14 square kilometres and says the depth does not exceed one metre. Both also carry the claim that in ancient times the lake was the northern terminus of the Red Sea.",
+            "ar": "الأرقام صغيرة والمرجعين متفقين عليها، وده نادر يستاهل يتقال. المرجع الإنجليزي بيدي البحيرة مساحة 14 كيلومتر مربع وحجم 80 مليون متر مكعب، وبيسجل إن معظم البحيرة مستنقعي وإن العمق نادراً بيعدي حوالي 0.91 متر؛ والمرجع العربي بيدي نفس 14 كيلومتر مربع وبيقول إن العمق ما بيعديش متر. والاتنين شايلين كمان الكلام إن البحيرة في العصور القديمة كانت النهاية الشمالية للبحر الأحمر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Lake_Timsah",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%AA%D9%85%D8%B3%D8%A7%D8%AD"
+          ]
+        },
+        {
+          "text": {
+            "en": "The canal history here is older than the Suez Canal and the two references disagree about who did what. The English reference records that Lake Timsah possibly first became a juncture for canal construction about 4,000 years ago during the Middle Kingdom, and that it was expanded by Darius I. The Arabic reference gives the first canal as the one dug under Senusret III in the Middle Kingdom about 4,000 years ago and known as the canal of Sesostris, re-dug and widened in 600 BC under Necho II, with the last digging under the Abbasid caliph al-Mansur. Both accounts are here as their sources have them.",
+            "ar": "تاريخ القناة هنا أقدم من قناة السويس والمرجعين مختلفين في مين عمل إيه. المرجع الإنجليزي بيسجل إن بحيرة التمساح يمكن أول مرة بقت ملتقى لحفر ترع حوالي 4000 سنة في الدولة الوسطى، وإن داريوس الأول وسّعها. والمرجع العربي بيدي أول ترعة هي اللي اتحفرت في عهد سنوسرت الثالث في الدولة الوسطى حوالي 4000 سنة واشتهرت بقناة سيزوستريس، واتحفرت واتوسعت تاني سنة 600 قبل الميلاد في عهد نخاو الثاني، وآخر حفر كان في عهد الخليفة العباسي المنصور. والحكايتين مكتوبين هنا زي ما مصادرهم قالتهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Lake_Timsah",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%AA%D9%85%D8%B3%D8%A7%D8%AD"
+          ]
+        },
+        {
+          "text": {
+            "en": "The modern canal made the lake a construction site before it made it a waterway. The English reference records that work near Lake Timsah began in 1861 on the segment north of the lake, with sheds built to house 10,000 workers, steam sawmills and large imports of wheelbarrows and planks; that 3,000 labourers dug the Ismailia Canal from the Nile to the lake in 1861 and 1862 to bring fresh water; that the Ismailia section connecting Lake Manzala to Lake Timsah was finished in November 1862, with forced labour expanding the workforce to 18,000 men and a trench 15 metres wide by four to six feet deep; that forced labour ran from March 1862 until Ismail Pasha outlawed it in 1864; and that work south of the lake began in 1862 and 1863.",
+            "ar": "القناة الحديثة خلت البحيرة ورشة بناء قبل ما تبقى مجرى ملاحي. المرجع الإنجليزي بيسجل إن الشغل جنب بحيرة التمساح بدأ سنة 1861 في الجزء الشمالي من البحيرة، بعشش تاخد 10,000 عامل، ومناشر بخار، واستيراد كبير من العربيات اليد والخشب؛ وإن 3,000 عامل حفروا ترعة الإسماعيلية من النيل للبحيرة في 1861 و1862 عشان تجيب مية عذبة؛ وإن جزء الإسماعيلية اللي وصل بحيرة المنزلة ببحيرة التمساح خلص في نوفمبر 1862، والسخرة وسّعت العمالة لحد 18,000 واحد وخندق عرضه 15 متر وعمقه من أربع لستة قدم؛ وإن السخرة استمرت من مارس 1862 لحد ما الخديوي إسماعيل منعها سنة 1864؛ وإن الشغل جنوب البحيرة بدأ في 1862 و1863."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Lake_Timsah"
+          ]
+        },
+        {
+          "text": {
+            "en": "The city is a date and a name. The English reference records that Ismailia arose on the lake's northern bank on 4 March 1863, named in honour of the viceroy Ismail Pasha; the Arabic reference gives the same date and the same reason, and adds that in November 1854 Ferdinand de Lesseps obtained the firman from Said Pasha that allowed the canal to be dug through the lake at all, and that the lake filled with Red Sea water in 1862 and became part of the canal.",
+            "ar": "المدينة تاريخ واسم. المرجع الإنجليزي بيسجل إن الإسماعيلية نشأت على الشط الشمالي للبحيرة في 4 مارس 1863، واتسمت تكريماً للخديوي إسماعيل باشا؛ والمرجع العربي بيدي نفس التاريخ ونفس السبب، وبيضيف إنه في نوفمبر 1854 فردينان ديليسبس خد الفرمان من سعيد باشا اللي سمح بحفر القناة في البحيرة أصلاً، وإن البحيرة اتملت بمية البحر الأحمر سنة 1862 وبقت جزء من القناة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Lake_Timsah",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%AA%D9%85%D8%B3%D8%A7%D8%AD"
+          ]
+        },
+        {
+          "text": {
+            "en": "The 1800 flood is the detail that ties this lake to the Bitter Lakes. The English reference records that in 1800 a flood filled the Wadi Tumilat, made Timsah's banks overflow and pushed water south into the Bitter Lakes about 14 kilometres away, which is the same flood the Great Bitter Lake's own entry uses to explain its brief reappearance. Two lakes, one flood, and a chain of water that has been rearranged by accident as well as by engineering.",
+            "ar": "فيضان 1800 هو التفصيل اللي بيربط البحيرة دي بالبحيرات المرة. المرجع الإنجليزي بيسجل إن فيضان سنة 1800 ملّى وادي الطميلات، وخلّى شطوط التمساح تفيض وتزق مية جنوباً للبحيرات المرة على حوالي 14 كيلومتر، وهو نفس الفيضان اللي مقال البحيرة المرة الكبرى بيستخدمه ليشرح ظهورها القصير. بحيرتين، فيضان واحد، وسلسلة مية اتعاد ترتيبها بالغلط زي ما اتعادت بالهندسة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Lake_Timsah"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "A lake on the Suez Canal beside Ismailia.",
-      "ar": "بحيرة على مسار قناة السويس جنب الإسماعيلية.",
+      "en": "A shallow lake at the centre of Ismailia, where the Suez Canal widens into the basin the city was built around in 1863.",
+      "ar": "بحيرة ضحلة في قلب الإسماعيلية، بتوسّع فيها قناة السويس حوض والمدينة اتبنت حواليه سنة 1863.",
       "sources": [
         "https://en.wikipedia.org/wiki/Lake_Timsah",
-        "https://www.sis.gov.eg/Story/172210/Ismailia-Governorate?lang=en-us"
+        "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%AA%D9%85%D8%B3%D8%A7%D8%AD"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Lake_Timsah",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%AA%D9%85%D8%B3%D8%A7%D8%AD"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Treat it as the centre of Ismailia rather than a separate lake: the city grew on its northern bank, the corniche runs along it, and the canal passes through it, so you meet the water while walking the town rather than driving to it. The lake is about 14 square kilometres and most of it is shallow, which is why it reads as a wide flat sheet with the far bank always visible. The beaches are named: The English reference lists several beaches overlooking the lake, the Moslem Youth, Fayrouz, Melaha, Bahary and Taawen beaches plus a few belonging to the Suez Canal Authority, and the Arabic reference gives the same list. That is the practical use of the lake: a calm shallow sheet on the edge of town with public beaches on it, not a swimming destination with a gate.",
+            "ar": "اتعامل معاها كمركز الإسماعيلية مش كبحيرة لوحدها: المدينة كبرت على شطها الشمالي، والكورنيش ماشي عليها، والقناة بتعدي فيها، فإنت بتقابل المية وإنت بتمشي في البلد مش وإنت رايح لها. والبحيرة حوالي 14 كيلومتر مربع وأغلبها ضحل، وعشان كده شكلها صفحة واسعة والشط التاني بيبان على طول. الشواطئ ليها أسامي: المرجع الإنجليزي بيسرد كذا شاطئ بيطل على البحيرة: الشبان المسلمين، وفيروز، والملاحة، والبحري، والتعاون، وكام شاطئ بتاع هيئة قناة السويس، والمرجع العربي بيدي نفس الليستة. وده الاستخدام العملي للبحيرة: صفحة مية ضحلة هادية على طرف البلد وفيها شواطئ عامة، مش وجهة سباحة ليها بوابة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Lake_Timsah",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%AA%D9%85%D8%B3%D8%A7%D8%AD"
+          ]
+        },
+        {
+          "text": {
+            "en": "The salinity is the lake's quiet complication. The English reference records that Timsah is brackish with significant variations in salinity, that decreases were noted as early as 1871 after the canal was built, that the El-Gamil outlet is its principal source of salt water, and that its main source of fresh water was the annual Nile flood until the Aswan High Dam interrupted those flows in 1966, with groundwater making up much of the supply since; it also records that in recent decades freshwater species have been overtaking brackish ones.",
+            "ar": "الملوحة هي تعقيد البحيرة الهادي. المرجع الإنجليزي بيسجل إن التمساح بحيرة قليلة الملوحة وفيها اختلافات كبيرة في النسب، وإن انخفاضات اتلاحظت من سنة 1871 بعد بناء القناة، وإن منفذ الجميل هو المصدر الرئيسي للمية المالحة، وإن مصدرها الرئيسي للمية العذبة كان فيضان النيل السنوي لحد ما السد العالي قطع الفيضان سنة 1966، والمية الجوفية بقت جزء كبير من الإمداد بعد كده؛ وبيسجل كمان إنه في العقود الأخيرة أنواع المية العذبة بقت تغلب الأنواع قليلة الملوحة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Lake_Timsah"
+          ]
+        },
+        {
+          "text": {
+            "en": "The pollution is not a footnote and the copy does not soften it. The Arabic reference records that the lake suffers high levels of water pollution that make its water dangerous to human health and that it has become unfit for swimming, because of untreated sewage, agricultural and industrial discharge carrying pesticides, chemicals and hormones into the canal and the lakes; it records a register of about 20 drains, ten of them into the canal, three into Lake Timsah and seven into the Bitter Lakes and Manzala, and that fish stocks have declined as a result.",
+            "ar": "التلوث مش حاشية والمقال مش بينعّمه. المرجع العربي بيسجل إن البحيرة بتعاني نسب عالية من تلوث المية بتخلي ميتها خطيرة على صحة الإنسان وإنها بقت غير صالحة للسباحة، بسبب صرف صحي وزراعي وصناعي من غير معالجة شايل مبيدات وكيماويات وهرمونات في القناة والبحيرات؛ وبيسجل بيان بحوالي 20 مصرف، عشرة منهم في المجرى الملاحي وتلاتة في بحيرة التمساح وسبعة في البحيرات المرة والمنزلة، وإن الثروة السمكية قلت نتيجة كده."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%AA%D9%85%D8%B3%D8%A7%D8%AD"
+          ]
+        },
+        {
+          "text": {
+            "en": "What the lake produces has been studied rather than assumed. The English reference records a 2002 study of polycyclic aromatic hydrocarbons in fish and shellfish that local people eat from the lake, sampling tilapia, crabs, bivalves, clams and gastropods, and finding that crabs carried significantly higher concentrations of both total and carcinogenic PAHs than other species while clams carried significantly lower levels. The Arabic reference adds that in 2003 several civil groups tried to relieve the lake of pollution, which it calls a significant event for the local community.",
+            "ar": "اللي البحيرة بتنتجه اتدروس مش اتحُسب. المرجع الإنجليزي بيسجل دراسة سنة 2002 على الهيدروكربونات العطرية متعددة الحلقات في الأسماك والمحار اللي الناس المحليين بياكلوه من البحيرة، وأخدت عينات بلطي وسرطانات وذوات صدفتين ومحار وبطنقدميات، ولقت إن السرطانات فيها تركيزات أعلى بكتير من الإجمالي والمسرطن مقارنة بالأنواع التانية وإن المحار فيه مستويات أقل بكتير. والمرجع العربي بيضيف إنه في 2003 كذا هيئة أهلية حاولت تخفف التلوث عن البحيرة، وبيسمي ده حدث مهم للمجتمع المحلي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Lake_Timsah",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%AA%D9%85%D8%B3%D8%A7%D8%AD"
+          ]
+        },
+        {
+          "text": {
+            "en": "The lake is also where the canal becomes a place you can stand beside. The English reference records that the Suez Canal passes through the lake and that the Ismailia section joined it to Lake Manzala in 1862, with the water from Manzala flowing into it, which is why the canal at Ismailia reads as a wide inland basin rather than a ditch. If you are watching ships, this is the stretch where they slow down and where you can see them from a corniche.",
+            "ar": "البحيرة كمان هي المكان اللي القناة بتبقى فيه حاجة تقدر تقف جانبها. المرجع الإنجليزي بيسجل إن قناة السويس بتعدي في البحيرة وإن جزء الإسماعيلية وصلها ببحيرة المنزلة سنة 1862، ومية المنزلة بتصب فيها، وعشان كده القناة عند الإسماعيلية بتتقري كحوض داخلي واسع مش خندق. لو بتتفرج على المراكب، ده الجزء اللي بيهدّوا فيه واللي تقدر تشوفهم منه من الكورنيش."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Lake_Timsah"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then set the expectation: this is a town lake with a health warning on it, not a swimming spot. The Arabic reference says the water is unfit for swimming because of pollution, and the English one describes a shallow brackish basin whose biology has been changed by engineering twice over. Walk the corniche, look at the ships, use the public beaches as places to sit rather than to swim, and treat the water as the reason the city exists rather than as the attraction itself.",
+            "ar": "وبعدين امسك التوقع: دي بحيرة مدينة عليها تحذير صحي، مش مكان سباحة. المرجع العربي بيقول إن المية غير صالحة للسباحة بسبب التلوث، والإنجليزي بيوصف حوض ضحل قليل الملوحة اتغيرت بيولوجيته بالهندسة مرتين. امشي الكورنيش، وبص على المراكب، واستخدم الشواطئ العامة كأماكن قعدة مش سباحة، واتعامل مع المية كسبب وجود المدينة مش كالجاذبية نفسها."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%AA%D9%85%D8%B3%D8%A7%D8%AD",
+            "https://en.wikipedia.org/wiki/Lake_Timsah"
+          ]
+        }
       ]
     },
     "wear": [
@@ -22869,7 +22997,7 @@
         "https://en.wikipedia.org/wiki/Ismailia"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-19",
     "eat": [
       {
         "name": {
@@ -22905,6 +23033,15 @@
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Lake_Timsah": "Lake Timsah, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%AA%D9%85%D8%B3%D8%A7%D8%AD": "بحيرة التمساح, Arabic Wikipedia"
+    },
+    "map": {
+      "lat": 30.56667,
+      "lon": 32.28333,
+      "source": "https://en.wikipedia.org/wiki/Lake_Timsah"
     }
   },
   "great-bitter-lake": {
