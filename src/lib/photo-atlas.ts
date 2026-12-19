@@ -1,4 +1,4 @@
-import{places,itineraries,categoryNames,type Place}from'./data';
+import{places,itineraries,categoryNames,inCategory,type Place}from'./data';
 import{placeIndex,placeArea,governorates,regions,governorateById,eraNames}from'./encyclopedia';
 import{placePhotos}from'./photos';
 const eligible=places.filter(p=>{const photo=placePhotos[p.id];return placeIndex[p.id]?.governorate!=='north-sinai'&&photo&&!photo.contextual&&photo.heroSuitable!==false});
@@ -6,7 +6,7 @@ const eligible=places.filter(p=>{const photo=placePhotos[p.id];return placeIndex
 export const atlasPlaces:Place[]=[];const queues=governorates.map(g=>eligible.filter(p=>placeIndex[p.id]?.governorate===g.id));for(let i=0;queues.some(q=>q[i]);i++)for(const queue of queues)if(queue[i])atlasPlaces.push(queue[i]);
 export const atlasAreas=governorates.filter(g=>atlasPlaces.some(p=>placeIndex[p.id]?.governorate===g.id));
 const normalize=(s:string)=>s.toLowerCase().normalize('NFKD').replace(/[\u064B-\u065F\u0670]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي');
-export function filterAtlas({q='',area='',category='',region='',era='',trip='',day=''}:{q?:string;area?:string;category?:string;region?:string;era?:string;trip?:string;day?:string}={}){const search=normalize(q.trim()),plan=itineraries.find(t=>t.id===trip),planIds=new Set(plan?.days.flatMap((d,i)=>!day||String(i+1)===day?d.places:[])||[]);return atlasPlaces.filter(p=>(!trip||planIds.has(p.id))&&(!region||governorateById(placeIndex[p.id]?.governorate)?.region===region)&&(!area||placeIndex[p.id]?.governorate===area)&&(!category||p.category===category)&&(!era||placeIndex[p.id]?.eras.includes(era))&&normalize([p.name.ar,p.name.en,placeArea(p).name.ar,placeArea(p).name.en].join(' ')).includes(search))}
+export function filterAtlas({q='',area='',category='',region='',era='',trip='',day=''}:{q?:string;area?:string;category?:string;region?:string;era?:string;trip?:string;day?:string}={}){const search=normalize(q.trim()),plan=itineraries.find(t=>t.id===trip),planIds=new Set(plan?.days.flatMap((d,i)=>!day||String(i+1)===day?d.places:[])||[]);return atlasPlaces.filter(p=>(!trip||planIds.has(p.id))&&(!region||governorateById(placeIndex[p.id]?.governorate)?.region===region)&&(!area||placeIndex[p.id]?.governorate===area)&&(!category||inCategory(p,category))&&(!era||placeIndex[p.id]?.eras.includes(era))&&normalize([p.name.ar,p.name.en,placeArea(p).name.ar,placeArea(p).name.en].join(' ')).includes(search))}
 export function atlasPhoto(p:Place){return placePhotos[p.id]}
 
 export const atlasRegions=Object.entries(regions).flatMap(([id,name])=>{const entries=filterAtlas({region:id});return entries.length?[{id,name,count:entries.length,cover:entries[0]}]:[]});
