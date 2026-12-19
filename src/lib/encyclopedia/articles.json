@@ -7165,11 +7165,76 @@
   },
   "marsa-alam": {
     "see": {
-      "ar": "وجهة على ساحل البحر الأحمر في الجنوب، معروفة بالسياحة البحرية.",
-      "en": "A southern Red Sea coastal destination known for marine tourism.",
+      "en": "Take the coast as a line of bays rather than a town. Marsa Alam itself is a small centre with resorts spread north and south of it along the shore, so the trip is chosen by bay, not by street, and the desert park behind the coast is a separate day with its own arrangements. The town lies 274 kilometres south of Hurghada and 134 south of Qusayr, and the airport that made it reachable sits about 34 nautical miles to the north-west.",
+      "ar": "خد الساحل كخط من الخلجان مش كبلد. مرسى علم نفسها مركز صغير والفنادق متوزعة شمالها وجنوبها على الشط، فالمشوار بيتختار بالخليج مش بالشارع، والمحمية الصحراوية ورا الساحل يوم لوحده بترتيباته. والمدينة على 274 كيلومتر جنوب الغردقة و134 جنوب القصير، والمطار اللي خلاها تتوصل على حوالي 34 ميل بحري شمال غرب.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Marsa_Alam",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B3%D9%89_%D8%B9%D9%84%D9%85",
+        "https://www.experienceegypt.eg/en/city/21/marsa-alam-"
+      ],
       "source_urls": [
         "https://en.wikipedia.org/wiki/Marsa_Alam",
-        "https://www.experienceegypt.eg/en/region/13/the-red-sea"
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B3%D9%89_%D8%B9%D9%84%D9%85",
+        "https://www.experienceegypt.eg/en/city/21/marsa-alam-"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Abu Dabbab is the bay most trips are built around, and it is a wildlife visit rather than a beach. The English reference records that visitors there report turtles, dolphins, sharks, crocodilefish and octopuses, and the tourism authority's page describes the same bay as the place to meet the dugong, adding that this is the only remaining population of sea cows in the Red Sea and that mangrove stands sit in the shallow water along the same coast. Both are reports of what people see, not a promise of what you will.",
+            "ar": "أبو دباب هي الخليج اللي معظم المشاوير بتتبني عليه، وهي زيارة حياة بحرية مش يوم شط. المرجع الإنجليزي بيسجل إن الزوار هناك بيشوفوا سلاحف ودلافين وقروش وسمك تمساح وأخطبوطات، وصفحة هيئة السياحة بتوصف نفس الخليج كمكان تشوف فيه الدوجونج، وبتضيف إن دي آخر تجمعات بقر البحر في البحر الأحمر وإن المانجروف واقف في المية الضحلة على نفس الساحل. والاتنين حكاية اللي الناس بتشوفه، مش وعد باللي هتشوفه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Marsa_Alam",
+            "https://www.experienceegypt.eg/en/city/21/marsa-alam-"
+          ]
+        },
+        {
+          "text": {
+            "en": "Wadi El Gemal is the other half of the trip and it is big enough to be its own day. The English reference gives the park about 7,450 square kilometres, with 4,770 of land and 2,100 of sea, 60 kilometres of Red Sea coast, the Wadi El Gemal islands with reefs and seaweed beds, Mount Hamata at the reserve's beginning, and a flowing freshwater source that mixes with seawater to form a low-salinity marsh; it also records the island as holding the second largest population of the sooty falcon. The three parts it lists do not add up to the total it gives, which is noted here rather than corrected.",
+            "ar": "وادي الجمال هو النص التاني من المشوار وهو كبير يكفي يوم لوحده. المرجع الإنجليزي بيدي المحمية حوالي 7,450 كيلومتر مربع، منها 4,770 بر و2,100 بحر، و60 كيلومتر من ساحل البحر الأحمر، وجزر وادي الجمال بشعابها وحشائشها البحرية، وجبل حماطة في بداية المحمية، وعين مية عذبة جارية بتختلط بمية البحر وتعمل مستنقع قليل الملوحة؛ وبيسجل كمان إن الجزيرة فيها تاني أكبر تجمع للصقر الأسحم. والتلات أجزاء اللي بيسردها مش مجموعها الرقم الكلي اللي بيديه، وده متسجل هنا مش مصحح."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Marsa_Alam"
+          ]
+        },
+        {
+          "text": {
+            "en": "The wind is the reason this coast has a second reputation. The English reference records Marsa Alam as a kitesurfing destination and a starting point for desert safaris, which is the honest pairing: the same wind that makes the water rough for a diver makes it right for a kite, and the desert behind the coast is where the safari goes.",
+            "ar": "الريح هي سبب السمعة التانية للساحل ده. المرجع الإنجليزي بيسجل مرسى علم كوجهة كايت سيرفينج ونقطة انطلاق لسفاري الصحرا، وده الربط الأمين: نفس الريح اللي بتخلي المية صعبة على الغواص هي اللي بتخليها مظبوطة للكايت، والصحرا ورا الساحل هي مكان السفاري."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Marsa_Alam"
+          ]
+        },
+        {
+          "text": {
+            "en": "The desert side is not empty and it is not all nature. The English reference puts historic emerald mines near the town and the Temple of Seti I at Khanais, and the Arabic reference puts the Sukari gold operation about 25 kilometres south-west, which means the drive inland passes a working industrial landscape as well as a protected one. Plan those as separate permissions and separate days rather than stops on the way to the beach.",
+            "ar": "ناحية الصحرا مش فاضية ومش كلها طبيعة. المرجع الإنجليزي بيحط مناجم زمرد تاريخية قريب من المدينة ومعبد سيتي الأول في خانايس، والمرجع العربي بيحط منجم السكري على حوالي 25 كيلومتر جنوب غرب، يعني الطريق جوّه بيعدي على مشهد صناعي شغال جنب مشهد محمي. خطط للحاجات دي كتصاريح منفصلة وأيام منفصلة مش وقفات في السكة للشط."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Marsa_Alam",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B3%D9%89_%D8%B9%D9%84%D9%85"
+          ]
+        },
+        {
+          "text": {
+            "en": "The villages are where the coast stops being a resort. Bernice is named for therapeutic tourism, Abu al-Hasan al-Shazli holds Wadi Hamithra, and Abu Ghosoun is the third, all three belonging to the town administratively but not to its economy. If the point of the trip is to see how people live here rather than how they holiday here, this is the direction to go, with the arrangements checked first.",
+            "ar": "القرى هي المكان اللي الساحل بيبطّل فيه فنادق. برنيس معروفة بالسياحة العلاجية، وأبو الحسن الشاذلي فيها وادي حميثرة، وأبو غصون هي التالتة، والتلاتة بيتبعوا المدينة إدارياً مش اقتصادياً. لو الهدف من المشوار تشوف الناس هنا بتعيش إزاي مش بتصيف إزاي، فالدي الاتجاه، مع مراجعة الترتيبات الأول."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B3%D9%89_%D8%B9%D9%84%D9%85"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then decide what kind of coast you want, because the town does not decide it for you. The English reference records the Egyptian Maldives nickname, and the honest reading of it is a marketing line about white sand and clear water, not a description of the place: this is a new resort strip with a working desert behind it, and the parts worth the flight are the ones that were here before the hotels.",
+            "ar": "وبعدين قرر إنت عايز أي نوع من الساحل، لأن البلد مش هتقرر عنك. المرجع الإنجليزي بيسجل اسم المالديف المصرية، والقراءة الأمينة ليه إنه سطر تسويقي عن رمل أبيض ومية صافية، مش وصف للمكان: دي شريط فنادق جديد وراه صحرا شغالة، والأجزاء اللي تستاهل الطيارة هي اللي كانت هنا قبل الفنادق."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Marsa_Alam",
+            "https://www.experienceegypt.eg/en/city/21/marsa-alam-"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -7295,7 +7360,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/HurghadaAP_62463.csv"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-19",
     "map": {
       "lat": 25.06666667,
       "lon": 34.9,
@@ -7318,12 +7383,82 @@
       }
     ],
     "history": {
-      "ar": "دليل محافظة البحر الأحمر بيوصف أصل مرسى علم كقرية صيد صغيرة قبل توسع السياحة. المدينة على الحافة اللي بتقابل فيها الصحراء الشرقية البحر، وحكايتها مرتبطة بالصيد والتعدين وبمجتمعات العبابدة والبشارية في جنوب المحافظة. مع نمو المنتجعات والغطس اتسعت المدينة وجذبت ناس للشغل من مناطق مختلفة في مصر، مع بقاء البيئة البحرية محور مهم لهويتها.",
-      "en": "The Red Sea Governorate guide describes Marsa Alam as a small fishing village before tourism expanded. The town stands where the Eastern Desert meets the sea, and its story connects fishing and mining with the Ababda and Bishariya communities of the southern governorate. Resort and diving development brought growth and workers from elsewhere in Egypt, while the marine environment remained central to its identity.",
-      "source_urls": [
-        "http://www.redsea.gov.eg/t/Marsa%20Alam/HistroyPage.aspx",
+      "en": "A resort town on the southern Red Sea coast that is younger than most of the people who visit it, which is the first thing to know about it. The reason to go is the water and what is behind it: a reef with a dugong and turtles on it, a desert park the size of a small country, and a Bedouin and mining hinterland that was here long before the hotels.",
+      "ar": "بلد سياحية على ساحل البحر الأحمر الجنوبي وأحدث من معظم اللي بيروحوها، ودي أول حاجة تتعرف عليها. وسبب الزيارة هو المية واللي وراها: شعاب فيها دوجونج وسلاحف، ومحمية صحراوية بحجم بلد صغير، وظهير بدوي وتعديني كان هنا قبل الفنادق بكتير. والحكاية كلها إن البلد دي اتبنت في التسعينات، فمعظم اللي فيها جديد، واللي حواليها قديم جداً.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Marsa_Alam",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B3%D9%89_%D8%B9%D9%84%D9%85",
         "https://www.experienceegypt.eg/en/city/21/marsa-alam-"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marsa_Alam",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B3%D9%89_%D8%B9%D9%84%D9%85",
+        "https://www.experienceegypt.eg/en/city/21/marsa-alam-"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The name is descriptive and the site is old, even though the town is not. The English reference gives Marsa Alam as an anchorage mountain and places it on the western shore of the Red Sea in the Red Sea Governorate, with the whole region at the edge of the Eastern Desert. Its own figures for the elevation disagree with each other: the infobox gives 18 metres and the geography section about 60, which is noted here rather than settled.",
+            "ar": "الاسم وصفي والموقع قديم رغم إن البلد جديدة. المرجع الإنجليزي بيدي مرسى علم كمرسى جبل، وبيحطها على الشط الغربي للبحر الأحمر في محافظة البحر الأحمر، والمنطقة كلها على حافة الصحرا الشرقية. وأرقامه للارتفاع متناقضة مع بعضها: الجدول بيدي 18 متر والقسم الجغرافي حوالي 60، وده متسجل هنا مش محسوم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Marsa_Alam"
+          ]
+        },
+        {
+          "text": {
+            "en": "The town itself is a 1990s project. The English reference records that development began in 1995 through investment by the Kuwaiti Al-Kharafi Group, which established the town with its first facilities, resorts and infrastructure, and that growth accelerated when Marsa Alam International Airport opened in 2003; it also records the nickname the marketing gave the place, the Egyptian Maldives. The Arabic reference fills in the airport: work began in March 1999, commercial flights from 1 October 2001, the official opening in October 2003 with a capacity of 600 passengers an hour, built to serve 120 kilometres of coast from Qusayr to Marsa Alam, 34 nautical miles north-west of the town and 210 kilometres south of Hurghada, run by the Kuwaiti group's airport company on a build-operate-transfer basis.",
+            "ar": "البلد نفسها مشروع تسعينات. المرجع الإنجليزي بيسجل إن التطوير بدأ سنة 1995 باستثمارات مجموعة الخرافي الكويتية، اللي أسست البلد وأول مرافقها وفنادقها وبنيتها، وإن النمو اتسارع لما مطار مرسى علم الدولي اتفتح سنة 2003؛ وبيسجل كمان الاسم الدعائي اللي اتنشر، المالديف المصرية. والمرجع العربي بيكمل المطار: الشغل بدأ في مارس 1999، ورحلات تجارية من 1 أكتوبر 2001، والافتتاح الرسمي في أكتوبر 2003 بسعة 600 راكب في الساعة، واتبنى ليخدم 120 كيلومتر من الساحل من القصير لمرسى علم، وعلى 34 ميل بحري شمال غرب المدينة و210 كيلومتر جنوب الغردقة، وبتديره شركة المطارات التابعة للمجموعة الكويتية بنظام البناء والتشغيل ونقل الملكية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Marsa_Alam",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B3%D9%89_%D8%B9%D9%84%D9%85"
+          ]
+        },
+        {
+          "text": {
+            "en": "The people who were here first are the reason the hinterland reads the way it does. The Arabic reference names the Ababda and the Bishariya as the original population, long settled in the Eastern Desert and merged with the Arabs after the Islamic conquest, speaking Arabic alongside their own Bedouin language, and records that most residents live by fishing, herding, mining or tourism. The English reference does not carry that section at all, so it is given here as the Arabic reference has it.",
+            "ar": "الناس اللي كانوا هنا الأول هم سبب شكل الظهير. المرجع العربي بسمي العبابدة والبشارية كسكان أصليين، قاطنين الصحرا الشرقية من زمن بعيد واندمجوا مع العرب بعد الفتح الإسلامي، وبيتكلموا عربي جنب لغتهم البدوية، وبيسجل إن أغلب السكان عايشين من الصيد أو الرعي أو المناجم أو السياحة. والمرجع الإنجليزي مش شايل القسم ده خالص، فهو مكتوب هنا زي ما المرجع العربي بيقوله."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B3%D9%89_%D8%B9%D9%84%D9%85"
+          ]
+        },
+        {
+          "text": {
+            "en": "The desert behind the coast is a mining country and it is still working. The Arabic reference places the Sukari mine among the ten largest gold producers in the world, about 25 kilometres south-west of the town, with a 160 square kilometre concession, a company formed in May 2005 and a full complex including a gold bullion plant built with about 420 million dollars of Australian investment. The English reference adds the older layer: historic emerald mines near the town, and the Temple of Seti I at Khanais.",
+            "ar": "الصحرا ورا الساحل بلد تعدين ولسه شغالة. المرجع العربي بيحط منجم السكري ضمن أكبر عشر منتجين للذهب في العالم، على حوالي 25 كيلومتر جنوب غرب المدينة، بامتياز 160 كيلومتر مربع، وشركة اتأسست في مايو 2005، ومجمع كامل فيه مصنع لسبائك الذهب باستثمارات أسترالية حوالي 420 مليون دولار. والمرجع الإنجليزي بيضيف الطبقة الأقدم: مناجم زمرد تاريخية قريب من المدينة، ومعبد سيتي الأول في خانايس."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B3%D9%89_%D8%B9%D9%84%D9%85",
+            "https://en.wikipedia.org/wiki/Marsa_Alam"
+          ]
+        },
+        {
+          "text": {
+            "en": "The numbers do not agree and the disagreement is worth stating rather than picking a winner. The English reference gives the town an area of 14,184 square kilometres in its infobox and the region 38,433 in its geography section, while the Arabic reference gives 38,433; on population it gives 9,001 for 2021 in the infobox and about 11,497 in the text, while the Arabic infobox gives 5,583 for 2024. All of those are in this article as their sources state them.",
+            "ar": "الأرقام مش متفق عليها والخلاف يستاهل يتقال بدل ما نختار واحد. المرجع الإنجليزي بيدي المدينة مساحة 14,184 كيلومتر مربع في الجدول والمنطقة 38,433 في القسم الجغرافي، والمرجع العربي بيدي 38,433؛ وفي السكان بيدي 9,001 لسنة 2021 في الجدول وحوالي 11,497 في النص، والجدول العربي بيدي 5,583 لسنة 2024. وكل الأرقام دي في المقال زي ما مصادرها قالتها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Marsa_Alam",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B3%D9%89_%D8%B9%D9%84%D9%85"
+          ]
+        },
+        {
+          "text": {
+            "en": "Three villages belong to the town and each one is a different kind of trip. The Arabic reference names them: Bernice, known as a place for therapeutic tourism; Abu al-Hasan al-Shazli, where Wadi Hamithra lies; and Abu Ghosoun. That is the shape of the hinterland: a coast of resorts, and behind it villages with their own reasons for existing, none of them a suburb of the resort strip.",
+            "ar": "تلات قرى بتتبع المدينة وكل واحدة مشوار مختلف. المرجع العربي بسميهم: برنيس، المعروفة كمكان للسياحة العلاجية؛ وأبو الحسن الشاذلي، وفيها وادي حميثرة؛ وأبو غصون. وده شكل الظهير: ساحل فنادق، وراه قرى ليها أسبابها في الوجود، ومفيش واحدة منهم ضاحية لشريط الفنادق."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B3%D9%89_%D8%B9%D9%84%D9%85"
+          ]
+        }
       ]
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Marsa_Alam": "Marsa Alam, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B3%D9%89_%D8%B9%D9%84%D9%85": "مرسى علم, Arabic Wikipedia",
+      "https://www.experienceegypt.eg/en/city/21/marsa-alam-": "Experience Egypt, Marsa Alam"
     }
   },
   "wadi-el-gemal-national-park": {
