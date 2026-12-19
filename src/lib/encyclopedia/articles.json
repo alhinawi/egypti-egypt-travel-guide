@@ -7491,11 +7491,91 @@
   },
   "ras-muhammad-national-park": {
     "see": {
-      "ar": "محمية بحرية وساحلية عند الطرف الجنوبي من سينا.",
-      "en": "A protected coastal and marine landscape at the southern end of Sinai.",
+      "en": "Treat it as a park with three separate visits inside it: the reef and the wall on the sea side, the mangrove channel and the cracks on the land side, and the desert interior that almost nobody walks. People stay in Sharm el-Sheikh and drive down, about 12 kilometres, so the day is a return trip rather than a stay, and the boat and the shore are two different days.",
+      "ar": "اتعامل معاها كمحمية فيها تلات زيارات منفصلة: الشعب والحيطة من ناحية البحر، وقناة المانجروف والشقوق من ناحية البر، والصحرا اللي في النص ومحدش تقريباً بيمشي فيها. الناس بتقعد في شرم الشيخ وبتنزل بالعربية حوالي 12 كيلومتر، فاليوم مشوار رايح جاي مش إقامة، والبوت والشط يومين مختلفين.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%B1%D8%A3%D8%B3_%D9%85%D8%AD%D9%85%D8%AF",
+        "https://sis.gov.eg/Story/1051/Ras-Mohamed--Park?lang=en-us",
+        "https://www.experienceegypt.eg/en/city/16/sharm-al-sheikh"
+      ],
       "source_urls": [
         "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%B1%D8%A3%D8%B3_%D9%85%D8%AD%D9%85%D8%AF",
+        "https://sis.gov.eg/Story/1051/Ras-Mohamed--Park?lang=en-us",
         "https://www.experienceegypt.eg/en/city/16/sharm-al-sheikh"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Get the distance right before anything else. The park is about 12 kilometres from Sharm el-Sheikh, and both the English and the Arabic references give that figure; the state information service frames the whole strip as the Red Sea Riviera. Nobody lives in the park, so the day is built from the town: you drive down, you go in, and you come back, and the boat trips and the shore visits are separate arrangements.",
+            "ar": "ظبط المسافة قبل أي حاجة. المحمية على حوالي 12 كيلومتر من شرم الشيخ، والمرجع الإنجليزي والعربي بيدوا الرقم ده؛ وجهاز الاستعلامات بيأطر الشريط كله كالريفييرا بتاعة البحر الأحمر. ومحدش ساكن في المحمية، فاليوم مبني من البلد: بتنزل بالعربية، وبتدخل، وبترجع، ورحلات البوت والزيارات من الشط ترتيبات مختلفة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%B1%D8%A3%D8%B3_%D9%85%D8%AD%D9%85%D8%AF",
+            "https://sis.gov.eg/Story/1051/Ras-Mohamed--Park?lang=en-us"
+          ]
+        },
+        {
+          "text": {
+            "en": "The reef is the main event and it is not one reef. The English reference describes fringing coral along the coast around the headland, more than 220 coral species with 125 of them soft coral, and a reef belt that in places on the western coast runs 8 to 9 kilometres wide. The Arabic reference describes the eastern edge of the peninsula as a rock wall dropping into the gulf water where the coral grows, and the coral surrounding the headland on all its sea sides.",
+            "ar": "الشعب هي الحدث الأساسي وهي مش شعبة واحدة. المرجع الإنجليزي بيوصف شعاب هامشية على الساحل حوالين الراس، وأكتر من 220 نوع مرجان منهم 125 نوع طري، وحزام شعاب في بعض الأماكن على الساحل الغربي بيوصل عرضه من 8 إلى 9 كيلومتر. والمرجع العربي بيوصف الحافة الشرقية للراس كحيطة صخرية بتنزل في مية الخليج وفيها المرجان، والمرجان بيحيط بالراس من كل نواحيه البحرية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%B1%D8%A3%D8%B3_%D9%85%D8%AD%D9%85%D8%AF"
+          ]
+        },
+        {
+          "text": {
+            "en": "The dive sites have names and they are not interchangeable. The English reference lists Shark Reef and Yolanda Reef as the hotspots, with South Bereika, Marsa Ghozlani, Old Quay and Shark Observatory as the other reef sites, and it places the wreck of the SS Thistlegorm offshore from Ras Muhammad as a separate dive. The Arabic reference gives Marsa Bareika and Marsa Ghozlani as the two small inlets, the second one across from the visitors centre.",
+            "ar": "مواقع الغوص ليها أسامي ومش بدايل لبعضها. المرجع الإنجليزي بيسجل شارك ريف ويولاندا ريف كأشهرهم، ومعاهم ساوث بريكا ومرسى غزلاني والأولد كي وشارك أوبزرفاتوري كمواقع شعاب تانية، وبيحط حطام سفينة ثيستلجورم في البحر قدام راس محمد كغوصة منفصلة. والمرجع العربي بيدي مرسى بريكا ومرسى غزلاني كالخليجين الصغيرين، والتاني قصاد سنتر الزوار."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%B1%D8%A3%D8%B3_%D9%85%D8%AD%D9%85%D8%AF"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mangrove channel is the land-side counterpart and its length is given two ways. The English reference describes about 0.9 hectares of mangrove forest over a shallow channel 1.16 kilometres long at the southernmost end of the peninsula; the Arabic reference describes the mangrove channel separating the peninsula from the island of al-Ba'ira and gives its length as about 250 metres. Both figures are here as their sources have them.",
+            "ar": "قناة المانجروف هي النظير البري وطولها متقال بطريقتين. المرجع الإنجليزي بيوصف حوالي 0.9 هكتار من المانجروف على قناة ضحلة طولها 1.16 كيلومتر في أقصى جنوب الراس؛ والمرجع العربي بيوصف قناة المانجروف اللي بتفصل الراس عن جزيرة البعيرة وبيقول طولها حوالي 250 متر. والرقمين مكتوبين زي ما مصادرهم قالتهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%B1%D8%A3%D8%B3_%D9%85%D8%AD%D9%85%D8%AF"
+          ]
+        },
+        {
+          "text": {
+            "en": "The wildlife is counted, and the numbers are worth having because they explain why the place is protected. The English reference gives more than 1,000 species of fish, 40 of starfish, 25 of sea urchins, more than 100 of molluscs and 150 of crustaceans, with green and hawksbill turtles appearing regularly, and acacia and doum palms around the wadi mouths; the Arabic reference adds the Nubian ibex in the mountains, small mammals, reptiles and insects that only show at night, and herons and gulls.",
+            "ar": "الحياة البرية معدودة، والأرقام تستاهل تتحفظ لأنها بتشرح سبب الحماية. المرجع الإنجليزي بيدي أكتر من 1000 نوع سمك، و40 نوع نجمة بحر، و25 نوع قنفد بحر، وأكتر من 100 نوع رخوي، و150 نوع قشري، والسلاحف الخضرا وصقرية المنقار بتبان بانتظام، والسنط والنخيل الدوم حوالين أفواه الوديان؛ والمرجع العربي بيضيف الوعل النوبي في الجبال، والثدييات الصغيرة والزواحف والحشرات اللي مبتظهرش غير بالليل، والبلشونات والنوارس."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%B1%D8%A3%D8%B3_%D9%85%D8%AD%D9%85%D8%AF"
+          ]
+        },
+        {
+          "text": {
+            "en": "The birds are the reason the park is a bottleneck rather than only a reef. The state information service records that Ras Mohammed is important as a bottleneck for migratory soaring birds, and that the majority of the world population of white stork passes through the area. That is a seasonal event and it is not the same trip as a reef day.",
+            "ar": "الطيور هي سبب إن المحمية عنق زجاجة مش شعاب بس. جهاز الاستعلامات بيسجل إن راس محمد مهمة كعنق زجاجة للطيور المهاجرة اللي بتطير عالي، وإن أغلبية تعداد اللقلق الأبيض في العالم بيعدي على المنطقة. وده حدث موسمي ومش نفس اليوم اللي بيتعمل للشعب."
+          },
+          "source_urls": [
+            "https://sis.gov.eg/Story/1051/Ras-Mohamed--Park?lang=en-us"
+          ]
+        },
+        {
+          "text": {
+            "en": "The desert interior is the part that gets skipped. The English reference lists mountains and wadis, gravel and coastal mud plains and sand dunes, and the Arabic reference adds fossils in the rock and the salt marshes and mud flats among the habitats the reserve was declared for. Walking it needs a guide and a permit arrangement rather than a wander from the car park, so it belongs in the plan as its own half day.",
+            "ar": "جوّه الصحرا هو الجزء اللي بيتخطى. المرجع الإنجليزي بيسجل جبال ووديان وسهول حصى وطين ساحلي وكثبان رمل، والمرجع العربي بيضيف متحجرات في الصخر والسبخات والسهول الطينية ضمن البيئات اللي المحمية اتعملت عشانها. والمشي فيها محتاج مرشد وترتيب تصريح مش خروجة من باركينج العربية، فهو بياخد نص يوم لوحده في الخطة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%B1%D8%A3%D8%B3_%D9%85%D8%AD%D9%85%D8%AF"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -7622,7 +7702,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/SharmElSheikhAP_62460.csv"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-19",
     "map": {
       "lat": 27.7694,
       "lon": 34.2097,
@@ -7645,11 +7725,85 @@
       }
     ],
     "history": {
-      "en": "Ras Muhammad became a protected marine reserve in 1983. Its conservation history concerns the protection of reefs, wildlife and coastal habitats from damaging activities and expanding development. It is a natural-heritage story rather than an archaeological monument.",
-      "ar": "رأس محمد بقت محمية بحرية سنة 1983. تاريخ حمايتها مرتبط بالحفاظ على الشعاب والكائنات والبيئات الساحلية من الأنشطة الضارة والتوسع العمراني. دي حكاية تراث طبيعي، مش أثر معماري.",
+      "en": "A headland where the two gulfs meet, and the reason it is protected is the reef rather than the rock. It is the southern tip of Sinai, the last piece of Egypt before the sea opens, and what makes it worth the drive from Sharm is that the same small area holds a coral wall, a mangrove channel, a desert with ibex in it and the fault lines of three plates.",
+      "ar": "راس داخل البحر الخليجين بيتقابلوا عنده، وسبب حمايته هو الشعب مش الصخر. هو طرف سينا الجنوبي، آخر حتة في مصر قبل ما البحر يتفتح، واللي يخليه يستاهل المشوار من شرم إن نفس المساحة الصغيرة فيها حيطة شعاب وقناة مانجروف وصحرا فيها وعل و خطوط صدوع تلات صفايح. والحكاية كلها في إنه اتحمي قبل ما السياحة توصل، عشان الصيد بالديناميت كان بيكسر الشعب.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park"
+        "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%B1%D8%A3%D8%B3_%D9%85%D8%AD%D9%85%D8%AF",
+        "https://sis.gov.eg/Story/1051/Ras-Mohamed--Park?lang=en-us",
+        "https://www.experienceegypt.eg/en/city/16/sharm-al-sheikh"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%B1%D8%A3%D8%B3_%D9%85%D8%AD%D9%85%D8%AF",
+        "https://sis.gov.eg/Story/1051/Ras-Mohamed--Park?lang=en-us",
+        "https://www.experienceegypt.eg/en/city/16/sharm-al-sheikh"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start with what the name is. The English reference gives it as the Cape of Muhammad, with ras meaning headland, and records the story that the name came about because the cliff's contour looks like the profile of a bearded man's face, the hard horizontal strata forming the nose and the chin. The state information service describes the same ground plainly as the headland at the southernmost tip of the Sinai Peninsula, overlooking the meeting of the Gulf of Suez and the Gulf of Aqaba.",
+            "ar": "ابدأ بالاسم. المرجع الإنجليزي بيديه راس محمد، والراس معناها لسان داخل في البحر، وبيسجل الحكاية إن الاسم جه لأن كونتور الجرف شبه بروفايل وش راجل بلحية، والطبقات الأفقية الصلبة عاملة المناخر والدقن. وجهاز الاستعلامات بوصف نفس الأرض ببساطة كالراس اللي في أقصى طرف جنوب سينا، بيطل على التقاء خليج السويس وخليج العقبة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park",
+            "https://sis.gov.eg/Story/1051/Ras-Mohamed--Park?lang=en-us"
+          ]
+        },
+        {
+          "text": {
+            "en": "The place had a Greek name before it had an Arabic one. The English reference records that the promontory was known in antiquity as Poseidion, which indicates a shrine to Poseidon stood there. Nothing of it is described as standing, so the copy carries the name and not a ruin.",
+            "ar": "المكان كان ليه اسم يوناني قبل الاسم العربي. المرجع الإنجليزي بيسجل إن الراس كان معروف في العصور القديمة باسم بوسيديون، وده بيدل على إن معبد لبوسيدون كان هناك. ومفيش وصف لأي جزء منه واقف، فالمقال شايل الاسم مش الأطلال."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park"
+          ]
+        },
+        {
+          "text": {
+            "en": "The protection came out of damage rather than planning. The English reference records that when Sinai was returned to Egypt the area was declared protected from fishing and other human activity, and that some of those fishing methods, dynamite and knives among them, were damaging the coral and the fish. In 1983 the Egyptian Environmental Affairs Agency established it as a marine reserve for marine and terrestrial wildlife, and the reference adds a second purpose: protecting the coast against urban sprawl from Sharm el-Sheikh. The state information service gives the same year and the same agency.",
+            "ar": "الحماية جت من خراب مش من تخطيط. المرجع الإنجليزي بيسجل إنه لما سينا رجعت لمصر المنطقة اتعملت محمية من الصيد وغيره من أنشطة البشر، وإن بعض طرق الصيد دي، الديناميت والسكاكين منها، كانت بتكسر الشعب والسمك. وفي سنة 1983 جهاز شئون البيئة عملها محمية بحرية للحياة البرية والبحرية، والمرجع بيضيف سبب تاني: حماية الساحل من الزحف العمراني من ناحية شرم الشيخ. وجهاز الاستعلامات بيدي نفس السنة ونفس الجهاز."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park",
+            "https://sis.gov.eg/Story/1051/Ras-Mohamed--Park?lang=en-us"
+          ]
+        },
+        {
+          "text": {
+            "en": "The size is given in two layers by both official pages. The English reference puts the park at 480 square kilometres, split into 135 of land and 345 of water; the state information service gives the same 480 total, calls it a marine reserve managed by the Egyptian Environmental Affairs Agency, and describes the boundaries as running from a point opposite the Qad Ibn Haddan lighthouse to the southern boundary of the Nabq protected area, naming the Gulf of Suez at both ends of that line, which the other sources do not do.",
+            "ar": "المساحة متقالة على مستويين في الصفحتين الرسميتين. المرجع الإنجليزي بيدي المحمية 480 كيلومتر مربع، متقسمة 135 بر و345 مية؛ وجهاز الاستعلامات بيدي نفس رقم 480، وبيسميها محمية بحرية بيديرها جهاز شئون البيئة، وبيوصف الحدود إنها من نقطة قصاد فنار قاد ابن حدان لحد الحد الجنوبي لمحمية نبق، وبيسمي خليج السويس في طرفي الخط ده، والمراجع التانية مش بتعمل كده."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park",
+            "https://sis.gov.eg/Story/1051/Ras-Mohamed--Park?lang=en-us"
+          ]
+        },
+        {
+          "text": {
+            "en": "The park used to be bigger. The English reference records that the two islands of Tiran and Sanafir were part of it until sovereignty over them was ceded to Saudi Arabia, which is why the park's water area is the figure it is now rather than the one older maps show.",
+            "ar": "المحمية كانت أكبر. المرجع الإنجليزي بيسجل إن جزيرتي تيران وصنافير كانوا جزء منها لحد ما السيادة عليهم اتنقلت للسعودية، وعشان كده مساحة المية فيها بقت الرقم الحالي مش اللي في الخرايط القديمة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park"
+          ]
+        },
+        {
+          "text": {
+            "en": "The geology is the reason the diving is what it is. The English reference places the park at the junction of the Arabian plate, the African plate and the Sinai subplate, and ties the recent seismicity to the north-east motion of the Sinai subplate, which also opened the underwater caves divers use. It records cracks in the land near the mangrove, about 150 metres inland, one of them roughly 40 metres long and 0.2 to 1.5 metres wide, with pools inside them some deeper than 14 metres.",
+            "ar": "الجيولوجيا هي سبب إن الغوص هنا بالشكل ده. المرجع الإنجليزي بيحط المحمية عند التقاء الصفيحة العربية والأفريقية وصفيحة سينا الفرعية، وبيربط النشاط الزلزالي الحديث بحركة صفيحة سينا الفرعية ناحية الشمال الشرقي، وهي نفسها اللي فتحت الكهوف المية اللي الغواصين بيستخدموها. وبيسجل شقوق في الأرض جنب المانجروف، على حوالي 150 متر جوّه، واحد منهم طوله حوالي 40 متر وعرضه من 0.2 إلى 1.5 متر، وجوّاهم برك بعضها أعمق من 14 متر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park"
+          ]
+        }
       ]
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park": "Ras Muhammad National Park, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%B1%D8%A3%D8%B3_%D9%85%D8%AD%D9%85%D8%AF": "محمية رأس محمد, Arabic Wikipedia",
+      "https://sis.gov.eg/Story/1051/Ras-Mohamed--Park?lang=en-us": "State Information Service, Ras Mohamed Park",
+      "https://www.experienceegypt.eg/en/city/16/sharm-al-sheikh": "Experience Egypt, Sharm El Sheikh"
     }
   },
   "dahab": {
