@@ -76,5 +76,5 @@ test('the hero blurb matches the see lead in the red-sea profile',async()=>{
 });
 
 test('reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-18');
+  assert.equal(a.reviewedAt,'2026-12-19');
 });
