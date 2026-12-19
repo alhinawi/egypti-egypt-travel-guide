@@ -18756,11 +18756,67 @@
   },
   "bilbeis": {
     "see": {
-      "en": "A historic town in the southern part of Sharqia.",
-      "ar": "مدينة تاريخية في جنوب محافظة الشرقية.",
+      "en": "Treat it as a Delta town with one very old mosque and a military present, not as an archaeological site. It sits about 20 kilometres from 10th of Ramadan and 20 from Zagazig, roughly 50 from Cairo, so it works as a half day from any of them rather than a destination of its own. The town is small in area and dense in people, and the fields start at its edge, which is the shape of the visit: a walk, a mosque, and the plain around it.",
+      "ar": "اتعامل معاها كبلد في الدلتا فيها جامع قديم جداً وحضور عسكري، مش كموقع أثري. هي على حوالي 20 كيلومتر من العاشر من رمضان و20 من الزقازيق، وحوالي 50 من القاهرة، فتنفع نص يوم من أي واحدة فيهم مش وجهة لوحدها. والبلد صغيرة المساحة وكثيفة السكان، والزرع بيبدأ من طرفها، وده شكل الزيارة: مشي، وجامع، والسهل حواليها.",
       "sources": [
         "https://en.wikipedia.org/wiki/Bilbeis",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%A8%D9%8A%D8%B3",
         "https://www.sis.gov.eg/Story/68564?lang=en-us"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Bilbeis",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%A8%D9%8A%D8%B3",
+        "https://www.sis.gov.eg/Story/68564?lang=en-us"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The mosque is the one thing to build the visit around. The English reference records the Sadat Quraish Mosque as built in 640 and counted among Egypt's earliest, and lists the Amir al-Gish Mosque and the Great Mosque in Kesaria alongside it, with the Coptic church of St George as the town's other old place of worship. A town this size holding a mosque from the year of the conquest is the reason to stop here rather than pass through.",
+            "ar": "الجامع هو الحاجة اللي تتبني عليها الزيارة. المرجع الإنجليزي بيسجل جامع سادات قريش إنه اتبنى سنة 640 وبيتعد من أقدم جوامع مصر، وبيسرد معاه جامع أمير الجيش والجامع الكبير في القيسارية، وكنيسة مار جرجس القبطية كأقدم مكان عبادة تاني في البلد. بلد بالحجم ده فيها جامع من سنة الفتح هو سبب إنك تقف هنا مش تعدي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bilbeis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The town is also a military address and that is visible. The English reference records the Egyptian Air Force Academy complex in the town, with the largest public school in Al-Zafer inside it; the Arabic reference describes the strategic role after 1967 as the first defence point, names the air academy and the air units and airports that took part in the October 1973 war, and places the commando headquarters at the village of Inshas in the same markaz and paratroop units on the town's edges. Expect checkpoints and installations rather than a monument trail, and photograph accordingly.",
+            "ar": "البلد كمان عنوان عسكري وده ظاهر. المرجع الإنجليزي بيسجل مجمع الكلية الجوية المصرية في البلد، ومعاه أكبر مدرسة حكومية في الحي؛ والمرجع العربي بيوصف الدور الاستراتيجي بعد 1967 كنقطة الدفاع الأولى، وبسمي الكلية الجوية والوحدات والمطارات اللي شاركت في حرب أكتوبر 1973، وبيحط مقر قوات الصاعقة في قرية إنشاص في نفس المركز وقوات المظلات على أطراف البلد. استنى كمائن ومنشآت مش مسار آثار، وصوّر على الأساس ده."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bilbeis",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%A8%D9%8A%D8%B3"
+          ]
+        },
+        {
+          "text": {
+            "en": "The fields and the factories are the town's actual economy and they explain its shape. The Arabic reference describes Bilbeis as the closest city to 10th of Ramadan and the source of most of that industrial city's labour, with the markaz bordered by Zagazig and Abu Hammad to the north, Minshat al-Suq, Minya al-Qamh and Abu Hammad to the west, Qalyubia to the south and Ismailia to the east. That is why the town is dense and why its edge is farmland rather than desert.",
+            "ar": "الزرع والمصانع هي اقتصاد البلد الحقيقي وبيشرحوا شكله. المرجع العربي بيوصف بلبيس كأقرب مدينة للعاشر من رمضان ومصدر معظم عمالة المدينة الصناعية دي، والمركز بيحده من الشمال الزقازيق وأبو حماد، ومن الغرب مشتول السوق ومنيا القمح وأبو حماد، ومن الجنوب القليوبية، ومن الشرق الإسماعيلية. وعشان كده البلد كثيفة وطرفها زرع مش صحرا."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%A8%D9%8A%D8%B3"
+          ]
+        },
+        {
+          "text": {
+            "en": "Two small places carry the stories and both are worth asking about locally. The Arabic reference puts Armanusa in the Qaysariya, the same quarter the English reference names as the site of the Great Mosque, and it records that Zaynab bint Ali passed through Bilbeis with Fatima and Sukayna, the daughters of her brother al-Husayn, on their way from Medina to Egypt, staying at al-Abasa, which then belonged to Bilbeis, before going on to Fustat. Those are names to ask for in the town, not sights with signs.",
+            "ar": "مكانين صغيرين شايلين الحكايات والاتنين يستاهلوا تسأل عليهم في البلد. المرجع العربي بيحط آرمانوسة في القيسارية، نفس الحتة اللي المرجع الإنجليزي بيسميها مكان الجامع الكبير، وبيسجل إن السيدة زينب بنت علي عدت ببلبيس ومعاها فاطمة وسكينة بنات أخوها الحسين، وهم في طريقهم من المدينة لمصر، ونزلوا في العباسة اللي كانت وقتها بتتبع بلبيس، قبل ما يكملوا للفسطاط. دي أسامي تسأل عليها في البلد، مش مزارات ليها لوحات."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%A8%D9%8A%D8%B3",
+            "https://en.wikipedia.org/wiki/Bilbeis"
+          ]
+        },
+        {
+          "text": {
+            "en": "Set the expectation before the trip: this is a working Delta town, not a site with a gate. The visit is a walk to the old mosque, a look at the streets around it, and the fields at the edge, and the rest of the day belongs to Zagazig or 10th of Ramadan rather than to Bilbeis. Both references describe a town that has been a gate and a garrison for most of its life, and the honest way to see it is as exactly that.",
+            "ar": "ظبط التوقع قبل المشوار: دي بلد شغالة في الدلتا مش موقع ليه بوابة. الزيارة مشي للجامع القديم، وبصة على الشوارع اللي حواليه، والزرع على الطرف، وباقي اليوم للزقازيق أو العاشر من رمضان مش لبلبيس. المرجعين بيوصفوا بلد كانت بوابة وحامية معظم عمرها، والطريقة الأمينة إنك تشوفها كده بالظبط."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bilbeis",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%A8%D9%8A%D8%B3"
+          ]
+        }
       ]
     },
     "wear": [
@@ -18798,12 +18854,91 @@
         "https://en.wikipedia.org/wiki/Zagazig"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-19",
     "history": {
-      "en": "Bilbeis stood on routes approaching the Delta from the east. It was a bishopric in late antiquity and became involved in the military contests over Egypt during the twelfth century. These layers explain its role as more than a modern commuter town.",
-      "ar": "بلبيس كانت على طرق الدخول للدلتا من الشرق. كانت مقر أسقفية في أواخر العصور القديمة، ودخلت في الصراعات العسكرية على مصر في القرن الاتناشر. الطبقات دي بتوضح دورها الأقدم من كونها مدينة حديثة قريبة من القاهرة.",
+      "en": "A Delta town on the road from the east that has been the gate of Egypt for a very long time, which is the reason it has a history out of proportion to its size. The reason to go is that the layers are ordinary and still in use: a mosque from the first years of the Arab conquest, a town that was besieged by Crusaders and rebuilt by Napoleon, and a working market town that feeds the factories next door.",
+      "ar": "بلد في الدلتا على الطريق الجاي من الشرق وكانت بوابة مصر لزمن طويل، وعشان كده تاريخها أكبر من حجمها. وسبب الزيارة إن الطبقات عادية ولسه مستخدمة: جامع من أول سنين الفتح العربي، وبلد اتحاصرت على إيد الصليبيين واتعادت تحصيناتها على إيد نابليون، وبلد سوق شغالة بتغذي مصانع جنبها. والحكاية كلها إن كل اللي عدى على مصر من الشرق عدى من هنا الأول.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Bilbeis"
+        "https://en.wikipedia.org/wiki/Bilbeis",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%A8%D9%8A%D8%B3",
+        "https://www.sis.gov.eg/Story/68564?lang=en-us"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Bilbeis",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%A8%D9%8A%D8%B3",
+        "https://www.sis.gov.eg/Story/68564?lang=en-us"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start with where it is, because the position is the whole history. The English reference describes Bilbeis as an ancient fortress city on the eastern edge of the southern Nile Delta, 20 kilometres from 10th of Ramadan and roughly 50 from Cairo, and the Arabic reference adds that it is the closest city to 10th of Ramadan and that it supplies that city's factories with most of their labour, 20 kilometres from Zagazig as well. The nickname both use is the eastern gate of Egypt.",
+            "ar": "ابدأ بمكانها، لأن الموقع هو التاريخ كله. المرجع الإنجليزي بيوصف بلبيس كمدينة حصن قديمة على الحافة الشرقية من جنوب دلتا النيل، على 20 كيلومتر من العاشر من رمضان وحوالي 50 من القاهرة، والمرجع العربي بيضيف إنها أقرب مدينة للعاشر من رمضان وإنها بتوفر لمصانعها معظم العمالة، وعلى 20 كيلومتر من الزقازيق كمان. واللقب اللي الاتنين بيستخدموه هو بوابة مصر الشرقية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bilbeis",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%A8%D9%8A%D8%B3"
+          ]
+        },
+        {
+          "text": {
+            "en": "The oldest layers are not buildings but names and claims. The Arabic reference traces the town to Pharaonic times, when Sharqia was the twelfth nome of Lower Egypt and, it says, the capital of the whole country at that point; the English reference gives the Greek and Coptic layer, Phelbes, a bishopric in the Roman province of Augustamnica Secunda, which it marks as needing a source, and a Latin Catholic titular see restored in 1933. It also records the Coptic tradition that Bilbeis was one of the stopping places of the Holy Family on the flight into Egypt.",
+            "ar": "أقدم الطبقات مش مباين لكن أسامي وكلام. المرجع العربي بيرجع البلد لعهد المصريين القدماء، لما كانت الشرقية المقاطعة الاتناشر من مقاطعات الوجه البحري و، زي ما بيقول، عاصمة مصر كلها وقتها؛ والمرجع الإنجليزي بيدي الطبقة اليونانية والقبطية، فيلبس، أسقفية في ولاية أوغستامنيكا سيكوندا الرومانية، وبيعلّم عليها إنها محتاجة مصدر، ومقر أسقفي لاتيني اتعمل تاني سنة 1933. وبيسجل كمان التقليد القبطي إن بلبيس كانت من محطات العيلة المقدسة في رحلة الهروب لمصر."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%A8%D9%8A%D8%B3",
+            "https://en.wikipedia.org/wiki/Bilbeis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The conquest is the event that made the town a name. The English reference records that Bilbeis was conquered in 640 by the Arabs, with Amr ibn al-As besieging and taking it from a Byzantine general called al-Ardubun, and that a mosque in the town, Sadat Quraish, was built in that same year and is counted among Egypt's earliest. The story of Armanusa, daughter of Muqawqis, is given by the English reference as a Muslim legend attached to the town; the Arabic reference tells it as her staying in the Qaysariya on her way to be married to Constantine, and Amr ibn al-As handing her back to her father with all her property to win him over.",
+            "ar": "الفتح هو الحدث اللي خلّى للبلد اسم. المرجع الإنجليزي بيسجل إن بلبيس اتفتحت سنة 640 على إيد العرب، وعمرو بن العاص حاصرها وخدها من قائد بيزنطي اسمه الأردبون، وإن جامع في البلد، جامع سادات قريش، اتبنى في نفس السنة وبيتعد من أقدم جوامع مصر. وحكاية آرمانوسة بنت المقوقس بيدها المرجع الإنجليزي كأسطورة مسلمة مرتبطة بالبلد؛ والمرجع العربي بيحكيها إنها نزلت القيسارية وهي في طريقها تتجوز قسطنطين، وإن عمرو بن العاص رجّعها لأبوها بكل مالها عشان يكسب وده."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bilbeis",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%A8%D9%8A%D8%B3"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the town became part of a system rather than a place of its own. The English reference records that in 727 some of the Qays tribe were resettled here and that a chain of fortresses was later built to protect Cairo, which is the pattern for the next thousand years: Bilbeis as one link in the eastern defence, not as a capital. The Arabic reference carries the same idea from the other side, calling the site Egypt's entrance from the east since the Pharaonic era.",
+            "ar": "وبعدها البلد بقت جزء من نظام مش مكان لوحده. المرجع الإنجليزي بيسجل إنه في سنة 727 جزء من قبيلة قيس اتسكنوا هنا وإن سلسلة حصون اتبنت بعد كده لحماية القاهرة، وده النمط لألف سنة بعدها: بلبيس حلقة في الدفاع الشرقي مش عاصمة. والمرجع العربي شايل نفس الفكرة من الناحية التانية، وبيسمي الموقع مدخل مصر من الشرق من عهد الفراعنة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bilbeis",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%A8%D9%8A%D8%B3"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Crusader sieges are the town's hardest chapter and it is told the same way by both references. In 1164 Shirkuh was besieged in Bilbeis for three months by the combined forces of Shawar and Amalric, king of Jerusalem; in 1168 Amalric attacked again, the city fell after three days on 4 November, and the English reference records that the inhabitants were killed indiscriminately. The Arabic reference adds men, women and children, Muslims and Christians, and records that the massacre horrified Egypt's Christians, who had seen the Crusaders as saviours, and pushed them to stop supporting them; it marks that last part as needing a source.",
+            "ar": "حصارات الصليبيين هي أصعب فصل في تاريخ البلد والمرجعين بيحكوها بنفس الشكل. في سنة 1164 اتحاصر شيركوه في بلبيس تلات شهور بقوات شاور وأمالريك ملك القدس مع بعض؛ وفي 1168 هجم أمالريك تاني، والمدينة سقطت بعد تلات أيام في 4 نوفمبر، والمرجع الإنجليزي بيسجل إن السكان اتقتلوا بدون تمييز. والمرجع العربي بيضيف رجال ونساء وأطفال، مسلمين ونصارى، وبيسجل إن المذبحة روعت نصارى مصر اللي كانوا شايفين الصليبيين مخلصين، وخلّتهم يوقفوا مساندتهم ليهم؛ وبيعلّم على الجزء الأخير ده إنه محتاج مصدر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bilbeis",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%A8%D9%8A%D8%B3"
+          ]
+        },
+        {
+          "text": {
+            "en": "The town keeps turning up in the Ayyubid argument because it sat on the road to everything. The Arabic reference takes three episodes from Ibn Kathir's al-Bidaya: al-Aziz Uthman's attempt on Damascus against his brother al-Afdal, with al-Adil and al-Afdal camping at Bilbeis until the peace was signed; the year 636 of the Hijra, when al-Nasir of Kerak held al-Salih Ayyub for seven months, al-Adil marched from Egypt towards Bilbeis to fight him, his army mutinied and arrested him, and al-Salih was called back and made ruler; and it records that Bilbeis was the first city to receive al-Salih Ayyub when he took Egypt, and that he made improvements there. The English reference adds one line for the modern end of the story: the fortifications were rebuilt in 1798 on Napoleon's orders, which it marks as needing a source.",
+            "ar": "البلد بتظهر باستمرار في خلافات الأيوبيين لأنها على الطريق لكل حاجة. المرجع العربي بياخد تلات واقعات من البداية والنهاية لابن كثير: محاولة العزيز عماد الدين عثمان ياخد دمشق من أخوه الأفضل، والعادل والأفضل نازلين على بلبيس لحد ما الصلح اتوقع؛ وسنة 636 هجرية، لما الناصر صاحب الكرك قبض على الصالح أيوب سبع شهور، والعادل مشي من مصر ناحية بلبيس يقاتله، فالجيش اتحرك عليه وقيدوه، والصالح اتنادى ورجع ملكوه؛ وبيسجل إن بلبيس كانت أول مدينة تستقبل الصالح أيوب لما ملك مصر وإنه عمل فيها تطويرات. والمرجع الإنجليزي بيضيف سطر لنهاية الحكاية الحديثة: التحصينات اتعاد بناؤها سنة 1798 بأمر نابليون، وبيعلّم عليها إنها محتاجة مصدر."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%A8%D9%8A%D8%B3",
+            "https://en.wikipedia.org/wiki/Bilbeis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The numbers are a mess and the copy reports them rather than choosing. The English infobox gives 895,017 for 2023 while its own text says over 407,300 residents; the Arabic infobox gives 900,470 for 2024. On area the English reference gives 337 square kilometres, the Arabic one 20.8 for the city and 742.524 for the markaz, which it says is 15.4 percent of the governorate and the second largest markaz in it. Elevation is 12 metres in one and 3 in the other. Every one of those is here as its source states it.",
+            "ar": "الأرقام مكركبة والمقال بينقلها بدل ما يختار. جدول الإنجليزي بيدي 895,017 لسنة 2023 وفي نفس الوقت نصه بيقول أكتر من 407,300 ساكن؛ والجدول العربي بيدي 900,470 لسنة 2024. وفي المساحة المرجع الإنجليزي بيدي 337 كيلومتر مربع، والعربي 20.8 للمدينة و742.524 للمركز، وبيقول إن المركز 15.4 في المية من المحافظة وتاني أكبر مركز فيها. والارتفاع 12 متر في واحد و3 في التاني. وكل رقم منهم مكتوب هنا زي ما مصدره قاله."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bilbeis",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%A8%D9%8A%D8%B3"
+          ]
+        }
       ]
     },
     "eat": [
@@ -18841,6 +18976,16 @@
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Bilbeis": "Bilbeis, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%A8%D9%8A%D8%B3": "بلبيس, Arabic Wikipedia",
+      "https://www.sis.gov.eg/Story/68564?lang=en-us": "State Information Service, Sharqia Governorate"
+    },
+    "map": {
+      "lat": 30.42167,
+      "lon": 31.55917,
+      "source": "https://en.wikipedia.org/wiki/Bilbeis"
     }
   },
   "tanta": {
