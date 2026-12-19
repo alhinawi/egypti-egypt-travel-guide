@@ -20,7 +20,7 @@ Both https. No `http://` link was carried in.
 
 - https://egypti.pages.dev/en/places/lake-timsah/
 - https://egypti.pages.dev/ar/places/lake-timsah/
-- Deploy: https://a2bfd8f2.egypti.pages.dev (filled in after deploy)
+- Deploy: https://133497a8.egypti.pages.dev
 
 ## Contradictions kept in the copy, unattributed to a verdict
 
