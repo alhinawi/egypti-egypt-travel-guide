@@ -30,7 +30,7 @@ test('every history and see item is bilingual and sourced to https',()=>{
 test('the Holy Family stay is carried as a tradition, not as a record',()=>{
   const h=itemTexts('history');
   assert.match(h,/the tradition holds that Mary and Jesus spent six months and ten days here/);
-  assert.match(h,/a tradition of the church and the copy carries it as one/);
+  assert.match(h,/a tradition of the church rather than a dated event/);
   assert.doesNotMatch(h+' '+itemTexts('see'),/should be understood as a faith tradition/i);
 });
 
