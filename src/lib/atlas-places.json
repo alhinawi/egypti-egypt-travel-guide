@@ -67,7 +67,10 @@
       "ar": "الجامع وقفة واحدة جوه البلد مش موقع لوحده: صحن فيه فسقية بقبة، وأربع أروقة على أعمدة رومانية، وأرضية اترفعت فوق أرضية أقدم. روح عشان الطبقات، وروح وانت عارف إنه جامع شغال مش أثر بتذكرة."
     },
     "category": "culture",
-    "source": "https://en.wikipedia.org/wiki/Amr_ibn_al-As_Mosque_(Damietta)"
+    "source": "https://en.wikipedia.org/wiki/Amr_ibn_al-As_Mosque_(Damietta)",
+    "categories": [
+      "religious"
+    ]
   },
   {
     "id": "mansoura-egypt",
@@ -179,7 +182,10 @@
       "en": "Tanta's major mosque and shrine associated with the Sufi figure Ahmad al-Badawi."
     },
     "category": "culture",
-    "source": "https://en.wikipedia.org/wiki/Ahmad_al-Badawi_Mosque"
+    "source": "https://en.wikipedia.org/wiki/Ahmad_al-Badawi_Mosque",
+    "categories": [
+      "religious"
+    ]
   },
   {
     "id": "samannud",
@@ -319,7 +325,10 @@
       "en": "An ancient Coptic monastery in the Wadi El Natrun area."
     },
     "category": "culture",
-    "source": "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great"
+    "source": "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great",
+    "categories": [
+      "religious"
+    ]
   },
   {
     "id": "port-said-lighthouse",
@@ -613,7 +622,10 @@
       "ar": "دير قبطي شغال عند جبل قسقام، على 12 كيلومتر من القوصية، اتبنى حوالين كنيسة فوق مغارة والتقليد الكنسي بيربطها برحلة العائلة المقدسة لمصر."
     },
     "category": "religious",
-    "source": "https://en.wikipedia.org/wiki/Deir_el-Muharraq"
+    "source": "https://en.wikipedia.org/wiki/Deir_el-Muharraq",
+    "categories": [
+      "culture"
+    ]
   },
   {
     "id": "abydos-egypt",
@@ -641,7 +653,10 @@
       "en": "The White Monastery is a working monastery in the desert edge near Tahta and Sohag, about four kilometres southeast of the Red Monastery, not a ruin you wander through: the church complex is what survives of the original foundation, and it is still in use, with the ruins of the monastery's service buildings standing around it."
     },
     "category": "culture",
-    "source": "https://en.wikipedia.org/wiki/White_Monastery"
+    "source": "https://en.wikipedia.org/wiki/White_Monastery",
+    "categories": [
+      "religious"
+    ]
   },
   {
     "id": "red-monastery",
@@ -655,7 +670,10 @@
       "en": "The Red Monastery is a working monastery inside a small village, not a monument standing alone in the desert: houses lie to its south and east, debris covers the ground to its north and west, and the church is the reason to come."
     },
     "category": "culture",
-    "source": "https://en.wikipedia.org/wiki/Red_Monastery"
+    "source": "https://en.wikipedia.org/wiki/Red_Monastery",
+    "categories": [
+      "religious"
+    ]
   },
   {
     "id": "dendera-temple-complex",

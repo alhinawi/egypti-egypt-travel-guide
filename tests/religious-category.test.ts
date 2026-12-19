@@ -1,5 +1,5 @@
 import{test}from'node:test';import assert from'node:assert/strict';
-import{places,categoryNames}from'../src/lib/data';
+import{places,categoryNames,inCategory}from'../src/lib/data';
 import atlas from'../src/lib/atlas-places.json';
 import placeIndex from'../src/lib/encyclopedia/place-index.json';
 
@@ -12,13 +12,25 @@ test('religious sites is a published category with both languages',()=>{
   assert.doesNotMatch(categoryNames.religious.ar,/[A-Za-z]/);
 });
 
-test('Deir el-Muharraq is filed as a religious site, not a market',()=>{
+test('Deir el-Muharraq is filed as a religious site, not a market, and keeps culture',()=>{
   const p=places.find(x=>x.id==='deir-el-muharraq');
   assert.ok(p,'place missing');
   assert.equal(p!.category,'religious');
+  assert.ok(inCategory(p!,'culture'),'the monastery must stay in culture too');
   const a=(atlas as any[]).find(x=>x.id==='deir-el-muharraq');
   assert.equal(a.category,'religious');
+  assert.ok((a.categories||[]).includes('culture'));
   assert.deepEqual((placeIndex as any)['deir-el-muharraq'].vibes,['historic']);
+});
+
+test('the religious category is additive: every place of worship is in it and none leaves its old category',()=>{
+  // Hatshepsut is a mortuary temple whose Arabic name carries the word دير; it is not a place of worship.
+  const worship=places.filter(p=>p.id!=='hatshepsut'&&religious.test(p.name.en+' '+p.name.ar));
+  for(const p of worship){
+    assert.ok(inCategory(p,'religious'),p.id+' is not in religious');
+    if(p.id!=='deir-el-muharraq')assert.ok(inCategory(p,'culture'),p.id+' lost culture');
+  }
+  assert.ok(worship.length>=19,'expected at least 19 places of worship, found '+worship.length);
 });
 
 test('no place of worship is filed under the market-and-walk category',()=>{

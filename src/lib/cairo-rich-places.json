@@ -25,7 +25,10 @@
       "en": "The Church of the Virgin Mary is known as the Hanging Church because it stands over the remains of the Roman fortress in Old Cairo."
     },
     "category": "culture",
-    "source": "https://egymonuments.gov.eg/en/monuments/the-hanging-church"
+    "source": "https://egymonuments.gov.eg/en/monuments/the-hanging-church",
+    "categories": [
+      "religious"
+    ]
   },
   {
     "id": "ben-ezra-synagogue",
@@ -39,7 +42,10 @@
       "en": "Ben Ezra preserves an important chapter of Jewish life in Old Cairo."
     },
     "category": "culture",
-    "source": "https://egymonuments.gov.eg/en/monuments/ben-ezra-synagogue"
+    "source": "https://egymonuments.gov.eg/en/monuments/ben-ezra-synagogue",
+    "categories": [
+      "religious"
+    ]
   },
   {
     "id": "abu-serga-church",
@@ -53,7 +59,10 @@
       "en": "The Church of Saints Sergius and Bacchus, known as Abu Serga, is associated in Coptic tradition with the Holy Family’s stay in Egypt."
     },
     "category": "culture",
-    "source": "https://egymonuments.gov.eg/en/monuments/church-of-saint-sergius-and-bacchus"
+    "source": "https://egymonuments.gov.eg/en/monuments/church-of-saint-sergius-and-bacchus",
+    "categories": [
+      "religious"
+    ]
   },
   {
     "id": "amr-ibn-al-as-mosque",
@@ -67,7 +76,10 @@
       "en": "Founded in the 7th century in Fustat, the mosque of Amr ibn al-As is Egypt’s earliest mosque foundation."
     },
     "category": "culture",
-    "source": "https://egymonuments.gov.eg/en/monuments/the-mosque-of-amr-ibn-al-as"
+    "source": "https://egymonuments.gov.eg/en/monuments/the-mosque-of-amr-ibn-al-as",
+    "categories": [
+      "religious"
+    ]
   },
   {
     "id": "national-museum-egyptian-civilization",
@@ -123,7 +135,10 @@
       "en": "Muhammad Ali Pasha’s 19th-century mosque stands inside the Citadel on the site of earlier Mamluk palaces."
     },
     "category": "culture",
-    "source": "https://egymonuments.gov.eg/en/monuments/muhammad-ali-mosque/"
+    "source": "https://egymonuments.gov.eg/en/monuments/muhammad-ali-mosque/",
+    "categories": [
+      "religious"
+    ]
   },
   {
     "id": "sultan-hassan-mosque",
@@ -137,7 +152,10 @@
       "en": "Sultan Hasan commissioned this Mamluk mosque and madrasa in the 14th century beside the Citadel."
     },
     "category": "culture",
-    "source": "https://egymonuments.gov.eg/en/monuments/mosque-and-madrasa-of-sultan-hasan/"
+    "source": "https://egymonuments.gov.eg/en/monuments/mosque-and-madrasa-of-sultan-hasan/",
+    "categories": [
+      "religious"
+    ]
   },
   {
     "id": "al-rifai-mosque",
@@ -151,7 +169,10 @@
       "en": "Commissioned by Hoshiyar Hanim, mother of Khedive Ismail, the present al-Rifai Mosque was completed in 1912 after interruptions."
     },
     "category": "culture",
-    "source": "https://egymonuments.gov.eg/en/monuments/al-rifa-i-mosque/"
+    "source": "https://egymonuments.gov.eg/en/monuments/al-rifa-i-mosque/",
+    "categories": [
+      "religious"
+    ]
   },
   {
     "id": "al-azhar-mosque",
@@ -165,7 +186,10 @@
       "en": "Jawhar al-Siqilli began Al-Azhar in 970 for the Fatimid capital, and it was completed in 972."
     },
     "category": "culture",
-    "source": "https://www.cairo.gov.eg/en/culture/cairo-history/mosques-and-churches/cairo-mosques/"
+    "source": "https://www.cairo.gov.eg/en/culture/cairo-history/mosques-and-churches/cairo-mosques/",
+    "categories": [
+      "religious"
+    ]
   },
   {
     "id": "al-hussein-mosque",
@@ -179,7 +203,10 @@
       "en": "Al-Hussein developed from a Fatimid-period shrine into one of Cairo’s major places of devotion, expanded and restored under later rulers."
     },
     "category": "culture",
-    "source": "https://www.cairo.gov.eg/en/culture/cairo-history/mosques-and-churches/cairo-mosques/"
+    "source": "https://www.cairo.gov.eg/en/culture/cairo-history/mosques-and-churches/cairo-mosques/",
+    "categories": [
+      "religious"
+    ]
   },
   {
     "id": "abdeen-palace",
