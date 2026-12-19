@@ -6717,6 +6717,35 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Hurghada"
           ]
+        },
+        {
+          "text": {
+            "en": "The markets are in El Dahar and that is the point of them. The Arabic reference describes El Dahar as the old city and its centre, where traditional Egyptian life shows with a Bedouin tinge, and lists the popular markets, the shops and the fish market among what it holds, alongside the tourist roads of the promenade, the hill road, the airport road and the Sheraton road. The English reference names El Dahar, El Saqqala and El Ahyaa as the main districts and notes that the newer hotels and shops line the coast, which is the same split seen from the other side: the working town inland, the resort line on the water.",
+            "ar": "الأسواق في الدهار وده معناهم. المرجع العربي بيوصف الدهار بالمدينة القديمة ومركزها، حيث بتظهر الحياة المصرية التقليدية مخلوطة بالطابع البدوي، وبيسرد الأسواق الشعبية والمحلات التجارية وسوق السمك ضمن اللي فيها، مع الطرق السياحية زي الممشى وطريق الهضبة وطريق المطار وطريق الشيراتون. والمرجع الإنجليزي بسمي الدهار والسقالة والأحياء كأحياء رئيسية، وبيذكر إن الفنادق والمحلات الأحدث على الساحل، وده نفس الانقسام من الناحية التانية: البلد الشغالة جوّه، وخط المنتجعات على المية."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+            "https://en.wikipedia.org/wiki/Hurghada"
+          ]
+        },
+        {
+          "text": {
+            "en": "The fish market is the part of the markets that explains the town. The Arabic reference puts it inside El Dahar with the popular markets and the shops, and the tourism authority describes Hurghada in one line as the small fishing village that became a global tourist destination. What the two together give you is a market that is not staged for visitors: the fish is the trade the town had before the hotels, and it is still in the same quarter. Neither reference gives the day of the weekly market, so check that locally rather than planning a trip around a guess.",
+            "ar": "سوق السمك هو الجزء من الأسواق اللي بيشرح البلد. المرجع العربي بيحطه جوّه الدهار مع الأسواق الشعبية والمحلات، وهيئة السياحة بتوصف الغردقة في سطر كقرية صيد صغيرة بقت وجهة عالمية. واللي الاتنين بيدوهولك مع بعض هو سوق مش متظبط للزوار: السمك هو الشغلانة اللي كانت للبلد قبل الفنادق، ولسه في نفس الحي. ومفيش في المرجعين يوم محدد لسوق الأسبوع، فاسأل عليه في البلد بدل ما تخطط رحلة على تخمين."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+            "https://www.experienceegypt.eg/en/city/23/hurghada"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mountains are the wall the city is built against, and they are closer than the desert is. The Arabic reference records that Hurghada is bounded to the west by the Red Sea mountains, and that the old town of El Dahar runs in a long strip held between two limestone plateaus, one between the old town and the coast and one to the west. That is the geography worth carrying: the city is a narrow band, the mountains are its western edge, and the light on them changes the whole look of the place through the day.",
+            "ar": "الجبال هي الحيطة اللي المدينة اتبنت في وشها، وهي أقرب من الصحرا. المرجع العربي بيسجل إن الغردقة بيحدها من الغرب جبال البحر الأحمر، وإن مدينة الغردقة القديمة، الدهار، ماشية في شريط طولي محصور بين هضبتين جيريتين، واحدة بين المدينة القديمة والساحل وواحدة غرب. ودي الجغرافيا اللي تستاهل تتشال: المدينة شريط ضيق، والجبال حدها الغربي، والضوء عليها بيغير شكل المكان كله على مدار اليوم."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
+          ]
         }
       ]
     },
@@ -6829,7 +6858,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/HurghadaAP_62463.csv"
       ]
     },
-    "reviewedAt": "2026-12-18",
+    "reviewedAt": "2026-12-19",
     "map": {
       "lat": 27.25777778,
       "lon": 33.81166667,
