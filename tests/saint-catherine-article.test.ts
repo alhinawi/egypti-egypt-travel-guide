@@ -1,0 +1,93 @@
+import{test}from'node:test';import assert from'node:assert/strict';import articles from'../src/lib/encyclopedia/articles.json';
+import{places,inCategory}from'../src/lib/data';
+const a=(articles as any)['saint-catherine-s-monastery'];
+const itemTexts=(k:string)=>a[k].items.map((i:any)=>i.text.en).join(' ');
+const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar;
+
+test('the Saint Catherine history runs from Justinian to the 2025 ruling',()=>{
+  assert.equal(a.history.items.length,9);
+  const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
+  for(const s of['548 to 565','justinian','2002','954','egeriae','381 to 386','burning bush','well of moses','194','eleventh century','seventh century','king post truss','fatimid','1106','felix fabri','1505','guinness','codex sinaiticus','1844','1859','1933','british library','april 2017','may 2025','great transfiguration','symeon vi'])assert.ok(t.includes(s),'history copy misses '+s);
+  assert.ok(a.history.ar.length>300,'Arabic history lead is thin');
+});
+
+test('the history leads carry no years, so the items own the timeline',()=>{
+  for(const s of[a.history.en,a.history.ar])assert.doesNotMatch(s,/\b1[6-9]\d\d\b|\b20\d\d\b/);
+});
+
+test('every history and see item is bilingual and sourced to https',()=>{
+  for(const k of['history','see']){
+    for(const i of a[k].items){
+      assert.ok(i.text.en&&i.text.ar&&i.text.en.length>80&&i.text.ar.length>80,k+' item is thin');
+      assert.ok(Array.isArray(i.source_urls)&&i.source_urls.length>=1);
+      assert.ok(i.source_urls.every((u:string)=>u.startsWith('https://')));
+    }
+  }
+  for(const u of a.history.sources)assert.ok(u.startsWith('https://'));
+  for(const u of a.see.sources)assert.ok(u.startsWith('https://'));
+});
+
+test('the religious traditions are carried as traditions, never as record',()=>{
+  const h=itemTexts('history')+' '+a.history.en;
+  assert.match(h,/the copy carries them as traditions/);
+  assert.match(h,/Moses is said to have seen the bush/);
+  assert.match(h,/is said to be that bush/);
+  assert.match(h,/the copy gives them as the reference has them/);
+});
+
+test('the two dates for Catherine are given with no verdict',()=>{
+  const h=itemTexts('history');
+  assert.match(h,/it puts her birth in Alexandria in 194/);
+  assert.match(h,/three centuries after her death/);
+  assert.match(h,/eleventh century/);
+  assert.doesNotMatch(h,/sources disagree/i);
+});
+
+test('the 2025 court case is attributed and left open',()=>{
+  const h=itemTexts('history');
+  assert.match(h,/Ismailia Court of Appeal/);
+  assert.match(h,/with the case still running/);
+});
+
+test('the Codex is placed in London, so the visitor is not misled',()=>{
+  const s=itemTexts('see');
+  assert.match(s,/the famous manuscript left in the nineteenth century and is now in the British Library in London/);
+  assert.match(s,/do not come expecting to see it/);
+});
+
+test('the visitor is told to check the current position and no security advice is invented',()=>{
+  const s=itemTexts('see')+' '+a.see.en;
+  assert.match(s,/Check the current position on visiting/);
+  assert.doesNotMatch(s,/safe|dangerous|avoid travel|security situation/i);
+});
+
+test('no prices or hours are stated as current',()=>{
+  const all=itemTexts('history')+' '+itemTexts('see')+' '+a.see.en;
+  assert.doesNotMatch(all,/EGP|ticket price|opening hours|entrance fee|per person|\d\d:\d\d|\bLE\b/i);
+});
+
+test('the Arabic copy is clean of Latin, Cyrillic, question marks, hyphen ranges and tatweel',()=>{
+  const all=[arAll('history'),arAll('see')].join(' ');
+  assert.doesNotMatch(all,/[A-Za-z]{1,}/);
+  assert.doesNotMatch(all,/[\u0400-\u04FF]/);
+  assert.doesNotMatch(all,/ـ/);
+  assert.doesNotMatch(all,/\d-\d/);
+  assert.doesNotMatch(all,/[٠-٩]/);
+});
+
+test('the hero blurb matches the see lead in the profile and the catalogue',()=>{
+  const p=places.find(x=>x.id==='saint-catherine-s-monastery');
+  assert.ok(p);
+  assert.equal(p!.description.en,a.see.en);
+  assert.equal(p!.description.ar,a.see.ar);
+});
+
+test('the place keeps culture and carries religious',()=>{
+  const p=places.find(x=>x.id==='saint-catherine-s-monastery');
+  assert.ok(inCategory(p!,'culture'));
+  assert.ok(inCategory(p!,'religious'));
+});
+
+test('reviewedAt records this pass',()=>{
+  assert.equal(a.reviewedAt,'2026-12-20');
+});
