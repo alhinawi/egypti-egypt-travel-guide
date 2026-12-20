@@ -8458,11 +8458,75 @@
   },
   "saint-catherine-s-monastery": {
     "see": {
-      "ar": "دير مسيحي تاريخي وسط جبال جنوب سيناء.",
-      "en": "An ancient Christian monastery in the mountainous interior of South Sinai.",
+      "en": "A walled Greek Orthodox monastery at the foot of Mount Sinai in the mountains of South Sinai, built in the sixth century and still lived in by monks, with a library of early manuscripts and icons and the mountain that tradition calls Sinai rising behind it.",
+      "ar": "دير أرثوذكسي يوناني مسوّر تحت جبل موسى في جبال جنوب سيناء، اتبنى في القرن السادس ولسه فيه رهبان عايشين، وفيه مكتبة مخطوطات وأيقونات قديمة، والجبل اللي التقليد بسميه سيناء واقف وراه.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery",
+        "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%B3%D8%A7%D9%86%D8%AA_%D9%83%D8%A7%D8%AA%D8%B1%D9%8A%D9%86"
+      ],
       "source_urls": [
         "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery",
-        "https://www.experienceegypt.eg/en/city/16/sharm-al-sheikh"
+        "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%B3%D8%A7%D9%86%D8%AA_%D9%83%D8%A7%D8%AA%D8%B1%D9%8A%D9%86"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Set the scene by the mountains, because they explain the site. The monastery sits at the foot of Mount Sinai in the mountain interior of South Sinai, and the English reference names the three peaks around it: Willow Peak about a kilometre west, possibly the biblical Horeb, Jebel Arrenziyeb about a kilometre south, and Jabal Musa about two kilometres south, which tradition identifies with the biblical Mount Sinai. The town that grew around the monastery carries the saint's name, and the monastery is the reason it is there. Check the current position on visiting before you plan the trip.",
+            "ar": "حدد المشهد بالجبال، لأنها هي اللي بتفسر المكان. الدير قاعد تحت جبل موسى في قلب جبال جنوب سيناء، والمرجع الإنجليزي بسمي التلات قمم اللي حواليه: رأس صفصافة على حوالي كيلومتر غرب، ويمكن يكون هو حوريب، وجبل الرنزية على حوالي كيلومتر جنوب، وجبل موسى على حوالي كيلومترين جنوب، واللي التقليد بيعتبره جبل سيناء. والبلد اللي كبرت حوالين الدير شايلة اسم القديسة، والدير هو سبب وجودها. راجع الوضع الحالي للزيارة قبل ما تخطط للمشوار."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+          ]
+        },
+        {
+          "text": {
+            "en": "Inside the walls, start with the chapel and the bush. The Chapel of the Burning Bush is the oldest part of the complex and the reason it was built where it was, and the bramble in the grounds is shown as the bush itself; the Arabic reference adds that attempts to grow it elsewhere are said to have failed. The Well of Moses is next to it and still supplies water. Whatever you make of the traditions, you are looking at a sixth-century building wrapped around a plant and a well, which is a strange and specific thing for an emperor to fortify.",
+            "ar": "جوّه السور، ابدأ بالكنيسة والشجيرة. كنيسة العليقة المقدسة هي أقدم جزء في المجمع والسبب في إنه اتبنى في المكان ده، والعليقة اللي في الحوش بتتعرض على إنها هي الشجيرة نفسها؛ والمرجع العربي بيضيف إن محاولات زراعتها في مكان تاني قيل إنها فشلت. وبئر موسى جنبها ولسه بتدي مية. ومهما كان رأيك في التقاليد، إنت بتتفرج على مبنى من القرن السادس ملفوف حوالين شجرة وبئر، وده حاجة غريبة ومحددة إن إمبراطور يحصنها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery",
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%B3%D8%A7%D9%86%D8%AA_%D9%83%D8%A7%D8%AA%D8%B1%D9%8A%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the library and the icons, with the expectation set correctly. The collection here is the second-largest of early codices after the Vatican, and the Arabic reference records mosaics, Russian and Greek icons, oil murals and wax engraving among what the monastery holds. What is not here is the Codex Sinaiticus: the famous manuscript left in the nineteenth century and is now in the British Library in London, so do not come expecting to see it. The monastery's own new finds turned up again in the twentieth century, which is the better story for a visitor: the collection is still being discovered.",
+            "ar": "وبعدين المكتبة والأيقونات، مع ضبط التوقع صح. المجموعة هنا تاني أكبر مجموعة مخطوطات قديمة بعد الفاتيكان، والمرجع العربي بيسجل فسيفساء وأيقونات روسية ويونانية ولوحات جدارية زيتية ونقش على الشمع ضمن اللي الدير شايله. واللي مش هنا هي مخطوطة سيناء: المخطوطة الشهيرة خرجت في القرن التسعتاشر وهي دلوقتي في المكتبة البريطانية في لندن، فمتجيلش متوقع تشوفها. والاكتشافات الجديدة بتاعة الدير ظهرت تاني في القرن العشرين، ودي الحكاية الأحلى للزائر: المجموعة لسه بتتكشف."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery",
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%B3%D8%A7%D9%86%D8%AA_%D9%83%D8%A7%D8%AA%D8%B1%D9%8A%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mosque inside the walls is the detail most visitors do not expect. The English reference records a mosque made from an existing chapel in the Fatimid period, with a minaret dated 1106, in regular use until the thirteenth century and still used on special occasions, restored in the early twentieth century. It sits inside a working Greek Orthodox monastery, and the same reference records the monastery holding the Ashtiname of Muhammad, the document granting protection and privileges to the followers of Jesus. That is the site's real character: one walled enclosure that three faiths have had reasons to protect.",
+            "ar": "المسجد اللي جوّه السور هو التفصيل اللي معظم الزوار ما بيتوقعوهوش. المرجع الإنجليزي بيسجل مسجد اتعمل من كنيسة موجودة في العهد الفاطمي، ومنارته مؤرخة بسنة 1106، وفضل مستخدم بانتظام لحد القرن التلاتاشر ولسه بيتستخدم في مناسبات، واترمم في أول القرن العشرين. وهو قاعد جوّه دير أرثوذكسي يوناني شغال، ونفس المرجع بيسجل إن الدير شايل عهد النبي محمد، الوثيقة اللي بتمنح الحماية وامتيازات لأتباع المسيح. ودي شخصية المكان الحقيقية: سور واحد فيه تلات ديانات ليهم أسباب يحموه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+          ]
+        },
+        {
+          "text": {
+            "en": "The walls and the bones are the part that stays with people. Access was through a door high in the outer wall until the twentieth century, and the fortifications are what preserved everything else. Inside, the English reference records the ossuary with the skeleton of the monk Stephanos still in his robe, and the Arabic reference records a charnel house holding the remains of the monks who lived here, with the bell tower and the guesthouse among the buildings. It is a working monastery with a graveyard, not a museum with a route.",
+            "ar": "الحيطان والعضم هي الجزء اللي بيفضل في دماغ الناس. الوصول كان من باب عالي في السور الخارجي لحد القرن العشرين، والتحصينات هي اللي حفظت الباقي. وجوّه، المرجع الإنجليزي بيسجل المعضمة وفيها هيكل الراهب استيفانوس لسه بلبسه، والمرجع العربي بيسجل معضمة شايلة رفات الرهبان اللي عاشوا هنا، ومعاها برج الأجراس وبيت الضيافة ضمن المباني. وده دير شغال فيه مدفن، مش متحف ليه مسار."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery",
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%B3%D8%A7%D9%86%D8%AA_%D9%83%D8%A7%D8%AA%D8%B1%D9%8A%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "And the mountain is the other half of the visit. Jabal Musa is about two kilometres south of the monastery and tradition identifies it with the biblical Mount Sinai, which is why the whole site is called the God-Trodden Mount Sinai; Willow Peak to the west carries the Horeb identification for some. Walking it is a separate undertaking from the monastery and needs its own arrangements, and the Arabic reference records that some Bedouin from the area help run the monastery, which is the local thread to pull if you want to understand who lives here rather than who visits.",
+            "ar": "والجبل هو النص التاني للزيارة. جبل موسى على حوالي كيلومترين جنوب الدير والتقليد بيعتبره جبل سيناء، وعشان كده الموقع كله بيتسمى الجبل المقدس اللي وطئته قدم الله؛ ورأس صفصافة غرب شايل تعريف حوريب عند بعض الناس. والطلوع مشوار لوحده غير الدير ومحتاج ترتيباته، والمرجع العربي بيسجل إن بعض البدو من المنطقة بيساعدوا في خدمة الدير، وده الخيط المحلي اللي تشده لو عايز تفهم مين عايش هنا مش مين بيزور."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery",
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%B3%D8%A7%D9%86%D8%AA_%D9%83%D8%A7%D8%AA%D8%B1%D9%8A%D9%86"
+          ]
+        }
       ]
     },
     "wear": [
@@ -8476,10 +8540,10 @@
         ]
       }
     ],
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-20",
     "map": {
-      "lat": 28.55555556,
-      "lon": 33.97611111,
+      "lat": 28.55556,
+      "lon": 33.97611,
       "source": "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
     },
     "eat_note": {
@@ -8499,10 +8563,101 @@
       }
     ],
     "history": {
-      "en": "The monastery was built under the Byzantine emperor Justinian in the sixth century. It developed as a center of Christian pilgrimage at a site sacred to several religious traditions. It is part of the Saint Catherine World Heritage area, inscribed in 2002.",
-      "ar": "الدير اتبنى في عهد الإمبراطور البيزنطي جستنيان في القرن السادس. اتطور كمركز للحج المسيحي في مكان ليه قدسية في أكتر من تقليد ديني. وهو جزء من منطقة سانت كاترين المسجلة تراث عالمي سنة 2002.",
+      "en": "The monastery at the foot of the mountain that tradition calls Sinai: a fortress built by a Byzantine emperor around a chapel, still run by Greek Orthodox monks, still holding one of the world's great manuscript collections, and still the reason a town exists in the middle of the mountains. It is the oldest Christian monastery in continuous use anywhere, and the whole visit is an argument between continuity and survival: walls thick enough to keep raiders out, and a library that kept what the walls could not.",
+      "ar": "الدير اللي قاعد تحت الجبل اللي التقليد بسميه سيناء: حصن بناه إمبراطور بيزنطي حوالين كنيسة صغيرة، ولسه بيديره رهبان أرثوذكس يونانيين، ولسه شايل واحد من أكبر مجموعات المخطوطات في العالم، ولسه السبب في إن فيه بلد قايمة في نص الجبال. وهو أقدم دير مسيحي شغال من غير انقطاع في أي مكان، والزيارة كلها نقاش بين الاستمرار والبقاء: حيطان تخينة تمنع الغزاة، ومكتبة حفظت اللي الحيطان ما قدرتش تحفظه.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+        "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery",
+        "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%B3%D8%A7%D9%86%D8%AA_%D9%83%D8%A7%D8%AA%D8%B1%D9%8A%D9%86"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery",
+        "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%B3%D8%A7%D9%86%D8%AA_%D9%83%D8%A7%D8%AA%D8%B1%D9%8A%D9%86"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start with the identity, because the official name is longer than the sign. The monastery is the Sacred Autonomous Royal Monastery of Saint Catherine of the Holy and God-Trodden Mount Sinai, a Greek Orthodox house in South Sinai governed by the autonomous Church of Sinai, which is part of the wider Greek Orthodox Church. The English reference dates the building to 548 to 565 under Justinian I and calls it the world's oldest continuously inhabited Christian monastery; the Arabic reference says Helena, mother of Constantine, ordered it and Justinian actually built it. UNESCO listed the Saint Catherine Area as a World Heritage Site in 2002, reference 954, on cultural criteria.",
+            "ar": "ابدأ بالهوية، لأن الاسم الرسمي أطول من اللافتة. الدير هو دير القديسة كاترين المقدس الملكي المستقل في الجبل المقدس الذي وطئته قدم الله، بيت أرثوذكسي يوناني في جنوب سيناء بيديره كنيسة سيناء المستقلة اللي هي جزء من الكنيسة الأرثوذكسية اليونانية الأوسع. المرجع الإنجليزي بيأرخ المبنى من 548 لحد 565 في عهد جستنيان الأول وبيقول إنه أقدم دير مسيحي مأهول من غير انقطاع في العالم؛ والمرجع العربي بيقول إن هيلانة أم قسطنطين أمرت بيه وإن جستنيان هو اللي بناه فعلاً. واليونسكو سجلت منطقة سانت كاترين موقع تراث عالمي سنة 2002 برقم 954 على معايير ثقافية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery",
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%B3%D8%A7%D9%86%D8%AA_%D9%83%D8%A7%D8%AA%D8%B1%D9%8A%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "The earliest record is a pilgrim's diary. The English reference places the oldest account of monastic life at Mount Sinai in the Itinerarium Egeriae, the Latin travel journal of a woman pilgrim from the Atlantic coast of Galicia or Roman Gaul, written around 381 to 386. That is a century and a half before Justinian's walls, and it is the reason the site is described as a place of hermits before it was a fortress.",
+            "ar": "أقدم سجل هو يوميات حاجة. المرجع الإنجليزي بيحط أقدم وصف للحياة الرهبانية عند جبل سيناء في رحلة إيجيريا، وهي مجلة سفر باللاتيني كتبتها حاجة من ساحل المحيط الأطلسي في جاليسيا أو بلاد الغال الرومانية، حوالي 381 لحد 386. وده قرن ونص قبل حيطان جستنيان، وهو السبب في إن المكان بيتوصف كموقع نسّاك قبل ما يبقى حصن."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+          ]
+        },
+        {
+          "text": {
+            "en": "What Justinian's builders enclosed is a set of traditions, and the copy carries them as traditions. The chapel at the centre is the Chapel of the Burning Bush, also called Saint Helen's Chapel, built at the site where Moses is said to have seen the bush; the bramble growing on the grounds is said to be that bush, and the Arabic reference records the claim that attempts to grow it elsewhere failed. The monastery also encloses the Well of Moses, where Moses is said to have met Zipporah, and that well is still one of the monastery's main sources of water. The site is sacred to Judaism, Christianity and Islam.",
+            "ar": "اللي بناه جستنيان حواليه مجموعة تقاليد، والنص بيكتبها تقاليد. الكنيسة اللي في النص هي كنيسة العليقة المقدسة، والمعروفة كمان بكنيسة هيلانة، اتبنت في المكان اللي التقليد بيقول إن موسى شاف فيه الشجيرة؛ والعليقة اللي بتنمو في الحوش بيتقال إنها هي نفس الشجيرة، والمرجع العربي بيسجل الكلام إن محاولات زراعتها بره الدير فشلت. والدير كمان فيه بئر موسى اللي بيتقال إن موسى قابل فيه صفورة، والبئر لسه واحد من المصادر الرئيسية لمية الدير. والمكان مقدس في اليهودية والمسيحية والإسلام."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery",
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%B3%D8%A7%D9%86%D8%AA_%D9%83%D8%A7%D8%AA%D8%B1%D9%8A%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "The name came later than the building. The English reference records that centuries after the foundation the body of Catherine of Alexandria was said to be found in a cave in the area, that the relics turned the monastery into a major pilgrimage and that it was eventually renamed for her. The Arabic reference tells it differently in detail: it puts her birth in Alexandria in 194, then has her relics surface in a monk's dream about three centuries after her death, and says the monastery became known by her name from the eleventh century. The two dates on that page sit uneasily together, and the copy gives them as the reference has them.",
+            "ar": "الاسم جه بعد المبنى. المرجع الإنجليزي بيسجل إنه بعد قرون من التأسيس اتقال إن جسم كاترين الإسكندرانية اتلقى في كهف في المنطقة، وإن الرفات خلت الدير حج كبير وإنه في الآخر اتسمى عليها. والمرجع العربي بيحكيها بتفاصيل مختلفة: بيحط ميلادها في الإسكندرية سنة 194، وبعدها بتظهر رفاتها في حلم راهب بعد حوالي تلات قرون من موتها، وبيقول إن الدير اتعرف باسمها من القرن الحداشر. والتاريخين على نفس الصفحة مش مرتاحين لبعض، والنص بيديهم زي ما المرجع جابهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery",
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%B3%D8%A7%D9%86%D8%AA_%D9%83%D8%A7%D8%AA%D8%B1%D9%8A%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "The walls are the reason there is anything to see. The English reference records that in the seventh century the isolated anchorites of Sinai were eliminated and only the fortified monastery remained, that until the twentieth century access was through a door high in the outer walls, and that the monastery's king post truss is the oldest known surviving roof truss in the world. A place that survived by being hard to enter explains its own shape: a church, a well and a garden pressed inside a keep.",
+            "ar": "الحيطان هي سبب إن فيه حاجة تتشاف أصلاً. المرجع الإنجليزي بيسجل إنه في القرن السابع اتقضى على النسّاك المعزولين في سيناء وفضل الدير المحصن بس، وإن الوصول كان لحد القرن العشرين من باب عالي في السور الخارجي، وإن جمالون الدير هو أقدم جمالون سقف باقي في العالم. ومكان نجا لأن الدخول عليه كان صعب بيفسر شكله: كنيسة وبئر وجنينة مضغوطين جوّه حصن."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+          ]
+        },
+        {
+          "text": {
+            "en": "The medieval centuries left layers rather than a single story. The English reference records Crusader-era patronage that brought more pilgrims, dependencies in Egypt, Palestine, Syria, Crete, Cyprus and Constantinople, and a multiethnic community of Arab, Greek, Syrian, Slavonic and Georgian monks that became almost exclusively Greek Orthodox under the Ottomans. It records a mosque created from an existing chapel in the Fatimid period, with a minaret dated 1106, in regular use until the thirteenth century and still used on special occasions; and the Dominican Felix Fabri, visiting in the fifteenth century, described gardens with more than three thousand olive trees, figs, pomegranates and almonds.",
+            "ar": "قرون الوسطى سيبت طبقات مش حكاية واحدة. المرجع الإنجليزي بيسجل رعاية من عصر الحروب الصليبية جابت حجاج أكتر، وتوابع للدير في مصر وفلسطين والشام وكريت وقبرص والقسطنطينية، وجماعة متعددة الأجناس من رهبان عرب ويونانيين وسريان وسلاف وجورجيين بقت شبه يونانية أرثوذكسية بس في العهد العثماني. وبيسجل مسجد اتعمل من كنيسة موجودة في العهد الفاطمي، ومنارته مؤرخة بسنة 1106، وفضل مستخدم بانتظام لحد القرن التلاتاشر ولسه بيتستخدم في مناسبات؛ ويسجل الرحالة الدومينيكاني فيليكس فابري اللي زار في القرن الخمستاشر ووصف جناين فيها أكتر من تلات آلاف شجرة زيتون وتين ورمان ولوز."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the decline, which is part of the record. The English reference counts several hundred monks in the mid-fourteenth century and only several dozen a hundred years later, records Bedouin harassment and the robbing of the community's property at el-Tor, and the capture and sacking of the monastery in 1505, after which the Mamluk Sultanate ordered the property returned but could not restore order. The German explorer Martin von Baumgarten visited in 1507 and wrote down what he saw of the decline.",
+            "ar": "وبعدها الانحدار، وهو جزء من السجل. المرجع الإنجليزي بيعد كام مية راهب في نص القرن الاربعتاشر وعشرات بس بعد مية سنة، وبيسجل مضايقات البدو وسرقة أملاك الجماعة في الطور، والاستيلاء على الدير ونهبه سنة 1505، وبعدها أمرت دولة المماليك بإرجاع الأملاك بس ما قدرتش تفرض النظام. والرحالة الألماني مارتن فون باومجارتن زار سنة 1507 وكتب اللي شافه من الانحدار."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+          ]
+        },
+        {
+          "text": {
+            "en": "The library is the part that outlives everything else. The English reference dates its founding between 527 and 565 and records that Guinness recognises it as the world's oldest continuously operating library, holding the second-largest collection of early codices and manuscripts after the Vatican Library, in Greek, Christian Palestinian Aramaic, Syriac, Georgian, Arabic, Ge'ez, Latin, Armenian and Church Slavonic, with rare Hebrew and Coptic books. It also records the Codex Sinaiticus, found by Constantin von Tischendorf at the monastery in 1844 and 1859, which left for Imperial Russia in circumstances long disputed until a donation act of 1869 was found in 2003, and which Stalin sold in 1933 to the British Museum; it is now in the British Library in London.",
+            "ar": "المكتبة هي الجزء اللي بيعيش أطول من أي حاجة تانية. المرجع الإنجليزي بيأرخ تأسيسها بين 527 و565 وبيسجل إن جينيس بتعتبرها أقدم مكتبة شغالة من غير انقطاع في العالم، وفيها تاني أكبر مجموعة مخطوطات وكتب قديمة بعد مكتبة الفاتيكان، باليوناني والآرامي الفلسطيني المسيحي والسرياني والجورجي والعربي والجعزي واللاتيني والأرمني والسلافي الكنسي، ومعاها كتب عبرية وقبطية نادرة. وبيسجل كمان مخطوطة سيناء اللي لقاها قسطنطين فون تشندورف في الدير سنة 1844 و1859، واللي خرجت لروسيا القيصرية في ظروف اتجادل عليها طويلاً لحد ما اتلقت وثيقة إهداء سنة 1869 في 2003، واللي ستالين باعها سنة 1933 للمتحف البريطاني؛ وهي دلوقتي في المكتبة البريطانية في لندن."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+          ]
+        },
+        {
+          "text": {
+            "en": "The recent record is administrative and it is unfinished. The English reference records that in April 2017 an attack at a checkpoint near the monastery killed one policeman and injured three police officers, and that in May 2025 the Ismailia Court of Appeal ruled on a case between the South Sinai governorate and the Church of Sinai over the land under the monastery and around it, holding that the monastery has usufruct rights and that the site is part of the public domain and classified as an antiquity, with the case still running and the governorate filing a request for clarification. It also records the state's Great Transfiguration Project for religious tourism in the area, and the enthronement of Symeon VI as Archbishop of Mount Sinai and Raithu in October 2025, with Egyptian authorities maintaining that the abbot must be an Egyptian citizen.",
+            "ar": "السجل القريب إداري ولسه مفتوح. المرجع الإنجليزي بيسجل إنه في أبريل 2017 هجوم على نقطة تفتيش قريبة من الدير قتل شرطي وأصاب تلاتة، وإنه في مايو 2025 محكمة استئناف الإسماعيلية حكمت في قضية بين محافظة جنوب سيناء وكنيسة سيناء على الأرض اللي تحت الدير وحواليه، وقالت إن للدير حق انتفاع وإن الموقع جزء من الأملاك العامة ومصنف أثر، والقضية لسه شغالة والمحافظة قدمت طلب توضيح. وبيسجل كمان مشروع التجلي الأعظم اللي بتعمله الدولة للسياحة الدينية في المنطقة، وتنصيب سيمون السادس رئيس أساقفة جبل سيناء ورايثو في أكتوبر 2025، مع إن السلطات المصرية بتقول إن رئيس الدير لازم يكون مواطن مصري."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -8546,7 +8701,11 @@
           "https://english.ahram.org.eg/News/547087.aspx"
         ]
       }
-    ]
+    ],
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery": "Saint Catherine's Monastery, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%B3%D8%A7%D9%86%D8%AA_%D9%83%D8%A7%D8%AA%D8%B1%D9%8A%D9%86": "دير سانت كاترين, Arabic Wikipedia"
+    }
   },
   "mount-sinai": {
     "see": {
