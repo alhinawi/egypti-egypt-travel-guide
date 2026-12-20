@@ -11169,7 +11169,7 @@
         ]
       }
     ],
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-20",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
@@ -11285,10 +11285,66 @@
       ]
     },
     "see": {
-      "ar": "اسم إيل جاردن جاي من ثعابين البحر الصغيرة اللي بتطلع من جحور في القاع الرملي وتختفي فيه لما حد يقرب. وصف بادي للموقع بيميز بين المنحدر الرملي ومناطق المرجان الصلب واللين القريبة منه. الفكرة هنا إنك تلاحظ اختلاف البيئات تحت الميه وسلوك الكائنات، مش إن «الجاردن» حديقة على اليابسة.",
-      "en": "Eel Garden takes its name from garden eels that rise from burrows in the sandy seabed and retreat when approached. PADI's site description distinguishes the sand slope from nearby hard and soft corals. The interest is in those different underwater habitats and the animals' behaviour: the \"garden\" is a marine environment, rather than a park on land.",
+      "en": "A shore dive on the Dahab promenade named after the garden eels that stand out of the sand in loose colonies and drop back into their burrows the moment something moves at them quickly. The site is a sandy slope with a coral garden along its edge, entered from the beach at the north end of the promenade, and its draw is behaviour rather than depth: slow down and the sand fills with eels, rush and you get an empty patch. The recreational profile runs from about 5 to 25 metres, most dives stay shallower, and the usual route goes out along the reef and comes back shallow across the sand, which puts the eels at the end of the dive. It is a gentle site that suits a newer diver and a snorkeller, but it is also a heavily used one: the sand silts, and a dropped knee or a hard fin kick both greys the water and puts the colony down. The name is a description of an animal colony rather than a park on land. Arrangements are a licensed Dahab centre's call, and the sea decides on the day, so check the current position before you plan it.",
+      "ar": "غوصة من الشط على كورنيش دهب، اسمها جاي من ثعابين البحر اللي بتقف طالعة من الرمل في مستعمرات متفككة وبترجع لجحرها في لحظة لو حاجة كبيرة اتحركت ناحيتها بسرعة. الموقع منحدر رملي وحواليه جنينة مرجان على الحرف، والدخول من الشط في آخر الكورنيش من ناحية الشمال، واللي بيخليه يستاهل إنك تهدّي مش إنك تنزل أعمق: امشي على مهلك يبقى الرمل مليان ثعابين، واستعجل تطلع على حتة رمل فاضية. عمق الغوصة المعتاد من حوالي 5 لحد 25 متر، ومعظم الغوصات بتفضل أقل من كده، والطريق المعتاد بيطلع على الشعاب ويرجع ضحل على الرمل، فالتماسيح بتطلع في آخر الغوصة. وموقع هادي ينفع لغواص جديد وللسنوركل، بس هو كمان موقع مستعمل كتير: الرمل بيعكر بسرعة، وركبة بتنزل على الأرض أو رفسة زعنفة قوية بتعكّر المية للكل وبتنزّل المستعمرة في نفس الوقت. والاسم وصف مستعمرة كائنات حية مش حديقة على اليابس. والترتيبات شغل مركز مرخّص في دهب، والبحر هو اللي بيقرر في اليوم، فراجع الوضع الحالي قبل ما تخطط.",
+      "sources": [
+        "https://www.padi.com/dive-site/egypt/eel-garden-3/",
+        "https://dahab101.com/dive-sites/eel-garden"
+      ],
       "source_urls": [
-        "https://www.padi.com/dive-site/egypt/eel-garden-3/"
+        "https://www.padi.com/dive-site/egypt/eel-garden-3/",
+        "https://dahab101.com/dive-sites/eel-garden"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start with the entry, because the two references describe it differently and both are worth knowing. Dahab101 calls it a shore entry at the north end of the promenade, walkable from the centre with your kit on, easy on a calm day and awkward with any surface movement over uneven ground. PADI describes walking over the reef plate to an entry spot that is a nine-metre canyon before the site opens into a large sandy area. Either way you are walking in from the beach in town, not taking a boat.",
+            "ar": "ابدأ بالدخول، لأن المرجعين بيوصفوه بشكل مختلف والاتنين يستاهلوا تعرفهم. دهاب 101 بيقول إنه دخول من الشط في آخر الكورنيش من ناحية الشمال، تنفع تمشي له من نص البلد بالعتاد على ضهرك، ساهل في يوم البحر هادي وصعب لو فيه أي حركة على السطح والأرض مش مستوية. وبادي بيوصف المشي على طبق الشعاب لحد نقطة دخول عبارة عن ممر بعمق تسع متر قبل ما الموقع يفتح على مساحة رمل كبيرة. في الحالتين إنت ماشي داخل من الشط جوّه البلد، مش راكب مركب."
+          },
+          "source_urls": [
+            "https://dahab101.com/dive-sites/eel-garden",
+            "https://www.padi.com/dive-site/egypt/eel-garden-3/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The eels are the whole point and they set the terms. PADI describes countless garden eels carpeting the sea floor not far from the entry, waving to and fro in the current like synchronized swimmers and vanishing back into the sand as you approach; Dahab101 puts it more bluntly, that they retract the moment something large moves at them quickly, so approach fast and you get a patch of empty sand. That is the dive: the colony is a test of how quietly you can move, not of how deep you can go.",
+            "ar": "الثعابين هي الحكاية كلها وهي اللي بتحط الشروط. بادي بيوصف أعداد ما تتعدش من ثعابين البحر بتفرش القاع قريب من نقطة الدخول، بتتمرجح مع التيار زي متسابقين متزامنين وبتختفي في الرمل وإنت بتقرب؛ ودهاب 101 بيقولها أوضح، إنها بترجع لحجرها في لحظة لو حاجة كبيرة اتحركت ناحيتها بسرعة، فتستعجل تطلع على حتة رمل فاضية. ودي الغوصة: المستعمرة اختبار لهدوء حركتك مش لعمقك."
+          },
+          "source_urls": [
+            "https://www.padi.com/dive-site/egypt/eel-garden-3/",
+            "https://dahab101.com/dive-sites/eel-garden"
+          ]
+        },
+        {
+          "text": {
+            "en": "The route has a shape and the two references agree on it. PADI records a sandy area that slopes down gradually, a jutting reef lying perpendicular to the main reef, a nearly flat section of reef at about 20 metres with coral boulders and table corals where barracuda congregate and patrol, and a return at 5 to 10 metres past a wide range of soft and hard corals with the chance of a seagrass ghost pipefish. Dahab101 gives a recreational profile of about 5 to 25 metres, most dives shallower, with a common route out along the reef and back shallow across the sand.",
+            "ar": "الطريق ليه شكل والمرجعين متفقين عليه. بادي بيسجل مساحة رمل بتنحدر بالتدريج، وشعبة بارزة عمودية على الشعبة الرئيسية، وجزء شبه مستوي من الشعاب على حوالي 20 متر فيه كتل مرجان ومرجان طاولة وبيتجمع عليه سمك البراكودا، ورجوع على 5 لحد 10 متر بيعدي على تنويع واسع من المرجان الطري والصلب ومعاه فرصة تشوف سمكة أنبوب الشبح في الحشيش البحري. ودهاب 101 بيدي عمق غوص معتاد من حوالي 5 لحد 25 متر، ومعظم الغوصات أقل، وطريق شايع بيطلع على الشعاب ويرجع ضحل على الرمل."
+          },
+          "source_urls": [
+            "https://www.padi.com/dive-site/egypt/eel-garden-3/",
+            "https://dahab101.com/dive-sites/eel-garden"
+          ]
+        },
+        {
+          "text": {
+            "en": "What it asks of you is buoyancy, not courage. Dahab101 rates it a gentle shore dive at open water level with a gentle current, usable for snorkelling and freediving, with night diving depending on the operator and moderate traffic. The same reference explains why control matters here more than at a deep site: the sand silts readily, and a dropped knee or a hard fin kick greys the water for everyone behind you and puts the eels down at the same time.",
+            "ar": "اللي الموقع بيطلبه منك هو التحكم في الطفو مش الشجاعة. دهاب 101 بيقيّمه غوصة شط هادية على مستوى الأوبن ووتر بتيار خفيف، تنفع للسنوركل والفريدايفينج، والغوص الليلي على حسب المنظم، والزحمة عليه متوسطة. ونفس المرجع بيفسر ليه التحكم هنا أهم من أي موقع عميق: الرمل بيعكر بسرعة، وركبة بتنزل على الأرض أو رفسة زعنفة قوية بتعكّر المية لكل اللي وراك وبتنزّل الثعابين في نفس اللحظة."
+          },
+          "source_urls": [
+            "https://dahab101.com/dive-sites/eel-garden"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the practical side, which is a town site with a licensed centre in it. Dahab101 records the position as a shore entry at the north end of the promenade, walkable from the centre, which is what makes it a half-day rather than an expedition. PADI gives the site's coordinates as 28.50503 and 34.52009 and lists it as a beach and reef dive with sharks, whales, dolphins and turtles among the sightings it records, none of which is promised on any given day. Conditions decide, and so does the centre's assessment of your experience: check the current position before you go.",
+            "ar": "وبعدين الناحية العملية، وهو موقع جوّه البلد وفيه مراكز مرخّصة. دهاب 101 بيسجل مكانه كدخول من الشط في آخر الكورنيش من ناحية الشمال، تنفع تمشي له من نص البلد، وده اللي بيخليه نص يوم مش رحلة. وبادي بيدي إحداثيات الموقع 28.50503 و34.52009 وبيصنفه غوصة شط وشعاب، وبيذكر بين اللي بيتشاف فيه قروش وحيتان ودلافين وسلاحف، ومفيش حاجة منها مضمونة في يوم معين. والبحر هو اللي بيقرر، وتقييم المركز لخبرتك كمان: راجع الوضع الحالي قبل ما تروح."
+          },
+          "source_urls": [
+            "https://dahab101.com/dive-sites/eel-garden",
+            "https://www.padi.com/dive-site/egypt/eel-garden-3/"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -11305,6 +11361,15 @@
           ]
         }
       ]
+    },
+    "sourceLabels": {
+      "https://www.padi.com/dive-site/egypt/eel-garden-3/": "Eel Garden dive site, PADI",
+      "https://dahab101.com/dive-sites/eel-garden": "Eel Garden, Dahab101"
+    },
+    "map": {
+      "lat": 28.50503,
+      "lon": 34.52009,
+      "source": "https://www.padi.com/dive-site/egypt/eel-garden-3/"
     }
   },
   "lighthouse": {
