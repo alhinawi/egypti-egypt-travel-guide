@@ -1889,39 +1889,77 @@
   },
   "mosque-of-ibn-tulun": {
     "see": {
-      "en": "Look for these features where current access permits.",
-      "ar": "دور على التفاصيل دي في الأجزاء المتاحة للزيارة.",
+      "en": "The 9th-century Tulunid mosque on the Hill of Thanksgiving, the oldest mosque in Egypt to keep its original form: a vast courtyard with pointed brick arches and carved stucco, a spiral minaret, and the Gayer-Anderson house next door. Cross the courtyard slowly; the stucco and the inscription frieze are the reason to come.",
+      "ar": "جامع طولوني من القرن التاسع على جبل يشكر، أقدم جامع في مصر محافظ على شكله الأصلي: صحن واسع بأقواس مدببة من الطوب وزخارف جصية، ومئذنة ملتفة، وقصر جاير أندرسون جنبه. امشي الصحن على مهلك؛ الجص وإفريز النقش هما سبب الزيارة.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D8%A8%D9%86_%D8%B7%D9%88%D9%84%D9%88%D9%86"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D8%A8%D9%86_%D8%B7%D9%88%D9%84%D9%88%D9%86"
+      ],
       "items": [
         {
           "text": {
-            "en": "The large courtyard and central domed fountain.",
-            "ar": "الصحن الكبير والفسقية اللي فوقها قبة في النص."
+            "en": "The courtyard is the point of the building, and it is enormous. Inside, a vast open sahn is surrounded on four sides by roofed halls divided by rows of pointed arches on brick piers, with the prayer hall on the qibla side five aisles deep and the other three sides two aisles deep; the piers carry engaged columns at the corners, and the pointed windows between the arches have their own little colonettes. Including the outer enclosure, the English reference gives the area as 26,318 square metres, while the Arabic reference gives it as about six and a half feddans; both are carried, and either way it is one of the largest mosques in Egypt.",
+            "ar": "الصحن هو مقصد المبنى، وهو ضخم. من جوّه صحن مفتوح واسع محاط من أربع جهات بأروقة مسقوفة مقسمة صفوف أقواس مدببة على دعامات طوب، وقاعة الصلاة على ناحية القبلة خمسة أروقة عمقاً والتلات جهات التانية رواقين؛ والدعامات فيها أعمدة ملتصقة عند الأركان، والشبابيك المدببة بين الأقواس ليها عميدات صغيرة. وبحساب الزيادة الخارجية، المرجع الإنجليزي بيدي المساحة 26,318 متر مربع، والمرجع العربي بيديها حوالي ستة أفدنة ونص؛ والرقمين مذكورين، وفي الحالتين هو من أكبر جومات مصر."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/ahmad-ibn-tulun-mosque/"
+            "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D8%A8%D9%86_%D8%B7%D9%88%D9%84%D9%88%D9%86"
           ]
         },
         {
           "text": {
-            "en": "Geometric and plant designs in the stucco around arches and windows.",
-            "ar": "الزخارف الهندسية والنباتية بالجص حوالين العقود والشبابيك."
+            "en": "The stucco is what to look at closely, because it is original. The English reference records that the arches, their undersides and the capitals are covered in carved stucco with geometric and floral patterns derived from the Abbasid styles known as Samarra B and Samarra C, that only the southwestern side still keeps most of its intrados decoration, and that the stucco was originally painted in vivid colours that have faded away. The 128 windows are outlined with the same stucco and closed with stucco grilles; three or four of the grilles are original from Ibn Tulun's time and carry the simplest designs, and at least six come from Lajin's restoration of 1296.",
+            "ar": "الجص هو اللي تبص عليه قريب، لأنه أصلي. المرجع الإنجليزي بيسجل إن الأقواس وبواطنها وتيجان الأعمدة مغطاة بجص محفور بنقوش هندسية ونباتية مستمدة من الطرازين العباسيين المعروفين بسامراء ب وسامراء ج، وإن الناحية الجنوبية الغربية بس هي اللي لسه محتفظة بأغلب زخرفة بواطن أقواسها، وإن الجص كان في الأصل ملون بألوان قوية بهتت. و128 شباك محدد محددة بنفس الجص ومقفولة بشبكات جصية؛ تلاتة أو أربعة من الشبكات أصلية من عهد ابن طولون وبتصميمات أبسط، وستة على الأقل من ترميم لاجين سنة 1296."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/ahmad-ibn-tulun-mosque/"
+            "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D8%A8%D9%86_%D8%B7%D9%88%D9%84%D9%88%D9%86"
           ]
         },
         {
           "text": {
-            "en": "The spiral minaret, without assuming a climb is currently permitted.",
-            "ar": "المئذنة الملتفة، من غير افتراض إن الصعود متاح حاليًا."
+            "en": "Look up at the frieze, because almost nobody does. The English reference records a wooden frieze running below the ceiling around the walls of the whole mosque, carved in Kufic with Qur'anic verses, nearly 2 kilometres long in total and covering roughly a fifteenth of the book; much of it has disappeared and what remains is fragmented around the building. It also records that this makes the mosque the oldest surviving Islamic monument with religious inscriptions of that length. The Arabic reference adds that al-Hakim sent 814 Qur'ans down to the mosque, which tells you what the building was for beyond prayer.",
+            "ar": "بص لفوق على الإفريز، لأن محدش تقريباً بيعملها. المرجع الإنجليزي بيسجل إفريز خشب بيجري تحت السقف حوالين حوائط الجامع كله، محفور بالخط الكوفي بآيات قرآنية، طوله حوالي 2 كيلومتر في المجموع وبيغطي حوالي جزء من خمسة عشر من القرآن؛ وكثير منه اختفى واللي فاضل مبعثر في المبنى. وبيسجل كمان إن ده بيخلي الجامع أقدم أثر إسلامي باقي فيه نقوش دينية بالطول ده. والمرجع العربي بيضيف إن الحاكم أنزل للجامع 814 مصحفاً، وده بيقولك المبنى كان ليه إيه غير الصلاة."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/ahmad-ibn-tulun-mosque/"
+            "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D8%A8%D9%86_%D8%B7%D9%88%D9%84%D9%88%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "The minaret is the picture everyone takes, and the argument about it is worth knowing. It has a rectangular base, a cylindrical section above it, an external staircase spiralling around both, and a ribbed lantern summit; a bridge with horseshoe arches connects it to the mosque wall. The English reference records that the date of construction is genuinely disputed: Creswell argued the whole tower is Lajin's reconstruction inspired by the Tulunid original, Bloom placed a rebuild in the late 12th or early 13th century, Behrens-Abouseif argued most of the original survived and Lajin restored and added to it, and Swelim suggested a damaged original was replaced in stages. What is not disputed is that Ibn Tulun's minaret had an external staircase, and that at least one source says the staircase was wide enough for two camels.",
+            "ar": "المئذنة هي الصورة اللي الكل بيصورها، والخلاف حولها يستاهل تعرفه. ليها قاعدة مستطيلة وجزء أسطواني فوقها وسلالم خارجية بتلف حوالين الاتنين وقمة مضلعة؛ وكوبري بأقواس حدوة بيوصلها بحائط الجامع. والمرجع الإنجليزي بيسجل إن تاريخ البناء مختلف عليه فعلاً: كريسول شاف البرج كله إعادة بناء من لاجين مستوحاة من الأصل الطولوني، وبلوم حط إعادة بناء في آخر القرن الاتناشر أو أول التلاتاشر، وبهنس أبوسيف شافت إن أغلب الأصل عاش ولاجين رممه وضاف عليه، وسويلم اقترح إن الأصل اتضرر واتبدل على مراحل. واللي مش مختلف عليه إن مئذنة ابن طولون كان ليها سلالم خارجية، وإن مصدر على الأقل بيقول إن السلالم كانت وسع جملين."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D8%A8%D9%86_%D8%B7%D9%88%D9%84%D9%88%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mihrabs are the detail that rewards a second lap of the prayer hall. The English reference counts six: the main concave niche in the centre of the qibla wall, tallest of them, with Tulunid stucco around it and pairs of marble columns with Coptic-style capitals, redecorated under Lajin; a smaller Mamluk stucco niche to its left; two Samarran-style flat niches on the piers flanking the dikka, one with a star medallion hanging from a chain; and on the western side a flat niche installed by al-Afdal Shahinshah in 1094, a replica of one now in the Museum of Islamic Art, whose inscription names the Fatimid caliph al-Mustansir. Beside it are the remains of a later copy that names Lajin instead, which the English reference calls an unusual act of copying in Cairo's architecture.",
+            "ar": "المحاريب هي التفصيل اللي يستاهل دورة تانية في قاعة الصلاة. المرجع الإنجليزي بيعد ستة: التجويف الرئيسي في نص حائط القبلة وأطولهم، وحواليه جص طولوني وجوزين أعمدة رخام بتيجان قبطية، واتعاد تزيينه في عهد لاجين؛ ومحراب جصي مملوكي أصغر على شماله؛ ومحرابين مسطحين على طراز سامراء على الدعامتين اللي على جنب الدكة، واحد فيهم فيه ميدالية نجمة معلقة في سلسلة؛ وعلى الناحية الغربية محراب مسطح حطه الأفضل شاهنشاه سنة 1094، نسخة من واحد دلوقتي في متحف الفن الإسلامي، ونقشه بيسمي الخليفة الفاطمي المستنصر. وجنبه بقايا نسخة متأخرة بتسمي لاجين بدل المستنصر، والمرجع الإنجليزي بيوصفها بحالة نادرة من النسخ في عمارة القاهرة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D8%A8%D9%86_%D8%B7%D9%88%D9%84%D9%88%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "Walk out through the ziyada and round the outside, because the enclosure is part of the design. The English reference records that the outer enclosure surrounds the mosque on three sides as a buffer between prayer and street, that it originally held ablution facilities, latrines and a medical clinic, and that the mosque had twenty-two entrances, nineteen through the ziyada and three in the qibla wall, of which only one is used by visitors today; neither wall was given a grand entrance, which is why the building does not announce itself. In the southwestern corner of the ziyada stands a sabil-kuttab attributed to Lajin in 1296 or to Qaytbay between 1462 and 1482, and outside the eastern wall is the pair of 16th and 17th-century houses that became the Gayer-Anderson Museum, which has its own page here.",
+            "ar": "اخرج من الزيادة ولف من بره، لأن الحوش الخارجي جزء من التصميم. المرجع الإنجليزي بيسجل إن الزيادة بتحيط الجامع من تلات جهات كحاجز بين الصلاة والشارع، وإنها كانت فيها في الأصل أماكن وضوء ودورات مية وعيادة، وإن الجامع كان ليه اتنين وعشرين مدخل، تسعتاشر من الزيادة وتلاتة في حائط القبلة، وواحد بس منهم مستخدم للزوار النهارده؛ ومفيش مدخل من المداخل أخد أهمية معمارية، وعشان كده المبنى مش بيعلن عن نفسه. وفي الركن الجنوبي الغربي من الزيادة فيه سبيل وكتاب بينسبه المرجع للسلطان لاجين سنة 1296 أو لقايتباي بين 1462 و1482، وبره الحائط الشرقي فيه جوز بيوت من القرنين الستاشر والسبعتاشر بقوا متحف جاير أندرسون، واللي ليه صفحة هنا."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D8%A8%D9%86_%D8%B7%D9%88%D9%84%D9%88%D9%86"
           ]
         }
-      ],
-      "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/ahmad-ibn-tulun-mosque/"
       ]
     },
     "wear": [
@@ -2080,7 +2118,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-21",
     "map": {
       "lat": 30.02888889,
       "lon": 31.24944444,
@@ -2143,11 +2181,97 @@
     },
     "buy": [],
     "history": {
-      "en": "Built in 876-879 for Ahmad Ibn Tulun, this congregational mosque served his new capital al-Qatai. Its broad courtyard, brick architecture and stucco ornament connect Cairo with Abbasid architectural traditions, while the spiral minaret is its best-known feature.",
-      "ar": "جامع أحمد بن طولون اتبنى بين 876 و879 علشان يخدم عاصمته الجديدة القطائع. الصحن الواسع وعمارة الطوب والزخارف الجصية بيربطوا القاهرة بتقاليد العمارة العباسية، والمئذنة الملتفة أشهر علامة فيه.",
-      "items": [],
+      "en": "The oldest mosque in Egypt that still looks like itself: built in the 870s for a governor who had just made himself independent, modelled on the Abbasid mosques of Samarra, and standing on a rock called the Hill of Thanksgiving with a spiral minaret you can climb. Everything else in Cairo has been rebuilt; this one was mostly left alone.",
+      "ar": "أقدم جامع في مصر لسه شبه نفسه: اتبنى في السبعينات والتمانينات من القرن التاسع لحاكم كان لسه مستقل بنفسه، على طراز جومات سامراء العباسية، وواقف على ربوة اسمها جبل يشكر بمئذنة ملتفة تقدر تطلعها. كل حاجة تانية في القاهرة اتعاد بناؤها، وده أغلبها اتصان.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D8%A8%D9%86_%D8%B7%D9%88%D9%84%D9%88%D9%86"
+      ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/ahmad-ibn-tulun-mosque/"
+        "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D8%A8%D9%86_%D8%B7%D9%88%D9%84%D9%88%D9%86"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start with what makes this one different. The English reference calls it the oldest well-preserved mosque in Egypt and the oldest mosque in the country to largely retain its original form; the Arabic reference puts it as the oldest standing mosque in Egypt because Amr's mosque, older than it, has been altered by centuries of repairs. Both descriptions point at the same thing: this is the one building in Cairo where you are looking at a 9th-century interior rather than a restoration of one.",
+            "ar": "ابدأ بالحاجة اللي بتخلي الجامع ده مختلف. المرجع الإنجليزي بيسميه أقدم جامع محفوظ في مصر وأقدم جامع في البلد لسه محافظ على شكله الأصلي بدرجة كبيرة؛ والمرجع العربي بيحطه كأقدم جامع قائم في مصر لأن جامع عمرو، الأقدم منه، غيّرته إصلاحات قرون. والوصفين بيشاوروا على نفس الحاجة: ده المبنى الوحيد في القاهرة اللي بتشوف فيه فراغ من القرن التاسع مش ترميم ليه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D8%A8%D9%86_%D8%B7%D9%88%D9%84%D9%88%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "The dates are close but not identical, so both are given. The Arabic reference records that Ahmad ibn Tulun ordered the mosque in 263 AH, which it gives as 877, for his new capital al-Qata'i. The English reference records that al-Maqrizi dates the start of construction to 876, and that an original inscription slab in the mosque gives the completion as Ramadan 265 AH, April to May 879. Ibn Tulun had arrived in Egypt in 868 as the Abbasid governor's deputy and made himself a de facto independent ruler; the mosque was the third congregational mosque built in what is now Cairo, after the mosque of Amr and the main mosque of al-Askar.",
+            "ar": "التواريخ قريبة بس مش متطابقة، فالرقمين مكتوبين. المرجع العربي بيسجل إن أحمد بن طولون أمر بالجامع سنة 263 هجرية، وبيحطها 877، لعاصمته الجديدة القطائع. والمرجع الإنجليزي بيسجل إن المقريزي بيأرخ بداية البناء بسنة 876، وإن لوح تأسيس أصلي في الجامع بيدي الخلاص في رمضان 265 هجرية، أبريل ومايو 879. وابن طولون كان وصل مصر سنة 868 كنائب لوالي الخلافة العباسي وبقى حاكم مستقل فعلياً؛ والجامع كان تالت جامع جامع اتبنى في اللي بقى القاهرة، بعد جامع عمرو والجامع الكبير في العسكر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D8%A8%D9%86_%D8%B7%D9%88%D9%84%D9%88%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "The site and the shape come from where Ibn Tulun had been. He built on a small rock hill called Jabal Yashkur, the Hill of Thanksgiving, and the English reference records a local legend that this is where Noah's ark came to rest rather than on Ararat; the Arabic reference notes that the mosque is counted among the hanging mosques because it sits on the rock rather than on flat ground. The design follows the Abbasid mosques of Samarra, where Ibn Tulun had spent much of his career before Egypt, and the Arabic reference names the Malwiya spiral minaret there as the model. He built his administrative palace, the Dar al-Imara, against the southeastern side, and a doorway to the right of the mihrab still leads to where it stood.",
+            "ar": "الموقع والشكل جايين من المكان اللي ابن طولون كان فيه. بنى على ربوة صخرية اسمها جبل يشكر، والمرجع الإنجليزي بيسجل حكاية محلية إن سفينة نوح رست هنا مش على أرارات؛ والمرجع العربي بيسجل إن الجامع بيتحسب من المساجد المعلقة لأنه على الصخر مش على أرض مستوية. والتصميم بيتبع جومات سامراء العباسية، اللي ابن طولون قضى جزء كبير من شغله فيها قبل مصر، والمرجع العربي بيسمي المئذنة الملوية هناك كموديل. وبنى قصره الإداري، دار الإمارة، على الناحية الجنوبية الشرقية، ولسه فيه مدخل على يمين المحراب بيوصل لمكانها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D8%A8%D9%86_%D8%B7%D9%88%D9%84%D9%88%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "The architect is a genuine argument between the sources, and the Arabic reference is the one that sets out the case. The English reference, following the 10th-century writer al-Balawi, names him as a man called al-Nasrani, a non-Muslim, possibly Christian, who had built Ibn Tulun's aqueduct at Basatin. The Arabic reference records that historians disagreed: one group holds the Christian builder story, in which he designed the mosque without columns after Ibn Tulun refused to strip churches for them, and was rewarded with 10,000 dinars; another group holds that he was an Iraqi, because the design follows Samarra and the building uses brick piers instead of marble columns, and some of them name Ahmad ibn Muhammad al-Hasib, who came from Iraq to build the new Nilometer on Roda.",
+            "ar": "المهندس خلاف حقيقي بين المصادر، والمرجع العربي هو اللي بيعرض القضية. المرجع الإنجليزي، متبعاً البلوي من القرن العاشر، بيسميه راجل اسمه النصراني، غير مسلم ويمكن مسيحي، وكان بنى قناة ابن طولون في البساتين. والمرجع العربي بيسجل إن المؤرخين اختلفوا: فريق بيمسك بحكاية الباني المسيحي، اللي صمم الجامع من غير أعمدة بعد ما ابن طولون رفض ياخد أعمدة من الكنايس، واتكافئ بعشرة آلاف دينار؛ وفريق تاني شايف إنه كان عراقي، لأن التصميم بيتبع سامراء والمبنى بيستخدم دعامات طوب مش أعمدة رخام، وبعضهم بيسميه أحمد بن محمد الحاسب اللي جه من العراق يبني مقياس النيل الجديد في الروضة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D8%A8%D9%86_%D8%B7%D9%88%D9%84%D9%88%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "Al-Qata'i did not last, and the mosque is what survived it. The English reference records that the Abbasid general Muhammad ibn Sulayman al-Katib razed the city in 905 and left only the mosque and the Dar al-Imara standing, because the mosque had a religious function and the palace could be reused by the governors who followed. The Arabic reference records the same survival and adds what happened to the building afterwards: al-Hafiz ordered repairs in 1131, Badr al-Jamali repaired it after the famine and epidemic of 1077, Saladin's era saw a group of North Africans living in it, and Baybars turned its annexes into a grain store in 1263. The mosque is the only monument of Ibn Tulun's city that still stands.",
+            "ar": "القطائع ما فضلتش، والجامع هو اللي عاش بعدها. المرجع الإنجليزي بيسجل إن القائد العباسي محمد بن سليمان الكاتب هد المدينة سنة 905 وما سابش غير الجامع ودار الإمارة، لأن الجامع ليه وظيفة دينية والقصر ممكن يتعاد استخدامه من الولاة اللي جم بعده. والمرجع العربي بيسجل نفس النجاة وبيضيف اللي حصل للمبنى بعد كده: الحافظ أمر بإصلاحات سنة 1131، وبدر الجمالي صلحه بعد الوباء والقحط سنة 1077، وفي عهد صلاح الدين سكن فيه فريق من المغاربة، وبيبرس حول ملحقاته لمخزن غلال سنة 1263. والجامع هو الأثر الوحيد الباقي من مدينة ابن طولون."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D8%A8%D9%86_%D8%B7%D9%88%D9%84%D9%88%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "Lajin is the second name on the building, and the story of why is one of the best in Cairo. The English reference records that after Sultan al-Ashraf Khalil was assassinated, one of the accomplices, Lajin, hid in the ruined mosque, spent a miserable year inside the ruins of the original minaret, and vowed that if he became sultan he would restore it; he did become sultan in 1296 and kept the vow. His work is most of what you see inside: the decoration of the main mihrab, the dome in front of it, the wooden minbar dated 1296, the fountain in the middle of the courtyard and the domed kiosk over it, and the upper ribbed section of the minaret.",
+            "ar": "لاجين هو الاسم التاني على المبنى، وحكاية السبب من أحسن حكايات القاهرة. المرجع الإنجليزي بيسجل إنه بعد ما السلطان الأشرف خليل اتقتل، واحد من المتورطين، لاجين، اختبأ في الجامع الخرب، وقضى سنة بائسة جوّه أطلال المئذنة الأصلية، ونذر إنه لو بقى سلطان هيرمم الجامع؛ وبقى سلطان فعلاً سنة 1296 ووفى بالنذر. وشغله هو أغلب اللي بتشوفه من جوّه: زخرفة المحراب الرئيسي، والقبة اللي قدامه، والمنبر الخشب المؤرخ 1296، والفسقية في نص الصحن والقبة اللي عليها، والجزء العلوي المضلع من المئذنة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D8%A8%D9%86_%D8%B7%D9%88%D9%84%D9%88%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the mosque had a bad century and a half, and the references give slightly different dates for the same slide. The English reference records that under Muhammad Ali it became a military hospital, then a salt warehouse, then a blacksmith's workshop, and that in 1846 Clot Bey got permission to turn it into a mental asylum, after which it became a poorhouse; the Arabic reference puts Clot Bey's conversion to a home for the destitute in 1847. In both accounts the damage was the same: arches around the courtyard walled up, structures built inside, part of the prayer hall ceiling collapsing, and by 1880 the Comite de Conservation des Monuments de l'Art Arabe closed the building and evicted its inhabitants. The ceiling was rebuilt in 1927 and the damaged arches in the two years after that.",
+            "ar": "وبعدها الجامع عاش قرن ونص وحش، والمرجعين بيدوا تواريخ مختلفة شوية لنفس التدهور. المرجع الإنجليزي بيسجل إنه في عهد محمد علي بقى مستشفى عسكري، وبعدها مخزن ملح، وبعدها ورشة حداد، وإن كلوت بك أخد تصريح سنة 1846 يحوله مصحة نفسية، وبعدها بقى ملجأ للعجزة؛ والمرجع العربي بيحط تحويل كلوت بك لملجأ للعجزة في 1847. وفي الروايتين الضرر واحد: أقواس حوالين الصحن اتبنت وسُدت، ومباني اتبنت جوّه، وجزء من سقف قاعة الصلاة وقع، ولحد 1880 لجنة حفظ الآثار العربية قفلت المبنى وطلعت ساكنيه. والسقف اتعاد بناؤه سنة 1927 والأقواس المتضررة في السنتين اللي بعدها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D8%A8%D9%86_%D8%B7%D9%88%D9%84%D9%88%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "The modern chapter is restoration, with one argument attached to it. The English reference records that the mosque was restored again from 2002 to 2004 at a cost of 2.5 million dollars, that the courtyard was paved with stone for the first time, and that the paving trapped humidity in the walls, which then had to be injected with a consolidant; it records that the work, and the paving in particular, was criticised by scholars of Islamic architecture including Caroline Williams. The Arabic reference records the earlier phases in detail: the Comite worked from 1890 to 1918 removing additions and houses blocking the eastern facade, and the Egyptian Antiquities Organization resumed work in 1978. The minaret was damaged at the top in the 1992 earthquake and was propped with scaffolding.",
+            "ar": "الفصل الحديث ترميم، ومعه خلاف واحد. المرجع الإنجليزي بيسجل إن الجامع اترمم تاني من 2002 لحد 2004 بتكلفة 2.5 مليون دولار، وإن الصحن اترصف بالحجر لأول مرة، وإن الرصف حبس الرطوبة في الحوائط فاحتاجت حقن بمادة تقوية؛ وبيسجل إن الشغل، والرصف خصوصاً، اتنقد من علما العمارة الإسلامية ومنهم كارولين وليامز. والمرجع العربي بيسجل المراحل الأقدم بالتفصيل: اللجنة اشتغلت من 1890 لحد 1918 وشالت إضافات ودور كانت بتحجب الواجهة الشرقية، وهيئة الآثار المصرية استأنفت الشغل سنة 1978. والمئذنة اتضرر أعلاها في زلزال 1992 واتسندت بسقالة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D8%A8%D9%86_%D8%B7%D9%88%D9%84%D9%88%D9%86"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -2285,6 +2409,10 @@
           "https://egymonuments.gov.eg/en/monuments/ahmad-ibn-tulun-mosque/"
         ]
       }
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun": "Mosque of Ibn Tulun, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D8%A8%D9%86_%D8%B7%D9%88%D9%84%D9%88%D9%86": "مسجد ابن طولون, Arabic Wikipedia"
     }
   },
   "giza-pyramids": {
