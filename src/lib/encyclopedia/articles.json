@@ -13596,47 +13596,171 @@
   },
   "al-muizz-street": {
     "history": {
-      "en": "Al-Muizz follows the old north-south axis of Fatimid Cairo. The street connects Bab al-Futuh to Bab Zuweila and preserves monuments whose dates range from the Fatimid period into the 19th century.",
-      "ar": "المعز بيمشي على المحور القديم من شمال القاهرة الفاطمية لجنوبها. الشارع بيربط باب الفتوح بباب زويلة، وفيه آثار من العصر الفاطمي لحد القرن التاسع عشر.",
-      "items": [],
+      "en": "The one street where a thousand years of Cairo are lined up in walking order: a Fatimid processional axis between two gates, filled in by Mamluks and Ottomans with mosques, madrasas, sabils and mausoleums, and still a working market rather than an exhibition. Walk it north to south and the city tells its own history in facades.",
+      "ar": "الشارع اللي ألف سنة من القاهرة مصطفة فيه بترتيب المشي: محور فاطمي بين بابين، المماليك والعثمانيين مليوه جومات ومدارس وأسبلة وأضرحة، ولسه سوق شغال مش معرض. امشيه من الشمال للجنوب وهتلاقي المدينة بتحكي تاريخها في واجهات.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Muizz_Street",
+        "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D8%B1%D8%B9_%D8%A7%D9%84%D9%85%D8%B9%D8%B2_%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%84%D9%87"
+      ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/archaeological-sites/al-muizz-street/"
-      ]
-    },
-    "see": {
-      "en": "Architectural details worth looking for, subject to current visitor access.",
-      "ar": "تفاصيل معمارية تستاهل تبص عليها، حسب إتاحة الزيارة الحالية.",
+        "https://en.wikipedia.org/wiki/Muizz_Street",
+        "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D8%B1%D8%B9_%D8%A7%D9%84%D9%85%D8%B9%D8%B2_%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%84%D9%87"
+      ],
       "items": [
         {
           "text": {
-            "en": "The different building types: mosques, schools, sabils, houses and commercial buildings.",
-            "ar": "تنوع المباني: جوامع ومدارس وأسبلة وبيوت ومباني تجارة."
+            "en": "Start with what the street is and what it was called. It runs north to south through the walled Fatimid city, from Bab al-Futuh to Bab Zuweila, both gates in the stone walls built by the vizier Badr al-Jamali in the 11th century. The English reference records that it was the city's main artery and was usually called the Qasaba, the axis where the souks concentrated; the Arabic reference records that the name al-Muizz li-Din Allah al-Fatimi was given to it in 1937 in honour of the caliph who founded Cairo, and that the name now covers a run of older street names, among them Bab al-Futuh, Amir al-Guyush, al-Nahhasin, Bayn al-Qasrayn, al-Sagha, al-Ashrafiyya, al-Shawwaiyyin, al-Aqqadin, al-Manakhliyya and al-Sukkariyya down to Bab Zuweila.",
+            "ar": "ابدأ بالشارع نفسه واسمه. بيمشي من الشمال للجنوب جوّه القاهرة الفاطمية المسورة، من باب الفتوح لباب زويلة، والبابين في الأسوار الحجرية اللي بناها الوزير بدر الجمالي في القرن الحداشر. المرجع الإنجليزي بيسجل إنه كان شريان المدينة الرئيسي وكان بيتسمى القصبة، المحور اللي اتجمعت فيه الأسواق؛ والمرجع العربي بيسجل إن اسم شارع المعز لدين الله الفاطمي اتطلق عليه سنة 1937 تكريماً للخليفة اللي أنشأ القاهرة، وإن الاسم دلوقتي بيغطي سلسلة أسماء أقدم، منها باب الفتوح وأمير الجيوش والنحاسين وبين القصرين والصاغة والأشرفية والشوايين والعقادين والمناخلية والسكرية لحد باب زويلة."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/archaeological-sites/al-muizz-street/"
+            "https://en.wikipedia.org/wiki/Muizz_Street",
+            "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D8%B1%D8%B9_%D8%A7%D9%84%D9%85%D8%B9%D8%B2_%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%84%D9%87"
           ]
         },
         {
           "text": {
-            "en": "The surviving northern and southern city gates along the wider route.",
-            "ar": "أبواب المدينة الباقية في الشمال والجنوب على امتداد المسار."
+            "en": "The street is as old as the city, and the city was built around it. The English reference records that the Fatimids took Egypt in 969 with a North African army under Jawhar al-Siqilli, that in 970 he planned and built a new city called al-Muizziyya al-Qahira, and that he put two great palaces at its centre with the plaza of Bayn al-Qasrayn between them and the main street running between the palaces from the northern gate to the southern one. In that first period Cairo was a restricted city for the caliph, the army and state officials, not a place anyone could walk into.",
+            "ar": "الشارع قديم بقدم المدينة، والمدينة اتبنت حواليه. المرجع الإنجليزي بيسجل إن الفاطميين فتحوا مصر سنة 969 بجيش من شمال أفريقيا بقيادة جوهر الصقلي، وإنه في 970 خطط وبنى مدينة جديدة اسمها المعزية القاهرة، وحط قصرين كبيرين في وسطها وبينهم ساحة بين القصرين، والشارع الرئيسي بيمشي بين القصرين من الباب الشمالي للباب الجنوبي. وفي الفترة الأولى دي كانت القاهرة مدينة مقصورة على الخليفة والجيش ورجال الدولة، مش مكان أي حد يدخلها."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/archaeological-sites/al-muizz-street/"
+            "https://en.wikipedia.org/wiki/Muizz_Street",
+            "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D8%B1%D8%B9_%D8%A7%D9%84%D9%85%D8%B9%D8%B2_%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%84%D9%87"
           ]
         },
         {
           "text": {
-            "en": "The living markets and craft shops between the monuments, rather than treating the street as an empty museum.",
-            "ar": "الأسواق ومحلات الحرف اللي بين الآثار؛ الشارع مكان عايش، مش متحف فاضي."
+            "en": "Then the city opened and the street changed job. The English reference records that after the Fatimid regime ended in 1171 under Saladin the city was opened to ordinary people, that the Ayyubids and their Mamluk successors, as Sunni rulers, progressively demolished and replaced Fatimid buildings, and that the seat of power moved south to the Citadel that Saladin began in 1176. The Qasaba went from a partly ceremonial axis to a commercial street, with shops and souqs along most of its length, and Khan al-Khalili grew on its eastern side and then pushed further east towards al-Hussein and al-Azhar because there was no room left on the street itself.",
+            "ar": "وبعدها المدينة اتفتحت والشارع غيّر شغله. المرجع الإنجليزي بيسجل إنه بعد ما انتهى الحكم الفاطمي سنة 1171 في عهد صلاح الدين، المدينة اتفتحت للناس العاديين، وإن الأيوبيين وخلفائهم المماليك، كحكام سنة، هدوا مباني فاطمية واستبدلوها بمبانيهم على مراحل، وإن مقر الحكم اتنقل جنوباً للقلعة اللي بدأها صلاح الدين سنة 1176. والقصبة اتحولت من محور شبه احتفالي لشارع تجاري، فيه دكاكين وأسواق على أغلب طوله، وخان الخليلي كبر على ناحيته الشرقية وبعدها امتد شرقاً ناحية الحسين والأزهر لأن مفيش مكان فضل على الشارع نفسه."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/archaeological-sites/al-muizz-street/"
+            "https://en.wikipedia.org/wiki/Muizz_Street",
+            "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D8%B1%D8%B9_%D8%A7%D9%84%D9%85%D8%B9%D8%B2_%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%84%D9%87"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Mamluk centuries are the reason the street looks the way it does. The English reference records that even without the royal residences the street kept its prestige as the place to build, so sultans and senior officials filled it with mosques, mausoleums and madrasas, and that building went on into the 19th century under Muhammad Ali and his successors. The list it gives, north to south, is the walk: al-Hakim's mosque of 1013, Sulayman Agha al-Silahdar of 1839, Bayt al-Suhaymi, al-Aqmar of 1125, the sabil-kuttab of Abdel Rahman Katkhuda of 1744, Qasr Bashtak of 1339, the sabil of Ismail Pasha of 1828, the hammam of Sultan Inal of 1456, the madrasa of al-Kamil of 1229, the madrasa of Barquq of 1386, the madrasa of al-Nasir Muhammad of 1304, the complex of Qalawun of 1285, the sabil-kuttab of Khusraw Pasha of 1535, the madrasa of al-Salih Ayyub of 1250, Khan al-Khalili, the mosque of al-Ashraf Barsbay of 1425 and the mosque of Shaykh Ali al-Mutahhar of 1744.",
+            "ar": "قرون المماليك هي سبب شكل الشارع. المرجع الإنجليزي بيسجل إنه حتى بعد ما القصور الملكية مشيت، الشارع حافظ على مكانته كعنوان للبناء، فالسلاطين وكبار رجال الدولة مليوه جومات وأضرحة ومدارس، والبناء كمّل للقرن التسعتاشر في عهد محمد علي وخلفائه. والقائمة اللي بيديها، من الشمال للجنوب، هي المشية: جامع الحاكم سنة 1013، وسبيل سليمان أغا السلحدار سنة 1839، وبيت السحيمي، والأقمر سنة 1125، وسبيل وكتاب عبد الرحمن كتخدا سنة 1744، وقصر بشتاك سنة 1339، وسبيل إسماعيل باشا سنة 1828، وحمام السلطان إينال سنة 1456، ومدرسة الكامل سنة 1229، ومدرسة برقوق سنة 1386، ومدرسة الناصر محمد سنة 1304، ومجموعة قلاوون سنة 1285، وسبيل وكتاب خسرو باشا سنة 1535، ومدرسة الصالح أيوب سنة 1250، وخان الخليلي، وجامع الأشرف برسباي سنة 1425، وجامع الشيخ علي المطهر سنة 1744."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Muizz_Street",
+            "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D8%B1%D8%B9_%D8%A7%D9%84%D9%85%D8%B9%D8%B2_%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%84%D9%87"
+          ]
+        },
+        {
+          "text": {
+            "en": "The 20th century cut the street in half, and you feel it when you walk. The English reference records that a major bypass, al-Azhar Street, was driven from downtown Cairo in the west to al-Azhar and later on to the Salah Salem highway, breaking the traditional path of al-Muizz between the Khan al-Khalili area and the 16th-century complex of Sultan al-Ghuri. That is why the monument list splits into a northern part between Bab al-Futuh and al-Azhar Street and a southern part after the crossing: al-Ghuri's madrasa and mausoleum of 1505, the Fakahani mosque of 1735, the sabil of Tusun Pasha of 1820, the mosque of Muayyad of 1420 and the wikala and sabil of Nafisa Bayda of 1796, before Bab Zuweila and, beyond it, the mosque of Salih Tala'i of 1160 and the Qasaba of Radwan Bey of 1650.",
+            "ar": "القرن العشرين قطع الشارع نصين، وده بتحسه وانت ماشي. المرجع الإنجليزي بيسجل إن طريق التحويلة الكبير، شارع الأزهر، اتشق من وسط البلد غرباً للأزهر وبعدها لطريق صلاح سالم، فكسر المسار التقليدي للمعز بين منطقة خان الخليلي ومجموعة السلطان الغوري من القرن الستاشر. وعشان كده قائمة الآثار بتنقسم لجزء شمالي بين باب الفتوح وشارع الأزهر وجزء جنوبي بعد التقاطع: مدرسة وضريح الغوري سنة 1505، وجامع الفكاهاني سنة 1735، وسبيل طوسون باشا سنة 1820، وجامع المؤيد سنة 1420، ووكالة وسبيل نفيسة البيضا سنة 1796، قبل باب زويلة، وبعده جامع الصالح طلائع سنة 1160 وقصبة رضوان بك سنة 1650."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Muizz_Street",
+            "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D8%B1%D8%B9_%D8%A7%D9%84%D9%85%D8%B9%D8%B2_%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%84%D9%87"
+          ]
+        },
+        {
+          "text": {
+            "en": "The street was then dug up and put back together, and the two references give the project slightly different numbers. The English reference dates the work from 1997, describes it as turning the street into an open-air museum, and records that 34 monuments along the street and about 67 nearby were restored, with buildings higher than the monuments reduced in height, the paving redone in the original style and exterior lighting installed. The Arabic reference dates the project from 1998, frames it around saving 210 monuments damaged in the 1992 earthquake over four phases, and records 33 restored monuments. On the first phase both agree on the physical work: about 600 metres from Bab al-Futuh to the Qalawun complex, the street level brought down to its original line by roughly 80 centimetres, granite and basalt paving, all the utility networks replaced and the street given to pedestrians.",
+            "ar": "وبعدها الشارع اتحفر واتعاد تركيبه، والمرجعين بيدوا أرقام مختلفة شوية للمشروع. المرجع الإنجليزي بيأرخ الشغل من 1997، وبيوصفه بتحويل الشارع لمتحف مفتوح، وبيسجل إن 34 أثر على الشارع وحوالي 67 قريب منه اترموا، مع خفض المباني اللي أعلى من الآثار وإعادة رصف الشارع على الطراز الأصلي وتركيب إضاءة خارجية. والمرجع العربي بيأرخ المشروع من 1998، وبيحطه في إطار إنقاذ 210 آثار اتضررت في زلزال 1992 على أربع مراحل، وبيسجل 33 أثر اترمم. وفي المرحلة الأولى الاتنين متفقين على الشغل نفسه: حوالي 600 متر من باب الفتوح لمجموعة قلاوون، ومنسوب الشارع اتنزل لمستواه الأصلي بحوالي 80 سنتيمتر، ورصف بالجرانيت والبازلت، وشبكات المرافق كلها اتغيرت، والشارع بقى للمشاة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Muizz_Street",
+            "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D8%B1%D8%B9_%D8%A7%D9%84%D9%85%D8%B9%D8%B2_%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%84%D9%87"
+          ]
+        },
+        {
+          "text": {
+            "en": "Two walk distances are given for the same street, and both are carried here. The English reference puts the street inside the walls at approximately one kilometre from Bab al-Futuh to Bab Zuweila. The Arabic reference describes the short walk from Bab al-Futuh to Bab Zuweila as about 2.5 kilometres, and a longer round that starts at al-Azhar, goes north to al-Hussein and out through Bab al-Nasr, then back in at Bab al-Futuh and south to Sayyida Nafisa, as about 8 kilometres, roughly an hour and a half of walking without counting stops at the monuments. Neither figure is corrected here; the practical point is that the short route and the full day are different trips.",
+            "ar": "فيه مسافتين مكتوبين لنفس الشارع، والاتنين مذكورين هنا. المرجع الإنجليزي بيحط الشارع جوّه الأسوار على حوالي كيلومتر واحد من باب الفتوح لباب زويلة. والمرجع العربي بيوصف الجولة القصيرة من باب الفتوح لباب زويلة بحوالي 2.5 كيلومتر، وجولة أطول بتبدأ من الأزهر وتطلع شمالاً للحسين وتخرج من باب النصر، وبعدها تدخل من باب الفتوح وتنزل جنوباً للسيدة نفيسة، بحوالي 8 كيلومتر، يعني ساعة ونص مشي تقريباً من غير حساب الوقفات عند الآثار. ومفيش تصحيح لأي رقم هنا؛ والنقطة العملية إن الجولة القصيرة واليوم الكامل مشوارين مختلفين."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Muizz_Street",
+            "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D8%B1%D8%B9_%D8%A7%D9%84%D9%85%D8%B9%D8%B2_%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%84%D9%87"
+          ]
+        },
+        {
+          "text": {
+            "en": "The last thing to understand is that people live and work here, and the Arabic reference is the one that keeps that in view. It records that Cairo lost more than 40 per cent of its architectural fabric, and it tells the story of the mausoleum of al-Dhawq, a Mamluk-era tomb famous for the Egyptian saying that taste never left Egypt: the stories about the man inside come in three versions, a merchant, a strongman of the quarters, or a blessed man of Moroccan origin, all of them about someone who decided to leave Egypt, died at its gate, and was buried where he fell because the neighbourhood took him for a saint. That is the register the street actually has: monuments, shops and a shrine with three stories, all on the same walk.",
+            "ar": "آخر حاجة لازم تفهمها إن الناس عايشة وبتشتغل هنا، والمرجع العربي هو اللي بيحافظ على ده في الصورة. بيسجل إن القاهرة فقدت أكتر من 40 في المية من نسيجها المعماري، وبيحكي حكاية ضريح الذوق، مقبرة من العصر المملوكي مشهورة بالمثل المصري إن «الذوق مخرجش من مصر»: والحكايات عن صاحب الضريح تلات روايات، تاجر أو فتوة من فتوات المحروسة أو رجل مبروك من أصل مغربي، كلها عن واحد قرر يسيب مصر ومات على بابها فاتدفن مكان ما وقع لأن الأهالي اعتبروه ولي من أولياء الله. وده الطابع اللي الشارع فيه فعلاً: آثار ودكاكين وضريح ليه تلات حكايات، في نفس المشية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Muizz_Street",
+            "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D8%B1%D8%B9_%D8%A7%D9%84%D9%85%D8%B9%D8%B2_%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%84%D9%87"
           ]
         }
+      ]
+    },
+    "see": {
+      "en": "The Fatimid north-south spine of walled Cairo, from Bab al-Futuh to Bab Zuweila, packed with monuments from the Fatimid, Ayyubid, Mamluk and Ottoman centuries and with the shops of Khan al-Khalili running off it. Many of the buildings have their own pages in this guide; this one is the walk that connects them.",
+      "ar": "المحور الفاطمي الشمالي الجنوبي للقاهرة المسورة، من باب الفتوح لباب زويلة، مليان آثار من العصور الفاطمي والأيوبي والمملوكي والعثماني ودكاكين خان الخليلي بتتفرع منه. كتير من المباني ليه صفحات لوحده في الدليل، والصفحة دي هي المشية اللي بتوصل بينهم.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Muizz_Street",
+        "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D8%B1%D8%B9_%D8%A7%D9%84%D9%85%D8%B9%D8%B2_%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%84%D9%87"
       ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/archaeological-sites/al-muizz-street/"
+        "https://en.wikipedia.org/wiki/Muizz_Street",
+        "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D8%B1%D8%B9_%D8%A7%D9%84%D9%85%D8%B9%D8%B2_%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%84%D9%87"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Walk it north to south and the order does the work for you. Start at Bab al-Futuh, which has its own page here, then al-Hakim's mosque, the second largest in Cairo after Ibn Tulun, begun in 990 under al-Aziz and finished in 1013 under al-Hakim, and brought inside the walls when Badr al-Jamali rebuilt the northern wall. Then Bayt al-Suhaymi, al-Aqmar, the sabil-kuttab of Katkhuda, Qasr Bashtak, and the three facades of Bayn al-Qasrayn: the complex of Qalawun of 1285, the madrasa of al-Nasir Muhammad of 1304 and the madrasa of Barquq of 1386.",
+            "ar": "امشيه من الشمال للجنوب والترتيب هيعمل الشغل بدالك. ابدأ من باب الفتوح، اللي ليه صفحة هنا، وبعده جامع الحاكم، تاني أكبر جامع في القاهرة بعد ابن طولون، بدأه العزيز سنة 990 وخلصه الحاكم سنة 1013، ودخل جوّه الأسوار لما بدر الجمالي أعاد بناء السور الشمالي. وبعدها بيت السحيمي والأقمر وسبيل وكتاب كتخدا وقصر بشتاك، وتلات واجهات بين القصرين: مجموعة قلاوون سنة 1285، ومدرسة الناصر محمد سنة 1304، ومدرسة برقوق سنة 1386."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Muizz_Street",
+            "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D8%B1%D8%B9_%D8%A7%D9%84%D9%85%D8%B9%D8%B2_%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%84%D9%87"
+          ]
+        },
+        {
+          "text": {
+            "en": "Bayn al-Qasrayn is the stretch to slow down in, because three buildings of three different dates stand within sight of each other and each one shows a different way of dressing a facade. The English reference calls this area the densest concentration of Islamic monuments in Cairo, which is why the walk is worth doing in order rather than as a list of separate visits: you see the style change between one doorway and the next. The Qalawun complex, the madrasa of al-Nasir Muhammad and the madrasa of Barquq all have their own pages in this guide, so this page only tells you they are here and in what order.",
+            "ar": "بين القصرين هي الحتة اللي تبطأ فيها، لأن تلات مباني من تلات تواريخ واقفين في مرمى نظر بعض، وكل واحد بيوري طريقة مختلفة في كسوة الواجهة. المرجع الإنجليزي بيسمي المنطقة دي أكثف تجمع لآثار إسلامية في القاهرة، وعشان كده المشية تستاهل تتعمل بالترتيب مش كقائمة زيارات منفصلة: بتشوف الطراز بيتغير من مدخل للتاني. ومجموعة قلاوون ومدرسة الناصر محمد ومدرسة برقوق ليهم صفحات لوحدهم في الدليل، فالصفحة دي بتقولك إنهم هنا وبأي ترتيب بس."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Muizz_Street",
+            "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D8%B1%D8%B9_%D8%A7%D9%84%D9%85%D8%B9%D8%B2_%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%84%D9%87"
+          ]
+        },
+        {
+          "text": {
+            "en": "The southern half is a different street after the al-Azhar Street crossing, and most visitors run out of energy before it. The complex of Sultan al-Ghuri of 1505 puts a madrasa and a mausoleum on opposite sides of the street, the mosque of Muayyad of 1420 sits by Bab Zuweila, and Bab Zuweila itself has its own page here. Beyond the gate the road keeps going under other names, with the mosque of Salih Tala'i of 1160 and the Qasaba of Radwan Bey of 1650, which is the tentmakers' street and still a working craft market rather than a monument.",
+            "ar": "النص الجنوبي شارع تاني بعد تقاطع شارع الأزهر، وأغلب الزوار طاقتهم بتخلص قبله. مجموعة السلطان الغوري سنة 1505 بتحط مدرسة وضريح على ناحيتين متقابلتين من الشارع، وجامع المؤيد سنة 1420 جنب باب زويلة، وباب زويلة نفسه ليه صفحة هنا. وبعد الباب الطريق بيكمل بأسماء تانية، وفيه جامع الصالح طلائع سنة 1160 وقصبة رضوان بك سنة 1650، وهي شارع الخيامية ولسه سوق صنعة شغال مش أثر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Muizz_Street",
+            "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D8%B1%D8%B9_%D8%A7%D9%84%D9%85%D8%B9%D8%B2_%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%84%D9%87"
+          ]
+        },
+        {
+          "text": {
+            "en": "Khan al-Khalili is not a monument you tick off, it is a district that runs off the street, and it has its own page here. The English reference records that it stretches between al-Muizz street and al-Hussein square, dates from the Mamluk period and has changed many times since, which is exactly why it should be walked as a market and not as a building. The same goes for the al-Azhar and al-Hussein mosques: both are entries in this guide and both sit a few minutes east of the street rather than on it.",
+            "ar": "خان الخليلي مش أثر بتعلم عليه، هو منطقة بتتفرع من الشارع، وليه صفحة هنا. المرجع الإنجليزي بيسجل إنه ممتد بين شارع المعز وميدان الحسين، وإنه من العصر المملوكي واتغير كتير بعده، وده بالظبط سبب إنه يتمشى كسوق مش كمبنى. ونفس الكلام على جامعي الأزهر والحسين: الاتنين صفحات في الدليل والاتنين على كام دقيقة شرق الشارع مش عليه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Muizz_Street",
+            "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D8%B1%D8%B9_%D8%A7%D9%84%D9%85%D8%B9%D8%B2_%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%84%D9%87"
+          ]
+        },
+        {
+          "text": {
+            "en": "Plan around the street being a working place. It is pedestrian in the restored stretches and the level was lowered to its original line, but shops, deliveries and carts still use it, and the al-Azhar Street crossing is a real interruption rather than a detail. The two references give different walking distances, so pick the short Bab al-Futuh to Bab Zuweila route if you want the monuments, and treat the longer round through al-Hussein and Sayyida Nafisa as a separate half day. Which monuments are open, and which are under restoration, changes; check the current position before you build a day around a specific building.",
+            "ar": "خطط على أساس إن الشارع مكان شغال. هو للمشاة في الأجزاء المرممة والمنسوب اتنزل لمستواه الأصلي، بس الدكاكين والتوريد والعربيات لسه بتستخدمه، وتقاطع شارع الأزهر قطع حقيقي مش تفصيلة. والمرجعين بيدوا مسافات مشي مختلفة، فخد الطريق القصير من باب الفتوح لباب زويلة لو عايز الآثار، واعتبر الجولة الأطول عبر الحسين والسيدة نفيسة نص يوم لوحده. واللي مفتوح واللي تحت الترميم بيتغير؛ راجع الوضع الحالي قبل ما تبني يومك على مبنى معين."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Muizz_Street",
+            "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D8%B1%D8%B9_%D8%A7%D9%84%D9%85%D8%B9%D8%B2_%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%84%D9%87"
+          ]
+        },
+        {
+          "text": {
+            "en": "Finish with the ordinary parts, because they are what makes the street different from a museum. The sabil-kuttabs that gave a neighbourhood its water and its school, the hammam of Sultan Inal of 1456, the wikala of Nafisa Bayda of 1796 where merchants stored goods, and the shops that still sell brass, textiles and lamps in the same stretches the chronicles describe as the city's commercial spine. The Arabic reference's figure that Cairo lost more than 40 per cent of its architectural fabric is worth holding while you walk: what is left is a fraction, and it is still the densest run of medieval buildings in the city.",
+            "ar": "اختم بالحاجات العادية، لأنها هي اللي بتخلي الشارع مختلف عن متحف. الأسبلة والكتاتيب اللي كانت بتدي الحارة ميتها ومدرستها، وحمام السلطان إينال سنة 1456، ووكالة نفيسة البيضا سنة 1796 اللي كان التجار بيخزنوا فيها البضايع، والدكاكين اللي لسه بتبيع نحاس ومنسوجات ولمبات في نفس الأجزاء اللي المؤرخين بيوصفوها كشريان تجاري للمدينة. ورقم المرجع العربي إن القاهرة فقدت أكتر من 40 في المية من نسيجها المعماري يستاهل تفتكره وانت ماشي: اللي فاضل جزء، ولسه أكثف مسافة مباني قروسطية في المدينة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Muizz_Street",
+            "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D8%B1%D8%B9_%D8%A7%D9%84%D9%85%D8%B9%D8%B2_%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%84%D9%87"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -13865,7 +13989,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-20",
     "photos": {
       "khan-photo-3": {
         "file": "khan-photo-3",
@@ -14060,7 +14184,16 @@
           "https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security"
         ]
       }
-    ]
+    ],
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Muizz_Street": "Al-Mu'izz Street, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D8%B1%D8%B9_%D8%A7%D9%84%D9%85%D8%B9%D8%B2_%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%84%D9%87": "شارع المعز لدين الله الفاطمي, Arabic Wikipedia"
+    },
+    "map": {
+      "lat": 30.04667,
+      "lon": 31.26,
+      "source": "https://en.wikipedia.org/wiki/Muizz_Street"
+    }
   },
   "qalawun-complex": {
     "history": {
