@@ -59,7 +59,10 @@ test('the Arabic copy is clean of Latin, Cyrillic, question marks, hyphen ranges
   assert.doesNotMatch(all,/[\u0400-\u04FF]/);
   assert.doesNotMatch(all,/ـ/);
   assert.doesNotMatch(all,/\d-\d/);
+  assert.doesNotMatch(all,/ل\d/);
   assert.doesNotMatch(all,/[٠-٩]/);
+  assert.doesNotMatch(all,/ل\d/,'no lam glued to a number');
+  assert.doesNotMatch(all,/يصل 20/,'no bare yasil 20');
 });
 
 test('the hero blurb matches the see lead in the profile and the catalogue',()=>{
