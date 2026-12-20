@@ -1360,39 +1360,77 @@
   },
   "cairo-citadel": {
     "see": {
-      "en": "Look for these features where current access permits.",
-      "ar": "دور على التفاصيل دي في الأجزاء المتاحة للزيارة.",
+      "en": "Saladin's citadel on a spur of the Muqattam above Cairo: the Ayyubid walls and gates, the Mamluk mosque of al-Nasir Muhammad, Muhammad Ali's Ottoman mosque of 1828-1848, and the museums in the old palaces and barracks. The military still keeps part of the site, so which buildings are open changes; check the current position.",
+      "ar": "قلعة صلاح الدين على نتؤ من المقطم فوق القاهرة: أسوار وأبواب أيوبية، وجامع الناصر محمد المملوكي، وجامع محمد علي العثماني اللي اتبنى بين 1828 و1848، والمتاحف في القصور والثكنات القديمة. والجيش لسه ماسك جزء من الموقع، فاللي مفتوح بيتغير؛ راجع الوضع الحالي.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cairo_Citadel",
+        "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Cairo_Citadel",
+        "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+      ],
       "items": [
         {
           "text": {
-            "en": "The fortifications and elevated setting overlooking Cairo.",
-            "ar": "التحصينات والموقع العالي المطل على القاهرة."
+            "en": "Plan the visit as two enclosures, because that is how the site is built. The northern enclosure was the garrison and holds the National Military Museum in what was Muhammad Ali's Harem Palace; the southern enclosure was the sultan's residence and holds the mosque of Muhammad Ali. A third, lower western enclosure was where the Mamluk royal stables stood. The English reference records that Muhammad Ali erased most of that division in the 19th century, so what you walk through is his arrangement of an older plan, not the Mamluk one.",
+            "ar": "خطط الزيارة على أساس قسمين، لأن الموقع نفسه مبني كده. القسم الشمالي كان الثكنات وفيه المتحف الحربي القومي في اللي كان قصر الحرم بتاع محمد علي؛ والقسم الجنوبي كان مقر السلطان وفيه جامع محمد علي. وفيه قسم تالت غربي أوطى كان فيه إسطبلات المماليك الملكية. والمرجع الإنجليزي بيسجل إن محمد علي محا أغلب التقسيم ده في القرن التسعتاشر، فاللي بتتمشى فيه هو ترتيبه هو لمخطط أقدم، مش ترتيب المماليك."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/archaeological-sites/cairo-citadel/"
+            "https://en.wikipedia.org/wiki/Cairo_Citadel",
+            "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
           ]
         },
         {
           "text": {
-            "en": "The Mosque of Muhammad Ali, the complex’s most prominent skyline feature.",
-            "ar": "جامع محمد علي، من أوضح معالم القلعة في الأفق."
+            "en": "Inside the walls, the mosque of Muhammad Ali is the one thing nobody skips, and it is worth walking round rather than photographing from the courtyard. The English reference records that the architect was Yusuf Bushnak of Istanbul, that the model was the Sultan Ahmed Mosque, and that Muhammad Ali lies in a tomb of Carrara marble in the courtyard, moved there from Hawsh al-Basha in 1857. Al-Nasir Muhammad's mosque of 1318 is the other one to make time for: a hypostyle hall that the English reference says still looks much as it did in the 1300s, with later repairs and only part of its original decoration left.",
+            "ar": "جوّه الأسوار، جامع محمد علي هو الحاجة اللي مفيش حد بيعديها، ويستاهل تلف حواليه مش تتصوره من الحوش. المرجع الإنجليزي بيسجل إن المعماري يوسف بشناق من إسطنبول، والموديل جامع السلطان أحمد، وإن محمد علي راقد في مقبرة من رخام كارارا في الحوش، اتنقلت هناك من حوش الباشا سنة 1857. وجامع الناصر محمد بتاع 1318 هو التاني اللي يستاهل وقت: قاعة أعمدة المرجع الإنجليزي بيقول إنها لسه شبه اللي كانت عليه في القرن الاربعتاشر، مع ترميمات وبعض الزخرفة الأصلية بس."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/archaeological-sites/cairo-citadel/"
+            "https://en.wikipedia.org/wiki/Cairo_Citadel",
+            "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
           ]
         },
         {
           "text": {
-            "en": "Other historic mosques and museums, but check which are open and included on the day.",
-            "ar": "الجوامع التاريخية والمتاحف التانية، بس اتأكد إيه المفتوح والمشمول يوم الزيارة."
+            "en": "Then the museums, which are the part people underestimate. The National Military Museum began in 1937 in the old Ministry of War building downtown, moved to a temporary home in Garden City, and arrived at the Harem Palace in the citadel in November 1949, with renovations in 1982 and 1993. The al-Gawhara Palace Museum is Muhammad Ali's own palace of 1814, built by artisans contracted from Greece, Turkey, Bulgaria and Albania, and its divan holds a chandelier of about a thousand kilograms sent by Louis Philippe I of France and a throne given by the King of Italy. The Carriage Museum opened in 1983 with royal carriages from the reign of Khedive Ismail to that of King Farouk, and the Police Museum sits in the citadel's former prison north of Bab al-Alam, on a terrace with a wide view over the city.",
+            "ar": "وبعدين المتاحف، وهي الحتة اللي الناس بتقلل من قيمتها. المتحف الحربي القومي بدأ سنة 1937 في مبنى وزارة الحربية القديم في وسط البلد، واتنقل لمقر مؤقت في جاردن سيتي، ووصل قصر الحرم في القلعة في نوفمبر 1949، وفيه ترميمات سنة 1982 و1993. ومتحف قصر الجوهرة هو قصر محمد علي نفسه سنة 1814، بناه صناع متعاقد عليهم من اليونان وتركيا وبلغاريا وألبانيا، والديوان فيه نجفة وزنها حوالي ألف كيلو جرام هدية من لويس فيليب ملك فرنسا وكرسي عرش هدية من ملك إيطاليا. ومتحف العربات اتفتح سنة 1983 بعربات ملكية من عهد الخديوي إسماعيل لعهد الملك فاروق، ومتحف البوليس في سجن القلعة القديم شمال باب العلم، على تراس بيطل على المدينة."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/archaeological-sites/cairo-citadel/"
+            "https://en.wikipedia.org/wiki/Cairo_Citadel",
+            "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+          ]
+        },
+        {
+          "text": {
+            "en": "The walls and gates are the cheapest part of the visit and the most underrated. Bab al-Mudarraj is the only surviving original gate, with a bent entrance like other Ayyubid gateways, and painted inscriptions inside its vault dated 1310; Bab al-Qulla, which separates the two enclosures, was rebuilt by Muhammad Ali to look like Bab al-Futuh with Turkish touches; Bab al-Jadid and Bab al-Wastani came in 1825 with the new carriage road. Outside, the long open ground west and south of the citadel was the maydan, the parade and riding ground, and its outline is still readable in the streets below, which is why the approach to the citadel feels like entering a city gate rather than a monument.",
+            "ar": "الأسوار والأبواب أرخص جزء في الزيارة وأكتره مظلوم. باب المدرج هو الباب الأصلي الوحيد الباقي، بمدخل مايل زي باقي أبواب العمارة الأيوبية، وجوّه القبو نقوش مدهونة بتاريخ 1310؛ وباب القلة اللي بيفصل القسمين أعاده محمد علي بشكل باب الفتوح بلمسات عثمانية؛ والباب الجديد والباب الوسطاني جم سنة 1825 مع طريق العربات الجديد. وبره، الأرض المفتوحة الطويلة غرب القلعة وجنوبها كانت الميدان، ميدان العرض والفروسية، ولسه مخططه مقروء في الشوارع اللي تحت، وعشان كده الدخول للقلعة حاسس إنك داخل من باب مدينة مش من باب أثر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Cairo_Citadel",
+            "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+          ]
+        },
+        {
+          "text": {
+            "en": "Sort out the practical side before you climb. The site is a working military installation with a public visitor route, so parts close without notice and the military museums keep their own arrangements; the English reference is explicit that only some of the four mosques are open to visitors. There are gates on more than one side and the walk between the enclosures is uphill and exposed, so plan the order of the visit around the sun rather than around a map. Opening times, ticket categories and which museums are running are exactly what changes, so check the current position with the site before you set a day around it.",
+            "ar": "رتّب الناحية العملية قبل ما تطلع. الموقع منشأة عسكرية شغالة بمسار زوار عام، فأجزاء بتقفل من غير إشعار والمتاحف الحربي ليه ترتيباته؛ والمرجع الإنجليزي صريح إن بعض الجومات الأربعة بس مفتوح للزوار. وفيه أبواب على أكتر من ناحية، والمشي بين القسمين طالع ومكشوف، فرتب الزيارة على الشمس مش على الخريطة. ومواعيد الفتح وفئات التذاكر والمتاحف اللي شغالة هي بالظبط اللي بتتغير، فاتأكد من الوضع الحالي مع الموقع قبل ما تبني يومك عليه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Cairo_Citadel",
+            "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+          ]
+        },
+        {
+          "text": {
+            "en": "Finish with the view, because it explains the fortress. From the walls you look down on the mosques of Sultan Hassan and al-Rifai on the square below, on the dense roofscape of Islamic Cairo, and on the minarets that were built to be seen from exactly where you are standing. The English reference records that the citadel never actually suffered a true siege, which is a strange thing to learn on a site this fortified: it was built to dominate a city, and the view is where you see what that meant.",
+            "ar": "اختم بالمنظر، لأنه هو اللي بيفسر الحصن. من الأسوار بتطل على جامعي السلطان حسن والرفاعي في الميدان اللي تحت، وعلى سطوح القاهرة الإسلامية المتراكمة، وعلى مآذن اتبنت عشان تتشاف من المكان اللي انت واقف فيه بالظبط. والمرجع الإنجليزي بيسجل إن القلعة ما اتحاصرتش حصار حقيقي أبداً، وده حاجة غريبة تعرفها في موقع محصن بالشكل ده: اتبنى عشان يسيطر على مدينة، والمنظر هو المكان اللي بتفهم فيه يعني إيه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Cairo_Citadel",
+            "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
           ]
         }
-      ],
-      "source_urls": [
-        "https://egymonuments.gov.eg/en/archaeological-sites/cairo-citadel/"
       ]
     },
     "wear": [
@@ -1551,7 +1589,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-20",
     "map": {
       "lat": 30.02944444,
       "lon": 31.26138889,
@@ -1614,11 +1652,97 @@
     },
     "buy": [],
     "history": {
-      "en": "Saladin ordered the Citadel’s construction in 1176 on the Muqattam Hills. Later rulers completed and expanded the complex, which remained a seat of government until Khedive Ismail moved to Abdeen Palace in the 19th century. Its mosques and museums belong to different periods.",
-      "ar": "صلاح الدين أمر ببناء القلعة سنة 1176 على تلال المقطم. حكام بعده كملوها ووسّعوها، وفضلت مقر للحكم لحد ما الخديوي إسماعيل نقل لعابدين في القرن التسعتاشر. جوامعها ومتاحفها من عصور مختلفة.",
-      "items": [],
+      "en": "A fortress on a spur of the Muqattam that was the seat of Egyptian government for nearly 700 years, and a hill you climb today for three reasons at once: the walls Saladin started in 1176, the Ottoman mosque Muhammad Ali dropped on the summit, and the view over the city the whole thing was built to watch. The three layers do not agree with each other, which is the point.",
+      "ar": "حصن على نتؤ من جبل المقطم، فضل مقر الحكم في مصر قرابة 700 سنة، وطلع عليه النهارده لتلات أسباب مع بعض: الأسوار اللي صلاح الدين بدأها سنة 1176، وجامع عثماني حطه محمد علي على القمة، والمنظر على المدينة اللي الحصن كله اتبنى عشان يراقبها. التلات طبقات مش متفقين مع بعض، ودي الحكاية نفسها.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cairo_Citadel",
+        "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+      ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/archaeological-sites/cairo-citadel/"
+        "https://en.wikipedia.org/wiki/Cairo_Citadel",
+        "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start with the position, because the whole thing is about position. The citadel sits on a promontory below the Muqattam hills, close to the centre of Cairo, high enough to overlook the city and dominate its skyline; the English reference records that the setting made it difficult to attack, and the Arabic reference notes that its strategic value is what kept it the seat of government until the 19th century. It is part of the UNESCO World Heritage Site of Historic Cairo, listed in 1979. Both references also warn that the plan was changed so often by successive rulers that reconstructing the original layout is difficult, which is why the site reads as three buildings periods stacked on one hill rather than one building.",
+            "ar": "ابدأ بالموقع، لأن الحكاية كلها عن الموقع. القلعة على نتؤ جبلي تحت هضبة المقطم، قريب من وسط القاهرة، وعالي كفاية إنه يشرف على المدينة ويسيطر على أفقها؛ والمرجع الإنجليزي بيسجل إن الموقع ده خلى اقتحامها صعب، والمرجع العربي بيقول إن قيمتها الاستراتيجية هي اللي خلاها مقر للحكم لحد القرن التسعتاشر. والقلعة جزء من موقع اليونسكو للتراث العالمي المسمى القاهرة التاريخية، المسجل سنة 1979. والمرجعين بيحذروا كمان إن المخطط اتغير كتير مع الحكام اللي تعاقبوا لدرجة إن إعادة تصور التخطيط الأصلي صعبة، وعشان كده الموقع بيتقري كتلات فترات بناء مركبة على تلة واحدة مش كمبنى واحد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Cairo_Citadel",
+            "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+          ]
+        },
+        {
+          "text": {
+            "en": "Saladin began it in 1176, and the first fortress was mostly the northern part you still walk through. The English reference records that he built to protect Cairo from Crusader attack and to give his new regime a secure centre of government, copying the walled citadels he knew in Damascus and Aleppo; the Arabic reference gives the same start and calls it one of the largest military fortification projects in the Islamic world at the time. He set out a wall about 20 kilometres long to enclose both Cairo and Fustat, and the English reference quotes him saying he would make the two into one whole so that a single army could defend them both. The citadel itself was completed in 1183-1184, while the wall was still being built in 1238 and appears never to have been finished, though long stretches went up.",
+            "ar": "صلاح الدين بدأها سنة 1176، وأول حصن كان في الأغلب الجزء الشمالي اللي لسه بتتمشى فيه. المرجع الإنجليزي بيسجل إنه بنى عشان يحمي القاهرة من هجوم الصليبيين وعشان يدّي نظامه الجديد مركز حكم آمن، وقلد القلاع المسوّرة اللي كان عارفها في دمشق وحلب؛ والمرجع العربي بيدي نفس البداية وبيوصفها كواحدة من أضخم مشروعات التحصين الحربي في العالم الإسلامي وقتها. ورسم سور طوله حوالي 20 كيلومتر يقفل على القاهرة والفسطاط مع بعض، والمرجع الإنجليزي بينقل عنه إنه هيخليهم وحدة واحدة عشان جيش واحد يدافع عنهم الاتنين. والقلعة نفسها خلصت سنة 1183 و1184، والسور كان لسه بيتبني سنة 1238 ويبدو إنه ما خلصش أبداً، مع إن أجزاء طويلة منه اتبنت."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Cairo_Citadel",
+            "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+          ]
+        },
+        {
+          "text": {
+            "en": "The construction details are the kind that stay with you. Saladin put his chief eunuch and confidant Baha al-Din Qaraqush in charge, and most of the fortress went up in limestone quarried from the Muqattam around it; the English reference adds that Qaraqush also quarried minor pyramids at Giza and as far away as Abusir for material, and used Christian prisoners of war as labour. Yusuf's Well, an 85-metre-deep shaft with a spiral staircase cut mostly out of the rock, supplied the garrison and still exists. Of the original gates only Bab al-Mudarraj survives, now squeezed between the Harem Palace and the newer Bab al-Jadid, and it was on this gate that the foundation inscription dating the completion to 1183-1184 was found. The double-headed eagle carved near the top of a tower by the Police Museum is popularly attributed to Saladin's reign, though the English reference thinks it was moved there when the walls were rebuilt.",
+            "ar": "تفاصيل البناء من النوع اللي بيفضل في الدماغ. صلاح الدين حط على البناء خادمه وثقته بهاء الدين قراقوش، وأغلب الحصن اتبنى بحجر جيري من المقطم اللي حواليه؛ والمرجع الإنجليزي بيضيف إن قراقوش قلع كمان أهرامات صغيرة في الجيزة ولحد أبوصير عشان يجيب مواد، واستخدم أسرى حرب صليبيين كعمالة. وبئر يوسف، بئر بعمق 85 متر بسلم حلزوني محفور أكتره في الصخر، كان بيغذي الحامية ولسه موجود. ومن الأبواب الأصلية فضل باب المدرج بس، دلوقتي محشور بين قصر الحرم والباب الجديد، وعليه اتلاقى نقش التأسيس اللي بيأرخ الخلاص لسنة 1183 و1184. والنسر براسين المحفور قريب من قمة برج عند متحف البوليس بينسبه الناس لعهد صلاح الدين، مع إن المرجع الإنجليزي شايف إنه اتنقل هناك وقت إعادة بناء الأسوار."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Cairo_Citadel",
+            "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the Mamluks made it a palace as much as a fortress. The English reference records that al-Kamil was the first ruler to actually move into the southern enclosure in 1206, that Baybars split the site in two with the Bab al-Qulla gate, and that Sultan al-Nasir Muhammad, sultan three times between 1293 and 1341, was its greatest builder: the Ablaq Palace of 1313-1314 with its red-and-black masonry, the Great Iwan that chroniclers called the most impressive structure in Cairo, and the renovation of the aqueduct that brought Nile water up to the hill in 1312, with the octagonal intake tower on the Nile built under his predecessor al-Ashraf. Almost none of that survives above ground: the English reference records that most of it fell into ruin in the Ottoman period and was demolished by Muhammad Ali in the 19th century.",
+            "ar": "وبعدين المماليك خلوها قصر زي ما هي حصن. المرجع الإنجليزي بيسجل إن الكامل كان أول حاكم ينتقل فعلاً للقسم الجنوبي سنة 1206، وإن بيبرس قسم الموقع نصين بباب القلة، وإن السلطان الناصر محمد، اللي حكم تلات مرات بين 1293 و1341، كان أكبر بانٍ فيها: قصر الأبلق سنة 1313 و1314 بحجره الأحمر والأسود، والإيوان الكبير اللي المؤرخين وصفوه بأضخم مبنى في القاهرة، وتجديد القناة اللي كانت بترفع مية النيل للتلة سنة 1312، وبرج السحب التماني على النيل اتبنى في عهد سلفه الأشرف. وتقريباً مفيش من ده باقي فوق الأرض: المرجع الإنجليزي بيسجل إن أغلبه خرب في العصر العثماني واتهد بواسطة محمد علي في القرن التسعتاشر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Cairo_Citadel",
+            "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+          ]
+        },
+        {
+          "text": {
+            "en": "Muhammad Ali is the layer you see most, and he got there through a massacre. The English reference records that he arrived in 1805 as an Ottoman-appointed pasha of Albanian origin, then made himself the de facto ruler, and in 1811 invited the Mamluk leaders to a banquet in the citadel and had his Albanian gunmen open fire on them from above as they left along the road to Bab al-Azab; the Arabic reference calls it the Citadel massacre and places it on the same road. He then built his own mosque on the summit between 1828 and 1848, in memory of his son Tusun Pasha who died in 1816, and demolished the Great Iwan and the Ablaq Palace in 1825 to clear the ground. Both references record that he was buried in the mosque himself.",
+            "ar": "محمد علي هو الطبقة اللي بتشوفها أكتر، ووصل ليها بمذبحة. المرجع الإنجليزي بيسجل إنه جه سنة 1805 باشا معين من السلطان العثماني وأصله ألباني، وبعدها بقى الحاكم الفعلي، وفي 1811 دعا قادة المماليك لمأدبة في القلعة وخلى رجاله الألبان يفتحوا عليهم النار من فوق وهما خارجين على الطريق المؤدي لباب العزب؛ والمرجع العربي بيسميها مذبحة القلعة وبيحطها على نفس الطريق. وبعدها بنى جامعه على القمة بين 1828 و1848، تخليداً لابنه طوسون باشا اللي مات سنة 1816، وهد الإيوان الكبير وقصر الأبلق سنة 1825 عشان يفضي الأرض. والمرجعين بيسجلوا إنه اتدفن في جامعه بنفسه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Cairo_Citadel",
+            "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mosque on top has a small contradiction of its own, and both figures are given. The English reference's history section says Muhammad Ali built it between 1828 and 1848, while the same page's section on the mosques says it was built between 1830 and 1848 and not completed until the reign of Said Pasha in 1857; the Arabic reference keeps 1828 to 1848. The architect was Yusuf Bushnak from Istanbul and the model was the Sultan Ahmed Mosque there, which is why the dome and the pencil minarets look the way they do. The site has four main mosques: Muhammad Ali's, al-Nasir Muhammad's hypostyle mosque of 1318, Sulayman Pasha's, and al-Azab's, and the English reference notes that only some of them are open to visitors. The mosque has its own entry in this guide, so this page does not repeat it.",
+            "ar": "الجامع اللي فوق ليه تناقض صغير بتاعه، والرقمين مكتوبين. قسم التاريخ في المرجع الإنجليزي بيقول إن محمد علي بناه بين 1828 و1848، ونفس الصفحة في قسم المساجد بتقول إنه اتبنى بين 1830 و1848 وما خلصش غير في عهد سعيد باشا سنة 1857؛ والمرجع العربي بيفضل على 1828 و1848. والمعماري كان يوسف بشناق من إسطنبول والموديل كان جامع السلطان أحمد هناك، وعشان كده القبة والمآذن الرفيعة شكلهم اللي هم عليه. والموقع فيه أربع جومات رئيسية: بتاع محمد علي، وجامع الناصر محمد ذو الأعمدة سنة 1318، وبتاع سليمان باشا، وبتاع العزب، والمرجع الإنجليزي بيسجل إن بعضهم بس مفتوح للزوار. والجامع ليه صفحة لوحده في الدليل، فالصفحة دي مش بتكرره."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Cairo_Citadel",
+            "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+          ]
+        },
+        {
+          "text": {
+            "en": "The 20th century is why the place feels half museum and half barracks. The English reference records that the citadel was closed to the public for years and used as a military garrison, first by the British Army until 1946 and then by the Egyptian military, and that in 1983 the government opened a large part of it to the public and began converting old buildings into museums, though the military still keeps a presence. The Arabic reference gives the same sequence: a closed military zone until the British left in 1946, then the Egyptian armed forces, then the 1983 opening. That is the reason the visitor entrance is a gate in a working site rather than a museum door.",
+            "ar": "القرن العشرين هو سبب إن المكان حاسس بنص متحف ونص ثكنة. المرجع الإنجليزي بيسجل إن القلعة فضلت مقفولة للجمهور سنين واتستخدمت كثكنة عسكرية، الأول الجيش البريطاني لحد 1946 وبعدها الجيش المصري، وإن الحكومة سنة 1983 فتحت جزء كبير منها للجمهور وبدأت تحول مباني قديمة لمتاحف، مع إن الجيش لسه موجود. والمرجع العربي بيدي نفس التسلسل: منطقة عسكرية مقفولة لحد ما الإنجليز مشيوا سنة 1946، وبعدها القوات المسلحة المصرية، وبعدها افتتاح 1983. وده سبب إن مدخل الزائر باب في موقع شغال مش باب متحف."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Cairo_Citadel",
+            "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+          ]
+        },
+        {
+          "text": {
+            "en": "The water system is the engineering story, and the Arabic reference is the one that gives the defensive detail. Yusuf's Well is 85 metres deep and was cut mostly out of the rock with a spiral staircase; when that was not enough for a growing garrison, al-Nasir renovated the aqueduct in 1312 to bring Nile water up the hill, and the Mamluk aqueduct is still followed by a street name in Cairo. The Arabic reference adds that the northern enclosure carries 18 towers, that the original Ayyubid ones are half-round while those added or enlarged under al-Adil have square bases, and that the towers were built as small fortresses with arrow slits the Arabic text calls mazaghill, so that each could keep firing if the wall next to it was breached.",
+            "ar": "نظام المية هو حكاية الهندسة، والمرجع العربي هو اللي بيدي التفصيل الدفاعي. بئر يوسف عمقه 85 متر واتحفر أكتره في الصخر بسلم حلزوني؛ ولما مبقاش كفاية لحامية بتكبر، الناصر جدد القناة سنة 1312 عشان يرفع مية النيل للتلة، وقناة المماليك لسه فيه شارع في القاهرة مسمي عليها. والمرجع العربي بيضيف إن القسم الشمالي فيه 18 برج، وإن الأبراج الأيوبية الأصلية نص دائرية واللي اتضاف أو اتوسع في عهد العادل قواعده مربعة، وإن الأبراج اتبنت كحصون صغيرة بفتحات رمي بيسميها النص العربي مزاغل، عشان كل برج يفضل يضرب لو السور اللي جنبه اتخرق."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Cairo_Citadel",
+            "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -1757,6 +1881,10 @@
           "https://egymonuments.com/locations/details/SalahElDin"
         ]
       }
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Cairo_Citadel": "Cairo Citadel, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)": "قلعة صلاح الدين الأيوبي (القاهرة), Arabic Wikipedia"
     }
   },
   "mosque-of-ibn-tulun": {
