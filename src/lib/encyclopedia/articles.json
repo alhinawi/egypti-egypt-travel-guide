@@ -21470,18 +21470,170 @@
   },
   "monastery-of-saint-macarius-the-great": {
     "history": {
-      "en": "The monastery's tradition traces its origins to Saint Macarius, who withdrew to the desert during the fourth century. It forms part of Wadi El Natrun's long Coptic monastic landscape. This religious history is distinct from the unverified visiting arrangements of any particular day.",
-      "ar": "تقليد الدير بيرجع أصله للأنبا مقار اللي اعتزل في الصحرا في القرن الرابع. وهو جزء من تاريخ الرهبنة القبطية الطويل في وادي النطرون. التاريخ الديني ده حاجة، وترتيبات الزيارة في يوم معين حاجة تانية محتاجة مراجعة.",
+      "en": "The monastery that gave Wadi el-Natrun its monastic name, founded by the man who first gathered the desert hermits of Scetis into a community, and still lived in by about a hundred monks after sixteen centuries. What makes it worth the drive is the layering: a fourth-century founding, a keep built to survive raids, a library of rare manuscripts, and a working farm inside the same wall.",
+      "ar": "الدير اللي وادي النطرون خد منه اسمه الرهباني، أسسه الراجل اللي أول مرة جمع نسّاك صحرا شيهيت في جماعة، ولسه عايش فيه حوالي مية راهب بعد ستاشر قرن. واللي يخلي المشوار يستاهل هو الطبقات: تأسيس من القرن الرابع، وحصن اتعمل يعيش وقت الغارات، ومكتبة مخطوطات نادرة، ومزرعة شغالة جوّه نفس السور. وكل مرة الدير ده اتعمّر، فضلت الحكاية نفسها: حد نزل الصحرا عشان يعيش، والناس اللي بعده بنوا حواليه سور عشان يفضل عايش.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great"
+        "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great",
+        "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7_%D9%85%D9%82%D8%A7%D8%B1"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great",
+        "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7_%D9%85%D9%82%D8%A7%D8%B1"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start with where it is, because the desert is the point. The monastery sits in Wadi El Natrun in Beheira governorate, about 92 kilometres north-west of Cairo and off the highway between Cairo and Alexandria, on the edge of the Wadi El Natrun depression and facing the south-western entrance of Sadat City. Its land runs to about 11.34 square kilometres including the farms and outbuildings, while the buildings themselves occupy less than two feddans, which is the shape of a desert monastery: a small walled core with a large cultivated skirt.",
+            "ar": "ابدأ بمكانه، لأن الصحرا هي الحكاية. الدير في وادي النطرون في محافظة البحيرة، على حوالي 92 كيلومتر شمال غرب القاهرة وعلى طريق القاهرة إسكندرية الصحراوي، على حافة منخفض وادي النطرون وفي وش المدخل الجنوبي الغربي لمدينة السادات. وأرضه توصل لحوالي 11.34 كيلومتر مربع مع المزارع والمباني التابعة، والمباني نفسها بتاخد أقل من فدينين، وده شكل دير صحراوي: قلب صغير مسوّر وحواليه مساحة زرع كبيرة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great",
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7_%D9%85%D9%82%D8%A7%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The founder is the reason the whole valley is called Scetis. Macarius the Great was born around the year 300, a disciple of Anthony the Great, and he was the first to establish monastic communities in the Scetis desert, now Wadi El Natrun; the references put more than 4,000 monks of different nationalities under his spiritual direction, and his death around 397. His first cell was a cave roofed with palm fronds and papyrus, west of the present monastery near the site of the Monastery of Baramus, and he left the growing crowd around it to settle where the monastery now stands.",
+            "ar": "المؤسس هو سبب تسمية الوادي كله بشيهيت. الأنبا مقار الكبير اتولد حوالي سنة 300، وكان تلميذ للأنبا أنطونيوس الكبير، وهو أول واحد أسس جماعات رهبانية في صحرا شيهيت، اللي هي وادي النطرون دلوقتي؛ والمراجع بتقول إن أكتر من 4000 راهب من جنسيات مختلفة كانوا تحت إرشاده، وإنه مات حوالي سنة 397. وأول قلاية ليه كانت مغارة مسقوفة بسعف النخل والبردى، غرب الدير الحالي قريب من موقع دير البراموس، وهو ساب الزحمة اللي كبرت حواليها ونزل المكان اللي الدير عليه دلوقتي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great",
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7_%D9%85%D9%82%D8%A7%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The name is older than the Arabic. The references trace Macarius to the Demotic Makhro, meaning true of voice, which became Makari in Coptic and then Maqarah or Makar in Arabic, and Makarios in Greek. The monastery keeps the Arabic form in its everyday name, Deir Anba Maqar, and the English one keeps the Greek. It is also one of the four populated monasteries of Wadi El Natrun, which is the detail that matters on the ground: this is not a ruin with a ticket window.",
+            "ar": "الاسم أقدم من العربي. المراجع بترجع مقار لكلمة ماخرو الديموطيقية اللي معناها صادق الصوت، وبقت ماكاري في القبطي وبعدها مقارة أو مقار في العربي، وماكاريوس في اليوناني. والدير محتفظ بالصيغة العربية في اسمه اليومي، دير الأنبا مقار، والإنجليزي محتفظ باليوناني. وهو كمان واحد من أربع أديرة عامرة في وادي النطرون، وده التفصيل اللي يفرق على الأرض: ده مش أثر شباك تذاكر، ده دير فيه ناس عايشة."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7_%D9%85%D9%82%D8%A7%D8%B1",
+            "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great"
+          ]
+        },
+        {
+          "text": {
+            "en": "The raids are what shaped the buildings. The references record Berber raids on the Scetis communities in 407 and 434, then a third around 444 in which 49 elders took refuge in a defensive structure called the Bayamon Fortress and were killed by the Berbers near its walls; their remains were moved in the seventh century to a church built for them inside the monastery. A fourth raid around 570 left the monastery in ruins until it was restored after the Islamic conquest of Egypt in 641. Every keep and thick wall in Wadi El Natrun is an answer to this century of attacks.",
+            "ar": "الغارات هي اللي عملت شكل المباني. المراجع بتسجل غارات البربر على جماعات شيهيت سنة 407 و434، وبعدها غارة تالتة حوالي 444 اتخبى فيها 49 شيخ في حصن اسمه حصن بيامون واتقتلوا على أسواره؛ ورفاتهم اتنقلت في القرن السابع لكنيسة اتبنت ليهم جوّه الدير. وغارة رابعة حوالي 570 سابت الدير خرابة لحد ما اتعمّر بعد الفتح الإسلامي لمصر سنة 641. وكل حصن وسور تخين في وادي النطرون هو رد على القرن ده من الهجوم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great",
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7_%D9%85%D9%82%D8%A7%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The medieval record is a list of rebuilds, each one attached to a patriarch. The references record that the Emperor Zeno funded the valley's monasteries in honour of his daughter Hilaria, who fled the palace and became a nun there, and ordered the Church of Saint Macarius rebuilt; that Pope Theodosius I consecrated a church to the Theotokos in the early sixth century, the first such dedication in the valley, later the burial place of the 49 elders; that Pope Benjamin I commissioned a church to the 49 elders in 631 and consecrated a rebuilt Church of Saint Macarius around 655, known as the Benjamin Altar; that the relics of Macarius arrived in a wooden casket in 793; and that Pope Shenouda I built the fortified stone wall after a Bedouin raid in 866.",
+            "ar": "سجل القرون الوسطى ليستة تعميرات، كل واحد منها مرتبط ببطريرك. المراجع بتسجل إن الإمبراطور زينون مول أديرة الوادي تكريماً لابنته هيلاريا اللي هربت من القصر واترهبت هناك، وأمر بإعادة بناء كنيسة الأنبا مقار؛ وإن البابا ثاؤذوسيوس الأول كرّس كنيسة للعذراء في أول القرن السادس، وهي أول تكريس من نوعه في الوادي وبعدها بقت مدفن الشيوخ التسعة والأربعين؛ وإن البابا بنيامين الأول أمر بكنيسة للشيوخ التسعة والأربعين سنة 631 وكرّس كنيسة الأنبا مقار المعاد بناؤها حوالي 655 والمعروفة بمذبح بنيامين؛ وإن رفات مقار وصلت في تابوت خشب سنة 793؛ وإن البابا شنودة الأول بنى السور الحجري المحصّن بعد غارة بدو سنة 866."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the long quiet, and the modern rescue. The references record that the original front wall collapsed in the mid-eighteenth century and was rebuilt enclosing less than half the original area, that monastic life in the valley declined over the following centuries, and that restoration began in 1929. The decisive date is 1969: Pope Cyril VI sent twelve monks under Father Matta El Meskeen, who had spent the previous ten years living isolated in the desert caves of Wadi El Rayyan about 50 kilometres south of Fayoum, to restore the monastery, where only six aged monks remained and the historic buildings were close to collapsing.",
+            "ar": "وبعدها السكون الطويل، والإنقاذ الحديث. المراجع بتسجل إن السور الأمامي الأصلي وقع في نص القرن التمنتاشر واتبنى تاني بمساحة أقل من نص الأصل، وإن الرهبنة في الوادي ضعفت في القرون اللي بعدها، وإن التعمير بدأ سنة 1929. والتاريخ الفاصل هو 1969: البابا كيرلس السادس بعت اتناشر راهب تحت قيادة القمص متى المسكين، اللي كانوا قضوا العشر سنين اللي قبلها معتزلين في كهوف صحرا وادي الريان على حوالي 50 كيلومتر جنوب الفيوم، عشان يعمّروا الدير، اللي ما كانش فيه غير ست رهبان كبار والمباني التاريخية كانت على وش وقوع."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great",
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7_%D9%85%D9%82%D8%A7%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The revival is measurable, and the relics are the part that made news. The references record that after fourteen years of building and spiritual renewal the community numbered about a hundred monks, and that the monastery now keeps spiritual and academic links with monasteries abroad, including Chevetogne in Belgium, Solesmes and the Monastery of the Transfiguration in France, the Bose community in Italy, Deir El Harf in Lebanon and the Convent of the Incarnation in England. They also record the claim that the relics of John the Baptist and the prophet Elisha were found in the main Church of Saint Macarius during restoration works in 1976 overseen by Matta El Meskeen, announced in November 1978, and disputed at the time, including by Muslims who hold that prophets' bodies do not decay and who already had shrines attributed to those prophets.",
+            "ar": "النهضة قابلة للقياس، والرفات هي الجزء اللي عمل كلام. المراجع بتسجل إنه بعد أربعتاشر سنة من البناء والتجديد الروحي الجماعة وصلت حوالي مية راهب، وإن الدير دلوقتي ليه صلات روحية وأكاديمية مع أديرة برّه، منها شيفيتوني في بلجيكا، وسوليم في فرنسا ودير التجلي، وجماعة بوزي في إيطاليا، ودير حرف في لبنان، ودير التجسد في إنجلترا. وبتسجل كمان الكلام إن رفات يوحنا المعمدان والنبي إليشع اتلقت في كنيسة الأنبا مقار وقت أعمال تعمير سنة 1976 تحت إشراف متى المسكين، واتعلن عنها في نوفمبر 1978، واتعرضت للجدل وقتها، ومنهم مسلمين بيؤمنوا إن أجساد الأنبياء ما بتبلى وعندهم مقامات منسوبة للأنبياء دول أصلاً."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great",
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7_%D9%85%D9%82%D8%A7%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "Inside the wall the monastery is a small town, and the numbers explain why the visit takes longer than a church. The references count seven churches, three inside the main complex and four on top of the fortress, plus monks' cells known as qallali, a refectory with its kitchen, a small museum, a hospital with a pharmacy, a power station, a printing press that issues a monthly magazine called Markos, and a library described as the largest monastic library in the region, holding rare manuscripts. The farm runs to about 1,000 feddans of reclaimed land and grows sugar beet, figs, melons, olives and dates, with cattle and poultry.",
+            "ar": "جوّه السور الدير بلد صغيرة، والأرقام بتفسر ليه الزيارة بتاخد وقت أكتر من كنيسة. المراجع بتعد سبع كنائس، تلاتة جوّه المجمع الرئيسي وأربعة فوق الحصن، ومعاها قلالي الرهبان، ومائدة ملحقة بمطبخ، ومتحف صغير، ومستشفى بصيدلية، ومحطة كهربا، ومطبعة بتطلع مجلة شهرية اسمها ماركوس، ومكتبة موصوفة بأنها أكبر مكتبة رهبانية في المنطقة وفيها مخطوطات نادرة. والمزرعة بتوصل لحوالي 1000 فدان أرض مستصلحة وبتزرع بنجر سكر وتين وشمام وزيتون وبلح، ومعاها بقر وفراخ."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great",
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7_%D9%85%D9%82%D8%A7%D8%B1"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "An ancient Coptic monastery in the Wadi El Natrun area.",
-      "ar": "دير قبطي تاريخي في منطقة وادي النطرون.",
+      "en": "A working Coptic monastery in the Wadi el-Natrun desert, about 92 kilometres north-west of Cairo, founded in the fourth century and still home to around a hundred monks.",
+      "ar": "دير قبطي شغال في صحرا وادي النطرون، على حوالي 92 كيلومتر شمال غرب القاهرة، اتأسس في القرن الرابع ولسه فيه حوالي مية راهب.",
       "sources": [
         "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great",
-        "https://www.sis.gov.eg/Story/170578/Beheira-Governorate?lang=en-us"
+        "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7_%D9%85%D9%82%D8%A7%D8%B1"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great",
+        "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7_%D9%85%D9%82%D8%A7%D8%B1"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Set the expectation first: this is a desert monastery you go to, not a town you pass through. It sits in Wadi El Natrun on the edge of the depression, facing the south-western entrance of Sadat City, about 92 kilometres from Cairo on the desert road, and the drive is the arrival. The Arabic reference records that visits need prior permission from the monastery, are not allowed during fasting periods, and that group trips are not permitted while personal and small family visits are; check the current position before you set out.",
+            "ar": "امسك التوقع الأول: ده دير صحراوي بتروح له، مش بلد بتعدي عليها. قاعد في وادي النطرون على حافة المنخفض، في وش المدخل الجنوبي الغربي لمدينة السادات، على حوالي 92 كيلومتر من القاهرة على الطريق الصحراوي، والمشوار نفسه هو الوصول. والمرجع العربي بيسجل إن الزيارة محتاجة تصريح مسبق من الدير، ومش مسموحة في أيام الصوم، وإن رحلات الجروبات مش مسموحة بينما الزيارات الشخصية والعائلية الصغيرة مسموحة؛ راجع الوضع الحالي قبل ما تنزل."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7_%D9%85%D9%82%D8%A7%D8%B1",
+            "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great"
+          ]
+        },
+        {
+          "text": {
+            "en": "The fortress is the first thing to look at, because it is the building the raids produced. Four of the monastery's seven churches sit on top of it, and beneath its southern wall is the monks' burial place, the taphos. Once you know that 49 elders were killed at a fortress wall in 444 and that Pope Shenouda I ran a fortified wall around the church, the cells and the well in 866, the keep stops being architecture and becomes a decision about survival.",
+            "ar": "الحصن هو أول حاجة تبص لها، لأنه المبنى اللي الغارات عملته. أربعة من سبع كنائس في الدير قاعدين فوقه، وتحت سوره الجنوبي مدفن الرهبان المعروف بالطافوس. ولما تعرف إن 49 شيخ اتقتلوا على سور حصن سنة 444 وإن البابا شنودة الأول لف سور محصّن حوالين الكنيسة والقلالي والبئر سنة 866، الحصن بيبطّل عمارة ويبقى قرار عن البقاء."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great",
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7_%D9%85%D9%82%D8%A7%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the churches, which carry the whole timeline in their dedications. The gate leads to three of them: the Church of Anba Maqar, the Church of Abaskhiron and the Church of the Elders. Inside the main complex the references name the Church of Saint Macarius with its Benjamin Altar, the Church of the Forty-Nine Martyrs of Scetis, the Southern Church of the Theotokos, and the Church of Saint Shenouda; the Myron cell beside the Forty-Nine Martyrs was where holy chrism was prepared. Look for the marble, because the museum's pieces came out of these buildings.",
+            "ar": "وبعدين الكنائس، وهي اللي شايلة الخط الزمني كله في تكريسها. البوابة بتوصل لتلاتة منهم: كنيسة الأنبا مقار، وكنيسة أباسخيرون، وكنيسة الشيوخ. وجوّه المجمع الرئيسي المراجع بتسمي كنيسة الأنبا مقار بمذبح بنيامين، وكنيسة شهداء شيهيت التسعة والأربعين، وكنيسة العذراء الجنوبية، وكنيسة الأنبا شنودة؛ وقلاية الميرون جنب كنيسة الشيوخ التسعة والأربعين كانت مكان تجهيز الميرون المقدس. وبص على الرخام، لأن قطع المتحف خرجت من المباني دي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great",
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7_%D9%85%D9%82%D8%A7%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The library is the part that rewards asking. The references describe it as the largest monastic library in the region, built under Pope Shenouda III to preserve surviving manuscripts and rare books, and the museum storage beside it holds what came out of the restoration: marble columns, capitals, bases and altar slabs the reference calls among the rarest in the world, plus baptismal basins and coloured pottery. Not everything is open to visitors and what is open can change, so treat the library and museum as things to ask about on arrival.",
+            "ar": "المكتبة هي الجزء اللي يستاهل تسأل عليه. المراجع بتوصفها بأنها أكبر مكتبة رهبانية في المنطقة، اتبنت في عهد البابا شنودة الثالث عشان تحفظ المخطوطات والكتب النادرة الباقية، ومخزن المتحف جنبها فيه اللي خرج من التعمير: أعمدة رخام وتيجان وقواعد وألواح مذابح المرجع بيوصفها من أندر اللي في العالم، ومعاها أحواض معمودية وفخار ملوّن. مش كل حاجة مفتوحة للزوار واللي مفتوح ممكن يتغير، فاتعامل مع المكتبة والمتحف كحاجات تسأل عليها وإنت واصل."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great",
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7_%D9%85%D9%82%D8%A7%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "Do not skip the working half, because it is what keeps the place alive. The monastery runs a hospital with a pharmacy, a power station, a printing press that puts out the monthly magazine Markos, and a farm of about 1,000 feddans growing sugar beet, figs, melons, olives and dates with cattle and poultry; the references also record land it owns on the north coast road. A monastery that prints, treats and farms is a different thing from a monument, and it explains the vehicles, the buildings and the people you will see inside the wall.",
+            "ar": "ماتعديش النص الشغال، لأنه اللي مخلي المكان عايش. الدير فيه مستشفى بصيدلية، ومحطة كهربا، ومطبعة بتطلع مجلة شهرية اسمها ماركوس، ومزرعة بحوالي 1000 فدان بتزرع بنجر سكر وتين وشمام وزيتون وبلح ومعاها بقر وفراخ؛ والمراجع بتسجل كمان أرض ليه على طريق الساحل الشمالي. دير بيطبع وبيعالج وبيزرع حاجة تانية غير أثر، وده اللي يفسر العربيات والمباني والناس اللي هتشوفها جوّه السور."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great",
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7_%D9%85%D9%82%D8%A7%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "And go as a guest in a place with a recent wound. About a hundred monks live here, the qallali are their homes rather than exhibits, and the references record that the abbot Anba Epiphanius, appointed in March 2013, was killed in July 2018, leaving the seat vacant as the Arabic reference has it. Dress modestly, keep your voice low, ask before photographing anyone, and remember that a monastery which survived five raids does not need a visitor to tell it about hardship.",
+            "ar": "وروح كضيف في مكان ليه جرح قريب. حوالي مية راهب عايشين هنا، والقلالي بيوتهم مش معروضات، والمراجع بتسجل إن رئيس الدير الأنبا أبيفانيوس، اللي اتولى في مارس 2013، اتقتل في يوليو 2018، والمنصب فضل شاغر زي ما المرجع العربي بيقول. البس محتشم، ووطّي صوتك، واستأذن قبل ما تصوّر حد، وافتكر إن دير عدّى خمس غارات مش محتاج زائر يشرح له التعب."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7_%D9%85%D9%82%D8%A7%D8%B1",
+            "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great"
+          ]
+        }
       ]
     },
     "wear": [
@@ -21518,7 +21670,7 @@
         "https://en.wikipedia.org/wiki/Damanhur"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-20",
     "eat": [
       {
         "name": {
@@ -21554,6 +21706,15 @@
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great": "Monastery of Saint Macarius the Great, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7_%D9%85%D9%82%D8%A7%D8%B1": "دير الأنبا مقار, Arabic Wikipedia"
+    },
+    "map": {
+      "lat": 30.29139,
+      "lon": 30.47611,
+      "source": "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great"
     }
   },
   "port-said-lighthouse": {
