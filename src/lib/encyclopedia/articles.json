@@ -827,39 +827,81 @@
   },
   "egyptian-museum": {
     "see": {
-      "en": "Use the museum’s current highlights as a starting point, while allowing for collection moves and gallery changes.",
-      "ar": "ابدأ بأبرز القطع المذكورة في صفحة المتحف الحالية، مع مراعاة نقل المجموعات وتغيّر العرض.",
+      "en": "The 1902 museum on Tahrir Square in downtown Cairo: the largest collection of Egyptian antiquities anywhere, with the stone galleries on the ground floor and the papyri, coins and coffins upstairs. Several famous pieces have moved to newer museums, so check before you plan a visit around one object.",
+      "ar": "متحف 1902 على ميدان التحرير في وسط البلد: أكبر مجموعة آثار مصرية في العالم، قاعات الحجر في الدور الأرضي والبرديات والعملات والتوابيت فوق. وفيه قطع مشهورة اتنقلت لمتاحف أحدث، فاتأكد قبل ما تخطط زيارة حول قطعة واحدة.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Egyptian_Museum",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A",
+        "https://egymonuments.gov.eg/en/museums/egyptian-museum/"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Egyptian_Museum",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A",
+        "https://egymonuments.gov.eg/en/museums/egyptian-museum/"
+      ],
       "items": [
         {
           "text": {
-            "en": "The Narmer Palette, highlighted by the ministry’s museum page.",
-            "ar": "صلاية نعرمر، اللي صفحة المتحف التابعة للوزارة بتذكرها ضمن أهم القطع."
+            "en": "Walk it by floor, because the building divides the collection for you. The ground floor is the large stone: statues, reliefs and architectural pieces arranged clockwise in date order from the Predynastic to the Greco-Roman period, across 42 rooms, with the New Kingdom material generally bigger than what came before. The first floor is the small material: papyri, coins in gold, silver and bronze, textiles, and wooden sarcophagi, with the papyri mostly fragments because of what two thousand years did to them, and coins that are not only Egyptian but Greek, Roman and Islamic.",
+            "ar": "امشي المتحف بالدور، لأن المبنى بيقسم المجموعة بدالك. الدور الأرضي للحجر الكبير: تماثيل ونقوش وعناصر معمارية مرتبة في اتجاه عقارب الساعة بالتاريخ من عصور ما قبل الأسرات للعصر اليوناني الروماني، على 42 قاعة، وحاجات الدولة الحديثة فيه أكبر عموماً من اللي قبلها. والدور الأول للحاجات الصغيرة: برديات وعملات دهب وفضة وبرونز ومنسوجات وتوابيت خشب، والبرديات أغلبها شقف صغيرة بسبب اللي عملته فيها ألفين سنة، والعملات مش مصرية بس لكن يونانية ورومانية وإسلامية."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/museums/egyptian-museum"
+            "https://en.wikipedia.org/wiki/Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A"
           ]
         },
         {
           "text": {
-            "en": "The royal statues and the Tanis treasures described by the operator.",
-            "ar": "التماثيل الملكية وكنوز تانيس المذكورة في صفحة الجهة المشغّلة."
+            "en": "The pieces that make the visit worth the trip are mostly still here, and they are worth naming. The Narmer Palette from the Early Dynastic rooms, which the ministry page calls the record of the unification of Upper and Lower Egypt under one king; the Old Kingdom statues of Djoser, Khafre, Menkaure, Sheikh el-Balad and the dwarf Seneb, with Rahotep and Nofret and the ivory Khufu statuette; the Middle Kingdom jewellery of the princesses Mereret, Sithathoriunet and Khenmet; the New Kingdom pieces, Hatshepsut, Thutmose III, Ramesses II, the Amarna material, the Merneptah stela and the colossal statue of Amenhotep III and Tiye; and the Late Period treasures of Tanis with the funerary masks of Psusennes I, Amenemope and Shoshenq II, plus the complete burials of Yuya and Thuya, which the ministry page lists among the collection's unmatched holdings.",
+            "ar": "القطع اللي بتخلي الزيارة تستاهل المشوار أغلبها لسه هنا، وتستاهل إنك تعرف اسمها. صلاية نعرمر من قاعات بداية الأسرات، واللي صفحة الوزارة بتسميها سجل توحيد الوجهين القبلي والبحري تحت ملك واحد؛ وتماثيل الدولة القديمة لزوسر وخفرع ومنكاورع وشيخ البلد والقزم سنب، ومعاهم رع حتب ونفرت وتمثال العاج لخوفو؛ وحلي الدولة الوسطى بتاعة الأميرات مريت وسات حتحوريونت وخنمت؛ وقطع الدولة الحديثة، حتشبسوت وتحتمس التالت ورمسيس التاني ومجموعة العمارنة ولوحة مرنبتاح والتمثال الضخم لأمنحتب التالت وتي؛ وكنوز العصور المتأخرة من تانيس مع أقنعة الدفن لبسوسنس الأول وأمنمؤبي وششنق التاني، ومعاهم دفنات يويا وتويا الكاملة، واللي صفحة الوزارة بتحطها من ضمن مقتنيات المتحف اللي ملهاش نظير."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/museums/egyptian-museum"
+            "https://en.wikipedia.org/wiki/Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A",
+            "https://egymonuments.gov.eg/en/museums/egyptian-museum/"
           ]
         },
         {
           "text": {
-            "en": "The historic museum building and its broad collection of papyri, coffins and jewelry.",
-            "ar": "مبنى المتحف التاريخي ومجموعاته من البرديات والتوابيت والحُلي."
+            "en": "But the museum has been losing its stars, and this is the part that saves a wasted trip. The English reference lists what has left: Tutankhamun's gold mask, his throne, the canopic box, the gilded sceptre and the iron dagger from his body, all now at the Grand Egyptian Museum, along with the statue of Khafre catalogued as CG 38, the statue of Amenemhat I that stood in the garden, and the monumental dyad of Amun and Mut from Karnak. The royal mummies went too: the hall that held them opened in 1994, and on 3 April 2021 twenty-two mummies, eighteen kings and four queens, were moved to the National Museum of Egyptian Civilization in Fustat in the Pharaohs' Golden Parade, travelling in nitrogen-filled containers. The chariot of Thutmose IV went to the same museum. Check the current position before you cross Cairo for one object.",
+            "ar": "بس المتحف بيفقد نجومه، ودي الحتة اللي بتوفر عليك مشوار ضايع. المرجع الإنجليزي بيسجل اللي مشي: قناع توت عنخ آمون الدهب وكرسيه وصندوق الأواني الكانوبية والصولجان المطلي والقصية الحديد اللي كانت على جسمه، كلهم دلوقتي في المتحف المصري الكبير، ومعاهم تمثال خفرع اللي رقمه في كتالوج المتحف 38، وتمثال أمنمحات الأول اللي كان في الحديقة، وتمثال آمون وموت المزدوج من الكرنك. والمومياوات الملكية مشيت كمان: القاعة اللي كانت فيها اتفتحت سنة 1994، وفي 3 أبريل 2021 اتنقل اتنين وعشرين مومياء، تمنتاشر ملك وأربع ملكات، للمتحف القومي للحضارة المصرية في الفسطاط في موكب المومياوات الملكية، وهم في حاويات مليانة نيتروجين. وعربة تحتمس الرابع راحت نفس المتحف. فاتأكد من الوضع الحالي قبل ما تقطع القاهرة عشان قطعة واحدة."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/museums/egyptian-museum"
+            "https://en.wikipedia.org/wiki/Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the rooms that people walk past. The library was there from the opening, with money set aside for books from 1899, and it now holds more than 50,000 volumes, including Description de l'Égypte and Lepsius, with maps, paintings and photographs alongside; the 257 original design panels that guided the restoration came from it. The garden is not filler either: Mariette is buried in it, and the memorial around his monument carries 24 busts of Egyptologists, from Champollion and Lepsius to Labib Habachi, Selim Hassan and Ahmed Kamal, which is a short history of the discipline in one walk.",
+            "ar": "وبعدين القاعات اللي الناس بتعدي عليها. المكتبة كانت موجودة من يوم الافتتاح، وفيه مبلغ مخصص للكتب من 1899، ودلوقتي فيها أكتر من 50 ألف مجلد، منهم وصف مصر وليبسيوس، ومعاهم خرائط ولوحات وصور؛ و257 لوحة التصميم الأصلية اللي استرشد بيها الترميم كانت منها. والحديقة مش حشو هي كمان: مارييت مدفون فيها، والنصب اللي حواليه فيه 24 تمثال نصفي لعلماء مصريات، من شامبليون وليبسيوس لحد لبيب حبشي وسليم حسن وأحمد كمال، وده تاريخ العلم كله في مشية واحدة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "Sort out the practical side before you go, because the sources do not agree on the small rules. The museum is on the north side of Tahrir Square, Sadat metro opens onto the square, and there is a multi-storey car park at Tahrir; the Arabic reference gives the same three ways in. On photography they split: the ministry's page says photography with a mobile phone is free and asks visitors not to use flash, while both Wikipedia references describe personal photography as allowed for a payment, with the Hall of the Golden Mask and the royal mummy halls excluded, and free on some designated days. Opening times, ticket categories and the last entry time are exactly the things that change, so check the current position with the museum before you set the day around it.",
+            "ar": "رتّب الناحية العملية قبل ما تروح، لأن المصادر مش متفقين على القواعد الصغيرة. المتحف على الجهة الشمالية من ميدان التحرير، ومترو السادات بيفتح على الميدان، وفيه موقف متعدد الطوابق في التحرير؛ والمرجع العربي بيدي نفس التلات طرق. وأما التصوير فهم مختلفين: صفحة الوزارة بتقول التصوير بالموبايل مجاني وبتطلب من الزوار ما يستخدموش الفلاش، والمرجعين بتوع ويكيبيديا بيوصفوا التصوير الشخصي مسموح مقابل مبلغ، ما عدا قاعة القناع الدهب وقاعات المومياوات الملكية، ومجاني في أيام معينة. ومواعيد الفتح وفئات التذاكر وآخر وقت دخول هي بالظبط الحاجات اللي بتتغير، فاتأكد من الوضع الحالي مع المتحف قبل ما تبني يومك عليها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A",
+            "https://egymonuments.gov.eg/en/museums/egyptian-museum/"
+          ]
+        },
+        {
+          "text": {
+            "en": "Finally, do not mix it up with the Grand Egyptian Museum. They are two different museums in two different places, and the guide keeps them apart on purpose: the Tahrir building is the old, dense, walkable-in-an-afternoon collection, and the new museum at Giza is the one built for the pieces that left. If your day only has room for one, decide which of the two experiences you want, then check that the object you came for is in the building you are going to.",
+            "ar": "وأخيراً، متخلطش بينه وبين المتحف المصري الكبير. دول متحفين مختلفين في مكانين مختلفين، والدليل بيفصلهم عن قصد: مبنى التحرير هو المجموعة القديمة الكثيفة اللي تتمشي في نص يوم، والمتحف الجديد في الجيزة هو اللي اتبنى للقطع اللي مشيت. ولو يومك فيه مكان لواحد بس، قرر أنهي تجربة عايزها، وبعدها اتأكد إن القطعة اللي جاي عشانها في المبنى اللي رايح له."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Egyptian_Museum",
+            "https://egymonuments.gov.eg/en/museums/egyptian-museum/"
           ]
         }
-      ],
-      "source_urls": [
-        "https://egymonuments.gov.eg/museums/egyptian-museum"
       ]
     },
     "wear": [
@@ -1018,7 +1060,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-20",
     "eat_note": {
       "ar": "أفكار لأكل مصري قبل الزيارة أو بعدها، مش منيو للمكان نفسه. مفيش مطعم أو توفر حالي متأكد منه هنا.",
       "en": "Egyptian food ideas for before or after the visit, not a claim about an on-site menu. No restaurant or current availability is asserted."
@@ -1076,32 +1118,111 @@
     },
     "buy": [],
     "history": {
-      "en": "Opened in 1902, the Egyptian Museum on Tahrir Square is itself a historic landmark as well as an antiquities museum. Its building was designed by Marcel Dourgnon after an international architectural competition.",
-      "ar": "المتحف المصري في التحرير اتفتح سنة 1902، وهو معلم تاريخي في حد ذاته بجانب كونه متحف آثار. صمّم مبناه مارسيل دورنيون بعد مسابقة معمارية دولية.",
+      "en": "A museum built to be a museum, on the north side of Tahrir Square, and still the densest place to see Egyptian antiquities: the stone on the ground floor, the small things upstairs, and a building that has spent the last decade handing its most famous pieces to newer museums while keeping the depth that no new gallery can copy.",
+      "ar": "متحف اتبنى مخصوص عشان يكون متحف، على الجهة الشمالية من ميدان التحرير، ولسه أكثف مكان تشوف فيه آثار مصرية: الحجر في الدور الأرضي، والحاجات الصغيرة فوق، ومبنى بيحول أشهر قطعه لمتاحف أحدث من عشر سنين وهو محافظ على العمق اللي مفيش قاعة جديدة تقدر تقلده.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Egyptian_Museum",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A",
+        "https://egymonuments.gov.eg/en/museums/egyptian-museum/"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Egyptian_Museum",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A",
+        "https://egymonuments.gov.eg/en/museums/egyptian-museum/"
+      ],
       "items": [
         {
           "text": {
-            "en": "The collection spans ancient Egypt from the Predynastic to Greco-Roman periods.",
-            "ar": "المجموعة بتغطي مصر القديمة من عصر ما قبل الأسرات لحد العصر اليوناني الروماني."
+            "en": "Start with where it is and what it is. The museum sits on the northern side of Tahrir Square in downtown Cairo, and the nearest metro stop is Sadat, which opens onto the square; the English reference records a multi-storey car park at Tahrir for anyone arriving by car. The ministry's museum page calls it the oldest archaeological museum in the Middle East, and all three sources describe it as the largest collection of Egyptian antiquities. On the count they part company: the English reference's infobox gives 170,000 items, while the Arabic reference says more than 180,000 pieces. Both figures are carried here and neither is preferred.",
+            "ar": "ابدأ بالمكان ونوع المكان. المتحف على الجهة الشمالية من ميدان التحرير في وسط البلد، وأقرب محطة مترو هي السادات اللي بتفتح على الميدان نفسه؛ والمرجع الإنجليزي بيسجل موقف سيارات متعدد الطوابق في التحرير للي جاي بعربية. صفحة الوزارة بتسميه أقدم متحف أثري في الشرق الأوسط، والتلات مصادر بيوصفوه كأكبر مجموعة آثار مصرية. وأما العدد فهم مختلفين: صندوق المعلومات في المرجع الإنجليزي بيدي 170 ألف قطعة، والمرجع العربي بيقول أكثر من 180 ألف قطعة. والرقمين مكتوبين هنا ومفيش واحد فيهم مفضل على التاني."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/museums/egyptian-museum"
+            "https://en.wikipedia.org/wiki/Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A",
+            "https://egymonuments.gov.eg/en/museums/egyptian-museum/"
           ]
         },
         {
           "text": {
-            "en": "Do not confuse it with the Grand Egyptian Museum in Giza. Check current display information rather than assuming objects from older guidebooks are still in the same museum.",
-            "ar": "ما تلخبطش بينه وبين المتحف المصري الكبير في الجيزة. راجع معلومات العرض الحالية بدل ما تفترض إن قطع كتالوج قديم لسه في نفس المتحف."
+            "en": "The museum is older than its building by two thirds of a century, and the first home was not on Tahrir at all. The government set up a museum in 1835 near the Ezbekieh Garden, run by Youssef Diaa Effendi under the supervision of Rifa'a al-Tahtawi, with an order in August 1835 against smuggling and trading in antiquities. The collection then shrank, was moved to a single hall in the Cairo Citadel, and in 1855 Khedive Abbas I gave the contents of that hall to Archduke Maximilian of Austria; the English reference notes that those pieces are now in the Kunsthistorisches Museum in Vienna.",
+            "ar": "المتحف أقدم من مبناها بحوالي تلت قرن، وأول بيت مكانش في التحرير أصلاً. الحكومة عملت متحف سنة 1835 قريب من حديقة الأزبكية، كان بيديره يوسف ضياء أفندي تحت إشراف رفاعة الطهطاوي، ومعاه قرار في أغسطس 1835 بمنع تهريب الآثار والاتجار فيها. بعدها المجموعة قلت، واتنقلت لقاعة واحدة في قلعة صلاح الدين، وفي 1855 الخديوي عباس الأول إدى محتويات القاعة دي هدية للدوق مكسميليان النمساوي؛ والمرجع الإنجليزي بيسجل إن القطع دي دلوقتي في متحف تاريخ الفن في فيينا."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/museums/egyptian-museum",
-            "https://gem.eg/en/faqs/"
+            "https://en.wikipedia.org/wiki/Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "Boulaq is the chapter that made the museum a museum. Auguste Mariette pushed for an antiquities service and a museum, Khedive Said approved the service in June 1858, and Mariette started with a store on the Nile bank at Boulaq that became a museum in February 1859 after the discovery of Queen Ahhotep's treasure at Dra Abu el-Naga near Thebes, whose coffin, jewellery and weapons convinced the khedive to back the idea. The Arabic reference records that the Boulaq building opened to visitors in 1863 under Khedive Ismail, and that the Nile flood of 1878 filled its halls and cost pieces of real value.",
+            "ar": "بولاق هي الفصل اللي خلى المتحف متحف. أوجوست مارييت ضغط عشان تبقى فيه مصلحة للآثار ومتحف، والخديوي سعيد وافق على المصلحة في يونيو 1858، ومارييت بدأ بمخزن على ضفة النيل في بولاق اتحول لمتحف في فبراير 1859 بعد اكتشاف كنز الملكة إياح حتب في دراع أبو النجا عند طيبة، اللي كان فيه التابوت والحلي والأسلحة اللي خلت الخديوي يتحمس للفكرة. والمرجع العربي بيسجل إن مبنى بولاق اتفتح للزيارة سنة 1863 في عهد الخديوي إسماعيل، وإن فيضان النيل سنة 1878 غمر قاعاته وضيع قطع ليها قيمة حقيقية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "Giza was the emergency home. Mariette treated Boulaq as temporary and wanted a permanent building away from the flood path; after his death Gaston Maspero tried to move the museum and did not manage it, and by 1889 the building was so full that there were no rooms left in the galleries or the stores. Khedive Ismail gave one of his palaces at Giza, on the ground the zoo now occupies, and the collection moved there between the summer and the end of 1889, reorganized by Jacques de Morgan. Victor Loret followed from 1897 to 1899, and Maspero came back to run the museum from 1899 to 1914.",
+            "ar": "الجيزة كانت البيت المؤقت. مارييت اعتبر بولاق مكان مؤقت وعايز مبنى دائم بعيد عن مسار الفيضان؛ وبعد وفاته جاستون ماسبيرو حاول ينقل المتحف وما قدرش، وفي 1889 المبنى بقى مليان لدرجة إن مفيش حجرات فاضية لا في القاعات ولا في المخازن. الخديوي إسماعيل تنازل عن واحد من قصوره في الجيزة، في المكان اللي فيه حديقة الحيوان دلوقتي، والمجموعة اتنقلت هناك بين الصيف وآخر 1889، ونظمها من جديد جاك دي مورجان. وفيكتور لوريه خلفه من 1897 لحد 1899، وماسبيرو رجع يدير المتحف من 1899 لحد 1914."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Tahrir building has its own dates, and the sources do not line them up. The ministry page says the architect was chosen through an international competition in 1895, the first of its kind; both Wikipedia references put the design at 1897, and the Arabic one says 73 projects competed. The design is Marcel Dourgnon's, the foundation stone was laid on 1 April 1897 in front of Khedive Abbas Hilmi II and his cabinet, and the project was finished by the German architect Hermann Grabe. The move from Giza took 5,000 wooden carts, two trains making about nineteen round trips, and a first shipment of some 48 stone coffins weighing over 1,000 tons; it ended on 13 July 1902, and Mariette's tomb was moved into the museum garden because he had asked to be buried among the objects he collected. The museum opened officially on 15 November 1902.",
+            "ar": "مبنى التحرير ليه تواريخه، والمصادر مش مرصوصة على بعضها. صفحة الوزارة بتقول إن المعماري اتختار في مسابقة دولية سنة 1895، وهي أول مسابقة من نوعها؛ والمرجعين بتوع ويكيبيديا بيحطوا التصميم في 1897، والعربي بيقول إن 73 مشروع اتنافسوا. التصميم لمارسيل دورنون، وحجر الأساس اتحط في 1 أبريل 1897 قدام الخديوي عباس حلمي التاني ووزارته، والمشروع خلصه المعماري الألماني هرمان جرابو. والنقل من الجيزة احتاج 5000 عربة خشبية، وقطرين عملوا حوالي تسعتاشر رحلة رايح جاي، وأول شحنة كانت حوالي 48 تابوت حجري وزنهم أكتر من 1000 طن؛ والنقل خلص في 13 يوليو 1902، وقبر مارييت اتنقل لحديقة المتحف لأنه كان طالب إنه يتدفن وسط القطع اللي جمعها. والمتحف اتفتح رسمياً في 15 نوفمبر 1902."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A",
+            "https://egymonuments.gov.eg/en/museums/egyptian-museum/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The building itself is part of the visit, and the Arabic reference is the one that says why. Of 73 competing designs, Dourgnon's was chosen, and the Arabic reference calls it the first museum in the world built to be a museum rather than a building converted into one. The architecture looks to Greek and classical models, not to ancient Egyptian ones, except inside: the entrances to the halls echo the pylons of Egyptian temples. The building was registered as an Egyptian heritage site in 1983, and the museum garden holds the memorial to Egyptologists, with Mariette's monument surrounded by 24 busts of scholars from Champollion to Labib Habachi.",
+            "ar": "المبنى نفسه جزء من الزيارة، والمرجع العربي هو اللي بيقول ليه. من 73 تصميم متنافس اتختار تصميم دورنون، والمرجع العربي بيوصفه بأنه أول متحف في العالم اتبنى عشان يكون متحف مش مبنى اتحول لمتحف. والعمارة بتستلف من الطراز اليوناني والكلاسيكي مش من المصري القديم، إلا من جوّه: مداخل القاعات بتشبه صروح المعابد المصرية. والمبنى اتسجل كمبنى أثري سنة 1983، وحديقة المتحف فيها نصب علماء المصريات، ونصب مارييت حواليه 24 تمثال نصفي لعلماء من شامبليون لحد لبيب حبشي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "The way it was arranged explains what you see. The halls were laid out chronologically and no rooms were given to the intermediate periods, which the founders judged historically unimportant; pieces were grouped by theme, large statues went on the ground floor for structural reasons, and funerary material went upstairs in date order. The museum filled so fast that both references describe it as resembling a store, and Maspero's answer, as the English reference records it, was that an Egyptian museum should be like a pharaonic tomb or temple, where every surface carries a painting or an inscription. The English reference also records the criticism that fed the Grand Egyptian Museum project: that Tahrir was overcrowded and hard to walk.",
+            "ar": "طريقة الترتيب بتفسر اللي بتشوفه. القاعات اترتبت زمنياً ومفيش حجرات مخصصة لفترات الاضطراب لأن المؤسسين اعتبروها مش مهمة تاريخياً؛ والقطع اتجمعت بالموضوع، والتماثيل الضخمة نزلت الدور الأرضي لأسباب إنشائية، وحاجات الدفن طلعت فوق بالترتيب الزمني. والمتحف اتملى بسرعة لدرجة إن المرجعين بيوصفوه بأنه بقى شبيه بالمخزن، وإجابة ماسبيرو زي ما المرجع الإنجليزي بيسجلها إن المتحف المصري لازم يبقى زي مقبرة أو معبد فرعوني، كل سطح فيه لوحة أو نقش. والمرجع الإنجليزي بيسجل كمان الانتقاد اللي كان وراء مشروع المتحف المصري الكبير: إن التحرير مزدحم وصعب المشي فيه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "The last two decades have been repair and handover. The building was registered as heritage in 1983; a major development began in August 2006 with a cultural centre and an administrative and commercial annex on the western side; in May 2012 the ministry launched a rehabilitation plan with studies funded by the German Foreign Ministry, finished by 2016 after the eastern and northern wings were restored, with 257 surviving design panels from the museum library used to get the original colours back. New lighting in July 2016 allowed evening visits, and the final phase in November 2018 brought a new display script, the Yuya and Thuya collection upstairs and Tutankhamun's pieces until the rest of his collection went to the Grand Egyptian Museum, with a committee that included the directors of the Turin, Louvre and Berlin museums overseeing the redistribution.",
+            "ar": "آخر عشرين سنة كانت ترميم وتسليم. المبنى اتسجل أثري سنة 1983؛ وفي أغسطس 2006 بدأ أكبر تطوير وفيه مركز ثقافي وملحق إداري وتجاري على الجانب الغربي؛ وفي مايو 2012 الوزارة أطلقت خطة إعادة تأهيل بدراسات ممولة من وزارة الخارجية الألمانية، وخلصت سنة 2016 بعد ترميم الجناحين الشرقي والشمالي، واتستخدمت 257 لوحة تصميم أصلية محفوظة في مكتبة المتحف عشان ترجع الألوان الأصلية. وإضاءة جديدة في يوليو 2016 خلت الزيارة الليلية ممكنة، والمرحلة الأخيرة في نوفمبر 2018 جابت سيناريو عرض جديد ومجموعة يويا وتويا في الدور العلوي ومقتنيات توت عنخ آمون لحد ما باقي مجموعته اتنقل للمتحف المصري الكبير، ولجنة فيها مديري متاحف تورينو واللوفر وبرلين أشرفت على إعادة التوزيع."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "Two losses belong in the history, because they changed how the museum is run. In August 2004 the museum announced that 38 pieces had disappeared. On 28 January 2011 it was broken into and 54 pieces were stolen, and here the references part company: the English one records that 25 were found soon after and that one shabti was still missing, while the Arabic one records that 29 pieces are still missing. In September 2025 a gold bracelet from the reign of Amenemope, about 3,000 years old, was taken from a museum safe; four people were arrested, including a restorer, and the gold was melted down before it was recovered.",
+            "ar": "فيه خسارتين لازم يبقوا في الحكاية، لأنهم غيروا طريقة إدارة المتحف. في أغسطس 2004 المتحف أعلن إن 38 قطعة اختفت. وفي 28 يناير 2011 اتقتحم واتسرق منه 54 قطعة، وهنا المرجعين بيفترقوا: الإنجليزي بيسجل إن 25 قطعة اتلاقت بسرعة وإن فيه شابتي واحد لسه مفقود، والعربي بيسجل إن 29 قطعة لسه مفقودة. وفي سبتمبر 2025 اتسرق من خزنة المتحف سوار دهب من عهد أمنمؤبي عمره حوالي 3000 سنة؛ واتقبض على أربعة أشخاص منهم مرمم، والدهب اتاحرق وصهر قبل ما يتلاقى."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A"
           ]
         }
-      ],
-      "source_urls": [
-        "https://egymonuments.gov.eg/museums/egyptian-museum",
-        "https://gem.eg/en/faqs/"
       ]
     },
     "nearby": {
@@ -1225,6 +1346,16 @@
           "https://egymonuments.gov.eg/museums/egyptian-museum"
         ]
       }
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Egyptian_Museum": "Egyptian Museum, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A": "المتحف المصري, Arabic Wikipedia",
+      "https://egymonuments.gov.eg/en/museums/egyptian-museum/": "The Egyptian Museum, Ministry of Tourism and Antiquities"
+    },
+    "map": {
+      "lat": 30.047778,
+      "lon": 31.233333,
+      "source": "https://en.wikipedia.org/wiki/Egyptian_Museum"
     }
   },
   "cairo-citadel": {
