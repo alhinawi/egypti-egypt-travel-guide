@@ -11653,7 +11653,7 @@
         ]
       }
     ],
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-20",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
@@ -11769,11 +11769,67 @@
       ]
     },
     "see": {
-      "ar": "البلو لاجون بحيرة مالحة طبيعية في منطقة محمية أبو جالوم، محاطة بمشهد جبلي. دليل إيكو إيجيبت بيحطها ضمن بيئة المحمية اللي بتجمع البحر والشعاب والجبال، مش مجرد شاطئ منفصل. برنامج الأمم المتحدة الإنمائي بيوثق كمان حياة أسرة صيادين من المزينة عند اللاجون؛ فالمكان بيجمع مشهد طبيعي مع مجتمع عايش على الساحل، مش مساحة فاضية من السكان.",
-      "en": "The Blue Lagoon is a natural saltwater lagoon in the Abu Galum Protected Area, set against a mountain landscape. Eco Egypt places it within the reserve's linked marine and mountain environment, rather than treating it as an isolated beach. UNDP also documents a Muzeina fishing family living at the lagoon: the scene includes a coastal community as well as a natural landscape, not an empty wilderness.",
+      "en": "A natural saltwater lagoon inside the Abu Galum protected area on the Gulf of Aqaba coast, north of the Blue Hole and reached from Dahab along the shore. The mountains come close to the water here, which is what makes a sheltered pool behind the reef, and the whole coast around it has been a protectorate since 1992, so there are no resorts and no beach furniture on it. What you get is the contrast the references describe: calm shallow water inside, coral and marine life outside, and a mountain side with ibexes, foxes and vultures above. It is a Bedouin coast rather than a facility, so transport, stays and the state of the sea are local arrangements that change; check the current position before you plan the day.",
+      "ar": "بحيرة مالحة طبيعية جوّه محمية أبو جالوم على ساحل خليج العقبة، شمال البلو هول والوصول لها من دهب على الشط. الجبال بتقرب من المية هنا، وده اللي بيعمل حوض محمي ورا الشعاب، والساحل كله حواليها محمية من سنة 1992، فمفيش منتجعات ولا كراسي شاطئ عليه. واللي بتاخده هو الفرق اللي المراجع بتوصفه: مية ضحلة هادية جوّه، وشعاب وكائنات برّه، وناحية جبلية فيها وعول وثعالب ونسور من فوق. والساحل ساحل بدو مش منشأة، فالمواصلات والإقامة وحالة البحر ترتيبات محلية بتتغير؛ راجع الوضع الحالي قبل ما تخطط ليومك.",
+      "sources": [
+        "https://ecoegyptexperiences.com/protected-areas/abu-galum-protected-area/",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%A3%D8%A8%D9%88_%D8%AC%D8%A7%D9%84%D9%88%D9%85"
+      ],
       "source_urls": [
         "https://ecoegyptexperiences.com/protected-areas/abu-galum-protected-area/",
-        "https://www.undp.org/egypt/stories/preserving-egypts-natural-and-cultural-heritage-embracing-egypts-local-tribal-communities-and-protected-areas"
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%A3%D8%A8%D9%88_%D8%AC%D8%A7%D9%84%D9%88%D9%85"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Reach it from Dahab, not from a resort gate. The lagoon sits inside the Abu Galum protected area north of the Blue Hole, on the coast road between Sharm el-Sheikh and Taba, so the usual approach is north along the shore from Dahab; the last stretch is the part that decides your day, and it changes with the season and with the operators, so check the current position on transport and access before you plan it.",
+            "ar": "اوصلها من دهب، مش من بوابة منتجع. اللاجون جوّه محمية أبو جالوم شمال البلو هول، على طريق الساحل بين شرم الشيخ وطابا، فالطريق المعتاد من دهب شمال على الشط؛ والجزء الأخير هو اللي بيحدد يومك، وبيتغير مع الموسم ومع المنظمين، فراجع الوضع الحالي في المواصلات والوصول قبل ما تخطط."
+          },
+          "source_urls": [
+            "https://ecoegyptexperiences.com/protected-areas/abu-galum-protected-area/",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%A3%D8%A8%D9%88_%D8%AC%D8%A7%D9%84%D9%88%D9%85"
+          ]
+        },
+        {
+          "text": {
+            "en": "The protection has a paper trail worth knowing, because it explains the empty shore. The Arabic reference records that Abu Galum was declared a protected area by prime ministerial decree 1511 of 1992, amended by decree 33 of 1996, and that it covers about 500 square kilometres, 350 of them land and 150 marine, with boundaries running from Wadi el-Rasasa in the north to the Sharm el-Sheikh to Taba road in the south and west. Inside it the reference lists coral reefs, marine life, seagrass, lagoons, and desert and mountain ecosystems, about 165 plant species of which 44 are found only here, and an underwater cave system reaching more than 100 metres that it describes as unstable.",
+            "ar": "الحماية ليها ورق يستاهل تعرفه، لأنه هو اللي يفسر الشط الفاضي. المرجع العربي بيسجل إن محمية أبو جالوم اتعلنت بقرار رئيس مجلس الوزراء رقم 1511 لسنة 1992 والمعدل بالقرار 33 لسنة 1996، وإنها بتغطي حوالي 500 كيلومتر مربع، منها 350 يابس و150 نطاق مائي، وحدودها من وادي الرساسة في الشمال لطريق شرم الشيخ طابا في الجنوب والغرب. وجوّها المرجع بيسرد شعاب مرجانية وكائنات بحرية وحشائش بحرية ولاجونات وأنظمة صحراوية وجبلية، وحوالي 165 نوع نبات منهم 44 موجودين هنا بس، ونظام كهوف تحت المية بيوصل لأكتر من 100 متر وبيوصفه بأنه غير مستقر."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%A3%D8%A8%D9%88_%D8%AC%D8%A7%D9%84%D9%88%D9%85",
+            "https://ecoegyptexperiences.com/protected-areas/abu-galum-protected-area/"
+          ]
+        },
+        {
+          "text": {
+            "en": "Swim inside the lagoon and look outside it. The point of the place is the contrast between the sheltered shallow water and the reef and drop beyond it, and the references separate the two: the lagoon is the calm pool, the reef is where the coral and the marine life are, and the Blue Hole is a different site with its own reputation. Do not treat the three as one beach.",
+            "ar": "اعوم جوّه اللاجون وبص برّه. فكرة المكان هي الفرق بين المية الضحلة المحمية والشعاب والانحدار اللي بعدها، والمراجع بتفصل الاتنين: اللاجون هو الحوض الهادي، والشعاب هي مكان المرجان والكائنات، والبلو هول موقع تاني ليه سمعته. متعاملهمش كأنهم شاطئ واحد."
+          },
+          "source_urls": [
+            "https://ecoegyptexperiences.com/protected-areas/abu-galum-protected-area/",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%A3%D8%A8%D9%88_%D8%AC%D8%A7%D9%84%D9%88%D9%85"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mountains are half the visit. The reference describes a topography where the mountains come close to the shore, and Eco Egypt calls the peaks around the lagoon climbable; the wildlife it lists, ibexes and foxes and vultures, belongs to that mountain side rather than the water. Walking up above the lagoon gives you the shape of the coast and the reason the water is sheltered, and it is the part most people skip.",
+            "ar": "الجبال نص الزيارة. المرجع بيوصف طبوغرافيا بتقرب فيها الجبال من الشط، وإيكو إيجيبت بتقول إن القمم اللي حوالين اللاجون تنفع تتطلع عليها؛ والحيوانات اللي بتسردها، وعول وثعالب ونسور، بتاعة الناحية الجبلية مش المية. الطلوع فوق اللاجون بيديك شكل الساحل وسبب إن المية محمية، وده الجزء اللي معظم الناس بتعديه."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%A3%D8%A8%D9%88_%D8%AC%D8%A7%D9%84%D9%88%D9%85",
+            "https://ecoegyptexperiences.com/protected-areas/abu-galum-protected-area/"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the practical side, which is a protectorate and a Bedouin coast rather than a facility. The lagoon is inside a protected area, the camps and the water on that stretch belong to the people who live there, and the arrangements for staying, eating and moving along the shore are local ones that change; the Arabic reference also records an underwater cave system that is unstable, which is a reason to dive with people who know the site rather than to explore. Check the current position on access, and on the travel advice for the area, before you set out.",
+            "ar": "وبعدين الناحية العملية، وهي محمية وساحل بدو مش منشأة. اللاجون جوّه محمية، والكامبات والمية على الشريط ده بتاعة الناس اللي عايشة هناك، وترتيبات الإقامة والأكل والحركة على الشط ترتيبات محلية بتتغير؛ والمرجع العربي بيسجل كمان نظام كهوف تحت المية غير مستقر، وده سبب تغطس مع ناس عارفين الموقع بدل ما تستكشف لوحدك. راجع الوضع الحالي في الوصول، ونصيحة السفر للمنطقة، قبل ما تنزل."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%A3%D8%A8%D9%88_%D8%AC%D8%A7%D9%84%D9%88%D9%85",
+            "https://ecoegyptexperiences.com/protected-areas/abu-galum-protected-area/"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -11790,6 +11846,10 @@
           ]
         }
       ]
+    },
+    "sourceLabels": {
+      "https://ecoegyptexperiences.com/protected-areas/abu-galum-protected-area/": "Abu Galum Protected Area, Eco Egypt",
+      "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%A3%D8%A8%D9%88_%D8%AC%D8%A7%D9%84%D9%88%D9%85": "محمية أبو جالوم, Arabic Wikipedia"
     }
   },
   "dahab-mountains": {
