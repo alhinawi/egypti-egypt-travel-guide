@@ -67,3 +67,14 @@ test('the place blurb in the catalogue matches the see lead',()=>{
 test('reviewedAt records this pass',()=>{
   assert.equal(a.reviewedAt,'2026-12-20');
 });
+
+test('the Arabic source is a per-place exception, not a general widening',()=>{
+  const p=places.find(x=>x.id==='blue-lagoon');
+  assert.ok(p);
+  const ex=(p as any).sourceException;
+  assert.ok(ex,'the place must declare its source exception');
+  assert.equal(ex.url,p!.source);
+  assert.match(ex.reason,/no English Wikipedia page/);
+  const others=places.filter(x=>x.id!=='blue-lagoon'&&new URL(x.source).hostname==='ar.wikipedia.org');
+  assert.deepEqual(others.map(x=>x.id),[],'no other place may cite Arabic Wikipedia through this exception');
+});
