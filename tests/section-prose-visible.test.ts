@@ -2,7 +2,7 @@ import{test}from'node:test';import assert from'node:assert/strict';import{readFi
 const A=articles as any;
 function pageText(html:string){return html.replace(/<script[\s\S]*?<\/script>/g,' ').replace(/<!--[\s\S]*?-->/g,' ').replace(/<[^>]+>/g,' ').replace(/&quot;/g,'"').replace(/&#x27;|&#39;/g,"'").replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&nbsp;/g,' ').replace(/\s+/g,' ')}
 function probe(s:string){const flat=s.replace(/\s+/g,' ').trim();return flat.slice(0,60)}
-function page(lang:string,id:string){return pageText(readFileSync(`out/${lang}/places/${id}/index.html`,'utf8'))}
+function page(lang:string,id:string){return pageText(readFileSync(`out/${lang}/places/${id}/index.html`,'utf8')).replace(/[\u2066\u2069\u200e\u200f]/g,'')}
 test('see-section prose in the data reaches the page, with its items, in both languages',()=>{
  let prose=0,itemChecks=0;
  for(const id of Object.keys(A)){
