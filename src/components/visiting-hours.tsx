@@ -1,4 +1,5 @@
 'use client';
+import{ltrNumbers}from'@/lib/ltr-numbers';
 import{hoursFallbackClasses}from'./detail-shell-styles';
 import {Clock,ExternalLink} from 'lucide-react';
 import {useGuide,t} from './guide-provider';
@@ -21,7 +22,7 @@ export function VisitingHours({placeId}:{placeId:string}){
     {session.closes&&<div className={'hours-end tw:col-span-2 tw:[@media(min-width:601px)]:col-span-1 '+cell}><dt className={label}>{t(lang,'نهاية الفترة','Session ends')}</dt><dd className={value}><span dir="ltr">{session.closes}</span></dd></div>}
    </dl>
   </div>)}</div>
-  <p className="hours-note tw:mt-[20px]! tw:mb-[16px]! tw:text-[13px]! tw:leading-[2]!">{hours.note[lang]}</p>
+  <p className="hours-note tw:mt-[20px]! tw:mb-[16px]! tw:text-[13px]! tw:leading-[2]!">{ltrNumbers(hours.note[lang])}</p>
   <div className="hours-sources tw:flex tw:flex-wrap tw:gap-[10px]">{hours.sources.map(source=><a className={'tw:inline-flex tw:min-h-[46px] tw:items-center tw:gap-[9px] tw:rounded-[9px] tw:border tw:border-solid tw:border-[var(--line)] tw:bg-[var(--paper)] tw:px-[14px] tw:py-[10px] tw:text-[12px] tw:leading-[1.9] tw:text-[var(--ink)] tw:underline tw:underline-offset-4'+focus} key={source.url} href={source.url} target="_blank" rel="noreferrer">{source.label[lang]}<ExternalLink size={14} aria-hidden="true" className="tw:shrink-0"/></a>)}</div>
  </section>;
 }
