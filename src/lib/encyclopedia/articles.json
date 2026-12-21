@@ -33254,56 +33254,213 @@
   },
   "manial-palace": {
     "history": {
-      "en": "Prince Muhammad Ali Tawfik developed his Manial palace between 1900 and 1929. Its modern Islamic design combines Persian, Mamluk, Syrian, Moroccan, Andalusian and Ottoman influences across reception, residential and ceremonial buildings.",
-      "ar": "الأمير محمد علي توفيق بنى قصره بالمنيل بين 1900 و1929. تصميمه الإسلامي الحديث بيجمع تأثيرات فارسية ومملوكية وشامية ومغربية وأندلسية وعثمانية في مباني الاستقبال والإقامة والمراسم.",
-      "items": [],
+      "en": "A prince's palace and estate on the northern end of Roda Island in Cairo, built by Prince Muhammad Ali Tewfik between 1900 and 1929 as a residence in every Islamic style he admired at once, and left to become a museum after his death. Inside one fortress wall are three palaces, a mosque, a private museum, a hunting museum, a clock tower and a garden, on an island that people live on.",
+      "ar": "قصر وأملاك أمير على الطرف الشمالي لجزيرة الروضة في القاهرة، بناه الأمير محمد علي توفيق بين 1900 و1929 كسكن بيجمع كل الطرز الإسلامية اللي كان بيحبها في مبنى واحد، ووصى إنه يبقى متحف بعد موته. جوه سور واحد تلات سرايات وجامع ومتحف خاص ومتحف صيد وبرج ساعة وجنينة، في جزيرة الناس عايشة فيها.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Manial_Palace_and_Museum",
+        "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%84"
+      ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/museums/manial-palace-museum/"
-      ]
-    },
-    "see": {
-      "en": "Details to look for, subject to the areas open during your visit.",
-      "ar": "تفاصيل تستاهل تشوفها، حسب الأجزاء المفتوحة وقت زيارتك.",
+        "https://en.wikipedia.org/wiki/Manial_Palace_and_Museum",
+        "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%84"
+      ],
       "items": [
         {
           "text": {
-            "en": "Reception and residential halls with decorative architectural detail.",
-            "ar": "سرايات الاستقبال والإقامة وتفاصيلها الزخرفية."
+            "en": "Start with where it sits, because the position explains the palace. The estate is on the northern end of Roda Island, on a small branch of the Nile opposite Qasr al-Aini, in the Manial district of southern Cairo, and it covers about 61,711 square metres, of which roughly 5,000 are buildings and the rest gardens and internal paths. That is a working island with streets and neighbours around it, not an isolated monument: the metro stop the references name is Sayyida Zeinab, followed by a short walk, and the palace gate opens off a street of the same district.",
+            "ar": "ابدأ بالمكان، لأن المكان هو اللي بيشرح القصر. الأملاك في الطرف الشمالي لجزيرة الروضة، على فرع صغير من النيل قدام قصر العيني، في حي المنيل جنوب القاهرة، ومساحتها حوالي 61,711 متر مربع، منها حوالي 5,000 متر مباني والباقي جناين وطرق داخلية. ودي جزيرة فيها بيوت وشوارع وناس عايشة، مش أثر معزول: محطة المترو اللي المراجع بتسميها هي السيدة زينب وبعدها مشي شوية، وباب القصر بيفتح على شارع من نفس الحي."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/museums/manial-palace-museum/"
+            "https://en.wikipedia.org/wiki/Manial_Palace_and_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%84"
           ]
         },
         {
           "text": {
-            "en": "The throne hall and palace mosque, subject to current room access.",
-            "ar": "قاعة العرش وجامع القصر، حسب القاعات المفتوحة حاليًا."
+            "en": "The land had a life before the palace. It passed through Prince Mustafa Fadl Pasha and Prince Ahmed Rifaat Pasha, then to Khedive Ismail, then to a Mr Louis Marie Joseph, then to a Duke Edmond, who in 1888 ceded it to a French resident in Egypt called Jean Claude Arshid. Prince Muhammad Ali bought the property and began building on it, which is where the dates start to disagree, and that disagreement has its own item below.",
+            "ar": "الأرض كان لها حياة قبل القصر. عدت على الأمير مصطفى فاضل باشا والأمير أحمد رفعت باشا، وبعدها على الخديوي إسماعيل، وبعدها على السيد لوي ماري جوزيف، وبعدها على الدوق إدمون، اللي تنازل عنها سنة 1888 لرعية فرنسي في مصر اسمه جان كلود أرشيد. والأمير محمد علي اشترى المكان وبدأ يبني، وهنا التواريخ بتبدأ تختلف، والاختلاف ده له عنصر لوحده تحت."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/museums/manial-palace-museum/"
+            "https://en.wikipedia.org/wiki/Manial_Palace_and_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%84"
           ]
         },
         {
           "text": {
-            "en": "The clock tower and the contrast between the palace’s different architectural traditions.",
-            "ar": "برج الساعة والاختلاف بين الطرز المعمارية جوّه القصر."
+            "en": "The dates do not agree and all of them are carried here. The ministry dates the palace to 1319 to 1348 AH, which it gives as 1900 to 1929. The Arabic and English Wikipedia texts both say building began in 1901 and that the prince bought the land in 1902, which puts the purchase after the first stone. The English infobox on the same page gives 1875 as the start of construction, which is the year the prince was born and the year no other part of the story supports. Nobody is corrected here: what every source agrees on is that the prince built the Residence Palace first, added the rest over the following decades, and that the compound was finished in 1929.",
+            "ar": "التواريخ مش متفق عليها وكلها مكتوبة هنا. الوزارة بتأرخ القصر من 1319 إلى 1348 هجري، وبتديها 1900 إلى 1929 ميلادي. ونصوص الويكيبيديا العربي والإنجليزي بيقولوا إن البناء بدأ سنة 1901 وإن الأمير اشترى الأرض سنة 1902، يعني الشراء بعد أول حجر. وإنفوبوكس الصفحة الإنجليزية نفسها بيدي 1875 كبداية للبناء، وهي السنة اللي الأمير اتولد فيها ومفيش حاجة تانية في الحكاية بتدعمها. ومحدش بيتصحح هنا: اللي كل المصادر متفقين عليه إن الأمير بنى سراي الإقامة الأول وضم لها الباقي على مدى عشرينيات، وإن المجمع خلص سنة 1929."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/museums/manial-palace-museum/"
+            "https://en.wikipedia.org/wiki/Manial_Palace_and_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%84"
           ]
         },
         {
           "text": {
-            "ar": "بص على تنوع الزخارف بين الطرز الإسلامية المختلفة. القصر حواليه جنينة، لكن تعليمات الوزارة بتقول إنها مش ضمن الجولة، فمتخططش للزيارة على إنها خروجة جناين.",
-            "en": "Look at the mix of decorative Islamic traditions. A garden surrounds the palace, but the ministry says it is not included in the tour, so do not plan this as a garden outing."
+            "en": "The man who built it was the second son of Khedive Tewfik and a grandson of Khedive Ismail, a brother of Khedive Abbas Hilmi II, born in Cairo on 9 November 1875 and schooled at the Aliya school in Abdeen before he was sent to Switzerland and then to a military academy in Austria. He came back to Egypt when his father died in 1892, and he was crown prince three times, the third time under King Farouk, as well as one of the three regents who held the throne between the death of King Fuad I and Farouk's majority. He died in Lausanne on 17 March 1954 at eighty and was buried in the family mausoleum at Qubbat Afandina, as he had asked.",
+            "ar": "اللي بنى القصر هو الابن التاني للخديوي توفيق وحفيد الخديوي إسماعيل، وأخو الخديوي عباس حلمي التاني، اتولد في القاهرة في 9 نوفمبر 1875 واتعلم في المدرسة العلية بعابدين قبل ما يسافروا بيه لسويسرا وبعدها مدرسة عسكرية في النمسا. ورجع مصر لما والده مات سنة 1892، وكان ولي للعهد تلات مرات، التالتة في عهد الملك فاروق، وكان كمان واحد من التلاتة الأوصياء على العرش بين وفاة الملك فؤاد الأول وبلوغ فاروق سن الرشد. ومات في لوزان في 17 مارس 1954 وهو عنده تمانين سنة واتدفن في مدافن العائلة في قبة أفندينا زي ما وصى."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/museums/manial-palace-museum/"
+            "https://en.wikipedia.org/wiki/Manial_Palace_and_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%84"
+          ]
+        },
+        {
+          "text": {
+            "en": "He was his own architect, and the building says so on the way in. The prince chose the site, drew the plans and the decoration and supervised the work, and the execution was carried out by the master builder Mohamed Afifi; the inscription over the entrance, dated 1348 AH, names both of them and states the purpose, that the palace was built to revive and honour the Islamic arts. That sentence is the key to the whole compound: it is not a copy of one period, it is a nineteenth-century prince's argument about what Islamic architecture could be, assembled from Fatimid, Mamluk, Ottoman, Andalusian, Persian and Levantine sources on purpose.",
+            "ar": "كان مهندس نفسه، والمبنى بيقول كده من على الباب. الأمير اختار الأرض ورسم المخططات والزخارف وأشرف على الشغل، والتنفيذ عمله المعلم محمد عفيفي؛ والنقش اللي فوق المدخل، والمؤرخ بسنة 1348 هجري، بيسجل الاتنين وبيقول الغرض، إن القصر اتبنى إحياء للفنون الإسلامية وإجلال لها. والجملة دي مفتاح المجمع كله: هو مش نسخة من عصر واحد، هو رأي أمير من القرن التسعتاشر في شكل العمارة الإسلامية، متجمع من الفاطمي والمملوكي والعثماني والأندلسي والفارسي والشامي عن قصد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Manial_Palace_and_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%84"
+          ]
+        },
+        {
+          "text": {
+            "en": "What stands inside the wall is a compound, not a house. Three palaces, the Residence, the Reception and the Throne, plus the mosque, the private museum, the hunting museum, the clock tower, the sabil and the golden hall, with a garden between them, all inside a wall built on the model of a medieval fortress. The reception palace was for official guests and holds carpets, furniture and inlaid Arabic tables; the residence was the prince's own home, two floors joined by a finely made staircase; the throne palace was where he received guests at feasts. The private museum sits on the south side around a courtyard with a small garden, and the mosque is Ottoman, with two iwans and gilded pulpit and prayer niche.",
+            "ar": "اللي جوه السور مجمع مش بيت. تلات سرايات، الإقامة والاستقبال والعرش، ومعاهم الجامع والمتحف الخاص ومتحف الصيد وبرج الساعة والسبيل والقاعة الذهبية، وبينهم جنينة، وكل ده جوه سور مبني على طراز حصون القرون الوسطى. وسراي الاستقبال كانت للضيوف الرسميين وفيها سجاد وأثاث ومناضد عربية مزخرفة؛ وسراي الإقامة كانت بيت الأمير نفسه، طابقين بينهم سلم دقيق الصنع؛ وسراي العرش كان بيستقبل فيها ضيوفه في المناسبات. والمتحف الخاص في الجهة الجنوبية حوالين فناء فيه جنينة صغيرة، والجامع عثماني بإيوانين ومنبر ومحراب مطعمين بالذهب."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Manial_Palace_and_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%84"
+          ]
+        },
+        {
+          "text": {
+            "en": "The rooms are the reason people come, and they are all different from each other. In the reception palace the upper floor holds a Moroccan hall with mirrors and tile and a Levantine hall whose walls and ceiling are wooden panels with geometric and floral decoration, Quranic verses and poetry. In the residence the ground floor runs through the fountain hall, the harem room, the shakma, the mirror room, the blue salon, the mother-of-pearl salon, the dining room, the fireplace room and the prince's office and library, and the palace is a museum of Turkish tile on its own; a tower off it looks over Cairo and Giza. In the throne palace the ground floor is the throne hall with gilded wooden seating in velvet and portraits of Muhammad Ali dynasty rulers, and the upper floor has two winter halls and the Aubusson room, hung with French tapestry, holding his maternal grandfather's possessions.",
+            "ar": "القاعات هي سبب الزيارة، وكل واحدة مختلفة عن التانية. في سراي الاستقبال الطابق العلوي فيه قاعة مغربية بالمرايا والقيشاني وقاعة شامية حوائطها وسقفها ألواح خشب بزخارف هندسية ونباتية وآيات قرآنية وأبيات شعر. وفي سراي الإقامة الطابق الأرضي بيمشي في بهو النافورة وحجرة الحريم والشكمة وحجرة المرايات والصالون الأزرق وصالون الصدف وحجرة الطعام وحجرة المدفئة ومكتب الأمير ومكتبته، والسراي في حد ذاتها متحف بلاطات قيشاني تركي؛ وملحق بيها برج بيطل على القاهرة والجيزة. وفي سراي العرش الطابق الأرضي قاعة العرش بطاقم خشب مذهب مكسو بالقطيفة وصور كبيرة لحكام أسرة محمد علي، والطابق العلوي فيه قاعتين للجلسات الشتوية وحجرة الأوبيسون المغطاة بنسيج فرنسي وفيها مقتنيات جد الأمير لأمه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Manial_Palace_and_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%84"
+          ]
+        },
+        {
+          "text": {
+            "en": "The golden hall is the one room the references stop and describe, and it is the only one with a story attached. It has almost nothing in it: no furniture, no cases. What it has is gilding over every wall and the ceiling in Ottoman rococo floral and geometric work, with columns shaped like palm trees that give it an Egyptian note. The prince moved the hall from his grandfather Ibrahim Ilhami Pasha's house, where it had been built to receive Sultan Abdulmejid I on a visit honouring Ilhami Pasha's victory over the Russian Empire in the Crimean War, which is why the Arabic reference also calls it the salon of the regency.",
+            "ar": "القاعة الذهبية هي القاعة اللي المراجع بتقف عندها وتوصفها، وهي الوحيدة اللي وراها حكاية. مفيهاش حاجة تقريباً: لا أثاث ولا فتارين. اللي فيها ده تذهيب على كل حيطة والسقف بزخارف نباتية وهندسية على الطراز الروكوكو العثماني، وأعمدة على شكل نخيل بتديها لمسة مصرية. والأمير نقل القاعة من بيت جده إبراهيم إلهامي باشا، اللي كانت اتبنت فيه عشان تستقبل السلطان عبد المجيد الأول في زيارة تكريم لإلهامي باشا بعد انتصاره على الإمبراطورية الروسية في حرب القرم، وعشان كده المرجع العربي بيسميها كمان صالون الوصاية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Manial_Palace_and_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%84"
+          ]
+        },
+        {
+          "text": {
+            "en": "The private museum is where the collections are, and its own count does not hold. Both references describe it as fifteen halls around a courtyard with a small garden, and then both list fourteen: manuscripts, Quranic commentaries and calligraphy in the first, writing instruments of reed, ivory and metal in the second, silk tablecloths and mother-of-pearl boxes in the third, bladed and firearms in the fourth, the largest hall given to rare carpets in the fifth, and on through tea glassware, a ceiling shaped like a carpet, Turkish costume and jewelled belts, the prince's diamond-set possessions and gifts from foreign monarchs, silver, porcelain, and a summer hall with marble lion heads spouting water and a stained-glass balcony across one wall. Fifteen against fourteen is carried as the references give it.",
+            "ar": "المتحف الخاص هو مكان المجموعات، وعدده هو نفسه مش مظبوط. المرجعين بيوصفوه بخمستاشر قاعة حوالين فناء فيه جنينة صغيرة، وبعدها الاتنين بيسردوا أربعتاشر: مخطوطات وتفاسير ولوحات خطية في الأولى، وأدوات كتابة من البوص والعاج والمعدن في التانية، ومفارش حرير وصناديق مطعمة بالصدف في التالتة، وأسلحة بيضاء ونارية في الرابعة، وأكبر قاعة للسجاد النادر في الخامسة، وبعدها فناجين شاي وسقف على شكل سجادة وأزياء تركية وأحزمة مرصعة، ومقتنيات الأمير المطعمة بالدامس وهدايا ملوك، وفضة وبورسلين، وقاعة صيفية فيها رؤوس أسود رخام بترمي مية وشرفة من الزجاج الملون بعرض حيطة. خمسة عشر مقابل أربعتاشر مكتوبين زي ما المراجع بيديهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Manial_Palace_and_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%84"
+          ]
+        },
+        {
+          "text": {
+            "en": "The hunting museum is the part nobody expects in a palace of tiles. It was added in 1963 by taking the long corridor along the northern wall and turning it into a museum, and it holds 1,180 taxidermied animals, birds and butterflies from the hunting collections of King Farouk, Prince Muhammad Ali and Prince Yusuf Kamal, along with skulls, horns, skins and hunting tools. The two specimens that carry the history are the skeletons of a camel and a horse, the animals that carried the Kaaba cover in the mahmal procession from Egypt to the Hijaz, which is a state ceremony preserved in a display case in a corridor.",
+            "ar": "متحف الصيد هو الجزء اللي محدش بيتوقعه في قصر مليان قيشاني. اتضاف سنة 1963 بأخذ الممر الطويل جنب السور الشمالي وتحويله لمتحف، وفيه 1,180 قطعة من الحيوانات والطيور والفراشات المحنطة من مقتنيات الصيد بتاعة الملك فاروق والأمير محمد علي والأمير يوسف كمال، ومعاها جماجم وقرون وجلود وأدوات صيد. والقطعتين اللي شايلين التاريخ هما هيكلين عظميين لجمل وحصان، الحيوانات اللي كانت بتشيل كسوة الكعبة في رحلة المحمل من مصر للحجاز، يعني احتفال دولة محفوظ في فترينة في ممر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Manial_Palace_and_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%84"
+          ]
+        },
+        {
+          "text": {
+            "en": "What happened after the prince died is part of the place. The 1952 revolution nationalised the family's property and the palace went to the Reclaimed Property Administration, which in 1964 handed its contents to the Egyptian Tourism and Hotels Company; that company built the Manial Palace Hotel inside the garden, wooden chalets of two storeys with 180 double rooms. A 1991 public-sector law pulled the hotel into a holding company, the administration and the company fell into a dispute, and it ended with a prime ministerial decision transferring the garden to the museum and demolishing the chalets, which the references describe as an eyesore on the palace.",
+            "ar": "اللي حصل بعد ما الأمير مات جزء من المكان. ثورة 1952 أممت أملاك العيلة والقصر راح لإدارة الأموال المستردة، واللي سلمت محتوياته سنة 1964 للشركة المصرية للسياحة والفنادق؛ والشركة دي بنت فندق قصر المنيل جوه الجنينة، شاليهات خشب من دورين فيها 180 أوضة مزدوجة. وقانون قطاع الأعمال سنة 1991 دخل الفندق في شركة قابضة، والإدارة والشركة دخلوا في نزاع، وانتهى بقرار من رئيس الوزراء بتسليم الجنينة لإدارة المتحف وهدم الشاليهات، اللي المراجع بتوصفها بأنها كانت بتشوه جمال القصر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Manial_Palace_and_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%84"
+          ]
+        },
+        {
+          "text": {
+            "en": "The palace closed in 2005 and reopened in 2015 after ten years of restoration. The work covered every building, its decoration and its halls, cleaned the paintings and the ornament, restored the collections, and reinstalled the historic ceiling of the throne hall, which had collapsed with age. The project also added an administrative building with a conservation workshop, a lecture hall and a space for showing textiles. Today the palace is an open museum of modern Islamic architecture and its collections, the garden holds trees the prince collected from around the world in about 34,000 square metres, including cacti, Indian fig, white-trunked royal palms, bamboo and ficus, and the references record that the garden and the golden hall are used for events.",
+            "ar": "القصر اتقفل سنة 2005 واتفتح تاني سنة 2015 بعد عشر سنين ترميم. الشغل شمل كل مباني القصر وزخارفها وقاعاتها، ونضّف اللوحات والزخارف، ورمم المقتنيات، ورجع ركب السقف الأثري بسراي العرش اللي كان سقط بعوامل الزمن. والمشروع ضاف مبنى إداري فيه معمل مجهز للترميم الدقيق وقاعة محاضرات ومساحة لعرض المنسوجات. والنهارده القصر متحف مفتوح للعمارة والفنون الإسلامية الحديثة ومجموعاتها، والجنينة فيها أشجار جمعها الأمير من أنحاء العالم على حوالي 34 ألف متر مربع، منها الصبار والتين الهندي ونخيل ملكي بجذوع بيضا والبامبو والفيكس، والمراجع بتسجل إن الجنينة والقاعة الذهبية بيستخدموا في مناسبات."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Manial_Palace_and_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%84"
           ]
         }
+      ]
+    },
+    "see": {
+      "en": "Prince Muhammad Ali Tewfik's palace on Roda Island: reception, residence and throne palaces, a mosque, a private museum and a hunting museum, a clock tower and a garden, in one walled compound where Fatimid, Mamluk, Ottoman, Andalusian, Persian and Levantine decoration sit side by side. A visit here is rooms and stairs rather than a garden walk, and which halls are open changes; check the current position before you go.",
+      "ar": "قصر الأمير محمد علي توفيق على جزيرة الروضة: سرايات الاستقبال والإقامة والعرش، وجامع، ومتحف خاص ومتحف صيد، وبرج ساعة، وجنينة، في مجمع واحد بسور، والزخرفة الفاطمية والمملوكية والعثمانية والأندلسية والفارسية والشامية جنب بعض جوّه. والزيارة هنا قاعات وسلالم مش خروجة جنينة، والقاعات المفتوحة بتتغير؛ راجع الوضع الحالي قبل ما تروح.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Manial_Palace_and_Museum",
+        "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%84",
+        "https://egymonuments.gov.eg/en/museums/manial-palace-museum/"
       ],
       "source_urls": [
+        "https://en.wikipedia.org/wiki/Manial_Palace_and_Museum",
+        "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%84",
         "https://egymonuments.gov.eg/en/museums/manial-palace-museum/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Take the outside first, because the wall is part of the design. The compound is enclosed by a wall built on the model of a medieval fortress, and the entrance is a covered carriage gate rather than a door, with the clock tower beside it. The tower copies the Andalusian and Moroccan towers that were used for watching and for signalling with fire at night and smoke by day, it carries Kufic inscription, and its clock is the same pattern as the one on the facade of Ramses Station in Cairo except for one detail: the hands are shaped like snakes. Read the foundation inscription over the entrance while you are there; it is the prince's own statement of what he thought he was building.",
+            "ar": "خد البره الأول، لأن السور جزء من التصميم. المجمع محوط بسور مبني على طراز حصون القرون الوسطى، والمدخل بوابة عربيات مغطاة مش باب، وبرج الساعة جنبها. والبرج ماشي على نمط الأبراج الأندلسية والمغربية اللي كانت بتستخدم للمراقبة ولإرسال رسايل بالنار بالليل والدخان بالنهار، وعليه كتابة بالخط الكوفي، وساعته نفس طراز الساعة اللي على واجهة محطة مصر في القاهرة بفرق واحد: العقارب على شكل أفاعي. واقرا نقش التأسيس فوق المدخل وانت هناك؛ هو كلام الأمير نفسه عن اللي كان بيبنيه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Manial_Palace_and_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%84"
+          ]
+        },
+        {
+          "text": {
+            "en": "The residence palace is the first building and the most personal one. The two floors are joined by a staircase the references single out for its workmanship, and the ground floor runs from the fountain hall through the harem room, the shakma and the mirror room to the blue salon, the mother-of-pearl salon, the dining room and the fireplace room, ending at the prince's office and library. The point of it is not one room but the run of them: each has its own decoration and its own furniture, and between them they make the palace a museum of Turkish tile. The tower off the palace is the view, over the landmarks of Cairo and Giza.",
+            "ar": "سراي الإقامة هي أول مبنى وأكتر واحد شخصي. الطابقين بينهم سلم المراجع بتوقف عنده عشان صنعته، والطابق الأرضي بيمشي من بهو النافورة على حجرة الحريم والشكمة وحجرة المرايات للصالون الأزرق وصالون الصدف وحجرة الطعام وحجرة المدفئة، وينتهي بمكتب الأمير ومكتبته. والقيمة مش في قاعة واحدة بس في المشوار بينهم: كل واحدة ليها زخرفتها وأثاثها، وبين بعض بيعملوا من السراي متحف بلاطات قيشاني تركي. والبرج الملحق بالسراي هو المنظر، على معالم القاهرة والجيزة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Manial_Palace_and_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%84"
+          ]
+        },
+        {
+          "text": {
+            "en": "The reception palace is where the styles are easiest to read, because the two upper halls sit next to each other. One is Moroccan, with walls covered in mirrors and ceramic tile; the other is Levantine, with the walls and the ceiling panelled in wood carved with geometric and floral patterns, Quranic verses and lines of poetry. Downstairs the ceremonial hall was for officials, ministers and ambassadors, and a smaller room received the distinguished worshippers who came to the palace mosque with the prince. Seeing a Moroccan room and a Syrian room side by side is the fastest way to understand what the prince was doing with the whole compound.",
+            "ar": "سراي الاستقبال هي أسهل مكان تقرا فيه الطرز، لأن القاعتين العلويين جنب بعض. واحدة مغربية حوائطها مرايا وبلاط قيشاني؛ والتانية شامية حوائطها وسقفها ألواح خشب محفور بزخارف هندسية ونباتية وآيات قرآنية وأبيات شعر. وتحت، حجرة التشريفة كانت للشخصيات الرسمية والوزراء والسفراء، وحجرة أصغر كانت بتستقبل كبار المصلين اللي بيجوا جامع القصر مع الأمير. إنك تشوف قاعة مغربية وقاعة شامية جنب بعض أسرع طريقة تفهم بيها اللي الأمير كان بيعمله في المجمع كله."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Manial_Palace_and_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%84"
+          ]
+        },
+        {
+          "text": {
+            "en": "The throne palace is the formal one and the golden hall is inside it. The throne hall on the ground floor is a big room with a gilded wooden set of sofas and chairs upholstered in velvet, large portraits of rulers of the Muhammad Ali dynasty on the walls, and landscapes of Cairo and Giza, and it was used to receive guests at feasts. Upstairs are two winter sitting rooms and the Aubusson room, whose walls are covered with French tapestry and which keeps the possessions of Ibrahim Ilhami Pasha, the prince's maternal grandfather. The golden hall has no contents at all, and that is the point: gilded rococo walls and ceiling, palm-tree columns, and the knowledge that the room was moved here whole from his grandfather's house.",
+            "ar": "سراي العرش هي الرسمية والقاعة الذهبية جوّاها. قاعة العرش في الطابق الأرضي أوضة كبيرة فيها طاقم خشب مذهب من الكنب والكراسي المكسو بالقطيفة، وعلى الحيطة صور كبيرة لحكام أسرة محمد علي، ومناظر طبيعية من القاهرة والجيزة، وكانت بتستخدم لاستقبال الضيوف في المناسبات. وفوق قاعتين للجلسات الشتوية وحجرة الأوبيسون اللي حوائطها مغطاة بنسيج فرنسي وفيها مقتنيات إبراهيم إلهامي باشا جد الأمير لأمه. أما القاعة الذهبية فمفيهاش محتوى خالص، وده بالظبط المقصود: حوائط وسقف مذهبة على طراز الروكوكو وأعمدة على شكل نخيل، ومعرفة إن القاعة اتنتقلت هنا كاملة من بيت جده."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Manial_Palace_and_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%84"
+          ]
+        },
+        {
+          "text": {
+            "en": "The private museum and the hunting museum are the two halves people skip, and they are the ones with the objects. The private museum is fifteen halls by its own description and fourteen by its own list, and what is in them is the prince's world: manuscripts and calligraphy, writing instruments, silk, mother-of-pearl boxes, arms, carpets, glass, Turkish costume, jewellery and gifts from foreign monarchs, with a summer hall whose marble lions spout water and whose opposite wall is a stained-glass balcony. The hunting museum in the northern corridor has 1,180 taxidermied specimens from three collections and the camel and horse that carried the Kaaba cover in the mahmal procession. If objects interest you more than rooms, give your time to these two.",
+            "ar": "المتحف الخاص ومتحف الصيد هما النصين اللي الناس بتعديهم، وهما اللي فيهم القطع. المتحف الخاص خمستاشر قاعة في وصفه وأربعتاشر في سرده، واللي جوّاهم هو عالم الأمير: مخطوطات ولوحات خطية وأدوات كتابة وحرير وصناديق صدف وأسلحة وسجاد وزجاج وأزياء تركية ومجوهرات وهدايا ملوك، وقاعة صيفية رؤوس أسودها الرخام بترمي مية والحيطة المقابلة ليها شرفة من الزجاج الملون. ومتحف الصيد في الممر الشمالي فيه 1,180 قطعة محنطة من تلات مجموعات، والجمل والحصان اللي شالوا كسوة الكعبة في رحلة المحمل. لو القطع تهمك أكتر من القاعات، دي الحتة اللي تديلها وقتك."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Manial_Palace_and_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%84"
+          ]
+        },
+        {
+          "text": {
+            "en": "Plan it as a rooms-and-stairs visit and check the current position before you go. The ministry says plainly that the garden is not included in the tour, so this is not a garden outing and nobody should promise you one; the halls that are open can change, and a hall under restoration is a closed door. Photography by mobile phone is allowed under the ministry's policy, with no flash and no tripods without permission, and large bags and umbrellas stay in the cloakroom. The palace is on a living island in the middle of the city, so it pairs with the Sayyida Zeinab side and old Cairo rather than with the Giza end, and the walk from the metro is short enough to make it a half day.",
+            "ar": "خططها زيارة قاعات وسلالم وراجع الوضع الحالي قبل ما تروح. الوزارة بتقول صريح إن الجنينة مش ضمن مسار الزيارة، فدي مش خروجة جنينة ومحدش يوعدك بيها؛ والقاعات المفتوحة بتتغير، وقاعة تحت الترميم يبقى باب مقفول. والتصوير بالموبايل مسموح حسب سياسة الوزارة، من غير فلاش ولا حوامل من غير تصريح، والشنط الكبيرة والشمسيات بتقعد في الأمانات. والقصر في جزيرة فيها ناس وسط المدينة، فبيتجمع مع ناحية السيدة زينب والقاهرة القديمة مش مع ناحية الجيزة، والمشي من المترو قصير يخليها نص يوم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Manial_Palace_and_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%84"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -33615,7 +33772,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-18",
+    "reviewedAt": "2026-12-22",
     "photos": {
       "cairo-food-koshary": {
         "file": "cairo-food-koshary",
@@ -33645,13 +33802,23 @@
     "visiting": {
       "details": {
         "text": {
-          "ar": "الوزارة بتقول صراحة إن الجنينة مش ضمن مسار الزيارة، فلازم ما نوعدش بدخولها. تصوير الموبايل مجاني حسب السياسة، من غير فلاش أو حوامل من غير تصريح.",
-          "en": "The ministry explicitly says the garden is not included in the tour. Do not promise garden access. Phone photography is free under its policy; no flash or unapproved tripods."
+          "ar": "الوزارة بتقول صراحة إن الجنينة مش ضمن مسار الزيارة، فلازم ما نوعدش بدخولها. وسياسة التصوير بتسمح بالموبايل من غير فلاش ولا حوامل من غير تصريح.",
+          "en": "The ministry says plainly that the garden is not included in the tour, so do not promise garden access. Its photography policy allows mobile phones, with no flash and no tripods without permission."
         },
         "source_urls": [
           "https://egymonuments.gov.eg/en/museums/manial-palace-museum/"
         ]
       }
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Manial_Palace_and_Museum": "Manial Palace and Museum, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%84": "قصر الأمير محمد علي بالمنيل, Arabic Wikipedia",
+      "https://egymonuments.gov.eg/en/museums/manial-palace-museum/": "Ministry of Tourism and Antiquities"
+    },
+    "map": {
+      "lat": 30.0274,
+      "lon": 31.2298,
+      "source": "https://en.wikipedia.org/wiki/Manial_Palace_and_Museum"
     }
   },
   "muhammad-ali-mosque": {
