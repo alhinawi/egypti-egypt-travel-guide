@@ -4440,11 +4440,77 @@
   },
   "catacombs-of-kom-el-shoqafa": {
     "see": {
-      "ar": "مقابر تحت الأرض بتجمع بين عناصر مصرية ويونانية ورومانية.",
-      "en": "Underground tombs combining Egyptian and Greco-Roman artistic traditions.",
+      "en": "The Roman catacombs of Alexandria at Kom El Shoqafa: a spiral staircase down three rock-cut levels, a rotunda, a funeral banquet hall with stone couches, and a principal tomb chamber whose facade mixes papyrus columns, a winged sun disk, Horus falcons and snake gods in Roman and Greek dress. It is a confined underground visit with stairs, so plan it as the demanding stop of the day.",
+      "ar": "مقابر الإسكندرية الرومانية في كوم الشقافة: سلم حلزوني بينزل تلات مستويات محفورة في الصخر، وصالة مستديرة، وصالة مآدب بأرائك حجرية، وحجرة دفن رئيسية واجهتها فيها عواميد بردية وقرص شمس مجنح وصقور حورس وتنانين مقدسة بلبس روماني ويوناني. وهي زيارة تحت الأرض بممرات ضيقة وسلالم، فخدها كمحطة بتتعب من اليوم.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa",
+        "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D9%83%D9%88%D9%85_%D8%A7%D9%84%D8%B4%D9%82%D8%A7%D9%81%D8%A9"
+      ],
       "source_urls": [
         "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa",
-        "https://www.experienceegypt.eg/en/city/27/alexandria"
+        "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D9%83%D9%88%D9%85_%D8%A7%D9%84%D8%B4%D9%82%D8%A7%D9%81%D8%A9"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Plan it as the confined stop of the day. This is an underground site with a spiral stair, narrow passages and low ceilings, and the deepest level has been under water; the copy on the plan says plainly that the third or fourth level is flooded, depending on which page you read. If stairs and enclosed spaces are a problem, that is the fact to weigh before you go, and the site's own staff can tell you what is open on the day. The English reference records that the first level is reached today through a breach in the rotunda wall, which is not the original route.",
+            "ar": "خططها كمحطة تحت الأرض في اليوم. ده موقع جوه الأرض بسلم حلزوني وممرات ضيقة وسقوف واطية، وأعمق مستوى كان تحت المية؛ والنص بيقول صريح إن المستوى التالت أو الرابع مغمور، حسب الصفحة اللي بتقراها. ولو السلالم والأماكن المقفولة مشكلة عندك، دي الحقيقة اللي توزنها قبل ما تروح، وفريق الموقع نفسه يقدر يقولك إيه المفتوح في اليوم. والمرجع الإنجليزي بيسجل إن الدور الأول بيتوصل له النهارده من فتحة في حائط الصالة المستديرة، وهي مش المدخل الأصلي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa",
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D9%83%D9%88%D9%85_%D8%A7%D9%84%D8%B4%D9%82%D8%A7%D9%81%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Read the decoration as a message rather than as a style. The snakes at the door carry a Roman staff, a Greek thyrsus and an Egyptian crown at the same time, and the human figures have Egyptian poses with Hellenistic and Roman heads; that is not confusion, it is an Alexandrian family dressing its tomb in every language it had. The Anubis panel with the god in Roman soldier's dress is the clearest single example: an Egyptian funerary scene performed by an Egyptian god wearing the clothes of the empire that ruled the city.",
+            "ar": "اقرا الزخرفة كرسالة مش كطراز. التنانين على الباب شايلة عصا رومانية وثيرسوس يوناني وتاج مصري في نفس الوقت، والشخصيات البشرية وقفتها مصرية ودماغها هيلينيستية ورومانية؛ وده مش لخبطة، دي عيلة إسكندرانية بتلبس مقبرتها كل اللغات اللي عندها. ولوح أنوبيس بلبس الجندي الروماني أوضح مثال واحد: مشهد جنائزي مصري بيعمله إله مصري لابس هدوم الإمبراطورية اللي كانت بتحكم المدينة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa",
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D9%83%D9%88%D9%85_%D8%A7%D9%84%D8%B4%D9%82%D8%A7%D9%81%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The triclinium is the room people walk past, and it is the one that tells you how the tomb was used. Three stone couches joined into a bench, a table in front, cushions on the couches according to the carving, and a room big enough for a family meal: this was where relatives ate with the dead on the anniversary and on feast days, in the Roman way, lying down. The Arabic reference gives the room as about 8.5 by 9 metres and records a wooden table in the middle, which is the detail that turns a tomb into a dining room.",
+            "ar": "صالة المآدب هي الحجرة اللي الناس بتعدي عليها، وهي اللي بتقولك المقبرة كانت بتستخدم إزاي. تلات أرائك حجر موصولة كأنها مصطبة، وطربيزة قدامهم، ومخدات على الأرائك حسب النقش، وحجرة كبيرة تكفي عيلة تتغدى: هنا كان الأهل بياكلوا مع الميت في السنوية وفي الأعياد، بالطريقة الرومانية، وهم متكيين. والمرجع العربي بيدي الحجرة بحوالي 8.5 في 9 متر وبيسجل طربيزة خشب في النص، وهي التفصيلة اللي بتحول المقبرة لقاعة سفرة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa",
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D9%83%D9%88%D9%85_%D8%A7%D9%84%D8%B4%D9%82%D8%A7%D9%81%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The three sarcophagi are the part most people misread, because the covers cannot be lifted. Bodies went in from behind, through a passage that runs round the outside of the chamber, and the walls of that passage carry recesses cut for three mummies each; the English reference gives the depth of the walls at 91 inches. So the room was designed as a machine for a family that kept adding to it, which is why the references both say it was probably built for one wealthy family and then opened to many more, without anyone being able to say exactly when that decision was taken.",
+            "ar": "التلات توابيت هي الحتة اللي أغلب الناس بيقراها غلط، لأن الأغطية مش بتتشال. الجثث كانت بتدخل من ورا، من ممر بيلف من بره الحجرة، وحوائط الممر فيها حنايا محفورة كل واحدة تكفي تلات مومياوات؛ والمرجع الإنجليزي بيدي عمق الحوائط 91 بوصة. فالحجرة كانت مصممة كآلة لعيلة بتزيد فيها، وعشان كده المرجعين بيقولوا إنها على الأغلب اتبنت لعيلة غنية واحدة وبعدها اتفتحت لكثير غيرهم، من غير ما حد يقدر يقول بالظبط امتى القرار ده اتاخد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa",
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D9%83%D9%88%D9%85_%D8%A7%D9%84%D8%B4%D9%82%D8%A7%D9%81%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The rotunda well is a small museum that emptied itself. Five marble heads were found at the bottom and are now in the Graeco-Roman Museum, and the heads on the rim of the wall are plaster models made to stand in for them; the Arabic reference dates the carving of those heads, by the eyes and the hair, to between the late 1st century and the second half of the 2nd. The point of the room is the dome on six columns with painted geometric patterns inside the curtain walls, which is the one place in the catacombs where the Roman interior survives well enough to read as a room rather than a shaft.",
+            "ar": "بئر الصالة المستديرة متحف صغير فضى نفسه. خمس روس رخام اتلقت في القاع ودلوقتي في المتحف اليوناني الروماني، والروس اللي على حرف الحيط نماذج جبس اتعملت تقف مكانهم؛ والمرجع العربي بيأرخ نحت الروس دي، من العينين والشعر، بين آخر القرن الأول والنص التاني من القرن التاني. ومغزى الحجرة هو القبة على ستة عواميد بالنقوش الهندسية المدهونة جوّه حوائط الستائر، وهي المكان الوحيد في المقابر اللي الفراغ الروماني فيه محفوظ كفاية عشان يتقري كحجرة مش كبئر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa",
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D9%83%D9%88%D9%85_%D8%A7%D9%84%D8%B4%D9%82%D8%A7%D9%81%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Pair it with the rest of Roman Alexandria rather than treating it as a single stop. The catacombs sit in the Karmuz area, a short ride from Pompey's Pillar and the Serapeum, and the Arabic reference notes that most of the city's Roman tombs are in this western necropolis, with the Tigran Pasha street tomb the exception on the east side. This guide covers the Serapeum of Saqqara, which is a different site in a different city, so do not confuse the two: the Alexandrian Serapeum is the one next to the pillar.",
+            "ar": "جمعها مع باقي إسكندرية الرومانية بدل ما تخليها محطة لوحدها. المقابر في منطقة كوم الشقافة، على مشوار قصير من عمود السواري والسرابيوم، والمرجع العربي بيلاحظ إن أغلب مقابر المدينة الرومانية في الجبانة الغربية دي، ومقبرة شارع تيجران باشا هي الاستثناء على الناحية الشرقية. والدليل فيه صفحة لسرابيوم سقارة، وهو موقع تاني في مدينة تانية، فمتخلطش بينهم: سرابيوم إسكندرية هو اللي جنب العمود."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa",
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D9%83%D9%88%D9%85_%D8%A7%D9%84%D8%B4%D9%82%D8%A7%D9%81%D8%A9"
+          ]
+        }
       ]
     },
     "wear": [
@@ -4556,7 +4622,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/AlexandriaNouzha_62318.csv"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-21",
     "map": {
       "lat": 31.178558,
       "lon": 29.892954,
@@ -4589,10 +4655,97 @@
       }
     ],
     "history": {
-      "en": "These underground burial chambers developed during the Roman period. Their decoration combines Egyptian funerary imagery with Greek and Roman forms, making the site useful for understanding Alexandria's mixed cultural world rather than a single artistic tradition.",
-      "ar": "المقابر دي اتطورت تحت الأرض في العصر الروماني. زخارفها بتجمع رموز جنائزية مصرية مع أشكال يونانية ورومانية، فبتساعدك تفهم تنوع ثقافة إسكندرية وقتها، مش أسلوب فني واحد.",
+      "en": "A Roman-period necropolis cut three levels into the rock under Alexandria, where Egyptian funerary imagery and Greek and Roman dress sit on the same statue, and where the dead were lowered down the middle of a spiral stair. It was found in 1900 because a donkey fell down the shaft, and part of it is still below the water table.",
+      "ar": "جبانة من العصر الروماني محفورة تلات مستويات في الصخر تحت إسكندرية، الرمز الجنائزي المصري واللبس اليوناني والروماني على نفس التمثال، والموتى كانوا بينزلوا من نص سلم حلزوني. اتلقت سنة 1900 لأن حمار وقع في الفتحة، وجزء منها لسه تحت منسوب المية.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa"
+        "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa",
+        "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D9%83%D9%88%D9%85_%D8%A7%D9%84%D8%B4%D9%82%D8%A7%D9%81%D8%A9"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa",
+        "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D9%83%D9%88%D9%85_%D8%A7%D9%84%D8%B4%D9%82%D8%A7%D9%81%D8%A9"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start with where it is and what it is. The catacombs lie in Alexandria, in the Kom El Shoqafa area south of the Mina al-Basal district, and the Arabic reference places them within the western necropolis, which is where most of the city's Roman-period tombs are; the English reference calls the site one of the Seven Wonders of the Middle Ages, which is the kind of label that says more about nineteenth-century travel writing than about the tombs. The name means the Mound of Shards, and both references explain it the same way: visitors brought food and wine to the tombs and broke the containers rather than carry them home, so the mound was made of broken pottery.",
+            "ar": "ابدأ بالمكان ونوعه. المقابر في إسكندرية، في منطقة كوم الشقافة جنوب حي مينا البصل، والمرجع العربي بيحطها في الجبانة الغربية اللي فيها أغلب مقابر المدينة من العصر الروماني؛ والمرجع الإنجليزي بيسمي الموقع واحد من عجايب الدنيا السبعة في العصور الوسطى، وده لقب بيقول أكتر عن كتابات الرحالة في القرن التسعتاشر منه عن المقابر. والاسم معناه كوم الشقافة، والمرجعين بيشرحوه بنفس الطريقة: الزوار كانوا بيجيبوا أكل ونبيت للمقابر ويكسروا الأواني بدل ما يرجعوا بيها البيت، فالكوم كان من الفخار المكسور."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa",
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D9%83%D9%88%D9%85_%D8%A7%D9%84%D8%B4%D9%82%D8%A7%D9%81%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The discovery is a good story and both references tell it the same way. The English reference records that the catacombs were rediscovered in 1900 when a donkey accidentally fell into the access shaft; the Arabic reference gives the date as 28 September 1900 and the depth as 12 metres, and adds that digging had been going on in the area since 1892 without finding the tomb, so the animal did what several seasons of work had not. That is worth knowing because it explains the state of the site: nobody was looking for it, and what was found was a tomb that had been closed and forgotten rather than emptied.",
+            "ar": "الاكتشاف حكاية حلوة والمرجعين بيحكوها بنفس الطريقة. المرجع الإنجليزي بيسجل إن المقابر اتلقت تاني سنة 1900 لما حمار وقع في فتحة الدخول؛ والمرجع العربي بيدي التاريخ 28 سبتمبر 1900 والعمق 12 متر، وبيضيف إن الحفر كان شغال في المنطقة من 1892 من غير ما يلاقوا المقبرة، فالحيوان عمل اللي مواسم شغل ما عملتهوش. وده يستاهل تعرفه لأنه بيفسر حالة الموقع: محدش كان بيدور عليها، واللي اتلقى مقبرة اتقفلت واتنسيت مش مقبرة اتفضت."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa",
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D9%83%D9%88%D9%85_%D8%A7%D9%84%D8%B4%D9%82%D8%A7%D9%81%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The dates on the two pages are close but not identical, so both are given. The English reference places the cutting of the tombs in the age of the Antonine emperors, the 2nd century CE, and says the necropolis was used as a burial chamber from the 2nd to the 4th century. The Arabic reference puts the oldest part, the principal tomb, between the 1st and 2nd centuries, late 1st to mid 2nd, supports it with coins from the reigns of Trajan and Claudius the Younger, and says use continued to the beginning of the 4th century before the site was abandoned. Both readings agree on the fourth century as the end.",
+            "ar": "التواريخ على الصفحتين قريبة بس مش متطابقة، فالرقمين مكتوبين. المرجع الإنجليزي بيحط حفر المقابر في عصر الأباطرة الأنطونيين، القرن التاني الميلادي، وبيقول إن الجبانة استخدمت كحجرة دفن من القرن التاني للرابع. والمرجع العربي بيحط أقدم جزء، المقبرة الرئيسية، بين القرنين الأول والتاني، أواخر الأول لأوسط التاني، ويدعمه بعملات من عهد تراجان وكلوديوس الأصغر، وبيقول إن الاستخدام كمّل لبداية القرن الرابع قبل ما الموقع يتهجر. والقراءتين متفقين على القرن الرابع كنهاية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa",
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D9%83%D9%88%D9%85_%D8%A7%D9%84%D8%B4%D9%82%D8%A7%D9%81%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The plan is the reason the site is famous, and the references describe it floor by floor. The English reference records three levels cut through solid rock, with a six-pillared central shaft opening off the vestibule and a triclinium on the left. The Arabic reference is more precise and describes four floors, one above ground that has disappeared and three below, with the lowest now flooded by seepage through the rock. On that one point the two pages differ, three levels against four, and both are carried here; what they agree on is that the deepest part has been under water, and that the water is the site's main problem.",
+            "ar": "المخطط هو سبب شهرة الموقع، والمراجع بتوصفه دور بدور. المرجع الإنجليزي بيسجل تلات مستويات محفورة في الصخر، وبئر مركزي على ستة عواميد بيفتح من الدهليز، وصالة مآدب على الشمال. والمرجع العربي أدق وبيوصف أربع أدوار، واحد فوق الأرض اندثر وتلاتة تحتها، وأوطاهم مغمور دلوقتي بمية رشح من الصخر. وفي النقطة دي الصفحتين مختلفين، تلات مستويات في مقابل أربعة، والاتنين مذكورين هنا؛ واللي متفقين عليه إن الجزء الأعمق كان تحت المية، وإن المية هي مشكلة الموقع الأساسية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa",
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D9%83%D9%88%D9%85_%D8%A7%D9%84%D8%B4%D9%82%D8%A7%D9%81%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The spiral stair is the best-preserved piece of engineering in the building, and the Arabic reference measures it. It turns around a cylindrical light shaft cut in the rock, about 6 metres across and now about 10 metres deep, with steps about 1.20 metres wide under a vault built of five rows of long stones; the lower steps are taller than the upper ones, which the Arabic reference explains as a comfort for the visitor climbing back up, whose legs are tired near the top. Bodies were lowered down the middle of the shaft, which is why the stair is a spiral around it rather than a straight flight. Small niches in the wall held oil lamps, which lit the way and burned incense on the important occasions.",
+            "ar": "السلم الحلزوني أحسن حتة هندسة محفوظة في المبنى، والمرجع العربي بيقيسه. بيلف حوالين بئر إضاءة أسطواني محفور في الصخر، قطره حوالي 6 متر وعمقه دلوقتي حوالي 10 متر، ودرجاته عرضها حوالي 1.20 متر تحت قبو مبني من خمس صفوف من الحجر الطويل؛ والدرجات السفلية أعلى من العليا، والمرجع العربي بيفسرها كراحة للزائر اللي طالع، لأن رجليه بتتعب قرب السطح. والموتى كانوا بينزلوا من نص البئر، وعشان كده السلم حلزوني حواليه مش طلعة مستقيمة. وحنايا صغيرة في الحيط كان فيها مسارج فخار بتنور الطريق وبتحرق بخور في المناسبات المهمة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa",
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D9%83%D9%88%D9%85_%D8%A7%D9%84%D8%B4%D9%82%D8%A7%D9%81%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The first level is a sequence of three rooms and each has a job. The entrance has two niches with shell-shaped carved ceilings, which the Arabic reference dates to the Antonine period and reads as benches for a rest; the rotunda has a well about 8.5 metres across with a dome on six columns and curtain walls between them, painted inside with red geometric patterns; and off it is the triclinium, a nearly square room of about 8.5 by 9 metres with three rock-cut couches two metres wide joined into a bench, a wooden table in front of them and Doric capitals on the columns. Five marble heads were found at the bottom of the rotunda well and are now in the Graeco-Roman Museum, which is worth knowing before you look for them here.",
+            "ar": "الدور الأول سلسلة تلات حجرات وكل واحدة ليها شغل. المدخل فيه فجوتين بسقف محفور على شكل صدفة، والمرجع العربي بيأرخهم للعصر الأنطوني وبيقراهم كدكات للراحة؛ والصالة المستديرة فيها بئر قطره حوالي 8.5 متر وقبة على ستة عواميد وحوائط ستائر بينهم، مدهونة من جوّه بنقوش هندسية حمرا؛ وعلى جنبها صالة المآدب، حجرة شبه مربعة حوالي 8.5 في 9 متر وفيها تلات أرائك محفورة في الصخر عرضها مترين موصولة كأنها مصطبة، وطربيزة خشب قدامهم وتيجان دورية على العواميد. وخمس روس رخام اتلقت في قاع بئر الصالة المستديرة ودلوقتي في المتحف اليوناني الروماني، وده يستاهل تعرفه قبل ما تدور عليها هنا."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa",
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D9%83%D9%88%D9%85_%D8%A7%D9%84%D8%B4%D9%82%D8%A7%D9%81%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The second level is the tomb itself, and the approach was designed to stage it. The Arabic reference records 15 wide steps down from the rotunda, then a small landing split left and right, and then a platform like a theatre balcony from which the burial chamber is seen for the first time; below that platform is a stair that was under water when the tomb was found and has since been filled in, and bodies were found floating on that water. The English reference records that visitors reach the first level today through a breach in the rotunda wall made at an unknown date, which leads to the Hall of Caracalla, where horse and human bones were found, and that the hall is connected with the tombs created in 215 CE for the horses of the emperor.",
+            "ar": "الدور التاني هو المقبرة نفسها، والمدخل كان مصمم عشان يعرضها. المرجع العربي بيسجل 15 درجة عريضة نازلة من الصالة المستديرة، وبعدها بسطة صغيرة بتتقسم يمين وشمال، وبعدها منصة زي بلكونة مسرح بتشوف منها حجرة الدفن لأول مرة؛ وتحت المنصة دي سلم كان تحت المية وقت اكتشاف المقبرة واتردم بعدها، وجثث اتلقت طافية على المية دي. والمرجع الإنجليزي بيسجل إن الزوار بيوصلوا للدور الأول النهارده من فتحة في حائط الصالة المستديرة اتعملت في تاريخ مش معروف، وبتوصل لقاعة كاراكلا اللي فيها عضم خيول وناس، وإن القاعة متوصلة بالمقابر اللي اتعملت سنة 215 للخيول بتاعة الإمبراطور."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa",
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D9%83%D9%88%D9%85_%D8%A7%D9%84%D8%B4%D9%82%D8%A7%D9%81%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The principal chamber is where the mixed style becomes the point rather than a detail. The English reference records a temple-like facade of two columns topped with papyrus, lotus and acanthus, carrying an architrave with a winged sun disk flanked by Horus falcons; a carved snake, an Agathodaemon, on each side of the entrance wearing the Roman caduceus, the Greek thyrsus and the Egyptian pschent, with a Medusa shield on top; a man carved in the stiff hieratic pose of Egyptian sculpture with a Hellenistic head, and a woman in the same rigid pose with a Roman hairstyle. Inside are three stone sarcophagi with covers that cannot be removed, so the bodies were inserted from behind through a passage running round the chamber, and the relief panels show Anubis in Roman soldier's dress mummifying a body on a lion bed above three canopic jars.",
+            "ar": "الحجرة الرئيسية هي اللي بيبقى فيها الخلط هو الموضوع مش تفصيلة. المرجع الإنجليزي بيسجل واجهة شبه معبد من عمودين متوّجين بالبردي واللوتس والأقنطس، شايلين عتب فيه قرص شمس مجنح وعلى جنبه صقور حورس؛ وتنين محفور، أجاثوديمون، على كل ناحية من المدخل لابس الكادوسيوس الروماني والثيرسوس اليوناني والبسنت المصري، وفوقه درع ميدوسا؛ وراجل محفور بالوقفة المصرية المتزمتة بدماغ هيلينيستي، وست بنفس الوقفة بشعر روماني. ومن جوّه تلات توابيت حجر بأغطية مش بتتشال، فالجثث كانت بتدخل من ورا من ممر بيلف حوالين الحجرة، وألواح النقش فيها أنوبيس بلبس جندي روماني بيحنط جسم على سرير أسد فوقه تلات أواني كانوبية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa",
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D9%83%D9%88%D9%85_%D8%A7%D9%84%D8%B4%D9%82%D8%A7%D9%81%D8%A9"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -4612,6 +4765,10 @@
         }
       ],
       "scope": "regional"
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa": "Catacombs of Kom El Shoqafa, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D9%83%D9%88%D9%85_%D8%A7%D9%84%D8%B4%D9%82%D8%A7%D9%81%D8%A9": "مقابر كوم الشقافة, Arabic Wikipedia"
     }
   },
   "montazah": {
