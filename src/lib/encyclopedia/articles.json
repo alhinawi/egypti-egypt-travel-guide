@@ -30294,47 +30294,171 @@
   },
   "hanging-church": {
     "history": {
-      "en": "The Church of the Virgin Mary is known as the Hanging Church because it stands over the remains of the Roman fortress in Old Cairo. Its architecture, icons and carved furnishings preserve different layers of the city’s Coptic history.",
-      "ar": "كنيسة السيدة العذراء معروفة بالمعلّقة لأنها مبنية فوق بقايا الحصن الروماني في مصر القديمة. عمارتها وأيقوناتها وأثاثها المحفور بيحكوا مراحل مختلفة من تاريخ القاهرة القبطي.",
-      "items": [],
+      "en": "A church that hangs: its nave sits over a passage in the gatehouse of the Roman fortress of Babylon, which is where the name comes from. It has been the seat of the Coptic patriarch, a mosque for a stretch of the 10th century, the scene of patriarchal elections and heresy trials, and it still holds 110 icons, the oldest from the 8th century.",
+      "ar": "كنيسة معلقة بجد: صحنها فوق ممر في برج بابليون الروماني، ومن هنا الاسم. كانت مقر البطريرك القبطي، وبقت جامع لفترة في القرن العاشر، وفيها اتعملت انتخاب البطاركة ومحاكمات الهراطقة، ولسه فيها 110 أيقونة أقدمها من القرن التامن.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hanging_Church",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A9"
+      ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/the-hanging-church"
-      ]
-    },
-    "see": {
-      "en": "Details to look for, subject to the areas open during your visit.",
-      "ar": "تفاصيل تستاهل تشوفها، حسب الأجزاء المفتوحة وقت زيارتك.",
+        "https://en.wikipedia.org/wiki/Hanging_Church",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A9"
+      ],
       "items": [
         {
           "text": {
-            "en": "The wooden ceiling designed to resemble Noah’s Ark.",
-            "ar": "السقف الخشبي المتصمم بشكل يشبه سفينة نوح."
+            "en": "Start with the name, because it is structural rather than poetic. The English reference records that the church is called the Hanging Church because it stands above a gatehouse of the Babylon Fortress, the Roman fortress in Coptic Cairo, and that its nave is suspended over a passage; the Arabic reference puts it on two of the old towers of the fortress. The English reference also records that the church is approached by twenty-nine steps, which is why early travellers to Cairo called it the Staircase Church, and that the ground has risen about six metres since the Roman period, so the tower is now mostly buried and the hanging effect is far less dramatic than it was.",
+            "ar": "ابدأ بالاسم، لأنه إنشائي مش شاعري. المرجع الإنجليزي بيسجل إن الكنيسة اتسمت المعلقة لأنها واقفة فوق بوابة حصن بابليون، الحصن الروماني في مصر القديمة، وإن صحنها معلق فوق ممر؛ والمرجع العربي بيحطها على برجين من أبراج الحصن القديمة. والمرجع الإنجليزي بيسجل كمان إن الوصول للكنيسة بيسلم من خلال تسعة وعشرين درجة، وعشان كده الرحالة الأوائل سماها كنيسة الدرج، وإن سطح الأرض ارتفع حوالي ستة متر من العصر الروماني، فالبرج دلوقتي مدفون في الأغلب وأثر التعليق بقى أقل دراماتيكية بكتير."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/the-hanging-church"
+            "https://en.wikipedia.org/wiki/Hanging_Church",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A9"
           ]
         },
         {
           "text": {
-            "en": "The 11th-century marble pulpit and decorated supporting columns.",
-            "ar": "المنبر الرخام من القرن الحادي عشر والأعمدة المزخرفة اللي شايلاه."
+            "en": "The fortress under it has three different origin stories, and they are carried as claims rather than as history. The English reference records that Coptic historians dispute the origin of Babylon Fortress: some date it to the 19th century BCE after Pharaoh Sesostris defeated the Babylonians and settled prisoners there, others to the late 6th century BCE under Nebuchadnezzar after he conquered Egypt. The Arabic reference gives a third: that the Emperor Trajan built it in the 2nd century CE. The church was built over the southern bastions, which marked the main gate, and the old atrium below it has niched walls that once held statues, with later columns and brick arches added underneath to carry the weight.",
+            "ar": "الحصن اللي تحتها ليه تلات حكايات مختلفة عن أصله، وبتتكتب كأقوال مش كتاريخ. المرجع الإنجليزي بيسجل إن مؤرخي الأقباط مختلفين في أصل حصن بابليون: بعضهم بيأرخه للقرن التسعتاشر قبل الميلاد بعد ما سيزوستريس هزم البابليين وسكن الأسرى هناك، وبعضهم لآخر القرن السادس قبل الميلاد في عهد نبوخذ نصر بعد ما فتح مصر. والمرجع العربي بيدي تالت: إن الإمبراطور تراجان بناه في القرن التاني الميلادي. والكنيسة اتبنت فوق الأسوار الجنوبية اللي كانت البوابة الرئيسية، والأتريوم القديم اللي تحتها حوائطه فيها حنايا كانت فيها تماثيل، وعواميد وعقود طوب اتضافت تحت بعدها عشان تشيل الحمل."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/the-hanging-church"
+            "https://en.wikipedia.org/wiki/Hanging_Church",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A9"
           ]
         },
         {
           "text": {
-            "en": "The wall icons, including examples dated by the ministry to the 15th and late 18th centuries.",
-            "ar": "الأيقونات على الحيطان، ومنها أمثلة الوزارة بترجعها للقرن الخامس عشر وأواخر القرن التمنتاشر."
+            "en": "On the age of the church the two references differ in wording, so both are given. The English reference calls it one of the oldest churches in Egypt, dating to the third century, and records that it was probably built during the patriarchate of Isaac, though an earlier building may have stood elsewhere; the earliest mention of it is in the biography of the patriarch Joseph I, in the years 831 to 849, when the governor of Egypt visited. The Arabic reference goes further and calls it the oldest church still standing in Egypt. Both are attributed, and the English reference adds that a sixth-century restoration erased much of the evidence for the origin, leaving carved reliefs that resemble third or fourth-century Syrian churches and a carved beam over the entrance dated 284, the start of the Coptic era.",
+            "ar": "في عمر الكنيسة المرجعين بيختلفوا في الصيغة، فالرقمين مكتوبين. المرجع الإنجليزي بيسميها واحدة من أقدم الكنايس في مصر، بترجع للقرن التالت، وبيسجل إنها على الأغلب اتبنت في بطريركية إسحاق، مع إن ممكن يكون فيه مبنى أقدم في مكان تاني؛ وأقدم ذكر ليها في سيرة البطريرك يوسف الأول، بين 831 و849، لما والي مصر زارها. والمرجع العربي بيروح أبعد وبيسميها أقدم كنيسة لسه باقية في مصر. والاتنين منسوبين، والمرجع الإنجليزي بيضيف إن ترميم في القرن السادس محا جزء كبير من الدليل على الأصل، وفاضل نقوش حجرية شبه كنايس سوريا من القرن التالت أو الرابع، وعارضة محفورة فوق المدخل مؤرخة 284، بداية التقويم القبطي."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/the-hanging-church"
+            "https://en.wikipedia.org/wiki/Hanging_Church",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The building has been a mosque, and it has been the patriarch's seat, and both changed what it is. The English reference records that in 840 the governor Ali ibn Yahia the Armenian partly destroyed the church in a conflict with the patriarch Anba Yusab, that it was later converted into a mosque until the tenth century, when it was reconsecrated, and that in the eleventh century it became the residence of the Coptic patriarchate, which had been in Alexandria. It also records that Cairo became the fixed and official residence of the Coptic pope at this church in 1047, under Pope Christodolos, and that the move caused a dispute with the church of Saints Sergius and Bacchus, where consecrations had traditionally happened.",
+            "ar": "المبنى كان جامع، وكان مقر البطريرك، والاتنين غيّروا اللي هو عليه. المرجع الإنجليزي بيسجل إنه في 840 الوالي علي بن يحيى الأرمني خرب الكنيسة جزئياً في خلاف مع البطريرك الأنبا يوساب، وإنها بعدها اتحولت جامع لحد القرن العاشر لما اتعاد تكريسها، وإنها في القرن الحداشر بقت مقر البطريركية القبطية اللي كانت في الإسكندرية. وبيسجل كمان إن القاهرة بقت المقر الثابت والرسمي لبابا الأقباط في الكنيسة دي سنة 1047، في عهد البابا خريستوذولس، وإن النقلة دي عملت خلاف مع كنيسة القديسين سرجيوس وباخوس اللي كانت التكريس بيتم فيها تقليدياً."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hanging_Church",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Because the patriarch was here, the church ran the paperwork of a whole community. The English reference records that it held the selection of patriarchs from the eleventh to the fourteenth century and their burial from the eleventh to the twelfth, the consecration of holy oil, heresy trials, and the annual selection of the date of Easter. The Arabic reference adds that several patriarchs were buried here and that their portraits and icons are still in the church with candles lit for them, and that trials of priests, bishops and heretics were held inside it. It also records the tradition that the church stands on the site where the Holy Family sheltered during the three years they spent in Egypt, and notes that some hold instead that it was the cell of a monk or a nun; that is carried as tradition, which is how the sources give it.",
+            "ar": "ولأن البطريرك كان هنا، الكنيسة كانت بتدير ورق طايفة كاملة. المرجع الإنجليزي بيسجل إنها كانت فيها انتخاب البطاركة من القرن الحداشر للرابع عشر ودفنهم من الحداشر للاتناشر، وتكريس الزيت المقدس، ومحاكمات الهراطقة، واختيار تاريخ عيد الفصح كل سنة. والمرجع العربي بيضيف إن كذا بطريرك اتدفنوا فيها وإن صورهم وأيقوناتهم لسه في الكنيسة وبيتولع لهم شمع، وإن محاكمات الكهنة والأساقفة والهراطقة كانت بتتعمل جوّاها. وبيسجل كمان التقليد إن الكنيسة واقفة على المكان اللي احتمت فيه العائلة المقدسة في التلات سنين اللي قضتها في مصر، وبيقول إن فيه ناس شايفين إنه كان قلاية راهب أو راهبة؛ وده مكتوب كتقليد، زي ما المصادر بتديه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hanging_Church",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The fabric has been broken and rebuilt more than once, and the modern record is part of the story. The English reference records that the chapel ceiling collapsed in 1983 when an engineer removed an interior column, damaging much of the artwork inside, and that the 1992 Cairo earthquake damaged the walls, leading to a restoration that began in 1998 and was completed in 2011. The Arabic reference records the earlier rounds: a renewal under Harun al-Rashid at the request of the patriarch Anba Markos, another under the Fatimid caliph al-Aziz when the patriarch Ephrem the Syrian was allowed to renew the churches of Egypt, and a third under al-Zahir. A set of ten wooden panels from a door of the church, carved with Christian iconography in 1300, is now in the British Museum.",
+            "ar": "المبنى اتكسر واتبنى أكتر من مرة، والسجل الحديث جزء من الحكاية. المرجع الإنجليزي بيسجل إن سقف إحدى التشابيل وقع سنة 1983 لما مهندس شال عمود من جوّه، وده ضرر كتير من الأعمال الفنية اللي جوّه، وإن زلزال القاهرة سنة 1992 ضرر الحوائط، وده أدى لترميم بدأ 1998 وخلص 2011. والمرجع العربي بيسجل الجولات الأقدم: تجديد في عهد هارون الرشيد بطلب من البطريرك الأنبا مرقس، وتاني في عهد الخليفة الفاطمي العزيز لما اتسمح للبطريرك إفرام السرياني يجدد كنايس مصر، وتالت في عهد الظاهر. ومجموعة من عشرة ألواح خشب من باب في الكنيسة، محفورة برموز مسيحية سنة 1300، دلوقتي في المتحف البريطاني."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hanging_Church",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The icons are the reason to come in slowly. The English reference records 110 icons, the oldest from the 8th century and most from the 18th, with some given by Nakhla al-Baraty Bey in 1898 when he was overseer of the church. The Arabic reference describes the main iconostasis as ebony inlaid with translucent ivory, carved with geometric patterns and crosses, with a row of seven large icons above it centred on Christ enthroned, flanked by the Virgin, the archangel Gabriel and Saint Peter on one side and John the Baptist, the archangel Michael and Saint Paul on the other, and a wooden canopy over the altar carried on four columns. It also records that in the right aisle, parts of Egyptian newspapers are hung on a wall recording the church's modern history, including the apparition of the Virgin at Zeitoun after 1967.",
+            "ar": "الأيقونات هي سبب إنك تدخل على مهلك. المرجع الإنجليزي بيسجل 110 أيقونة، أقدمها من القرن التامن وأغلبها من التمنتاشر، وبعضها اهداه نخلة البراتي بك سنة 1898 لما كان مشرف على الكنيسة. والمرجع العربي بيوصف الحجاب الرئيسي بأنه أبنوس مطعم بعاج شفاف، محفور بنقوش هندسية وصلبان، وفوقه صف سبع أيقونات كبيرة في وسطها المسيح على العرش، وعلى ناحية العذراء والملاك جبرائيل والقديس بطرس وعلى الناحية التانية يوحنا المعمدان والملاك ميخائيل والقديس بولس، ومظلة خشب فوق المذبح على أربع عواميد. وبيسجل كمان إن في الجناح اليمين فيه أجزاء من صحف مصرية معلقة على حيطة بتسجل تاريخ الكنيسة الحديث، ومنها ظهور العذراء في الزيتون بعد 1967."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hanging_Church",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The basilica has been repaired so often that some of its oldest parts are gone, and the references are honest about which. The English reference records that of the three ancient altars typical of Coptic churches, none remained by the 19th century and marble slabs replaced them, and that the original ciboria were replaced too; it also records the ambon, the pulpit, with 15 Islamic columns mounted on a white marble slab, and that the primitive church in the south, dated between the 3rd and 7th centuries, had by the late 19th century three chapels and a baptistery. The Arabic reference gives the dimensions of the principal church as about 23.5 metres by 18.5 by 9.5, with eight columns on each side between the nave and the aisles, all marble except one of black basalt, and Corinthian capitals.",
+            "ar": "البازيليكا اترمتت مرات كتير لدرجة إن بعض أقدم أجزائها مشيت، والمراجع صريحة في اللي مشي. المرجع الإنجليزي بيسجل إنه من التلات مذابح القديمة المعتادة في الكنايس القبطية مفيش واحد فضل للقرن التسعتاشر، وألواح رخام حلت مكانهم، وإن الأغطية الأصلية (السيبوريا) اتبدلت هي كمان؛ وبيسجل كمان الأمبون، المنبر، وفيه 15 عمود إسلامي على بلاطة رخام بيضا، وإن الكنيسة البدائية في الجنوب، المؤرخة بين القرنين التالت والسابع، كان فيها لآخر القرن التسعتاشر تلات تشابيل ومعمودية. والمرجع العربي بيدي مقاسات الكنيسة الرئيسية بحوالي 23.5 متر في 18.5 في 9.5، بتمانية عواميد على كل ناحية بين الصحن والأجنحة، كلها رخام ما عدا واحد من البازلت الأسود، وتيجان كورنثية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hanging_Church",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A9"
           ]
         }
+      ]
+    },
+    "see": {
+      "en": "The Church of the Virgin Mary in Coptic Cairo, built over the southern gatehouse of the Roman fortress of Babylon: a basilica with three sanctuaries, an ebony and ivory iconostasis, 110 icons and a nave suspended over a passage. It is one of several churches within a few minutes of each other in Old Cairo, so plan it as part of that cluster.",
+      "ar": "كنيسة السيدة العذراء في مصر القديمة، مبنية فوق البوابة الجنوبية لحصن بابليون الروماني: بازيليكا بتلات هياكل، وحجاب من الأبنوس والعاج، و110 أيقونة، وصحن معلق فوق ممر. وهي واحدة من كنايس كتير على بعد دقايق من بعضها في مصر القديمة، فرتبها كجزء من المجموعة دي.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hanging_Church",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A9"
       ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/the-hanging-church"
+        "https://en.wikipedia.org/wiki/Hanging_Church",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A9"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Plan the visit as a cluster rather than a single stop. The Arabic reference places the church in Coptic Cairo within a short walk of the mosque of Amr ibn al-As, the Ben Ezra synagogue, the church of Saint Mena by the Babylon fortress and the church of Saint Mercurius, Abu Sifain, and this guide has pages for several of them. The church itself is entered from Mari Girgis street through iron gates under a pointed stone arch, past a narrow courtyard, up the steps and through the 11th-century outer porch, so the approach is part of the experience rather than a corridor to it.",
+            "ar": "خطط الزيارة كمجموعة مش كمحطة واحدة. المرجع العربي بيحط الكنيسة في مصر القديمة على مسافة مشي قصيرة من جامع عمرو بن العاص ومعبد بن عزرا وكنيسة القديس مينا جنب حصن بابليون وكنيسة الشهيد مرقوريوس أبو سيفين، والدليل فيه صفحات لكذا واحدة منهم. والكنيسة نفسها بتتدخل من شارع ماري جرجس من بوابات حديد تحت قوس حجري مدبب، وتعدي فناء ضيق، وتطلع الدرج، وتعدي شرفة القرن الحداشر، فالمدخل نفسه جزء من التجربة مش ممر ليها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hanging_Church",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Look up and then look down. Up: the barrel-vaulted roof over the nave, the row of seven icons above the iconostasis, and the wooden canopy on its four columns over the altar. Down and sideways: the three sanctuaries at the eastern end, the middle one for the Virgin, the right for John the Baptist and the left for Saint George, the ebony and ivory screen in front of them, and the marble columns dividing the nave from the aisles, one of them black basalt among the marble. The Arabic reference gives the measurements, about 23.5 by 18.5 metres and 9.5 high, which is small for the reputation the church has.",
+            "ar": "بص لفوق وبعدها بص تحت وعلى الجنبين. لفوق: السقف المقبب فوق الصحن، وصف السبع أيقونات فوق الحجاب، والمظلة الخشبية على أعمدتها الأربعة فوق المذبح. وتحت وعلى الجنبين: التلات هياكل في الناحية الشرقية، الوسطاني للعذراء واليمين ليوحنا المعمدان والشمال للقديس ماري جرجس، والحجاب الأبنوس والعاج قدامهم، وعواميد الرخام اللي بتفصل الصحن عن الأجنحة، وواحد منهم بازلت أسود بين الرخام. والمرجع العربي بيدي المقاسات، حوالي 23.5 في 18.5 متر وارتفاع 9.5، وده صغير بالنسبة للسمعة اللي الكنيسة عندها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hanging_Church",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Ask about the icons rather than counting them. There are 110, the oldest from the 8th century and most from the 18th, and some came as gifts in 1898; the ones above the main screen are the set to look at properly, because they are a programme rather than decoration, with Christ enthroned in the middle and the figures arranged on either side. The English reference also records the panels that are no longer here: ten wooden panels from a door of the church, carved with Christian iconography in 1300, are in the British Museum, which is a reminder that the church has been supplying museums for a long time.",
+            "ar": "اسأل عن الأيقونات بدل ما تعدها. فيه 110، أقدمها من القرن التامن وأغلبها من التمنتاشر، وبعضها جه هدايا سنة 1898؛ واللي فوق الحجاب الرئيسي هو المجموعة اللي تستاهل وقفة، لأنها برنامج مش زينة، المسيح على العرش في النص والشخصيات مترتبة على الناحيتين. والمرجع الإنجليزي بيسجل كمان الألواح اللي مش هنا: عشرة ألواح خشب من باب الكنيسة، محفورة برموز مسيحية سنة 1300، في المتحف البريطاني، وده تذكير إن الكنيسة بتغذي المتاحف من زمان."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hanging_Church",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then walk the two halves of the building. The English reference records that the present structure is a primitive church in the south, dated between the 3rd and 7th centuries, and a principal church to the north, dated between the 5th and 7th, and that by the late 19th century the primitive church had three chapels and a baptistery, connected to the main nave through the first chapel. That southern part is where the age of the building is easiest to feel, because it has not been rebuilt to look new.",
+            "ar": "وبعدها امشي نصي المبنى. المرجع الإنجليزي بيسجل إن المبنى الحالي كنيسة بدائية في الجنوب، مؤرخة بين القرنين التالت والسابع، وكنيسة رئيسية في الشمال، مؤرخة بين الخامس والسابع، وإن الكنيسة البدائية كان فيها لآخر القرن التسعتاشر تلات تشابيل ومعمودية، موصولة بالصحن الرئيسي من خلال أول تشابيل. والجزء الجنوبي ده هو اللي بتحس فيه بعمر المبنى أسهل، لأنه ما اتعادش بناؤه بشكل جديد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hanging_Church",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The church is a place of worship first, and the practical points follow from that. The Arabic reference records that the church remains a pilgrimage destination for Copts, for its age, its link to the Holy Family tradition and its position among the churches and monasteries around it. Services, feast days and restoration work all change what you can see and when, so check the current position with the church rather than with this page, dress for a church, and expect parts of the building to be in use while you are walking round.",
+            "ar": "الكنيسة مكان عبادة قبل أي حاجة، والنقاط العملية بتتبع ده. المرجع العربي بيسجل إن الكنيسة لسه مزار للأقباط، لقدمها وارتباط المكان بتقليد العائلة المقدسة ووجودها بين الكنايس والأديرة اللي حوالينها. والصلوات والمناسبات وأعمال الترميم كلهم بيغيروا اللي تقدر تشوفه وامتى، فراجع الوضع الحالي مع الكنيسة مش مع الصفحة دي، والبس لبس كنيسة، واتوقع إن أجزاء من المبنى مستخدمة وانت بتلف."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hanging_Church",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Finish outside, on the street, because the setting explains the name better than any interior. The land has risen about six metres since the Roman period, so what looks like a church at street level was once a church clearly suspended over a gate; the fortress underneath is mostly buried, and the twin bell towers on the 19th-century facade are a later addition to a much older building. Walking Mari Girgis street from the church to the other churches and the Coptic Museum is the shortest way to see how much of Old Cairo sits on top of what came before it.",
+            "ar": "اختم من بره، في الشارع، لأن المحيط بيفسر الاسم أحسن من أي داخل. الأرض ارتفعت حوالي ستة متر من العصر الروماني، فاللي شكله كنيسة على منسوب الشارع كان زمان كنيسة معلقة بوضوح فوق بوابة؛ والحصن اللي تحتها مدفون في الأغلب، وبرجي الأجراس في واجهة القرن التسعتاشر إضافة متأخرة لمبنى أقدم بكتير. والمشي في شارع ماري جرجس من الكنيسة لباقي الكنايس والمتحف القبطي هو أقصر طريق تشوف بيه قد إيه من مصر القديمة واقف فوق اللي قبله."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hanging_Church",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A9"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -30646,7 +30770,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-21",
     "photos": {
       "cairo-food-koshary": {
         "file": "cairo-food-koshary",
@@ -30683,6 +30807,15 @@
           "https://egymonuments.gov.eg/en/monuments/the-hanging-church"
         ]
       }
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Hanging_Church": "Hanging Church, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A9": "الكنيسة المعلقة, Arabic Wikipedia"
+    },
+    "map": {
+      "lat": 30.0054,
+      "lon": 31.2301,
+      "source": "https://en.wikipedia.org/wiki/Hanging_Church"
     }
   },
   "ben-ezra-synagogue": {
