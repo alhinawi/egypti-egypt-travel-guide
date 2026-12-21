@@ -9787,7 +9787,7 @@
         ]
       }
     ],
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-21",
     "eat_note": {
       "ar": "المتحف بيأكد وجود أماكن أكل وشرب جوّه، بس ما اتأكدناش من منيو بالأطباق. الأكلات اللي تحت أفكار مصرية تاكلها في مكان تاني قبل الزيارة أو بعدها، مش أطباق مؤكدة في منيو المتحف.",
       "en": "The museum confirms on-site food and drink outlets but no dish-level menu was verified. The dishes below are Egyptian food ideas for elsewhere before or after the museum, not claimed GEM menu items."
@@ -9965,48 +9965,171 @@
       ]
     },
     "history": {
-      "en": "The Grand Egyptian Museum is an archaeological museum near the Giza pyramids. Its current visitor information presents a route through the Grand Hall, Grand Stairs, Main Galleries and Tutankhamun Galleries.",
-      "ar": "المتحف المصري الكبير متحف آثار قريب من أهرامات الجيزة. معلومات الزيارة الحالية بتعرض مسار يشمل البهو العظيم والدرج العظيم والقاعات الرئيسية وقاعات توت عنخ آمون.",
-      "items": [],
+      "en": "The museum Egypt spent thirty years building at the edge of the Giza plateau, opened on 1 November 2025, and the first place where the whole Tutankhamun collection is shown together: a 5,398-piece tomb group in its own halls, a hanging obelisk at the gate, and a grand staircase that climbs past sixty objects towards a window on the pyramids.",
+      "ar": "المتحف اللي مصر بنته تلاتين سنة على حدود هضبة الجيزة، واتفتح في 1 نوفمبر 2025، وأول مكان تتجمع فيه مجموعة توت عنخ آمون كلها: 5398 قطعة من المقبرة في قاعات لوحدها، ومسلة معلقة عند المدخل، ودرج عظيم بيطلع على ستين قطعة ناحية شباك على الأهرامات.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1"
+      ],
       "source_urls": [
-        "https://gem.eg/en/faqs/"
-      ]
-    },
-    "see": {
-      "en": "Plan around the galleries and spaces included in your chosen ticket and check the official experience details before booking.",
-      "ar": "رتّب زيارتك حسب القاعات والأماكن اللي تذكرتك بتشملها، وراجع تفاصيل التجربة الرسمية قبل الحجز.",
+        "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1"
+      ],
       "items": [
         {
           "text": {
-            "en": "The Grand Hall and Grand Stairs.",
-            "ar": "البهو العظيم والدرج العظيم."
+            "en": "Start with what it is and where. The museum stands about 2 kilometres from the Giza pyramid complex, and the English reference calls it the largest museum in the world devoted to a single civilisation; the Arabic reference gives the site as 117 feddans and says it was designed for 5 million visitors a year. The two references measure the building differently and both figures are carried here: the English one gives a total area of 500,000 square metres, a built-up area of 167,000 and a floor area of 81,000, while the Arabic one puts the buildings on 100,000 square metres, of which 45,000 are for display. It holds more than 100,000 artifacts, at least 20,000 of them displayed for the first time.",
+            "ar": "ابدأ بالمكان ونوعه. المتحف على بعد حوالي 2 كيلومتر من مجمع أهرامات الجيزة، والمرجع الإنجليزي بيسميه أكبر متحف في العالم مخصص لحضارة واحدة؛ والمرجع العربي بيدي مساحة الموقع 117 فدان وبيقول إنه مصمم لخمسة مليون زائر في السنة. والمرجعين بيقيسوا المبنى بطريقتين مختلفتين والرقمين مذكورين هنا: الإنجليزي بيدي مساحة كلية 500 ألف متر مربع ومباني مبنية 167 ألف ومساحة أرضية 81 ألف، والعربي بيحط المباني على 100 ألف متر مربع منها 45 ألف للعرض. وبيضم أكتر من 100 ألف قطعة أثرية، منهم 20 ألف على الأقل معروضين لأول مرة."
           },
           "source_urls": [
-            "https://gem.eg/en/faqs/"
+            "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1"
           ]
         },
         {
           "text": {
-            "en": "The Main Galleries, whose official highlights include sculpture, jewelry and objects such as the Mirror of Mesehti.",
-            "ar": "القاعات الرئيسية؛ ومن أبرز معروضاتها الرسمية تماثيل وحُلي وقطع زي مرآة مسحتي."
+            "en": "The idea is older than the building by more than thirty years. The English reference records that the concept came from Farouk Hosni, culture minister from 1987 to 2011, who said the Tahrir museum had become old-fashioned and gave him headaches; the project was launched by the government in 1992 under Hosni Mubarak, the foundation stone was laid in 2002 and construction began in 2005. The Arabic reference records the same start and adds the feasibility study, four years of work done in Italy, and the presidential decree of 1992 that allocated the land.",
+            "ar": "الفكرة أقدم من المبنى بأكتر من تلاتين سنة. المرجع الإنجليزي بيسجل إن الفكرة جت من فاروق حسني، وزير الثقافة من 1987 لحد 2011، اللي قال إن متحف التحرير بقى قديم الطراز وبيجيبه صداع؛ والمشروع أطلقته الحكومة سنة 1992 في عهد حسني مبارك، وحجر الأساس اتحط سنة 2002 والبناء بدأ 2005. والمرجع العربي بيسجل نفس البداية وبيضيف دراسة الجدوى، أربع سنين شغل اتعملت في إيطاليا، وقرار رئيس الجمهورية سنة 1992 اللي خصص الأرض."
           },
           "source_urls": [
-            "https://gem.eg/en/collection/main-galleries/"
+            "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1"
           ]
         },
         {
           "text": {
-            "en": "The Tutankhamun Galleries, named in the museum’s current standard guided-tour description.",
-            "ar": "قاعات توت عنخ آمون، المذكورة في وصف الجولة الإرشادية العادية الحالي للمتحف."
+            "en": "The opening was postponed so many times that the delays are part of the story. The English reference records a 2020 date lost to the pandemic, then a move to late 2021, then to the end of 2022 or early 2023, then to May 2024, then a trial opening in October 2024 for four thousand visitors, then a date of 3 July 2025 that was postponed in June 2025, and finally a decision announced on 6 August 2025 to open on 1 November 2025. The museum was then closed from 15 October to 3 November 2025 and resumed receiving visitors on 4 November, the anniversary of the discovery of Tutankhamun's tomb. The Arabic reference gives the same official opening date of 1 November 2025.",
+            "ar": "الافتتاح اتأجل مرات كتير لدرجة إن التأجيلات نفسها بقت جزء من الحكاية. المرجع الإنجليزي بيسجل موعد 2020 اللي ضاع بسبب الوباء، وبعدها نقل لآخر 2021، وبعدها لآخر 2022 أو أول 2023، وبعدها لمايو 2024، وبعدها افتتاح تجريبي في أكتوبر 2024 لأربع تلاف زائر، وبعدها موعد 3 يوليو 2025 اللي اتأجل في يونيو 2025، وأخيراً قرار اتعلن في 6 أغسطس 2025 بالافتتاح في 1 نوفمبر 2025. وبعدها المتحف اتقفل من 15 أكتوبر لحد 3 نوفمبر 2025 واستقبل الزوار تاني في 4 نوفمبر، ذكرى اكتشاف مقبرة توت عنخ آمون. والمرجع العربي بيدي نفس تاريخ الافتتاح الرسمي، 1 نوفمبر 2025."
           },
           "source_urls": [
-            "https://gem.eg/en/faqs/"
+            "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Tutankhamun collection is the reason most people come, and it is the first time it has all been in one place. The English reference records 5,398 objects from the tomb in two of the twelve halls, where the display at the Egyptian Museum in Tahrir had been partial; the centre is the gold mask, with three overlapping coffins, one of solid gold at 110 kilograms and two of gilded wood, the golden throne with its scenes of the king and Ankhesenamun, the Anubis figures, amulets and jewellery, weapons, furniture and the ushabtis. It also records that the halls are laid out like the original tomb in the Valley of the Kings, and that Tutankhamun's mummy stays in the Valley and will not be moved here.",
+            "ar": "مجموعة توت عنخ آمون هي سبب مجيء أغلب الناس، وهي أول مرة تتجمع كلها في مكان واحد. المرجع الإنجليزي بيسجل 5398 قطعة من المقبرة في قاعتين من الاتناشر، بعد ما كان العرض في المتحف المصري بالتحرير جزئي؛ والقلب هو القناع الدهب، مع تلات توابيت متراكبة، واحد دهب خالص بوزن 110 كيلوجرام واتنين خشب مطلي بالدهب، والكرسي الدهب بمشاهد الملك وأنخسنامون، وتماثيل أنوبيس، وتمائم وحلي، وأسلحة وأثاث وأوشابتي. وبيسجل كمان إن القاعات مبنية على شكل المقبرة الأصلية في وادي الملوك، وإن مومياء توت عنخ آمون هتفضل في الوادي ومش هتتنقل هنا."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The two references do not agree on the size of the Tutankhamun halls, and the English page contradicts itself as well. Its introduction gives a 7,500 square metre section for the collection; its section on the Tutankhamun halls gives 7,000 square metres for the same two halls. The Arabic reference does not settle it either, since it describes two halls alongside the atrium and the Grand Staircase without a figure. Both English figures are carried and neither is preferred.",
+            "ar": "المرجعين مش متفقين على مساحة قاعات توت عنخ آمون، والصفحة الإنجليزية نفسها متناقضة كمان. مقدمتها بتدي مساحة 7500 متر مربع للمجموعة؛ وقسم قاعات توت عنخ آمون فيها بيدي 7000 متر مربع لنفس القاعتين. والمرجع العربي ما بيحسمهاش كمان، لأنه بيوصف قاعتين جنب البهو والدرج العظيم من غير رقم. والرقمين الإنجليزيين مذكورين ومفيش واحد مفضل."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The building itself is designed to point at the pyramids. The English reference records a Grand Hall of 10,000 square metres with a glass roof and a transparent facade, where the colossus of Ramesses II stands at 11 metres and 83 tons with twenty to thirty other large pieces around it; the statue was moved from Ramses Square in 2006 and placed in the hall in 2018. The Grand Staircase covers 6,000 square metres, rises six storeys to about 50 metres, and carries more than sixty objects in four thematic sections, the Royal Image, Divine Houses, Gods and Kings and the Funerary section. The Arabic reference adds that the facade is built as triangles dividing into smaller triangles, a reference to the pyramids, and that the display was designed by Atelier Bruckner after Heneghan Peng won the architecture competition.",
+            "ar": "المبنى نفسه مصمم عشان يشاور على الأهرامات. المرجع الإنجليزي بيسجل بهو عظيم بمساحة 10 آلاف متر مربع بسقف زجاجي وواجهة شفافة، فيه تمثال رمسيس التاني بارتفاع 11 متر ووزن 83 طن وحواليه عشرين لتلاتين قطعة كبيرة؛ والتمثال اتنقل من ميدان رمسيس سنة 2006 واتحط في البهو سنة 2018. والدرج العظيم بمساحة 6 آلاف متر مربع، بيطلع ست أدوار لحوالي 50 متر، وبيشيل أكتر من ستين قطعة في أربع أقسام موضوعية: الصورة الملكية وبيوت الآلهة والآلهة والملوك وقسم جنائزي. والمرجع العربي بيضيف إن الواجهة مبنية مثلثات بتتقسم لمثلثات أصغر، إشارة للأهرامات، وإن العرض صممته أتيليه بروكنر بعد ما هينجان بنج كسبت مسابقة التصميم المعماري."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "Behind the galleries there is a working machine most visitors never see. The English reference records a Conservation Center established in 2006 and opened in 2010, one of the largest restoration centres in the world and the largest in the Middle East, with 19 laboratories covering mummies, wood, stone, wall paintings and metals plus preventive conservation and documentation, and six storage rooms under controlled conditions. Here the references disagree on one measurement: the English page gives a tunnel about 200 metres long connecting the centre to the museum, while the Arabic page gives about 300 metres, and adds that the centre sits about 10 metres below ground on 32,000 square metres. Both tunnel figures are carried.",
+            "ar": "ورا القاعات فيه ماكينة شغالة أغلب الزوار مش بيشوفوها. المرجع الإنجليزي بيسجل مركز ترميم اتعمل سنة 2006 واتفتح 2010، ومن أكبر مراكز الترميم في العالم وأكبرها في الشرق الأوسط، وفيه 19 معمل بتغطي المومياوات والخشب والحجر والرسوم الجدارية والمعادن وكمان الحفظ الوقائي والتوثيق، وست مخازن بظروف متحكم فيها. وهنا المرجعين بيختلفوا في قياس واحد: الصفحة الإنجليزية بتدي نفق بطول حوالي 200 متر بيوصل المركز بالمتحف، والصفحة العربية بتدي حوالي 300 متر، وبتضيف إن المركز على عمق حوالي 10 متر تحت الأرض على مساحة 32 ألف متر مربع. والرقمين مذكورين."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The last pieces of the story are the boats, the children's museum and the crowds. The Khufu Ships Museum holds the two solar boats of Khufu, among the oldest wooden ships ever found at about 4,600 years old, and the second one was moved from the old Giza solar boat museum in August 2021; the children's museum, 5,000 square metres for ages six to twelve, has been partly open since August 2024. On the numbers: the English reference records about 4,000 visitors a day after the October 2024 trial, 1.5 million over ten months, and 18,000 on the first day after the official opening. The museum was built by a joint venture of Orascom Construction and BESIX and cost about 1.2 billion dollars, with the Arabic reference adding that Japan's JICA was among the lenders.",
+            "ar": "آخر حتت في الحكاية هي المراكب ومتحف الأطفال والزحمة. متحف مراكب خوفو فيه مركبي الشمس بتوع خوفو، من أقدم المراكب الخشبية اللي اتلقت وعمرهم حوالي 4600 سنة، والتاني اتنقل من متحف مركب الشمس القديم في الجيزة في أغسطس 2021؛ ومتحف الأطفال، 5 آلاف متر مربع للأعمار من ستة لاتناشر، مفتوح جزئياً من أغسطس 2024. وأما الأرقام: المرجع الإنجليزي بيسجل حوالي 4000 زائر في اليوم بعد افتتاح أكتوبر 2024 التجريبي، و1.5 مليون في عشرة شهور، و18 ألف في أول يوم بعد الافتتاح الرسمي. والمتحف بناه تحالف أوراسكوم للإنشاءات وبيسكس وكلف حوالي 1.2 مليار دولار، والمرجع العربي بيضيف إن وكالة التعاون اليابانية جيكا كانت من المقرضين."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1"
           ]
         }
+      ]
+    },
+    "see": {
+      "en": "The new national museum beside the Giza pyramids, open since 1 November 2025: the Grand Hall with the colossus of Ramesses II, the Grand Staircase, twelve main galleries across Egyptian history, two Tutankhamun halls holding the full 5,398-piece collection, and the Khufu boats. Ticket categories and what each one includes change, so check the official site before you book.",
+      "ar": "المتحف القومي الجديد جنب أهرامات الجيزة، مفتوح من 1 نوفمبر 2025: البهو العظيم وتمثال رمسيس التاني، والدرج العظيم، واتناشر قاعة رئيسية على تاريخ مصر، وقاعتين لتوت عنخ آمون فيهم المجموعة الكاملة 5398 قطعة، ومراكب خوفو. وفئات التذاكر واللي كل فئة بتشمله بتتغير، فراجع الموقع الرسمي قبل الحجز.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1"
       ],
       "source_urls": [
-        "https://gem.eg/en/faqs/",
-        "https://gem.eg/en/collection/main-galleries/"
+        "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Follow the building's own order, because it was designed as one. The Grand Hall first, for the colossus of Ramesses II and the first sense of scale; then the Grand Staircase, which is a gallery rather than a staircase and climbs through the Royal Image, Divine Houses, Gods and Kings and the funerary material; then the twelve main galleries on the upper level, which the English reference splits by period into halls one to three for the Predynastic to the First Intermediate Period, four to six for the Middle Kingdom and the Second Intermediate Period, seven to nine for the New Kingdom and ten to twelve for the Third Intermediate, Late, Greek and Roman periods. The Arabic reference gives the same twelve halls a second, thematic reading: beliefs, kingship and society.",
+            "ar": "امشي ترتيب المبنى نفسه، لأنه مصمم كترتيب. البهو العظيم الأول، لتمثال رمسيس التاني وأول إحساس بالحجم؛ وبعدها الدرج العظيم، اللي هو قاعة مش سلم، وبيطلع في الصورة الملكية وبيوت الآلهة والآلهة والملوك والمواد الجنائزية؛ وبعدها الاتناشر قاعة الرئيسية في المستوى الأعلى، والمرجع الإنجليزي بيقسمها بالعصور: القاعات واحد لتلاتة لما قبل الأسرات لحد فترة الانتقال الأولى، وأربعة لستة للدولة الوسطى والانتقال التاني، وسبعة لتسعة للدولة الحديثة، وعشرة لاتناشر للانتقال التالت والعصر المتأخر واليوناني والروماني. والمرجع العربي بيدي لنفس الاتناشر قاعة قراءة تانية موضوعية: المعتقدات والملكية والمجتمع."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "Give the Tutankhamun halls their own block of time. Two halls, 5,398 objects, the gold mask, the three coffins, the throne, the Anubis figures and the everyday material of a tomb, laid out as a walk through the tomb itself rather than as a display case sequence; the copy on the collection says plainly that the mummy is not here. Because this is the first time the whole group has been shown together, treat it as the part of the visit that cannot be repeated elsewhere in Cairo, and go there before the rest of the galleries rather than after.",
+            "ar": "ادي قاعات توت عنخ آمون وقت لوحدها. قاعتين، و5398 قطعة، والقناع الدهب، والتوابيت التلاتة، والكرسي، وتماثيل أنوبيس، ومواد المقبرة اليومية، معروضة كمشية جوّه المقبرة نفسها مش كتتابع فتارين؛ والنص بيقول صريح إن المومياء مش هنا. ولأن دي أول مرة تتجمع المجموعة كلها، خدها كالجزء اللي مش هيتكرر في مكان تاني في القاهرة، وروحلها قبل باقي القاعات مش بعدها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Khufu boats and the children's museum are the parts families get wrong. The ships hall holds both solar boats of Khufu, about 4,600 years old and among the oldest wooden ships found anywhere, with an interactive display on what they were for; the second boat came from the old solar boat museum at Giza in 2021. The children's museum is 5,000 square metres for ages six to twelve and has been partly open since August 2024, so check what is running before you promise a child a specific room.",
+            "ar": "مراكب خوفو ومتحف الأطفال هما الحتتين اللي العيل بيغلط فيهم. قاعة المراكب فيها مركبي الشمس بتوع خوفو، عمرهم حوالي 4600 سنة ومن أقدم المراكب الخشبية اللي اتلقت في أي مكان، مع عرض تفاعلي عن وظيفتهم؛ والمركب التانية جت من متحف مركب الشمس القديم في الجيزة سنة 2021. ومتحف الأطفال 5 آلاف متر مربع للأعمار من ستة لاتناشر ومفتوح جزئياً من أغسطس 2024، فاتأكد إيه اللي شغال قبل ما توعد طفل بحجرة معينة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "Sort the ticket out on the official site, not from this page. The museum sells categories that include different areas, and the entry in this guide's catalogue already carries the warning that eligibility depends on documentation rather than on the language of the website, so the official site is the only place to book. The copy here does not carry prices, opening times or what each category includes, because all of it changes; check the current position before you set the day around the museum.",
+            "ar": "رتّب التذكرة من الموقع الرسمي، مش من الصفحة دي. المتحف بيبيع فئات بتشمل مناطق مختلفة، وصفحة الدليل عندنا أصلاً فيها تحذير إن الأهلية مرتبطة بإثباتات مش بلغة الموقع، فالموقع الرسمي هو المكان الوحيد للحجز. والنص هنا مش شايل أسعار ولا مواعيد فتح ولا اللي كل فئة بتشمله، لأن ده كله بيتغير؛ راجع الوضع الحالي قبل ما تبني اليوم على المتحف."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "Think about how it pairs with the rest of Giza. The museum is about 2 kilometres from the pyramid complex, which makes a morning at the pyramids and an afternoon here possible in one day, but not comfortable in the heat; the guide's own two-day Cairo outline already suggests choosing one if you prefer a slower pace. If you are doing both, put the museum second, because it is the indoor half and the one that does not care what the sun is doing.",
+            "ar": "فكر إزاي بيتجمع مع باقي الجيزة. المتحف على بعد حوالي 2 كيلومتر من مجمع الأهرامات، وده بيخلي صباح عند الأهرامات وبعد ظهر هنا ممكن في يوم واحد، بس مش مريح في الحر؛ وخطة اليومين بتاعة الدليل أصلاً بتقترح تختار واحد لو بتحب تتأنى. ولو هتعمل الاتنين، خلي المتحف التاني، لأنه النص الداخلي واللي مش فارق معاه الشمس."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "Finally, do not confuse it with the Egyptian Museum in Tahrir, which has its own page here. They are two different museums in two different parts of Cairo, and the reason both exist is in the objects: the Tahrir building kept the depth and the density, and this one took the tomb groups and the big set pieces. If the object you came for is the gold mask, this is the building; if it is the crowded old rooms and the painted mastaba-scale material, it is the other one.",
+            "ar": "وأخيراً، متخلطش بينه وبين المتحف المصري في التحرير، اللي ليه صفحة هنا. دول متحفين مختلفين في حتتين مختلفين من القاهرة، وسبب وجود الاتنين في القطع نفسها: مبنى التحرير حافظ على العمق والكثافة، وده أخد مجموعات المقابر والقطع الكبيرة. ولو القطعة اللي جاي عشانها القناع الدهب، فده المبنى الصح؛ ولو عايز القاعات القديمة المزدحمة والمواد المزخرفة بمقياس المصاطب، فهو التاني."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -10203,6 +10326,15 @@
           "https://gem.eg/en/visit/plan-your-visit/"
         ]
       }
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum": "Grand Egyptian Museum, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1": "المتحف المصري الكبير, Arabic Wikipedia"
+    },
+    "map": {
+      "lat": 29.995,
+      "lon": 31.1193,
+      "source": "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum"
     }
   },
   "khayyamiyya": {
