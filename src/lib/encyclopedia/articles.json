@@ -2824,39 +2824,77 @@
   },
   "saqqara": {
     "see": {
-      "en": "Look for these features where current access permits.",
-      "ar": "دور على التفاصيل دي في الأجزاء المتاحة للزيارة.",
+      "en": "The necropolis of Memphis 30 kilometres south of Cairo: Djoser's Step Pyramid complex, the pyramid of Unas and its Pyramid Texts, the painted mastabas of Ti, Mereruka and Kagemni, the Serapeum of the Apis bulls and the animal catacombs. Parts of the site are closed for excavation in rotation, so check the current position before you plan the day.",
+      "ar": "جبانة منف على بعد 30 كيلومتر جنوب القاهرة: مجمع هرم زوسر المدرج، وهرم أوناس ومتون الأهرام، ومصاطب تي ومريروكا وكاجيمني المزخرفة، وسرابيوم عجول أبيس وسراديب الحيوانات. وأجزاء من الموقع بتتقفل للحفائر بالتناوب، فراجع الوضع الحالي قبل ما ترتب اليوم.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Saqqara",
+        "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Saqqara",
+        "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
+      ],
       "items": [
         {
           "text": {
-            "en": "Djoser’s Step Pyramid complex.",
-            "ar": "مجموعة هرم زوسر المدرّج."
+            "en": "Read the site in bands rather than as one visit, because it is spread over kilometres. North Saqqara carries the Early Dynastic galleries, the Serapeum and the animal catacombs; the centre is the Djoser complex; and the southern part has the Fifth and Sixth Dynasty pyramids with the mastaba fields around them. The English reference's monument list is a good order to work from: Hotepsekhemwy and Nynetjer, the Buried Pyramid of Sekhemkhet, Gisr el-Mudir and the Step Pyramid in the early group, then Shepseskaf, Userkaf, Djedkare, Menkauhor, Unas, Teti, Pepi I, Merenre and Pepi II with the mastabas of Ti, Ptahhotep, Mereruka, Kagemni, Akhethetep and Khnumhotep and Niankhkhnum.",
+            "ar": "اقرا الموقع على شكل شرايط مش زيارة واحدة، لأنه ممتد على كيلومترات. شمال سقارة فيه سراديب بداية الأسرات والسرابيوم وسراديب الحيوانات؛ والنص فيه مجمع زوسر؛ والجنوب فيه أهرامات الأسرتين الخامسة والسادسة وحقول المصاطب حواليها. وقائمة الآثار في المرجع الإنجليزي ترتيب كويس تمشي عليه: حتب سخموي وني نتجر، والهرم المدفون بتاع سخم خت، وجسر المدير والهرم المدرج في المجموعة الأولى، وبعدهم شبسسكاف وأوسركاف وجد كا رع ومنكاو حور وأوناس وتيتي وبيبي الأول وميرينر وبيبي التاني، مع مصاطب تي وبتاح حتب ومريروكا وكاجيمني وأخطيتب والأخوين خنومحتب ونيانخنوم."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/archaeological-sites/saqqara/"
+            "https://en.wikipedia.org/wiki/Saqqara",
+            "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
           ]
         },
         {
           "text": {
-            "en": "Decorated tombs and pyramids open on the day, each with its own access conditions.",
-            "ar": "المقابر المزخرفة والأهرامات المفتوحة وقت الزيارة، وكل واحد حسب شروط دخوله."
+            "en": "The Step Pyramid complex deserves an hour on its own. Walk the enclosure wall first to get the scale, then the dummy buildings and the Southern Tomb, then the stepped pyramid; the point of the complex is that it is a stone copy of an earlier mudbrick and wood architecture, built for a king who wanted his afterlife compound to be permanent. Because Lauer reconstructed so much of it over decades, some of what you see is his work, and the English reference records that plainly.",
+            "ar": "مجمع الهرم المدرج يستاهل ساعة لوحده. امشي السور الأول عشان تحس بالحجم، وبعدها المباني الوهمية والمقبرة الجنوبية، وبعدها الهرم المدرج؛ ومغزى المجمع إنه نسخة حجرية من عمارة طوب لبن وخشب أقدم، اتعملت لملك عايز مجمع آخرته يبقى دائم. ولأن لويير أعاد بناء جزء كبير منه على مدى عقود، فبعض اللي بتشوفه شغله هو، والمرجع الإنجليزي بيقول ده صريح."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/archaeological-sites/saqqara/"
+            "https://en.wikipedia.org/wiki/Saqqara",
+            "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
           ]
         },
         {
           "text": {
-            "en": "The Serapeum and Imhotep Museum as separate parts of the wider site, subject to current access.",
-            "ar": "السرابيوم ومتحف إيمحتب كأجزاء من المنطقة الواسعة، حسب الإتاحة الحالية."
+            "en": "The pyramid of Unas is the quiet high point, and the reason is inside. Unas was the first king to have the walls of his burial chambers covered with the spells called the Pyramid Texts, and the English reference records that Khaemweset, son of Ramesses II, restored the pyramid more than a thousand years later and added an inscription to its south face to commemorate the work, which is one of the earliest recorded acts of conservation in Egypt. The chamber itself is small and plain by the standards of later tombs, which is exactly why the texts read as they do.",
+            "ar": "هرم أوناس هو القمة الهادية، والسبب من جوّه. أوناس أول ملك تتغطى حوائط حجرات دفنه بالنصوص اللي بقت معروفة بمتون الأهرام، والمرجع الإنجليزي بيسجل إن خعمواس، ابن رمسيس التاني، رمم الهرم بعدها بأكتر من ألف سنة وضاف نقش على وشه الجنوبي يخلد الشغل، وده من أقدم أعمال الحفظ المسجلة في مصر. والحجرة نفسها صغيرة وبسيطة بمقاييس المقابر اللي بعدها، وده بالظبط سبب إن النصوص بتتقري بالشكل ده."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/archaeological-sites/saqqara/"
+            "https://en.wikipedia.org/wiki/Saqqara",
+            "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mastabas are what bring people back a second time. Ti, Mereruka, Kagemni, Ptahhotep and the joint tomb of Khnumhotep and Niankhkhnum are decorated officials' tombs where the walls carry daily life rather than royalty: agriculture, fishing, crafts, animals and family scenes, painted and carved for people who worked for the state. The English reference also records that the wooden statue of the scribe Kaaper, the one usually called the Sheikh el-Balad, came from Saqqara, and that the tomb of Perneb is now in the Metropolitan Museum in New York, which is a reminder that a good part of the site's movable art left the country long ago.",
+            "ar": "المصاطب هي اللي بترجع الناس تاني. تي ومريروكا وكاجيمني وبتاح حتب والمقبرة المشتركة لخنومحتب ونيانخنوم مقابر موظفين مزخرفة حوائطها فيها حياة يومية مش ملكية: زراعة وصيد وصنائع وحيوانات ومشاهد عائلية، مرسومة ومنقوشة لناس كانت بتشتغل للدولة. والمرجع الإنجليزي بيسجل كمان إن تمثال الكاتب كا عبر الخشبي، اللي بيتسمى عادة شيخ البلد، جه من سقارة، وإن مقبرة بيرنب دلوقتي في متحف المتروبوليتان في نيويورك، وده تذكير إن جزء كويس من فن الموقع المتحرك خرج من البلد من زمان."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Saqqara",
+            "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Serapeum and the animal catacombs are the part that feels like a different site. The Apis galleries are a long rock-cut passage with recesses for the sarcophagi of the sacred bulls, and the English reference records that the larger part of what survives dates to the Ptolemaic period, with the first undisturbed interment found by Mariette in 1851. Nearby, the later galleries for ibises, baboons, cats, dogs and falcons go on for much longer than visitors expect, and the dog catacomb produced the figure of nearly eight million animal mummies in 2011. These are underground spaces with stairs and narrow passages, so treat them as the demanding part of the day rather than the easy one.",
+            "ar": "السرابيوم وسراديب الحيوانات هي الحتة اللي حاسس فيها إنك في موقع تاني. سراديب أبيس ممر طويل محفور في الصخر فيه تجاويف لتوابيت العجول المقدسة، والمرجع الإنجليزي بيسجل إن الجزء الأكبر اللي فاضل بيرجع للعصر البطلمي، وأول دفنة سليمة لقاها مارييت سنة 1851. وجنبه سراديب متأخرة لأبو منجل والبابون والقطط والكلاب والصقور بتمشي أطول بكتير مما الزوار متوقعين، وسرداب الكلاب طلع منه رقم حوالي تمانية مليون مومياء حيوان سنة 2011. دي فراغات تحت الأرض بسلم وممرات ضيقة، فخدها كالجزء اللي بيتعب من اليوم مش الساهل."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Saqqara",
+            "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Plan the day around two facts. First, the site is 30 kilometres south of Cairo, between Abusir to the north and Dahshur to the south, so it pairs with Memphis or Dahshur far better than with Giza in one morning. Second, this is a working excavation and a village at the same time: the Arabic reference records Saqqara's population as 32,112 in the 2006 census, and the tombs that are open rotate as missions work, so which mastaba you can enter changes from season to season. Check the current position on what is open before you build the day around one tomb, and remember that a closed tomb here usually means a mission is working in it, not that it is gone.",
+            "ar": "خطط اليوم على حقيقتين. الأولى إن الموقع على بعد 30 كيلومتر جنوب القاهرة، بين أبوصير شمالاً ودهشور جنوباً، فبيتجمع مع منف أو دهشور أحسن بكتير من الجيزة في صباح واحد. والتانية إن ده موقع حفائر شغال وقرية في نفس الوقت: المرجع العربي بيسجل سكان سقارة 32,112 في تعداد 2006، والمقابر المفتوحة بتتبدل مع شغل البعثات، فالمصطبة اللي تقدر تدخلها بتتغير من موسم لموسم. راجع الوضع الحالي على اللي مفتوح قبل ما تبني اليوم على مقبرة واحدة، وافتكر إن المقبرة المقفولة هنا معناها غالباً إن بعثة بتشتغل فيها، مش إنها راحت."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Saqqara",
+            "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
           ]
         }
-      ],
-      "source_urls": [
-        "https://egymonuments.gov.eg/en/archaeological-sites/saqqara/"
       ]
     },
     "wear": [
@@ -3015,7 +3053,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-21",
     "map": {
       "lat": 29.87111111,
       "lon": 31.21638889,
@@ -3073,11 +3111,97 @@
       }
     ],
     "history": {
-      "en": "Saqqara is a vast cemetery of ancient Memphis, with monuments spanning much of Egyptian history. It includes early royal burials, the Step Pyramid, later Old Kingdom pyramids and decorated officials’ tombs, as well as the Serapeum and later religious remains.",
-      "ar": "سقارة جبانة واسعة لمنف القديمة، وآثارها بتغطي جزء كبير من التاريخ المصري. فيها مدافن ملكية مبكرة والهرم المدرّج وأهرامات لاحقة من الدولة القديمة ومقابر موظفين مزخرفة، وكمان السرابيوم وبقايا دينية من عصور أحدث.",
-      "items": [],
+      "en": "A cemetery the size of a small country, used for three thousand years, and the place where stone architecture in Egypt starts: the Step Pyramid complex of Djoser, the pyramid of Unas with the first Pyramid Texts, mastabas with painted walls, the Apis galleries of the Serapeum and catacombs of mummified animals. It is still an excavation, so half the site is closed at any moment.",
+      "ar": "جبانة بحجم بلد صغير، استخدمت تلات آلاف سنة، وفيها بدأت العمارة الحجرية في مصر: مجمع هرم زوسر المدرج، وهرم أوناس بأول متون الأهرام، ومصاطب على حوائطها رسوم، وسراديب أبيس في السرابيوم وسراديب حيوانات محنطة. ولسه موقع حفائر، فنص الموقع مقفول في أي وقت.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Saqqara",
+        "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
+      ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/archaeological-sites/saqqara/"
+        "https://en.wikipedia.org/wiki/Saqqara",
+        "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start with the size and the position. Saqqara is the necropolis of Memphis, the ancient capital, and the English reference measures it at about 30 kilometres south of Cairo and an area of roughly 7 by 1.5 kilometres. North of it is the Abusir pyramid field and south of it Dahshur, and the three together with Giza make the Pyramid Fields of Memphis, which UNESCO listed in 1979. The Arabic reference frames the same site from the village side: Saqqara is a village in the Badrashin markaz of Giza governorate, and the antiquities sit in and around a place where people live.",
+            "ar": "ابدأ بالحجم والموقع. سقارة جبانة منف، العاصمة القديمة، والمرجع الإنجليزي بيقيسها على حوالي 30 كيلومتر جنوب القاهرة ومساحة تقريبية 7 في 1.5 كيلومتر. شمالها حقل أهرامات أبوصير وجنوبها دهشور، والتلاتة مع الجيزة بيعملوا حقول أهرامات منف، واللي سجلتها اليونسكو سنة 1979. والمرجع العربي بيحط نفس الموقع من ناحية القرية: سقارة قرية في مركز البدرشين بمحافظة الجيزة، والآثار جوّه وحوالين مكان فيه ناس عايشة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Saqqara",
+            "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The first burials are older than the pyramids. The English reference records that nobles were being buried on the northern side of the plateau from the First Dynasty, when the royal burial ground was still at Abydos, and that the first royal burials at Saqqara, underground galleries, come from the early Second Dynasty reigns of Hotepsekhemwy, Raneb and Nynetjer. Then there is a gap: Seth-Peribsen and Khasekhemwy, the last king of the dynasty, were buried at Abydos. The large rectangular enclosure called Gisr el-Mudir is the monument in question here: the English reference says it may be Khasekhemwy's or Nynetjer's, while the Arabic reference assigns it to Khasekhemwy, and both notes that it probably inspired the wall around Djoser's complex.",
+            "ar": "أول دفنات أقدم من الأهرامات. المرجع الإنجليزي بيسجل إن النبلاء كانوا بيتدفنوا على الناحية الشمالية من الهضبة من الأسرة الأولى، وقت ما كان المدفن الملكي لسه في أبيدوس، وإن أول دفنات ملكية في سقارة، سراديب تحت الأرض، بترجع لأوائل الأسرة التانية في عهد حتب سخموي ورع نب وني نتجر. وبعدها فيه فجوة: سيث بري سن وخع سخموي، آخر ملوك الأسرة، اتدفنوا في أبيدوس. والحوش المستطيل الكبير المسمى جسر المدير هو المبنى اللي عليه الخلاف: المرجع الإنجليزي بيقول يمكن يكون بتاع خع سخموي أو ني نتجر، والمرجع العربي بينسبه لخع سخموي، والاتنين بيلاحظوا إنه على الأغلب ألهم السور اللي حوالين مجمع زوسر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Saqqara",
+            "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Djoser's complex is the reason Saqqara matters in world architecture. The English reference calls it the oldest complete stone building complex known in history, built in the Third Dynasty by the royal architect Imhotep, and it is more than a pyramid: a huge enclosure wall, a run of dummy buildings, a secondary mastaba known as the Southern Tomb, and the stepped pyramid in the middle. The French architect and Egyptologist Jean-Philippe Lauer spent most of his life excavating and restoring it, which is why so much of the complex stands in a readable state rather than as a ruin outline.",
+            "ar": "مجمع زوسر هو سبب أهمية سقارة في عمارة العالم. المرجع الإنجليزي بيسميه أقدم مجمع مباني حجرية كامل معروف في التاريخ، اتبنى في الأسرة التالتة على إيد المعماري الملكي إمحوتب، وهو أكتر من هرم: سور حوش ضخم، وصف مباني وهمية، ومصطبة تانية معروفة بالمقبرة الجنوبية، والهرم المدرج في النص. والمعماري وعالم المصريات الفرنسي جان فيليب لويير قضى أغلب حياته بين الحفر والترميم فيه، وعشان كده جزء كبير من المجمع واقف بحالة مقروءة مش مجرد خط أطلال."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Saqqara",
+            "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Old Kingdom is where the site gets its second wind, and the pyramid quality drops. The English reference records that nearly all Fourth Dynasty kings went elsewhere, so the Giza pyramids are not here, and that under the Fifth and Sixth Dynasties Saqqara was the royal burial ground again, with pyramids built around a rubble core rather than solid blocks, which is why they are worse preserved than the Giza three. It also records the change that matters most for a visitor: Unas, the last king of the Fifth Dynasty, was the first to cover the chambers of his pyramid with the spells now called the Pyramid Texts, and courtiers were buried in mastabas close to their king's pyramid, which is how the clusters of private tombs around Unas and Teti formed.",
+            "ar": "الدولة القديمة هي اللي رجعت للموقع أهميته، وجودة الأهرامات نزلت. المرجع الإنجليزي بيسجل إن كل ملوك الأسرة الرابعة تقريباً راحوا مكان تاني، فأهرامات الجيزة مش هنا، وإن في الأسرتين الخامسة والسادسة سقارة بقت المدفن الملكي تاني، بأهرامات نواتها ركام مش كتل صم، وعشان كده حالتها أسوأ من التلاتة بتوع الجيزة. وبيسجل أهم تغيير من ناحية الزائر: أوناس، آخر ملوك الأسرة الخامسة، أول واحد يغطي حجرات هرمه بالنصوص اللي بقت معروفة بمتون الأهرام، والنبلاء كانوا بيتدفنوا في مصاطب قريبة من هرم ملكهم، وكده اتكونت تجمعات المقابر الخاصة حوالين أوناس وتيتي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Saqqara",
+            "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the site stops being royal and becomes official. The English reference records that from the Middle Kingdom on Memphis was no longer the capital and kings built elsewhere, leaving few private monuments from that period at Saqqara, and that in the New Kingdom, when Memphis was again an administrative and military centre after Amarna, high officials built their tombs here: Horemheb, who built a large tomb while still a general and was later buried at Thebes as pharaoh, the viziers Aperel and Neferronpet, the artist Thutmose and Maia, the wet-nurse of Tutankhamun. Reliefs and statues from the tombs of Horemheb and of Maya and Merit are in Leiden and the British Museum, so part of what you read about is not in Egypt.",
+            "ar": "وبعدها الموقع بطّل ملكي وبقى رسمي. المرجع الإنجليزي بيسجل إنه من الدولة الوسطى منف مبطقتش العاصمة والملوك بنوا في مكان تاني، فمفيش آثار خاصة كتير من الفترة دي في سقارة، وإن في الدولة الحديثة، لما رجعت منف مركز إداري وعسكري بعد العمارنة، كبار الموظفين بنوا مقابرهم هنا: حورمحب، اللي بنى مقبرة كبيرة وهو لسه قائد وبعدها اتدفن في طيبة كفرعون، والوزيرين أبيرل ونفررنبت، والفنان تحتمس ومايا، مُرضعة توت عنخ آمون. ونقوش وتماثيل من مقابر حورمحب ومايا ومريت في ليدن والمتحف البريطاني، فجزء من اللي بتقرا عنه مش في مصر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Saqqara",
+            "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Serapeum is the other half of Saqqara's fame. The English reference records that prince Khaemweset, son of Ramesses II, repaired monuments here, restored the pyramid of Unas and left an inscription on its south face to say so, and enlarged the Serapeum, the burial place of the mummified Apis bulls, where he was later buried himself. The French Egyptologist Auguste Mariette rediscovered the Serapeum in 1851, including one undisturbed Apis interment and the tomb of Khaemweset. In the later periods the same rock was cut with galleries for mummified ibises, baboons, cats, dogs and falcons, and the area kept working as a pilgrimage destination long after the kings stopped building.",
+            "ar": "السرابيوم هو النص التاني من شهرة سقارة. المرجع الإنجليزي بيسجل إن الأمير خعمواس، ابن رمسيس التاني، رمم مبانٍ هنا، وأعاد ترميم هرم أوناس وساب نقش على وشه الجنوبي يقول كده، ووسّع السرابيوم، مدفن عجول أبيس المحنطة، واللي اتدفن فيه بعدها بنفسه. وعالم المصريات الفرنسي أوجوست مارييت اكتشف السرابيوم تاني سنة 1851، وفيه دفنة أبيس واحدة سليمة ومقبرة خعمواس. وفي العصور المتأخرة نفس الصخر اتقطع فيه سراديب لطيور أبو منجل وقردة البابون والقطط والكلاب والصقور المحنطة، والمنطقة فضلت مقصد حج طويل بعد ما الملوك بطّلوا يبنوا."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Saqqara",
+            "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The archaeology is a who's who, and it explains why the site keeps producing. The English reference records that Lepsius studied and mapped the remains in 1842 and 1843 and was the first to number the monuments systematically; that Mariette excavated from 1851 to 1855, came back as Director of Antiquities in 1858 and worked at Saqqara until his death in 1881; that Barsanti dug between 1899 and 1901, Quibell between 1905 and 1914, Firth in the 1920s with Quibell, and the Egypt Exploration Society in North Saqqara in the 1950s and 1960s under Emery, Martin and Smith. The Arabic reference adds the Polish-Egyptian mission that has worked west of the Step Pyramid for more than two decades, which is where the recent tomb finds came from.",
+            "ar": "الحفائر قائمة أسماء، وهي اللي بتفسر ليه الموقع لسه بيدي. المرجع الإنجليزي بيسجل إن ليبسيوس درس ورسم خرائط البقايا في 1842 و1843 وكان أول واحد يرقم الآثار بشكل منظم؛ وإن مارييت حفر من 1851 لحد 1855 ورجع مديراً للآثار سنة 1858 واشتغل في سقارة لحد وفاته سنة 1881؛ وإن بارسانتي حفر بين 1899 و1901، وكويبل بين 1905 و1914، وفيرث في العشرينات مع كويبل، وجمعية استكشاف مصر في شمال سقارة في الخمسينات والستينات تحت إمرى ومارتن وسميث. والمرجع العربي بيضيف البعثة البولندية المصرية اللي بتشتغل غرب هرم زوسر أكتر من عشرين سنة، ومنها طلعت اكتشافات المقابر الأخيرة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Saqqara",
+            "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The last chapter is looting, catacombs and new finds, and both references tell it with numbers. During the 2011 protests the storerooms at Saqqara were broken into, though the English reference records that the monuments were mostly unharmed. In the same year a team led by Salima Ikram and an international team led by Paul Nicholson of Cardiff uncovered almost eight million animal mummies, mostly dogs, in the catacomb next to the temple of Anubis. In 2018 a German-Egyptian team under Ramadan Badry Hussein of Tubingen found a gilded burial mask of the Saite-Persian period, the first of its kind since 1939, and a Polish team under Kamil Kuraszkiewicz found dozens of mummies dating back two thousand years, alongside tombs from the sixth dynasty and 500 graves of poorer people from between the sixth century BCE and the first century CE.",
+            "ar": "الفصل الأخير نهب وسراديب واكتشافات جديدة، والمرجعين بيحكوها بأرقام. وقت احتجاجات 2011 اتقتحمت مخازن سقارة، مع إن المرجع الإنجليزي بيسجل إن الآثار نفسها ما اتضررتش في الأغلب. وفي نفس السنة فريق بقيادة سليمة إكرام وفريق دولي بقيادة بول نيكولسون من كارديف كشفوا حوالي تمانية مليون مومياء حيوان، أغلبها كلاب، في السرداب اللي جنب معبد أنوبيس. وفي 2018 فريق مصري ألماني برياسة رمضان بدري حسين من توبنغن لقى قناع دفن مذهب من العصر الصاوي الفارسي، أول واحد من نوعه من 1939، وفريق بولندي برياسة كميل كوراسكيفيك لقى عشرات مومياوات عمرها ألفين سنة، مع مقابر من الأسرة السادسة و500 قبر لناس أبسط حالاً من بين القرن السادس قبل الميلاد والقرن الأول الميلادي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Saqqara",
+            "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -3208,6 +3332,10 @@
           "https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security"
         ]
       }
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Saqqara": "Saqqara, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9": "سقارة, Arabic Wikipedia"
     }
   },
   "dahshur": {
