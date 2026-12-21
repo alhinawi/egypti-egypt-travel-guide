@@ -7,14 +7,22 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the GEM history runs from 1992 to the opening',()=>{
   assert.equal(a.history.items.length,8);
   const t=(items('history')+' '+a.history.en).toLowerCase();
-  for(const s of['1992','2002','2005','2020','october 2024','3 july 2025','6 august 2025','1 november 2025','4 november','5,398','110 kilograms','10,000 square metres','6,000 square metres','19 laboratories','4,600 years','1.2 billion'])assert.ok(t.includes(s),'history misses '+s);
+  for(const s of['1992','2002','2005','2020','october 2024','3 july 2025','6 august 2025','1 november 2025','4 november','5,398','110 kilograms','10,000 square metres','6,000 square metres','19 laboratories','4,600 years','1 november 2025'])assert.ok(t.includes(s),'history misses '+s);
 });
 
-test('the opening is described as phased, with the postponements kept',()=>{
+test('the opening is described as phased, in chronological order',()=>{
   const h=items('history');
-  assert.match(h,/The opening was postponed so many times/);
-  assert.match(h,/closed from 15 October to 3 November 2025/);
-  assert.match(h,/resumed receiving visitors on 4 November/);
+  assert.match(h,/The opening came in stages, and the sequence matters/);
+  assert.match(h,/trial opening in October 2024/);
+  assert.match(h,/closed to visitors on 15 October 2025 ahead of the ceremony/);
+  assert.match(h,/was inaugurated on 1 November, and opened to the public on 4 November 2025/);
+  assert.match(h,/which was the anniversary of the discovery of Tutankhamun's tomb/);
+  assert.doesNotMatch(h,/resumed receiving visitors on 4 November of/);
+});
+
+test('the construction cost is not on the page',()=>{
+  const all=items('history')+' '+items('see')+' '+a.history.en+' '+a.see.en;
+  assert.doesNotMatch(all,/billion|million dollars|JICA/i);
 });
 
 test('the Tutankhamun hall size contradiction is carried from both places on the same page',()=>{
