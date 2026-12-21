@@ -33574,47 +33574,171 @@
   },
   "sultan-hassan-mosque": {
     "history": {
-      "en": "Sultan Hasan commissioned this Mamluk mosque and madrasa in the 14th century beside the Citadel. Four schools taught the four Sunni legal traditions around its monumental courtyard, linking worship and education in one complex.",
-      "ar": "السلطان حسن أمر ببناء الجامع والمدرسة المملوكية في القرن الرابع عشر جنب القلعة. أربع مدارس كانت بتدرّس المذاهب السنية الأربعة حوالين الصحن الضخم، فالمجموعة جمعت الصلاة والتعليم.",
-      "items": [],
+      "en": "The building most people call the finest in Mamluk Cairo, and the one with the strangest story behind it: a sultan who was jailed, restored, and then killed and thrown into the sea, a mosque built while the plague was emptying the city, a minaret that fell and killed three hundred people, and a mausoleum that never received the body it was built for.",
+      "ar": "المبنى اللي أغلب الناس بتسميه أجمل ما في القاهرة المملوكية، وليه أغرب حكاية ورا: سلطان اتسجن ورجع الحكم وبعدها اتقتل واترمى في البحر، وجامع اتبنى والوباء بيفضي المدينة، ومئذنة وقعت قتلت تلتماية واحد، وقبة دفن عمرها ما استلمت الجسم اللي اتبنت عشانه.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D8%AD%D8%B3%D9%86"
+      ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/mosque-and-madrasa-of-sultan-hasan/"
-      ]
-    },
-    "see": {
-      "en": "Look for these features where current access permits.",
-      "ar": "دور على التفاصيل دي في الأجزاء المتاحة للزيارة.",
+        "https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D8%AD%D8%B3%D9%86"
+      ],
       "items": [
         {
           "text": {
-            "en": "The open courtyard and central fountain.",
-            "ar": "الصحن المفتوح والفسقية في النص."
+            "en": "Start with the patron, because the building is his biography in stone. The English reference records that al-Nasir Hasan ibn Muhammad ibn Qalawun took the throne at thirteen in 1347, that he arrested the emir who controlled the state in 1350, and that discontented emirs jailed him in 1351 for three years and put his brother on the throne; he came back in 1354, and was killed in 1361 by his own commander in chief, Yalbugha al-Umari. The Arabic reference gives the same sequence with the dates in both calendars and adds that he was strangled and thrown into the sea, so no grave was ever known. That is why the mausoleum attached to the mosque never served its purpose.",
+            "ar": "ابدأ بصاحب البناء، لأن المبنى سيرته بالحجر. المرجع الإنجليزي بيسجل إن الناصر حسن بن محمد بن قلاوون خد العرش وهو عنده تلاتاشر سنة في 1347، وإنه قبض على الأمير اللي كان ماسك الدولة سنة 1350، وإن أمراء ساخطين سجنوه سنة 1351 تلات سنين وحطوا أخوه على العرش؛ ورجع سنة 1354، واتقتل سنة 1361 على إيد قائده العام يلبغا العمري. والمرجع العربي بيدي نفس التسلسل بالتواريخ في التقويمين وبيضيف إنه اتخنق واترمى في البحر فما عرفش له قبر. وعشان كده قبة الدفن الملزوقة بالجامع عمرها ما أدت وظيفتها."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/mosque-and-madrasa-of-sultan-hasan/"
+            "https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D8%AD%D8%B3%D9%86"
           ]
         },
         {
           "text": {
-            "en": "The four great iwans, open halls facing the courtyard.",
-            "ar": "الإيوانات الأربعة الكبيرة المفتوحة على الصحن."
+            "en": "The site was cleared for it, and the siting is part of the design. The English reference records that the mosque stands on the ground of a lavish palace built by Hasan's father, Sultan al-Nasir Muhammad, for one of his amirs, Yalbugha al-Yahawi, and that the palace was demolished for the mosque; the Arabic reference names the spot as a horse market, Suq al-Khayl, before the palace was built. Building something monumental here was partly about giving the sultan something to look down on from his palace in the Citadel, and the open ground of Rumayla between the two is now Salah al-Din Square, a traffic circle ringed by the mosque, the al-Rifai mosque and the Citadel above.",
+            "ar": "الموقع اتفضى عشانه، واختيار المكان جزء من التصميم. المرجع الإنجليزي بيسجل إن الجامع واقف على أرض قصر فخم بناه أبو حسن، السلطان الناصر محمد، لواحد من أمرائه، يلبغا اليحياوي، وإن القصر اتهد عشان الجامع؛ والمرجع العربي بيسمي المكان قبل القصر سوق الخيل. وبناء حاجة ضخمة هنا كان جزء منه عشان السلطان يبقى ليه حاجة يبص عليها من قصره في القلعة، والأرض المفتوحة بتاعة الرميلة بين الاتنين بقت ميدان صلاح الدين، دوار مروري حواليه الجامع وجامع الرفاعي والقلعة من فوق."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/mosque-and-madrasa-of-sultan-hasan/"
+            "https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D8%AD%D8%B3%D9%86"
           ]
         },
         {
           "text": {
-            "en": "Carved stone and plaster, and the marble decoration of the prayer niche.",
-            "ar": "الحجر والجص المحفور وزخرفة محراب الصلاة بالرخام."
+            "en": "It was built in the worst possible years. The English reference records that construction began in 1356 and ran for three years without a day of idleness, that work continued until about 1363 even after the sultan's death, and that it coincided with the Black Plague, which struck Cairo repeatedly from the mid-14th century; it also records that limestone from the Giza pyramids is believed to have been quarried for the building, and that craftsmen came from across the Mamluk empire, including Anatolia, which may explain how varied the design is. The supervisor named in the inscription is the amir Muhammad ibn Biylik al-Muhsini; the Arabic reference records that his name was found in 1944 by Hasan Abd al-Wahhab in a stucco inscription in the Hanafi madrasa, and that the architect himself is unknown, with Herz Pasha arguing from the style that he was a foreigner, probably Byzantine, trained in a Seljuk country.",
+            "ar": "اتبني في أسوأ سنين ممكنة. المرجع الإنجليزي بيسجل إن البناء بدأ 1356 وكمل تلات سنين من غير يوم بطالة، وإن الشغل كمّل لحد حوالي 1363 حتى بعد موت السلطان، وإنه جه في وقت الطاعون الأسود اللي ضرب القاهرة مرات من نص القرن الاربعتاشر؛ وبيسجل كمان إن فيه اعتقاد إن حجر جيري من أهرامات الجيزة اتقلع للبناء، وإن صناع جم من كل أنحاء الدولة المملوكية ومنها الأناضول، وده يمكن يفسر تنوع التصميم. والمشرف المذكور في النقش هو الأمير محمد بن بيليك المحسني؛ والمرجع العربي بيسجل إن اسمه اتلاقى سنة 1944 على إيد حسن عبد الوهاب في نقش جصي في المدرسة الحنفية، وإن المعماري نفسه مجهول، وإن هرتس باشا استنتج من الطراز إنه أجنبي، على الأغلب بيزنطي اتعلم في بلد سلجوقي."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/mosque-and-madrasa-of-sultan-hasan/"
+            "https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D8%AD%D8%B3%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "A minaret fell during construction and killed about three hundred people, and that is why the building looks the way it does. The English reference records that two more minarets were planned above the monumental portal, which would have given the mosque four, a number unprecedented in Egyptian Islamic architecture; that in 1361 one of them toppled and killed around 300 people, including children in the primary school below; and that the builders abandoned the rest, leaving only the two minarets beside the mausoleum. The northern one of those two collapsed in 1659 and was rebuilt in 1671-72 in its current form, while the southern one keeps its original shape and is the tallest minaret of Mamluk architecture, its summit 84 metres above the street level of the time.",
+            "ar": "مئذنة وقعت أثناء البناء وقتلت حوالي تلتماية واحد، وعشان كده المبنى شكله كده. المرجع الإنجليزي بيسجل إن كان مخطط مئذنتين كمان فوق المدخل الضخم، واللي كان هيدي الجامع أربع مآذن، وده رقم ما حصلش قبل كده في العمارة الإسلامية في مصر؛ وإن واحدة منهم وقعت سنة 1361 وقتلت حوالي 300 واحد، منهم أطفال في الكتاب اللي تحت؛ وإن البنائين سابوا الباقي، فما فضلش غير المئذنتين اللي جنب قبة الدفن. والشمالية منهم وقعت سنة 1659 واتعاد بناؤها 1671 و1672 بشكلها الحالي، والجنوبية محافظة على شكلها الأصلي وهي أطول مئذنة في العمارة المملوكية، وقمتها 84 متر فوق منسوب الشارع وقتها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D8%AD%D8%B3%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "The portal is the piece everyone photographs, and it was built to be seen from one place in particular. The English reference records a portal 38 metres high, set at an angle projecting 17 degrees outwards from the wall so that it is visible from the Citadel, and modelled on the portals of Anatolian Seljuk and Mongol Ilkhanid madrasas, especially the Gok Madrasa in Sivas of 1271. Inside it, marble niches with geometric patterns sit behind the stone benches, with black marble panels inlaid with white Kufic inscriptions of Surat al-Fath, the Shahada in square Kufic above, and another Quranic band below the muqarnas canopy. The decoration was never finished: outlines were drawn and never carved, one arabesque medallion was carved on one side and left blank on the other, which is a rare look at how the stone-cutting was actually divided between a master who drew and apprentices who cut.",
+            "ar": "المدخل هو الحتة اللي الكل بيصورها، واتبنى عشان يتشاف من مكان معين. المرجع الإنجليزي بيسجل مدخل بارتفاع 38 متر، محطوط بزاوية مايلة 17 درجة للخارج عن الحائط عشان يبان من القلعة، ومقلد على مداخل مدارس سلاجقة الأناضول والإلخانات المغول، وخصوصاً المدرسة الجوهرية في سيواس سنة 1271. ومن جوّه، محاريب رخام بنقوش هندسية ورا الدكات الحجرية، وألواح رخام أسود مطعمة بنقوش كوفية بيضا من سورة الفتح، والشهادة بالكوفي المربع فوق، وشريط قرآني تاني تحت مظلة المقرنص. والزخرفة عمرها ما خلصت: خطوط اترسمت وما اتنحتش، وميدالية أرابيسك اتنحتت على ناحية وسابت فاضية على التانية، وده بيوري نادر إزاي شغل النحت كان متقسم بين معلم بيرسم وصنايعية بينحتوا."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D8%AD%D8%B3%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "Inside, the plan is a mosque and four schools sharing one courtyard. The English reference records a vast square courtyard surrounded by four monumental iwans, the qibla iwan larger than the other three, each iwan said to be devoted to one of the four Sunni schools, Hanafi, Hanbali, Maliki and Shafi'i; the corners of the courtyard open into four separate madrasas, each with its own small courtyard and four storeys of student cells, the Hanafi and Shafi'i ones the largest, and deliberately shut off from the public courtyard rather than overlooked by it. The qibla iwan carries a Kufic inscription band along its whole length, unique in Mamluk architecture, over marble panelling centred on a mihrab whose half-dome has a sunrise motif radiating from the word Allah.",
+            "ar": "من جوّه، المخطط جامع وأربع مدارس بيتشاركوا صحن واحد. المرجع الإنجليزي بيسجل صحن مربع ضخم حواليه أربع إيوانات، وإيوان القبلة أكبر من التلاتة، وكل إيوان بيقال إنه مخصص لمذهب من المذاهب السنية الأربعة: الحنفي والحنبلي والمالكي والشافعي؛ وأركان الصحن بتفتح على أربع مدارس منفصلة، كل واحدة ليها صحن صغير وأربع أدوار حجرات طلبة، والحنفية والشافعية أكبردهم، ومقصود إنهم معزولين عن صحن الجمهور مش مطلين عليه. وإيوان القبلة عليه شريط نقش كوفي على طوله، وده مش موجود في عمارة مملوكية تانية، فوق تجليد رخام حوالين محراب نصف قُبته فيها شمس طالعة من كلمة الله."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D8%AD%D8%B3%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mausoleum is the odd decision, and the references both point at it. The English reference records that it sits directly behind the qibla wall, in the direction the congregation prays towards, which is not found in any other Mamluk religious building, and that this pushed the dome out towards Rumayla square and the Citadel so it would be prominent from above; it also records a door-sized window in the qibla wall with doors of copper-niello inlaid with gold and silver and Thuluth inscriptions, and a doorway to the left of the mihrab that leads into the chamber. The Arabic reference records that one of the two doors flanking the mihrab disappeared long ago, and that inlay panels were removed from the Qur'an chair facing the mausoleum. Neither reference has a body to report: Hasan was killed and thrown into the sea.",
+            "ar": "قبة الدفن هي القرار الغريب، والمرجعين بيشاوروا عليها. المرجع الإنجليزي بيسجل إنها واقفة ورا حائط القبلة بالظبط، في الاتجاه اللي المصلين بيصلوا ناحيته، وده مش موجود في أي مبنى ديني مملوكي تاني، وإن ده دفع القبة لبره ناحية ميدان الرميلة والقلعة عشان تبان من فوق؛ وبيسجل كمان شباك بحجم باب في حائط القبلة له ضلفات نحاس مطعمة بالدهب والفضة ونقوش ثلث، ومدخل على شمال المحراب بيوصل للحجرة. والمرجع العربي بيسجل إن واحد من البابين اللي على جنب المحراب اختفى من زمان، وإن حشوات اتشالت من كرسي المصحف اللي بيقابل القبة. ومفيش في المرجعين جسم يتقال: حسن اتقتل واترمى في البحر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D8%AD%D8%B3%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the building had four centuries of being fought over, and the repair history is the proof. The English reference records that its size and position made it a platform for attacks on the Citadel: in 1391 rebel amirs fired from its roof and Sultan Barquq had the entrance stairs and platform destroyed and the doorway boarded up; in 1500 Sultan Janbalat ordered it demolished and gave up after three days of failed attempts on the Citadel-facing walls; in 1517 the last Mamluk sultan, Tumanbay, took refuge inside and the Ottomans bombarded it from the Citadel, with cannonball holes still visible in the dome in 1660; it was closed for years after unrest in 1736 and reopened in 1786. The Arabic reference records the modern side: the Comite under Herz Pasha restored the walls, marble, woodwork and floor and finished in 1915, the ministry began a maintenance programme in 2012 covering the qibla wall, the reciter's chair, the dome and the courtyard fountain, and on 28 May 2021 a piece of the modern wooden parapet on the fountain dome fell.",
+            "ar": "وبعدها المبنى عاش أربع قرون من الصراع عليه، وتاريخ الترميم هو الدليل. المرجع الإنجليزي بيسجل إن حجمه وموقعه خليه منصة للهجوم على القلعة: سنة 1391 أمراء متمردين ضربوا من سطوحه فالسلطان برقوق هد سلم المدخل والدكة وقفل الباب؛ وسنة 1500 السلطان جانبلاط أمر بهدّه واستسلم بعد تلات أيام محاولات فاشلة على الحوائط اللي على ناحية القلعة؛ وسنة 1517 آخر سلطان مملوكي، طومان باي، احتمى جوّه فضربته المدافع العثمانية من القلعة، وفتحات المدافع لسه كانت باينة في القبة سنة 1660؛ واتقفل سنين بعد اضطرابات 1736 واتفتح تاني 1786. والمرجع العربي بيسجل الناحية الحديثة: لجنة حفظ الآثار برياسة هرتس باشا رمت الحوائط والرخام والخشب والأرضية وخلصت 1915، والوزارة بدأت برنامج صيانة سنة 2012 شمل حائط القبلة وكرسي المقرئ والقبة وفسقية الصحن، وفي 28 مايو 2021 وقع جزء من الرفرف الخشبي الحديث على قبة الفوارة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D8%AD%D8%B3%D9%86"
           ]
         }
+      ]
+    },
+    "see": {
+      "en": "The Mamluk mosque, madrasa and mausoleum of Sultan Hasan on Salah al-Din Square, facing the Citadel: four iwans for the four Sunni schools, a portal 38 metres high built at an angle so it could be seen from the Citadel, the tallest minaret of Mamluk architecture, and the dome over an empty tomb. Its facade and the al-Rifai mosque opposite make one view.",
+      "ar": "جامع ومدرسة وقبة دفن السلطان حسن المملوكية على ميدان صلاح الدين قبالة القلعة: أربع إيوانات للمذاهب السنية الأربعة، ومدخل بارتفاع 38 متر اتبنى بزاوية عشان يتشاف من القلعة، وأطول مئذنة في العمارة المملوكية، وقبة فوق مقبرة فاضية. وواجهته وجامع الرفاعي قباله بيعملوا منظر واحد.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D8%AD%D8%B3%D9%86"
       ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/mosque-and-madrasa-of-sultan-hasan/"
+        "https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D8%AD%D8%B3%D9%86"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The view is the first thing to look at, and it is a pair. The mosque stands on the eastern side of Salah al-Din Square facing the Citadel, with the al-Rifai mosque of 1869-1912 directly opposite it, built in a neo-Mamluk style at a comparable size; the two facades together, with the Citadel above, are the picture of medieval Cairo that everyone recognises. The English reference records that the mosque occupies almost 8,000 square metres, is about 150 metres long, 68 wide and 36 high, and that its longer facades carry vertical rows of eight windows each across four interior storeys, a device that exists to make the building look taller than it is.",
+            "ar": "المنظر أول حاجة تبص عليها، وهو جوز. الجامع واقف على الناحية الشرقية من ميدان صلاح الدين قبالة القلعة، وجامع الرفاعي بتاع 1869 لحد 1912 قدامه بالظبط، اتبنى على طراز مملوكي جديد وبحجم قريب؛ والواجهتين مع بعض والقلعة من فوق هي صورة القاهرة القروسطية اللي الكل يعرفها. والمرجع الإنجليزي بيسجل إن الجامع بياخد حوالي 8 آلاف متر مربع، وطوله حوالي 150 متر وعرضه 68 وارتفاعه 36، وإن واجهاته الأطول عليها صفوف رأسية من تمانية شبابيك في كل صف على أربع أدوار من جوّه، وهي حيلة عشان المبنى يبان أطول مما هو."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D8%AD%D8%B3%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "Walk the portal slowly, then look for what was never finished. The angle is the thing to notice first, 17 degrees out from the wall, and it only makes sense when you remember it was aimed at the Citadel; inside, the marble niches, the inlaid Kufic, the square-Kufic Shahada and the muqarnas canopy are all worth the stop, and so are the uncarved outlines and the single arabesque medallion that has no twin. The English reference also records that the original bronze-covered doors were bought at a low price by Sultan Mu'ayyad in the early 15th century for his own mosque, where they still are, so the entrance you walk through is not the one that was made for it.",
+            "ar": "امشي المدخل على مهلك، وبعدها دوّر على اللي ما اكتملش. الزاوية أول حاجة تلاحظها، 17 درجة بره الحائط، وملهاش معنى غير لما تفتكر إنها كانت موجهة للقلعة؛ ومن جوّه، المحاريب الرخام والكوفي المطعم والشهادة بالكوفي المربع ومظلة المقرنص كلهم يستاهلوا الوقفة، ومعاهم الخطوط اللي ما اتنحتتش والميدالية الوحيدة اللي ملهاش توأم. والمرجع الإنجليزي بيسجل كمان إن الباب الأصلي المكسو بالنحاس اشتراه السلطان المؤيد بسعر قليل في أول القرن الخمستاشر لجامعه هو، ولسه هناك، فالمدخل اللي بتمشي فيه مش اللي اتعمل عشانه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D8%AD%D8%B3%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "In the courtyard, read the four iwans as a school timetable. Each one taught a different Sunni school, which is why the qibla iwan is bigger and decorated and the other three are plain: the money went where the public prayer and the main lesson happened. Look for the Kufic band running the full length of the qibla iwan, the sunrise motif in the mihrab hood, the stone dikka in the middle where the reciter stood, and the four doorways in the corners that lead into the madrasas; the English reference records that those madrasas are deliberately closed off from the public courtyard rather than overlooking it, which is unusual and tells you how the foundation was meant to run.",
+            "ar": "في الصحن، اقرا الإيوانات الأربعة كجدول مدرسة. كل واحد كان بيدرّس مذهب سني مختلف، وعشان كده إيوان القبلة أكبر ومزخرف والتلاتة التانيين بسطا: الفلوس راحت فين ما الصلاة العامة والدرس الأساسي. دوّر على الشريط الكوفي اللي بيمشي على طول إيوان القبلة، وشمس المحراب في نصف القبة، والدكة الحجرية في النص اللي كان المقرئ بيقف عليها، والأربع مداخل في الأركان اللي بتودي للمدارس؛ والمرجع الإنجليزي بيسجل إن المدارس دي مقصود إنها مقفولة عن صحن الجمهور مش مطلالة عليه، وده مش مألوف وبيقولك النظمة الوقف كانت ماشية إزاي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D8%AD%D8%B3%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the mausoleum, which is the room that makes the building strange. It sits behind the qibla wall, so the congregation prays towards the tomb rather than beside it, which no other Mamluk building does; walk through the doorway left of the mihrab and look at the dome, the marble, and the window with its inlaid doors. The English reference records that the dome you see is not the original: the wooden dome was replaced in 1671-72 with the current one, at the same time as the collapsed northern minaret was rebuilt, so the two things you would assume are original are the two that were changed together.",
+            "ar": "وبعدها قبة الدفن، وهي الحجرة اللي بتخلي المبنى غريب. واقفة ورا حائط القبلة، فالمصلين بيصلوا ناحية المقبرة مش جنبها، وده مفيش مبنى مملوكي تاني بيعمله؛ ادخل من المدخل اللي على شمال المحراب وبص على القبة والرخام والشباك اللي له ضلفات مطعمة. والمرجع الإنجليزي بيسجل إن القبة اللي بتشوفها مش الأصلية: القبة الخشبية اتبدلت سنة 1671 و1672 بالقبة الحالية، في نفس وقت إعادة بناء المئذنة الشمالية اللي وقعت، فالحاجتين اللي هتفتكرهم أصليين هما الاتنين اللي اتغيروا مع بعض."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D8%AD%D8%B3%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "The minarets are worth a separate look, because one of them is a record. The southern minaret keeps its original form and is the tallest in Mamluk architecture, its summit 84 metres above the street level of its own time; the northern one fell in 1659 and was rebuilt in 1671-72, and the original was said to have been more monumental, with a double-headed summit of two lanterns, a form that came back much later at al-Azhar and at the nearby mosque of Qanibay ar-Rammah. The two that were planned over the portal and never built are the reason the mosque has two minarets instead of four, and the reason is the collapse of 1361 that killed about three hundred people.",
+            "ar": "المآذن تستاهل نظرة لوحدها، لأن واحدة منهم رقم قياسي. المئذنة الجنوبية محافظة على شكلها الأصلي وهي أطول مئذنة في العمارة المملوكية، وقمتها 84 متر فوق منسوب شارع وقتها؛ والشمالية وقعت سنة 1659 واتعاد بناؤها 1671 و1672، والأصلية كان بيقال إنها أضخم، بقمة براسين اتنين فانوسين، وهو شكل رجع بعدها بكتير في الأزهر وفي جامع قاني باي الرماح القريب. والاتنين اللي كانوا مخططين فوق المدخل وما اتبنوش هما سبب إن الجامع له مئذنتين مش أربعة، والسبب هو وقعة 1361 اللي قتلت حوالي تلتماية واحد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D8%AD%D8%B3%D9%86"
+          ]
+        },
+        {
+          "text": {
+            "en": "Finish with the practical side, because this is a working mosque and a monument at once. The Arabic reference records a small children's Qur'an school inside it and cultural sessions held there, so parts of the building are in use and not simply on display; it also records that the ministry's 2012 programme included restoring the qibla wall, the reciter's chair, the dome and the courtyard fountain, and that a piece of the fountain dome's modern parapet fell in May 2021. Opening times and what is accessible change with prayer times and with restoration work, so check the current position before you plan the visit, and dress for a mosque rather than for a monument.",
+            "ar": "اختم بالناحية العملية، لأن ده جامع شغال وأثر في نفس الوقت. المرجع العربي بيسجل إن جوّه كتاب صغير للأطفال لتحفيظ القرآن وندوات ثقافية بتتعمل فيه، فأجزاء من المبنى مستخدمة مش معروضة بس؛ وبيسجل كمان إن برنامج الوزارة سنة 2012 شمل ترميم حائط القبلة وكرسي المقرئ والقبة وفسقية الصحن، وإن جزء من الرفرف الحديث على قبة الفوارة وقع في مايو 2021. ومواعيد الفتح واللي متاح بيتغيروا مع مواعيد الصلاة وأعمال الترميم، فراجع الوضع الحالي قبل ما ترتب الزيارة، والبس لبس جامع مش لبس أثر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D8%AD%D8%B3%D9%86"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -33925,7 +34049,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-21",
     "photos": {
       "cairo-food-koshary": {
         "file": "cairo-food-koshary",
@@ -33962,6 +34086,15 @@
           "https://egymonuments.gov.eg/en/monuments/mosque-and-madrasa-of-sultan-hasan/"
         ]
       }
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan": "Mosque-Madrasa of Sultan Hasan, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D8%AD%D8%B3%D9%86": "مسجد ومدرسة السلطان الناصر حسن, Arabic Wikipedia"
+    },
+    "map": {
+      "lat": 30.0319,
+      "lon": 31.2567,
+      "source": "https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan"
     }
   },
   "al-rifai-mosque": {
