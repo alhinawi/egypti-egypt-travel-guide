@@ -32389,47 +32389,209 @@
   },
   "amr-ibn-al-as-mosque": {
     "history": {
-      "en": "Founded in the 7th century in Fustat, the mosque of Amr ibn al-As is Egypt’s earliest mosque foundation. It has been repeatedly rebuilt and enlarged; the ministry describes the structure seen today as largely a 20th-century reconstruction rather than the original palm-column building.",
-      "ar": "جامع عمرو بن العاص اتأسس في القرن السابع في الفسطاط، وهو أقدم تأسيس لجامع في مصر. اتعاد بناؤه واتوسع مرات كتير؛ الوزارة بتوضح إن المبنى اللي بنشوفه دلوقتي في الأساس إعادة بناء من القرن العشرين، مش المبنى الأول بأعمدة النخل.",
-      "items": [],
+      "en": "The first mosque built in Egypt, founded around 642 in Fustat, the capital the Arab conquest created, and for six hundred years the country's centre of Islamic learning until al-Azhar took that role. Almost nothing of the original building survives: the mosque has been rebuilt, burnt, rebuilt again and restored so many times that the ministry's own page describes what stands today as largely a twentieth-century reconstruction. What makes it worth the trip is not age you can see but the fact that this is where Islamic Cairo starts, in a district that is now Old Cairo and sits a short walk from the Coptic churches.",
+      "ar": "أول جامع اتبنى في مصر، اتأسس حوالي 642 في الفسطاط، العاصمة اللي فتح العرب بناها، وكان لمدة ستمية سنة مركز العلم الإسلامي في البلد لحد ما الأزهر خد الدور. ومفيش تقريبا حاجة فاضلة من المبنى الأول: الجامع اتبنى تاني واتحرق واتبنى تاني واترمم مرات كتير لدرجة إن صفحة الوزارة نفسها بتوصف اللي واقف دلوقتي بأنه في الأساس إعادة بناء من القرن العشرين. واللي يخلي الزيارة تستاهل مش قدم تشوفه، لكن إن ده المكان اللي القاهرة الإسلامية بدأت منه، في حي بقى اسمه مصر القديمة وقاعد على مشية قصيرة من كنائس القبط.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mosque_of_Amr_ibn_al-As",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5"
+      ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/the-mosque-of-amr-ibn-al-as"
+        "https://en.wikipedia.org/wiki/Mosque_of_Amr_ibn_al-As",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "Where it stands",
+            "ar": "مكانه"
+          },
+          "text": {
+            "en": "Put it on the map first. The mosque stands in Fustat, the first Islamic capital of Egypt, in the district now called Old Cairo, south of the modern centre and on the east bank of the Nile; the Coptic quarter with the Hanging Church and Abu Serga is a short walk away, so the two are usually seen on the same trip. Fustat itself has largely gone under later building, and the mosque is the one thing that still marks where the city was.",
+            "ar": "حطه على الخريطة الأول. الجامع واقف في الفسطاط، أول عاصمة إسلامية لمصر، في الحي اللي اسمه دلوقتي مصر القديمة، جنوب المركز الحديث وعلى الضفة الشرقية للنيل؛ والمحلة القبطية بالكنيسة المعلقة وأبو سرجة على مشية قصيرة، فالزيارتين عادة بيتعملوا في نفس المشوار. والفسطاط نفسها اتدفنت تحت بناء أحدث، والجامع هو الحاجة الوحيدة اللي لسه بتحدد مكان المدينة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque_of_Amr_ibn_al-As",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5"
+          ]
+        },
+        {
+          "text": {
+            "en": "The foundation is the conquest itself. Amr ibn al-As took Egypt from the Romans by order of Caliph Umar, and around 642, the Arabic page says construction began in 641, he laid out the mosque at the centre of the new capital. It was the first mosque in Egypt and one of the first in Africa, and the sources record the names it carried: al-Jami al-Atiq, the Old Mosque; Taj al-Jawami, the Crown of Mosques; Masjid Ahl al-Raya; and in the Arabic page Masjid al-Fath as well. The name people use is simply the founder's.",
+            "ar": "التأسيس هو الفتح نفسه. عمرو بن العاص خد مصر من الروم بأمر الخليفة عمر، وحوالي 642، والصفحة العربية بتقول إن البناء بدأ 641، خطط الجامع في قلب العاصمة الجديدة. وكان أول جامع في مصر وواحد من أول الجوامع في أفريقيا، والمصادر بتسجل الأسماء اللي اتسمى بيها: الجامع العتيق، وتاج الجوامع، ومسجد أهل الراية، وفي الصفحة العربية كمان مسجد الفتح. والاسم اللي الناس بتستخدمه هو اسم المؤسس وبس."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque_of_Amr_ibn_al-As",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5"
+          ]
+        },
+        {
+          "text": {
+            "en": "Why the capital is where it is, is a story the sources tell as tradition and this page tells it the same way. Amr had pitched his tent on the east bank before marching on Alexandria, and as the story goes a dove laid an egg in it while he was away; when he came back victorious, Umar had decreed the capital could not be in far-off Alexandria, so he took the tent's site as the centre of the new city, Fustat, Misr al-Fustat, the City of the Tents. It is told as tradition rather than as record, and it is the reason the mosque stands where it does rather than in the delta.",
+            "ar": "سبب مكان العاصمة حكاية المصادر بتحكيها كتقليد والصفحة دي بتحكيها بنفس الطريقة. عمرو كان نصب خيمته على الضفة الشرقية قبل ما يزحف على الإسكندرية، وزي ما بتحكي الرواية إن حمامة عششت فيها وهو مسافر؛ ولما رجع منتصر، عمر كان أمر إن العاصمة ما تبقاش في الإسكندرية البعيدة، فخد مكان الخيمة مركز للمدينة الجديدة، الفسطاط، مصر الفسطاط، مدينة الخيام. ودي محكية كتقليد مش كسجل، وهي السبب إن الجامع واقف هنا مش في الدلتا."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque_of_Amr_ibn_al-As",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5"
+          ]
+        },
+        {
+          "text": {
+            "en": "The first building was not a monument and the sources give three different sizes for it. The Arabic page says the mosque at its founding was 50 by 30 cubits with six gates, then describes the original plan as about 45 by 27 metres; the English page gives a rectangle 29 metres long by 17 wide. There was no courtyard, no concave mihrab and no minaret: it was a low shed with columns of split palm trunks, walls of mud brick and stone, a floor of gravel and a roof of wood and palm leaves, and the direction of prayer was marked by four columns set into the qibla wall rather than by a niche. All three sets of figures are carried and none is preferred.",
+            "ar": "المبنى الأول ما كانش أثر وبيقولوا عليه تلات مقاسات مختلفة. الصفحة العربية بتقول إن الجامع وقت الإنشاء كان 50 في 30 ذراع وله ستة أبواب، وبعدها بتوصف التخطيط الأصلي بحوالي 45 في 27 متر؛ والصفحة الإنجليزية بتدي مستطيل 29 متر طول في 17 عرض. وما كانش له صحن ولا محراب مجوف ولا مئذنة: كان سقيفة واطية بأعمدة من جذوع نخل مشقوقة، وحيطان من طوب لبن وحجر، وأرضية حصى، وسقف خشب وجريد، واتجاه القبلة كان محدد بأربعة أعمدة في حيطة القبلة مش بمحراب. والتلات مقاسات مكتوبين ومفيش واحد فيهم بيفضل."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque_of_Amr_ibn_al-As",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5"
+          ]
+        },
+        {
+          "text": {
+            "en": "For six hundred years it was where Egypt learned, and the names are the argument. The English page records the mosque as an important centre of Islamic learning until al-Azhar replaced it; the Arabic page lists some of those who taught and preached in it, among them al-Shafi'i, al-Layth ibn Sa'd, Abu Tahir al-Salafi, al-Izz ibn Abd al-Salam, Ibn Hisham the author of the Prophet's biography, and in the modern period Muhammad al-Ghazali and Abd al-Sabur Shahin. Read that list as the reason the building mattered: a mosque that drew those people was not a monument but an institution.",
+            "ar": "ستمية سنة كان المكان اللي مصر بتتعلم فيه، والأسماء هي الحجة. الصفحة الإنجليزية بتسجل الجامع كمركز مهم للعلم الإسلامي لحد ما الأزهر خد مكانه؛ والصفحة العربية بتعدّد بعض اللي درّسوا وخطبوا فيه، منهم الشافعي والليث بن سعد وأبو طاهر السلفي والعز بن عبد السلام وابن هشام صاحب السيرة، وفي العصر الحديث محمد الغزالي وعبد الصبور شاهين. اقرا اللستة دي كسبب أهمية المبنى: جامع بيجمع الناس دول ما كانش أثر، كان مؤسسة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque_of_Amr_ibn_al-As",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5"
+          ]
+        },
+        {
+          "text": {
+            "en": "The expansions came century by century and each one left something. In 53 AH, 672, the governor Maslama ibn Mukhallad al-Ansari rebuilt it and added four minarets, one at each corner, so the call to prayer could be heard from every side; Abd al-Aziz ibn Marwan extended it in 698; in 711 a concave mihrab replaced the flat one; in 827 seven new aisles were built parallel to the qibla wall and Abd Allah ibn Tahir enlarged it to its present footprint; in the ninth century al-Mamun added the southwest area. The only pieces of the older building a visitor can still see are some architraves along the southern wall, probably from the 827 work.",
+            "ar": "التوسعات جت قرن ورا قرن وكل واحدة سيبت حاجة. في 53 هجري، 672، الوالي مسلمة بن مخلد الأنصاري بناه تاني وزاد فيه أربع مآذن، واحدة على كل ركن، عشان الأذان يتسمع من كل ناحية؛ وعبد العزيز بن مروان وسّعه سنة 698؛ وفي 711 محراب مجوف خد مكان المستوي؛ وفي 827 اتبنت سبعة أروقة جديدة موازية لحيطة القبلة وعبد الله بن طاهر وسّعه للمساحة الحالية؛ وفي القرن التاسع المأمون زاد الناحية الجنوبية الغربية. والقطع الوحيدة اللي الزائر لسه بيشوفها من المبنى القديم هي شوية كوابيل خشبية على الحيطة الجنوبية، على الأرجح من شغل 827."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque_of_Amr_ibn_al-As",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5"
+          ]
+        },
+        {
+          "text": {
+            "en": "The fire is the hinge of the story and the two pages date the rebuilding differently. In 564 AH the vizier Shawar, unable to defend Fustat against the advancing Crusaders, ordered the city burnt rather than let it be taken, and the mosque burnt with it; the English page gives the year as 1169. Saladin, once Egypt was his, ordered the mosque rebuilt, and the Arabic page dates that to 568 AH while the English page gives 1179; both readings stay here. The Arabic page adds what he put back: the great mihrab, clad in marble and carved with his name.",
+            "ar": "الحريق هو مفصل الحكاية والصفحتين بيأرخوا إعادة البناء بشكل مختلف. في 564 هجري الوزير شاور، وهو عاجز عن الدفاع عن الفسطاط قدام الصليبيين المتقدمين، أمر بحرق المدينة بدل ما تتاخد، والجامع اتحرق معاها؛ والصفحة الإنجليزية بتدي السنة 1169. وصلاح الدين، لما بقت مصر بتاعته، أمر بإعادة بناء الجامع، والصفحة العربية بتأرخها 568 هجري والصفحة الإنجليزية بتدي 1179؛ والقراءتين فاضلين هنا. والصفحة العربية بتضيف اللي رجّعه: المحراب الكبير، المكسو بالرخام والمنقوش عليه اسمه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque_of_Amr_ibn_al-As",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5"
+          ]
+        },
+        {
+          "text": {
+            "en": "Most of what stands is late, and the last two hundred years are the clearest. In 1303 the emir Salar restored it after an earthquake and added a stucco niche on the outer wall that has since gone; in the fourteenth century Burhan al-Din Ibrahim al-Mahalli restored it at his own expense. Mourad Bey demolished it in the eighteenth century for dilapidation and rebuilt it in 1796 before Napoleon's expedition, cutting the rows of columns from seven to six and turning the aisles perpendicular to the qibla; the same page dates the surviving minarets to 1800 elsewhere. The French took much of the interior wood for firewood, it was rebuilt again in 1875, restored under Abbas Helmi II, and parts of the entrance were reconstructed in the 1980s, with the ministry describing the present building as largely a twentieth-century reconstruction and the English infobox giving the 1960s for the current structure.",
+            "ar": "معظم اللي واقف متأخر، والميتين سنة الأخيرة هي الأوضح. في 1303 الأمير سالار رممه بعد زلزال وزاد محراب جصي على الحيطة البرانية اللي اختفى بعد كده؛ وفي القرن الرابع عشر برهان الدين إبراهيم المحلي رممه على حسابه. ومراد بك هده في القرن التمنتاشر لتهدمه وبناه تاني سنة 1796 قبل حملة نابليون، وقلل صفوف الأعمدة من سبعة لستة وخلّى الأروقة عمودية على القبلة؛ والصفحة نفسها بتأرخ المآذن الباقية ب1800 في مكان تاني. والفرنسيين خدوا خشب كتير من الجوه حطب، واتبنى تاني سنة 1875، واترمم في عهد عباس حلمي التاني، وأجزاء من المدخل اتعملت من جديد في التمانينات، والوزارة بتوصف المبنى الحالي بأنه في الأساس إعادة بناء من القرن العشرين والجدول الإنجليزي بيدي الستينات للمبنى الحالي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque_of_Amr_ibn_al-As",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5"
+          ]
+        },
+        {
+          "text": {
+            "en": "What that leaves is a big, calm, working mosque rather than an old one, and its size is the point. The two pages give it as 120 metres by 112 and 120 by 110, so the width stays open; through the twentieth century it was described as the fourth largest mosque in the Islamic world, and it is part of the Historic Cairo listing UNESCO inscribed in 1979. Go for the scale of the courtyard and the fact of the place, not for Fatimid stone, and expect a congregation rather than a site.",
+            "ar": "اللي فاضل جامع كبير وهادي وشغال مش جامع قديم، وحجمه هو المغزى. الصفحتين بيدوه 120 متر في 112 و120 في 110، فالعرض سايب مفتوح؛ وفي القرن العشرين اتوصف كرابع أكبر جامع في العالم الإسلامي، وهو جزء من تسجيل القاهرة التاريخية اللي اتدخلت قائمة اليونسكو سنة 1979. روح عشان مساحة الصحن ومكانة المكان، مش عشان حجر فاطمي، واتوقع جماعة مصلية مش موقع أثري."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque_of_Amr_ibn_al-As",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "Details to look for, subject to the areas open during your visit.",
-      "ar": "تفاصيل تستاهل تشوفها، حسب الأجزاء المفتوحة وقت زيارتك.",
-      "items": [
-        {
-          "text": {
-            "en": "The open courtyard and surrounding arcaded prayer halls.",
-            "ar": "الصحن المفتوح وأروقة الصلاة اللي حواليه."
-          },
-          "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/the-mosque-of-amr-ibn-al-as"
-          ]
-        },
-        {
-          "text": {
-            "en": "The restrained architectural character described by the ministry.",
-            "ar": "بساطة الطابع المعماري اللي بتوصفها صفحة الوزارة."
-          },
-          "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/the-mosque-of-amr-ibn-al-as"
-          ]
-        },
-        {
-          "text": {
-            "en": "Its setting in Fustat, Egypt’s first Islamic capital.",
-            "ar": "موقعه في الفسطاط، أول عاصمة إسلامية لمصر."
-          },
-          "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/the-mosque-of-amr-ibn-al-as"
-          ]
-        }
+      "en": "Egypt's first mosque, in Fustat, at the heart of Old Cairo a short walk from the Coptic quarter: a large open courtyard ringed by four arcades, two mihrabs with wooden minbars in the qibla riwaq, a dome on eight marble columns over the courtyard, and capitals of different kinds gathered from older buildings. The building is largely a twentieth-century reconstruction and an active mosque, so the visit is about scale and continuity rather than old stone, and access follows the mosque's rules.",
+      "ar": "أول جامع في مصر، في الفسطاط، في قلب مصر القديمة على مشية قصيرة من المحلة القبطية: صحن كبير مفتوح حواليه أربع أروقة، ومحرابين بمنبرين خشب في رواق القبلة، وقبة على تمانية أعمدة رخام في نص الصحن، وتيجان أعمدة مختلفة متجمعة من عمائر أقدم. والمبنى في الأساس إعادة بناء من القرن العشرين وجامع شغال، فالزيارة عن المساحة والاستمرار مش عن حجر قديم، والدخول بيمشي على قواعد الجامع.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mosque_of_Amr_ibn_al-As",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5"
       ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/the-mosque-of-amr-ibn-al-as"
+        "https://en.wikipedia.org/wiki/Mosque_of_Amr_ibn_al-As",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "The courtyard and the arcades",
+            "ar": "الصحن والأروقة"
+          },
+          "text": {
+            "en": "Start with the courtyard, because it is what the place is now. The main entrance projects on the western side and leads into a large open sahn ringed by four arcades with simple wooden ceilings; the largest of them is the qibla riwaq, the one facing Mecca. Stand in the middle and the plan reads at once: this is a hypostyle mosque, a roofed perimeter around open sky, which is the oldest mosque shape in Egypt and the one the country used before domes and madrasas.",
+            "ar": "ابدأ بالصحن، لأنه هو المكان دلوقتي. المدخل الرئيسي بارز في الناحية الغربية وبيوصل لصحن كبير مفتوح حواليه أربع أروقة بسقوف خشب بسيطة؛ وأكبرها رواق القبلة، اللي بيواجه مكة. قف في النص والتخطيط بيتقري على طول: ده جامع بأروقة حوالين فضاء مفتوح، وهو أقدم شكل للجوامع في مصر واللي البلد استخدمته قبل القباب والمدارس."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque_of_Amr_ibn_al-As",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5"
+          ]
+        },
+        {
+          "name": {
+            "en": "The two mihrabs",
+            "ar": "المحرابين"
+          },
+          "text": {
+            "en": "The qibla riwaq holds two mihrabs, each with a wooden minbar beside it, and that is unusual enough to look for. The Arabic page records both as concave, with a wooden minbar next to each, and records two panels on the qibla wall that belong to the Mamluk period. The great mihrab is the one the Arabic page says Saladin had clad in marble and carved with his name after the fire; it is the one piece of the story you can stand in front of.",
+            "ar": "رواق القبلة فيه محرابين، وكل واحد جنبه منبر خشب، وده مش شائع ومستاهل تدور عليه. الصفحة العربية بتسجل الاتنين مجوفين، وجنب كل واحد منبر خشب، وبتسجل لوحتين على حيطة القبلة من العصر المملوكي. والمحراب الكبير هو اللي الصفحة العربية بتقول إن صلاح الدين كساه بالرخام ونقش عليه اسمه بعد الحريق؛ وهو القطعة الوحيدة من الحكاية اللي تقدر تقف قدامها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque_of_Amr_ibn_al-As",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5"
+          ]
+        },
+        {
+          "name": {
+            "en": "The two domes",
+            "ar": "القبتين"
+          },
+          "text": {
+            "en": "There are two domes and they are not the same thing. In the middle of the courtyard stands a dome carried on eight round marble columns, which is a later addition over open sky and reads as a small pavilion rather than a roof; in the northeast corner of the qibla riwaq there is another dome, which the Arabic page dates to Abd Allah ibn Amr ibn al-As, the founder's son, and which is the one spot in the building tied to the family by name.",
+            "ar": "فيه قبتين ومش نفس الحاجة. في نص الصحن قبة محمولة على تمانية أعمدة رخام مستديرة، ودي إضافة متأخرة فوق فضاء مفتوح وبتتقري كجناح صغير مش سقف؛ وفي الركن الشمالي الشرقي من رواق القبلة فيه قبة تانية، والصفحة العربية بتأرخها لعبد الله بن عمرو بن العاص، ابن المؤسس، وهي النقطة الوحيدة في المبنى المربوطة بالعيلة بالاسم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque_of_Amr_ibn_al-As",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5"
+          ]
+        },
+        {
+          "name": {
+            "en": "The capitals",
+            "ar": "التيجان"
+          },
+          "text": {
+            "en": "Look at the capitals, because they are a collection rather than a design. The Arabic page records the arches of the qibla riwaq resting on marble columns with different capitals, brought from older buildings, which is how a mosque this old was built and rebuilt: material from what was already standing. Walk the arcade and count how many shapes you can find; it is the clearest evidence that the building is a palimpsest even where the stone is not ancient.",
+            "ar": "بص على التيجان، لأنها مجموعة مش تصميم. الصفحة العربية بتسجل إن عقود رواق القبلة مرتكزة على أعمدة رخام بتيجان مختلفة، مستجلبة من عمائر أقدم، ودي طريقة بناء جامع بالقدم ده وإعادة بنائه: مواد من اللي كان واقف أصلا. امشي في الرواق وعدّ كام شكل تقدر تلاقيه؛ ده أوضح دليل إن المبنى طبقات فوق بعض حتى لو الحجر مش قديم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque_of_Amr_ibn_al-As",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5"
+          ]
+        },
+        {
+          "name": {
+            "en": "The southern wall",
+            "ar": "الحيطة الجنوبية"
+          },
+          "text": {
+            "en": "The southern wall is where the old building survives, and it is easy to miss. Some architraves along it are the only parts of the pre-modern mosque still visible, and the English page dates them probably to the 827 reconstruction; the Arabic page adds that the remains of the old windows with their gypsum ornament are still on the south wall, and that the arches of the qibla riwaq carry capitals taken from earlier buildings. Go to that wall last, when you have the scale of the courtyard in your head.",
+            "ar": "الحيطة الجنوبية هي اللي المبنى القديم عايش فيها، وسهل إنها تفوتك. فيه كوابيل خشبية عليها هي الأجزاء الوحيدة من الجامع قبل الحديث اللي لسه ظاهرة، والصفحة الإنجليزية بتأرخها على الأرجح لإعادة بناء 827؛ والصفحة العربية بتضيف إن بقايا الشبابيك القديمة بزخارفها الجصية لسه على الحيطة الجنوبية، وإن عقود رواق القبلة شايلة تيجان متاخدة من عمائر أقدم. روح للحيطة دي في الآخر، لما تكون مساحة الصحن استقرت في دماغك."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque_of_Amr_ibn_al-As",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5"
+          ]
+        },
+        {
+          "name": {
+            "en": "Planning the visit",
+            "ar": "ترتيب الزيارة"
+          },
+          "text": {
+            "en": "Plan it as a working mosque in a living district, and check the current position. The English page records it as an active mosque with a devout congregation, open to visitors and tourists when prayers are not taking place; dress and behaviour follow the same rules as al-Azhar, and the courtyard fills on Fridays and feasts. Old Cairo around it is a residential district with the Coptic churches, the synagogue and the Roman fortress within walking distance, so give the area an afternoon rather than a stop.",
+            "ar": "خططها كجامع شغال في حي ساكن، وراجع الوضع الحالي. الصفحة الإنجليزية بتسجله كجامع نشط بجماعة مصلية، ومفتوح للزوار والسياح لما ما يكونش فيه صلاة؛ واللبس والسلوك بنفس قواعد الأزهر، والصحن بيتملا يوم الجمعة والأعياد. ومصر القديمة حواليه حي سكني فيه كنائس القبط والكنيس والقلعة الرومانية على مسافة مشي، فخد المنطقة نص يوم مش وقفة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mosque_of_Amr_ibn_al-As",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -32741,7 +32903,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-23",
     "photos": {
       "cairo-food-koshary": {
         "file": "cairo-food-koshary",
@@ -32778,6 +32940,16 @@
           "https://egymonuments.gov.eg/en/monuments/the-mosque-of-amr-ibn-al-as"
         ]
       }
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Mosque_of_Amr_ibn_al-As": "Mosque of Amr ibn al-As, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5": "مسجد عمرو بن العاص, Arabic Wikipedia",
+      "https://egymonuments.gov.eg/en/monuments/the-mosque-of-amr-ibn-al-as": "Egyptian Ministry of Tourism and Antiquities"
+    },
+    "map": {
+      "lat": 30.01,
+      "lon": 31.23306,
+      "source": "https://en.wikipedia.org/wiki/Mosque_of_Amr_ibn_al-As"
     }
   },
   "national-museum-egyptian-civilization": {
