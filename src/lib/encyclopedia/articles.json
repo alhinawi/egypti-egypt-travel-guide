@@ -36323,47 +36323,205 @@
   },
   "al-hussein-mosque": {
     "history": {
-      "en": "Al-Hussein developed from a Fatimid-period shrine into one of Cairo’s major places of devotion, expanded and restored under later rulers. The association with the head of Imam Hussein is a religious belief, not a claim this guide treats as archaeologically proven.",
-      "ar": "الحسين اتطور من مشهد في العصر الفاطمي لواحد من أهم أماكن الزيارة الدينية في القاهرة، واتوسع واترمم في عهود بعد كده. ارتباطه برأس الإمام الحسين مذكور باعتباره اعتقاد ديني، مش ادعاء أثري مثبت في الدليل.",
-      "items": [],
+      "en": "A mosque and mausoleum on the square of the same name, between Khan el-Khalili and al-Azhar, in the Cairo district named after Imam Husayn. The building is a Fatimid shrine of 1154 that was rebuilt by the Ayyubids, burnt, and rebuilt again in 1874 in a Gothic Revival style with Ottoman minarets; what it holds is a tomb that the tradition of a large part of the Muslim world places here, and this page treats that as belief rather than as an archaeological finding.",
+      "ar": "جامع ومقام على الميدان اللي بيحمل نفس الاسم، بين خان الخليلي والأزهر، في حي القاهرة اللي متسمى على الإمام الحسين. المبنى مشهد فاطمي من 1154، بناه الأيوبيون من جديد، واتحرق، واتبنى تاني سنة 1874 على طراز غوطي بمآذن عثمانية؛ واللي جواه مقام بتعتبره تقاليد قطاع كبير من العالم الإسلامي هنا، والصفحة دي بتتعامل مع ده كاعتقاد مش كاكتشاف أثري.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Hussein_Mosque",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+      ],
       "source_urls": [
-        "https://www.cairo.gov.eg/en/culture/cairo-history/mosques-and-churches/cairo-mosques/"
-      ]
-    },
-    "see": {
-      "en": "Look for these features where current access permits.",
-      "ar": "دور على التفاصيل دي في الأجزاء المتاحة للزيارة.",
+        "https://en.wikipedia.org/wiki/Al-Hussein_Mosque",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+      ],
       "items": [
         {
           "text": {
-            "en": "The exterior and marble entrances facing the Khan el-Khalili area.",
-            "ar": "الواجهة والمداخل الرخام المطلة على منطقة خان الخليلي."
+            "en": "Start with the square, because the building is one side of it. Al-Hussein sits at Midan al-Hussein, with Khan el-Khalili opening off one side and al-Azhar a short walk away, in the district that carries the imam's name. The square is the seam between the market, the mosque and the university, and it is busy with the life of all three rather than with visitors alone; this guide has separate pages for Khan el-Khalili and al-Azhar, and the three are read together because they were built against each other.",
+            "ar": "ابدأ بالميدان، لأن المبنى ناحية منه. الحسين قاعد في ميدان الحسين، وخان الخليلي بيفتح على ناحية منه والأزهر على مشية قصيرة، في الحي اللي شايل اسم الإمام. والميدان هو الدرزة بين السوق والجامع والجامعة، ومزدحم بحياة التلاتة مش بالزوار بس؛ والدليل فيه صفحات لوحدها لخان الخليلي والأزهر، والتلاتة بيتقروا مع بعض لأنهم اتبنوا على جنب بعض."
           },
           "source_urls": [
-            "https://www.cairo.gov.eg/en/culture/cairo-history/mosques-and-churches/cairo-mosques/"
+            "https://en.wikipedia.org/wiki/Al-Hussein_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
           ]
         },
         {
           "text": {
-            "en": "The dome and the doorway known as the Green Door.",
-            "ar": "القبة والمدخل المعروف بالباب الأخضر."
+            "en": "What the building holds is a claim of faith and the page treats it that way. A tomb inside is identified by tradition as the burial place of the head of Husayn ibn Ali, the grandson of the Prophet killed at Karbala, and the English reference states it as what some Shias believe rather than as a finding. The Arabic reference is more careful still: it records that a section of Egyptian historians hold the view, and then spends a long section on the disagreement over where the head actually is. Nothing here is presented as proven, and the shrine is not treated as an archaeological certainty.",
+            "ar": "اللي المبنى جواه دعوى إيمان والصفحة بتتعامل معاها كده. جوه مقام بتعرّفه التقاليد كمكان دفن رأس الحسين بن علي، حفيد النبي اللي اتقتل في كربلاء، والمرجع الإنجليزي بيقوله كاعتقاد بعض الشيعة مش كاكتشاف. والمرجع العربي أدق من كده: بيسجل إن قسم من المؤرخين المصريين بيقولوا بالرأي ده، وبعدها بيخصص قسم طويل للخلاف على مكان الرأس نفسه. ومفيش حاجة هنا بتتقدم كمثبتة، والمقام مش بيتعامل معاه كحقيقة أثرية."
           },
           "source_urls": [
-            "https://www.cairo.gov.eg/en/culture/cairo-history/mosques-and-churches/cairo-mosques/"
+            "https://en.wikipedia.org/wiki/Al-Hussein_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
           ]
         },
         {
           "text": {
-            "en": "The surrounding square and its connection with Cairo’s devotional and market life.",
-            "ar": "الميدان اللي حواليه وعلاقته بالزيارة الدينية وحياة السوق في القاهرة."
+            "en": "How the tradition says the head arrived is a story with dates. The English reference records the Fatimid account that the fifth caliph, al-Aziz Billah, located the site in 985 through an agent in Baghdad, that the head had been in Ashkelon in Palestine for about 250 years, and that as the Crusaders advanced the caliph al-Zafir ordered it brought to Cairo. The same page gives the arrival as 8 Jumada al-Thani 548 AH, which it converts to 31 August 1153, and then gives the historians Maqrizi, al-Qalqashandi and Ibn Muyassar as dating it 10 Jumada al-Thani, or 2 September 1153. Both readings are carried.",
+            "ar": "طريقة وصول الرأس في الرواية حكاية فيها تواريخ. المرجع الإنجليزي بيسجل الرواية الفاطمية إن الخليفة الخامس العزيز بالله حدد المكان سنة 985 عن طريق وكيل في بغداد، وإن الرأس كان في عسقلان في فلسطين حوالي 250 سنة، وإن الخليفة الظافر أمر بنقله للقاهرة لما اتقدم الصليبيين. والصفحة نفسها بتدي الوصول بـ8 جمادى الآخرة 548 هجري، وبتحولها لـ31 أغسطس 1153، وبعدها بتدي المؤرخين المقريزي والقلقشندي وابن ميسر بيأرخوه 10 جمادى الآخرة، يعني 2 سبتمبر 1153. والقراءتين مكتوبين."
           },
           "source_urls": [
-            "https://www.cairo.gov.eg/en/culture/cairo-history/mosques-and-churches/cairo-mosques/"
+            "https://en.wikipedia.org/wiki/Al-Hussein_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+          ]
+        },
+        {
+          "text": {
+            "en": "Where the head actually is, is one of the old disagreements and the Arabic page lays it out in full. It records the view that the head is in Medina at al-Baqi, quoting Ibn Saad, al-Baladhuri and Ibn Taymiyya; the Shia view that it was returned to Karbala with the body after forty days; the accounts placing it in Damascus, in Yazid's treasury or at Bab al-Faradis; Sibt ibn al-Jawzi's lone claim for Raqqa on the Euphrates; Ashkelon, where Ibn Battuta records a shrine; and Cairo, where Maqrizi says the Fatimids moved it and built a large shrine, a claim Ibn Kathir denied. The page also notes that some historians hold the place to be unknown altogether. All of it is carried and none of it is settled here.",
+            "ar": "مكان الرأس الحقيقي واحد من الخلافات القديمة والصفحة العربية بتعرضه بالتفصيل. بتسجل الرأي إن الرأس في المدينة في البقيع، وناقلة عن ابن سعد والبلاذري وابن تيمية؛ والرأي الشيعي إنه رجع لكربلاء مع الجسد بعد أربعين يوم؛ والروايات اللي بتحطه في دمشق، في خزانة يزيد أو عند باب الفراديس؛ وسبط ابن الجوزي لوحده قال الرقة على الفرات؛ وعسقلان اللي ابن بطوطة سجل فيها مشهد؛ والقاهرة اللي المقريزي بيقول إن الفاطميين نقلوه فيها وبنوا مشهد كبير، وهي رواية أنكرها ابن كثير. والصفحة كمان بتسجل إن فيه مؤرخين شايفين إن المكان مجهول أصلا. وكل ده مكتوب ومفيش حاجة منه بتتحسم هنا."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Hussein_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+          ]
+        },
+        {
+          "text": {
+            "en": "The building itself has been rebuilt more than once and only one gate survives from the first one. The Arabic reference dates the mosque to 549 AH, 1154, built under the vizier al-Salih Tala'i, and the English one records the mausoleum completed in 1154; of that Fatimid structure only the lower part of the south gate, Bab al-Akhdar, is original. The Ayyubids rebuilt the mosque in 1237, and it was destroyed by fire eleven years later; the Ayyubid minaret above Bab al-Akhdar, with its carved arabesque panels, is the surviving piece of that campaign.",
+            "ar": "المبنى نفسه اتبنى أكتر من مرة وبوابة واحدة بس فاضلة من الأول. المرجع العربي بيأرخ الجامع بـ549 هجري، 1154، واتبنى في عهد الوزير الصالح طلائع، والإنجليزي بيسجل إن المقام خلص سنة 1154؛ ومن البناء الفاطمي ده مفاضلش غير الجزء التحتاني من البوابة الجنوبية، الباب الأخضر. والأيوبيين بنوا الجامع تاني سنة 1237، واتحرق بعدها بحوالي حداشر سنة؛ ومئذنة الأيوبيين اللي فوق الباب الأخضر، بألواحها المحفورة بالأرابيسك، هي القطعة الباقية من الحملة دي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Hussein_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+          ]
+        },
+        {
+          "text": {
+            "en": "The building you see is Khedive Ismail's, and it is a European building with Ottoman minarets. In 1874 Ismail rebuilt the mosque in a Gothic Revival style, in red stone, with Italian Gothic windows and a cylindrical Ottoman minaret at the western qibli corner, two balconies up and a cone on top; the English reference calls the result Islamic eclecticism, which is the polite name for what happens when a nineteenth-century ruler modernising his capital rebuilds a shrine in the fashionable style of the day. Inside, the Arabic reference records a mihrab of 1303 AH made of small pieces of coloured tile rather than marble, a wooden minbar beside it, and five rows of arches on marble columns.",
+            "ar": "المبنى اللي بتشوفه بتاع الخديوي إسماعيل، وهو مبنى أوروبي بمآذن عثمانية. في 1874 إسماعيل بنى الجامع تاني على طراز غوطي، بحجر أحمر، وشبابيك غوطية إيطالية، ومئذنة أسطوانية عثمانية على الركن الغربي القبلي، بشرفتين وفوقهم مخروط؛ والمرجع الإنجليزي بيسمي الناتج انتقائية إسلامية، وهو الاسم المهذب لللي بيحصل لما حاكم في القرن التسعتاشر بيحدث عاصمته ويبني مقام بالطراز الشائع في وقته. ومن جوه، المرجع العربي بيسجل محراب سنة 1303 هجري معمول من قطع صغيرة قيشاني ملون بدل الرخام، ومنبر خشب جنبه، وخمسة صفوف عقود على أعمدة رخام."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Hussein_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+          ]
+        },
+        {
+          "text": {
+            "en": "The relics next door are a separate room and a separate claim. The Arabic reference records a room built in 1311 AH, 1893, known as Bab al-Mukhallafat al-Nabawiyya al-Sharifa, holding what tradition attributes to the Prophet: a piece of a linen cloak, a lantern with strands of hair, kohl, a staff and a sword, and a copy of the Quran written by Ali ibn Abi Talib in Kufic script on deer skin in 501 pages. The English reference records a silver and gold door made by Mohammed Burhanuddin II and installed in 1986. These are held as relics, and the page calls them that rather than as verified objects.",
+            "ar": "المخلفات اللي جنبه أوضة لوحدها ودعوى لوحدها. المرجع العربي بيسجل أوضة اتبنت سنة 1311 هجري، 1893، معروفة بباب المخلفات النبوية الشريفة، فيها اللي التقاليد بتنسبه للنبي: قطعة من عباءة كتان، وفانوس فيه خصلات شعر، وكحل، وعصا وسيف، ومصحف مكتوب بخط علي بن أبي طالب بالكوفي على جلد غزال في 501 صفحة. والمرجع الإنجليزي بيسجل باب من الفضة والدهب عمله محمد برهان الدين التاني واتركب سنة 1986. ودي محفوظة كمخلفات، والصفحة بتسميها كده مش كقطع متحقق منها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Hussein_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+          ]
+        },
+        {
+          "text": {
+            "en": "The zarih over the tomb came from Mumbai and has a story attached. The English reference records that Taher Saifuddin had a zarih built in Mumbai and installed here in 1965, shortly before his death, and that it was inaugurated by his son Mohammed Burhanuddin; the tradition it records is that the zarih had been made for the shrine of al-Abbas in Karbala, that it did not fit there, and that it was flown to Cairo instead. That is how the Dawoodi Bohra community's connection to this shrine is explained, and it is also why the Bohra leadership was present at the 2022 reopening.",
+            "ar": "الضريح اللي على المقام جاي من مومباي وراه حكاية. المرجع الإنجليزي بيسجل إن طاهر سيف الدين عمل ضريح في مومباي واتركب هنا سنة 1965 قبل موته بشوية، وإن ابنه محمد برهان الدين افتتحه؛ والرواية اللي بيسجلها إن الضريح كان معمول لمقام العباس في كربلاء، وإنه ما ظبطش هناك، وإنه اتنقل للقاهرة بدالها. ودي طريقة شرح علاقة طائفة البهرة الداودية بالمقام ده، وهي كمان سبب حضور قيادة البهرة في افتتاح 2022."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Hussein_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+          ]
+        },
+        {
+          "text": {
+            "en": "The recent restorations are part of the story and so is the argument about them. The English reference records damage by water and a restoration in 1996 by the Supreme Council of Antiquities, during which a steel dome was placed over the tomb chamber, and further work completed in March 2022 with a new shrine, reopened in April 2022 by President Abdel Fattah El-Sisi and the Bohra leader Mufaddal Saifuddin. The Arabic reference records the same reopening on 27 April 2022 and then records the criticism, that some described the work as vandalism, citing ventilation pipes run through the historic dome of the mosque. The praise and the criticism are both carried, and nobody resolves them.",
+            "ar": "الترميمات الأخيرة جزء من الحكاية والخلاف عليها جزء منها كمان. المرجع الإنجليزي بيسجل ضرر من المية وترميم سنة 1996 على إيد المجلس الأعلى للآثار، واتحط فيه قبة من الصلب فوق حجرة المقام، وشغل كمان خلص في مارس 2022 بمقام جديد، واتفتح في أبريل 2022 على إيد الرئيس عبد الفتاح السيسي وقائد البهرة مفضل سيف الدين. والمرجع العربي بيسجل نفس الافتتاح في 27 أبريل 2022 وبعدها بيسجل الانتقاد، إن فيه ناس وصفوا الشغل بالتخريب، واستشهدوا بمواسير تهوية اتمررت في قبة الجامع الأثرية. والثناء والانتقاد مكتوبين، ومحدش بيحسمهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Hussein_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
           ]
         }
+      ]
+    },
+    "see": {
+      "en": "A mosque and mausoleum at Midan al-Hussein between Khan el-Khalili and al-Azhar: a Fatimid gate and Ayyubid minaret under a Gothic Revival building of 1874 with Ottoman minarets, a tile mihrab, and a shrine that tradition identifies as the burial place of Imam Husayn's head. It is a working place of devotion at the centre of the old city, and access rules are the institution's, so check the current position before you go.",
+      "ar": "جامع ومقام في ميدان الحسين بين خان الخليلي والأزهر: بوابة فاطمية ومئذنة أيوبية تحت مبنى غوطي من 1874 بمآذن عثمانية، ومحراب قيشاني، ومقام بتعرّفه التقاليد كمكان دفن رأس الإمام الحسين. وهو مكان عبادة شغال في قلب المدينة القديمة، وقواعد الدخول بيد المؤسسة، فراجع الوضع الحالي قبل ما تروح.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Hussein_Mosque",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
       ],
       "source_urls": [
-        "https://www.cairo.gov.eg/en/culture/cairo-history/mosques-and-churches/cairo-mosques/"
+        "https://en.wikipedia.org/wiki/Al-Hussein_Mosque",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "The square and the gates",
+            "ar": "الميدان والبوابات"
+          },
+          "text": {
+            "en": "Read the square before the facade. The mosque faces Midan al-Hussein, and the Arabic reference records three gates built of white marble opening onto the Khan el-Khalili side plus a fourth beside the dome known as Bab al-Akhdar, the Green Door. The square is where the market's edge, the mosque and the road to al-Azhar meet, and the crowd on it tells you more about how the building is used than any interior does: this is a place people come to on purpose, not a stop on a walk.",
+            "ar": "اقرا الميدان قبل الواجهة. الجامع بيواجه ميدان الحسين، والمرجع العربي بيسجل تلات بوابات من رخام أبيض بتفتح على ناحية خان الخليلي وبوابة رابعة جنب القبة معروفة بالباب الأخضر. والميدان هو ملتقى حرف السوق والجامع والطريق للأزهر، والزحمة عليه بتقولك عن استخدام المبنى أكتر من أي حاجة من جوه: ده مكان الناس بتيجي له بقصد، مش محطة في مشية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Hussein_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+          ]
+        },
+        {
+          "name": {
+            "en": "The two minarets",
+            "ar": "المئذنتين"
+          },
+          "text": {
+            "en": "Two minarets from two different powers stand on this building and they are worth comparing. The Ayyubid minaret above Bab al-Akhdar was added in 1237 and carries panels of overlapping carved lines forming arabesque, which is the surviving piece of the Ayyubid mosque; the other is the cylindrical Ottoman-style minaret at the western qibli corner with two balconies and a cone, from Isma'il's 1874 rebuild. One is a thirteenth-century statement and the other a nineteenth-century one, and the English reference reads the pair as the two powers writing themselves onto the same shrine.",
+            "ar": "مئذنتين من قوتين مختلفتين واقفين على المبنى وبيستاهلوا مقارنة. مئذنة الأيوبيين فوق الباب الأخضر اتضافت سنة 1237 وعليها ألواح محفورة بخطوط متداخلة بتعمل أرابيسك، وهي القطعة الباقية من جامع الأيوبيين؛ والتانية هي المئذنة الأسطوانية العثمانية على الركن الغربي القبلي بشرفتين ومخروط، من إعادة بناء إسماعيل سنة 1874. واحدة كلام قرن تلتاشر والتانية كلام قرن تسعتاشر، والمرجع الإنجليزي بيقرا الاتنين كقوتين بيكتبوا نفسهم على نفس المقام."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Hussein_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+          ]
+        },
+        {
+          "name": {
+            "en": "The facade",
+            "ar": "الواجهة"
+          },
+          "text": {
+            "en": "The facade is Gothic Revival and it is meant to look European. The building is red stone, with tall Italian Gothic windows and a pointed language that belongs to the 1870s rather than to Cairo, and the English reference explains the choice: Ismail wanted to modernise the capital and rebuilt the shrine in the fashionable architecture of the day, which is why an Egyptian shrine in the middle of the old city looks like a church with minarets. Look at it from across the square, where the whole composition reads, rather than from the doorway.",
+            "ar": "الواجهة غوطية والمقصود بيها إنها تبان أوروبية. المبنى حجر أحمر، وشبابيك غوطية إيطالية طويلة ولغة معمارية مدببة بتاعة السبعينات من القرن التسعتاشر مش بتاعة القاهرة، والمرجع الإنجليزي بيشرح الاختيار: إسماعيل كان عايز يحدث العاصمة وبنى المقام بالعمارة الشائعة في وقته، وعشان كده مقام مصري في نص المدينة القديمة شكله كنيسة بمآذن. بصلها من الناحية التانية من الميدان، حيث التركيب كله بيتقري، مش من عند الباب."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Hussein_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+          ]
+        },
+        {
+          "name": {
+            "en": "The mihrab and the minbar",
+            "ar": "المحراب والمنبر"
+          },
+          "text": {
+            "en": "Inside, the mihrab and the minbar are the two things to find, if you are admitted. The Arabic reference records a mihrab made in 1303 AH of small pieces of coloured tile set instead of marble, which is unusual for a Cairo mosque, a wooden minbar beside it, and doors leading to the dome and to the relic room. The prayer hall is five rows of arches on marble columns, and the doors carry the inscriptions that make the building a document as much as a room.",
+            "ar": "من جوه، المحراب والمنبر هما الحاجتين اللي تدور عليهم، لو سُمح لك بالدخول. المرجع العربي بيسجل محراب اتعمل سنة 1303 هجري من قطع صغيرة قيشاني ملون مركبة بدل الرخام، وده مش شائع في جامع بالقاهرة، ومنبر خشب جنبه، وأبواب بتوصل للقبة ولأوضة المخلفات. وقاعة الصلاة خمسة صفوف عقود على أعمدة رخام، والأبواب عليها الكتابات اللي بتخلي المبنى وثيقة قد ما هو أوضة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Hussein_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+          ]
+        },
+        {
+          "name": {
+            "en": "The relic room",
+            "ar": "أوضة المخلفات"
+          },
+          "text": {
+            "en": "The relic room is a separate visit and a separate claim. It was added in 1311 AH, 1893, and is known as Bab al-Mukhallafat al-Nabawiyya al-Sharifa, holding what tradition attributes to the Prophet, a cloak, hair, kohl, a staff, a sword and a Quran copy in Kufic on deer skin; the silver and gold door on it was installed in 1986. Go in knowing what you are looking at: these are relics held by a community, and the page describes them as that rather than as objects with a verified chain of ownership.",
+            "ar": "أوضة المخلفات زيارة لوحدها ودعوى لوحدها. اتضافت سنة 1311 هجري، 1893، ومعروفة بباب المخلفات النبوية الشريفة، وفيها اللي التقاليد بتنسبه للنبي، عباءة وشعر وكحل وعصا وسيف ومصحف بالكوفي على جلد غزال؛ والباب الفضة والدهب اللي عليها اتركب سنة 1986. ادخل وانت عارف انت بتشوف إيه: دي مخلفات بيحتفظ بيها مجتمع، والصفحة بتوصفها كده مش كقطع لها سلسلة ملكية متحقق منها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Hussein_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+          ]
+        },
+        {
+          "name": {
+            "en": "Planning the visit",
+            "ar": "ترتيب الزيارة"
+          },
+          "text": {
+            "en": "Plan around prayer and around the rules of the place, and check the current position. The English reference records that non-Muslims are not allowed into the building, although it can be viewed from outside, and that is an access rule held by the institution and not by this guide; the square, the facade and the minarets are the part everyone can see. The mosque is a place of devotion first, so dress and behaviour follow the same rules as al-Azhar next door, and religious occasions fill the square and the surrounding streets.",
+            "ar": "رتب حوالين الصلاة وحوالين قواعد المكان، وراجع الوضع الحالي. المرجع الإنجليزي بيسجل إن غير المسلمين مش مسموح لهم بالدخول للمبنى، مع إنهم يقدروا يشوفوه من بره، ودي قاعدة دخول بيد المؤسسة مش بيد الدليل؛ والميدان والواجهة والمآذن هي الجزء اللي الكل بيشوفه. والجامع مكان عبادة الأول، فاللبس والسلوك بنفس قواعد الأزهر اللي جنبه، والمناسبات الدينية بتملا الميدان والشوارع اللي حواليه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Hussein_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -36674,7 +36832,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-22",
     "photos": {
       "cairo-food-koshary": {
         "file": "cairo-food-koshary",
@@ -36712,6 +36870,15 @@
           "https://www.cairo.gov.eg/en/culture/cairo-history/mosques-and-churches/cairo-mosques/"
         ]
       }
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Al-Hussein_Mosque": "Al-Hussein Mosque, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)": "مسجد الإمام الحسين بالقاهرة, Arabic Wikipedia"
+    },
+    "map": {
+      "lat": 30.04778,
+      "lon": 31.26306,
+      "source": "https://en.wikipedia.org/wiki/Al-Hussein_Mosque"
     }
   },
   "abdeen-palace": {
