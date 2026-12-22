@@ -75,3 +75,10 @@ test('every source is https and the article records its review date',()=>{
   }
   assert.equal(a.reviewedAt,'2026-12-22');
 });
+
+test('the Egyptian temple name is transliterated, not left as the word for bridge',()=>{
+  const h=a.history.ar+' '+arItems('history');
+  assert.ok(h.includes('دجسر دجسرو'),'the Arabic must carry the temple name');
+  assert.ok(!h.includes('جسر جسرو'),'جسر جسرو reads as bridge bridge, not the temple name');
+  assert.doesNotMatch(h,/سموه جسر/);
+});
