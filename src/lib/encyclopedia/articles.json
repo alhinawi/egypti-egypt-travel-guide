@@ -35752,47 +35752,215 @@
   },
   "al-azhar-mosque": {
     "history": {
-      "en": "Jawhar al-Siqilli began Al-Azhar in 970 for the Fatimid capital, and it was completed in 972. Across later periods the mosque developed into a major center of Islamic learning, with successive expansions adding to its original plan.",
-      "ar": "جوهر الصقلي بدأ بناء الأزهر سنة 970 لعاصمة الفاطميين، واكتمل سنة 972. في العصور اللي بعدها الجامع اتطور لمركز رئيسي للتعليم الإسلامي، وتوسعات متتالية زوّدت على تخطيطه الأول.",
-      "items": [],
+      "en": "The first mosque of Fatimid Cairo, begun in 970 and first prayed in on 22 June 972, and for a thousand years the centre of Sunni learning that gave the city its standing: a courtyard of Fatimid keel-shaped arches and carved stucco, Mamluk minarets from Qaytbay and al-Ghuri, and the university that became an independent institution in 1961. It is a working mosque and a working institution, so the visit is quiet and the parts that are open change.",
+      "ar": "أول جامع في القاهرة الفاطمية، بدأ سنة 970 وأول صلاة جمعة فيه كانت في 22 يونيو 972، وألف سنة وهو مركز التعليم السني اللي إدى المدينة مكانتها: صحن بعقود فاطمية على شكل السفينة وزخارف جصية محفورة، ومآذن مملوكية من قايتباي والغوري، والجامعة اللي بقت مؤسسة مستقلة سنة 1961. وهو جامع شغال ومؤسسة شغالة، فالزيارة هادية والأجزاء المفتوحة بتتغير.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Azhar_Mosque",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+      ],
       "source_urls": [
-        "https://www.cairo.gov.eg/en/culture/cairo-history/mosques-and-churches/cairo-mosques/"
-      ]
-    },
-    "see": {
-      "en": "Look for these features where current access permits.",
-      "ar": "دور على التفاصيل دي في الأجزاء المتاحة للزيارة.",
+        "https://en.wikipedia.org/wiki/Al-Azhar_Mosque",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+      ],
       "items": [
         {
           "text": {
-            "en": "The central courtyard and the arcades around it.",
-            "ar": "الصحن الرئيسي والأروقة اللي حواليه."
+            "en": "Start with where it stands and what it is inside. Al-Azhar is in the historic core of Cairo, a short walk from al-Muizz Street, the shrine of al-Hussein and Khan el-Khalili, and it is part of the Historic Cairo area UNESCO inscribed in 1979. The English reference gives the site at about 15,600 square metres with a capacity of 20,000 worshippers, which is the number to hold in your head before you go in: this is a mosque built for a congregation, not a hall to be toured, and it is still the seat of a religious institution whose imam is the Grand Imam of al-Azhar.",
+            "ar": "ابدأ بمكانه وإيه اللي هو جواه. الأزهر في قلب القاهرة التاريخية، على مشية قصيرة من شارع المعز ومقام الحسين وخان الخليلي، وهو جزء من منطقة القاهرة التاريخية اللي اليونسكو سجلتها سنة 1979. والمرجع الإنجليزي بيدي مساحة الموقع بحوالي 15,600 متر مربع وسعة 20,000 مصلي، وده الرقم اللي تشيله في دماغك قبل ما تدخل: ده جامع اتبنى لجماعة، مش قاعة بتتزار، ولسه مقر مؤسسة دينية إمامها الإمام الأكبر للأزهر."
           },
           "source_urls": [
-            "https://www.cairo.gov.eg/en/culture/cairo-history/mosques-and-churches/cairo-mosques/"
+            "https://en.wikipedia.org/wiki/Al-Azhar_Mosque",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
           ]
         },
         {
           "text": {
-            "en": "The layered architecture from successive expansions.",
-            "ar": "طبقات العمارة الناتجة عن التوسعات المتعاقبة."
+            "en": "The foundation is Fatimid and the purpose was political as much as religious. Jawhar al-Siqilli, the Fatimid general who took Egypt in 969, began the mosque on 4 April 970 while he was laying out the new capital, and it was completed in 972; the Arabic reference dates the start to Jumada al-Awwal 359 AH and the first Friday prayer to Ramadan 361 AH, which is June 972. It was built next to the older, Sunni city of Fustat as a base for Ismaili Shiism and as the congregational mosque of the new city, which was first called al-Mansuriyya and then al-Qahira.",
+            "ar": "التأسيس فاطمي والغرض كان سياسي قد ما كان ديني. جوهر الصقلي، القائد الفاطمي اللي خد مصر سنة 969، بدأ الجامع في 4 أبريل 970 وهو بيرسم العاصمة الجديدة، وخلص سنة 972؛ والمرجع العربي بيأرخ البداية بجمادى الأولى 359 هجري وأول صلاة جمعة برمضان 361 هجري، يعني يونيو 972. واتبنى جنب الفسطاط السنية الأقدم كقاعدة للمذهب الإسماعيلي وكجامع للعاصمة الجديدة، اللي اتسمت الأول المنصورية وبعدها القاهرة."
           },
           "source_urls": [
-            "https://www.cairo.gov.eg/en/culture/cairo-history/mosques-and-churches/cairo-mosques/"
+            "https://en.wikipedia.org/wiki/Al-Azhar_Mosque",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
           ]
         },
         {
           "text": {
-            "en": "Its continuing connection with religious study, without interrupting classes or prayer.",
-            "ar": "علاقته المستمرة بالدراسة الدينية، من غير تعطيل الدروس أو الصلاة."
+            "en": "The name is a theory, not a fact, and both references say so. The usual explanation is that al-Azhar is the masculine form of al-Zahra, the epithet of Fatima, the Prophet's daughter and the ancestress the Fatimids claimed, but the English reference states plainly that this is not confirmed in any Arabic source and that Western scholars have both supported and denied it. The alternative is that the name comes from what the caliphs called their palaces beside the mosque, al-Qusur al-Zahira, the Brilliant Palaces. Before either, the mosque was Jami al-Mansuriyya and then Jami al-Qahira, the mosque of Cairo.",
+            "ar": "الاسم نظرية مش حقيقة، والمرجعين بيقولوا كده. التفسير المعتاد إن الأزهر هو المذكر من الزهراء، لقب فاطمة بنت النبي والجدة اللي الفاطميين ادعوا النسب ليها، لكن المرجع الإنجليزي بيقول صريح إن ده مش مؤكد في أي مصدر عربي وإن باحثين غربيين دعموه ونفوه. والاحتمال التاني إن الاسم جاي من اللي الخلفاء سموا بيه قصورهم جنب الجامع، القصور الزاهرة. وقبل الاتنين، الجامع كان جامع المنصورية وبعدها جامع القاهرة."
           },
           "source_urls": [
-            "https://www.cairo.gov.eg/en/culture/cairo-history/mosques-and-churches/cairo-mosques/"
+            "https://en.wikipedia.org/wiki/Al-Azhar_Mosque",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The teaching began early and the numbers do not agree. The Arabic reference records the first lesson in 975, given by Ali ibn al-Numan the judge in Shia jurisprudence, and that in 988 stipends were set for the mosque's jurists with a house built for them beside it, for thirty-five men. The English reference gives 35 scholars hired in 989 in its introduction and 45 scholars hired the year before in its body, so the same page disagrees with itself and the Arabic page agrees with the lower figure. All three are carried here; the point they share is that a mosque school became a salaried institution within twenty years of the building opening.",
+            "ar": "التعليم بدأ بدري والأرقام مش متفق عليها. المرجع العربي بيسجل أول درس سنة 975، عمله علي بن النعمان القاضي في فقه الشيعة، وإنه سنة 988 اتقررت مرتبات لفقهاء الجامع واتعد دار لسكناهم جنبه، لخمسة وتلاتين راجل. والمرجع الإنجليزي بيدي 35 عالم اتوظفوا سنة 989 في مقدمته و45 عالم اتوظفوا السنة اللي قبلها في متنه، يعني نفس الصفحة بتضارب نفسها والصفحة العربية متفق مع الرقم الأقل. والتلاتة مكتوبين هنا؛ والنقطة المشتركة إن جامع اتحول لمؤسسة بمرتبات في عشرين سنة من افتتاحه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Azhar_Mosque",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "Saladin's dynasty tried to end it, and that is the hinge of the story. When Saladin overthrew the Fatimids in 1171 the mosque lost its status as the congregational mosque of Cairo, congregational prayer was banned in it, the stipends to students and teachers stopped, the Fatimid manuscripts were destroyed or dispersed, and a silver band carrying the names of the Fatimid caliphs was stripped from the mihrab. The Arabic reference gives the duration: the khutba stayed suspended for a hundred years until the Mamluk sultan Baibars restored it, and the English one dates the first sermon back to 16 January 1266, delivered from a new pulpit finished five days earlier.",
+            "ar": "دولة صلاح الدين حاولت تقفله، ودي مفصل الحكاية. لما صلاح الدين أسقط الفاطميين سنة 1171 الجامع خسر مكانته كجامع المدينة، والخطبة اتوقفت فيه، والمرتبات بتاعة الطلبة والمدرسين اتوقفت، والمخطوطات الفاطمية اتدمرت أو اتفرقت، وشريط فضة عليه أسماء الخلفاء الفاطميين اتشال من المحراب. والمرجع العربي بيدي المدة: الخطبة فضلت موقوفة مية سنة لحد ما السلطان المملوكي الظاهر بيبرس رجعها، والإنجليزي بيأرخ أول خطبة بعدها في 16 يناير 1266، اتقالت على منبر جديد خلص قبلها بخمسة أيام."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Azhar_Mosque",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Mamluks rebuilt it into what you see, and the minarets are the record. An earthquake damaged the mosque in 1302 and the amirs paid for the repairs; the Madrasa al-Aqbughawiyya was built against the north-west wall in 1309, taking part of the wall with it, and the Madrasa al-Taybarsiyya was begun in 1332 and finished in 1340 over the site of the ablution fountain. Two attempts to replace the minaret, by Barquq in 1397 and by al-Mu'ayyad in 1424, were found defective and pulled down; the minarets of Qaytbay and of Qansuh al-Ghuri still stand, and the English reference reads them as the sultans' way of writing themselves into the Cairo skyline.",
+            "ar": "المماليك بنوه من جديد للشكل اللي بتشوفه، والمآذن هي السجل. زلزال ضرب الجامع سنة 1302 والأمراء دفعوا للترميم؛ ومدرسة الأقبغاوية اتبنت على الحيطة الشمالية الغربية سنة 1309 وخدت جزء من الحيطة معاها، ومدرسة الطيبرسية ابتدت سنة 1332 وخلصت سنة 1340 على مكان الفسقية. ومحاولتين لتبديل المئذنة، واحدة من برقوق سنة 1397 وواحدة من المؤيد سنة 1424، طلعوا فيهم عيب واتهدوا؛ ومآذن قايتباي وقنصوه الغوري لسه واقفة، والمرجع الإنجليزي بيقراها كطريقة السلاطين في كتابة أسماءهم على أفق القاهرة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Azhar_Mosque",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Ottomans kept it and the eighteenth century rebuilt its entrances. After 1517 Selim I prayed there in his last week in Egypt, and the sultans who followed rarely paid for the building. The big change came from a Mamluk bey turned Janissary chief: Abd al-Rahman Katkhuda, appointed in 1749, built three gates that are still the way in, Bab al-Muzayinin, the Gate of the Barbers, where students had their heads shaved and which became the main entrance, Bab al-Sa'ayida for the Sa'idis of Upper Egypt, and Bab al-Shurba, the Soup Gate, where rice soup was served to students, and he added a prayer hall to the south that doubled the space. He was buried inside the mosque in 1776, the first person interred there since Nafissa al-Bakriyya around 1588.",
+            "ar": "العثمانيين حافظوا عليه والقرن التمنتاشر بنى مداخله من جديد. بعد 1517 سليم الأول صلى فيه في آخر أسبوع ليه في مصر، والسلاطين اللي بعده قليل ما دفعوا للبناء. والتغيير الكبير جه من بك مملوكي بقى رئيس للانكشارية: عبد الرحمن كتخدا، اللي اتعين سنة 1749، بنى تلات بوابات لسه هي المداخل، باب المزينين اللي كان الطلبة بيحلقوا بره وشعبيًا بقى المدخل الرئيسي، وباب السعايدة لأهل الصعيد، وباب الشربة اللي كان بيتقدم فيه شوربة الرز للطلبة، وضاف قاعة صلاة ناحية الجنوب ضاعفت المساحة. واتدفن جوه الجامع سنة 1776، وأول واحد يتدفن فيه من ساعة نفيسة البكرية حوالي 1588."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Azhar_Mosque",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The French occupation is the violent chapter and it happened inside the mosque. On 21 October 1798 the revolt against the French was launched from al-Azhar; Napoleon fired on the city from the Citadel aiming at the mosque, the English reference gives two to three hundred French soldiers and 6,000 Egyptian casualties, six of the ulema were executed after summary judgments, and the troops entered the mosque with their shoes on, tied horses to the mihrab and threw copies of the Quran on the floor. In 1800 a student of al-Azhar, Suleiman al-Halabi, assassinated General Kleber, and the mosque was closed and its doors bolted until the Ottoman and British arrival in August 1801.",
+            "ar": "الاحتلال الفرنسي هو الفصل العنيف وحصل جوه الجامع. في 21 أكتوبر 1798 الثورة على الفرنسيين انطلقت من الأزهر؛ ونابليون ضرب المدينة من القلعة وهو مصوب على الجامع، والمرجع الإنجليزي بيدي 200 إلى 300 قتيل فرنسي و6,000 قتيل مصري، وستة من العلماء اتنفذ فيهم الحكم بعد محاكمات سريعة، والعساكر دخلت الجامع بلبسها وربطوا الخيول في المحراب ورموا مصاحف على الأرض. وفي 1800 طالب أزهري، سليمان الحلبي، اغتال الجنرال كليبر، والجامع اتقفل واتبابنه فضلت مقفولة لحد ما العثمانيين والإنجليز وصلوا في أغسطس 1801."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Azhar_Mosque",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "Muhammad Ali and the modern state changed what the institution was. In 1809 he ordered the deeds of the tax-free rizqa lands, a main source of al-Azhar's income, forfeited to the state, and the revolt that followed under Umar Makram failed and Makram was exiled to Damietta. In 1930 a law split the school into three faculties, Arabic, sharia and theology, and in 1961 the university was made independent of the mosque, with secular colleges of medicine, engineering and economics added. The mosque stopped being a school, and what is left in the building is the mosque and the teaching that still happens in it.",
+            "ar": "محمد علي والدولة الحديثة غيروا إيه اللي كانت عليه المؤسسة. في 1809 أمر بمصادرة عقود أراضي الرزقة المعفاة من الضرائب، وهي مصدر أساسي لدخل الأزهر، والثورة اللي قامت بعدها بقيادة عمر مكرم فشلت ومكرم اتنفى لدمياط. وفي 1930 قانون قسم المدرسة لتلات كليات، اللغة العربية والشريعة وأصول الدين، وفي 1961 الجامعة بقت مستقلة عن الجامع، واتضافت كليات مدنية للطب والهندسة والاقتصاد. والجامع مبقاش مدرسة، واللي فاضل في المبنى هو الجامع والتدريس اللي لسه بيحصل فيه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Azhar_Mosque",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "What al-Azhar is today is an institution with a building attached, and the numbers show how big it got. The English reference calls the affiliated university the second oldest continuously run in the world after al-Qarawiyyin in Fes, and describes the mosque as alternately neglected and highly regarded across its millennium, which is the honest way to put it. Its standing in the Sunni world is why the building matters, and it is also why the visit has rules: this is a place of prayer and of classes, and the parts a visitor can walk change with the institution's programme.",
+            "ar": "الأزهر النهارده مؤسسة وراها مبنى، والأرقام بتوري كبر إيه. المرجع الإنجليزي بيسمي الجامعة التابعة تاني أقدم جامعة شغالة باستمرار في العالم بعد القرويين في فاس، وبيوصف الجامع بأنه كان بين الإهمال والتقدير العالي على مدى ألف سنة، ودي الطريقة الصادقة للكلام. ومكانته في العالم السني هي سبب أهمية المبنى، وهي كمان سبب إن للزيارة قواعد: ده مكان صلاة ودروس، والأجزاء اللي الزائر بيمشي فيها بتتغير مع برنامج المؤسسة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Azhar_Mosque",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
           ]
         }
+      ]
+    },
+    "see": {
+      "en": "The first mosque of Fatimid Cairo, on the edge of the historic core near al-Hussein and Khan el-Khalili: a courtyard of Fatimid keel-shaped arches and carved stucco, Mamluk minarets from Qaytbay and al-Ghuri, the gates of Katkhuda, and a prayer hall that has been rebuilt by every dynasty since. It is a working mosque and the seat of a university, so the visit is quiet and the open parts change; check the current position before you go.",
+      "ar": "أول جامع في القاهرة الفاطمية، على حرف القاهرة التاريخية جنب الحسين وخان الخليلي: صحن بعقود فاطمية على شكل السفينة وزخارف جصية، ومآذن مملوكية من قايتباي والغوري، وبوابات كتخدا، وقاعة صلاة كل دولة بنتها من جديد. وهو جامع شغال ومقر جامعة، فالزيارة هادية والأجزاء المفتوحة بتتغير؛ راجع الوضع الحالي قبل ما تروح.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Azhar_Mosque",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
       ],
       "source_urls": [
-        "https://www.cairo.gov.eg/en/culture/cairo-history/mosques-and-churches/cairo-mosques/"
+        "https://en.wikipedia.org/wiki/Al-Azhar_Mosque",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "The courtyard and its arches",
+            "ar": "الصحن وعقوده"
+          },
+          "text": {
+            "en": "Stand in the courtyard and read the two dates that made it. The keel-shaped arches and the carved stucco around the sahn are the work of the Fatimid caliph al-Hafiz, whose refurbishment of 1138 is what the courtyard still looks like, and the dome over the entrance to the prayer hall comes from the same campaign. Everything above the arcades is later: the minarets are Mamluk, and the gates you came through are Ottoman. That vertical order, Fatimid at eye level and Mamluk overhead, is the fastest way to read a thousand years in one look.",
+            "ar": "قف في الصحن واقرا التاريخين اللي عملوه. العقود على شكل السفينة والزخارف الجصية المحفورة حوالين الصحن شغل الخليفة الفاطمي الحافظ، وتجديده سنة 1138 هو اللي الصحن لسه شكله، والقبة اللي فوق مدخل قاعة الصلاة من نفس الحملة. وكل اللي فوق الأروقة جاي بعد كده: المآذن مملوكية، والبوابات اللي دخلت منها عثمانية. والترتيب الرأسي ده، فاطمي على مستوى العين ومملوكي فوق، أسرع طريقة تقرا بيها ألف سنة في نظرة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Azhar_Mosque",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+          ]
+        },
+        {
+          "name": {
+            "en": "The minarets",
+            "ar": "المآذن"
+          },
+          "text": {
+            "en": "The minarets are three sultans talking to each other across the roof. Qaytbay's minaret and the double-finial minaret of Qansuh al-Ghuri are the two you can tell apart from the courtyard, with the minaret of Aqbugha behind the dome; the English reference lists them left to right as al-Ghuri's, Qaytbay's and Aqbugha's, and reads the whole habit of building them as a Mamluk sultan's way of marking his reign on the city. Two earlier attempts, Barquq's in 1397 and al-Mu'ayyad's in 1424, were pulled down as defective, so what stands is the survivors of a competition.",
+            "ar": "المآذن تلات سلاطين بيتكلموا مع بعض فوق السطح. مئذنة قايتباي ومئذنة قنصوه الغوري المزدوجة القمة هما اللي تعرف تفرقهم من الصحن، ومئذنة أقبغا ورا القبة؛ والمرجع الإنجليزي بيسردهم من الشمال لليمين الغوري وقايتباي وأقبغا، وبيقرا عادة بنائهم كلها كطريقة سلطان مملوكي بيعلّم بيها عهده على المدينة. ومحاولتين أقدم، بتاعة برقوق 1397 والمؤيد 1424، اتهدوا لعيب فيهم، فاللي واقف هو اللي نجا من المنافسة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Azhar_Mosque",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+          ]
+        },
+        {
+          "name": {
+            "en": "The gates",
+            "ar": "البوابات"
+          },
+          "text": {
+            "en": "Walk in through the gates, because they are the eighteenth century's contribution and they are where the life of the mosque happened. Bab al-Muzayinin, the Gate of the Barbers, is the main entrance and takes its name from the students who had their heads shaved outside it; Bab al-Sa'ayida was for the Sa'idis of Upper Egypt, and Bab al-Shurba is the Soup Gate, where rice soup was handed out to students. The Gate of Sultan Qaytbay at the end of the fifteenth century is the other one to find, and the difference between a Mamluk gate and Katkhuda's three is a good measure of how the building kept being edited.",
+            "ar": "ادخل من البوابات، لأنها مساهمة القرن التمنتاشر وهي المكان اللي فيه حياة الجامع. باب المزينين هو المدخل الرئيسي واسمه من الطلبة اللي كانوا بيحلقوا بره؛ وباب السعايدة كان لأهل الصعيد، وباب الشربة هو بوابة الشوربة اللي كانت بتتوزع منها شوربة الرز على الطلبة. وبوابة السلطان قايتباي في آخر القرن الخمستاشر هي التانية اللي تدور عليها، والفرق بين بوابة مملوكية وتلات بوابات كتخدا مقياس كويس لإزاي المبنى فضل بيتعدل."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Azhar_Mosque",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+          ]
+        },
+        {
+          "name": {
+            "en": "The prayer hall",
+            "ar": "قاعة الصلاة"
+          },
+          "text": {
+            "en": "The prayer hall is the part that asks for quiet and gives the most. The mihrab and the minbar are the two things to look at, and the English reference records a wooden mihrab of 1125 with a dedicatory inscription and inset carved panels that survives from the Fatimid period, which is older than the courtyard's arches. The hall has been rebuilt and extended by nearly every ruler since, so what you see is a palimpsest rather than a Fatimid room; the point of standing in it is that a thousand years of patronage all aimed at this wall.",
+            "ar": "قاعة الصلاة هي الجزء اللي بيطلب هدوء وبيدي أكتر. المحراب والمنبر هما الحاجتين اللي تبص عليهم، والمرجع الإنجليزي بيسجل محراب خشب سنة 1125 عليه كتابة إهداء وألواح محفورة مركبة، باقي من العهد الفاطمي، وأقدم من عقود الصحن. والقاعة اتبنت واتوسعت على إيد كل حاكم تقريباً من بعدها، فاللي بتشوفه طبقات مش أوضة فاطمية؛ ومعنى إنك تقف فيها إن ألف سنة من الرعاية كلها كانت مصوبة على الحيطة دي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Azhar_Mosque",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+          ]
+        },
+        {
+          "name": {
+            "en": "The riwaqs and the students",
+            "ar": "الأروقة والطلبة"
+          },
+          "text": {
+            "en": "The riwaqs are where the students lived and the reason the mosque became a university. Al-Azhar housed its students in arcades organised by nationality and school of law, with six years of study for the average degree, and the English reference records the Riwaq al-Abbasi, a three-storey arcade in neo-Mamluk style built along the south-western corner and finished in 1901 under Abbas Hilmi II. When you see students sitting in circles in the arcades, that is the institution's oldest function still running, and the reason to walk around them rather than through them.",
+            "ar": "الأروقة هي اللي كان الطلبة ساكنين فيها وسبب إن الجامع بقى جامعة. الأزهر كان بيأوي طلبته في أروقة متظمة حسب الجنسية والمذهب، ومدة الدراسة للشهادة العادية ست سنين، والمرجع الإنجليزي بيسجل رواق العباسي، وهو رواق تلات أدوار على الطراز المملوكي الجديد اتبنى على الركن الجنوبي الغربي وخلص سنة 1901 في عهد عباس حلمي التاني. ولما تشوف طلبة قاعدين في حلقات في الأروقة، دي أقدم وظيفة في المؤسسة ولسه شغالة، وهي سبب إنك تلف حواليهم مش تعدي في وسطهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Azhar_Mosque",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+          ]
+        },
+        {
+          "name": {
+            "en": "Planning the visit",
+            "ar": "ترتيب الزيارة"
+          },
+          "text": {
+            "en": "Plan the visit around prayer and around classes, and check the current position. This is a working mosque and the seat of the Grand Imam, so the quiet is not atmosphere and the arcades are not a courtyard to cross loudly; women are asked to cover, shoes come off, and a hall in use is not a hall to photograph. The mosque sits between al-Hussein and Khan el-Khalili, and this guide has separate pages for both, so the sensible day is one walk that takes in all three rather than three separate trips.",
+            "ar": "رتب الزيارة حوالين الصلاة وحوالين الدروس، وراجع الوضع الحالي. ده جامع شغال ومقر الإمام الأكبر، فالسكوت مش جو والحواري مش صحن تعديه بصوت عالي؛ والستات بيطلب منهم التغطية، والجزمة بتتشال، وقاعة مستخدمة مش قاعة للتصوير. والجامع بين الحسين وخان الخليلي، والدليل فيه صفحات لوحدهم للاتنين، فاليوم المنطقي مشية واحدة تشمل التلاتة بدل تلات مشاوير."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Azhar_Mosque",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -36104,7 +36272,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-22",
     "photos": {
       "cairo-food-koshary": {
         "file": "cairo-food-koshary",
@@ -36142,6 +36310,15 @@
           "https://www.cairo.gov.eg/en/culture/cairo-history/mosques-and-churches/cairo-mosques/"
         ]
       }
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Al-Azhar_Mosque": "Al-Azhar Mosque, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1": "الجامع الأزهر, Arabic Wikipedia"
+    },
+    "map": {
+      "lat": 30.045709,
+      "lon": 31.262683,
+      "source": "https://en.wikipedia.org/wiki/Al-Azhar_Mosque"
     }
   },
   "al-hussein-mosque": {
