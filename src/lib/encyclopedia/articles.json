@@ -1,91 +1,215 @@
 {
   "khan-el-khalili": {
     "history": {
-      "en": "Almost nothing of the building behind this bazaar's name still stands.",
-      "ar": "المبني اللي ورا اسم السوق ده تقريبًا ما بقى منه حاجة.",
+      "en": "A market district in the historic centre of Cairo, named after one Mamluk amir's fourteenth-century khan and now meaning the whole bazaar between al-Muizz Street, al-Muski Street and the shrine of al-Hussein. The building that gave it the name is gone, replaced twice over, and what survives is a street pattern of Mamluk and Ottoman commercial buildings with shops in them, inside a neighbourhood where people still live and shop.",
+      "ar": "حي سوق في وسط القاهرة القديمة، واخد اسمه من خان بناه أمير مملوكي في القرن الرابع عشر، وبقى النهارده يعني السوق كله بين شارع المعز وشارع الموسكي ومقام الحسين. والمبنى اللي إداه الاسم مش موجود، واتبدل مرتين، واللي فاضل هو تخطيط شوارع فيه مباني تجارية مملوكية وعثمانية وفيها دكاكين، جوه حي الناس لسه عايشة فيه وبتتسوق منه.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Khan_el-Khalili",
+        "https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Khan_el-Khalili",
+        "https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A"
+      ],
       "items": [
         {
           "text": {
-            "en": "The market takes its name from Amir Jaharkas al-Khalili, who established a khan, or merchants’ lodging and trading complex, here in the late 14th century under the Mamluks. The Egyptian government’s Hekayet Sharee history dates it to 1382.",
-            "ar": "السوق واخد اسمه من الأمير جهاركس الخليلي، اللي بنى هنا خان لإقامة التجار والتجارة في أواخر القرن الرابع عشر وقت المماليك. مشروع «حكاية شارع» الحكومي بيؤرّخ بناءه بسنة 1382."
+            "en": "Start with the boundaries, because the name has moved. Khan el-Khalili proper is bounded by al-Muizz Street on the west, al-Muski Street on the south and the mosque and shrine of al-Hussein on the east, with a northern edge that is not clear even in the references; in practice the bazaar spreads past those lines into the surrounding district and is part of Historic Cairo, inscribed by UNESCO in 1979. This is a working neighbourhood in the middle of the old city, not a museum street: the goldsmiths' souq next door is still where people buy, and the lanes are the same lanes the residents use.",
+            "ar": "ابدأ بالحدود، لأن الاسم نفسه اتحرك. خان الخليلي بالمعنى الدقيق محدود بشارع المعز من الغرب وشارع الموسكي من الجنوب وجامع ومقام الحسين من الشرق، وحدّه الشمالي مش واضح حتى في المراجع؛ وفي الواقع السوق بيمتد بره الخطوط دي في الحي اللي حواليه وهو جزء من القاهرة التاريخية اللي اليونسكو سجلتها سنة 1979. وده حي شغال في نص المدينة القديمة، مش شارع متحف: سوق الصاغة اللي جنبه لسه مكان الناس بتشتري منه، والحواري هي نفس الحواري اللي السكان بيمشوا فيها."
           },
-          "source_ids": [
-            "history",
-            "mwnf"
-          ],
           "source_urls": [
-            "http://streetstory.gov.eg/%d8%a7%d8%b3%d9%85%d8%a7%d8%a1-%d8%a7%d9%84%d8%b4%d9%88%d8%a7%d8%b1%d8%b9/%d8%ae%d8%a7%d9%86-%d8%a7%d9%84%d8%ae%d9%84%d9%8a%d9%84%d9%8a/",
-            "https://explore.museumwnf.org/itineraries/c-eg/i-6/si-119/m-310"
+            "https://en.wikipedia.org/wiki/Khan_el-Khalili",
+            "https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A"
           ]
         },
         {
           "text": {
-            "en": "Do not mistake today’s bazaar for an intact 14th-century building. The original khan no longer survives; Sultan al-Ghuri replaced it in 1511 with shops, warehouses, lodgings and trading buildings. Decorated gateways remain part of the historic streetscape.",
-            "ar": "السوق اللي بنشوفه النهارده مش مبنى الخان الأصلي زي ما هو. الخان القديم ما بقاش موجود؛ السلطان الغوري هدمه سنة 1511 وعمل مكانه حوانيت ومخازن وربوع ووكالات، ولسه البوابات المزخرفة جزء من شكل المنطقة التاريخي."
+            "en": "The site was royal and sacred before it was commercial. It was the southern end of the eastern Fatimid palace and the burial place of the Fatimid caliphs, a mausoleum called Turbat al-Za'faran, the Saffron Tomb; the Arabic reference records that al-Muizz li-Din Allah had brought three coffins of his ancestors from Kairouan and buried them there, and that he and his successors were buried there too. When the khan was built, the mausoleum was demolished and the tombs were moved: the English reference records that al-Khalili reportedly disposed of the bones of the Fatimid royal family by throwing them into the rubbish hills east of the city, and the Arabic one records more simply that he ordered the graves moved and a market for merchants founded.",
+            "ar": "المكان كان ملكي ومقدس قبل ما يبقى تجاري. كان الطرف الجنوبي من القصر الفاطمي الشرقي ومكان دفن الخلفاء الفاطميين، مقبرة اسمها تربة الزعفران؛ والمرجع العربي بيسجل إن المعز لدين الله استحضر معاه من القيروان توابيت تلاتة من أسلافه ودفنهم هناك، وإنه وخلفاؤه اتدفنوا هناك كمان. ولما اتبنى الخان، المقبرة اتهدت والمقابر اتنقلت: المرجع الإنجليزي بيسجل إن الخليلي على ما بيقال تخلص من عظام العيلة الفاطمية برميها في تلال الزبالة شرق المدينة، والمرجع العربي بيسجل أبسط من كده، إنه أمر بنقل المقابر وتأسيس سوق للتجار."
           },
-          "source_ids": [
-            "history",
-            "mwnf"
-          ],
           "source_urls": [
-            "http://streetstory.gov.eg/%d8%a7%d8%b3%d9%85%d8%a7%d8%a1-%d8%a7%d9%84%d8%b4%d9%88%d8%a7%d8%b1%d8%b9/%d8%ae%d8%a7%d9%86-%d8%a7%d9%84%d8%ae%d9%84%d9%8a%d9%84%d9%8a/",
-            "https://explore.museumwnf.org/itineraries/c-eg/i-6/si-119/m-310"
+            "https://en.wikipedia.org/wiki/Khan_el-Khalili",
+            "https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "The man the market is named after was an amir of Sultan Barquq. The English reference calls him Jaharkas al-Khalili, the Master of the Stables, and places his khan in Barquq's first reign; the Arabic reference says he was one of the Mamluk amirs, from Hebron in Palestine, which is where the name al-Khalili comes from, and that he was the chief merchant of his time. What he built was a khan in the technical sense: a square building round a courtyard, shops on the lower level, storerooms and lodgings above, the same form as a wikala, which is why the words are used almost interchangeably for the buildings in this district.",
+            "ar": "الراجل اللي السوق متسمى عليه كان أمير في عهد السلطان برقوق. المرجع الإنجليزي بيسميه جهاركس الخليلي، المشرف على الاصطبلات، وبيحط خانه في عهد برقوق الأول؛ والمرجع العربي بيقول إنه كان واحد من أمراء المماليك، من الخليل في فلسطين، ومنها جاي اسم الخليلي، وإنه كان كبير التجار في عصره. واللي بناه خان بالمعنى الفني: مبنى مربع حوالين فناء، ودكاكين في الدور التحتاني، ومخازن ومساكن فوق، وهو نفس شكل الوكالة، وعشان كده الكلمتين بيتستخدموا بالتبادل على مباني الحي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Khan_el-Khalili",
+            "https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "The founding date is given four ways and all of them are carried. The Arabic reference and the government street-history project both date the khan to 1382, the year 784 AH. The English reference dates the first Khan al-Khalili to between 1382 and 1389, the span of Barquq's first reign, and places the demolition of the Fatimid mausoleum inside that span. The Arabic reference also quotes al-Maqrizi giving 1400 for the naming, which is later than either. What the sources agree on is the man, the dynasty and the century; the exact year is not settled here.",
+            "ar": "تاريخ التأسيس مكتوب بأربع طرق وكلها مكتوبة هنا. المرجع العربي ومشروع حكاية شارع الحكومي بيأرخوا الخان سنة 1382، سنة 784 هجري. والمرجع الإنجليزي بيأرخ أول خان الخليلي بين 1382 و1389، وهي مدة عهد برقوق الأول، وبيحط هدم المقبرة الفاطمية جوه المدة دي. والمرجع العربي كمان بينقل عن المقريزي إن التسمية سنة 1400، وده متأخر عن الاتنين. واللي المصادر متفقين عليه هو الراجل والدولة والقرن؛ أما السنة بالظبط فمش بتتحسم هنا."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Khan_el-Khalili",
+            "https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "Sultan al-Ghuri rebuilt the district and the khan with it, and that is why almost nothing of the first building is left. The English reference records that al-Ghuri, the last effective Mamluk sultan, demolished al-Khalili's original khan and rebuilt it in 1511; it was known for centuries as Khan al-Fisqiya, the Khan of the Fountain, and later as Wikala al-Qutn, the Cotton Wikala. The Arabic reference tells the same event with a different cause: al-Khalili was killed in Damascus, and after that the sultan removed the khan and put wikalas and shops for merchants in its place. Both are carried; the outcome is agreed, that the building in the name is gone.",
+            "ar": "السلطان قنصوه الغوري بنى الحي من جديد والخان معاه، وعشان كده مفيش حاجة تقريباً من المبنى الأول فاضلة. المرجع الإنجليزي بيسجل إن الغوري، آخر سلطان مملوكي فعلي، هد الخان الأصلي بتاع الخليلي وبناه تاني سنة 1511؛ واتعرف لقرون باسم خان الفسقية، وبعدها باسم وكالة القطن. والمرجع العربي بيحكي نفس الحدث بسبب مختلف: الخليلي اتقتل في دمشق، وبعدها السلطان شال الخان وحط مكانه وكالات ودكاكين للتجار. والاتنين مكتوبين؛ والنتيجة متفق عليها، إن المبنى اللي في الاسم مش موجود."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Khan_el-Khalili",
+            "https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "What al-Ghuri left is the part you can still walk through. He built the Suq al-Nabulsi with two monumental stone gates, and the two gates are the survivors: the western one was Bab al-Silsila and is now called Bab al-Badistan, and the eastern one, facing the entrance of the Wikala al-Qutn, was Bab al-Nuhhas and is now also called Bab al-Ghuri. The English reference reads the whole arrangement as a bedesten, the Ottoman central bazaar for precious goods with roofed streets and gates locked at night, and suggests al-Ghuri may have copied it from Ottoman cities at a moment when the Ottoman Empire was the Mamluks' main rival.",
+            "ar": "اللي الغوري سيبه هو الجزء اللي لسه تقدر تمشي فيه. بنى سوق النبليسي ببوابتين حجر كبيرتين، والبوابتين هما اللي فضلوا: الغربية كانت باب السلسلة وبقت باب البديستان، والشرقية اللي قدام مدخل وكالة القطن كانت باب النحاس وبقت تتسمى كمان باب الغوري. والمرجع الإنجليزي بيقرا الترتيب كله كبدستان، يعني السوق العثماني المركزي للبضايع الغالية بشوارع مسقوفة وبوابات بتتقفل بالليل، وبيقول إن الغوري ممكن يكون ناسخه من مدن عثمانية في وقت كانت فيه الإمبراطورية العثمانية هي المنافس الأول للمماليك."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Khan_el-Khalili",
+            "https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "The district kept being rebuilt for four centuries, and the numbers show it. By the end of the Mamluk period there were 21 khans and wikalas in the area; by the end of the eighteenth century, just before the French invasion, there were about 39. After 1517 the district became associated with Turkish merchants and the Turkish community of Cairo centred here. The Wikala of Sulayman Agha al-Silahdar, built in 1837 to replace a ruined Mamluk khan, still stands across from Bab al-Ghuri. In the twentieth century al-Muski Street was cut straight through the old fabric from al-Hussein Square to Ataba, and in the late 1930s Princess Shawikar put up about two dozen residential blocks with shops at ground level in the eastern sector, which is the part most visitors see today.",
+            "ar": "الحي فضل يتبنى من جديد أربع قرون، والأرقام بتوري ده. بنهاية العصر المملوكي كان في المنطقة 21 خان ووكالة؛ وبنهاية القرن التمنتاشر، قبل الحملة الفرنسية بشوية، كان في حوالي 39. وبعد 1517 الحي ارتبط بالتجار الأتراك والجالية التركية في القاهرة اتمركز هنا. ووكالة سليمان أغا السلحدار، اللي اتبنت سنة 1837 بدل خان مملوكي مهدوم، لسه واقفة قدام باب الغوري. وفي القرن العشرين شارع الموسكي اتشق مستقيم في نسيج المدينة القديمة من ميدان الحسين لعتبة، وفي آخر التلاتينات الأميرة شويكار بنت حوالي دستة وعشرين عمارة سكنية بدكاكين على الأرضي في القطاع الشرقي، وهو الجزء اللي أغلب الزوار بيشوفوه النهارده."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Khan_el-Khalili",
+            "https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "The market you walk through is a twentieth-century layer on top of all that. The English reference describes it as shops selling souvenirs, antiques and jewellery, with the adjoining goldsmiths' souq still important for local buyers, and workshops still working in the courtyards and upper floors of the buildings and in the surrounding districts. The Arabic reference adds the texture: the brass and copper lanes, the silver and gold, the perfume and incense sellers with their oils and resins, the papier mache and amulets, and the bargaining, which it describes as a craft inherited from the grandfathers rather than a negotiation over a price.",
+            "ar": "السوق اللي بتمشي فيه طبقة من القرن العشرين فوق كل ده. المرجع الإنجليزي بيوصفه بمحلات بتبيع تذكارات وتحف ومجوهرات، وسوق الصاغة الملزوق بيه لسه مهم للمشترين المحليين، وورش لسه شغالة في الأفنية والأدوار العليا وفي الأحياء حواليه. والمرجع العربي بيضيف الملمس: خطوط النحاس والصفر، والفضة والدهب، وبياعين العطور والبخور بزيوتهم وراتنجاتهم، والورق المزخرف والتمائم، والمساومة، اللي بيوصفها كصنعة متوارثة عن الأجداد مش مفاوضة على سعر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Khan_el-Khalili",
+            "https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "The market is also a place where things happened, and the record includes the worst of them. The English reference records a suicide attack in the market on 7 April 2005 that killed 21 people, eleven Egyptians, two French tourists, one American and seven foreigners of unidentified origin, the first in a series of attacks in Cairo that year, and a second attack on 22 February 2009 that killed a 17-year-old French girl and injured 22 people. It records both without further comment, and so does this page; what happened to visitor numbers afterwards is not claimed here.",
+            "ar": "السوق كمان مكان حصلت فيه حاجات، والسجل فيه أسوأها. المرجع الإنجليزي بيسجل هجوم انتحاري في السوق يوم 7 أبريل 2005 قتل 21 واحد، حداشر مصري وفرنسيين اتنين وأمريكاني وسبعة أجانب مش معروفين الجنسية، وكان أول سلسلة هجمات في القاهرة السنة دي، وهجوم تاني يوم 22 فبراير 2009 قتل بنت فرنسية عندها 17 سنة وجرح 22. والصفحة بتسجل الاتنين من غير تعليق، والصفحة دي كمان؛ أما اللي حصل لأعداد الزوار بعد كده فمش بيتدعي هنا."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Khan_el-Khalili",
+            "https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "The district is in the literature of the city, which is part of why it is famous. The Arabic reference records that Naguib Mahfouz wrote a novel called Khan el-Khalili set in the neighbourhood, later made into a film, and quotes his description of the long street with its square buildings, side passages, and shops for the watchmaker, the calligrapher, the tea, the carpets and the antiques. The English reference adds that Midaq Alley, his 1947 novel, is set in an alley here. That is worth knowing before you walk in: the lanes people photograph have been written about for seventy years.",
+            "ar": "الحي موجود في أدب المدينة، وده جزء من سبب شهرته. المرجع العربي بيسجل إن نجيب محفوظ كتب رواية اسمها خان الخليلي أحداثها في الحي، واتعملت فيلم بعدها، وبينقل وصفه للشارع الطويل بعماراته المربعة وممراته الجانبية ودكاكين الساعاتي والخطاط والشاي والسجاد والتحف. والمرجع الإنجليزي بيضيف إن رواية زقاق المدق سنة 1947 أحداثها في زقاق هنا. وده يستاهل تعرفه قبل ما تدخل: الحواري اللي الناس بتصورها متكتوب عنها سبعين سنة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Khan_el-Khalili",
+            "https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A"
           ]
         }
-      ],
-      "source_urls": [
-        "http://streetstory.gov.eg/%d8%a7%d8%b3%d9%85%d8%a7%d8%a1-%d8%a7%d9%84%d8%b4%d9%88%d8%a7%d8%b1%d8%b9/%d8%ae%d8%a7%d9%86-%d8%a7%d9%84%d8%ae%d9%84%d9%8a%d9%84%d9%8a/",
-        "https://explore.museumwnf.org/itineraries/c-eg/i-6/si-119/m-310"
       ]
     },
     "see": {
-      "en": "Look for the monumental gateways and vaulted shop passages, then look up at the old upper-floor façades. Explore the metalworkers, spice sellers and jewelry lanes without assuming every souvenir is locally handmade. Take a tea or coffee break around the old coffeehouses, including El Fishawy in the Al-Hussein area.",
-      "ar": "دوّر على البوابات الكبيرة وممرات المحلات اللي بسقف مقبّب، وابص فوق على واجهات الأدوار القديمة. لف على محلات شغل المعدن والتوابل والحُلي، بس ما تفترضش إن كل تذكار معمول يدوي في مصر. خد استراحة شاي أو قهوة وسط القهاوي القديمة، ومنها الفيشاوي في منطقة الحسين.",
-      "items": [
-        {
-          "text": {
-            "en": "Look for the monumental gateways and vaulted shop passages, then look up at the old upper-floor façades.",
-            "ar": "دوّر على البوابات الكبيرة وممرات المحلات اللي بسقف مقبّب، وابص فوق على واجهات الأدوار القديمة."
-          },
-          "source_ids": [
-            "mwnf"
-          ],
-          "source_urls": [
-            "https://explore.museumwnf.org/itineraries/c-eg/i-6/si-119/m-310"
-          ]
-        },
-        {
-          "text": {
-            "en": "Explore the metalworkers, spice sellers and jewelry lanes without assuming every souvenir is locally handmade.",
-            "ar": "لف على محلات شغل المعدن والتوابل والحُلي، بس ما تفترضش إن كل تذكار معمول يدوي في مصر."
-          },
-          "source_ids": [
-            "lp_market"
-          ],
-          "source_urls": [
-            "https://www.lonelyplanet.com/points-of-interest/khan-el-khalili/406432"
-          ]
-        },
-        {
-          "text": {
-            "en": "Take a tea or coffee break around the old coffeehouses, including El Fishawy in the Al-Hussein area.",
-            "ar": "خد استراحة شاي أو قهوة وسط القهاوي القديمة، ومنها الفيشاوي في منطقة الحسين."
-          },
-          "source_ids": [
-            "coffeehouse",
-            "food"
-          ],
-          "source_urls": [
-            "https://cairo.gov.eg/en/culture/cairo-history/modern-landmarks/cairo-s-famous-coffeehouses/",
-            "https://cairoscene.com/Society/Cairo-According-to-May-Elghety"
-          ]
-        }
+      "en": "A market district in the historic centre of Cairo, between al-Muizz Street, al-Muski Street and the shrine of al-Hussein: Mamluk and Ottoman commercial buildings with shops in them, the gates of Sultan al-Ghuri, the goldsmiths and copper lanes, and coffeehouses that have been there for two centuries. It is a working neighbourhood rather than a monument, so which buildings are open changes; check the current position before you go.",
+      "ar": "حي سوق في وسط القاهرة القديمة، بين شارع المعز وشارع الموسكي ومقام الحسين: مباني تجارية مملوكية وعثمانية فيها دكاكين، وبوابات السلطان الغوري، وخطوط الصاغة والنحاس، ومقاهي من قرنين. وهو حي شغال مش أثر، فالمباني المفتوحة بتتغير؛ راجع الوضع الحالي قبل ما تروح.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Khan_el-Khalili",
+        "https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A"
       ],
       "source_urls": [
-        "https://explore.museumwnf.org/itineraries/c-eg/i-6/si-119/m-310",
-        "https://www.lonelyplanet.com/points-of-interest/khan-el-khalili/406432",
-        "https://cairo.gov.eg/en/culture/cairo-history/modern-landmarks/cairo-s-famous-coffeehouses/",
-        "https://cairoscene.com/Society/Cairo-According-to-May-Elghety"
+        "https://en.wikipedia.org/wiki/Khan_el-Khalili",
+        "https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "The street pattern",
+            "ar": "تخطيط الشوارع"
+          },
+          "text": {
+            "en": "Walk the street pattern before you shop in it. The spine is al-Muizz Street, the old Qasaba, and the bazaar grew east of it when the main street ran out of room, which is why the lanes here bend and narrow instead of running straight. Look up as much as ahead: the upper floors are where the lodgings and storerooms were, and the ground floors are the shops, and that section through the building is the khan and the wikala form you are walking inside.",
+            "ar": "امشي تخطيط الشوارع قبل ما تتسوق فيه. العمود الفقري هو شارع المعز، القصبة القديمة، والسوق كبر شرقها لما الشارع الرئيسي مبقاش فيه مكان، وعشان كده الحواري هنا بتلتف وتضيق بدل ما تمشي مستقيمة. وبص لفوق قد ما تبص لقدام: الأدوار العليا هي اللي كانت المساكن والمخازن، والأرضي هو الدكاكين، والقطاع ده في المبنى هو شكل الخان والوكالة اللي انت ماشي جواه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Khan_el-Khalili",
+            "https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A"
+          ]
+        },
+        {
+          "name": {
+            "en": "The gates of al-Ghuri",
+            "ar": "بوابات الغوري"
+          },
+          "text": {
+            "en": "The gates of al-Ghuri are the one piece of monumental architecture in the market that you cannot miss. Bab al-Badistan and Bab al-Ghuri stand at the two ends of what was the Suq al-Nabulsi, and the vaulted passage between them is the bedesten idea: a covered street for valuable goods that could be closed at night. The facade and entrance of the Wikala al-Qutn, which replaced al-Khalili's own khan in 1511, are on the same street, and the Wikala al-Silahdar of 1837 stands across from Bab al-Ghuri, so one short walk gives you the Mamluk rebuild and its nineteenth-century replacement side by side.",
+            "ar": "بوابات الغوري هي القطعة المعمارية الوحيدة في السوق اللي مش ممكن تفوتها. باب البديستان وباب الغوري واقفين على طرفي اللي كان سوق النبليسي، والممر المسقوف اللي بينهم هو فكرة البدستان: شارع مغطى للبضايع الغالية يقدر يتقفل بالليل. وواجهة ومدخل وكالة القطن، اللي حلت محل خان الخليلي نفسه سنة 1511، في نفس الشارع، ووكالة السلحدار بتاعة 1837 واقفة قدام باب الغوري، فمشية قصيرة واحدة بتديك إعادة بناء المماليك وبديلها بتاع القرن التسعتاشر جنب بعض."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Khan_el-Khalili",
+            "https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A"
+          ]
+        },
+        {
+          "name": {
+            "en": "The craft lanes",
+            "ar": "خطوط الصنعة"
+          },
+          "text": {
+            "en": "The craft lanes are the reason to come with time rather than with a list. The goldsmiths' souq next door is still where Cairenes buy, the copper and brass lanes are where the hammering is, and the workshops that make what is sold here sit in courtyards and on upper floors, which is why the market looks like retail from the street and is partly a factory behind it. The English reference says plainly that many workshops still operate in the bazaar and the surrounding districts, making some of what is sold here or exporting it elsewhere.",
+            "ar": "خطوط الصنعة هي سبب إنك تيجي بوقت مش بقايمة. سوق الصاغة اللي جنبه لسه مكان القاهريين بيشتروا منه، وخطوط النحاس والصفر هي مكان الطرق، والورش اللي بتعمل اللي بيتباع هنا قاعدة في الأفنية والأدوار العليا، وعشان كده السوق من الشارع بيبان محلّات وجواه جزء مصنع. والمرجع الإنجليزي بيقول صريح إن ورش كتير لسه شغالة في السوق والأحياء حواليه، وبتعمل جزء من اللي بيتباع هنا أو بتصدره لبره."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Khan_el-Khalili",
+            "https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A"
+          ]
+        },
+        {
+          "name": {
+            "en": "The coffeehouses",
+            "ar": "المقاهي"
+          },
+          "text": {
+            "en": "The coffeehouses are part of the visit and not a rest stop. El Fishawy is the famous one, and the two references date it differently: 1769 in the Arabic one, 1773 in the English one, which is the kind of gap that comes from counting from a different event rather than from a disagreement about the place. The English reference describes the coffeehouses of the market as small, traditional, serving Arabic coffee and usually offering shisha; the Arabic one records Naguib Mahfouz among the regulars in the 1960s. Sit in one before you walk the lanes, because the market is read from a chair as much as on foot.",
+            "ar": "المقاهي جزء من الزيارة مش محطة راحة. الفيشاوي هو المشهور، والمرجعين بيأرخوه بشكل مختلف: 1769 في العربي و1773 في الإنجليزي، وده نوع فرق بيجي من العد من حدث مختلف مش من خلاف على المكان. والمرجع الإنجليزي بيوصف مقاهي السوق بأنها صغيرة وتقليدية وبتقدم قهوة عربي وبتعرض الشيشة عادة؛ والعربي بيسجل نجيب محفوظ من روادها في الستينات. اقعد في واحدة قبل ما تمشي الحواري، لأن السوق بيتقري من على كرسي قد ما بيتقري على رجلك."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Khan_el-Khalili",
+            "https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A"
+          ]
+        },
+        {
+          "name": {
+            "en": "The edges of the district",
+            "ar": "حواف الحي"
+          },
+          "text": {
+            "en": "The edges of the district are three other places worth planning around. The mosque and shrine of al-Hussein close the eastern side at Midan al-Hussein, al-Azhar Mosque and its university are a short walk to the north-east, and the monumental stretch of Bayn al-Qasrayn is just north-west along al-Muizz Street. This guide has separate pages for al-Hussein, al-Azhar and al-Muizz Street, and they are the right place to read those buildings; this page is the market that sits between them.",
+            "ar": "حواف الحي تلات أماكن تانية تستاهل ترتب عليها. جامع ومقام الحسين بيقفلوا الناحية الشرقية عند ميدان الحسين، وجامع الأزهر وجامعته على مشية قصيرة شمال شرق، وامتداد بين القصرين الأثري شمال غرب على شارع المعز. والدليل فيه صفحات لوحدها للحسين والأزهر وشارع المعز، وهي المكان الصح تقرا فيه المباني دي؛ والصفحة دي هي السوق اللي قاعد بينهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Khan_el-Khalili",
+            "https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A"
+          ]
+        },
+        {
+          "name": {
+            "en": "Planning the visit",
+            "ar": "ترتيب الزيارة"
+          },
+          "text": {
+            "en": "Plan it as a walk in a living neighbourhood and check the current position. The lanes are narrow, the paving is uneven, and the market shares its streets with residents and with deliveries, so the pace is slower than the map suggests; the historic buildings in the district open and close on their own schedules, and a wikala under restoration is a closed door. This is the old city at its busiest, and the guide keeps its buying advice and its bargaining notes on separate sections of this page rather than mixing them into the history.",
+            "ar": "خططها مشية في حي شغال وراجع الوضع الحالي. الحواري ضيقة والأرض مش مستوية، والسوق بيتشارك شوارعه مع السكان ومع العربيات، فالسرعة أبطأ من الخريطة؛ والمباني التاريخية في الحي بتفتح وتقفل بمواعيدها، ووكالة تحت الترميم يبقى باب مقفول. دي المدينة القديمة في أزحم حالاتها، والدليل بيحط نصايح الشراء والمساومة في أقسام لوحدها في الصفحة دي بدل ما يخلطهم بالحكاية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Khan_el-Khalili",
+            "https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -801,29 +925,15 @@
       }
     },
     "sourceLabels": {
-      "https://www.cairo.gov.eg/en/tourism/tourism-destinations/cultural/khan-al-khalili/": "Cairo Governorate",
-      "http://streetstory.gov.eg/%d8%a7%d8%b3%d9%85%d8%a7%d8%a1-%d8%a7%d9%84%d8%b4%d9%88%d8%a7%d8%b1%d8%b9/%d8%ae%d8%a7%d9%86-%d8%a7%d9%84%d8%ae%d9%84%d9%8a%d9%84%d9%8a/": "Hekayet Sharee, Egyptian government heritage project",
-      "https://explore.museumwnf.org/itineraries/c-eg/i-6/si-119/m-310": "Museum With No Frontiers",
-      "https://www.lonelyplanet.com/points-of-interest/khan-el-khalili/406432": "Lonely Planet",
-      "https://www.lonelyplanet.com/articles/things-to-know-before-traveling-to-egypt": "Lonely Planet",
-      "https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security": "UK FCDO",
-      "https://artsandculture.google.com/asset/a-walk-through-cairo-s-khan-al-khalili-bazaar/kwGMyJb-ccBRwQ?hl=en": "RAWI Publishing / Google Arts & Culture",
-      "https://www.youtube.com/watch?v=xW75h9XP934": "Rawi Publishing Egypt",
-      "https://support.google.com/youtube/answer/171780": "YouTube Help",
-      "https://www.nodc.noaa.gov/archive/arc0216/0253808/1.1/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/CairoAP_62366.csv": "NOAA archive / WMO normals supplied for Egypt",
-      "https://www.timeanddate.com/weather/egypt/cairo": "timeanddate / CustomWeather",
-      "https://www.archnet.org/sites/2385": "Archnet",
-      "https://trcleiden.nl/trc-digital-exhibition/index.php/appliques-from-the-street-of-the-tentmakers-cairo-egypt/item/100-street-of-the-tentmakers": "Textile Research Centre, Leiden",
-      "https://cairoscene.com/Society/Cairo-According-to-May-Elghety": "CairoScene",
-      "https://www.cairo360.com/article/cafes/naguib-mahfouz-cafe-quiet-oasis-in-khan-el-khalili/": "Cairo360",
-      "https://www.elmenus.com/cairo/naguib-mahfouz-2pla": "elmenus",
-      "https://cairo.gov.eg/en/culture/cairo-history/modern-landmarks/cairo-s-famous-coffeehouses/": "Cairo Governorate",
-      "https://www.wikidata.org/wiki/Q1061621": "Wikidata",
-      "https://www.wikidata.org/wiki/Q2279688": "Wikidata",
-      "https://www.wikidata.org/wiki/Q312342": "Wikidata",
-      "https://www.wikidata.org/wiki/Q4119402": "Wikidata"
+      "https://en.wikipedia.org/wiki/Khan_el-Khalili": "Khan el-Khalili, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A": "خان الخليلي, Arabic Wikipedia"
     },
-    "reviewedAt": "2026-11-15"
+    "reviewedAt": "2026-12-22",
+    "map": {
+      "lat": 30.0475,
+      "lon": 31.26222,
+      "source": "https://en.wikipedia.org/wiki/Khan_el-Khalili"
+    }
   },
   "egyptian-museum": {
     "see": {
