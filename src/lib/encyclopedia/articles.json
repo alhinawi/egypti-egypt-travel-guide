@@ -2417,39 +2417,101 @@
   },
   "giza-pyramids": {
     "see": {
-      "en": "Treat the plateau as a landscape of connected monuments, not only a single pyramid photo stop.",
-      "ar": "اتعامل مع الهضبة كمنطقة آثار مترابطة، مش مجرد وقفة صورة قدام هرم.",
-      "items": [
-        {
-          "text": {
-            "en": "The three main pyramids, with their very different sizes and surviving details.",
-            "ar": "الأهرامات الرئيسية التلاتة، مع اختلاف أحجامها والتفاصيل اللي باقية منها."
-          },
-          "source_urls": [
-            "https://egymonuments.gov.eg/archaeological-sites/giza-plateau/"
-          ]
-        },
-        {
-          "text": {
-            "en": "The Great Sphinx and the surrounding temple landscape.",
-            "ar": "أبو الهول ومنطقة المعابد اللي حواليه."
-          },
-          "source_urls": [
-            "https://egymonuments.gov.eg/archaeological-sites/giza-plateau/"
-          ]
-        },
-        {
-          "text": {
-            "en": "The subsidiary pyramids, mastaba tombs and causeways described in the ministry’s site overview.",
-            "ar": "الأهرامات الفرعية ومقابر المصاطب والطرق الصاعدة المذكورة في شرح الوزارة للموقع."
-          },
-          "source_urls": [
-            "https://egymonuments.gov.eg/archaeological-sites/giza-plateau/"
-          ]
-        }
+      "en": "The Giza plateau west of Cairo: the pyramids of Khufu, Khafre and Menkaure with their temples, causeways and the pyramids of the queens, the Great Sphinx on the east side, the cemeteries of the court and the remains of the workers' town. It is a cemetery you walk through rather than three monuments you photograph, it sits inside the city rather than in open desert, and which pyramid interiors are open changes; check the current position before you go.",
+      "ar": "هضبة الجيزة غرب القاهرة: أهرامات خوفو وخفرع ومنقرع بمعابدها وطرقها الصاعدة وأهرامات الملكات، وأبو الهول على الناحية الشرقية، ومقابر البلاط وبقايا مدينة العمال. دي جبانة بتمشي فيها مش تلات آثار بتتصور جنبها، وهي جوه المدينة مش في صحرا مفتوحة، وانهي أهرامات مفتوحة من جوه بيتغير؛ راجع الوضع الحالي قبل ما تروح.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+        "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
       ],
       "source_urls": [
-        "https://egymonuments.gov.eg/archaeological-sites/giza-plateau/"
+        "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+        "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "The plateau as one plan",
+            "ar": "الهضبة كخطة واحدة"
+          },
+          "text": {
+            "en": "Read the plateau as one plan before you look at any single pyramid. The three run diagonally from north-east to south-west, each with its own valley temple down at the edge of the fields and its causeway climbing to the pyramid, and the queens' pyramids and mastabas fill the ground between them. Khafre's pyramid looks the biggest from the entrance because it stands higher on the bedrock and its sides are steeper, but it is smaller than Khufu's in both height and volume, which is the single most useful thing to know before you start comparing them.",
+            "ar": "اقرا الهضبة كخطة واحدة قبل ما تبص لأي هرم لوحده. التلاتة ماشيين بقطر من الشمال الشرقي للجنوب الغربي، ولكل واحد معبد وادي تحت عند آخر الزراعة وطريق صاعد بيطلع للهرم، وأهرامات الملكات والمصاطب مالية الأرض بينهم. وهرم خفرع بيبان الأكبر من المدخل لأنه واقف أعلى على الصخر وضلعه أميل، لكنه أصغر من بتاع خوفو في الارتفاع والحجم، ودي أنفع حاجة تعرفها قبل ما تبدأ تقارن."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+          ]
+        },
+        {
+          "name": {
+            "en": "The Great Pyramid from outside",
+            "ar": "الهرم الأكبر من بره"
+          },
+          "text": {
+            "en": "At the Great Pyramid, look at the base and the skyline rather than at the entrance. A few casing stones of the fine white Tura limestone survive at the bottom, which is the only place you can see what the whole building once looked like; the rest was stripped and the English reference says the stone may have gone into medieval building work in Cairo. The mass is about 5.5 million tonnes of limestone and 8,000 tonnes of granite, most of it quarried on the spot, and the blocks run from about a tonne to eight or more, so the scale is best read from a distance and then up close at the base course.",
+            "ar": "عند الهرم الأكبر، بص على القاعدة وأفق المبنى مش على المدخل. شوية أحجار كسوة من حجر طرة الأبيض الناعم فاضلة تحت، وهي المكان الوحيد اللي تقدر تشوف فيه الشكل اللي كان عليه المبنى كله؛ والباقي اتشال والمرجع الإنجليزي بيقول إن الحجر ممكن يكون راح في بناء في القاهرة في العصور الوسطى. والكتلة حوالي 5.5 مليون طن جيري و8,000 طن جرانيت، أغلبها اتقطع من المكان نفسه، والبلوك من حوالي طن لتمانية أو أكتر، فالحجم بيتقري من بعيد وبعدها من قريب عند المدماك الأول."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+          ]
+        },
+        {
+          "name": {
+            "en": "Khafre's pyramid and valley temple",
+            "ar": "هرم خفرع ومعبد الوادي"
+          },
+          "text": {
+            "en": "Khafre's pyramid and its valley temple are the pair to slow down for. The pyramid keeps the cap of casing stones at its apex, the one place on the plateau where you can see the original smooth finish still in place on a pyramid, and the valley temple below it is where Mariette found a group of Khafre's statues in a well in the temple floor in 1860, with more found by later excavators. The temple is also the building from which the Sphinx is closest, so the two are read together rather than as separate stops.",
+            "ar": "هرم خفرع ومعبده في الوادي هما الاتنين اللي تهدي عندهم. الهرم فاضل فيه غطاء الكسوة عند قمته، وهو المكان الوحيد على الهضبة اللي تشوف فيه التشطيب الملسا الأصلي لسه في مكانه على هرم، والمعبد اللي تحته هو اللي لقى فيه مارييت مجموعة تماثيل خفرع في بئر في أرضية المعبد سنة 1860، ولقى المنقبين بعده غيرها. والمعبد كمان هو المبنى اللي منه أبو الهول أقرب، فالاتنين بيتقروا مع بعض مش كمحطتين منفصلتين."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+          ]
+        },
+        {
+          "name": {
+            "en": "Menkaure's pyramid",
+            "ar": "هرم منقرع"
+          },
+          "text": {
+            "en": "Menkaure's pyramid is the one that shows its bones. It is the smallest of the three, completed around 2510 BC, with three queens' pyramids beside it, and it is the only one of the four major monuments on the plateau that keeps none of its polished limestone casing, so what you see is the granite courses as they were laid and the step where the casing stopped. It is also the quietest of the three, which makes it the place to look at how a pyramid is put together instead of at how big it is.",
+            "ar": "هرم منقرع هو اللي بيوري عضمه. هو الأصغر في التلاتة، وخلص حوالي 2510 قبل الميلاد، وجنبه تلات أهرامات للملكات، وهو الوحيد من الأربع آثار الكبيرة على الهضبة اللي مفاضلوش أي كسوة جيرية مصقولة، فاللي بتشوفه مداميك الجرانيت زي ما اتركبت والمستوى اللي الكسوة وقفت عنده. وهو كمان أهدى واحد في التلاتة، وده بيخليه المكان اللي تبص فيه على إزاي الهرم متبني بدل ما تبص على حجمه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+          ]
+        },
+        {
+          "name": {
+            "en": "The Sphinx",
+            "ar": "أبو الهول"
+          },
+          "text": {
+            "en": "The Sphinx is read from its enclosure, not from the car park above it. It lies on the east side of the plateau below Khafre's causeway, cut from the bedrock with the body left lower than the head, and the head is Khafre's by the consensus both references report. The New Kingdom temple of Amenhotep II to Hauron-Haremakhet stands in front of it, which is the monument's second life as a place of worship long after the pyramids were closed; go down into the enclosure to see the scale, because from above the Sphinx reads as a small object beside a large one.",
+            "ar": "أبو الهول بيتقري من حوضه، مش من الجراج اللي فوقه. واقف على الناحية الشرقية من الهضبة تحت الطريق الصاعد بتاع خفرع، ومنحوت في الصخر نفسه والجسم أوطى من الرأس، والرأس بتاع خفرع بالإجماع اللي المراجع بتنقله. ومعبد أمنحتب التاني في الدولة الحديثة لحورون-حارم آخت واقف قدامه، ودي الحياة التانية للأثر كمكان عبادة بعد ما الأهرامات اتقفلت بزمن طويل؛ وانزل الحوض تشوف الحجم، لأن من فوق أبو الهول بيتقري كحاجة صغيرة جنب حاجة كبيرة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+          ]
+        },
+        {
+          "name": {
+            "en": "Planning the visit",
+            "ar": "ترتيب الزيارة"
+          },
+          "text": {
+            "en": "Plan it as a cemetery inside a city and check the current position. The plateau is not open desert: Nazlet el-Samman sits over Khufu's valley temple and the city runs to the edge of the site, so the visit is a walk through a walled archaeological area with the traffic outside it. The site is large, shade is scarce, and which pyramid interiors are open, and how many people are let in at a time, changes with conservation work; check the current position on the day. The guide covers the Grand Egyptian Museum and Saqqara as separate pages, and both belong to different days rather than to this one.",
+            "ar": "خططها جبانة جوه مدينة وراجع الوضع الحالي. الهضبة مش صحرا مفتوحة: نزلة السمان قاعدة على معبد الوادي بتاع خوفو والمدينة واصلة لحدود الموقع، فالزيارة مشي في منطقة أثرية مسورة والعربيات بره السور. والموقع كبير والظل قليل، وانهي أهرامات مفتوحة من جوه وكام واحد بيدخلوا في المرة بيتغير مع شغل الصيانة؛ راجع الوضع الحالي في اليوم نفسه. والدليل بيغطي المتحف المصري الكبير وسقارة في صفحات لوحدهم، والاتنين أيام تانية مش اليوم ده."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+          ]
+        }
       ]
     },
     "wear": [
@@ -2609,7 +2671,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-22",
     "eat_note": {
       "ar": "أفكار لأكل مصري قبل الزيارة أو بعدها، مش منيو للمكان نفسه. مفيش مطعم أو توفر حالي متأكد منه هنا.",
       "en": "Egyptian food ideas for before or after the visit, not a claim about an on-site menu. No restaurant or current availability is asserted."
@@ -2662,30 +2724,117 @@
       }
     ],
     "history": {
-      "en": "The main Giza pyramids were built as royal tombs during the Old Kingdom’s Fourth Dynasty. Each pyramid was part of a larger funerary complex rather than an isolated structure.",
-      "ar": "أهرامات الجيزة الرئيسية اتبنت كمقابر ملكية في الأسرة الرابعة من الدولة القديمة. كل هرم كان جزء من مجموعة جنائزية أكبر، مش مبنى لوحده.",
+      "en": "The three Fourth Dynasty pyramids of Khufu, Khafre and Menkaure, the Great Sphinx, their temples, causeways and cemeteries, and the remains of the village where the workers lived, on a limestone plateau at the edge of the Western Desert about nine kilometres west of the Nile. They were built between about 2600 and 2500 BC as royal tombs, and the Great Pyramid is the only one of the Seven Wonders of the ancient world still standing.",
+      "ar": "تلات أهرامات الأسرة الرابعة لخوفو وخفرع ومنقرع، وأبو الهول، ومعابدهم وطرقهم الصاعدة ومقابرهم، وبقايا قرية العمال، على هضبة جيرية على حافة الصحرا الغربية على حوالي تسع كيلومترات غرب النيل. اتبنوا بين حوالي 2600 و2500 قبل الميلاد كمقابر ملكية، والهرم الأكبر هو الوحيد الباقي من عجائب الدنيا السبع القديمة.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+        "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+        "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+      ],
       "items": [
         {
           "text": {
-            "en": "The plateau contains the pyramids of Khufu, Khafre and Menkaure, the Great Sphinx and many associated tombs and temples.",
-            "ar": "الهضبة فيها أهرامات خوفو وخفرع ومنقرع وأبو الهول، ومقابر ومعابد مرتبطة بيهم."
+            "en": "Start with where it is, because most people arrive expecting desert and find a city. The plateau is at the edge of the Western Desert about nine kilometres west of the Nile in Giza, and about thirteen kilometres southwest of central Cairo; it is the northernmost part of the pyramid fields of Memphis, inscribed by UNESCO in 1979 across some 16,000 hectares that also take in Saqqara, Dahshur and Abusir. The living city comes right up to it: the English reference records that Khufu's valley temple is buried under the village of Nazlet el-Samman and that the causeway was largely destroyed when the village was built, and the Arabic reference records the long fight over urban encroachment and the roads and tunnels proposed beside the site.",
+            "ar": "ابدأ بالمكان، لأن أغلب الناس بتوصل متوقعة صحرا وتلاقي مدينة. الهضبة على حافة الصحرا الغربية على حوالي تسع كيلومترات غرب النيل في الجيزة، وعلى حوالي تلتاشر كيلومتر جنوب غرب وسط القاهرة؛ وهي الجزء الشمالي من حقول أهرامات ممفيس، اللي اليونسكو سجلتها سنة 1979 على مساحة حوالي 16,000 هكتار بتشمل كمان سقارة ودهشور وأبو صير. والمدينة نفسها واصلة لسور الموقع: المرجع الإنجليزي بيسجل إن معبد الوادي بتاع خوفو مدفون تحت قرية نزلة السمان وإن الطريق الصاعد اتدمر أغلبها لما القرية اتبنت، والمرجع العربي بيسجل الخلاف الطويل على الزحف العمراني والطرق والأنفاق اللي اتقترحت جنب الموقع."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/archaeological-sites/giza-plateau/"
+            "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
           ]
         },
         {
           "text": {
-            "en": "Pyramid complexes included temples and causeways used in the king’s funerary cult.",
-            "ar": "المجموعات دي كان فيها معابد وطرق صاعدة مرتبطة بالشعائر الجنائزية للملك."
+            "en": "The order of the three is a family line, and each one is a complex rather than a single building. Khufu built first, in the Fourth Dynasty, then Khafre his son, then Menkaure his grandson, all within about a century, between roughly 2600 and 2500 BC. Each king's pyramid came with a valley temple at the edge of the fields, a causeway up to a mortuary temple beside the pyramid, and smaller queens' pyramids around it, which is why the plateau reads as a planned cemetery and not as three objects. The form itself was not new: Djoser's step pyramid at Saqqara came first, and Sneferu, Khufu's father, built two experiments at Dahshur before the true pyramid shape was achieved here.",
+            "ar": "الترتيب بتاع التلاتة خط عيلة، وكل واحد مجمع مش مبنى لوحده. خوفو بنى الأول في الأسرة الرابعة، وبعده خفرع ابنه، وبعده منقرع حفيده، كلهم في حدود قرن واحد، بين حوالي 2600 و2500 قبل الميلاد. وكل ملك كان هرمه معاه معبد في الوادي عند آخر الزراعة، وطريق صاعد لمعبد جنائزي جنب الهرم، وأهرامات صغيرة للملكات حواليها، وعشان كده الهضبة بتتقري كجبانة مخططة مش كتلات حاجات. والشكل نفسه ما كانش جديد: هرم زوسر المدرج في سقارة جه الأول، وسنفرو أبو خوفو بنى تجربتين في دهشور قبل ما الشكل الهرمي الكامل يتحقق هنا."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/archaeological-sites/giza-plateau/"
+            "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The shape had a meaning before it had a size. The Arabic reference explains the pyramid as a stairway of sun rays for the king's spirit to reach Ra, tied to the creation story, and notes that the same triangular form sits on top of obelisks and on small tombs, and that the New Kingdom kings kept it even when they cut their tombs into the rock at the Valley of the Kings, in the natural pyramid of the mountain above them. Khufu named his pyramid Akhet Khufu, the Horizon of Khufu, which is a statement about where the king goes rather than about how big he was.",
+            "ar": "الشكل كان له معنى قبل ما يبقى له حجم. المرجع العربي بيشرح الهرم كسلم من أشعة الشمس تطلع بيه روح الملك لرع، مرتبط بحكاية الخلق، وبيشير إن نفس الشكل المثلث موجود فوق المسلات وعلى مقابر صغيرة، وإن ملوك الدولة الحديثة حافظوا عليه حتى لما حفروا مقابرهم في الصخر في وادي الملوك، في الهرم الطبيعي بتاع الجبل اللي فوقهم. وخوفو سما هرمه آخت خوفو، يعني أفق خوفو، وده كلام عن المكان اللي الملك بيروحه مش عن حجمه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Great Pyramid's numbers are the part the sources do not agree on, including inside one page. The Arabic text gives an original height of 146 metres, about 137 today, and a base side of 230 metres, and then the same page's UNESCO section gives the Great Pyramid at 138.8 metres, Khafre at 136.4 and Menkaure at 65.5. The English reference puts the mass at 5.5 million tonnes of limestone and 8,000 tonnes of granite, with most of the limestone quarried on site, the fine white casing from Tura across the river, and the granite for the chambers from Aswan; the Arabic reference adds that individual blocks run from about one tonne to eight or more. Both heights are carried here, and so is the disagreement about which is current.",
+            "ar": "أرقام الهرم الأكبر هي الجزء اللي المصادر مش متفقاه، حتى جوه صفحة واحدة. النص العربي بيدي ارتفاع أصلي 146 متر، وحوالي 137 دلوقتي، وضلع قاعدة 230 متر، وبعدها قسم اليونسكو في نفس الصفحة بيدي الهرم الأكبر 138.8 متر وخفرع 136.4 ومنقرع 65.5. والمرجع الإنجليزي بيحط الكتلة 5.5 مليون طن حجر جيري و8,000 طن جرانيت، وأغلب الجيري اتقطع من الموقع نفسه، والكسوة البيضا من طرة على الناحية التانية من النيل، والجرانيت بتاع الحجرات من أسوان؛ والمرجع العربي بيضيف إن البلوك الواحد من حوالي طن لتمانية أو أكتر. والارتفاعين مكتوبين هنا، ومعاهم الخلاف على أنهي واحد صح دلوقتي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The casing is the thing to look for, because almost none of it is left. The fine white Tura limestone that made the pyramids smooth was stripped over the centuries, and the English reference records that people may have taken it during the Middle Ages for building projects in Cairo. Khufu's pyramid keeps a few casing stones at its base only; Khafre's keeps a prominent cap at the apex, which is why it looks the taller of the two from below even though it is smaller in both height and volume; Menkaure's keeps none at all, which is why its granite courses show as they were laid.",
+            "ar": "الكسوة هي اللي تدور عليها، لأن مفيش منها تقريباً فاضل. الحجر الجيري الأبيض الناعم بتاع طرة اللي كان بيخلي الأهرامات ملسا اتشال على مدى قرون، والمرجع الإنجليزي بيسجل إن الناس ممكن يكونوا خدوه في العصور الوسطى لمشاريع بناء في القاهرة. وهرم خوفو فاضل فيه شوية أحجار كسوة عند القاعدة بس؛ وهرم خفرع فاضل فيه غطاء واضح عند القمة، وعشان كده بيبان أطول من التاني من تحت رغم إنه أصغر في الارتفاع والحجم؛ ومنقرع مفاضلوش ولا حاجة، وعشان كده مداميك الجرانيت بتاعته باينة زي ما اتركبت."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Sphinx is part of the same complex and its head is the one thing the references agree on. It lies on the east side of the plateau, and the consensus among Egyptologists, as both pages put it, is that the head is Khafre's. In the New Kingdom Amenhotep II dedicated a new temple to Hauron-Haremakhet and later rulers added to it, which is the earliest layer of the long religious life of the monument. Everything else about the Sphinx, when the body was carved and by whom, is argued outside the scope of these two pages, and is not settled here.",
+            "ar": "أبو الهول جزء من نفس المجمع ورأسه هي الحاجة الوحيدة اللي المراجع متفقين عليها. واقف على الناحية الشرقية من الهضبة، والإجماع بين علماء المصريات، زي ما الصفحتين بيقولوا، إن الرأس بتاع خفرع. وفي الدولة الحديثة أمنحتب التاني خصص معبد جديد لحورون-حارم آخت والحكام اللي بعده ضافوا عليه، ودي أقدم طبقة في الحياة الدينية الطويلة بتاعة التمثال. وأي حاجة تانية عن أبو الهول، امتى الجسم اتنحت ومين نحته، بتتناقش بره نطاق الصفحتين دول، ومش بتتحسم هنا."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Who built them and how has changed completely in the last thirty years, and the change is archaeological. The English reference records the 2013 find of the Wadi el-Jarf papyri, including the diary of an inspector called Merer whose team was delivering Tura limestone to Giza, which is a written record of the logistics from inside the operation. It also records Mark Lehner's excavation of the workers' town outside the wall to the southeast of the Khafre and Menkaure complexes, with communal sleeping quarters, bakeries, breweries, kitchens, a copper workshop, a hospital and a cemetery where some skeletons show injuries consistent with building-site accidents. The town dates to the middle Fourth Dynasty, roughly 2520 to 2472 BC, and the archaeology is what argues against the old slave-labour story.",
+            "ar": "اللي بنى الأهرامات وإزاي اتغيروا خالص في التلاتين سنة الأخيرة، والتغيير جاي من الحفر. المرجع الإنجليزي بيسجل اكتشاف برديات وادي الجرف سنة 2013، ومنها يوميات مفتش اسمه مرر فريقه كان بيوصل حجر طرة الجيري للجيزة، وده سجل مكتوب للوجستيات من جوه العملية. وبيسجل كمان حفر مارك لينر لمدينة العمال بره السور جنوب شرق مجمعي خفرع ومنقرع، وفيها عنابر نوم جماعية ومخابز ومصانع بيرة ومطابخ وورشة نحاس ومستشفى وجبانة فيها هياكل عظام عليها إصابات تشبه حوادث مواقع البناء. والمدينة مؤرخة بأواسط الأسرة الرابعة، حوالي 2520 إلى 2472 قبل الميلاد، والحفر هو اللي بيحارب حكاية العمالة بالسخرة القديمة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The labour numbers disagree with each other and one page disagrees with itself. Herodotus, who visited in about 450 BC, was told by priests that the Great Pyramid took 20 years and 100,000 men working in three-month shifts; the same English page, further down, reports him as saying 400,000 men over 20 years at 100,000 at a time, and the Arabic page has him at 20 years for the pyramid plus 10 more for the causeways and the underground parts. Modern estimates on the same English page run at 20,000 to 30,000 year-round workers over 20 to 27 years, and the tomb evidence it cites gives 10,000 labourers in three-month shifts over about 30 years. All of these are carried as the sources give them, because the disagreement is the honest state of the question.",
+            "ar": "أرقام العمالة متضاربة مع بعضها وصفحة واحدة بتضارب نفسها. هيرودوت، اللي زار حوالي 450 قبل الميلاد، الكهنة قالوله إن الهرم الأكبر خد 20 سنة و100 ألف راجل بيشتغلوا في ورديات تلات شهور؛ ونفس الصفحة الإنجليزية، تحت، بتنقل عنه 400 ألف راجل في 20 سنة بمية ألف في المرة، والصفحة العربية بتقول 20 سنة للهرم و10 كمان للطرق والجزء التحتاني. والتقديرات الحديثة على نفس الصفحة الإنجليزية بتدور بين 20 و30 ألف عامل على مدار السنة في 20 إلى 27 سنة، والدليل من المقابر اللي بتستشهد بيه بيدي 10 آلاف عامل في ورديات تلات شهور على حوالي 30 سنة. وكل ده مكتوب زي ما المصادر بتديه، لأن الخلاف هو الحالة الصادقة للسؤال."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The cemeteries are where the people around the king are buried, and they are the part most visits walk past. Around Khufu's pyramid the East Field holds cemetery G 7000, one of the earliest, with the tombs of his wives, sons and daughters, including his mother Hetepheres I; the West Field holds cemetery G 4000 with the mastaba of the vizier Hemiunu, the man the Arabic reference credits with building the Great Pyramid, and the mastaba of the dwarf Seneb further out. The cemeteries were expanded through the Fifth and Sixth Dynasties, so the plateau kept being used for centuries after the pyramids were closed.",
+            "ar": "المقابر هي مكان الناس اللي حوالين الملك، وهي الجزء اللي أغلب الزيارات بتعدي عليه. حوالين هرم خوفو الحقل الشرقي فيه جبانة رقم 7000، وهي من الأقدم، وفيها مقابر مراته وولاده وبناته، ومنهم أمه حتب حرس الأولى؛ والحقل الغربي فيه جبانة رقم 4000 بمصطبة الوزير هميونو، الراجل اللي المرجع العربي بينسب له بناء الهرم الأكبر، ومصطبة القزم سنب على مسافة أبعد. والمقابر اتوسعت في الأسرة الخامسة والسادسة، فالهضبة فضلت مستخدمة قرون بعد ما الأهرامات اتقفلت."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The site has been fought over in the present tense too, and that is part of its history. The Arabic reference records the warnings from Egyptian archaeologists, including a former head of the Supreme Council of Antiquities, about urban creep towards Giza and about the roads and tunnels cut or proposed beside the site; it records that a highway project started in the mid-1990s and was stopped by a presidential order after UNESCO threatened to remove the pyramids from the World Heritage list, and that a proposed tunnel south of the pyramids was refused by the Ministry of Culture and the Supreme Council while the Ministry of Housing wanted it. UNESCO inscribed the site in 1979 and the argument about what happens at its edges has not stopped since.",
+            "ar": "الموقع اتحارب عليه في الحاضر كمان، وده جزء من تاريخه. المرجع العربي بيسجل تحذيرات من أثريين مصريين، منهم رئيس سابق للمجلس الأعلى للآثار، من الزحف العمراني ناحية الجيزة ومن الطرق والأنفاق اللي اتشقت أو اتقترحت جنب الموقع؛ وبيسجل إن مشروع طريق سريع بدأ في نص التسعينات واتوقف بقرار رئاسي بعد ما اليونسكو هددت بشطب الأهرامات من قائمة التراث العالمي، وإن نفق مقترح جنوب الأهرامات رفضته وزارة الثقافة والمجلس الأعلى بينما وزارة الإسكان كانت عايزاه. واليونسكو سجلت الموقع سنة 1979 والخلاف على اللي بيحصل على حدوده ما وقفش من ساعتها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
           ]
         }
-      ],
-      "source_urls": [
-        "https://egymonuments.gov.eg/archaeological-sites/giza-plateau/"
       ]
     },
     "nearby": {
@@ -2820,6 +2969,17 @@
           "https://egymonuments.gov.eg/archaeological-sites/giza-plateau/"
         ]
       }
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Giza_pyramid_complex": "Giza pyramid complex, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9": "أهرام الجيزة, Arabic Wikipedia",
+      "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza": "Great Sphinx of Giza, English Wikipedia",
+      "https://egymonuments.gov.eg/archaeological-sites/giza-plateau/": "Ministry of Tourism and Antiquities"
+    },
+    "map": {
+      "lat": 29.97611,
+      "lon": 31.13278,
+      "source": "https://en.wikipedia.org/wiki/Giza_pyramid_complex"
     }
   },
   "saqqara": {
