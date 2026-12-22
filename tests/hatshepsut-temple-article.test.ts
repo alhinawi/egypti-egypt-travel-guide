@@ -1,9 +1,77 @@
 import{test}from'node:test';import assert from'node:assert/strict';import articles from'../src/lib/encyclopedia/articles.json';
+import{places}from'../src/lib/data';
 const a=(articles as any).hatshepsut;
 const hEn:string=a.history.en,hAr:string=a.history.ar,seeEn:string=a.see.en,seeAr:string=a.see.ar;
-test('the Hatshepsut history is four paragraphs that build the story',()=>{assert.equal(hEn.split('\n\n').length,4);assert.equal(hAr.split('\n\n').length,4);assert.ok(hEn.length>1700);assert.ok(hAr.length>1600);for(const w of['Djeser-Djeseru','Senenmut','Hapuseneb','Mentuhotep II','37 metres','Eighth Pylon'])assert.ok(hEn.includes(w),'missing '+w);assert.ok(hEn.split('\n\n')[1].includes('Punt'));assert.ok(hEn.split('\n\n')[1].includes('divine birth'));assert.ok(hEn.split('\n\n')[2].includes('Amenhotep II'));assert.ok(hEn.split('\n\n')[3].includes('Naville'))});
-test('the history keeps its unknowns as unknowns',()=>{assert.match(hEn,/architect is not settled/);assert.match(hEn,/least likely explanation/);assert.match(hAr,/مهندسه مش محسوم/);assert.match(hAr,/أقل الاحتمالات/);assert.doesNotMatch(hEn,/the architect was Senenmut\b/)});
-test('the see section carries three named terraces with their own sources',()=>{assert.equal(a.see.items.length,3);for(const i of a.see.items){assert.ok(i.name.en&&i.name.ar&&i.text.en&&i.text.ar);assert.ok(i.source_urls.length>=1);assert.ok(i.source_urls.every((s:string)=>s.startsWith('https://')))}assert.match(seeEn,/three terraces/);assert.match(a.see.items[0].text.en,/120 metres/);assert.match(a.see.items[1].text.en,/never finished/);assert.match(a.see.items[2].text.en,/Twenty-six/) });
-test('no visit logistics are claimed',()=>{const all=[hEn,seeEn,...a.see.items.map((i:any)=>i.text.en)].join(' ');assert.doesNotMatch(all,/ticket|opening hours|entrance fee|EGP|guided tour|opened to the public|price/i)});
-test('the Arabic copy is Egyptian, Latin free and tatweel free',()=>{const all=[hAr,seeAr,...a.see.items.map((i:any)=>i.text.ar+' '+i.name.ar)].join(' ');assert.doesNotMatch(all,/[A-Za-z]{2,}/);assert.ok(!all.includes('\u0640'));assert.doesNotMatch(all,/\d-\d/);for(const bad of['بغرضه','بوظيفته','في إطار','بشكل متعمد','بصورة'])assert.ok(!all.includes(bad),'calque: '+bad)});
-test('every source is https and the article records its review date',()=>{assert.ok(a.history.source_urls.every((s:string)=>s.startsWith('https://')));assert.equal(a.reviewedAt,'2026-12-07')});
+const items=(k:string)=>a[k].items.map((i:any)=>i.text.en).join(' ');
+const arItems=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ');
+
+test('the Hatshepsut history is an item list that builds the story',()=>{
+  assert.equal(a.history.items.length,11);
+  const t=(items('history')+' '+items('see')+' '+hEn).toLowerCase();
+  for(const s of['djeser-djeseru','senenmut','hapuseneb','mentuhotep ii','37 metres','eighth pylon','punt','divine birth','amenhotep ii','naville','polish centre','po cocke'.replace('po cocke','pococke'),'2050 bc','1479','1458','24.5 metres','97 feet','273.5 metres'])assert.ok(t.includes(s),'history misses '+s);
+});
+
+test('the history keeps its unknowns as unknowns',()=>{
+  const h=items('history');
+  assert.match(h,/Who designed it is not settled on the English page and is settled on the Arabic one/);
+  assert.match(h,/a personal grudge is the least likely one/);
+  assert.match(arItems('history'),/مش محسوم/);
+  assert.match(arItems('history'),/أقل الاحتمالات/);
+  assert.doesNotMatch(h,/the architect was Senenmut\b/);
+});
+
+test('the height conflict is carried from both pages',()=>{
+  const h=items('history');
+  assert.match(h,/gives the height as 24.5 metres/);
+  assert.match(h,/gives the height as 97 feet, about 30 metres/);
+  assert.match(h,/The measurements are close but the height is not/);
+});
+
+test('the see section carries six items with their own sources',()=>{
+  assert.equal(a.see.items.length,6);
+  for(const i of a.see.items){
+    assert.ok(i.name.en&&i.name.ar&&i.text.en&&i.text.ar);
+    assert.ok(i.source_urls.length>=2);
+    assert.ok(i.source_urls.every((s:string)=>s.startsWith('https://')));
+  }
+  assert.match(seeEn,/three terraces/);
+  assert.match(a.see.items[0].text.en,/120 metres/);
+  assert.match(a.see.items[1].text.en,/never finished/);
+  assert.match(a.see.items[2].text.en,/Twenty-six/);
+});
+
+test('the location relative to the living town and the west bank is stated first',()=>{
+  const h=items('history');
+  assert.match(h,/west bank of the Nile opposite Luxor/);
+  assert.match(h,/a separate day from the town and the east bank/);
+});
+
+test('no visit logistics are claimed',()=>{
+  const all=[hEn,seeEn,...a.see.items.map((i:any)=>i.text.en)].join(' ');
+  assert.doesNotMatch(all,/ticket|opening hours|entrance fee|EGP|guided tour|opened to the public|price/i);
+});
+
+test('the Arabic copy is Egyptian, Latin free and tatweel free',()=>{
+  const all=[hAr,seeAr,...a.see.items.map((i:any)=>i.text.ar+' '+i.name.ar)].join(' ');
+  assert.doesNotMatch(all,/[A-Za-z]{2,}/);
+  assert.ok(!all.includes('\u0640'));
+  assert.doesNotMatch(all,/\d-\d/);
+  assert.doesNotMatch(all,/ل\d/);
+  assert.doesNotMatch(all,/[٠-٩]/);
+  for(const bad of['بغرضه','بوظيفته','في إطار','بشكل متعمد','بصورة'])assert.ok(!all.includes(bad),'calque: '+bad);
+});
+
+test('the hero blurb matches the see lead in the catalogue',()=>{
+  const p=places.find(x=>x.id==='hatshepsut');
+  assert.ok(p);
+  assert.equal(p!.description.en,a.see.en);
+  assert.equal(p!.description.ar,a.see.ar);
+});
+
+test('every source is https and the article records its review date',()=>{
+  for(const k of['history','see']){
+    assert.ok(a[k].source_urls.every((s:string)=>s.startsWith('https://')));
+    for(const i of a[k].items)assert.ok(i.source_urls.every((s:string)=>s.startsWith('https://')));
+  }
+  assert.equal(a.reviewedAt,'2026-12-22');
+});
