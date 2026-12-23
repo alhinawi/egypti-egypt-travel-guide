@@ -40876,47 +40876,195 @@
   },
   "great-pyramid-khufu": {
     "history": {
-      "en": "Khufu’s 4th-Dynasty pyramid is the largest of the three main Giza pyramids and the last surviving monument of the ancient Seven Wonders. Built mainly of local limestone, it was once clad in fine white limestone from Tura.",
-      "ar": "هرم خوفو من الأسرة الرابعة هو أكبر الأهرامات التلاتة الرئيسية في الجيزة، والمعلم الوحيد الباقي من عجائب الدنيا السبع القديمة. اتبنى أساسًا من الحجر الجيري المحلي، وكان متكسّي بحجر جيري أبيض ناعم من طرة.",
-      "items": [],
+      "en": "The tomb of Khufu, the largest of the three pyramids at Giza and the only one of the Seven Wonders of the ancient world still standing. It was the tallest structure people had built for more than three thousand years, it was faced in white limestone that was later taken away to build Cairo, and what you see is the core of it. The attribution to Khufu is not a guess: his name is written on the blocks inside, in the gang marks of the men who built it. The numbers below are given as each reference gives them, because the two pages differ slightly.",
+      "ar": "مقبرة خوفو، أكبر الأهرامات التلاتة في الجيزة، والوحيد الباقي من عجائب الدنيا السبع القديمة. كان أطول مبنى بناه الناس لأكتر من تلات آلاف سنة، وكان متكسّي بحجر جيري أبيض اتنقل بعدها لبناء القاهرة، واللي بتشوفه هو قلبه. والنسبة لخوفو مش تخمين: اسمه مكتوب على الحجارة اللي جوه، في علامات مجموعات العمال اللي بنوه. والأرقام تحت مكتوبة زي ما كل مرجع بيديها، لأن الصفحتين بيختلفوا شوية.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1"
+      ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/the-great-pyramid/"
-      ]
-    },
-    "see": {
-      "en": "Look for these features where current access permits.",
-      "ar": "دور على التفاصيل دي في الأجزاء المتاحة للزيارة.",
+        "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1"
+      ],
       "items": [
         {
           "text": {
-            "en": "Its scale and surviving limestone core masonry.",
-            "ar": "حجمه الضخم ومداميك الحجر الجيري الباقية."
+            "en": "Put it on the plateau first. The Great Pyramid stands on the Giza plateau on the west bank of the Nile, the largest of the three main pyramids there, and it is part of the UNESCO World Heritage Site inscribed in 1979 as Memphis and its Necropolis, the pyramid fields from Giza to Dahshur. It was built as the tomb of Khufu, the second pharaoh of the Fourth Dynasty, and the complex around it was a working funerary institution for centuries rather than a single monument.",
+            "ar": "حطه على الهضبة الأول. الهرم الأكبر واقف على هضبة الجيزة على الضفة الغربية للنيل، وهو أكبر التلات أهرامات الرئيسية هناك، وجزء من موقع اليونسكو للتراث العالمي اللي اتسجل سنة 1979 باسم منف وجبانتها، حقول الأهرامات من الجيزة لدشور. واتبنى كمقبرة خوفو، تاني ملوك الأسرة الرابعة، والمجموعة اللي حواليه كانت مؤسسة جنائزية شغالة لقرون مش أثر لوحده."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/the-great-pyramid/"
+            "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1"
           ]
         },
         {
           "text": {
-            "en": "The Grand Gallery and King’s Chamber only if a separate interior visit is available and suitable for you.",
-            "ar": "البهو العظيم وحجرة الملك، لو زيارة الداخل المنفصلة متاحة ومناسبة ليك."
+            "en": "The dimensions are agreed closely and the two pages still differ, so both sets are here. The English page gives the original height as 146.6 metres, or 280 royal cubits, now 138.5 metres; a base of 230.33 metres, or 440 cubits, a volume of about 2.6 million cubic metres including an internal hillock, and a mass of six million tonnes. The Arabic page gives 146.5 metres originally and 138.75 today, a base of 230.4 metres, a mass of about 5.9 million tonnes and a volume of about 2.5 million cubic metres, with 203 courses of stone still standing after the top seven were lost. Both pages agree on 2.3 million blocks and on a slope of 51 degrees 50 minutes 40 seconds.",
+            "ar": "المقاسات متفق عليها تقريبا والصفحتين لسه بيختلفوا، فالمجموعتين مكتوبين هنا. الصفحة الإنجليزية بتدي الارتفاع الأصلي 146.6 متر، يعني 280 ذراع ملكي، ودلوقتي 138.5 متر؛ وقاعدة 230.33 متر، يعني 440 ذراع، وحجم حوالي 2.6 مليون متر مكعب شاملة تلة داخلية، وكتلة ستة مليون طن. والصفحة العربية بتدي 146.5 متر في الأصل و138.75 دلوقتي، وقاعدة 230.4 متر، وكتلة حوالي 5.9 مليون طن وحجم حوالي 2.5 مليون متر مكعب، وفاضل 203 مدماك حجر بعد ما ضاع السبعة اللي فوق. والصفحتين متفقين على 2.3 مليون بلوكة وعلى ميل 51 درجة و50 دقيقة و40 ثانية."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/the-great-pyramid/"
+            "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1"
           ]
         },
         {
           "text": {
-            "en": "The relationship with subsidiary pyramids and the wider funerary complex.",
-            "ar": "علاقته بالأهرامات الصغيرة والمجموعة الجنائزية المحيطة."
+            "en": "The name on the inside is the evidence, and it is worker writing rather than royal inscription. The English page records that the chambers carry no decoration, which was normal for tombs of the fourth dynasty, apart from work-gang graffiti that include Khufu's names; that in 1837 four relieving chambers above the King's Chamber were reached by tunnelling and found covered in red hieroglyphs naming the gangs, with Khufu spelled out more than a dozen times; and that the pyramid's ancient name was Akhet Khufu, Khufu's Horizon. It also records the Diary of Merer, found at Wadi al-Jarf in 2013, which logs white limestone from Tura arriving at the pyramid by its name Akhet Khufu.",
+            "ar": "الاسم اللي جوه هو الدليل، وهو كتابة عمال مش نقش ملكي. الصفحة الإنجليزية بتسجل إن الحجرات مفيش فيها زخرفة، وده كان طبيعي لمقابر الأسرة الرابعة، غير كتابات مجموعات العمل اللي فيها أسماء خوفو؛ وإنه سنة 1837 اتوصل بأربع حجرات تخفيف ضغط فوق حجرة الملك عن طريق حفر، واتلاقت مغطية هيروغليفية حمرا فيها أسماء المجموعات، واسم خوفو مكتوب أكتر من دستة مرات؛ وإن الاسم القديم للهرم كان آخت خوفو، أفق خوفو. وبتسجل كمان يوميات مرر، اللي اتلاقت في وادي الجرف سنة 2013، وبتسجل وصول الحجر الجيري الأبيض من طرة للهرم باسمه آخت خوفو."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/the-great-pyramid/"
+            "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "Who built it, and how, has an architect and no settled method. The English page records that Hemiunu, Khufu's vizier, is believed by some to be the architect, that the majority of the stones are only roughly dressed and were bound with mortar, that local limestone came from the plateau itself, white limestone from Tura came by boat for the casing, and granite from Aswan weighing up to 80 tonnes came for the King's Chamber structure; the Arabic page records the King's Chamber blocks at 40 to 70 tonnes, hauled to about 70 metres during construction. The English page is explicit that many hypotheses attempt to explain the techniques and there is no definite consensus.",
+            "ar": "مين بناه وإزاي، فيه معماري ومفيش طريقة محسومة. الصفحة الإنجليزية بتسجل إن حم إيونو، وزير خوفو، بيعتبره البعض معماري الهرم، وإن أغلب الحجارة مشغولة بشكل خشن ومربوطة بمونة، وإن الحجر الجيري المحلي جه من الهضبة نفسها، والحجر الأبيض من طرة جه بالمراكب للكسوة، والجرانيت من أسوان بوزن يوصل 80 طن جه لهيكل حجرة الملك؛ والصفحة العربية بتسجل بلوكات حجرة الملك بين 40 و70 طن، واترفعت لحوالي 70 متر أثناء البناء. والصفحة الإنجليزية صريحة إن فرضيات كتيرة بتحاول تفسير التقنيات ومفيش إجماع محدد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The precision is measured and the two pages give it in different units. The Arabic page records that the base was levelled to within 21 millimetres, that the deviation from true north is no more than 3 minutes 6 seconds to the west, that the four base lengths measured by Petrie in 1925 were 230.252, 230.454 and 230.391 metres with an average error of 58 millimetres, and that the perimeter-to-height ratio comes to 2 pi within 0.05 per cent, which some Egyptologists think was deliberate and others do not; the English page records Petrie's survey of 1880 to 1882 as the basis of almost all later reports. Read the numbers as the case for careful work, not as proof of a hidden code.",
+            "ar": "الدقة متقاسة والصفحتين بيدوها بوحدات مختلفة. الصفحة العربية بتسجل إن القاعدة اتسوت في حدود 21 ملليمتر، وإن الانحراف عن الشمال الحقيقي ما بيزيدش عن 3 دقايق و6 ثواني غرب، وإن أطوال القاعدة الأربعة اللي قاسها بيتري سنة 1925 كانت 230.252 و230.454 و230.391 متر بمتوسط خطأ 58 ملليمتر، وإن نسبة المحيط للارتفاع بتوصل لنسبة 2 ط في حدود 0.05 في المية، وفيه علما مصريات شايفين إن ده مقصود وتانيين لأ؛ والصفحة الإنجليزية بتسجل مسح بيتري من 1880 إلى 1882 كأساس لتقريبا كل التقارير اللي بعده. اقرا الأرقام كحجة على شغل متقن، مش كإثبات لشيفرة مخفية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The casing is gone and its removal is the reason the pyramid looks stepped. The Arabic page records that the pyramid was covered in a smooth layer of white Tura limestone, that most of it was taken and used in building Cairo, which is why the inner core and its courses are visible, and that some of the casing survives at the lowest layer; it records the small pyramidion at the top as lost, and probably of basalt or granite rather than Tura limestone. The English page records that removing the casing lowered the height from 146.6 to 138.5 metres. Look at the few smooth stones at the base and then at the rough courses above them, and the missing skin is obvious.",
+            "ar": "الكسوة راحت وإزالتها هي سبب إن الهرم شكله مدرّج. الصفحة العربية بتسجل إن الهرم كان مغطى بطبقة ملساء من حجر طرة الأبيض، وإن أغلبها اتاخد واستخدم في بناء القاهرة، وعشان كده القلب الداخلي ومداميكه ظاهرة، وإن فيه جزء من الكسوة فاضل في الطبقة السفلى؛ وبتسجل إن الهرم الصغير اللي كان فوق ضايع، وعلى الأرجح كان من البازلت أو الجرانيت مش من حجر طرة. والصفحة الإنجليزية بتسجل إن إزالة الكسوة نزّلت الارتفاع من 146.6 إلى 138.5 متر. بص على الكام حجر ملساء في القاعدة وبعدها على المداميك الخشنة اللي فوقهم، والجلد المفقود بيبان."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The medieval entry is a story the sources tell as a story, and it is why the tunnel you enter by is not the original door. The English page records that in about 820, or 832 by another reckoning on the same page, the Abbasid caliph al-Ma'mun is said to have tunnelled into the side and found the ascending passage and its chambers; that al-Masudi tells of an emerald jar of coins found inside which happened to cover the cost of the opening, and that some think the coins were planted to satisfy the workmen; that al-Maqrizi reasserts the entry and discusses the sarcophagus, noting the pyramid was a grave; and that by the late Middle Ages it had a reputation as a haunted structure. It also records the medieval alternatives to Khufu, Joseph, Nimrod and the legendary Surid ibn Salhouk.",
+            "ar": "الدخول في العصور الوسطى حكاية والمصادر بتحكيها كحكاية، وهي سبب إن النفق اللي بتدخل منه مش الباب الأصلي. الصفحة الإنجليزية بتسجل إنه حوالي 820، أو 832 بحساب تاني على نفس الصفحة، الخليفة العباسي المأمون قيل إنه حفر في جنب الهرم ولقى الممر الصاعد وحجراته؛ وإن المسعودي بيحكي عن جرة زمرد فيها عملات اتلاقت جوه وصادف إنها غطّت تكلفة الفتح، وإن فيه ناس شايفين إن العملات اتدست عشان ترضي العمال؛ وإن المقريزي أكد الدخول وناقش التابوت، وذكر إن الهرم مقبرة؛ وإنه في أواخر العصور الوسطى بقى معروف كمكان مسكون. وبتسجل كمان البدائل الوسيطة لخوفو: يوسف ونمرود والملك الأسطوري سوريد بن سلهوك."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The classical travellers are the source of most of the myths, and the page says so. The English page records Herodotus, writing in the fifth century BC more than two thousand years after the pyramid was built, reporting that 100,000 labourers worked in three-month shifts for twenty years, that a causeway almost a kilometre long was built first, and that an inscription on the outside listed what the workers ate, radishes, garlic and onions; it records that his account mixes description with erroneous reports and legends, and that many of the confusions about the monument trace back to him. It also records Diodorus Siculus, who put the workforce at 360,000 and claimed the kings were buried in secret places rather than in their pyramids.",
+            "ar": "رحالة العصور القديمة هم مصدر أغلب الحكايات، والصفحة بتقول كده. الصفحة الإنجليزية بتسجل إن هيرودوت، اللي كتب في القرن الخامس قبل الميلاد بعد بناء الهرم بأكتر من ألفين سنة، قال إن 100 ألف عامل اشتغلوا في ورديات تلات شهور لمدة عشرين سنة، وإن طريق بطول كيلومتر تقريبا اتبنى الأول، وإن نقش على البراني كان بيسجل أكل العمال: فجل وتوم وبصل؛ وبتسجل إن روايته بتخلط الوصف بتقارير غلط وأساطير، وإن كتير من اللبس حول الأثر بيرجع له. وبتسجل كمان ديودورس الصقلي، اللي قال إن العمال 360 ألف وإن الملوك اتدفنوا في أماكن سرية مش في أهراماتهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1"
           ]
         }
+      ]
+    },
+    "see": {
+      "en": "The Great Pyramid from the Giza plateau: 2.3 million blocks of local limestone with the smooth Tura casing gone, a few casing stones left at the base, the robbers' tunnel of al-Ma'mun beside the original entrance, and, if a separate interior visit is available and suits you, the Grand Gallery, the King's Chamber with its granite sarcophagus and the relieving chambers above it. Around it are the queens' pyramids, the causeway and the boat pits; the plateau is a working site, so read it from the marked paths and check the current position for anything about access.",
+      "ar": "الهرم الأكبر من هضبة الجيزة: 2.3 مليون بلوكة من الحجر الجيري المحلي والكسوة الملساء من طرة راحت، وفاضل شوية حجر كسوة في القاعدة، ونفق المأمون جنب المدخل الأصلي، ولو زيارة الداخل المنفصلة متاحة ومناسبة ليك، البهو العظيم وحجرة الملك بالتابوت الجرانيت وطوق التخفيف اللي فوقها. وحواليه أهرامات الملكات والطريق الصاعد وآبار المراكب؛ والهضبة موقع شغال، فاقراها من المسارات المعلّمة وراجع الوضع الحالي لأي حاجة عن الدخول.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1"
       ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/the-great-pyramid/"
+        "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "The outside",
+            "ar": "من بره"
+          },
+          "text": {
+            "en": "Start outside, because the outside is the evidence. The casing that made it a smooth white pyramid was stripped and used in Cairo, so what you are looking at is the core, laid in courses; the Arabic page records 203 courses still standing after the top seven were lost, with blocks around a tonne in the upper courses and two to three tonnes lower down. Walk one side and count the courses for a while, then look at the few smooth casing stones at the lowest level and see how much larger and flatter they are.",
+            "ar": "ابدأ من بره، لأن البره هو الدليل. الكسوة اللي كانت بتخليه هرم أبيض أملس اتشالت واستخدمت في القاهرة، فاللي بتبص عليه هو القلب، مرصوص مداميك؛ والصفحة العربية بتسجل 203 مدماك لسه واقفين بعد ما ضاع السبعة اللي فوق، والحجارة حوالي طن في المداميك العليا و2 إلى 3 طن تحت. امشي ناحية من النواحي وعدّ المداميك شوية، وبعدها بص على الكام حجر كسوة ملساء في أدنى مستوى وشوف قد إيه أكبر وأفرد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1"
+          ]
+        },
+        {
+          "name": {
+            "en": "The entrance",
+            "ar": "المدخل"
+          },
+          "text": {
+            "en": "The entrance you use is not the one the Egyptians made. The original entrance is in the north face, and the passage most visitors take is the tunnel attributed to al-Ma'mun, cut through the masonry to reach the ascending passage; the English page records that he is said to have found the ascending passage and its chambers that way. Look at the difference in the stonework between the cut tunnel and the dressed blocks around the original opening, because it is the clearest physical trace of the medieval chapter of the story.",
+            "ar": "المدخل اللي بتستخدمه مش اللي المصريين عملوه. المدخل الأصلي في الوش الشمالي، والممر اللي معظم الزوار بيمشوا فيه هو النفق المنسوب للمأمون، مقطوع في البناء عشان يوصل للممر الصاعد؛ والصفحة الإنجليزية بتسجل إنه قيل إنه لقى الممر الصاعد وحجراته بالطريقة دي. بص على الفرق في الشغل بين النفق المقطوع والبلوكات المشغولة حوالين الفتحة الأصلية، لأنه أوضح أثر مادي للفصل الوسيط من الحكاية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1"
+          ]
+        },
+        {
+          "name": {
+            "en": "Inside",
+            "ar": "من جوه"
+          },
+          "text": {
+            "en": "Inside, if the separate interior visit is available and suits you, the Grand Gallery is the thing to stand in. The English page records three known chambers, the lowest cut into the bedrock and left unfinished, the Queen's Chamber and the King's Chamber above ground with a granite sarcophagus still in it, and four relieving chambers found above the King's Chamber in 1837 and covered in the gang graffiti that name Khufu. The climb is steep, low in places and hot, and the interior is not for everyone, so decide before you join the queue rather than inside it.",
+            "ar": "من جوه، لو زيارة الداخل المنفصلة متاحة ومناسبة ليك، البهو العظيم هو اللي تقف فيه. الصفحة الإنجليزية بتسجل تلات حجرات معروفة، التحتانية محفورة في الصخر واتسابت مش مكتملة، وحجرة الملكة وحجرة الملك فوق الأرض وفيها تابوت جرانيت لسه موجود، وأربع حجرات تخفيف اتلاقت فوق حجرة الملك سنة 1837 ومغطية بكتابات المجموعات اللي فيها اسم خوفو. والطلعة شديدة وواطية في أماكن وحارة، والداخل مش لكل واحد، فقرر قبل ما تدخل الطابور مش وانت جواه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1"
+          ]
+        },
+        {
+          "name": {
+            "en": "The Queen's Chamber",
+            "ar": "حجرة الملكة"
+          },
+          "text": {
+            "en": "The Queen's Chamber and its shafts are the quiet puzzle of the interior. The English page records that in 1872 Waynman Dixon opened the lower pair of air shafts, closed at both ends, by chiselling holes in the walls of the Queen's Chamber, and that one of the objects found was a cedar plank later radiocarbon dated to between 3341 and 3094 BC, over five hundred years older than Khufu's reign, which is explained either by long-lived wood or by recycling. If you are inside, look at the shaft openings and think about what it means that a piece of wood in the wall is older than the king.",
+            "ar": "حجرة الملكة وأبارها هي لغز الداخل الهادي. الصفحة الإنجليزية بتسجل إنه سنة 1872 واينمان ديكسون فتح الزوج التحتاني من أبار الهوا، المسدودين من الطرفين، بحفر خروق في حيطة حجرة الملكة، وإن واحدة من الحاجات اللي اتلاقت كانت لوح خشب أرز اتأرخ بالكربون بعدها بين 3341 و3094 قبل الميلاد، أقدم من عهد خوفو بأكتر من خمسمية سنة، وده بيتفسر إما بخشب معمر أو بإعادة استخدام. لو انت جوه، بص على فتحات الأبار وفكر يعني إيه إن قطعة خشب في الحيطة أقدم من الملك."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1"
+          ]
+        },
+        {
+          "name": {
+            "en": "The complex",
+            "ar": "المجموعة"
+          },
+          "text": {
+            "en": "The complex around it is the part most people walk past on the way to the photo. The English page records two mortuary temples connected by a causeway, one near the pyramid and one near the Nile, tombs for Khufu's family and court including three smaller pyramids for his wives, an even smaller satellite pyramid, and five buried solar barques; it records that the pyramid temple was dedicated to the Sed festival, Khufu's thirtieth jubilee, and that the valley temple remains largely unexcavated. Look at the queens' pyramids on the east side and the boat pits on the south, and the pyramid stops being a single object.",
+            "ar": "المجموعة اللي حواليه هي الجزء اللي معظم الناس بتعديه في السكة للصورة. الصفحة الإنجليزية بتسجل معبدين جنائزيين موصولين بطريق صاعد، واحد جنب الهرم وواحد جنب النيل، ومقابر لعيلة خوفو وبلاطه منهم تلات أهرامات صغيرة لمراته، وهرم تابع أصغر، وخمس آبار مراكب شمسية مدفونة؛ وبتسجل إن معبد الهرم كان مخصص لعيد السد، يوبيل خوفو التلاتين، وإن معبد الوادي لسه معظمه مش محفور. بص على أهرامات الملكات في الناحية الشرقية وآبار المراكب في الجنوبية، والهرم بيبطّل حاجة واحدة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1"
+          ]
+        },
+        {
+          "name": {
+            "en": "Planning the visit",
+            "ar": "ترتيب الزيارة"
+          },
+          "text": {
+            "en": "Plan for the plateau and check the current position. The pyramid sits in a complex with the Sphinx, Khafre's pyramid and the cemeteries within a few hundred metres, the ground is uneven and the sun is hard, and interior visits are separate from the site and limited, so decide before you arrive rather than at the door; anything about access, openings or the interior is the administration's and changes, so confirm before you go. The page for the Giza pyramids covers the plateau as a whole and the Sphinx has its own page here.",
+            "ar": "خطط للهضبة وراجع الوضع الحالي. الهرم قاعد في مجموعة معاه أبو الهول وهرم خفرع والجبانات في حدود كام مية متر، والأرض مش مستوية والشمس قوية، وزيارات الداخل منفصلة عن الموقع ومحدودة، فقرر قبل ما توصل مش على الباب؛ وأي حاجة عن الدخول أو الفتح أو الداخل بيد الإدارة وبتتغير، فأكد قبل ما تروح. وصفحة أهرامات الجيزة بتغطي الهضبة كلها، وأبو الهول ليه صفحة لوحده هنا."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -41255,7 +41403,17 @@
         ]
       }
     },
-    "reviewedAt": "2026-11-15"
+    "reviewedAt": "2026-12-23",
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza": "Great Pyramid of Giza, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1": "الهرم الأكبر, Arabic Wikipedia",
+      "https://egymonuments.gov.eg/en/monuments/the-great-pyramid/": "Egyptian Ministry of Tourism and Antiquities"
+    },
+    "map": {
+      "lat": 29.97917,
+      "lon": 31.13417,
+      "source": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+    }
   },
   "khafre-pyramid": {
     "history": {
