@@ -43174,47 +43174,195 @@
   },
   "great-sphinx": {
     "history": {
-      "en": "Carved from the bedrock in the 4th Dynasty, the Great Sphinx combines a lion’s body with a royal human head. Archaeological evidence points to Khafre’s reign, and its position ties it to his valley temple and causeway. Later rulers renewed its religious importance.",
-      "ar": "أبو الهول منحوت من الصخر الأصلي في الأسرة الرابعة، وبيجمع جسم أسد ورأس إنسان ملكي. الأدلة الأثرية بتشير لعهد خفرع، وموقعه بيربطه بمعبد الوادي والطريق الصاعد بتوعه. حكام بعده جددوا أهميته الدينية.",
-      "items": [],
+      "en": "A lion with a king's head, carved out of the bedrock of the Giza plateau and facing east: 73 metres long, 20 high, the oldest monumental sculpture known in Egypt. The traditional attribution to Khafre is circumstantial and both reference pages say so, so this page carries the open question rather than a name. It has been buried, dug out, defaced, repaired with concrete and painted red, and it has been called a god, a talisman of the Nile and, for the last two centuries, a riddle; what is certain is that it is carved from the same limestone the pyramids were quarried out of.",
+      "ar": "أسد برأس ملك، منحوت من صخر هضبة الجيزة وبص على الشرق: 73 متر طول و20 متر ارتفاع، وأقدم تمثال ضخم معروف في مصر. النسبة التقليدية لخفرع ظنية، والمرجعين بيقولوا كده، فالصفحة دي بتعرض السؤال المفتوح مش اسم. اتدفن واتشال عنه الرمل واتشوه واترمم بالخرسانة واتدهن بالأحمر، واتسمى إله وحرس النيل، وبقاله قرنين لغز؛ والمؤكد إنه منحوت من نفس الحجر الجيري اللي الأهرامات اتقطعت منه.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+        "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84"
+      ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/the-great-sphinx/"
+        "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+        "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "Where it stands",
+            "ar": "مكانه"
+          },
+          "text": {
+            "en": "Start with where it stands and what it is cut from. The Sphinx is on the Giza plateau on the west bank of the Nile, facing east, carved from the limestone bedrock of the Mokattam Formation rather than built of blocks; the same bedrock was the quarry for the pyramids, and the stones cut away around the body went into a temple in front of it. It measures 73 metres from paw to tail, 20 metres from the base to the top of the head, and 19 metres across the rear haunches.",
+            "ar": "ابدأ بمكانه وبالحجر اللي اتقطع منه. أبو الهول على هضبة الجيزة على الضفة الغربية للنيل، وبص على الشرق، ومنحوت من صخر الحجر الجيري بتاع تكوين المقطم مش مبني من بلوكات؛ ونفس الصخر ده كان محجر الأهرامات، والحجر اللي اتشال من حوالين الجسم دخل في معبد قدامه. ومقاسه 73 متر من الكف للذيل، و20 متر من القاعدة لأعلى الرأس، و19 متر عند الورك الخلفي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84"
+          ]
+        },
+        {
+          "text": {
+            "en": "Nobody knows what it was called, and the names it has are all later. The English page records that the original Old Kingdom name is unknown, that in the New Kingdom it was revered as the solar deity Hor-em-akhet, Horus of the Horizon, Hellenised as Harmachis, and that Thutmose IV calls it that on his Dream Stele. The name Sphinx came in classical antiquity, about two thousand years after the statue was made, from a Greek beast with a woman's head; the medieval Arabic writers, al-Maqrizi among them, use Belhib and Balhubah, from an Egyptian name of the god Hauron, and the modern Arabic name, Abu al-Hawl, father of terror, may be a folk reinterpretation of that god's name.",
+            "ar": "محدش يعرف اسمه الأصلي، والأسماء اللي عليه كلها متأخرة. الصفحة الإنجليزية بتسجل إن الاسم الأصلي بتاع الدولة القديمة مجهول، وإنه في الدولة الحديثة اتعبد كإله شمس اسمه حور إم أخت، حورس الأفق، وباليوناني حرماخيس، وإن تحتمس الرابع بيسميه كده على لوحة الحلم. واسم سفنكس جه في العصور الكلاسيكية، بعد التمثال بحوالي ألفين سنة، من وحش يوناني برأس ست؛ ومؤرخين العصور الوسطى العرب، والمقريزي منهم، بيستخدموا بلهيب وبلهوبة، من اسم مصري للإله حورون، والاسم العربي الحديث أبو الهول، أبو الرعب، يمكن يكون إعادة تفسير شعبي لاسم الإله ده."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84"
+          ]
+        },
+        {
+          "text": {
+            "en": "The attribution to Khafre is the tradition, and the pages are honest that it is circumstantial. The English page records that the archaeological evidence suggests the statue was made between 2600 and 2500 BC for Khufu or his son Khafre, that scholars believe the face represents Khufu, Djedefre or Khafre, and that no consensus has been reached; it quotes Selim Hassan in 1949 giving the credit to Khafre, with the reservation that there is not one contemporary inscription connecting the Sphinx to him. The Arabic page records Maspero concluding in 1886 that it must be older than Khafre, Borchardt attributing it to the Middle Kingdom and comparing it to Amenemhat III, Budge placing it at the end of the archaic period, and Selim Hassan concluding it was built after Khafre's complex was finished.",
+            "ar": "النسبة لخفرع هي التقليد، والصفحتين صريحين إنها ظنية. الصفحة الإنجليزية بتسجل إن الأدلة الأثرية بتشير إن التمثال اتعمل بين 2600 و2500 قبل الميلاد لخوفو أو ابنه خفرع، وإن العلما شايفين إن الوش بيمثل خوفو أو جدف رع أو خفرع، وإن مفيش إجماع؛ وبتنقل عن سليم حسن سنة 1949 إنه يدّي الفضل لخفرع بتحفظ: إن مفيش ولا نقش معاصر واحد يربط أبو الهول بيه. والصفحة العربية بتسجل إن ماسبيرو استنتج سنة 1886 إنه لازم يكون أقدم من خفرع، وبورخاردت نسبه للدولة الوسطى وقارنه بأمنمحات التالت، وبودج حطه في آخر العصر العتيق، وسليم حسن استنتج إنه اتبنى بعد ما مجمع خفرع خلص."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84"
+          ]
+        },
+        {
+          "text": {
+            "en": "Three modern arguments move the date and all three are carried. The English page records Rainer Stadelmann, former director of the German Archaeological Institute in Cairo, reading the nemes headdress and the detached beard as Khufu's style and arguing that Khafre's causeway was built to fit a structure that already existed; Vassil Dobrev of the French institute arguing in 2004 for Djedefre, with Nigel Strudwick's published scepticism alongside; and the geologist Colin Reader arguing from water runoff and differential erosion that the Sphinx predates the quarries and may be late Predynastic or Early Dynastic. This page does not choose between them, and neither reference does.",
+            "ar": "تلات حجج حديثة بتحرك التاريخ والتلاتة مكتوبين. الصفحة الإنجليزية بتسجل إن راينر شتادلمان، المدير السابق للمعهد الأثري الألماني في القاهرة، قرا غطاء الرأس واللحية المنفصلة كطراز خوفو وقال إن طريق خفرع اتبنى عشان يناسب هيكل كان موجود أصلا؛ وفاسيل دوبريف من المعهد الفرنسي قال سنة 2004 بجدف رع، ومعاه تشكيك نايجل سترودويك المنشور؛ والجيولوجي كولين ريدر قال من جريان المية والتآكل التفاضلي إن أبو الهول أقدم من المحاجر ويمكن يرجع لأواخر عصر ما قبل الأسرات أو بدايته. والصفحة دي مش بتختار بينهم، ولا أي مرجع منهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Dream Stele is the famous evidence and it is damaged where it matters. The English page records that the necropolis was abandoned and the Sphinx buried to the shoulders, that around 1400 BC Thutmose IV dug out the front paws and put a shrine between them with the Dream Stele, a granite slab possibly cut from a lintel of one of Khafre's temples, and that the stele's text was already damaged when found; it records Thomas Young completing a damaged cartouche reading Khaf by inserting the sign for ra to make Khafre's name, and that when the stele was re-excavated in 1925 the lines referring to Khaf had flaked off and were destroyed. The Arabic page records Maspero's 1886 conclusion that the Khafre cartouche in the thirteenth line makes the Sphinx older than Khafre.",
+            "ar": "لوحة الحلم هي الدليل الشهير وهي متأكلة في المكان المهم. الصفحة الإنجليزية بتسجل إن الجبانة اتهجرت وأبو الهول اتدفن لحد كتفه، وإنه حوالي 1400 قبل الميلاد تحتمس الرابع شال الرمل من الكفوف الأمامية وحط بينها مقصورة فيها لوحة الحلم، لوح جرانيت يمكن مقطوع من عتب باب من معابد خفرع، وإن نص اللوحة كان متأكل أصلا لما اتلاقت؛ وبتسجل إن توماس يونج كمّل خرطوشة متأكلة فيها «خاف» بإدخال علامة «رع» عشان يطلع اسم خفرع، وإنه لما اللوحة اتنضفت تاني سنة 1925 السطور اللي فيها «خاف» اتقشرت واتلفت. والصفحة العربية بتسجل استنتاج ماسبيرو سنة 1886 إن خرطوشة خفرع في السطر التلاتاشر بتخلي أبو الهول أقدم من خفرع."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84"
+          ]
+        },
+        {
+          "text": {
+            "en": "Its nose is the question every visitor asks and the answer is documented, not legendary. Both pages record that the face shows marks of long rods or chisels driven in above and below the nose and then used to pry it off, and that the popular story blaming Napoleon's cannon is false because Frederic Louis Norden's drawings of 1737 already show the nose missing; the Arabic page adds that the missing nose is a metre wide. The English page records tenth-century Arab authors blaming iconoclastic attacks, others blaming the Mamluks, Ibn Qadi Shuhba naming al-Tibrizi, who died in 1384, and al-Maqrizi attributing it to the Sufi Muhammad Sa'im al-Dahr in 1378, who found peasants making offerings to the Sphinx and defaced it; al-Minufi called the 1365 crusade on Alexandria divine retribution for it. The claims are carried as claims.",
+            "ar": "أنفه هو السؤال اللي كل زائر بيسأله والإجابة موثقة مش أسطورة. الصفحتين بتسجلوا إن الوش عليه آثار قضبان طويلة أو أزاميل اتدقت فوق الأنف وتحته وبعدها اتستخدمت لخلعه، وإن الحكاية الشعبية اللي بتحمل نابليون ومدافعه غلط لأن رسومات فريدريك لويس نوردن سنة 1737 بتوري الأنف مفقود أصلا؛ والصفحة العربية بتضيف إن الأنف المفقود عرضه متر. والصفحة الإنجليزية بتسجل إن مؤلفين عرب في القرن العاشر حملوا التلف لهجمات تحطيم أيقونات، وتانيين حملوه للمماليك، وابن قاضي شهبة سمّى التبريزي اللي مات سنة 1384، والمقريزي حمّله للصوفي محمد صائم الضهر سنة 1378، اللي لقى فلاحين بيقدموا قرابين لأبو الهول فشوّهه؛ والمنوفي قال إن حملة 1365 على الإسكندرية كانت عقاب إلهي على كده. والادعاءات مكتوبة كادعاءات."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84"
+          ]
+        },
+        {
+          "text": {
+            "en": "The restorations are a history of interventions, some of them questioned. The English page records that part of the headdress fell in 1926 and that engineers added a concrete collar between headdress and neck in 1931, altering the profile, with many repairs to the stone base and the rock body in the 1980s redone in the 1990s; it records the Roman clearing of the sand under Nero, a stairway more than 12 metres wide leading down to the paws and dismantled in the 1931-32 excavations by Emile Baraize, a stela of 166 AD recording repair of the retaining walls, and Septimius Severus as the last emperor connected with the monument. It also records the medieval reading, al-Maqrizi calling it the talisman of the Nile on which the flood was believed to depend, and the Harranians seeing it as the tomb of Hermes Trismegistus.",
+            "ar": "الترميمات تاريخ تدخلات، وبعضها محل تساؤل. الصفحة الإنجليزية بتسجل إن جزء من غطاء الرأس وقع سنة 1926 وإن المهندسين ضافوا طوق خرسانة بين الغطاء والرقبة سنة 1931 وغيّر ملامحه، مع إصلاحات كتيرة للقاعدة الصخرية والجسم في التمانينات اتعملت تاني في التسعينات؛ وبتسجل تنضيف الرومان للرمل في عهد نيرون، وسلالم عرضها أكتر من 12 متر بتنزل للكفوف واتفككت في حفاير 1931 و1932 على إيد إميل باريز، ولوحة من سنة 166 ميلادي بتسجل ترميم حوائط السند، وسيبتيميوس سيفيروس كآخر إمبراطور ليه علاقة بالتمثال. وبتسجل كمان القراية الوسيطة: المقريزي سماه حرس النيل اللي الفيضان كان بيتوقف عليه في اعتقاد الناس، والحرانيين شافوه قبر هرمس تريسميجيستوس."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84"
+          ]
+        },
+        {
+          "text": {
+            "en": "The holes and tunnels are part of the object, and they were dug by treasure hunters. The English page records dead-end shafts and passages dug within and below the body by treasure hunters and tomb robbers; the Arabic page records a hole in the head, described by Johann Helffrich in 1565-66 as the way a priest got inside to make his voice seem to come from the statue, later closed with a metal cover by Baraize in 1926, Perring's Hole dug in 1837 on Howard Vyse's orders to 27 feet and damaged further when explosives were used, and the major fissure found by Mariette in 1853, two metres wide at the top of the back, shored with iron bars, limestone and cement and fitted with an iron door in 1926, with part of the nemes found among the debris when the hole was cleaned in 1978.",
+            "ar": "الثقوب والأنفاق جزء من التمثال، واللي حفرها صايدين كنوز. الصفحة الإنجليزية بتسجل آبار وممرات مسدودة اتحفرت جوه الجسم وتحته على إيد صايدين كنوز ولصوص مقابر؛ والصفحة العربية بتسجل ثقب في الرأس، وصفه يوهان هيلفريش سنة 1565 و1566 كطريقة دخول كاهن جوه عشان يخلي صوته يبان جاي من التمثال، واتقفل بعدها بغطا معدني على إيد باريز سنة 1926، وثقب بيرينج اللي اتحفر سنة 1837 بأمر هوارد فايس لحد 27 قدم واتسبب في ضرر أكتر لما استخدموا متفجرات، والشق الكبير اللي مارييت لقاه سنة 1853، عرضه مترين عند أعلى الضهر، واتدعم بقضبان حديد وحجر جيري وأسمنت واتركب عليه باب حديد سنة 1926، واتلاقى جزء من غطاء الرأس في الأنقاض لما اتنضف الثقب سنة 1978."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "Look for these features where current access permits.",
-      "ar": "دور على التفاصيل دي في الأجزاء المتاحة للزيارة.",
-      "items": [
-        {
-          "text": {
-            "en": "The monumental head and lion body from authorized viewpoints.",
-            "ar": "الرأس الضخم وجسم الأسد من نقاط المشاهدة المسموح بيها."
-          },
-          "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/the-great-sphinx/"
-          ]
-        },
-        {
-          "text": {
-            "en": "Its setting beside Khafre’s valley temple and the Sphinx Temple.",
-            "ar": "موقعه جنب معبد وادي خفرع ومعبد أبو الهول."
-          },
-          "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/the-great-sphinx/"
-          ]
-        },
-        {
-          "text": {
-            "en": "The position of Thutmose IV’s Dream Stela between the paws; close approach is not assumed.",
-            "ar": "مكان لوحة الحلم لتحتمس الرابع بين الكفوف؛ مش مفترض إن الاقتراب ليها متاح."
-          },
-          "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/the-great-sphinx/"
-          ]
-        }
+      "en": "The Sphinx seen from the viewpoints on the Giza plateau: a 73-metre lion carved from the bedrock, the head on the harder layer of limestone and the body eaten out of the softer one, with the Dream Stele between the paws where Thutmose IV put it and the marks of the missing nose still visible in the face. Close approach is not assumed and the plateau is a working archaeological site, so the visit is about reading the monument from where you are allowed to stand, and about what the sand and the repairs have done to it.",
+      "ar": "أبو الهول من نقاط المشاهدة على هضبة الجيزة: أسد 73 متر منحوت من الصخر، راسه في الطبقة الأصلب وجسمه في الأصلب اتأكل، ولوحة الحلم بين الكفوف زي ما تحتمس الرابع حطها، وآثار الأنف المفقود لسه باينة في الوش. الاقتراب مش مفترض والهضبة موقع أثري شغال، فالزيارة عن قراية التمثال من المكان المسموح تقف فيه، وعن اللي الرمل والترميمات عملوه فيه.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+        "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84"
       ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/the-great-sphinx/"
+        "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+        "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "The geology",
+            "ar": "الجيولوجيا"
+          },
+          "text": {
+            "en": "Read the geology first, because it explains the shape. The English page records that the limestone is nummulitic, with layers of different resistance to wind and windblown sand, so the body has eroded unevenly; the lowest part, including the legs, is solid rock, the middle body is softer and has disintegrated, and the layer the head was cut from is harder and has survived. That is why the head looks too big for the body: it is not a proportion the sculptor chose, it is a proportion the weather left.",
+            "ar": "اقرا الجيولوجيا الأول، لأنها بتشرح الشكل. الصفحة الإنجليزية بتسجل إن الحجر الجيري نوموليتي، فيه طبقات بمقاومة مختلفة للرياح والرمل المطيّر، فالجسم اتأكل بشكل غير متساوي؛ والجزء التحتاني ومعاه الرجلين صخر صلب، والجسم الوسطاني أطري واتفكك، والطبقة اللي اتقطع منها الرأس أصلب فعاشت. وعشان كده الرأس باين أكبر من الجسم: ده مش تناسب اختاره النحات، ده تناسب سابه الجو."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84"
+          ]
+        },
+        {
+          "name": {
+            "en": "The Dream Stele",
+            "ar": "لوحة الحلم"
+          },
+          "text": {
+            "en": "Then find the Dream Stele between the paws, from where you are allowed to stand. The English page records that Thutmose IV dug out the front paws around 1400 BC and put a shrine between them with the stele, a granite slab possibly reused from a lintel of one of Khafre's temples, that its text was already damaged when found and that the lines naming Khaf were lost when it was re-excavated in 1925. The Arabic page records Maspero reading the Khafre cartouche in its thirteenth line. Look at it as an object with a hole in its evidence, not as a caption.",
+            "ar": "بعدها دوّر على لوحة الحلم بين الكفوف، من المكان المسموح تقف فيه. الصفحة الإنجليزية بتسجل إن تحتمس الرابع شال الرمل من الكفوف الأمامية حوالي 1400 قبل الميلاد وحط بينها مقصورة فيها اللوحة، لوح جرانيت يمكن اتعاد استخدامه من عتب باب من معابد خفرع، وإن نصها كان متأكل أصلا لما اتلاقت وإن السطور اللي فيها اسم خاف ضاعت لما اتنضفت تاني سنة 1925. والصفحة العربية بتسجل قراية ماسبيرو لخرطوشة خفرع في السطر التلاتاشر. بص عليها كقطعة فيها خرم في دليلها، مش كتعليق."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84"
+          ]
+        },
+        {
+          "name": {
+            "en": "The face",
+            "ar": "الوش"
+          },
+          "text": {
+            "en": "Look at the face and the nose. The English page records the marks of rods or chisels above and below the nose, the pry marks, and the fact that the nose was documented as missing long before Napoleon, in Norden's drawings of 1737; the Arabic page records that the missing nose is a metre wide. What is left is a socket and a set of tool marks, which is more informative than the legend: the damage was done deliberately, from the front, by people standing on scaffolding or on the sand.",
+            "ar": "بص على الوش والأنف. الصفحة الإنجليزية بتسجل آثار القضبان أو الأزاميل فوق الأنف وتحته، وآثار الخلع، وإن الأنف موثق إنه مفقود قبل نابليون بوقت طويل، في رسومات نوردن سنة 1737؛ والصفحة العربية بتسجل إن الأنف المفقود عرضه متر. واللي فاضل تجويف ومجموعة آثار أدوات، وده أفيد من الأسطورة: التلف اتعمل بشكل متعمد، من قدام، بناس واقفين على سقالة أو على الرمل."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84"
+          ]
+        },
+        {
+          "name": {
+            "en": "The paint",
+            "ar": "الصبغة"
+          },
+          "text": {
+            "en": "The colour is the detail most people miss. The English page records traces of red pigment on the face and traces of yellow and blue elsewhere, and Mark Lehner's suggestion that the monument was once painted in bright colours; the Arabic page records the same. Pliny the Elder, quoted on the English page, describes the face as coloured red out of veneration. Look for the patches of surviving pigment on the head rather than the overall colour, which has gone.",
+            "ar": "اللون هو التفصيل اللي معظم الناس بتفوته. الصفحة الإنجليزية بتسجل آثار صبغة حمرا على الوش وآثار أصفر وأزرق في أماكن تانية، واقتراح مارك لينر إن التمثال كان مرة مصبوغ بألوان زاهية؛ والصفحة العربية بتسجل نفس الحاجة. وبليني الأكبر، المنقول على الصفحة الإنجليزية، بيوصف الوش إنه ملون بالأحمر من باب التبجيل. دوّر على البقع اللي فاضلة من الصبغة على الرأس مش على اللون العام اللي راح."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84"
+          ]
+        },
+        {
+          "text": {
+            "en": "Look at the repairs, because they are visible and some of them are contested. The English page records the 1926 loss of part of the headdress and the concrete collar added in 1931 between headdress and neck, which changed the profile, and repairs to the base and body in the 1980s redone in the 1990s; the Arabic page records the same sequence and the metal cover put over the hole in the head. From the viewpoints you can see the difference between carved limestone, the bedrock and the mortar, which is the honest way to look at a monument that has been kept standing by intervention.",
+            "ar": "بص على الترميمات، لأنها ظاهرة وبعضها محل خلاف. الصفحة الإنجليزية بتسجل فقدان جزء من غطاء الرأس سنة 1926 والطوق الخرساني اللي اتضاف سنة 1931 بين الغطاء والرقبة وغيّر الملامح، وإصلاحات للقاعدة والجسم في التمانينات اتعملت تاني في التسعينات؛ والصفحة العربية بتسجل نفس التسلسل والغطا المعدني اللي اتحط على الثقب في الرأس. ومن نقاط المشاهدة تقدر تفرق بين الحجر المنحوت والصخر والمونة، ودي الطريقة الأمينة تبص بيها على أثر اتحفظ واقف بالتدخل."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84"
+          ]
+        },
+        {
+          "name": {
+            "en": "Planning the visit",
+            "ar": "ترتيب الزيارة"
+          },
+          "text": {
+            "en": "Plan around the plateau rather than the statue, and check the current position. The Sphinx sits beside Khafre's valley temple and the Sphinx temple, and the enclosure and temple were never finished, so the setting is a building site as much as a shrine; the plateau is an active archaeological site with works and closures that change, close approach and the interior of the enclosure are not assumed, and the best views are from the marked viewpoints and the road above. Anything about access is the administration's, so confirm before you go.",
+            "ar": "خطط للهضبة مش للتمثال، وراجع الوضع الحالي. أبو الهول جنب معبد وادي خفرع ومعبد أبو الهول، والحوش والمعبد عمرهم ما خلصوا، فالمكان ورشة بناء قد ما هو مقام؛ والهضبة موقع أثري شغال فيه شغل وإغلاقات بتتغير، والاقتراب القريب وجوّه الحوش مش مفترضين، وأحسن المناظر من نقاط المشاهدة المعلّمة والطريق اللي فوق. وأي حاجة عن الدخول بيد الإدارة، فأكد قبل ما تروح."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -43553,7 +43701,17 @@
         ]
       }
     },
-    "reviewedAt": "2026-11-15"
+    "reviewedAt": "2026-12-23",
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza": "Great Sphinx of Giza, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84": "أبو الهول, Arabic Wikipedia",
+      "https://egymonuments.gov.eg/en/monuments/the-great-sphinx/": "Egyptian Ministry of Tourism and Antiquities"
+    },
+    "map": {
+      "lat": 29.97526,
+      "lon": 31.13758,
+      "source": "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza"
+    }
   },
   "serapeum-saqqara": {
     "history": {
