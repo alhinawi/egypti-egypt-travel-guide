@@ -13043,7 +13043,7 @@
         ]
       }
     ],
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-23",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
@@ -13159,17 +13159,185 @@
       ]
     },
     "history": {
-      "ar": "المسلة الناقصة فضلت في محجرها بأسوان بعدما ظهرت شروخ وعيوب في الحجر أثناء العمل. وزارة السياحة والآثار بتنسب التكليف بيها على سبيل الترجيح لحتشبسوت ولمعبد آمون بالكرنك؛ النسبة دي مش حقيقة محسومة. لو كانت اكتملت كان ارتفاعها هيقارب 42 متر ووزنها 1168 طن. اللي وصلنا هنا مشروع اتوقف، وده بيخلّي المكان شاهد على صناعة المسلات نفسها.",
-      "en": "The Unfinished Obelisk remained in its Aswan quarry after fissures and flaws appeared in the stone during work. The Ministry of Tourism and Antiquities describes a commission by Hatshepsut for the temple of Amun at Karnak as a belief rather than a certainty. If completed, it would have stood about 42 metres high and weighed 1,168 tonnes. What survives is an abandoned project that helps explain the making of obelisks.",
+      "en": "An obelisk that was never lifted, still lying in its trench in the Aswan granite quarries with three sides cut free and its base joined to the bedrock. It is the largest ancient obelisk known, and the reason to see it is not size but state: almost nowhere else can you look at an obelisk halfway through being made. The Ministry of Tourism and Antiquities describes the commission by Hatshepsut for the temple of Amun at Karnak as a belief rather than a certainty, and the English and Arabic references date and measure it slightly differently, so this page carries each figure as its source gives it.",
+      "ar": "مسلة عمرها ما اتشالت، لسه مرمية في خندقها في محاجر جرانيت أسوان وتلات جهات منها متقطعة وحجر قاعدتها متصل بالأرض. هي أكبر مسلة قديمة معروفة، والسبب إنك تشوفها مش الحجم لكن حالتها: تقريبا مفيش مكان تاني تشوف فيه مسلة وهي نص تصنيع. وزارة السياحة والآثار بتوصف التكليف بيها لحتشبسوت ولمعبد آمون بالكرنك كاعتقاد مش حقيقة محسومة، والمرجع الإنجليزي والعربي بيختلفوا شوية في التاريخ والمقاس، فالصفحة دي بتدي كل رقم زي ما مصدره بيديه.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Unfinished_obelisk",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%A9_%D8%A7%D9%84%D9%86%D8%A7%D9%82%D8%B5%D8%A9"
+      ],
       "source_urls": [
-        "https://egymonuments.gov.eg/monuments/the-unfinished-obelisk"
+        "https://en.wikipedia.org/wiki/Unfinished_obelisk",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%A9_%D8%A7%D9%84%D9%86%D8%A7%D9%82%D8%B5%D8%A9"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Put it where it is first, because the quarry is inside the town. The obelisk lies in the northern part of the ancient granite quarries of Aswan, on the east bank about a kilometre from the Nile, and the quarry area runs for roughly six kilometres parallel to the river. This is not a monument standing in a desert: the site is an open-air museum inside Aswan, worked by the government and still used for research, and the stone cut here built the interiors of the pyramids hundreds of kilometres north.",
+            "ar": "حطها في مكانها الأول، لأن المحجر جوه البلد. المسلة مرمية في الجزء الشمالي من محاجر الجرانيت القديمة في أسوان، على الضفة الشرقية على بعد حوالي كيلومتر من النيل، ومنطقة المحاجر بتمتد حوالي ستة كيلومتر موازية للنهر. وده مش أثر واقف في صحرا: المكان متحف مكشوف جوه أسوان، بتشتغل عليه الحكومة ولسه بيتعمل فيه بحث، والحجر اللي اتقطع هنا بنى جوه الأهرامات اللي على بعد مئات الكيلومترات شمال."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Unfinished_obelisk",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%A9_%D8%A7%D9%84%D9%86%D8%A7%D9%82%D8%B5%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "What survives is a building site, and that is rare enough to be the whole visit. The English page records that the obelisk was never lifted or transported, that three of its sides are exposed while the fourth is still connected to the ground, and that the large fissures which caused the abandonment are visible. Almost every obelisk you have seen is a finished object in a city; this one shows the trench, the tool marks and the failure, in the order they happened.",
+            "ar": "اللي فاضل هو ورشة بناء، وده نادر لدرجة إنه يكون الزيارة كلها. الصفحة الإنجليزية بتسجل إن المسلة عمرها ما اتشالت ولا اتنقلت، وإن تلات جهات منها مكشوفة والرابعة لسه متصلة بالأرض، وإن الشروخ الكبيرة اللي سببت تركها ظاهرة. تقريبا كل مسلة شوفتها هي قطعة خلصت في مدينة؛ ودي بتوريك الخندق وآثار الأدوات والفشل، بالترتيب اللي حصلوا بيه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Unfinished_obelisk",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%A9_%D8%A7%D9%84%D9%86%D8%A7%D9%82%D8%B5%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Who ordered it is a consensus on one page and a belief on the others. The English page records that Reginald Engelbach, who studied the obelisk in 1922, and other Egyptologists concur that work began in the 18th Dynasty under Hatshepsut, who reigned 1479 to 1458 BCE, and that it was meant for the temple of Amun at Karnak; the Arabic page records that the date of cutting is not precisely known and that the work is believed to have begun under Hatshepsut for Karnak; the ministry's page calls the commission a belief rather than a certainty. This page states all three positions and settles none of them.",
+            "ar": "مين أمر بيها إجماع في صفحة واعتقاد في الصفحتين التانيتين. الصفحة الإنجليزية بتسجل إن ريجنالد إنجلباتش، اللي درس المسلة سنة 1922، ومعاه علما مصريات تانيين متفقين إن الشغل بدأ في الأسرة التمنتاشر في عهد حتشبسوت، اللي حكمت من 1479 لسنة 1458 قبل الميلاد، وإنها كانت مخصصة لمعبد آمون بالكرنك؛ والصفحة العربية بتسجل إن وقت الحفر مش معروف بدقة وإنه يعتقد إن الشغل بدأ في عهد حتشبسوت للكرنك؛ وصفحة الوزارة بتسمي التكليف اعتقاد مش حقيقة محسومة. والصفحة دي بتقول التلات مواقف ومفيش واحد فيهم بتحدده."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Unfinished_obelisk",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%A9_%D8%A7%D9%84%D9%86%D8%A7%D9%82%D8%B5%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The measurements disagree and every figure is carried. The English page gives the obelisk as 41.75 metres long and about 1,090 metric tons; the Arabic page gives about 41.7 metres, a base section of 2.4 by 2.4 metres, and a finished weight of about 1,168 tons; the ministry gives about 42 metres and 1,168 tonnes. The length is effectively agreed to within half a metre and the weight is not, so read the tonnage as a range of estimates rather than a fact, and take the base measurement from the Arabic page, which is the only one that gives it.",
+            "ar": "المقاسات مختلفة وكل رقم مكتوب. الصفحة الإنجليزية بتدي المسلة 41.75 متر طول وحوالي 1090 طن متري؛ والصفحة العربية بتدي حوالي 41.7 متر، ومقطع القاعدة 2.4 في 2.4 متر، ووزن نهائي حوالي 1168 طن؛ والوزارة بتدي حوالي 42 متر و1168 طن. الطول متفق عليه تقريبا في حدود نص متر والوزن مش متفق عليه، فاقرا الطن كمدى تقديرات مش كحقيقة، وخد مقاس القاعدة من الصفحة العربية، لأنها الوحيدة اللي بتديه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Unfinished_obelisk",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%A9_%D8%A7%D9%84%D9%86%D8%A7%D9%82%D8%B5%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "How it was cut is the technical story and the tool marks prove it. The English page records trenches cut around the block with gaps about 75 centimetres by 60 left for the workers, the granite ground away with spheres of diorite weighing 4.1 to 6.8 kilograms and 20 to 33 centimetres across that were thrown at the rock, and red lines painted every 75 centimetres and measured with cubit rods to track progress; it also records a possible fire-and-water method for clearing weathered rock before shaping began. What never happened is the last step, separating the base from the bedrock.",
+            "ar": "طريقة القطع هي الحكاية التقنية وآثار الأدوات هي الدليل. الصفحة الإنجليزية بتسجل خنادق اتقطعت حوالين الكتلة بفواصل حوالي 75 سنتي في 60 متسابة للعمال، والجرانيت اتطحن بكرات من الديوريت وزنها من 4.1 لسنة 6.8 كيلو وقطرها من 20 لسنة 33 سنتي كانت بتترمي على الصخر، وخطوط حمرا متلوّنة كل 75 سنتي وبتتقاس بمساطر ذراع لتتبع التقدم؛ وبتسجل كمان طريقة محتملة بالنار والمية لتنضيف الصخر المتأكل قبل التشكيل. واللي عمره ما حصل هو الخطوة الأخيرة، فصل القاعدة عن الأرض."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Unfinished_obelisk",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%A9_%D8%A7%D9%84%D9%86%D8%A7%D9%82%D8%B5%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "It stopped for the reason the rock always had, and there were later attempts to save part of it. The English page records that cracks and fissures were there from the start and that the major ones, mostly near the top and one at the bottom, ended the work; the Arabic page records that after the workers cut three sides and found a crack that made the obelisk unusable they stopped, and that marks on the stone suggest attempts to rescue part of it, perhaps in the reign of Thutmose III. Look for those later marks after you have looked at the fissures, because they are the difference between a failure and a salvage.",
+            "ar": "اتوقفت للسبب اللي كان في الصخر من الأول، وفيه بعدها محاولات لإنقاذ جزء منها. الصفحة الإنجليزية بتسجل إن الشروخ كانت موجودة من البداية وإن الكبيرة منها، معظمها قريب من القمة وواحد في القاع، هي اللي أنهت الشغل؛ والصفحة العربية بتسجل إن العمال بعد ما قطعوا تلات جهات ولقوا شرخ خلّى المسلة مش صالحة وقفوا، وإن فيه آثار على الحجر بتشير لمحاولات لإنقاذ جزء منها، ربما في عهد تحتمس التالت. دوّر على الآثار المتأخرة دي بعد ما تبص على الشروخ، لأنها الفرق بين فشل ومحاولة إنقاذ."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Unfinished_obelisk",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%A9_%D8%A7%D9%84%D9%86%D8%A7%D9%82%D8%B5%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Why this quarry matters is the pyramids, and the numbers explain it. The Arabic page records that pink granite from Aswan went into sarcophagi, false doors, chamber linings and temple columns, that Khufu's burial chamber in the Great Pyramid was cut from it, that Khafre used about 17,000 cubic metres and Menkaure about 15,000 for the lower part of his pyramid, and that about 100,000 cubic metres were quarried here with some 45,000 used in building, with blocks of twelve tons taken north by river. It also records the open puzzle: how a block that size, or a 280-ton obelisk, was moved on the Nile. The English page adds that the quarry was inscribed by UNESCO in 1979 as part of the Nubian Monuments from Abu Simbel to Philae, while noting that the quarry is neither Nubian nor between those two places.",
+            "ar": "سبب أهمية المحجر هو الأهرامات، والأرقام بتشرح ده. الصفحة العربية بتسجل إن الجرانيت الوردي من أسوان دخل في توابيت وأبواب زائفة وتغطيات حجرات وأعمدة معابد، وإن حجرة دفن خوفو في الهرم الأكبر اتقطعت منه، وإن خفرع استخدم حوالي 17 ألف متر مكعب ومننقرع حوالي 15 ألف في الجزء السفلي من هرمه، وإن حوالي 100 ألف متر مكعب اتقطعوا هنا منهم حوالي 45 ألف استخدموا في البناء، وكتل وزنها 12 طن اتنقلت شمال بالنهر. وبتسجل كمان اللغز المفتوح: إزاي كتلة بالحجم ده، أو مسلة 280 طن، اتنقلت على النيل. والصفحة الإنجليزية بتضيف إن المحجر اتسجل في اليونسكو سنة 1979 ضمن آثار النوبة من أبو سمبل لفيلة، وبتنبه إن المحجر مش نوبي ولا بين المكانين دول."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Unfinished_obelisk",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%A9_%D8%A7%D9%84%D9%86%D8%A7%D9%82%D8%B5%D8%A9"
+          ]
+        }
       ]
     },
     "see": {
-      "ar": "بص لعلاقة جسم المسلة بالصخر اللي حواليها، وللشروخ اللي منعت اكتمالها. المسلات كانت بتتقطع من قطعة حجر واحدة، وبيرتبط شكلها ورأسها الهرمي برموز الشمس والخلق في مصر القديمة. المحجر هنا هو موضوع الزيارة، مش قاعدة لمسلة كانت واقفة واتكسرت بعد كده.",
-      "en": "Look at how the obelisk remains connected to the surrounding rock and at the fissures that stopped its completion. Obelisks were cut from a single piece of stone, and their form and pyramidal tip were linked with solar and creation symbolism. The quarry is the subject here, not a pedestal for an obelisk that once stood and later fell.",
+      "en": "An obelisk still in its trench in the Aswan granite quarries, three sides cut free and the base joined to the rock: the largest ancient obelisk known, abandoned over fissures before it was ever lifted. Walk the rim of the trench, find the tool marks from the diorite pounders, look for the red measuring lines and the big crack, then read the quarry sketches of ostriches, boats and the god Bes. It is a hot, open site inside the town, and the visit is about how the stone was worked, not about a monument.",
+      "ar": "مسلة لسه في خندقها في محاجر جرانيت أسوان، تلات جهات متقطعة والقاعدة متصلة بالصخر: أكبر مسلة قديمة معروفة، اتركت بسبب شروخ قبل ما تتشال أصلا. لف على حرف الخندق، ودوّر على آثار الأدوات من كرات الديوريت، وشوف الخطوط الحمرا والشرخ الكبير، وبعدها اقرا رسومات المحجر: النعام والمراكب والإله بس. المكان مكشوف وشمسه قوية وجوه البلد، والزيارة عن طريقة شغل الحجر مش عن أثر واقف.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Unfinished_obelisk",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%A9_%D8%A7%D9%84%D9%86%D8%A7%D9%82%D8%B5%D8%A9"
+      ],
       "source_urls": [
-        "https://egymonuments.gov.eg/monuments/the-unfinished-obelisk"
+        "https://en.wikipedia.org/wiki/Unfinished_obelisk",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%A9_%D8%A7%D9%84%D9%86%D8%A7%D9%82%D8%B5%D8%A9"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "The trench",
+            "ar": "الخندق"
+          },
+          "text": {
+            "en": "Start at the rim of the trench and read the shape. Three sides are free and the fourth is still the ground, which is why the obelisk looks like a ship in a dry dock rather than a monument; the English page records that this is what shows it was far from finished. Walk the full length before you go down, because from the rim the scale and the unfinished base are one picture, and down inside you lose the length.",
+            "ar": "ابدأ من حرف الخندق واقرا الشكل. تلات جهات حرة والرابعة لسه أرض، وعشان كده المسلة شكلها زي سفينة في حوض جاف مش أثر واقف؛ والصفحة الإنجليزية بتسجل إن ده اللي بيوري إنها كانت بعيدة عن الاكتمال. امشي الطول كله قبل ما تنزل، لأن من الحرف الحجم والقاعدة الناقصة بيبقوا صورة واحدة، ومن جوه بتفقد الطول."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Unfinished_obelisk",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%A9_%D8%A7%D9%84%D9%86%D8%A7%D9%82%D8%B5%D8%A9"
+          ]
+        },
+        {
+          "name": {
+            "en": "The tool marks",
+            "ar": "آثار الأدوات"
+          },
+          "text": {
+            "en": "The tool marks are the closest you get to the people who cut it. The English page records that the granite was ground with diorite spheres 4.1 to 6.8 kilograms and 20 to 33 centimetres across, thrown repeatedly at the same spot until a trench formed, and that the work was checked with red lines painted every 75 centimetres and measured with cubit rods by a foreman. Look for the pounding scars on the walls of the trench and the faint red lines, and think of the work as measurement as much as muscle.",
+            "ar": "آثار الأدوات هي أقرب حاجة توصلك للناس اللي قطعوها. الصفحة الإنجليزية بتسجل إن الجرانيت اتطحن بكرات ديوريت من 4.1 لسنة 6.8 كيلو وقطرها من 20 لسنة 33 سنتي، بتترمي بشكل متكرر على نفس النقطة لحد ما خندق يتكوّن، وإن الشغل كان بيتتابع بخطوط حمرا كل 75 سنتي بتتقاس بمسطرة ذراع على إيد مشرف. دوّر على ندبات الطرق في حيطة الخندق والخطوط الحمرا الباهتة، وفكر في الشغل كقياس قد ما هو عضل."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Unfinished_obelisk",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%A9_%D8%A7%D9%84%D9%86%D8%A7%D9%82%D8%B5%D8%A9"
+          ]
+        },
+        {
+          "name": {
+            "en": "The fissures",
+            "ar": "الشروخ"
+          },
+          "text": {
+            "en": "Then find the fissures, because they are the reason the site exists. The English page records major cracks that turned into fissures, mostly in the top area and one at the bottom, and that these ended the work; the Arabic page records the crack the workers found after cutting three sides, the one that made the obelisk unusable. There are also geometric figures painted near one of the major fissures, a circle with a line and a star shape in red, which the English page reads as possibly a warning left while work continued.",
+            "ar": "بعدها دوّر على الشروخ، لأنها سبب وجود المكان. الصفحة الإنجليزية بتسجل شروخ كبيرة بقت فواصل، معظمها في منطقة القمة وواحد في القاع، وإنها هي اللي أنهت الشغل؛ والصفحة العربية بتسجل الشرخ اللي العمال لقوه بعد قطع تلات جهات، اللي خلّى المسلة مش صالحة. وفيه كمان أشكال هندسية مرسومة قريب من واحد من الشروخ الكبيرة، دايرة بخط وشكل نجمة باللون الأحمر، والصفحة الإنجليزية بتقراها كإنها يمكن تحذير اتساب والشغل مكمل."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Unfinished_obelisk",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%A9_%D8%A7%D9%84%D9%86%D8%A7%D9%82%D8%B5%D8%A9"
+          ]
+        },
+        {
+          "name": {
+            "en": "The sketches",
+            "ar": "الرسومات"
+          },
+          "text": {
+            "en": "The quarry walls carry the workers themselves, and this is the part most people walk past. The English page records sketches of ostriches in red all facing east, drawings of obelisks and boats, dolphins, and a single sketch of the god Bes; it records that the ostrich paintings fit a place where ostriches were a common sight, that the boats make sense for a quarry that shipped stone by river, and that the dolphins are odd because Aswan is far from any water dolphins live in, with two explanations offered, the goddess Hatmehit of Mendes or workers who had seen the Red Sea. The Bes sketch was found in two pieces, the upper half southeast of the quarry with Roman-era wedges in it, which is evidence the quarry was still being worked in the Roman period.",
+            "ar": "حيطان المحجر شايلة العمال نفسهم، ودي الجزء اللي معظم الناس بيعدوا جنبه. الصفحة الإنجليزية بتسجل رسومات نعام بالأحمر كلها متجهة شرق، ورسومات مسلات ومراكب، ودلافين، ورسمة واحدة للإله بس؛ وبتسجل إن رسومات النعام مناسبة لمكان كان النعام فيه مشهد عادي، وإن المراكب منطقية لمحجر بيشحن الحجر بالنهر، وإن الدلافين غريبة لأن أسوان بعيدة عن أي مية بتعيش فيها دلافين، وبتقدم تفسيرين: الإلهة حاتمحيت في منديس، أو عمال شافوا البحر الأحمر. ورسمة بس اتلاقت على قطعتين، النص العلوي جنوب شرق المحجر وفيه أسافين من العصر الروماني، وده دليل إن المحجر كان لسه بيتشتغل في العهد الروماني."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Unfinished_obelisk",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%A9_%D8%A7%D9%84%D9%86%D8%A7%D9%82%D8%B5%D8%A9"
+          ]
+        },
+        {
+          "name": {
+            "en": "The quarry",
+            "ar": "المحجر"
+          },
+          "text": {
+            "en": "Step back and look at the quarry as a whole, because the obelisk is one job in a working landscape. The Arabic page records that the ancient quarry area runs about six kilometres along the Nile and that the pink granite from here went into sarcophagi, false doors, chamber linings and temple columns, with Khufu's burial chamber in the Great Pyramid cut from it; the English page records the marks, the Greek names and the work level lines that make this quarry the most marked of the ancient quarries. The site is an open-air museum and a research site at once, so you will see both visitors and work going on.",
+            "ar": "ابعد خطوة وبص على المحجر ككل، لأن المسلة شغل واحد في مشهد شغال. الصفحة العربية بتسجل إن منطقة المحاجر القديمة بتمتد حوالي ستة كيلومتر على النيل وإن الجرانيت الوردي من هنا دخل في توابيت وأبواب زائفة وتغطيات حجرات وأعمدة معابد، وإن حجرة دفن خوفو في الهرم الأكبر اتقطعت منه؛ والصفحة الإنجليزية بتسجل العلامات والأسماء اليونانية وخطوط منسوب الشغل اللي بتخلي المحجر ده أكتر المحاجر القديمة عليه علامات. والمكان متحف مكشوف وموقع بحث في نفس الوقت، فهتشوف زوار وشغل بيحصل."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Unfinished_obelisk",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%A9_%D8%A7%D9%84%D9%86%D8%A7%D9%82%D8%B5%D8%A9"
+          ]
+        },
+        {
+          "name": {
+            "en": "Planning the visit",
+            "ar": "ترتيب الزيارة"
+          },
+          "text": {
+            "en": "Plan for heat and for the fact that it is inside Aswan, and check the current position. The site is open ground with little shade, the ground is uneven around the trenches, and the walk in and out is part of the visit; go early or late rather than at midday. It pairs naturally with the Nubian Museum and the Aswan sites, and anything about access is the administration's and changes, so confirm before you go.",
+            "ar": "خطط للحرارة ولإن المكان جوه أسوان، وراجع الوضع الحالي. الموقع أرض مكشوفة والظل فيه قليل، والأرض مش مستوية حوالين الخنادق، والمشية للداخل والخارج جزء من الزيارة؛ روح بدري أو متأخر مش في نص اليوم. وبيتجمع طبيعي مع متحف النوبة ومواقع أسوان، وأي حاجة عن الدخول دي بيد الإدارة وبتتغير، فأكد قبل ما تروح."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Unfinished_obelisk",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%A9_%D8%A7%D9%84%D9%86%D8%A7%D9%82%D8%B5%D8%A9"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -13219,7 +13387,17 @@
           "https://www.unesco.org/en/creative-cities/aswan"
         ]
       }
-    ]
+    ],
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Unfinished_obelisk": "Unfinished obelisk, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%A9_%D8%A7%D9%84%D9%86%D8%A7%D9%82%D8%B5%D8%A9": "المسلة الناقصة, Arabic Wikipedia",
+      "https://egymonuments.gov.eg/monuments/the-unfinished-obelisk": "Egyptian Ministry of Tourism and Antiquities"
+    },
+    "map": {
+      "lat": 24.076889,
+      "lon": 32.89545,
+      "source": "https://en.wikipedia.org/wiki/Unfinished_obelisk"
+    }
   },
   "eel-garden": {
     "wear": [
