@@ -12511,7 +12511,7 @@
         ]
       }
     ],
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-23",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
@@ -12627,18 +12627,157 @@
       ]
     },
     "history": {
-      "ar": "متحف الأقصر افتتح سنة 1975 على كورنيش النيل، ومجموعته مرتبطة باكتشافات طيبة القديمة والمنطقة حواليها. خبيئة تماثيل معبد الأقصر المكتشفة سنة 1989 أضافت فصل مهم لحكايته، واتوسع العرض بعد كده، ومنه قاعة مجد طيبة اللي افتتحت سنة 2004. المتحف بيكمّل زيارة المعابد من خلال القطع اللي خرجت من مواقعها وسياقها التاريخي.",
-      "en": "Luxor Museum opened on the Nile Corniche in 1975, with a collection rooted in discoveries from ancient Thebes and the surrounding area. Statues discovered in the Luxor Temple cache in 1989 added an important chapter, and later expansion included the Glory of Thebes hall opened in 2004. The museum complements the temples through objects recovered from their archaeological setting.",
+      "en": "Luxor's museum on the Nile corniche, opened in 1975 and built around a deliberate idea: a small collection of very good things, shown with room to breathe, instead of a warehouse of everything. It matters because of where its objects come from. The New Kingdom statues in it were found buried together beside Luxor Temple in 1989, the Akhenaten material comes from Karnak, and the mummies on display are kings whose tombs are on the other bank. Visit it before or after the temples and the objects stop being art and become evidence.",
+      "ar": "متحف الأقصر على كورنيش النيل، اتفتح سنة 1975 واتبنى على فكرة مقصودة: مجموعة صغيرة من الحاجات الحلوة جدا، معروضة وبينها مساحة، بدل مخزن فيه كل حاجة. وأهميته في مصدر قطعه. تماثيل المملكة الحديثة اللي جواه اتلاقت مدفونة مع بعض جنب معبد الأقصر سنة 1989، وقطع أخناتون جاية من الكرنك، والمومياوات المعروضة ملوك مقابرهم على البر التاني. زوره قبل المعابد أو بعدها والقطع تبقى دليل مش فن.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Luxor_Museum",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1"
+      ],
       "source_urls": [
-        "https://www.sis.gov.eg/Story/189745/Luxor-museum?lang=en-us"
+        "https://en.wikipedia.org/wiki/Luxor_Museum",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "Where it stands",
+            "ar": "مكانه"
+          },
+          "text": {
+            "en": "Start with where it sits, because it changes how you use it. The museum is on the Nile corniche in the middle of Luxor town on the east bank, a short walk from Luxor Temple and a short drive from Karnak, in the city that was Thebes. It is an indoor stop in a town of outdoor sites, which makes it the obvious thing to do in the middle of the day or on the afternoon you arrive, and the objects inside are the ones that came out of the sites you are about to walk around.",
+            "ar": "ابدأ بمكانه، لأنه بيغير طريقة استخدامك له. المتحف على كورنيش النيل في نص مدينة الأقصر على البر الشرقي، على مشية قصيرة من معبد الأقصر ومشوار قصير من الكرنك، في المدينة اللي كانت طيبة. فهو وقفة جوه في بلد مواقعها بره، وده بيخليه الحاجة الطبيعية تعملها في نص اليوم أو في العصرية اللي توصل فيها، والقطع اللي جواه هي اللي طلعت من المواقع اللي هتلف فيها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Luxor_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The building has an author and a long gestation. The English page records that the museum was conceived by the Ministry of Culture, which hired the architect Mahmud El Hakim to draw the plans in 1962, and that installing the collection was finished between 1972 and 1975; it was inaugurated in 1975 as a two-storey building on the corniche. The Arabic page adds who opened it: President Anwar Sadat, with the French president Valery Giscard d'Estaing as his guest, in 1975. That is thirteen years between the drawings and the opening, which tells you what kind of project it was.",
+            "ar": "المبنى له صاحب فكرة وحمل طويل. الصفحة الإنجليزية بتسجل إن المتحف فكره وزارة الثقافة، اللي استعانت بالمهندس محمود الحكيم يعمل المخططات سنة 1962، وإن تركيب المجموعة خلص بين 1972 و1975؛ واتفتح سنة 1975 كمبنى من دورين على الكورنيش. والصفحة العربية بتضيف مين افتتحه: الرئيس أنور السادات ومعه ضيفه رئيس فرنسا فاليري جاسكار ديستان سنة 1975. ودي تلتاشر سنة بين المخططات والافتتاح، وده بيقولك المشروع كان نوعه إيه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Luxor_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The idea was to be the opposite of the Egyptian Museum in Cairo, and both pages say so. The English page records that the range of objects is far more restricted than the country's main collections in Cairo, and that this was deliberate: the museum stakes itself on the quality of the pieces, the uncluttered way they are shown and the clear multilingual labelling. The Arabic page puts the same thing more bluntly, that its holdings could not be compared with the Cairo museum. Read the restraint as the exhibit: few labels, wide cases, one object at a time.",
+            "ar": "الفكرة كانت إنه يكون عكس المتحف المصري في القاهرة، والصفحتين بيقولوا كده. الصفحة الإنجليزية بتسجل إن مدى القطع أضيق بكتير من المجموعات الرئيسية في القاهرة، وإن ده كان مقصود: المتحف بيقوم على جودة القطع، وطريقة عرضها من غير زحمة، واللافتات الواضحة بأكتر من لغة. والصفحة العربية بتقول نفس الحاجة بأوضح: إن موجوداته ما كانتش تتقارن بمتحف القاهرة. اقرا الاقتصاد ده كالمعرض نفسه: لافتات قليلة، فترينات واسعة، قطعة واحدة كل مرة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Luxor_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The 1989 cache is the heart of the collection and it came out of the ground in one place. The English page records a collection of 26 New Kingdom statues found buried in the Luxor statue cache near Luxor Temple in 1989, and the Arabic page records statues of the New Kingdom found hidden near the temple in the same year. A cache like that is a burial of objects taken out of use and put away together, so what you see is not a royal gallery arranged by dynasty but one deposit, made at one moment, by people with a reason; the display keeps them together.",
+            "ar": "خبيئة 1989 هي قلب المجموعة وطلعت من الأرض في مكان واحد. الصفحة الإنجليزية بتسجل مجموعة من 26 تمثال من المملكة الحديثة اتلاقوا مدفونين في خبيئة تماثيل الأقصر جنب معبد الأقصر سنة 1989، والصفحة العربية بتسجل تماثيل من المملكة الحديثة اتلاقت مخبأة قرب المعبد في نفس السنة. والخبيئة زي دي دفنة لقطع خرجت من الاستخدام واتحطت مع بعض، فاللي بتشوفه مش جاليري ملكي مرتب بالأسر لكن إيداع واحد، اتعمل في لحظة واحدة، وناس لها سبب؛ والعرض سايبهم مع بعض."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Luxor_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "In 2004 the museum grew and the two pages describe the same addition differently. The English page records an extension with a small visitor centre, and that the royal mummies of two pharaohs, Ahmose I and Ramesses I, went on display there in March 2004; it names the Akhenaten material as a reconstruction of one of the walls of his temple at Karnak. The Arabic page records the renovation as including a visitor centre and a large gallery for restoring the walls of Akhenaten's temple at Karnak. A reconstruction of a wall and a gallery for restoring walls are not the same thing, so both readings stay here, and what is certain is that the Akhenaten material is the centrepiece of the 2004 work.",
+            "ar": "في 2004 المتحف كبر والصفحتين بيوصفوا نفس الإضافة بشكل مختلف. الصفحة الإنجليزية بتسجل توسع فيه مركز زوار صغير، وإن المومياوات الملكية لفرعونين، أحمس الأول ورمسيس الأول، اتعرضت هناك في مارس 2004؛ وبتسمي قطع أخناتون كإعادة بناء لحوطة من حوائط معبده في الكرنك. والصفحة العربية بتسجل التجديد كإنه شمل مركز زوار وجاليري كبير لإعادة ترميم حوائط معبد أخناتون في الكرنك. إعادة بناء حوطة وجاليري لترميم حوائط مش نفس الحاجة، فالقراءتين مكتوبين هنا، والمؤكد إن قطع أخناتون هي محور شغل 2004."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Luxor_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The point of the place is the link between object and findspot, and that is how to read it against the sites. The Kamose stela comes from Karnak, the scribe statue of Amenhotep son of Hapu comes from Karnak, the Sobek and Amenhotep III double statue comes from Dahamsha, the 1989 statues come from beside Luxor Temple, and the kings whose mummies are shown ruled from Thebes. Do the museum after Karnak and Luxor Temple, not before, and you will recognise half of what is in the cases; do it before and the temples become the place those objects came from.",
+            "ar": "مغزى المكان هو الرابط بين القطعة ومكان اكتشافها، ودي طريقة قرايته جنب المواقع. لوحة كامس جاية من الكرنك، وتمثال الكاتب أمنحتب بن حابو جاي من الكرنك، وتمثال سوبك وأمنحتب التالت جاي من دحامشة، وتماثيل 1989 جاية من جنب معبد الأقصر، والملوك اللي مومياواتهم معروضة حكموا من طيبة. اعمل المتحف بعد الكرنك ومعبد الأقصر مش قبله، وهتعرف نص اللي في الفترينات؛ واعمله قبله والمعابد تبقى المكان اللي القطع دي طلعت منه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Luxor_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1"
+          ]
+        }
       ]
     },
     "see": {
-      "ar": "تابع الفرق بين التماثيل الملكية والقطع المرتبطة بالحياة اليومية، وبعدها بص لكتل التلاتات المنقوشة اللي كانت جزء من معبد لأخناتون في شرق الكرنك. مجموعة خبيئة معبد الأقصر بتربط العرض بمكان اكتشاف محدد، وقطع عصر الدولة الحديثة بتكمل حكاية طيبة خارج حدود معبد واحد.",
-      "en": "Compare royal sculpture with objects of everyday life, then look for the carved talatat blocks that once formed part of an Akhenaten temple at eastern Karnak. The Luxor Temple cache connects the displays with a specific discovery site, while New Kingdom objects broaden the story of Thebes beyond any single temple.",
+      "en": "A small, deliberately uncluttered museum on the Luxor corniche: the 1989 cache of 26 New Kingdom statues from beside Luxor Temple, a reconstruction of Akhenaten's Karnak wall, the royal mummies of Ahmose I and Ramesses I, and single masterpieces given room of their own, among them the Kamose stela and the Sobek and Amenhotep III double statue. Two floors, clear multilingual labels, and an indoor hour in a town of outdoor sites.",
+      "ar": "متحف صغير ومقصود إنه من غير زحمة على كورنيش الأقصر: خبيئة 1989 وفيها 26 تمثال من المملكة الحديثة من جنب معبد الأقصر، وإعادة بناء لحوطة أخناتون من الكرنك، والمومياوات الملكية لأحمس الأول ورمسيس الأول، وقطع مفردة كل واحدة لها مساحتها، منها لوحة كامس وتمثال سوبك وأمنحتب التالت. دورين ولافتات واضحة بأكتر من لغة، وساعة جوه في بلد مواقعها بره.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Luxor_Museum",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1"
+      ],
       "source_urls": [
-        "https://www.sis.gov.eg/Story/189745/Luxor-museum?lang=en-us",
-        "https://www.sis.gov.eg/Story/117682/Luxor-Museum?lang=en-us"
+        "https://en.wikipedia.org/wiki/Luxor_Museum",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "The Kamose stela",
+            "ar": "لوحة كامس"
+          },
+          "text": {
+            "en": "The Kamose stela is the piece to start with if you want a document rather than a statue. The English page gives it as limestone, about 1550 BC, 2.3 metres high, 1.1 wide and 28.5 centimetres deep, from Karnak, and it belongs to the last king of the Seventeenth Dynasty, the one who fought the Hyksos before Ahmose finished the job. Stand in front of it as a piece of political writing carved in stone: a king announcing a war, at the size of a door.",
+            "ar": "لوحة كامس هي القطعة اللي تبدأ بيها لو عايز وثيقة مش تمثال. الصفحة الإنجليزية بتديها حجر جيري، حوالي 1550 قبل الميلاد، 2.3 متر طول و1.1 عرض و28.5 سنتي عمق، من الكرنك، وهي بتاعة آخر ملوك الأسرة السبعتاشر، اللي حارب الهكسوس قبل ما أحمس يخلص المهمة. قف قدامها كقطعة كتابة سياسية محفورة في الحجر: ملك بيعلن حرب، بحجم باب."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Luxor_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Amenhotep III statues are the scale test, and there are two of them worth finding. The English page lists a quartzite statue of Amenhotep III 2.49 metres high, dated about 1390 to 1352 BC, and a calcite double statue of the crocodile god Sobek with the same pharaoh, from Dahamsha. Look at how the king and the god are carved into one block with two faces and one body of stone: in Egyptian sculpture that is not decoration, it is a statement about who the king is when he stands next to a god.",
+            "ar": "تماثيل أمنحتب التالت هي اختبار الحجم، وفيه اتنين يستاهلوا تدور عليهم. الصفحة الإنجليزية بتسجل تمثال كوارتزيت لأمنحتب التالت طوله 2.49 متر، بتاريخ حوالي 1390 لسنة 1352 قبل الميلاد، وتمثال مزدوج من الكالسيت للإله التمساح سوبك مع نفس الفرعون، من دحامشة. بص إزاي الملك والإله محفورين في كتلة واحدة بوشين وجسم حجر واحد: في النحت المصري ده مش زخرفة، ده كلام عن مين الملك لما يقف جنب إله."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Luxor_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The scribe statue of Amenhotep son of Hapu is the one that reads as a person. The English page gives it as granodiorite, 1.3 metres, about 1390 to 1352 BC, from Karnak, and it shows a seated scribe rather than a king: the official who served Amenhotep III and was later worshipped as a figure of wisdom. Put it beside the royal statues and the difference is the whole point of the collection, a face that was allowed to look like a face.",
+            "ar": "تمثال الكاتب أمنحتب بن حابو هو اللي بيتقري كإنسان. الصفحة الإنجليزية بتديه جرانوديوريت، 1.3 متر، حوالي 1390 لسنة 1352 قبل الميلاد، من الكرنك، وبيوري كاتب قاعد مش ملك: الموظف اللي خدم أمنحتب التالت وبعدها اتعبد كرمز للحكمة. حطه جنب التماثيل الملكية والفرق هو مغزى المجموعة كلها، وش وشه مسموح له يبان وش."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Luxor_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1"
+          ]
+        },
+        {
+          "name": {
+            "en": "Amun and Mut",
+            "ar": "أمون وموت"
+          },
+          "text": {
+            "en": "The double statue of Amun and Mut is the cleverest thing in the room if you look closely. The English page describes it as the two gods carved with the features of Seti I and Tuya, which means a king and a queen shown as a god and a goddess: the royal faces are there, inside the divine image. Once you have seen one, look for the pattern elsewhere in the collection, because it is one of the ways Egyptian art makes a political claim without writing a sentence.",
+            "ar": "التمثال المزدوج لأمون وموت أذكى حاجة في الصالة لو بصيت كويس. الصفحة الإنجليزية بتوصفه كإن الإلهين محفورين بملامح سيتي الأول وتويا، يعني ملك وملكة معروضين كإله وإلهة: الوشوش الملكية موجودة، جوه الصورة الإلهية. ولما تشوف واحد، دوّر على النمط في باقي المجموعة، لأنه واحد من طرق الفن المصري في تقديم دعوى سياسية من غير ما يكتب جملة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Luxor_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1"
+          ]
+        },
+        {
+          "name": {
+            "en": "The Akhenaten wall",
+            "ar": "حوطة أخناتون"
+          },
+          "text": {
+            "en": "The Akhenaten wall is the piece that needs the most attention, because the two pages describe it differently and the material explains why. The English page calls it a reconstruction of one of the walls of Akhenaten's temple at Karnak; the Arabic page calls it a large gallery for restoring the walls of that temple. Either way the objects are talatat, the small standard blocks Akhenaten used so his temples could be built fast, and which were later taken down and reused as fill, which is why a wall of them has to be rebuilt block by block. Read it as a puzzle that was solved, and check the current position before you go for anything about access.",
+            "ar": "حوطة أخناتون هي القطعة اللي محتاجة أطول وقفة، لأن الصفحتين بيوصفوها بشكل مختلف والمادة نفسها بتشرح ليه. الصفحة الإنجليزية بتسميها إعادة بناء لحوطة من حوائط معبد أخناتون في الكرنك؛ والصفحة العربية بتسميها جاليري كبير لترميم حوائط المعبد ده. وفي الحالتين القطع هي التلاتات، الطوب الصغير القياسي اللي أخناتون استخدمه عشان معابده تتبني بسرعة، واللي بعدها اتهد واتعاد استخدامه في الردم، وعشان كده الحوطة لازم تتبني طوبة طوبة. اقراها كلغز اتحل، وراجع الوضع الحالي قبل ما تروح لأي حاجة عن الدخول."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Luxor_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -12690,7 +12829,17 @@
           "https://www.experienceegypt.eg/files/Luxor-Eng.pdf"
         ]
       }
-    ]
+    ],
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Luxor_Museum": "Luxor Museum, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1": "متحف الأقصر, Arabic Wikipedia",
+      "https://www.sis.gov.eg/Story/189745/Luxor-museum?lang=en-us": "Egyptian State Information Service"
+    },
+    "map": {
+      "lat": 25.4227,
+      "lon": 32.3841,
+      "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1"
+    }
   },
   "nubian-museum": {
     "wear": [
