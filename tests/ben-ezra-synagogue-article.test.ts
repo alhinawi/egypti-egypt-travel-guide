@@ -40,7 +40,7 @@ test('the reported 2023 tension is carried as reported with no verdict',()=>{
 test('the visit is framed around the room, not the manuscripts',()=>{
   const s=items('see');
   assert.match(s,/The manuscripts are in Cambridge/);
-  assert.match(s,/rather than a display case here/);
+  assert.match(s,/not a display case here/);
   assert.match(s,/check the current position/);
   assert.match(s,/The plan is two floors/);
 });
