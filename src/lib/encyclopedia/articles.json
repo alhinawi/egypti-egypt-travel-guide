@@ -31603,47 +31603,197 @@
   },
   "ben-ezra-synagogue": {
     "history": {
-      "en": "Ben Ezra preserves an important chapter of Jewish life in Old Cairo. Its Cairo Geniza accumulated documents over centuries, creating a major record of religious and everyday life; these manuscripts are now held in libraries around the world. The ministry describes the synagogue as no longer in religious use.",
-      "ar": "معبد بن عزرا بيحفظ فصل مهم من تاريخ الحياة اليهودية في مصر القديمة. الجنيزا بتاعته جمعت وثائق على مدار قرون، وبقت سجل مهم للحياة الدينية واليومية؛ المخطوطات دي موجودة دلوقتي في مكتبات حول العالم. الوزارة بتوصف المعبد إنه مش مستخدم للعبادة حاليًا.",
-      "items": [],
+      "en": "The synagogue in Fustat whose storeroom gave the world the Cairo Geniza, the largest cache of medieval Jewish documents ever found, and the reason a modest building in Old Cairo matters far beyond its size. It has been at least three buildings on the same spot, the present one dates from the 1890s, and it is no longer a working congregation: with Egypt's Jewish community reduced to a handful of people it runs as a museum and a tourist site under the Ministry of Tourism and Antiquities. What you see is a beautifully restored late nineteenth-century interior; what happened here is one of the great discoveries in the history of the book.",
+      "ar": "الكنيس اللي في الفسطاط واللي مخزنه أدى للعالم جنيزة القاهرة، أكبر مجموعة وثائق يهودية من العصور الوسطى اتلاقت، وهي السبب إن مبنى صغير في مصر القديمة أهميته أكبر بكتير من حجمه. اتعمل على نفس البقعة تلات مبانٍ على الأقل، والمبنى الحالي من تسعينات القرن التسعتاشر، ومش جماعة شغالة دلوقتي: بعد ما قل عدد الطايفة اليهودية في مصر لشوية ناس، بيدار كمتحف ومزار سياحي تحت وزارة السياحة والآثار. اللي بتشوفه صالة مرممة بجمال من آخر القرن التسعتاشر؛ واللي حصل هنا واحد من أكبر اكتشافات تاريخ الكتاب.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue",
+        "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3_%D8%A8%D9%86_%D8%B9%D8%B2%D8%B1%D8%A7"
+      ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/ben-ezra-synagogue"
+        "https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue",
+        "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3_%D8%A8%D9%86_%D8%B9%D8%B2%D8%B1%D8%A7"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "Where it stands",
+            "ar": "مكانه"
+          },
+          "text": {
+            "en": "Put it in the lane first. The synagogue stands in Fustat, in the part of Old Cairo where the Coptic churches and the Roman fortress sit within a few minutes of each other: Abu Serga, the Hanging Church and the Babylon fortress are all on the same walk, and this is the one Jewish stop among them. The lane is narrow and the building is small, 17 metres by 11.3, so it is a fifteen-minute visit rather than an afternoon, and the district around it is a lived-in neighbourhood, not a museum quarter.",
+            "ar": "حطه في الحارة الأول. الكنيس واقف في الفسطاط، في الجزء من مصر القديمة اللي كنائس القبط وقلعة بابل فيه على دقايق من بعض: أبو سرجة والكنيسة المعلقة وقلعة بابل كلهم في نفس المشية، وده الوقفة اليهودية الوحيدة بينهم. والحارة ضيقة والمبنى صغير، 17 متر في 11.3، فالزيارة ربع ساعة مش نص يوم، والحي اللي حواليه حي ساكن مش منطقة متاحف."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue",
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3_%D8%A8%D9%86_%D8%B9%D8%B2%D8%B1%D8%A7"
+          ]
+        },
+        {
+          "text": {
+            "en": "It is no longer a synagogue in use and the sources say so plainly. The English page records that the congregation has not been active for years and that the building is largely a tourism site and a Jewish museum under the Ministry of Tourism and Antiquities, and the ministry's own page describes it as no longer in religious use. The reason is demographic: the English page records Egypt's Jewish community falling from about 80,000 people in the 1920s to fewer than a dozen of Egyptian ancestry living in Cairo after 2014. Read the building as the archive of a community that has almost gone, and the visit makes more sense.",
+            "ar": "ما بقاش كنيس شغال والمصادر بتقول كده صريح. الصفحة الإنجليزية بتسجل إن الجماعة مش نشطة من سنين وإن المبنى في الأساس مزار سياحي ومتحف يهودي تحت وزارة السياحة والآثار، وصفحة الوزارة نفسها بتوصفه إنه مش مستخدم للعبادة. والسبب سكاني: الصفحة الإنجليزية بتسجل إن الطايفة اليهودية في مصر نزلت من حوالي 80 ألف في العشرينات لأقل من دستة من أصل مصري عايشين في القاهرة بعد 2014. اقرا المبنى كأرشيف طايفة كادت تختفي، والزيارة معناها بيبقى أوضح."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue",
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3_%D8%A8%D9%86_%D8%B9%D8%B2%D8%B1%D8%A7"
+          ]
+        },
+        {
+          "text": {
+            "en": "The name is a chain of older names. It is called Ben Ezra after Ezra the Scribe, as the Arabic page records; the English page gives the older ones, the Synagogue of the Levantines and the Synagogue of the Jerusalemites, and the modern name scholars and Jews use, the Geniza Synagogue. The Arabic page adds that it was also known as the synagogue of the Palestinians or of the Levantines, and that the Jews of Egypt used it in turn, Iraqi Jews, Karaites, Levantines, Ashkenazim and Sephardim, until it settled as a Rabbanite synagogue after the Karaites moved to Fatimid Cairo.",
+            "ar": "الاسم سلسلة أسماء أقدم منه. اتسمى بن عزرا على عزرا الكاتب زي ما الصفحة العربية بتسجل؛ والصفحة الإنجليزية بتدي الأسماء الأقدم، كنيس الشوام وكنيس المقدسيين، والاسم الحديث اللي بيستخدمه الباحثين واليهود، كنيس الجنيزة. والصفحة العربية بتضيف إنه كان معروف كمان بمعبد الفلسطينيين أو معبد الشوام، وإن يهود مصر استخدموه بالتناوب، اليهود العراقيين والقرائين والشوام والأشكناز والسفارديم، لحد ما استقر كنيس للربانيين بعد ما انتقل القرائين لقاهرة المعز."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue",
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3_%D8%A8%D9%86_%D8%B9%D8%B2%D8%B1%D8%A7"
+          ]
+        },
+        {
+          "text": {
+            "en": "The founding is unknown and the two pages disagree about what the 882 sale was. The English page records that the founding date is unknown, that documents from the geniza show the synagogue predates 882 and was probably pre-Islamic, and that although nineteenth-century scholars assumed a church sold in 882 was its origin, modern scholars agree that sale went to a rival congregation, followers of the Babylonian academies, while Ben Ezra followed the academies of Syria Palaestina. The Arabic page, following al-Maqrizi, records the opposite reading: that it was originally a church, a church of the Shamain on the same spot of which no trace remains, sold to the Jews in 882 under a levy Ahmad ibn Tulun imposed on the Christians. Both readings are carried and neither is settled here.",
+            "ar": "التأسيس مجهول والصفحتين مختلفين على معنى بيعة 882. الصفحة الإنجليزية بتسجل إن تاريخ التأسيس مجهول، وإن وثائق الجنيزة بتوري إن الكنيس أقدم من 882 وعلى الأرجح قبل الإسلام، وإنه رغم إن علما القرن التسعتاشر افترضوا إن كنيسة اتباعت سنة 882 هي أصله، الباحثين المحدثين متفقين إن البيعة دي كانت لجماعة منافسة، أتباع مدرسة بابل، والكنيس كان بيتبع مدرسة الشام. والصفحة العربية، ناقلة عن المقريزي، بتسجل القراية العكسية: إنه كان في الأصل كنيسة، كنيسة الشماعين على نفس البقعة ومفيش منها أثر، واتباعت لليهود سنة 882 في ظل مبلغ فرضه أحمد بن طولون على المسيحيين. والقراءتين مكتوبين ومفيش حاجة منهم بتتحسم هنا."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue",
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3_%D8%A8%D9%86_%D8%B9%D8%B2%D8%B1%D8%A7"
+          ]
+        },
+        {
+          "text": {
+            "en": "It has been knocked down and rebuilt more than once, and the first fall was political. In about 1012 the Fatimid caliph al-Hakim bi-Amr Allah ordered the destruction of all Jewish and Christian places of worship, and the original synagogue was torn down with its bricks and timber sold for scrap; the next caliph, al-Zahir, allowed the institutions to be rebuilt, and the synagogue was put up again between 1025 and 1040. That eleventh-century building is the one that matters for everything that follows, because it is the one with the storeroom.",
+            "ar": "اتهد واتبنى تاني أكتر من مرة، والوقعة الأولى كانت سياسة. حوالي 1012 الخليفة الفاطمي الحاكم بأمر الله أمر بهدم كل معابد اليهود والمسيحيين، والكنيس الأصلي اتهد وطوبه وخشبه اتباع خردة؛ والخليفة اللي بعده الظاهر سمح بإعادة بناء المؤسسات، والكنيس اتبنى تاني بين 1025 و1040. والمبنى بتاع القرن الحداشر ده هو المهم لكل اللي جاي، لأنه هو اللي فيه المخزن."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue",
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3_%D8%A8%D9%86_%D8%B9%D8%B2%D8%B1%D8%A7"
+          ]
+        },
+        {
+          "text": {
+            "en": "The geniza is the whole reason the building is famous, and it needs explaining. A geniza is a storeroom where papers carrying the name of God are kept rather than destroyed, because Jewish teaching holds that such writings are stored with reverence and eventually buried in a cemetery; the Arabic page gives the same rule and adds that the word is the root of the Arabic janaza, burial. The eleventh-century building had an unusually large one, two storeys high and more like a silo than an attic, with a rooftop opening you could drop papers through. Documents went in for about 850 years, from the sixth century to the nineteenth, the oldest dated one about 150 years older than the geniza itself, and the collection reached roughly 400,000 items: rabbinic texts, letters, contracts, historical accounts, poems sacred and secular.",
+            "ar": "الجنيزة هي كل سبب شهرة المبنى، ومحتاجة شرح. الجنيزة مخزن بيتحفظ فيه الورق اللي فيه اسم الله بدل ما يتلف، لأن التعليم اليهودي بيقول إن الكتابات دي بتتحفظ بإجلال وبتتدفن بعد كده في مقابر؛ والصفحة العربية بتدي نفس القاعدة وبتضيف إن الكلمة أصل الجنازة العربية. والمبنى بتاع القرن الحداشر كان فيه مخزن كبير بشكل غير عادي، دورين وزي الصومعة أكتر منه زي السطوح، وله فتحة في السطح تنزل منها الورق. والوثائق دخلت فيه حوالي 850 سنة، من القرن السادس للقرن التسعتاشر، وأقدم وثيقة مؤرخة فيه أقدم من الجنيزة نفسها بحوالي 150 سنة، والمجموعة وصلت حوالي 400 ألف قطعة: نصوص دينية ورسايل وعقود وحكايات تاريخية وقصايد دينية ودنيوية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue",
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3_%D8%A8%D9%86_%D8%B9%D8%B2%D8%B1%D8%A7"
+          ]
+        },
+        {
+          "text": {
+            "en": "How it left Egypt is a story of nineteenth-century collectors, and the page is honest about it. Jacob Saphir was the first to see what the storeroom was and described it in an 1874 book; Elkan Nathan Adler was the first European to go in, in 1896, and bought a sackful of documents; in December 1896 Solomon Schechter began the first real academic investigation and arranged for a large selection to go to Cambridge. While the synagogue was being rebuilt between 1889 and 1892 the documents lay in an enormous pile in the open, and Count Riamo d'Hulst spent 55 days working through what he could and sent 16 sacks to the Bodleian Library in May 1898. The collection is now divided between academic libraries, most of it in Cambridge University Library, and none of it is here.",
+            "ar": "خروجها من مصر حكاية جامعين من القرن التسعتاشر، والصفحة صريحة فيها. جاكوب سافير أول واحد شاف المخزن ده إيه ووصفه في كتاب سنة 1874؛ وإلكان ناثان أدلر أول أوروبي دخل، سنة 1896، واشترى شوال وثائق؛ وفي ديسمبر 1896 سولومون شختر بدأ أول بحث أكاديمي حقيقي ورتب إن مجموعة كبيرة تروح لكامبريدج. وأثناء إعادة بناء الكنيس بين 1889 و1892 الوثائق كانت مرمية في كومة كبيرة في العراء، والكونت ريامو دولست قضى 55 يوم يشتغل على اللي يقدر عليه وبعت 16 شوال لمكتبة بودليان في مايو 1898. والمجموعة دلوقتي مقسمة على مكتبات أكاديمية، معظمها في مكتبة جامعة كامبريدج، ومفيش حاجة منها هنا."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue",
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3_%D8%A8%D9%86_%D8%B9%D8%B2%D8%B1%D8%A7"
+          ]
+        },
+        {
+          "text": {
+            "en": "Maimonides lived around the corner and the fire that burnt Fustat is the same one that hit the mosque next door. The English page records that in 1168, the year the vizier Shawar had Fustat burnt to keep it from Amalric of Jerusalem, Maimonides settled in Fustat a short walk from the synagogue, lived there until his death in 1204, became Nagid of the Egyptian Jewish community in 1171 and worshipped here; many geniza documents, some in his own hand, are the main primary sources for his life. Saladin, who took Egypt soon after, ordered Fustat rebuilt. If you have read the Amr ibn al-As page, this is the same fire from the other side of the lane.",
+            "ar": "ابن ميمون كان ساكن على الناصية، والحريق اللي حرّق الفسطاط هو نفسه اللي ضرب الجامع اللي جنبه. الصفحة الإنجليزية بتسجل إنه في 1168، وهي السنة اللي الوزير شاور حرّق فيها الفسطاط عشان ما توقعش في إيد أمالريك المقدسي، ابن ميمون استقر في الفسطاط على مشية قصيرة من الكنيس، وعاش فيها لحد موته سنة 1204، وبقى ناجيد الطايفة اليهودية في مصر سنة 1171 وصلى هنا؛ ووثائق كتير من الجنيزة، بعضها بخط إيده، هي المصادر الأساسية لحياته. وصلاح الدين، اللي خد مصر بعدها بشوية، أمر بإعادة بناء الفسطاط. ولو قريت صفحة عمرو بن العاص، ده نفس الحريق من الناحية التانية من الحارة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue",
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3_%D8%A8%D9%86_%D8%B9%D8%B2%D8%B1%D8%A7"
+          ]
+        },
+        {
+          "text": {
+            "en": "The building you walk into is late and the last century is the clearest part. The English page records a repair in 1488, a renovation in the 1880s, a complete rebuild in the early 1890s and a remodelling in the early twentieth century, and gives the 1890s as the date of the present structure; the Arabic page records the community demolishing it and building it new in 1890. The Egyptian government restored it in 1991 with the Canadian Centre for Architecture and it became a tourist site, and after a decade of renovation by the Drop of Milk Association, which works on Egyptian Jewish heritage, it was inaugurated on 31 August 2023 by Prime Minister Mostafa Madbouly, with the ceiling reinforced and the library restored. The English page also records that in December 2023 tension was reported between the remaining Jews and the authority that manages the site; that is carried as reported, with no verdict.",
+            "ar": "المبنى اللي بتدخله متأخر، والقرن الأخير هو أوضح جزء فيه. الصفحة الإنجليزية بتسجل ترميم سنة 1488، وتجديد في التمانينات من القرن التسعتاشر، وإعادة بناء كاملة في أول التسعينات، وتعديل في أول القرن العشرين، وبتدي التسعينات كتاريخ للمبنى الحالي؛ والصفحة العربية بتسجل إن الطايفة هدته وبنته من جديد سنة 1890. والحكومة المصرية رممته سنة 1991 بالاشتراك مع المركز الكندي للعمارة وبقى مزار سياحي، وبعد ترميم دام عشر سنين على إيد جمعية قطرة اللبن اللي بتشتغل على التراث اليهودي المصري، اتفتح في 31 أغسطس 2023 على إيد رئيس الوزراء مصطفى مدبولي، والسقف اتدعم والمكتبة اترمت. والصفحة الإنجليزية كمان بتسجل إنه في ديسمبر 2023 اتقال إن فيه توتر بين اليهود الباقيين والجهة اللي بتدير الموقع؛ وده مكتوب كخبر منقول من غير حسم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue",
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3_%D8%A8%D9%86_%D8%B9%D8%B2%D8%B1%D8%A7"
+          ]
+        }
       ]
     },
     "see": {
-      "en": "Details to look for, subject to the areas open during your visit.",
-      "ar": "تفاصيل تستاهل تشوفها، حسب الأجزاء المفتوحة وقت زيارتك.",
-      "items": [
-        {
-          "text": {
-            "en": "The central bimah, or reading platform.",
-            "ar": "البيما، منصة القراءة في منتصف المعبد."
-          },
-          "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/ben-ezra-synagogue"
-          ]
-        },
-        {
-          "text": {
-            "en": "The hekhal decorated with arabesque and mother-of-pearl inlay.",
-            "ar": "الهيكل المزخرف بالأرابيسك وتطعيم الصدف."
-          },
-          "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/ben-ezra-synagogue"
-          ]
-        },
-        {
-          "text": {
-            "en": "Hebrew inscriptions of the Ten Commandments. Do not expect the dispersed Geniza manuscripts to be displayed here.",
-            "ar": "نقوش الوصايا العشر بالعبرية. ما تتوقعش إن مخطوطات الجنيزا المتفرقة معروضة هنا."
-          },
-          "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/ben-ezra-synagogue"
-          ]
-        }
+      "en": "A small nineteenth-century synagogue interior in the lane of the Coptic churches in Old Cairo, now a museum: two floors with the women's gallery above, two rows of marble columns with carved capitals, a central section with a light opening over the bimah, and the hekhal with the ark on the east side, facing Jerusalem. The Cairo Geniza that made it famous is not here, so come for the room, the story and the courtyard well rather than for manuscripts.",
+      "ar": "صالة كنيس صغيرة من القرن التسعتاشر في حارة كنائس القبط في مصر القديمة، بقت متحف: دورين ودور الستات فوق، وصفين أعمدة رخام بتيجان محفورة، وقسم أوسط فيه فتحة نور فوق المنصة، والهيكل بالتابوت في الناحية الشرقية، بيستقبل القدس. والجنيزة اللي شهرته مش هنا، فروح عشان الصالة والحكاية وبير الحوش مش عشان المخطوطات.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue",
+        "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3_%D8%A8%D9%86_%D8%B9%D8%B2%D8%B1%D8%A7"
       ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/ben-ezra-synagogue"
+        "https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue",
+        "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3_%D8%A8%D9%86_%D8%B9%D8%B2%D8%B1%D8%A7"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "The two floors",
+            "ar": "الدورين"
+          },
+          "text": {
+            "en": "The plan is two floors and the division is the first thing to read. The Arabic page records the ground floor for the men and the upper floor for the women's prayer, the pattern in most synagogues and assemblies of the period, and the English page's own photographs label that upper gallery as the mechitza. The building faces Jerusalem, so the whole room is oriented rather than arranged, and the hekhal, the ark that holds the scrolls, is on the eastern side.",
+            "ar": "التخطيط دورين والتقسيم أول حاجة تتقري. الصفحة العربية بتسجل إن الدور الأرضي للرجال والدور العلوي لصلاة الستات، وهو النمط في أغلب الكنائس والمحافل في الفترة دي، وصور الصفحة الإنجليزية نفسها بتسمي الدور العلوي ده الماحيتسا. والمبنى بيستقبل القدس، فالصالة كلها متوجهة مش مرتّبة بس، والهيكل، التابوت اللي فيه اللفائف، في الناحية الشرقية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue",
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3_%D8%A8%D9%86_%D8%B9%D8%B2%D8%B1%D8%A7"
+          ]
+        },
+        {
+          "text": {
+            "en": "The hall itself is three sections and the middle one is the one to stand in. The Arabic page records two rows of marble columns with fine capitals dividing the space, the largest section in the middle with a shukhshikha, an opening for light and ventilation, over it, the preaching platform in the centre with the seats of the congregation around it, and the hekhal on the east side with the ark and the Torah scrolls. Look up first: the ceiling and its opening are what the restoration brought back.",
+            "ar": "الصالة نفسها تلات أقسام والوسطاني هو اللي تقف فيه. الصفحة العربية بتسجل صفين أعمدة رخام بتيجان بديعة بيقسموا المساحة، وأكبر قسم في النص وفوقه شخشيخة، فتحة للنور والتهوية، ومنصة الوعظ في الوسط وحواليها مقاعد المصلين، والهيكل في الناحية الشرقية بالتابوت ولفائف التوراة. بص لفوق الأول: السقف وفتحته هما اللي الترميم رجّعهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue",
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3_%D8%A8%D9%86_%D8%B9%D8%B2%D8%B1%D8%A7"
+          ]
+        },
+        {
+          "text": {
+            "en": "The carved Torah ark door is the object with the best story in the building and the original is not here. The English page records a carved wooden door attributed to the synagogue and jointly owned by the Walters Art Museum in Baltimore and the Yeshiva University Museum in New York; radiocarbon dating puts the wood in the eleventh century, but the carving is Mamluk in style, more fifteenth century than Fatimid, and one theory is that the wood came from the bimah damaged in a fifteenth-century fire. Traces of paint on it are no older than the nineteenth century. Two museums in America hold it, and the synagogue has the story.",
+            "ar": "باب تابوت التوراة المحفور هو القطعة اللي حكايتها أحلى في المبنى، والأصل مش هنا. الصفحة الإنجليزية بتسجل باب خشب محفور منسوب للكنيس ومملوك بالاشتراك بين متحف والترز في بالتيمور ومتحف جامعة يشيفا في نيويورك؛ والتأريخ بالكربون بيرجع الخشب للقرن الحداشر، لكن الحفر على طراز مملوكي، أقرب للقرن الخمستاشر منه للفاطمي، وفيه نظرية إن الخشب جاي من المنصة اللي اتلفت في حريق في القرن الخمستاشر. وآثار الدهان عليه مش أقدم من القرن التسعتاشر. متحفين في أمريكا شايلينه، والكنيس شايل الحكاية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue",
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3_%D8%A8%D9%86_%D8%B9%D8%B2%D8%B1%D8%A7"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Well of Moses in the courtyard behind is the folklore stop. The English page records a well behind the buildings in a fenced enclosure with a protective grill on top, and the stories attached to it: that this is where the infant Moses was hidden by his mother and watched by his sister until Pharaoh's daughter found him, and that Mary drew water here to bathe the infant Jesus. The Arabic page records a related Jewish tradition that Moses chose a place for prayer beside the Nile on this ground after a plague struck the country. These are traditions told at the spot, and the page carries them as traditions.",
+            "ar": "بير موسى في الحوش اللي ورا هو وقفة الحكايات. الصفحة الإنجليزية بتسجل بير ورا المباني في حوش مسوّر وعليه شبك حماية، والحكايات المربوطة بيه: إن ده المكان اللي موسى الطفل اتخبى فيه على إيد أمه واتحرس على إيد أخته لحد ما بنت فرعون لقيته، وإن مريم سحبت مية من هنا عشان تغسل الطفل عيسى. والصفحة العربية بتسجل تقليد يهودي قريب إن موسى اختار مكان للصلاة جنب النيل على الأرض دي بعد ما الطاعون ضرب البلد. دي تقاليد بتتحكي في المكان، والصفحة بتقدمها كتقاليد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue",
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3_%D8%A8%D9%86_%D8%B9%D8%B2%D8%B1%D8%A7"
+          ]
+        },
+        {
+          "name": {
+            "en": "The library",
+            "ar": "المكتبة"
+          },
+          "text": {
+            "en": "The library is the part people expect and it is the part that will disappoint, so know before you go. The manuscripts are in Cambridge, Oxford, New York, Baltimore and elsewhere, and the page that made the building famous is a page in a library, not a display case here; the Arabic page notes that the library holds rare books and periodicals on the Jewish community in Egypt rather than the geniza itself. What remains on site is the room, the restored ceiling and the memory of the storeroom, and for the documents you read about them elsewhere.",
+            "ar": "المكتبة هي الجزء اللي الناس بتتوقعه وهي الجزء اللي هيخيّب الأمل، فاعرف قبل ما تروح. المخطوطات في كامبريدج وأكسفورد ونيويورك وبالتيمور وأماكن تانية، والصفحة اللي شهرت المبنى صفحة في مكتبة مش فترينة هنا؛ والصفحة العربية بتسجل إن المكتبة فيها كتب ودوريات نادرة عن الطايفة اليهودية في مصر مش الجنيزة نفسها. واللي فاضل في المكان هو الصالة والسقف المرمم وذاكرة المخزن، وللمخطوطات بتقرا عنها في مكان تاني."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue",
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3_%D8%A8%D9%86_%D8%B9%D8%B2%D8%B1%D8%A7"
+          ]
+        },
+        {
+          "name": {
+            "en": "Planning the visit",
+            "ar": "ترتيب الزيارة"
+          },
+          "text": {
+            "en": "Plan it as a stop in the Coptic quarter and check the current position. The synagogue is administered as a museum and a tourist site, dress and behaviour follow the churches around it, and the lane is busy with school groups in the morning; the Hanging Church, Abu Serga and the fortress are minutes away, so the sensible order is the whole lane in one walk rather than a separate trip. Anything about opening or access is the administration's and changes, so confirm before you go.",
+            "ar": "خططها وقفة في المحلة القبطية وراجع الوضع الحالي. الكنيس بيدار كمتحف ومزار سياحي، واللبس والسلوك زي الكنائس اللي حواليه، والحارة مزدحمة برحلات المدارس الصبح؛ والكنيسة المعلقة وأبو سرجة والقلعة على دقايق، فالترتيب المعقول هو الحارة كلها في مشية واحدة مش مشوار لوحده. وأي حاجة عن الفتح أو الدخول دي بيد الإدارة وبتتغير، فأكد قبل ما تروح."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue",
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3_%D8%A8%D9%86_%D8%B9%D8%B2%D8%B1%D8%A7"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -31955,7 +32105,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-23",
     "photos": {
       "cairo-food-koshary": {
         "file": "cairo-food-koshary",
@@ -31992,6 +32142,16 @@
           "https://egymonuments.gov.eg/en/monuments/ben-ezra-synagogue"
         ]
       }
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue": "Ben Ezra Synagogue, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3_%D8%A8%D9%86_%D8%B9%D8%B2%D8%B1%D8%A7": "كنيس بن عزرا, Arabic Wikipedia",
+      "https://egymonuments.gov.eg/en/monuments/ben-ezra-synagogue": "Egyptian Ministry of Tourism and Antiquities"
+    },
+    "map": {
+      "lat": 30.00581,
+      "lon": 31.23097,
+      "source": "https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue"
     }
   },
   "abu-serga-church": {
