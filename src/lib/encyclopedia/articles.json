@@ -40874,47 +40874,191 @@
   },
   "gayer-anderson-museum": {
     "history": {
-      "en": "The museum joins two Ottoman-period houses dating to 1545 and 1631. Gayer-Anderson lived here and assembled furnishings and antiquities under an agreement that left them to Egypt when he departed permanently in 1942. The house museum is also known as Bayt al-Kritliyya.",
-      "ar": "المتحف بيجمع بيتين من العصر العثماني اتبنوا سنة 1545 و1631. جاير أندرسون عاش هنا وجمع أثاث وآثار باتفاق إنها تؤول لمصر لما يسيب البلد نهائيًا، وده حصل سنة 1942. متحف البيت معروف كمان ببيت الكريتلية.",
-      "items": [],
+      "en": "The Gayer-Anderson Museum is two 17th-century houses joined into one, built against the outer wall of the Ibn Tulun mosque in Cairo. The larger house went up around 1631 for a merchant family, took the name Bayt al-Kritliyya from a later owner, and was lived in from 1935 by Major Robert Gayer-Anderson, who restored it, filled it with his collection and gave both to the Egyptian government in 1942. It is the best place in Cairo to walk through a merchant's house rather than a palace.",
+      "ar": "متحف جاير أندرسون هو بيتين من القرن 17 اتحولوا لمتحف واحد، اتبنوا على الحيطة الخارجية لجامع ابن طولون في القاهرة. البيت الكبير اتبنى حوالي 1631 لعيلة تاجر، وخد اسم بيت الكريتلية من مالكة جت بعده، وسكن فيه من 1935 الرائد روبرت جاير أندرسون، اللي رممه وملاه بمجموعته وأدى البيتين للحكومة المصرية سنة 1942. وهو أحسن مكان في القاهرة تمشي فيه في بيت تاجر مش في قصر.",
       "source_urls": [
+        "https://en.wikipedia.org/wiki/Gayer-Anderson_Museum",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%AA%D9%84%D9%8A%D8%A9",
         "https://egymonuments.gov.eg/en/museums/gayer-anderson-museum/"
-      ]
-    },
-    "see": {
-      "en": "Look for these features where current access permits.",
-      "ar": "دور على التفاصيل دي في الأجزاء المتاحة للزيارة.",
+      ],
       "items": [
         {
           "text": {
-            "en": "The linked historic houses and their domestic architecture.",
-            "ar": "البيتين التاريخيين المتصلين وعمارة السكن فيهم."
+            "en": "The museum is two houses that grew into each other. Both pages record that it consists of two houses built using the outer wall of the Mosque of Ahmad ibn Tulun as their support, and the Arabic page names them: Bayt al-Kritliyya and Bayt Amina bint Salem. The English page calls the pairing one of the remaining examples of 17th-century domestic architecture in Cairo. Look at how the houses lean on the mosque wall before you go in: the building is not free-standing, and that is the point of it.",
+            "ar": "المتحف بيتين اتداخلوا في بعض. الصفحتين بتسجلوا إنه بيتكون من بيتين اتبنوا باستخدام الحيطة الخارجية لجامع أحمد بن طولون كدعامة، والصفحة العربية بتسميهم: بيت الكريتلية وبيت آمنة بنت سالم. والصفحة الإنجليزية بتسمي الاتنين واحد من الأمثلة الفاضلة للعمارة السكنية في القاهرة في القرن 17. بص على البيتين وهما متسندين على حيطة الجامع قبل ما تدخل: المبنى مش قايم لوحده، ودي حكايته."
           },
           "source_urls": [
+            "https://en.wikipedia.org/wiki/Gayer-Anderson_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%AA%D9%84%D9%8A%D8%A9",
             "https://egymonuments.gov.eg/en/museums/gayer-anderson-museum/"
           ]
         },
         {
           "text": {
-            "en": "Decorated reception rooms and period furnishings.",
-            "ar": "قاعات الاستقبال المزخرفة والأثاث."
+            "en": "The two houses have two builders and two dates, and the official page gives both. The Ministry page dates the first house to 947 AH, which it gives as 1545, built by the scholar Abd al-Qadir al-Hadad, later owned by Lady Amina bint Salem, and the second to 1041 AH, which it gives as 1631, for Hajj Muhammad ibn Salem ibn Jilmam al-Jazar. The Wikipedia pages name the builder of the larger house as Hajj Mohamed Salem Galman al-Gazzar, date that house to 1632 in one place and 1631 in another, and call the house Mamluk where the Ministry page calls the two houses Ottoman and 16th to 17th century. The dates, the builder's name and the period label are left as the pages give them.",
+            "ar": "البيتين ليهم بانيين وتاريخين، والصفحة الرسمية بتدي الاتنين. صفحة الوزارة بتأرخ البيت الأول بسنة 947 هجرية، وبتقول إنها 1545، بناه العالم عبد القادر الحداد، وملكته بعده الست آمنة بنت سالم، والبيت التاني بسنة 1041 هجرية، وبتقول إنها 1631، للحاج محمد بن سالم بن جلمام الجزار. وصفحات ويكيبيديا بتسمي باني البيت الأكبر الحاج محمد سالم غلمان الجزار، وبتأرخ البيت ده بسنة 1632 في موضع و1631 في موضع تاني، وبتقول عليه مملوكي بينما صفحة الوزارة بتقول على البيتين عثماني والقرن 16 و17. التواريخ واسم الباني ومسمى الحقبة مسيبين زي ما الصفحات أدتهم."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/museums/gayer-anderson-museum/"
+            "https://egymonuments.gov.eg/en/museums/gayer-anderson-museum/",
+            "https://en.wikipedia.org/wiki/Gayer-Anderson_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%AA%D9%84%D9%8A%D8%A9"
           ]
         },
         {
           "text": {
-            "en": "The collection of Egyptian, Islamic and Asian objects, subject to current display access.",
-            "ar": "مجموعة القطع المصرية والإسلامية والآسيوية، حسب المعروض والمتاح للزيارة."
+            "en": "The name on the door is a later owner's. Both pages record that the larger house later came into the possession of a wealthy Muslim woman from Crete, and that the house became known as Bayt al-Kritliyya, the house of the Cretan woman; the Arabic page lists the variants the name has carried, Bayt al-Kritliyya, Bayt al-Kridliyya and Bayt al-Gridliyya. The builder's name is on the sabil, the owner's name is on the house: read them as two different layers of the same building.",
+            "ar": "الاسم اللي على الباب بتاع مالكة جت بعد كده. الصفحتين بتسجلوا إن البيت الأكبر دخل بعدها في ملك سيدة مسلمة غنية من كريت، وإن البيت اتشهر باسم بيت الكريتلية، بيت الست الكريتية؛ والصفحة العربية بتعد الصيغ اللي الاسم مشي بيها، بيت الكريتلية وبيت الكريدلية وبيت الجريدلية. اسم الباني على السبيل واسم المالكة على البيت: اقراهم كطبقتين مختلفين في نفس المبنى."
           },
           "source_urls": [
+            "https://egymonuments.gov.eg/en/museums/gayer-anderson-museum/",
+            "https://en.wikipedia.org/wiki/Gayer-Anderson_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%AA%D9%84%D9%8A%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The house survived a clearance programme. Both pages record that in 1928 the Egyptian government began clearing the private houses built against the mosque wall, many of them in poor condition, as part of a plan to make the Islamic monuments easier to reach, and that the Committee for the Conservation of Arab Monuments objected to the demolition of Bayt al-Kritliyya on the grounds that the house was well preserved; it was kept, and its side walls were strengthened after the neighbouring houses came down. That decision is why there is a museum here at all.",
+            "ar": "البيت عاش بعد برنامج إزالة. الصفحتين بتسجلوا إنه في 1928 الحكومة المصرية بدأت تشيل البيوت الخاصة اللي كانت ملاصقة لحيطة الجامع، وكثير منها كان في حالة سيئة، في خطة لتسهيل الوصول للمعالم الإسلامية، وإن لجنة حفظ الآثار العربية اعترضت على هدم بيت الكريتلية بحجة إن البيت محفوظ كويس؛ فاتساب، واتقوتت حياطه الجانبية بعد ما البيوت اللي حواليه اتهدت. والقرار ده هو سبب إن فيه متحف هنا أصلاً."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Gayer-Anderson_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%AA%D9%84%D9%8A%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The man the museum is named for was a soldier before he was a collector. Both pages record that Robert Grenville Gayer-Anderson joined the Royal Army Medical Corps in 1904, transferred to the Egyptian Army in 1907, was promoted Major in 1914, retired from the army in 1919 to become Senior Inspector in the Egyptian Ministry of the Interior, later served as Oriental Secretary to the British Residency in Cairo, and retired from that in 1924 while staying in Egypt to work on Egyptology. In 1935 he was given permission to live in the house, which had just been restored, and he installed electricity and plumbing and restored the fountains and pavements.",
+            "ar": "الراجل اللي المتحف متسمي عليه كان عسكري قبل ما يبقى جامع تحف. الصفحتين بتسجلوا إن روبرت غرينفيل جاير أندرسون انضم للفيلق الطبي بالجيش الملكي البريطاني سنة 1904، واتنقل للجيش المصري سنة 1907، واترقى لرتبة رائد سنة 1914، واتقاعد من الجيش سنة 1919 ليتولى منصب كبير المفتشين في وزارة الداخلية المصرية، وبعدها بقى السكرتير الشرقي للمقيمية البريطانية في القاهرة، واتقاعد من المنصب ده سنة 1924 وهو لسه مقيم في مصر بيشتغل في المصريات. وفي 1935 اتادى له إذن يسكن في البيت اللي كان اتجدد وقتها، فدخل الكهرباء والسباكة ورمم النوافير والأرصفة."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/museums/gayer-anderson-museum/",
+            "https://en.wikipedia.org/wiki/Gayer-Anderson_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%AA%D9%84%D9%8A%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The collection came with a condition. The Ministry page records that in 1935 Gayer-Anderson asked the Assembly for the Preservation of Arab Antiquities for permission to live in the two houses and furnish them in the Islamic-Arabic style, proposing to gather a collection of pharaonic, Islamic and Asiatic antiquities that would belong to the Egyptian people after his death or when he left Egypt for good; the Assembly agreed, and when he left the house in 1942 the two houses passed to the Assembly, which turned the building into the museum. The English Wikipedia page adds that he installed electricity and plumbing, restored fountains and pavements, kept a sailing boat on the Nile to collect antiquities from all over Egypt, and that King Farouk gave him the title of Pasha; he died in England in 1945.",
+            "ar": "المجموعة جت بشرط. صفحة الوزارة بتسجل إن جاير أندرسون في 1935 طلب من لجنة حفظ الآثار العربية إذن يسكن البيتين ويأثثهم على الطراز الإسلامي العربي، واقترح يجمع مجموعة من الآثار المصرية القديمة والإسلامية والآسيوية تكون ملك للشعب المصري بعد موته أو لما يسيب مصر نهائي، واللجنة وافقت، ولما ساب البيت في 1942 البيتين آلت للجنة اللي حولت المبنى لمتحف جاير أندرسون. والصفحة الإنجليزية بتضيف إنه دخل الكهرباء والسباكة ورمم النوافير والأرصفة، وكان عنده مركب شراعي على النيل بيجمع بيه التحف من كل مصر، وإن الملك فاروق أداله لقب الباشوية؛ ومات في إنجلترا سنة 1945."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/museums/gayer-anderson-museum/",
+            "https://en.wikipedia.org/wiki/Gayer-Anderson_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%AA%D9%84%D9%8A%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "What the museum is today is measured on the Arabic page. It gives the total area as 4,000 square metres with the museum building at 2,000 square metres, and counts 29 halls, known for their wooden ceilings decorated with plant and geometric motifs, with a sabil that has a well below it and a set of specialised halls, among them the Indian, the Chinese, the Damascene and the Persian. The English page does not give the area or the count. Read the halls as a house that grew wings rather than a purpose-built gallery.",
+            "ar": "اللي المتحف عليه النهارده مقاس في الصفحة العربية. بتدي المساحة الكلية 4,000 متر مربع ومبنى المتحف 2,000 متر مربع، وبتعد 29 قاعة مشهورة بأسقفها الخشبية المزينة بزخارف نباتية وهندسية، ومعاها سبيل تحته بئر ومجموعة قاعات متخصصة، منها الهندية والصينية والدمشقية والفارسية. والصفحة الإنجليزية مش بتدي المساحة ولا العدد. اقرا القاعات كبيت كبر وضم أجنحة مش كجاليري اتبنى مخصوص."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%AA%D9%84%D9%8A%D8%A9",
+            "https://en.wikipedia.org/wiki/Gayer-Anderson_Museum"
+          ]
+        },
+        {
+          "text": {
+            "en": "The house has been on film. Both pages record that part of the James Bond film The Spy Who Loved Me was shot in the museum, and the English page places those scenes in the ceremonial reception hall and on the rooftop terrace. The Arabic page adds a set of photographs of the two houses before and after the restoration by the committee, kept with the museum's archive. If you have seen the film, the reception hall and the roof are the two rooms you will recognise.",
+            "ar": "البيت اتصور في السينما. الصفحتين بتسجلوا إن جزء من فيلم جيمس بوند «الجاسوس اللي حبني» اتصور في المتحف، والصفحة الإنجليزية بتحدد المشاهد دي في قاعة الاستقبال الرسمية وعلى شرفة السطح. والصفحة العربية بتضيف مجموعة صور للبيتين قبل وبعد ترميم اللجنة، محفوظة مع أرشيف المتحف. لو شفت الفيلم، قاعة الاستقبال والسطح هما الحجرتين اللي هتعرفهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Gayer-Anderson_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%AA%D9%84%D9%8A%D8%A9"
+          ]
+        }
+      ]
+    },
+    "see": {
+      "en": "Two houses leaning on the wall of the Ibn Tulun mosque, a courtyard with a fountain, a guest room and a family side, and halls that each hold one kind of thing. The building is the exhibit; walk it slowly and look up at the ceilings.",
+      "ar": "بيتين متسندين على حيطة جامع ابن طولون، وفناء فيه فسقية، ومقعد للضيوف وجهة للعيلة، وقاعات كل واحدة شايلة نوع واحد من الحاجات. المبنى نفسه هو المعروض؛ امشيه على مهلك وبص على الأسقف.",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Gayer-Anderson_Museum",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%AA%D9%84%D9%8A%D8%A9",
+        "https://egymonuments.gov.eg/en/museums/gayer-anderson-museum/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start in the courtyard, because it is the room the house is built around. The English page gives its floor as marble, notes that the windows of the family side open onto it and that a stairway to that side stands in it, and gives the Bats' Well, Bier al-Watawit, as about fifteen metres deep. The Arabic page adds that Gayer-Anderson installed the fountain at its centre with his dedication on it, that the well served the household and the animals kept in a small stable, and that the courtyard holds a row of water jars and the jar stand known as the kilg, with a basin for the birds.",
+            "ar": "ابدأ بالفناء، لأنه الحجرة اللي البيت متبني حواليها. الصفحة الإنجليزية بتدي أرضه رخام، وبتقول إن شبابيك الجهة العائلية بتفتح عليه وإن فيه سلم بيطلع للجهة دي، وبتدي بئر الوطواط بعمق حوالي خمسة عشر متر. والصفحة العربية بتضيف إن جاير أندرسون ركب الفسقية في نصه وعليها إهداؤه، وإن البئر كان بيشرب منها أهل البيت والدواب اللي كانت في إسطبل صغير، وإن الفناء فيه صف أزيار مياه وحامل الزير المعروف بالكيلج، مزود بحوض للطيور."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Gayer-Anderson_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%AA%D9%84%D9%8A%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The house is split in two, and the split is the tour. Both pages record the division into the haramlik, the family side, and the salamlik, the guest side, with the English page adding that only the master, the family and close friends had access to the family side. The Arabic page puts the men's guest sitting room, the maq'ad, in two iwans with a lowered floor between them, the durqaa, where guests took off their shoes before sitting on the raised stone benches. Walk the guest side first and the family side after, and the plan stops feeling like a maze.",
+            "ar": "البيت مقسوم نصين، والقسمة دي هي الزيارة. الصفحتين بتسجلوا التقسيم لالحرملك، جهة العيلة، والسلاملك، جهة الضيوف، والصفحة الإنجليزية بتضيف إن السيد وأهل البيت والأصدقاء المقربين بس كان لهم دخول لجهة العيلة. والصفحة العربية بتحط مجلس الرجالة، المقعد، في إيوانين وبينهم أرضية منخفضة، الدرقاعة، كان الضيوف بيقلعوا أحذيتهم فيها قبل ما يقعدوا على المصاطب الحجرية المرتفعة. امشي جهة الضيوف الأول وبعدها جهة العيلة، والتخطيط بيبطّل يحس كمتاهة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Gayer-Anderson_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%AA%D9%84%D9%8A%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The maq'ad and the qa'a carry the objects, so slow down there. The English page gives the maq'ad brass bowls dated somewhere between the fourteenth and the seventeenth century, and the qa'a marble tables, with a piece of the kiswa, the covering of the Kaaba, in green silk, given by Lewa Yehia Pasha. The Arabic page describes the maq'ad's pierced brass lanterns and an alabaster table carved with verses from Surat Nuh in gilded recessed lettering, and the blue and turquoise glass vases shown in wall cupboards under wooden panels written in thuluth script.",
+            "ar": "المقعد والقاعة هما اللي شايلين القطع، فخد وقتك فيهم. الصفحة الإنجليزية بتدي في المقعد طاسات نحاس بيرجع تاريخها لحاجة بين القرن الرابع عشر والقرن السابع عشر، وفي القاعة مناضد رخام، ومعاها قطعة من الكسوة، كسوة الكعبة، من الحرير الأخضر، هدية من اللواء يحيى باشا. والصفحة العربية بتوصف فوانيس المقعد النحاس المخرم، ومنضدة من المرمر الشفاف محفور عليها آيات من سورة نوح بالحفر الغائر المذهب، وزهريات الزجاج الأزرق والفيروز معروضة في دواليب حائطية تحتها لوحات خشبية مكتوبة بخط الثلث."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Gayer-Anderson_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%AA%D9%84%D9%8A%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The rooms around the courtyard were stores, and they are galleries now. The Arabic page calls them the hawasil, the rooms that held grain and housed the servants, and lists what they became: the hall of the masterpieces of the house, the hall of its old doors, removed during later development and shown together, the hall of Coptic textile with manuscripts kept in a shell-and-ivory inlaid library, and the archive hall with black-and-white photographs of the two houses before and after the committee's restoration. The English page gives the khazna, the safe room between the men's and women's quarters where coffee was made, now holding miniature Persian paintings.",
+            "ar": "الحجرات اللي حوالين الفناء كانت مخازن، وبقت قاعات عرض. الصفحة العربية بتسميها الحواصل، الحجرات اللي كانت بتخزن الغلال وتقيم الخدم، وبتعدد اللي بقت عليه: قاعة روائع الكريتلية، وقاعة أبواب البيت القديمة اللي اتشالت في عمليات التطوير وبتتعرض مع بعض، وقاعة النسيج القباطي ومعاها مخطوطات محفوظة في مكتبة مزخرفة بشغل الصدف والعاج، وقاعة الأرشيف وفيها صور أبيض وأسود للبيتين قبل وبعد ترميم اللجنة. والصفحة الإنجليزية بتدي الخزنة، الحجرة الآمنة بين قسم الرجالة وقسم الستات اللي كان بيتعمل فيها القهوة، واللي بقت بتعرض لوحات فارسية مصغرة."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%AA%D9%84%D9%8A%D8%A9",
+            "https://en.wikipedia.org/wiki/Gayer-Anderson_Museum"
+          ]
+        },
+        {
+          "text": {
+            "en": "The specialised halls are the reason to come back a second time. The Arabic page names the Indian, the Chinese, the Damascene and the Persian among the halls set aside for one kind of object each, and the English page gives the service room with its dresses and cupboards designed by Gayer-Anderson after Turkish examples, and the harem, a large room on four columns with windows on all four sides and Persian cupboards from a palace in Tehran, each holding a different collection. Pick the two that match what you already collect and skip the rest without guilt.",
+            "ar": "القاعات المتخصصة هي سبب إنك ترجع تاني. الصفحة العربية بتسمي الهندية والصينية والدمشقية والفارسية من القاعات المخصصة لنوع واحد من القطع، والصفحة الإنجليزية بتدي غرفة الخدمة وفيها الفساتين والدواليب اللي صممها جاير أندرسون على أمثلة تركية، والحرم، حجرة كبيرة على أربع أعمدة بشبابيك على الجهات الأربع وفيها دواليب فارسية من قصر في طهران، كل واحد فيها شايل مجموعة مختلفة. اختار القاعتين اللي يشبهوا اللي بتجمعه إنت، وسيب الباقي من غير ذنب."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%AA%D9%84%D9%8A%D8%A9",
+            "https://en.wikipedia.org/wiki/Gayer-Anderson_Museum"
+          ]
+        },
+        {
+          "text": {
+            "en": "Five entrances, and only one of them was for the household to use as a front door. The English page counts five main entrances: one for the ladies, the sabil, one through the garden and two doors of honour. The Arabic page describes the main entrance on the right of the mosque corner, with a bench outside it where the guard or the servants sat, leading into the courtyard. Find that door first and the rest of the five make sense as service doors, ceremonial doors and a separate way in for women.",
+            "ar": "خمس مداخل، وواحد بس منهم كان باب البيت اللي أهله بيستخدموه. الصفحة الإنجليزية بتعد خمس مداخل رئيسية: واحد للستات، والسبيل، وواحد من الجنينة، وبابين تشريف. والصفحة العربية بتوصف المدخل الرئيسي على يمين عطفة الجامع، وأمامه مصطبة كان بيقعد عليها الحرس أو الخدم، وبيوصل لحوش البيت. لاقي الباب ده الأول، والباقي من الخمسة بيبان معناه كأبواب خدمة وأبواب تشريف وطريق منفصل للستات."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Gayer-Anderson_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%AA%D9%84%D9%8A%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The sabil attached to the house is the rare part. The Arabic page calls it one of the few cases where a sabil was attached to a house rather than to a mosque or built standing alone, and gives it a painted and gilded wooden ceiling, a band of Quranic verses from Surat al-Fath running round the top of the room, and the builder's name written in it. The English page counts the sabil among the five entrances to the house; the Arabic page is the one that describes the room itself. Most sabils in Cairo you meet on the street; this one you meet inside a home, and it is worth the detour to the room.",
+            "ar": "السبيل الملحق بالبيت هو الحاجة النادرة. الصفحة العربية بتقول إنه واحد من حالات قليلة اتبنى فيها سبيل ملحق ببيت مش بجامع ولا قايم لوحده، وبتدي له سقف خشبي مرسوم ومذهب، وشريط بآيات قرآنية من سورة الفتح بيحيط بأعلى الحجرة، واسم الباني مكتوب فيه. الصفحة الإنجليزية بتعد السبيل من الخمس مداخل بتوع البيت؛ والصفحة العربية هي اللي بتوصف الحجرة نفسها. أغلب السبيلان في القاهرة بتقابله في الشارع؛ ده بتقابله جوه بيت، ويستاهل تروح للحجرة دي مخصوص."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Gayer-Anderson_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%AA%D9%84%D9%8A%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Where it is, and what to check before you go. The English page puts the museum next to the Mosque of Ahmad ibn Tulun in the Sayyida Zeinab neighbourhood; the Arabic page puts it next to the same mosque in the al-Khalifa district and describes it as close to Sayyida Zeinab. Both agree on the neighbour, so plan the visit as one outing with the mosque and Gayer-Anderson in the same walk, and settle the district on the map rather than on the page. Opening, access and visitor arrangements are the administration's and change; check the current position before you travel.",
+            "ar": "مكانه، واللي تتأكد منه قبل ما تروح. الصفحة الإنجليزية بتحط المتحف جنب جامع أحمد بن طولون في حي السيدة زينب؛ والصفحة العربية بتحطه جنب نفس الجامع في حي الخليفة وبتوصفه إنه قريب من السيدة زينب. الاتنين متفقين على الجار، فخطط الزيارة كخروجة واحدة والجامع وجاير أندرسون في نفس المشوار، واحسم الحي على الخريطة مش على الصفحة. المواعيد والدخول وشروط التذاكر عند الإدارة وبتتغير؛ اتأكد من الوضع الحالي قبل ما تتحرك."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Gayer-Anderson_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%AA%D9%84%D9%8A%D8%A9",
             "https://egymonuments.gov.eg/en/museums/gayer-anderson-museum/"
           ]
         }
-      ],
-      "source_urls": [
-        "https://egymonuments.gov.eg/en/museums/gayer-anderson-museum/"
       ]
     },
     "nearby": {
@@ -41249,7 +41393,7 @@
         ]
       }
     },
-    "reviewedAt": "2026-11-15"
+    "reviewedAt": "2026-12-24"
   },
   "petrified-forest-cairo": {
     "history": {
