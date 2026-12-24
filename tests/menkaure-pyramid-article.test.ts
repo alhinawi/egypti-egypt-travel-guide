@@ -69,3 +69,23 @@ test('the hero blurb matches the see lead in the catalogue',()=>{
 });
 
 test('reviewedAt records this pass',()=>{assert.equal(a.reviewedAt,'2026-12-24');});
+
+test('every count in the English copy reads as a number in the Arabic copy',()=>{
+  const en=(items('history')+' '+items('see')).toLowerCase();
+  const ar=arItems('history')+' '+arItems('see');
+  const pairs:[string,string][]=[
+    ['eleven niches','11 تجويف'],
+    ['three granite slabs','3 بلاطات'],
+    ['nine pairs','9 أزواج'],
+    ['six storerooms','6 مخازن'],
+    ['sixteen courses','16 مدماك'],
+    ['eight months','8 شهور'],
+    ['three queens','3 أهرامات'],
+    ['seven to eight courses','7 أو 8 مداميك'],
+  ];
+  for(const [e,a] of pairs){
+    assert.ok(en.includes(e),'English misses '+e);
+    assert.ok(ar.includes(a),'Arabic misses '+a);
+  }
+  assert.doesNotMatch(ar,/حداشر|تمانينة شهور|تلات بلاطات|تسع أزواج|ست مخازن/);
+});
