@@ -38402,47 +38402,191 @@
   },
   "cairo-tower": {
     "history": {
-      "en": "Completed in 1961 and designed by Egyptian architect Naoum Shebib, Cairo Tower is a 187-meter landmark on Gezira. Its latticework recalls a stylized lotus and its observation deck looks across the Nile and the city.",
-      "ar": "برج القاهرة اكتمل سنة 1961 بتصميم المهندس المصري نعوم شبيب. ارتفاعه 187 متر في الجزيرة، وشبكته الخارجية بتستحضر شكل زهرة اللوتس، ومنصة المشاهدة بتطل على النيل والمدينة.",
-      "items": [],
+      "en": "The Cairo Tower is a free-standing concrete tower of 187 metres on Gezira Island in the Nile, built between 1956 and 1961 to the design of the Egyptian architect Naoum Shebib. Its open lattice is meant to read as a pharaonic lotus, and it is crowned by a circular observation deck with a restaurant that turns around it. It is the modern landmark you see from the bridges and the corniche, and the one place in the middle of the city where the whole of Cairo lies out below you.",
+      "ar": "برج القاهرة برج خرسانة قايم لوحده بارتفاع 187 متر على جزيرة الجيزة في النيل، اتبنى بين 1956 و1961 على تصميم المهندس المصري نعوم شبيب. شبكيته المفتوحة المفروض تتقري كزهرة لوتس فرعونية، وفوقه منصة مشاهدة دائرية ومطعم بيلف حواليها. وهو المعلم الحديث اللي بتشوفه من الكباري والكورنيش، والمكان الوحيد في نص البلد اللي القاهرة كلها بتتمد تحتك فيه.",
       "source_urls": [
-        "https://www.cairo.gov.eg/en/culture/cairo-history/modern-landmarks/cairo-tower/"
-      ]
-    },
-    "see": {
-      "en": "Look for these features where current access permits.",
-      "ar": "دور على التفاصيل دي في الأجزاء المتاحة للزيارة.",
+        "https://en.wikipedia.org/wiki/Cairo_Tower",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      ],
       "items": [
         {
           "text": {
-            "en": "The lotus-inspired concrete lattice on the exterior.",
-            "ar": "الشبكة الخرسانية الخارجية المستوحاة من اللوتس."
+            "en": "The tower was built in five years on the island in the river. Both pages date the work between 1956 and 1961, both name the architect as Naoum Shebib, and both give the height as 187 metres; the English page places it in the Gezira district on Gezira Island close to downtown Cairo, and the Arabic page puts it on the Zamalek island in the Nile. The Arabic page adds the comparison that fixes the scale for anyone who knows the plateau: it stands about 43 metres higher than the Great Pyramid of Giza.",
+            "ar": "البرج اتبنى في خمس سنين على الجزيرة اللي في النيل. الصفحتين بيأرخوا الشغل بين 1956 و1961، والاتنين بيسموا المعماري نعوم شبيب، والاتنين بيدوا الارتفاع 187 متر؛ والصفحة الإنجليزية بتحطه في حي الجيزة على جزيرة الجيزة قريب من وسط القاهرة، والصفحة العربية بتحطه على جزيرة الزمالك في النيل. والصفحة العربية بتضيف المقارنة اللي بتثبت المقاس لأي حد يعرف الهضبة: البرج أعلى من هرم الجيزة الأكبر بحوالي 43 متر."
           },
           "source_urls": [
-            "https://www.cairo.gov.eg/en/culture/cairo-history/modern-landmarks/cairo-tower/"
+            "https://en.wikipedia.org/wiki/Cairo_Tower",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
           ]
         },
         {
           "text": {
-            "en": "The circular observation deck, with visibility dependent on haze and weather.",
-            "ar": "منصة المشاهدة الدائرية، ووضوح الرؤية بيتأثر بالشبورة والجو."
+            "en": "The shape is a decision about Egypt, not about engineering. The English page records that Shebib's open lattice-work is intended to evoke a pharaonic lotus plant, an iconic symbol of ancient Egypt, and the Arabic page describes the design as the Egyptian lotus flower; both pages end the tower with a circular platform that carries a tourist restaurant turning those sitting in it so they see Cairo from every side. Read the tower from the bridge before you go up: the lattice is what makes it look like nothing else on the skyline.",
+            "ar": "الشكل قرار عن مصر مش عن الهندسة. الصفحة الإنجليزية بتسجل إن شبكية شبيب المفتوحة المفروض تستدعي زهرة لوتس فرعونية، وهي رمز أيقوني لمصر القديمة، والصفحة العربية بتوصف التصميم بزهرة اللوتس المصرية؛ والصفحتين بينهوا البرج بمنصة دائرية عليها مطعم سياحي بيلف اللي قاعدين فيه عشان يشوفوا القاهرة من كل ناحية. شوف البرج من الكوبري قبل ما تطلع: الشبكية دي هي اللي بتخليه شكله مش زي أي حاجة على الأفق."
           },
           "source_urls": [
-            "https://www.cairo.gov.eg/en/culture/cairo-history/modern-landmarks/cairo-tower/"
+            "https://en.wikipedia.org/wiki/Cairo_Tower",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
           ]
         },
         {
           "text": {
-            "en": "Views of the Nile, bridges and nearby central Cairo.",
-            "ar": "مناظر النيل والكباري ووسط القاهرة القريب."
+            "en": "Where the money came from is a claim, and both pages carry it as one. The English page records that documents published by Major General Adel Shaheen say the funds came from the United States government through the CIA, represented by Kermit Roosevelt, given to Gamal Abdel Nasser as a personal gift meant to stop his support for the Algerian revolution, and that Nasser, taking it as a bribe, put the whole sum into the tower; the Arabic page records the same story, that the United States had given the money to Egypt to influence its position in support of the Algerian cause against the French occupation. Both pages present this as the account in those documents, so it is written here as their claim and not as a finding.",
+            "ar": "مصدر الفلوس رواية، والصفحتين بيعرضوها كرواية. الصفحة الإنجليزية بتسجل إن وثائق نشرها اللواء عادل شاهين بتقول إن التمويل جه من حكومة الولايات المتحدة عن طريق السي آي إيه، وممثلها كيرميت روزفلت، واتدي لجمال عبد الناصر كهدية شخصية هدفها يوقف دعمه للثورة الجزائرية، وإن عبد الناصر، واخدها كرشوة، حط المبلغ كله في البرج؛ والصفحة العربية بتسجل نفس الحكاية، إن الولايات المتحدة كانت أدت الفلوس لمصر عشان تأثر على موقفها المؤيد للقضية الجزائرية ضد الاحتلال الفرنسي. والصفحتين بيعرضوا ده كحكاية الوثائق دي، فمكتوب هنا ككلامهم مش كحقيقة محسومة."
           },
           "source_urls": [
-            "https://www.cairo.gov.eg/en/culture/cairo-history/modern-landmarks/cairo-tower/"
+            "https://en.wikipedia.org/wiki/Cairo_Tower",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The tower has had two names since it went up. The Arabic page, quoting the military historian Gamal Hammad, records that the Americans called it Nasser's thorn and that Egyptians called it Waqf Roosevelt, a name built on the story of the American money; the English page records the second name, Waqf Roosevelt, and how it travelled badly into English. Both pages agree on the effect: the tower was read as a political statement before it was read as architecture.",
+            "ar": "البرج ليه اسمين من ساعة ما اتبنى. الصفحة العربية، نقلًا عن المؤرخ العسكري جمال حماد، بتسجل إن الأمريكان سموه شوكة عبد الناصر وإن المصريين سموه وقف روزفلت، اسم مبني على حكاية الفلوس الأمريكية؛ والصفحة الإنجليزية بتسجل الاسم التاني، وقف روزفلت، وإزاي اتنقل للإنجليزي بشكل غلط. والصفحتين متفقين على النتيجة: البرج اتقري كموقف سياسي قبل ما يتقري كعمارة."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
+            "https://en.wikipedia.org/wiki/Cairo_Tower"
+          ]
+        },
+        {
+          "text": {
+            "en": "For a while it was the tallest thing in the country and on the continent. The English page records that at 187 metres it was the tallest structure in Egypt for 37 years, until 1998, when the Suez Canal overhead powerline crossing passed it; the tallest in North Africa for 21 years, until 1982, when the Nador transmitter in Morocco passed it; and the tallest in Africa for one year, until 1962, when the Sentech Tower in South Africa passed it. That is the useful way to hold the height: not a number on a plaque but a record that kept being taken away.",
+            "ar": "لفترة كان أطول حاجة في البلد وفي القارة. الصفحة الإنجليزية بتسجل إنه بارتفاع 187 متر كان أطول مبنى في مصر 37 سنة، لحد 1998، لما عبّره خط الكهرباء العلوي لقناة السويس؛ وأطول في شمال أفريقيا 21 سنة، لحد 1982، لما عبّره مرسل الناظور في المغرب؛ وأطول في أفريقيا سنة واحدة، لحد 1962، لما عبّرته برج سينتك في جنوب أفريقيا. دي الطريقة المفيدة تمسك بيها الارتفاع: مش رقم على لوحة، لكن رقم قياسي بيتشال منه كل شوية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Cairo_Tower",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The restoration is where the two pages differ by a year. The English page dates it between 2006 and 2009, the Arabic page between 2006 and 2008, and calls it about two years of work; both pages record the same additions, the concrete treated and repaired, 3 floors of steel structure added below the tower and another floor just above the main entrance, an emergency staircase, a lift for visitors and new external lighting. The two pages also differ on the lifts the tower has: the English infobox counts 3, the Arabic infobox counts 1.",
+            "ar": "التجديد هو اللي الصفحتين بيختلفوا فيه بسنة. الصفحة الإنجليزية بتأرخه بين 2006 و2009، والصفحة العربية بين 2006 و2008، وبتقول شغل حوالي سنتين؛ والصفحتين بيسجلوا نفس الإضافات، معالجة وترميم خرسانة البرج و3 أدوار هياكل معدنية تحت البرج ودور تاني فوق المدخل الرئيسي على طول، وسلم طوارئ ومصعد للزوار وإضاءة خارجية جديدة. والصفحتين كمان بيختلفوا في عدد المصاعد: إنفوبوكس الإنجليزية بيعد 3، وإنفوبوكس العربية بيعد 1."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Cairo_Tower",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The tower stands on stone that is older than it is. The Arabic page records that it rises from a base of Aswan granite blocks that the ancient Egyptians had already used in their temples and tombs, and that the lift ride to the top takes 45 seconds; it also counts 16 floors, the same figure the English infobox gives, and puts the restaurant on floor 14. The English page describes the building as concrete, 16 floors, with an observation level at 143 metres, and records that it was the tallest structure in Africa for a year.",
+            "ar": "البرج قايم على حجر أقدم منه. الصفحة العربية بتسجل إنه طالع من قاعدة من أحجار جرانيت أسواني كان المصريين القدماء استخدموها قبل كده في معابدهم ومقابرهم، وإن رحلة المصعد لفوق بتاخد 45 ثانية؛ وبتعد 16 طابق، نفس الرقم اللي في إنفوبوكس الإنجليزية، وبتحدد المطعم في الطابق 14. والصفحة الإنجليزية بتوصف المبنى إنه خرسانة، 16 طابق، وفيه منصة مشاهدة على ارتفاع 143 متر، وبتسجل إنه كان أطول مبنى في أفريقيا سنة واحدة."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
+            "https://en.wikipedia.org/wiki/Cairo_Tower"
           ]
         }
-      ],
+      ]
+    },
+    "see": {
+      "en": "The Cairo Tower is the viewing platform of the middle of the city: it stands on the island in the Nile a few minutes from downtown, and from the top you get the whole basin at once, the river, the bridges, the Citadel on its spur and the pyramids on the far edge. What you visit is the deck and the turning restaurant above it, the lattice shell on the way up, and the granite base the tower stands on. The lifts, the deck and the restaurant are run by the administration, so check the current position before you go.",
+      "ar": "برج القاهرة هو منصة المشاهدة بتاعة وسط البلد: قايم على الجزيرة اللي في النيل على كام دقيقة من وسط المدينة، ومن فوق بتشوف الحوض كله مرة واحدة، النيل والكباري والقلعة على لسانها والأهرامات على الطرف البعيد. اللي بتزوره هو المنصة والمطعم اللي بيلف فوقها، والشبكية اللي بتشوفها وأنت طالع، وقاعدة الجرانيت اللي البرج قايم عليها. المصاعد والمنصة والمطعم بيد الإدارة، فراجع الوضع الحالي قبل ما تروح.",
       "source_urls": [
-        "https://www.cairo.gov.eg/en/culture/cairo-history/modern-landmarks/cairo-tower/"
+        "https://en.wikipedia.org/wiki/Cairo_Tower",
+        "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "Where it stands",
+            "ar": "مكانه"
+          },
+          "text": {
+            "en": "The tower's position is half its value. The English page puts it on Gezira Island in the Nile, in the Gezira district, close to downtown Cairo; the Arabic page puts it on the Zamalek island and calls it the heart of Cairo. Stand on the corniche or a bridge first and look at it across the water, because the tower is the one tall thing on the island and it reads as a marker from every direction; then go up and find the same landmarks from above.",
+            "ar": "موقع البرج نص قيمته. الصفحة الإنجليزية بتحطه على جزيرة الجيزة في النيل، في حي الجيزة، قريب من وسط القاهرة؛ والصفحة العربية بتحطه على جزيرة الزمالك وبتسميه قلب القاهرة. قف على الكورنيش أو على كوبري الأول واتفرج عليه من ورا المية، لأن البرج هو الحاجة الطويلة الوحيدة على الجزيرة وبيتقري كعلامة من كل ناحية؛ وبعدها اطلع وشوف نفس المعالم من فوق."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Cairo_Tower",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+          ]
+        },
+        {
+          "name": {
+            "en": "The shell",
+            "ar": "الشبكية"
+          },
+          "text": {
+            "en": "The shell is a concrete lattice, and it is the reason the tower looks like nothing else in Cairo. The English page gives the height as 187 metres to the top, 160 metres to the roof and 143 metres to the observation level, records that the open lattice is meant to evoke a pharaonic lotus, and describes the whole as a free-standing concrete tower; the Arabic page describes the same lotus design and gives the same 187 metres. Look at the pattern of the openings against the sky from below, because the lattice is doing the work the stone carvings do on the old buildings.",
+            "ar": "الشبكية خرسانة مفرغة، وهي السبب إن البرج شكله مش زي أي حاجة في القاهرة. الصفحة الإنجليزية بتدي الارتفاع 187 متر للقمة، و160 متر للسطح، و143 متر لمنصة المشاهدة، وبتسجل إن الشبكية المفتوحة المفروض تستدعي زهرة لوتس فرعونية، وبتوصف الكل كبرج خرسانة قايم لوحده؛ والصفحة العربية بتوصف نفس تصميم اللوتس وبتدي نفس 187 متر. بص على نقش الفتحات على السما من تحت، لأن الشبكية بتعمل الشغل اللي النقش على الحجر بيعمله في المباني القديمة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Cairo_Tower",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+          ]
+        },
+        {
+          "name": {
+            "en": "The deck and the turning restaurant",
+            "ar": "المنصة والمطعم اللي بيلف"
+          },
+          "text": {
+            "en": "The top is the visit. The English page records a circular observation deck crowned by a revolving restaurant that turns those sitting in it so they see the city from every side; the Arabic page records the tourist restaurant on a turning platform at the top, and puts the restaurant itself on floor 14. The Arabic page lists what the panorama holds from up there: the pyramids, the television building, the Sphinx, the Nile, the Citadel of Salah al-Din and Al-Azhar. Give it a full turn before you take a single picture, because the view is the point and the turn is what you paid the lift for.",
+            "ar": "القمة هي الزيارة. الصفحة الإنجليزية بتسجل منصة مشاهدة دائرية فوقها مطعم دوار بيلف اللي قاعدين فيه عشان يشوفوا المدينة من كل ناحية؛ والصفحة العربية بتسجل المطعم السياحي على منصة دوارة في القمة، وبتحدد المطعم نفسه في الطابق 14. والصفحة العربية بتعد اللي البانوراما فيه من فوق: الأهرامات ومبنى التلفزيون وأبو الهول والنيل وقلعة صلاح الدين والأزهر. خد لفة كاملة قبل ما تصور صورة واحدة، لأن المنظر هو الزيارة واللفة هي اللي دفعت المصعد عشانها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Cairo_Tower",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+          ]
+        },
+        {
+          "name": {
+            "en": "The granite base",
+            "ar": "قاعدة الجرانيت"
+          },
+          "text": {
+            "en": "The base is the oldest thing in the building. The Arabic page records that the tower stands on a base of Aswan granite blocks that the ancient Egyptians had used in their temples and tombs before, which makes the modern tower sit on reused pharaonic stone; the English page describes the building as concrete and does not mention the base. Look at the stone at the foot of the tower before you get into the lift, because it is the one part of the visit that ties the tower to the rest of the country's building.",
+            "ar": "القاعدة أقدم حاجة في المبنى. الصفحة العربية بتسجل إن البرج واقف على قاعدة من أحجار جرانيت أسواني كان المصريين القدماء استخدموها قبل كده في معابدهم ومقابرهم، وده بيخلي البرج الحديث قاعد على حجر فرعوني معاد استخدامه؛ والصفحة الإنجليزية بتوصف المبنى إنه خرسانة ومش بتذكر القاعدة. بص على الحجر عند رجل البرج قبل ما تدخل المصعد، لأنه الجزء الوحيد في الزيارة اللي بيربط البرج بباقي بناء البلد."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
+            "https://en.wikipedia.org/wiki/Cairo_Tower"
+          ]
+        },
+        {
+          "name": {
+            "en": "The ride up",
+            "ar": "الطلعة"
+          },
+          "text": {
+            "en": "The ride is short and the two pages count the lifts differently. The Arabic page records the climb inside the lift as 45 seconds to the top and counts 16 floors above ground; the English page gives the same 16 floors and an observation level at 143 metres, and its infobox counts 3 lifts where the Arabic infobox counts 1. Both counts are written here as their pages give them. Take the lift up rather than the stairs, and stand at the glass if there is one, because the island opens up under you on the way.",
+            "ar": "الطلعة قصيرة والصفحتين بيعدوا المصاعد بشكل مختلف. الصفحة العربية بتسجل الصعود جوه المصعد في 45 ثانية للقمة وبتعد 16 طابق فوق الأرض؛ والصفحة الإنجليزية بتدي نفس 16 طابق ومنصة مشاهدة على 143 متر، وإنفوبوكسها بيعد 3 مصاعد وإنفوبوكس العربية بيعد 1. العدّين مكتوبين هنا زي ما صفحاتهم قالوها. اطلع بالمصعد مش بالسلم، وقف عند الزجاج لو فيه زجاج، لأن الجزيرة بتتفتح تحتك وأنت طالع."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
+            "https://en.wikipedia.org/wiki/Cairo_Tower"
+          ]
+        },
+        {
+          "name": {
+            "en": "The restoration",
+            "ar": "التجديد"
+          },
+          "text": {
+            "en": "The tower you climb is a restored one. The English page dates the restoration between 2006 and 2009 and the Arabic page between 2006 and 2008, so both windows are here; both pages record the same work, the concrete treated and repaired, 3 floors of steel structure added below the tower and another floor just above the main entrance, an emergency staircase, a lift for visitors, the facades finished and new external lighting installed. The added floors are why the tower's foot looks heavier than the drawings of the 1950s: the base was widened, not redesigned.",
+            "ar": "البرج اللي بتطلعه برج اتجدد. الصفحة الإنجليزية بتأرخ التجديد بين 2006 و2009 والصفحة العربية بين 2006 و2008، فالفترتين مكتوبين هنا؛ والصفحتين بيسجلوا نفس الشغل، معالجة وترميم خرسانة البرج و3 أدوار هياكل معدنية اتضافت تحت البرج ودور تاني فوق المدخل الرئيسي على طول، وسلم طوارئ ومصعد للزوار، وتشطيب واجهات البرج وإضاءة خارجية جديدة. الأدوار اللي اتضافت هي السبب إن رجل البرج بتبان أتقل من رسومات 1950: القاعدة اتوسّعت، ما اتعادتش."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Cairo_Tower",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+          ]
+        },
+        {
+          "name": {
+            "en": "Planning the visit",
+            "ar": "ترتيب الزيارة"
+          },
+          "text": {
+            "en": "The tower sits in the middle of the city people live in, on the island between the two branches of the Nile, a short walk from the bridges and from downtown, so the visit fits into an ordinary day rather than a trip. The deck and the restaurant are run by the administration and their opening is not asserted here: check the current position before you go, expect the top to be busiest at the end of the day, and remember that the queue for the lift is the part of the visit that eats time, not the climb.",
+            "ar": "البرج قاعد في نص البلد اللي الناس عايشة فيه، على الجزيرة بين فرعي النيل، على مشوار قصير من الكباري ومن وسط البلد، فالزيارة بتدخل في يوم عادي مش في رحلة. المنصة والمطعم بيد الإدارة وفتحهم مش مؤكد هنا: راجع الوضع الحالي قبل ما تروح، واعتبر إن القمة بتكون أزحم في آخر اليوم، وافتكر إن طابور المصعد هو اللي بياكل الوقت في الزيارة مش الطلعة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Cairo_Tower",
+            "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -38752,7 +38896,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-24",
     "photos": {
       "cairo-food-koshary": {
         "file": "cairo-food-koshary",
