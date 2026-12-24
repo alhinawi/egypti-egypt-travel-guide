@@ -14,13 +14,14 @@ test('the size of the collection is carried both ways',()=>{
   const h=items('history');
   assert.match(h,/16,000 artefacts/);
   assert.match(h,/around 15,000/);
-  assert.match(h,/neither page states which is which/);
+  assert.match(h,/this page does not decide it/);
 });
 
-test('the Nag Hammadi library is stated as research only',()=>{
+test('the Nag Hammadi library is stated as the page states it, with the open questions named',()=>{
   const s=items('see');
-  assert.match(s,/1,200 Nag Hammadi manuscripts/);
+  assert.match(s,/1,200 manuscripts/);
   assert.match(s,/specialist researchers only/);
+  assert.match(s,/does not say whether the 1,200 counts the Nag Hammadi codices or the museum's manuscript library/);
 });
 
 test('every history and see item is bilingual and sourced to https',()=>{
@@ -56,7 +57,7 @@ test('every count in the English copy reads as a number in the Arabic copy',()=>
     ['16,000','16,000'],
     ['15,000','15,000'],
     ['1,200','1,200'],
-    ['7 departments','7 أقسام'],
+    ['7 main departments','7 أقسام رئيسية'],
     ['6 of them','عددها 6'],
   ];
   for(const [e,arx] of pairs){
