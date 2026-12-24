@@ -37714,47 +37714,198 @@
   },
   "abdeen-palace": {
     "history": {
-      "en": "Khedive Ismail commissioned Abdeen after coming to power in 1863. The palace became a seat of government and a setting for major political events, including the Orabi demonstration of 1881. Its museums are distinct from restricted presidential and ceremonial rooms.",
-      "ar": "الخديوي إسماعيل أمر ببناء عابدين بعد توليه الحكم سنة 1863. القصر بقى مقر للحكم وشهد أحداث سياسية مهمة، منها وقفة عرابي سنة 1881. المتاحف منفصلة عن القاعات الرئاسية وقاعات المراسم المقيدة.",
-      "items": [],
+      "en": "Abdeen is the palace that moved the seat of government out of the Citadel and into the middle of the new city. Khedive Ismail ordered it in 1863, on land bought from the widow of Abdeen Bey, and the building ran ten years to its inauguration in 1874. It served as the royal household's official residence until the 1952 revolution and has been a presidential palace since. Its museums sit on the lower floors; the rooms above stay closed.",
+      "ar": "عابدين هو القصر اللي نقل مقر الحكم من القلعة على نص البلد الجديدة. الخديوي إسماعيل أمر ببنائه سنة 1863 على أرض اشتراها من أرملة عابدين بك، والبناء خد 10 سنين لحد افتتاحه سنة 1874. فضل مقر إقامة رسمي للعيلة الملكية لحد ثورة 1952، ومن بعدها بقى قصر رئاسي. متاحفه في الأدوار التحتانية، والحجرات اللي فوق مقفولة.",
       "source_urls": [
-        "https://www.presidency.eg/en/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86/"
-      ]
-    },
-    "see": {
-      "en": "Look for these features where current access permits.",
-      "ar": "دور على التفاصيل دي في الأجزاء المتاحة للزيارة.",
+        "https://en.wikipedia.org/wiki/Abdeen_Palace",
+        "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86"
+      ],
       "items": [
         {
           "text": {
-            "en": "The palace façade and its relationship with Abdeen Square.",
-            "ar": "واجهة القصر وعلاقتها بميدان عابدين."
+            "en": "The land under the palace belonged to a man, not to the crown. The presidency account records that Abdeen Bey, a commander under Muhammad Ali, owned a mansion on this spot and that Ismail bought it from his widow; before building, ponds on the ground were filled and the land levelled, and the Arabic account adds that neighbouring buildings were bought and pulled down while Ismail kept buying around the plot for years. The Arabic page gives the deed as roughly 25 feddans, the English presidency page gives 24 for the same deed, and the English Wikipedia infobox gives 44, so treat the size as a number the sources have not settled.",
+            "ar": "الأرض اللي تحت القصر كانت بتاعة واحد، مش بتاعة الدولة. حساب الرئاسة بيسجل إن عابدين بك، وكان قائد عسكري في عهد محمد علي، كان ليه قصر صغير في المكان ده، وإن إسماعيل اشتراه من أرملته؛ وقبل البناء ردم برك كانت في الأرض وسوّى المستوى، والحساب العربي بيضيف إن مباني ملاصقة اتشرت واتهدت وإن إسماعيل فضل سنين يشتري حوالين القطعة. الصفحة العربية بتقول إن حجة الملكية حوالي 25 فدان، وصفحة الرئاسة الإنجليزية بتقول 24 فدان لنفس الحجة، وإنفوبوكس ويكيبيديا الإنجليزية بيقول 44، فخد المقاس كرقم المصادر ما حسمتوش."
           },
           "source_urls": [
+            "https://www.presidency.eg/en/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86/",
+            "https://www.presidency.eg/ar/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86/",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86",
+            "https://en.wikipedia.org/wiki/Abdeen_Palace"
+          ]
+        },
+        {
+          "text": {
+            "en": "The building ran ten years. Both presidency accounts and the English Wikipedia page date the order to 1863, the year Ismail took power, and the English page records 10 years of building and an official inauguration in 1874; the Arabic Wikipedia page carries the same two years in its opening line and its infobox. Look at the palace as a building of that decade rather than of one ceremony, because the country it was built for changed while the work was going on.",
+            "ar": "البناء خد 10 سنين. حساب الرئاسة بالإنجليزي والعربي وصفحة ويكيبيديا الإنجليزية كلهم بيرجعوا الأمر لسنة 1863، السنة اللي إسماعيل مسك فيها الحكم، والصفحة الإنجليزية بتسجل 10 سنين بناء وافتتاح رسمي سنة 1874؛ وصفحة ويكيبيديا العربية حاطة نفس السنتين في أول سطر وفي الإنفوبوكس. بص على القصر كمبنى اتبنى في العشرية دي مش في حفلة واحدة، لأن البلد اللي اتبنى عشانها اتغير وهو بيتبني."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Abdeen_Palace",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86",
             "https://www.presidency.eg/en/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86/"
           ]
         },
         {
           "text": {
-            "en": "Museum collections of arms, medals, silverware and historical documents, subject to current access.",
-            "ar": "مجموعات المتاحف من سلاح وأوسمة وفضيات ووثائق تاريخية، حسب الإتاحة الحالية."
+            "en": "The point of the palace was the move it made. The English Wikipedia page records that Abdeen replaced the Citadel of Cairo, the seat of government since the Middle Ages, and became the royal household's primary official residence; the presidency page calls it the government headquarters for the years 1872 to 1952. Those two dates do not agree: the English page dates the residence from 1874, the year of the inauguration, while the Arabic Wikipedia page and the presidency page both start it in 1872. Both versions are written here as their authors give them, and nobody settles it.",
+            "ar": "قيمة القصر في النقلة اللي عملها. صفحة ويكيبيديا الإنجليزية بتسجل إن عابدين حل محل قلعة القاهرة، اللي كانت مقر الحكم من العصور الوسطى، وإنه بقى مقر الإقامة الرسمي الأساسي للعيلة الملكية؛ وصفحة الرئاسة بتسميه مقر الحكم في السنين من 1872 إلى 1952. التاريخين مش متفقين: الصفحة الإنجليزية بتبدأ الإقامة من 1874، سنة الافتتاح، وإن صفحة ويكيبيديا العربية وصفحة الرئاسة بيبدأوا من 1872. النسختين مكتوبين هنا زي ما أصحابهم قالوهم، ومحدش بيحسم."
           },
           "source_urls": [
+            "https://en.wikipedia.org/wiki/Abdeen_Palace",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86",
             "https://www.presidency.eg/en/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86/"
           ]
         },
         {
           "text": {
-            "en": "The historical change from the Citadel to a downtown royal seat.",
-            "ar": "التغيّر التاريخي من مقر الحكم في القلعة لقصر ملكي في وسط المدينة."
+            "en": "Cairo was remade around it at the same time. The Arabic Wikipedia page records that while the palace was going up, Ismail ordered the city laid out on the European pattern, with wide squares, broad streets, palaces, buildings, bridges over the Nile and gardens full of trees and rare palms; the presidency page opens with the same claim and calls the palace the inception of modern Cairo. The Arabic presidency account adds the detail that gives the scale: the palace and its square were the centre from which the new streets radiated.",
+            "ar": "القاهرة اتعملت من جديد حواليها في نفس الوقت. صفحة ويكيبيديا العربية بتسجل إنه وأنا القصر بيتبني، إسماعيل أمر بتخطيط المدينة على النمط الأوروبي، بميادين فسيحة وشوارع واسعة وقصور ومباني وكباري على النيل وحدائق مليانة شجر ونخيل نادر؛ وصفحة الرئاسة بتفتح بنفس الكلام وبتسمي القصر بداية القاهرة الحديثة. والحساب العربي بيضيف التفصيلة اللي بتديك المقاس: القصر وميدانه كانوا المركز اللي الشوارع الجديدة بتشع منه."
           },
           "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86",
             "https://www.presidency.eg/en/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The door of the palace became a political stage. The presidency accounts record the firman removing Ismail from rule in 1879, the stand of Ahmed Orabi in front of the palace on 9 September 1881 to put the demands of the army and the country to Khedive Muhammad Tawfik, the wedding of Princess Fawzia to the crown prince of Iran in 1939, the British armour that surrounded the palace on 4 February 1942 to force the king to appoint Mustafa El-Nahhas, and the army units of the free officers closing on the palace in the first hours of the July 1952 revolution. Read the square outside with that list in mind: it is the place where the country's politics was done in public.",
+            "ar": "باب القصر بقى مسرح للسياسة. حساب الرئاسة بيسجل فرمان عزل إسماعيل عن الحكم سنة 1879، ووقفة أحمد عرابي قدام القصر في 9 سبتمبر سنة 1881 لعرض مطالب الجيش والأمة على الخديوي محمد توفيق، وفرح الأميرة فوزية بولي عهد إيران سنة 1939، والمدرعات البريطانية اللي طوقت القصر في 4 فبراير سنة 1942 عشان تفرض على الملك تعيين مصطفى النحاس، ووحدات الجيش من الضباط الأحرار وهي بتطوق القصر في أول ساعات ثورة يوليو 1952. اقرا الميدان اللي بره والقائمة دي في دماغك: ده المكان اللي سياسة البلد كانت بتتعمل فيه على الملأ."
+          },
+          "source_urls": [
+            "https://www.presidency.eg/ar/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86/",
+            "https://www.presidency.eg/en/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86/"
+          ]
+        },
+        {
+          "text": {
+            "en": "Fire took part of it, and later kings kept adding. The Arabic presidency account records a fire in July 1891, while the family was at Ras El-Tin, which destroyed the haremlik wing and the khedival private offices. Under Fuad I the palace gained the Byzantine Hall, built by the Italian engineer Ferrucci between 1926 and 1930, a tea kiosk and a music kiosk in the garden, and the El-Fath mosque, and the throne hall was added with an extension to the salamlik wing; the English page records a new wing by Joseph Urban in 1891 and a garden of 20 feddans added by Sultan Fuad I in 1921.",
+            "ar": "النار خدت جزء منه، والملوك اللي بعده فضلوا بيضيفوا. الحساب العربي للرئاسة بيسجل حريق في يوليو سنة 1891، والعيلة كانت في سرايا رأس التين، دمر جناح الحرملك والمكاتب الخاصة الخديوية. وفي عهد فؤاد الأول القصر كسب القاعة البيزنطية، اللي بناها المهندس الإيطالي فيروتشي بين 1926 و1930، وكشك شاي وكشك موسيقى في الجناح، وجامع الفتح، واتضافت قاعة العرش مع توسعة لجناح السلاملك؛ والصفحة الإنجليزية بتسجل جناح جديد من تصميم جوزيف أوربان سنة 1891، وحديقة 20 فدان ضافها السلطان فؤاد الأول سنة 1921."
+          },
+          "source_urls": [
+            "https://www.presidency.eg/ar/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86/",
+            "https://en.wikipedia.org/wiki/Abdeen_Palace"
+          ]
+        },
+        {
+          "text": {
+            "en": "The museums have their own short history. The presidency page records that the palace museums were founded around 1928 as three collections, two of arms and one of medals and decorations, and that they opened to the public on 17 October 1998 after a museum of presidential gifts, a museum of historical documents, a silverware museum and a royal hunting hall were added, with the Paris Gate, the haremlik entrance, made the way in. The English Wikipedia page records a Historical Documents Museum opened in January 2005, holding the Ottoman firman that established the rule of Muhammad Ali and his family, and notes that the upper floors, the family's old living quarters, are kept for visiting foreign dignitaries.",
+            "ar": "المتاحف ليها تاريخ قصير لوحدها. صفحة الرئاسة بتسجل إن متاحف القصر اتأسست حوالي سنة 1928 كتلات مجموعات، اتنين سلاح وواحدة أوسمة ونياشين، وإنها اتفتحت للجمهور في 17 أكتوبر سنة 1998 بعد ما اتضاف متحف هدايا الرئاسة ومتحف وثائق تاريخية ومتحف فضيات وقاعة الصيد الملكية، وباب باريس، مدخل الحرملك، بقى المدخل. وصفحة ويكيبيديا الإنجليزية بتسجل متحف وثائق تاريخية اتفتح في يناير سنة 2005، فيه الفرمان العثماني اللي أسس حكم محمد علي وأسرته، وبتنوه إن الأدوار العليا، حجرات إقامة العيلة القديمة، محجوزة للضيوف الأجانب."
+          },
+          "source_urls": [
+            "https://www.presidency.eg/en/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86/",
+            "https://en.wikipedia.org/wiki/Abdeen_Palace",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86"
           ]
         }
-      ],
+      ]
+    },
+    "see": {
+      "en": "Abdeen is a working presidential palace with a museum route through its lower floors, so what you visit is the state rooms and the collections rather than the family's private quarters above. The palace and its square are the centre of the Khedival city Ismail built west of historic Cairo, and the way in is through the gardens, past the salons, the theatre and the library, to the museums. The upper floors stay closed, and anything about access belongs to the administration and changes, so check the current position before you go.",
+      "ar": "عابدين قصر رئاسي شغال، وفيه مسار متاحف في أدواره التحتانية، فاللي بتزوره هي قاعات الدولة والمجموعات مش حجرات العيلة الخاصة اللي فوق. القصر وميدانه مركز المدينة الخديوية اللي بناها إسماعيل غرب القاهرة التاريخية، والدخول من ناحية الحدائق، تعدي على الصالونات والمسرح والمكتبة لحد المتاحف. الأدوار العليا مقفولة، وأي حاجة عن الدخول بيد الإدارة وبتتغير، فراجع الوضع الحالي قبل ما تروح.",
       "source_urls": [
-        "https://www.presidency.eg/en/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86/"
+        "https://en.wikipedia.org/wiki/Abdeen_Palace",
+        "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "The gate and the square",
+            "ar": "البوابة والميدان"
+          },
+          "text": {
+            "en": "Start outside, at the main facade. The presidency page records an iron gate in the French fer forgé manner carrying the first letter of Ismail's name and plated with gold, and it places the main entrances on the northern facade with the rest on the southern one, where the Paris door, the Ragab Agha door and a door facing the car park stand. The first floor holds two salons, one of them leading to the Suez Canal Salon and its balcony over Abdeen Square. Stand in the square and read the palace as the head of a street plan, because the Arabic page records that the palace and the square were the centre the new streets radiated from.",
+            "ar": "ابدأ من بره، عند الواجهة الرئيسية. صفحة الرئاسة بتسجل بوابة حديد على الطريقة الفرنسية فير فورجيه، شايلة أول حرف من اسم إسماعيل ومطعم بالدهب، وبتحدد المداخل الرئيسية في الواجهة الشمالية والباقي في الجنوبية، وفيها باب باريس وباب رجب أغا وباب بيقابل جراج العربيات. الدور الأول فيه صالونين، واحد منهم بيوصل لصالون قناة السويس وبلكونه اللي بيطل على ميدان عابدين. قف في الميدان واقرا القصر كراس تخطيط شوارع، لأن الصفحة العربية بتسجل إن القصر والميدان كانوا المركز اللي الشوارع الجديدة بتشع منه."
+          },
+          "source_urls": [
+            "https://www.presidency.eg/en/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86/",
+            "https://www.presidency.eg/ar/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86/",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86"
+          ]
+        },
+        {
+          "name": {
+            "en": "Two floors, two worlds",
+            "ar": "دورين وعالمين"
+          },
+          "text": {
+            "en": "The plan is the palace's clearest document. The presidency page divides the upper floor into a salamlik for receptions, ballrooms and official functions and a haremlik for the family and household, and puts the ground floor to khedival guard rooms, ceremonial offices, warehouses and servant dormitories; the kitchens sat in a separate building to cut the risk of fire and keep cooking smells away from the state rooms. The Arabic Wikipedia page carries the same division and lists what each side held, from the Suez Canal Salon and the throne hall on the salamlik side to the Byzantine Hall and the Belgian wing on the haremlik side.",
+            "ar": "التخطيط هو أوضح وثيقة في القصر. صفحة الرئاسة بتقسم الدور العلوي لسلاملك للاستقبالات وقاعات الاحتفالات والمقابلات الرسمية، وحرملك للعيلة وأهل البيت، وبتحدد الدور الأرضي لحجرات الحرس الخديوي والمكاتب المراسمية والمخازن وسكن الخدم؛ والمطابخ كانت في مبنى منفصل عشان تقلل خطر الحريق وتبعد ريحة الطبخ عن قاعات الدولة. وصفحة ويكيبيديا العربية شايلة نفس التقسيم وبتعد اللي كان في كل ناحية، من صالون قناة السويس وقاعة العرش في ناحية السلاملك للقاعة البيزنطية والجناح البلجيكي في ناحية الحرملك."
+          },
+          "source_urls": [
+            "https://www.presidency.eg/en/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86/",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86"
+          ]
+        },
+        {
+          "name": {
+            "en": "The salons",
+            "ar": "الصالونات"
+          },
+          "text": {
+            "en": "The salons are colour-coded and still named for it. The Arabic Wikipedia page records white, red and green salons used to receive official delegations on their visits to Egypt, and the presidency page adds the Suez Canal Salon, which marks the opening of the canal, the throne hall with its parquet floor and Arab-style room, a door separating it from the haremlik hall where entry is restricted to holders of special passes, and the Byzantine Hall that the Italian engineer Ferrucci built between 1926 and 1930. Look at the ceilings and the doors while you are in them: the presidency page records coloured marble floors inlaid with alabaster, coloured glass in the doors and windows painted with trees, seas and birds, and gilded geometric reliefs in Arab, Islamic and Italian motifs.",
+            "ar": "الصالونات متقسمة بالألوان ولسه بتتسمى بيهم. صفحة ويكيبيديا العربية بتسجل صالون أبيض وأحمر وأخضر بيستخدموا في استقبال الوفود الرسمية وقت زيارتها لمصر، وصفحة الرئاسة بتضيف صالون قناة السويس اللي بيحتفل بافتتاح القناة، وقاعة العرش بأرضيتها الباركيه وحجرتها على الطراز العربي، وباب بيفصلها عن قاعة الحرملك اللي الدخول فيها مقصور على حاملي تصاريح خاصة، والقاعة البيزنطية اللي بناها المهندس الإيطالي فيروتشي بين 1926 و1930. بص على الأسقف والأبواب وأنت جوه: صفحة الرئاسة بتسجل أرضيات رخام ملون مطعّم بالألاباستر، وزجاج ملون في الأبواب والشبابيك مرسوم عليه شجر وبحور وطيور، ونقوش هندسية بارزة مطعمة بالدهب بزخارف عربية وإسلامية وإيطالية."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86",
+            "https://www.presidency.eg/en/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86/"
+          ]
+        },
+        {
+          "name": {
+            "en": "The theatre",
+            "ar": "المسرح"
+          },
+          "text": {
+            "en": "The theatre is the room most people do not expect in a palace. The Arabic Wikipedia page records hundreds of gilded chairs and separate areas screened by curtains for women, and says the room is now used for special performances for visitors and guests; the presidency page describes a theatre with gold-gilded seats for performances to special guests and members of official delegations. It is a court theatre, so read it as a room built for an audience chosen by the palace rather than for a paying public.",
+            "ar": "المسرح هو الحجرة اللي معظم الناس مش متوقعينها في قصر. صفحة ويكيبيديا العربية بتسجل مئات الكراسي المذهبة وأماكن منفصلة معزولة بالستائر للسيدات، وبتقول إن الحجرة بتستخدم دلوقتي لعروض خاصة للزوار والضيوف؛ وصفحة الرئاسة بتوصف مسرح بكراسي مذهبة لعروض لضيوف مميزين وأعضاء الوفود الرسمية. ده مسرح بلاط، فاقراه كحجرة اتبنت لجمهور القصر بيختاره مش لجمهور دافع."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86",
+            "https://www.presidency.eg/en/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86/"
+          ]
+        },
+        {
+          "name": {
+            "en": "The library",
+            "ar": "المكتبة"
+          },
+          "text": {
+            "en": "The library is where the palace turns into a record office. The presidency page records a monumental library of thousands of rare Arabic and English volumes on military, historical and political subjects, and adds that the records of the Egyptian parliament have been kept there since the inaugural session held under Ismail; the Arabic Wikipedia page gives the library at about 55,000 books. Two of the palace's own collections sit in that one room, so if a reading room is open when you visit, that is the part to slow down in.",
+            "ar": "المكتبة هي المكان اللي القصر فيه بيتحول لدار محفوظات. صفحة الرئاسة بتسجل مكتبة ضخمة فيها آلاف المجلدات النادرة بالعربي والإنجليزي في موضوعات عسكرية وتاريخية وسياسية، وبتضيف إن محاضر مجلس النواب المصري محفوظة فيها من أول جلسة انعقدت في عهد إسماعيل؛ وصفحة ويكيبيديا العربية بتقول إن المكتبة فيها حوالي 55,000 كتاب. مجموعتين من مجموعات القصر نفسها قاعدين في الحجرة دي، فلو قاعة مطالعة كانت مفتوحة وقت زيارتك، دي الجزء اللي تبطّي فيه."
+          },
+          "source_urls": [
+            "https://www.presidency.eg/en/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86/",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86"
+          ]
+        },
+        {
+          "name": {
+            "en": "The museums",
+            "ar": "المتاحف"
+          },
+          "text": {
+            "en": "The museums are the reason the palace is visitable, and the three pages list them differently. The English Wikipedia page gives the Silver Museum, the Arms Museum, the Royal Family Museum and the Presidential Gifts Museum on the lower floors, with the Historical Documents Museum opened in January 2005; the Arabic Wikipedia page gives five, headed by orders and decorations, arms, silver, a hunting museum opened in 1963 and a peace museum, and puts the best pieces in each: Selim I's sword and Napoleon's weapons in the arms museum with a cannon yard outside, Emile Galle glass in the silver museum, and in the hunting museum a necklace made for Queen Farida with real bird heads set with gold beaks; the presidency page lists arms and ammunition, silverware, decorations and medals, a peace museum and historical documents. The Arabic page also records that one route links the museums and passes through the palace gardens.",
+            "ar": "المتاحف هي سبب إن القصر بيتزار، والتلات صفحات بيعدوها بشكل مختلف. صفحة ويكيبيديا الإنجليزية بتدي متحف الفضيات ومتحف الأسلحة ومتحف العيلة الملكية ومتحف هدايا الرئاسة في الأدوار التحتانية، مع متحف الوثائق التاريخية اللي اتفتح في يناير 2005؛ وصفحة ويكيبيديا العربية بتدي خمسة، على رأسهم الأوسمة والنياشين، والأسلحة، والفضيات، ومتحف صيد اتفتح سنة 1963، ومتحف السلام، وبتحدد أحسن حاجة في كل واحد: سيف السلطان سليم الأول وأسلحة نابليون في متحف الأسلحة مع ساحة مدافع بره، وزجاج إميل جاليه في متحف الفضيات، وفي متحف الصيد عقد اتعمل للملكة فريدة برؤوس عصافير حقيقية مركّب فيها مناقير دهب؛ وصفحة الرئاسة بتعد الأسلحة والذخيرة، والفضيات، والأوسمة والنياشين، ومتحف السلام، والوثائق التاريخية. والصفحة العربية كمان بتسجل إن خط واحد بيربط المتاحف وبيمر في حدائق القصر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Abdeen_Palace",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86",
+            "https://www.presidency.eg/en/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86/"
+          ]
+        },
+        {
+          "name": {
+            "en": "Planning the visit",
+            "ar": "ترتيب الزيارة"
+          },
+          "text": {
+            "en": "Abdeen sits in the middle of the city people live in, not out on a site of ruins. The English Wikipedia page places it in Abdeen district, administratively in the Western Area of Cairo and inside the Khedival Cairo Area of Value to the west of Historic Cairo, which is why the walk out of the gate lands you in traffic and shops rather than in a quiet enclosure. The upper floors are kept for visiting foreign dignitaries, the museums are entered through the Paris Gate, and anything about opening, tickets or which halls are open that day belongs to the administration and changes, so confirm before you go and expect to leave the state rooms out if a function is on.",
+            "ar": "عابدين قاعد في نص البلد اللي الناس عايشة فيه، مش بره في موقع خرابة. صفحة ويكيبيديا الإنجليزية بتحطه في حي عابدين، إداريًا في المنطقة الغربية بالقاهرة وجوه منطقة القاهرة الخديوية ذات القيمة غرب القاهرة التاريخية، وعشان كده خروجك من البوابة بيحطك في زحمة ودكاكين مش في حوش هادي. الأدوار العليا محجوزة للضيوف الأجانب، والمتاحف بتتدخل من باب باريس، وأي حاجة عن الفتح أو التذاكر أو القاعات المفتوحة في اليوم ده بيد الإدارة وبتتغير، فأكد قبل ما تروح واعتبر إن قاعات الدولة ممكن تكون مش متاحة لو فيه مناسبة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Abdeen_Palace",
+            "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -38066,7 +38217,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-24",
     "photos": {
       "cairo-food-koshary": {
         "file": "cairo-food-koshary",
