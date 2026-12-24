@@ -679,8 +679,8 @@
     "visiting": {
       "opening_hours": {
         "text": {
-          "en": "There is no single opening or closing time for the whole bazaar. Lonely Planet gives roughly 09:00 until after sunset for many shops, with Friday-morning and Sunday exceptions; souvenir stalls may stay open while customers remain. Treat this as a guide, not a guaranteed schedule, and check individual businesses.",
-          "ar": "مفيش معاد فتح أو قفل واحد لكل السوق. لونلي بلانت بتذكر إن محلات كتير بتفتح تقريبًا من 9 الصبح لِبعد المغرب، مع اختلافات صباح الجمعة ويوم الأحد؛ ومحلات الهدايا ممكن تفضل فاتحة طول ما فيه زباين. دي مواعيد استرشادية مش جدول مضمون، فاتأكد من المحل اللي رايحه."
+          "en": "There is no single opening or closing time for the whole bazaar, and shop hours vary by street and by day. Check the current position before you go.",
+          "ar": "مفيش موعد فتح أو قفل واحد للسوق كله، ومواعيد المحلات بتختلف من شارع لشارع ومن يوم ليوم. اتأكد من الوضع الحالي قبل ما تروح."
         },
         "source_ids": [
           "lp_market"
@@ -11101,8 +11101,8 @@
     "visiting": {
       "details": {
         "text": {
-          "ar": "الأسئلة الشائعة الحالية بتقول احجز أونلاين مسبقًا بمعاد دخول. القاعات من 9 الصبح لـ6 المغرب، ولـ9 بالليل السبت والأربعاء. مجمع المتحف ليه مواعيد مختلفة.",
-          "en": "The current official FAQ says book online in advance with an entry time. Galleries: 09:00-18:00, extended to 21:00 on Saturdays and Wednesdays. The complex has different hours."
+          "en": "The official FAQ says to book online in advance with an entry time, and the museum sets its own session times. Check the current position before you go.",
+          "ar": "الأسئلة الشائعة الرسمية بتقول احجز أونلاين قبلها بوقت دخول، والمتحف هو اللي بيحدد مواعيد الفترات. اتأكد من الوضع الحالي قبل ما تروح."
         },
         "source_urls": [
           "https://gem.eg/en/faqs/",
@@ -11974,8 +11974,8 @@
     "visiting": {
       "details": {
         "text": {
-          "ar": "صفحة الوزارة بتذكر الزيارة النهارية من 9 الصبح لـ5، وفي رمضان لـ4. دي مش مواعيد عروض بالليل.",
-          "en": "The ministry page lists daytime visits 09:00-17:00 and Ramadan 09:00-16:00. This is not an evening performance timetable."
+          "en": "The ministry page lists daytime visits; this is not an evening performance timetable. Check the current position before you go.",
+          "ar": "صفحة الوزارة بتذكر زيارات نهارية؛ ودي مش جدول عروض مسائية. اتأكد من الوضع الحالي قبل ما تروح."
         },
         "source_urls": [
           "https://mota.gov.eg/ar/%D8%A7%D9%84%D8%A2%D8%AB%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D9%81/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A2%D8%AB%D8%A7%D8%B1/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF/%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%BA%D9%88%D8%B1%D9%8A/"
@@ -34431,8 +34431,8 @@
     "visiting": {
       "details": {
         "text": {
-          "ar": "الموقع الرسمي بيذكر يوميًا من 9 الصبح لحد 5 العصر وآخر تذكرة 4، وكمان الجمعة من 6 مساءً لحد 9 وآخر تذكرة 8. راجع قبل الزيارة، خصوصًا في الإجازات. ده متحف الحضارة، مش المتحف الكبير ولا متحف التحرير.",
-          "en": "The operator lists 9am-5pm daily, last ticket 4pm, plus Friday 6pm-9pm, last ticket 8pm. Recheck before visiting, especially on holidays. This is NMEC, not GEM or the Tahrir museum."
+          "en": "Hours and the last-ticket time are set by the operator and change around holidays. This is NMEC, not GEM or the Tahrir museum. Check the current position before you go.",
+          "ar": "المواعيد وآخر وقت للتذكرة بتحددها الإدارة وبتتغير في الإجازات. ده متحف الحضارة، مش المتحف الكبير ولا متحف التحرير. اتأكد من الوضع الحالي قبل ما تروح."
         },
         "source_urls": [
           "https://nmec.gov.eg/main-gallery/",
