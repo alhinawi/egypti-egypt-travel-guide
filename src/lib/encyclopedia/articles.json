@@ -36191,47 +36191,191 @@
   },
   "al-rifai-mosque": {
     "history": {
-      "en": "Commissioned by Hoshiyar Hanim, mother of Khedive Ismail, the present al-Rifai Mosque was completed in 1912 after interruptions. It stands beside the much older Sultan Hasan complex and combines prayer space with royal burial chambers.",
-      "ar": "المبنى الحالي لجامع الرفاعي اتعمل بتكليف من خوشيار هانم، والدة الخديوي إسماعيل، واكتمل سنة 1912 بعد توقفات. موجود جنب مجموعة السلطان حسن الأقدم بكتير، وبيجمع مكان للصلاة ومدافن ملكية.",
-      "items": [],
+      "en": "Al-Rifai is the royal mosque of the Muhammad Ali dynasty, built on the slope under the Citadel directly facing the Sultan Hassan mosque. Khushiyar Hanim, the mother of Khedive Ismail, started it in 1869 on the site of an old Rifai zawiya, the work stopped in 1880 and stood for about 25 years, and Abbas Hilmi II had it finished in 1905 and 1906; the two pages date the end a year apart, 1911 on the Arabic page and 1912 on the English one. It is a working mosque and a family mausoleum at the same time.",
+      "ar": "الرفاعي هو جامع العيلة المالكة لأسرة محمد علي، اتبنى على المنحدر اللي تحت القلعة وقباله على طول جامع السلطان حسن. خوشيار هانم، والدة الخديوي إسماعيل، بدأته سنة 1869 على مكان زاوية رفاعية قديمة، والشغل وقف سنة 1880 وفضل واقف حوالي 25 سنة، وعباس حلمي التاني كمّله في 1905 و1906؛ والصفحتين بيأرخوا الختام بسنة فرق، 1911 في الصفحة العربية و1912 في الإنجليزية. وهو جامع شغال ومدفن للعيلة في نفس الوقت.",
       "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/al-rifa-i-mosque/"
-      ]
-    },
-    "see": {
-      "en": "Look for these features where current access permits.",
-      "ar": "دور على التفاصيل دي في الأجزاء المتاحة للزيارة.",
+        "https://en.wikipedia.org/wiki/Al-Rifa%27i_Mosque",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%8A"
+      ],
       "items": [
         {
           "text": {
-            "en": "The monumental entrance, columns and exterior decoration.",
-            "ar": "المدخل الضخم والأعمدة والزخارف الخارجية."
+            "en": "Before there was a mosque there was a small shrine on the slope. The Arabic page records a mosque called Al-Dakhirah on part of the site, built in 516 AH, which it gives as 1122, by Dhakhirat al-Malik Jafar, the chief of police and the governor and market inspector of Cairo, and a zawiya known as the White Zawiya, or the Rifai zawiya, holding the graves of two sheikhs, Ali Abu Shubbak and Yahya al-Ansari; the English page calls the old building a small Fatimid-era mosque, Al-Dakhirah Mosque, and records the same conversion of the place into a zawiya of the Rifai order.",
+            "ar": "قبل ما يبقى فيه جامع كان فيه مقام صغير على المنحدر. الصفحة العربية بتسجل جامع اسمه الذخيرة في جزء من الموقع، اتبنى سنة 516 هجرية، وبتقول إنها 1122 ميلادية، على إيد ذخيرة الملك جعفر، متولي الشرطة ووالي القاهرة ومحتسبها، وزاوية اتسمت الزاوية البيضاء أو زاوية الرفاعي، فيها قبرين لشيخين، علي أبو شباك ويحيى الأنصاري؛ والصفحة الإنجليزية بتسمي المبنى القديم جامع صغير من العصر الفاطمي، جامع الذخيرة، وبتسجل نفس التحويل للمكان لزاوية من الطريقة الرفاعية."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/al-rifa-i-mosque/"
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%8A",
+            "https://en.wikipedia.org/wiki/Al-Rifa%27i_Mosque"
           ]
         },
         {
           "text": {
-            "en": "Tombs of members of the Muhammad Ali family, including Ismail, Fuad and Farouk.",
-            "ar": "مقابر أفراد من أسرة محمد علي، منهم إسماعيل وفؤاد وفاروق."
+            "en": "The name on the mosque belongs to a man who is not buried in it. The Arabic page records that Ahmad al-Rifai died at Umm Ubayda in Iraq in 578 AH, which it gives as 1182, and that his grave stayed there; the name came from the old zawiya, which was named for Ali Abu Shubbak, a descendant of al-Rifai, and then moved with the building. The English page calls Ali Abu Shubbak the grandson of Ahmad al-Rifai and one of the order's saints, and says the mosque's name derives from him.",
+            "ar": "الاسم اللي على الجامع بتاع راجل مش مدفون فيه. الصفحة العربية بتسجل إن أحمد الرفاعي مات في أم عبيدة بالعراق سنة 578 هجرية، وبتقول إنها 1182 ميلادية، وإن قبره فضل هناك؛ والاسم جه من الزاوية القديمة، اللي كانت متسمية على علي أبو شباك، واحد من ذرية الرفاعي، وبعدها اتنقل الاسم مع المبنى. والصفحة الإنجليزية بتقول إن علي أبو شباك حفيد أحمد الرفاعي وإنه واحد من أولياء الطريقة، وإن اسم الجامع جاي منه."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/al-rifa-i-mosque/"
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%8A",
+            "https://en.wikipedia.org/wiki/Al-Rifa%27i_Mosque"
           ]
         },
         {
           "text": {
-            "en": "The burial chamber of Iran’s last shah, subject to the areas open to visitors.",
-            "ar": "حجرة دفن آخر شاه لإيران، حسب الأجزاء المفتوحة للزوار."
+            "en": "In 1869 Khushiyar Hanim set the rebuild going. Both pages record that she bought the neighbouring properties and had them pulled down, keeping the two graves, and that the design went to Hussein Pasha Fahmi, the deputy of the awqaf administration; the Arabic page adds that a first builder, Khalil Agha, took the walls up to about 2 metres before the work stopped for changes, that a set of modifications proposed by an engineer it names as Guy was turned down, and that the changes drawn up to correct faults in the build were only begun after Hussein Pasha Fahmi's death.",
+            "ar": "في 1869 خوشيار هانم حرّكت البناء. الصفحتين بتسجلوا إنها اشترت الأملاك اللي حوالين المكان وأمرت بهدمها، وسابت القبرين، وإن التصميم راح لحسين باشا فهمي، وكيل ديوان الأوقاف؛ والصفحة العربية بتضيف إن خليل آغا، أول واحد باشر التنفيذ، طلّع المباني لحوالي 2 متر وبعدها وقف الشغل عشان تعديلات، وإن مجموعة تعديلات اقترحها مهندس بتسميه جاي اترفضت، وإن التعديلات اللي اتعملت عشان تتلافى أخطاء في البناء ما بدأوش غير بعد موت حسين باشا فهمي."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/al-rifa-i-mosque/"
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%8A",
+            "https://en.wikipedia.org/wiki/Al-Rifa%27i_Mosque"
+          ]
+        },
+        {
+          "text": {
+            "en": "The first phase ended in 1880 with the building unfinished. The Arabic page dates the stop to 1298 AH, which it gives as 1880, and records that Khushiyar Hanim died in 1303 AH, which it gives as 1885, past seventy, and was buried inside the mosque she had started; the English page records the halt after Khedive Ismail's abdication in 1880 and the same death in 1885. Both pages put the gap at about 25 years.",
+            "ar": "المرحلة الأولى خلصت سنة 1880 والمبنى مش مكتمل. الصفحة العربية بتأرخ الوقفة بسنة 1298 هجرية، وبتقول إنها 1880، وبتسجل إن خوشيار هانم ماتت سنة 1303 هجرية، وبتقول إنها 1885، وعمرها عدى السبعين، واتدفنت جوه الجامع اللي بدأته؛ والصفحة الإنجليزية بتسجل الوقفة بعد تنازل الخديوي إسماعيل سنة 1880 ونفس الوفاة سنة 1885. والصفحتين بيحطوا الفترة الفاضية بحوالي 25 سنة."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%8A",
+            "https://en.wikipedia.org/wiki/Al-Rifa%27i_Mosque"
+          ]
+        },
+        {
+          "text": {
+            "en": "Abbas Hilmi II restarted it. The Arabic page records that in 1905 he gave the completion to Ahmad Khairy Pasha, the director of the private awqaf, who put it to Max Herz, and that Herz and his Italian assistant Carlo Virgilio Silvaini produced the project that was approved, with the order to begin work issued on 12 July 1906; the English page dates the resumption to 1905 and names Herz, the head of the Committee for the Conservation of the Monuments of Cairo, as the man who supervised the work. The Arabic page also records what Herz did with the shell: he kept Hussein Pasha Fahmi's design largely as it was, strengthened the walls, replaced what had decayed, and used the materials stored on site since 1880, among them gold brought from Istanbul and about 240 enamelled glass lamps made in Bohemia.",
+            "ar": "عباس حلمي التاني حرّكه تاني. الصفحة العربية بتسجل إنه في 1905 سلّم الإتمام لأحمد خيري باشا، مدير الأوقاف الخصوصية، اللي حطه قدام ماكس هرتس، وإن هرتس ومساعده الإيطالي كارلو فيرجيليو سيلفايني عملوا المشروع اللي اتوافق عليه، وطلع الأمر ببدء الشغل في 12 يوليو 1906؛ والصفحة الإنجليزية بترجع الاستئناف لسنة 1905 وبتسمي هرتس، رئيس لجنة حفظ الآثار العربية، هو اللي أشرف على الشغل. والصفحة العربية كمان بتسجل هرتس عمل إيه في الهيكل: ساب تصميم حسين باشا فهمي زي ما هو تقريبًا، وقوّى الجدران، وغيّر اللي اتلف، واستخدم المواد اللي كانت متخزنة في الموقع من سنة 1880، منها دهب جايبينه من إستانبول وحوالي 240 مشكاة زجاج مطلي بالمينا اتعملت في بوهيميا."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%8A",
+            "https://en.wikipedia.org/wiki/Al-Rifa%27i_Mosque"
+          ]
+        },
+        {
+          "text": {
+            "en": "The two pages date the end a year apart, so both dates are here. The Arabic page records the work finished at the end of 1329 AH, which it gives as 1911, and the mosque opened for prayer on a Friday, the first of Muharram 1330, which it gives as 1912; the English page and its infobox give the completion as 1912. What both pages describe is the same building: a Neo-Mamluk design, the fashion in Cairo at the time, conceived to match the Sultan Hassan mosque next door in height and grandeur, and criticised by archaeologists for the difficulties it created before Herz corrected them.",
+            "ar": "الصفحتين بيأرخوا الختام بسنة فرق، فالتاريخين مكتوبين هنا. الصفحة العربية بتسجل إن الشغل خلص في آخر سنة 1329 هجرية، وبتقول إنها 1911، وإن الجامع اتفتح للصلاة يوم جمعة، أول محرم 1330، وبتقول إنها 1912؛ والصفحة الإنجليزية وإنفوبوكسها بيقولوا إن الإتمام سنة 1912. واللي الصفحتين بيوصفوه هو نفس المبنى: طراز نيو مملوكي، وكان الموضة في القاهرة وقتها، واتصمم عشان يجاري جامع السلطان حسن اللي جنبه في العظمة والارتفاع، واتعرض لنقد الأثريين بسبب صعوبات عملها، وهرتس تداركها."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%8A",
+            "https://en.wikipedia.org/wiki/Al-Rifa%27i_Mosque"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mosque is the family tomb of the dynasty. Both pages record the graves of Ismail and his mother Khushiyar, of Sultan Hussein Kamel, of King Fuad I and of King Farouk; the Arabic page adds the dates written on the tombs, Ismail in 1895, Hussein Kamel in 1917 and Fuad I in 1936, and the graves of Ismail's wives and of four of his children in the eastern room; the English page adds Princess Fawzia, and notes that Khedive Tewfik and Abbas Hilmi II are not here but in Qubbat Afandina, a mausoleum built in 1894 in the Eastern Cemetery. The English page also records two shahs: Reza Pahlavi, buried here in 1944 and taken back to Iran after the Second World War, and his son Mohammad Reza Pahlavi, buried here in 1980.",
+            "ar": "الجامع هو مدفن العيلة. الصفحتين بتسجلوا قبور إسماعيل وأمه خوشيار، والسلطان حسين كامل، والملك فؤاد الأول، والملك فاروق؛ والصفحة العربية بتضيف التواريخ المكتوبة على القبور، إسماعيل سنة 1895، وحسين كامل سنة 1917، وفؤاد الأول سنة 1936، وقبور زوجات إسماعيل وأربعة من أولاده في الحجرة الشرقية؛ والصفحة الإنجليزية بتضيف الأميرة فوزية، وبتنوه إن الخديوي توفيق وعباس حلمي التاني مش هنا، لكن في قبة أفندينا، مدفن اتبنى سنة 1894 في المدافن الشرقية. والصفحة الإنجليزية كمان بتسجل شاهين: رضا بهلوي، اتدفن هنا سنة 1944 واترجّع لإيران بعد الحرب العالمية التانية، وابنه محمد رضا بهلوي، اتدفن هنا سنة 1980."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Rifa%27i_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%8A"
           ]
         }
-      ],
+      ]
+    },
+    "see": {
+      "en": "Al-Rifai is a working mosque as well as a monument, so what you can see depends on the day and on which halls are open. Its interest is in three things at once: the Neo-Mamluk shell that tries to answer the Sultan Hassan mosque across the square, the graves of two sheikhs that gave the building its name, and the royal mausoleum of the Muhammad Ali family behind the western entrance. It stands on Salah al-Din Square under the Citadel, in the middle of the city people live in, and access is the administration's, so check the current position before you go.",
+      "ar": "الرفاعي جامع شغال ومعلم في نفس الوقت، فاللي تشوفه بيعتمد على اليوم وعلى القاعات المفتوحة. اللي يهمك فيه تلات حاجات مرة واحدة: الهيكل النيو مملوكي اللي بيحاول يجاوب جامع السلطان حسن اللي في نص الميدان، وقبرين لشيخين هما اللي إدوا المبنى اسمه، والمدفن الملكي لأسرة محمد علي ورا المدخل الغربي. وهو واقف في ميدان صلاح الدين تحت القلعة، في نص البلد اللي الناس عايشة فيه، والدخول بيد الإدارة، فراجع الوضع الحالي قبل ما تروح.",
       "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/al-rifa-i-mosque/"
+        "https://en.wikipedia.org/wiki/Al-Rifa%27i_Mosque",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%8A"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "The square and the pairing",
+            "ar": "الميدان والمواجهة"
+          },
+          "text": {
+            "en": "Stand on the square and read the pairing before you go in. The Arabic page places the mosque at Salah al-Din Square in the Khalifa district of the Southern Area of Cairo, under the Citadel, opposite the Sultan Hassan madrasa, and lists the Mahmoudiya mosque, the Qani Bay al-Rammah mosque, the Jawhar al-Lalla mosque, the Muhammad Ali mosque and the Qalawun complex in the same cluster; the English page puts it on Citadel Square, adjacent to the Citadel, and dates the Sultan Hassan complex it faces to around 1361. That date is the point of the view: the newer building is answering a mosque five centuries older.",
+            "ar": "قف في الميدان واقرا المواجهة قبل ما تدخل. الصفحة العربية بتحط الجامع في ميدان صلاح الدين بحي الخليفة التابع للمنطقة الجنوبية بالقاهرة، تحت القلعة، قبالة مدرسة السلطان حسن، وبتعد جامع المحمودية وجامع قاني باي الرماح وجامع جوهر اللالا وجامع محمد علي ومجموعة قلاوون في نفس الكتلة؛ والصفحة الإنجليزية بتحطه في ميدان القلعة جنب القلعة، وبتأرخ مجموعة السلطان حسن اللي قباله بحوالي 1361. والتاريخ ده هو مغزى المنظر: المبنى الأحدث بيجاوب جامع أكبر منه بخمس قرون."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%8A",
+            "https://en.wikipedia.org/wiki/Al-Rifa%27i_Mosque"
+          ]
+        },
+        {
+          "name": {
+            "en": "The facade and the two minarets",
+            "ar": "الواجهة والمنارتين"
+          },
+          "text": {
+            "en": "The outside is an argument with the building opposite. The English page records 2 minarets on circular bases, like the minarets of the Sultan Hassan mosque, and entrances with stone and marble columns with Arabic capitals, marble lintels and gilded tops; the Arabic page adds copper windows with their own design on the facades and records that the architects were trying to match the older mosque in height and grandeur. Look up from the square before you go in, because the pair of minarets and the dome between them are the whole composition.",
+            "ar": "البرهان هو حجة مع المبنى اللي قباله. الصفحة الإنجليزية بتسجل 2 منارة على قواعد مستديرة، زي منارتي جامع السلطان حسن، ومداخل شاهقة تكتنفها عمد حجرية ورخامية بتيجان عربية، وأعتاب رخام وقياب مذهبة؛ والصفحة العربية بتضيف شبابيك نحاسية بتصميم خاص على الواجهات، وبتسجل إن المعماريين كانوا بيحاولوا يجاروا الجامع الأقدم في الارتفاع والعظمة. بص لفوق من الميدان قبل ما تدخل، لأن المنارتين والقبة اللي بينهم هم التركيبة كلها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Rifa%27i_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%8A"
+          ]
+        },
+        {
+          "name": {
+            "en": "The size of the room",
+            "ar": "مقاس الحجرة"
+          },
+          "text": {
+            "en": "The figures are the same on both pages except for one. The Arabic page gives the interior as 6,500 square metres, with 1,767 of them for prayer and the rest for the tombs and the annexes; the English page gives the same two figures and adds a capacity of 10,000 worshippers, which the Arabic page does not give. So the area is written as both pages give it and the capacity as the English page's own claim, which is how the pages stand.",
+            "ar": "الأرقام واحدة في الصفحتين ما عدا واحد. الصفحة العربية بتدي المساحة من الداخل 6,500 متر، منها 1,767 متر للصلاة والباقي للمدافن والملحقات؛ والصفحة الإنجليزية بتدي نفس الرقمين وبتضيف إن الجامع بياخد 10,000 مصلي، وده رقم الصفحة العربية ما بتديهوش. فالمساحة مكتوبة زي ما الصفحتين قالوها، والسعة مكتوبة ككلام الصفحة الإنجليزية، ودي حالة الصفحتين."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%8A",
+            "https://en.wikipedia.org/wiki/Al-Rifa%27i_Mosque"
+          ]
+        },
+        {
+          "name": {
+            "en": "The royal entrance and Fuad's tomb",
+            "ar": "المدخل الملكي وقبر فؤاد"
+          },
+          "text": {
+            "en": "The royal entrance sits in the middle of the western facade, between stone columns on ornate marble bases. The Arabic page records that to the right of the way in is the tomb of King Fuad I, at the western qibla corner of the mosque, covered in coloured marble, with the grave of his mother Ferial Hanim next to it; the English page records the same arrangement and adds that a door at the end of the room leads to the room of Sheikh Ali Abu Shubbak, and that the walls of that corner are faced in coloured marble. Stand in the doorway and look at the sequence: one entrance, then a family grave, then the saint's room behind it.",
+            "ar": "المدخل الملكي في نص الواجهة الغربية، بين عمد حجرية على قواعد رخامية مزخرفة. الصفحة العربية بتسجل إن على يمين الداخل مقبرة الملك فؤاد الأول، في الركن الغربي القبلي من الجامع، مكسية بالرخام الملون، وجنبها قبر والدته فريال هانم؛ والصفحة الإنجليزية بتسجل نفس الترتيب وبتضيف إن باب في آخر الحجرة بيوصل لحجرة الشيخ علي أبو شباك، وإن حوائط الركن ده مكسية برخام ملون. قف في الباب وشوف التتابع: مدخل واحد، وبعده قبر من العيلة، وبعده حجرة الشيخ."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%8A",
+            "https://en.wikipedia.org/wiki/Al-Rifa%27i_Mosque"
+          ]
+        },
+        {
+          "name": {
+            "en": "The two sheikhs",
+            "ar": "الشيخين"
+          },
+          "text": {
+            "en": "The graves that gave the mosque its name sit in two small rooms. The Arabic page records that facing the entrance is a room decorated with coloured reliefs and inlaid marble holding the grave of Sheikh Ali Abu Shubbak, with a dome above it whose muqarnas are gilded and painted and a fine wooden maqsura in the middle inlaid with ivory and ebony, and 4 doors in its sides opening into the mosque; between the two qibla doors is a second room with the grave of Sheikh Yahya al-Ansari, a plain room with a wooden coffin and a bare stone dome, and that is the dome you see from outside between the two minarets.",
+            "ar": "القبرين اللي إدوا الجامع اسمه في حجرتين صغيرين. الصفحة العربية بتسجل إن قبالة الداخل حجرة مزينة بنقوش ملونة ومطعمة بالرخام فيها قبر الشيخ علي أبو شباك، وفوقها قبة مقرنصاتها مذهبة وملونة، وفي نصها مقصورة خشبية راقية مطعمة بالسن والأبنوس، وفي أجنابها 4 أبواب بتفتح على الجامع؛ وبين البابين القبليين حجرة تانية فيها قبر الشيخ يحيى الأنصاري، حجرة بسيطة فيها تابوت خشبي وقبة حجرية عارية، ودي القبة اللي بتشوفها من بره بين المنارتين."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%8A",
+            "https://en.wikipedia.org/wiki/Al-Rifa%27i_Mosque"
+          ]
+        },
+        {
+          "name": {
+            "en": "The tomb halls",
+            "ar": "قاعات المدافن"
+          },
+          "text": {
+            "en": "The tomb halls are a plan you can read. The Arabic page records 6 doors on the seaward side, 4 of them opening into the tombs and 2 into courtyards between them; an eastern room with 4 tombs of Ismail's children, Ali Jamal al-Din, Tawhida Hanim, Zainab Hanim and Ibrahim Hilmi; a second dome with Khushiyar Hanim and Ismail; a third dome with 3 of Ismail's wives, Shahret Feza Hanim, Jananiyar Hanim and Jashm Afet Hanim; and a room off it with the tomb of Sultan Hussein Kamel. The page also records that those halls were carpeted and hung with brass chandeliers and lamps, with book stands inlaid with ivory and silver.",
+            "ar": "قاعات المدافن تخطيط يتقري. الصفحة العربية بتسجل 6 أبواب في الجانب البحري، 4 منهم بيفتحوا على المدافن و2 على رحبتين بينهم؛ وحجرة شرقية فيها 4 قبور من أولاد وبنات إسماعيل، علي جمال الدين وتوحيدة هانم وزينب هانم وإبراهيم حلمي؛ وقبة تانية فيها خوشيار هانم وإسماعيل؛ وقبة تالتة فيها 3 من زوجات إسماعيل، شهرت فزا هانم وجنانيار هانم وجشم آفت هانم؛ وحجرة متصلة بيها فيها قبر السلطان حسين كامل. والصفحة كمان بتسجل إن القاعات دي كانت مفروشة بالسجاد ومعلقة فيها ثريات نحاسية ومشكاوات، وفيها كراسي مصاحف مطعمة بالسن والفضة."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%8A",
+            "https://en.wikipedia.org/wiki/Al-Rifa%27i_Mosque"
+          ]
+        },
+        {
+          "name": {
+            "en": "Planning the visit",
+            "ar": "ترتيب الزيارة"
+          },
+          "text": {
+            "en": "Al-Rifai sits inside the city people live in, not on an open archaeological site: it is under the Citadel, on the square the Salah al-Din mosque and the Sultan Hassan madrasa also front, which means traffic, stairs and a crowd on any normal day. It is a working mosque, so prayer comes before visitors and some halls may be shut; the tombs are inside the mosque, not a separate museum, and the page for the Citadel and the Sultan Hassan mosque covers the rest of the walk. Anything about entry belongs to the administration and changes, so confirm before you go and dress for a mosque rather than for a ruin.",
+            "ar": "الرفاعي قاعد جوه البلد اللي الناس عايشة فيها، مش في موقع أثري مفتوح: هو تحت القلعة، في الميدان اللي بيطل عليه كمان جامع السلطان حسن ومدرسته، ومعنى ده زحمة وسلالم وناس في أي يوم عادي. وهو جامع شغال، فالصلاة قبل الزوار وبعض القاعات ممكن تكون مقفولة؛ والمدافن جوه الجامع مش متحف منفصل، وصفحة القلعة وجامع السلطان حسن بتغطي باقي المشوار. وأي حاجة عن الدخول بيد الإدارة وبتتغير، فأكد قبل ما تروح ولبسك يكون لبس جامع مش لبس خرابة."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%8A",
+            "https://en.wikipedia.org/wiki/Al-Rifa%27i_Mosque"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -36542,7 +36686,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-24",
     "photos": {
       "cairo-food-koshary": {
         "file": "cairo-food-koshary",
