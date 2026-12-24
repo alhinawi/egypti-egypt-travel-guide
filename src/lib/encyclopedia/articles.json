@@ -40492,47 +40492,192 @@
   },
   "museum-islamic-art": {
     "history": {
-      "en": "Opened in 1903, Cairo’s Museum of Islamic Art brings together objects from across Islamic history and geography, covering science, daily life and architecture. The building was restored and reopened in 2017 after damage from the 2014 bombing opposite it.",
-      "ar": "متحف الفن الإسلامي في القاهرة اتفتح سنة 1903، وبيجمع قطع من عصور وبلاد مختلفة في العالم الإسلامي، من العلوم والحياة اليومية للعمارة. المبنى اترمم واتفتح تاني سنة 2017 بعد أضرار تفجير المبنى المقابل سنة 2014.",
-      "items": [],
+      "en": "The Museum of Islamic Art in Cairo opened in 1903 and holds one of the largest collections of Islamic objects anywhere, from carved wood and plaster to metalwork, glass, ceramics, textiles and Qur'an manuscripts. It began as a store for pieces rescued from Cairo's mosques and houses, moved into a purpose-built neo-Mamluk building at Bab al-Khalq, closed for renovation in 2003, and reopened in 2010; a car bomb opposite it in 2014 damaged the facade, and it reopened again in 2017.",
+      "ar": "متحف الفن الإسلامي في القاهرة اتفتح سنة 1903، وشايل واحدة من أكبر مجموعات القطع الإسلامية في العالم، من الأخشاب والجص المحفور للمعادن والزجاج والخزف والنسيج ومخطوطات القرآن. بدأ مخزن لقطع اتجمعت من جواكع وبيوت القاهرة، واتنقل لمبنى اتبنى مخصوص على الطراز المملوكي الجديد في باب الخلق، واتقفل للترميم سنة 2003 واتفتح تاني سنة 2010؛ وسنة 2014 عربية مفخخة انفجرت قدامه فبوظت الواجهة، واتفتح تاني سنة 2017.",
       "source_urls": [
-        "https://egymonuments.gov.eg/en/museums/museum-of-islamic-art/"
-      ]
-    },
-    "see": {
-      "en": "Look for these features where current access permits.",
-      "ar": "دور على التفاصيل دي في الأجزاء المتاحة للزيارة.",
+        "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art%2C_Cairo",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%81%D9%86_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      ],
       "items": [
         {
           "text": {
-            "en": "Carved woodwork, decorated ceramics and rare manuscripts.",
-            "ar": "الأخشاب المحفورة والخزف المزخرف والمخطوطات النادرة."
+            "en": "The museum came late because Egyptian taste ran the other way first. The English page records that Pharaonic art was recognised in Cairo from 1858, with the Department of Antiquities and the Egyptian Museum, while appreciation of Islamic art lagged behind; it then has Khedive Ismail approve a museum of Islamic art in the courtyard of the Mosque of Baibars, with the plan carried out in 1880 when Khedive Tawfiq ordered the Ministry of Endowments to set it up. The Arabic page dates the idea to 1869 under Ismail and the carrying out to 1880, and adds a Tawfiq order to the Awqaf in 1881. The Ministry page puts the start of collecting and display in 1880.",
+            "ar": "المتحف جيه متأخر لأن الذوق المصري مشي في اتجاه تاني الأول. الصفحة الإنجليزية بتسجل إن الفن الفرعوني اتعرّف عليه في القاهرة من 1858، بقسم الآثار والمتحف المصري، بينما تقدير الفن الإسلامي فضل ورا؛ وبعدها الخديوي إسماعيل وافق على متحف للفن الإسلامي في صحن جامع بيبرس، والخطة اتنفذت سنة 1880 لما الخديوي توفيق أمر نظارة الأوقاف تعمله. والصفحة العربية بتأرخ الفكرة بسنة 1869 في عهد إسماعيل والتنفيذ بسنة 1880، وبتضيف أمر من توفيق للأوقاف سنة 1881. وصفحة الوزارة بتحط بداية جمع القطع وعرضها سنة 1880."
           },
           "source_urls": [
+            "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art%2C_Cairo",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%81%D9%86_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
             "https://egymonuments.gov.eg/en/museums/museum-of-islamic-art/"
           ]
         },
         {
           "text": {
-            "en": "Objects relating to astronomy and medicine.",
-            "ar": "قطع مرتبطة بالفلك والطب."
+            "en": "The first home was a ruined mosque. The English page records that Julius Franz, an Austrian scholar of Hungarian descent who headed the technical department at the Awqaf, proposed in 1881 that the ruined mosque of the Fatimid caliph al-Hakim, next to Bab al-Futuh, serve as a temporary seat, and that a gallery was furnished in its eastern arcade with 111 architectural pieces taken from other monuments. The Arabic page gives 1882 as the year the collected pieces reached 111. Read that gallery as a rescue store that people could walk into, not as a museum designed for visitors.",
+            "ar": "أول بيت للمتحف كان جامع مهجور. الصفحة الإنجليزية بتسجل إن يوليوس فرانتس، عالم نمساوي من أصل مجري وكان على رأس القسم الفني في الأوقاف، اقترح سنة 1881 إن جامع الخليفة الفاطمي الحاكم بأمر الله المهجور، جنب باب الفتوح، يبقى مقر مؤقت، وإن قاعة اتجهزت في إيوانه الشرقي وفيها 111 قطعة معمارية اتاخدت من معالم تانية. والصفحة العربية بتدي 1882 سنة ما القطع المتجمعة وصلت 111. اقرا القاعة دي كمخزن إنقاذ الناس كانت بتدخله، مش كمتحف اتصمم للزوار."
           },
           "source_urls": [
+            "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art%2C_Cairo",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%81%D9%86_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "A committee and a courtyard building came next. The English page records that Khedive Tawfiq approved the Committee of Arab Antiquities the same year, with duties that included running the Arab Museum, supplying it with objects and preserving the monuments, and that the arcades of the mosque then filled to overflowing; in 1884 a two-storey structure was built in the courtyard for a collection of 900 objects, staffed by one curator and a doorkeeper. The Arabic page describes the same small building going up in the courtyard of the mosque. That staffing is the part to hold on to: a national collection run by two people.",
+            "ar": "بعدها جت لجنة ومبنى في الصحن. الصفحة الإنجليزية بتسجل إن الخديوي توفيق وافق في نفس السنة على لجنة حفظ الآثار العربية، وكان من مهامها إدارة المتحف العربي وتمدّه بالقطع وتحفظ المعالم، وإن إيوانات الجامع بعدها اتملت لآخرها؛ وفي 1884 اتبنى مبنى من دورين في الصحن لمجموعة 900 قطعة، وطاقمه أمين واحد وبواب. والصفحة العربية بتوصف نفس المبنى الصغير وهو بيتبني في صحن الجامع. الطاقم هو الحاجة اللي تستاهل الوقوف عندها: مجموعة وطنية بيديرها اتنين."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art%2C_Cairo",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%81%D9%86_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Max Herz gave it a name and outgrew the building. The English page records that Herz, also Austro-Hungarian, replaced Julius Franz in 1887 and began making changes, suggesting the name gallery of Arab Antiquities, Dar al-Athar al-Arabiya; that by 1895 the collection numbered 1,641; and that with the new building too crowded he asked the Awqaf to build a larger museum. The Arabic page records the same move into the eastern iwan of the al-Hakim mosque and the growth of the collection there. The name on the door changed before the building did.",
+            "ar": "ماكس هرتز أدى المتحف اسم وكبّر على المبنى. الصفحة الإنجليزية بتسجل إن هرتز، وهو كمان نمساوي مجري، خلف يوليوس فرانتس سنة 1887 وبدأ يعمل تغييرات، واقترح اسم دار الآثار العربية؛ وإن المجموعة وصلت 1,641 قطعة سنة 1895؛ وإن المبنى بقى زحمة فطلب من الأوقاف يبني متحف أكبر. والصفحة العربية بتسجل نفس الانتقال للإيوان الشرقي لجامع الحاكم بأمر الله ونمو المجموعة هناك. الاسم على الباب اتغير قبل المبنى."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art%2C_Cairo",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%81%D9%86_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The present building is the one Herz asked for, and it has its own dates. The English page records that its foundations were laid in 1899 in the Bab al-Khalq area, that it was designed by Alfonso Manescalo and completed in 1902 in neo-Mamluk style with the National Library on its upper storey, and that the old museum in al-Hakim was demolished in the seventies during work on the mosque. The Ministry page dates the inauguration to 1903, in the reign of Khedive Abbas Helmy II, and the Arabic page gives 1903 as both the founding and the opening year. The opening year is 1903 on all three pages; the building was finished in 1902.",
+            "ar": "المبنى الحالي هو اللي هرتز طلبه، وليه تواريخه. الصفحة الإنجليزية بتسجل إن أساساته اتحطت سنة 1899 في منطقة باب الخلق، وإن ألفونسو مانيسكالو صممه واتم سنة 1902 على الطراز المملوكي الجديد والدار الوطنية للكتب في دوره العلوي، وإن المتحف القديم في الحاكم اتهد في السبعينات وقت العمل في الجامع. وصفحة الوزارة بتأرخ الافتتاح بسنة 1903، في عهد الخديوي عباس حلمي التاني، والصفحة العربية بتدي 1903 سنة تأسيس وافتتاح مع بعض. سنة الافتتاح 1903 في الصفحات التلاتة؛ والمبنى خلص سنة 1902."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art%2C_Cairo",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%81%D9%86_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
             "https://egymonuments.gov.eg/en/museums/museum-of-islamic-art/"
           ]
         },
         {
           "text": {
-            "en": "The Mamluk key to the Kaaba, among the ministry’s listed highlights.",
-            "ar": "مفتاح الكعبة من العصر المملوكي، ضمن القطع المهمة المذكورة عند الوزارة."
+            "en": "How big the collection is depends on which number you mean. The English page says the museum has displayed about 4,500 artefacts in 25 halls in recent years, but houses more than 100,000 objects with the rest in storage, and it dates the pieces from the 7th to the 19th century, from Egypt, north Africa, Andalusia, the Arabian Peninsula and Iran. The Arabic page gives 100,000 artefacts without dividing displayed from stored, and calls the museum the largest Islamic museum in the world; the Ministry page calls the collection one of the largest and most extensive of Islamic artefacts. The displayed count and the total count are two different numbers on the same page, and both are given here.",
+            "ar": "حجم المجموعة بيتوقف على أنهي رقم تقصده. الصفحة الإنجليزية بتقول إن المتحف بيعرض حوالي 4,500 قطعة في 25 قاعة في السنين الأخيرة، بس شايل أكتر من 100,000 قطعة والباقي في المخازن، وبتأرخ القطع من القرن 7 للقرن 19، من مصر وشمال أفريقيا والأندلس والجزيرة العربية وإيران. والصفحة العربية بتدي 100,000 قطعة من غير ما تفصل المعروض عن المخزون، وبتسمي المتحف أكبر متحف إسلامي في العالم؛ وصفحة الوزارة بتسمي المجموعة واحدة من أكبر وأوسع مجموعات القطع الإسلامية. عدد المعروض والعدد الكلي رقمين مختلفين في نفس الصفحة، والاتنين مكتوبين هنا."
           },
           "source_urls": [
+            "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art%2C_Cairo",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%81%D9%86_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
+            "https://egymonuments.gov.eg/en/museums/museum-of-islamic-art/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The museum shut for eight years and came back. The English page records that it closed for renovations in 2003 and reopened eight years later, in August 2010. The Arabic page does not give the closure dates. What the gap means for a visitor is simple: the halls you walk through now were rehung and rebuilt in that decade, so the arrangement is newer than the building.",
+            "ar": "المتحف اتقفل تمن سنين ورجع. الصفحة الإنجليزية بتسجل إنه اتقفل للترميم سنة 2003 واتفتح تاني بعد تمن سنين، في أغسطس 2010. والصفحة العربية مش بتدي تواريخ الإقفال. اللي الفرق ده معناه للزائر بسيط: القاعات اللي بتمشي فيها دلوقتي اتعرضت واتبنى ترتيبها من جديد في العقد ده، فالترتيب أحدث من المبنى."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art%2C_Cairo",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%81%D9%86_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "In 2014 the museum was hit by a bomb aimed at the police across the street. The English page records that on 24 January 2014 a car bomb targeting the Cairo police headquarters opposite damaged the museum badly and destroyed many artefacts, that an estimated 20 to 30 percent of the artefacts needed restoration, that the facade lost much of its decoration, and that the National Library in the same building was affected; it dates the reopening to January 2017. The Ministry page records the same explosion against the Cairo Security Directorate and the restoration and reopening of the facade in 2017. The Arabic page adds that the Ministry of Antiquities said at the time that restoration would take less than 4 months, and the museum reopened three years later.",
+            "ar": "في 2014 المتحف اتضرب بقنبلة كانت مستهدفة الشرطة اللي في الشارع المقابل. الصفحة الإنجليزية بتسجل إنه في 24 يناير 2014 عربية مفخخة استهدفت مديرية أمن القاهرة المقابلة بوظت المتحف جامد ودمّرت قطع كتير، وإن حوالي ما بين 20 و30 في المية من القطع احتاجت ترميم، وإن الواجهة فقدت جزء كبير من زخارفها، وإن الدار الوطنية للكتب في نفس المبنى اتأثرت؛ وبتأرخ إعادة الافتتاح بيناير 2017. وصفحة الوزارة بتسجل نفس الانفجار ضد مديرية أمن القاهرة وترميم الواجهة وإعادة افتتاحها سنة 2017. والصفحة العربية بتضيف إن وزارة الآثار قالت وقتها إن الترميم هياخد أقل من 4 شهور، والمتحف اتفتح بعدها بتلات سنين."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art%2C_Cairo",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%81%D9%86_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
             "https://egymonuments.gov.eg/en/museums/museum-of-islamic-art/"
           ]
         }
-      ],
+      ]
+    },
+    "see": {
+      "en": "One building at Bab al-Khalq with carved wood and plaster, metalwork, glass, ceramics, textiles and Qur'an manuscripts from Egypt and across the Islamic world. The halls are ordered two ways: by dynasty on one side and by subject on the other. Give it a morning, and start with the woodwork.",
+      "ar": "مبنى واحد في باب الخلق فيه خشب وجص محفور ومعادن وزجاج وخزف ونسيج ومخطوطات قرآن، من مصر ومن العالم الإسلامي كله. القاعات مرتبة بطريقتين: بالدولة على ناحية، وبالموضوع على الناحية التانية. خدله صباح كامل، وابدأ بالخشب.",
       "source_urls": [
-        "https://egymonuments.gov.eg/en/museums/museum-of-islamic-art/"
+        "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art%2C_Cairo",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%81%D9%86_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The facade on Port Said Street is the part the street sees, and it is new again. The English page describes an entrance there with a rich facade of decoration and recesses drawn from Egyptian Islamic architecture of different periods, and records two entrances in all, one on the north-eastern side and one on the south-eastern side, with a garden and fountain that once led to the first and was later removed. The Arabic page adds that the south-eastern entrance is the one in use now. The Ministry page records that the 2014 explosion hit this facade and that it was restored and reopened in 2017.",
+            "ar": "الواجهة اللي على شارع بورسعيد هي الحاجة اللي الشارع بيشوفها، وهي جديدة تاني. الصفحة الإنجليزية بتوصف مدخل هناك بواجهة غنية بالزخارف والتجاويف المستوحاة من العمارة الإسلامية في مصر من عصور مختلفة، وبتسجل مدخلين في المجموع، واحد في الناحية الشمالية الشرقية وواحد في الجنوبية الشرقية، وكانت فيه جنينة ونافورة بتوصل للأول واتشالت بعدها. والصفحة العربية بتضيف إن المدخل الجنوبي الشرقي هو المستخدم دلوقتي. وصفحة الوزارة بتسجل إن انفجار 2014 ضرب الواجهة دي وإنها اترمت وتفتحت تاني سنة 2017."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art%2C_Cairo",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%81%D9%86_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
+            "https://egymonuments.gov.eg/en/museums/museum-of-islamic-art/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The building is two floors and a basement, and only one of them is yours. The English page records that the lower floor holds the exhibition halls, the upper floor the general stores, and the basement a store connected with the Restoration Section; the Arabic page describes the same three levels. That is worth knowing before you look for a staircase to the top: the upper floor is a working store, not a gallery.",
+            "ar": "المبنى دورين وبدروم، وواحد بس منهم ليك. الصفحة الإنجليزية بتسجل إن الدور الأرضي فيه قاعات العرض، والدور العلوي فيه المخازن العامة، والبدروم فيه مخزن متصل بقسم ترميم الآثار؛ والصفحة العربية بتوصف نفس التلات مستويات. ده يستاهل تعرفه قبل ما تدور على سلم بيطلع لفوق: الدور العلوي مخزن شغال، مش قاعة عرض."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art%2C_Cairo",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%81%D9%86_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The halls are ordered two ways at once, and that is the trick of the visit. The English page records that the right wing is divided by period, Umayyad, Abbasid, Ayyubid, Mamluk and Ottoman, and that the left wing is divided by subject, science, astronomy, calligraphy, coins, stones and textiles, covering various epochs. Pick one wing for the dynasties and one for the subjects, and you will not spend the morning working out where you are.",
+            "ar": "القاعات مرتبة بطريقتين في نفس الوقت، ودي حيلة الزيارة. الصفحة الإنجليزية بتسجل إن الجناح اليمين مقسوم بالعصر: الأموي والعباسي والأيوبي والمملوكي والعثماني، وإن الجناح الشمال مقسوم بالموضوع: العلم والفلك والخط والعملات والأحجار والنسيج، وبيغطي عصور مختلفة. اختار جناح للدول وجناح للمواضيع، ومش هتصرف الصبح كله في إنك تعرف إنت فين."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art%2C_Cairo",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%81%D9%86_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Start with the wood and the plaster, because that is what the museum is known for. The English page puts rare woodwork and plaster artefacts first in the collection and records marble jars and stands with engraved ornament as part of it; the Ministry page names finely carved woodwork among the most magnificent pieces; the Arabic page lists a portable mihrab from the mashhad of Sayyida Ruqayya among the objects in the museum. A mihrab that can be moved is a different thing from one built into a wall, and it is the piece to look for first.",
+            "ar": "ابدأ بالخشب والجص، لأن ده اللي المتحف معروف بيه. الصفحة الإنجليزية بتحط الأخشاب والجص المحفور في أول المجموعة وبتسجل ضمنها أزيار ومناضد رخام محفور عليها زخارف؛ وصفحة الوزارة بتسمي الأخشاب المحفورة بدقة من أجمل القطع؛ والصفحة العربية بتعد المحراب المحمول من مشهد السيدة رقية من عناصر المتحف. محراب ينفع يتنقل حاجة تانية غير محراب مبني في حيطة، وهو القطعة اللي تدور عليها الأول."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art%2C_Cairo",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%81%D9%86_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
+            "https://egymonuments.gov.eg/en/museums/museum-of-islamic-art/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The metal and the glass are where the dates spread widest. The English page lists metal, ceramic, glass and crystal objects of all periods, and its gallery gives two copper astrolabes dated between the 14th and the 18th century, a gilded and enamelled glass mosque lamp from the Mamluk period, a large lustre-painted dish from the Fatimid era and a 17th-century ceramic tile panel. Two astrolabes four centuries apart in the same case tell you more about the collection than a label does: this is a museum of continuities, not of one golden age.",
+            "ar": "المعادن والزجاج هما اللي فيهم التواريخ متباعدة أكتر. الصفحة الإنجليزية بتعد معادن وخزف وزجاج وكريستال من كل العصور، ومعرض صورها بيدي إسطرلابين نحاس بيرجع تاريخهم لحاجة بين القرن 14 والقرن 18، وقنديل جامع من الزجاج المذهّب بالمينا من العصر المملوكي، وطبق كبير مرسوم بالبريق المعدني من العصر الفاطمي، ولوحة بلاط خزفي من القرن 17. إسطرلابين بينهم أربع قرون في نفس الفاترينة بيقولولك عن المجموعة أكتر من أي لافتة: ده متحف امتدادات، مش عصر دهبي واحد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art%2C_Cairo",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%81%D9%86_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The textiles carry the oldest writing in the building. The English page lists textile objects of all periods, and the Ministry page names a textile bearing the oldest Kufic inscription among the museum's most notable possessions. The Arabic page does not describe the textile halls in detail, so what is known about the display comes from the English page's subject hall for textiles. Look at the lettering before the pattern: on a textile this old the script is the dating evidence.",
+            "ar": "النسيج شايل أقدم كتابة في المبنى. الصفحة الإنجليزية بتعد قطع نسيج من كل العصور، وصفحة الوزارة بتسمي قطعة نسيج عليها أقدم نقش كوفي من أهم مقتنيات المتحف. والصفحة العربية مش بتوصف قاعات النسيج بالتفصيل، فاللي معروف عن العرض جاي من قاعة النسيج في تقسيم المواضيع عند الصفحة الإنجليزية. بص على الحروف قبل الرسمة: على نسيج بالقدم دي، الخط هو الدليل على التاريخ."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art%2C_Cairo",
+            "https://egymonuments.gov.eg/en/museums/museum-of-islamic-art/",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%81%D9%86_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Two objects to ask about at the desk. The Ministry page names a Mamluk key to the Ka'ba in Mecca among the museum's most notable possessions, and the English page records rare Qur'an manuscripts, some written in silver ink on pages with elaborate borders. Neither page says which hall holds either one, so treat them as pieces to ask about rather than pieces you can promise yourself. If the key is out, it is the smallest thing in the building with the longest journey.",
+            "ar": "قطعتين تسأل عنهم على المكتب. صفحة الوزارة بتسمي مفتاح مملوكي للكعبة في مكة من أهم مقتنيات المتحف، والصفحة الإنجليزية بتسجل مخطوطات قرآن نادرة، بعضها مكتوب بحبر فضي على صفحات حوافها مزخرفة. ولا صفحة منهم بتقول أنهي قاعة فيها أي واحدة منهم، فخدهم كقطع تسأل عنها مش قطع توعد نفسك بيها. لو المفتاح معروض، فهو أصغر حاجة في المبنى وأطولها مشوار."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/museums/museum-of-islamic-art/",
+            "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art%2C_Cairo",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%81%D9%86_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Where it sits, and what to check before you go. The Arabic page and the Ministry page both put the museum in Bab al-Khalq on Port Said Street, facing the Cairo Security Directorate and next to the National Library, and the English page says it faces historic Cairo. Plan it as one walk with the Bab al-Khalq and Bab Zuweila end of the old city rather than as a single stop. Opening, access and visitor arrangements are the administration's and change; check the current position before you travel.",
+            "ar": "مكانه، واللي تتأكد منه قبل ما تروح. الصفحة العربية وصفحة الوزارة بيحطوا المتحف في باب الخلق على شارع بورسعيد، قدام مديرية أمن القاهرة وجنب الدار الوطنية للكتب، والصفحة الإنجليزية بتقول إنه بيطل على القاهرة التاريخية. خططه كمشوار واحد مع ناحية باب الخلق وباب زويلة في القاهرة القديمة، مش كوقفة لوحدها. المواعيد والدخول وترتيبات الزيارة عند الإدارة وبتتغير؛ اتأكد من الوضع الحالي قبل ما تتحرك."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%81%D9%86_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
+            "https://egymonuments.gov.eg/en/museums/museum-of-islamic-art/",
+            "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art%2C_Cairo"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -40870,7 +41015,7 @@
         ]
       }
     },
-    "reviewedAt": "2026-11-15"
+    "reviewedAt": "2026-12-24"
   },
   "gayer-anderson-museum": {
     "history": {
