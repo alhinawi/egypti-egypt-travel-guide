@@ -1,10 +1,10 @@
 import { chromium } from '@playwright/test';
-const base='https://6b7279f7.egypti.pages.dev';
+const base='https://4180c9fb.egypti.pages.dev';
 const jobs=[
- ['en-history','/en/places/abdeen-palace/','The land under the palace belonged to a man'],
- ['en-see','/en/places/abdeen-palace/','Start outside, at the main facade'],
- ['ar-history','/ar/places/abdeen-palace/','الأرض اللي تحت القصر كانت بتاعة واحد'],
- ['ar-see','/ar/places/abdeen-palace/','ابدأ من بره، عند الواجهة الرئيسية'],
+ ['en-history','/en/places/al-rifai-mosque/','Before there was a mosque there was a small shrine'],
+ ['en-see','/en/places/al-rifai-mosque/','Stand on the square and read the pairing'],
+ ['ar-history','/ar/places/al-rifai-mosque/','قبل ما يبقى فيه جامع كان فيه مقام صغير'],
+ ['ar-see','/ar/places/al-rifai-mosque/','قف في الميدان واقرا المواجهة'],
 ];
 const browser=await chromium.launch({executablePath:'/usr/bin/google-chrome-stable',args:['--no-sandbox']});
 for(const [tag,path,phrase] of jobs){
@@ -21,7 +21,7 @@ for(const [tag,path,phrase] of jobs){
     return true;
   },phrase);
   await page.waitForTimeout(1200);
-  await page.screenshot({path:`/downloads/abdeen-${tag}-1280.png`});
+  await page.screenshot({path:`/downloads/rifai-${tag}-1280.png`});
   console.log(tag,'scrolled',ok);
   await page.close();
 }
