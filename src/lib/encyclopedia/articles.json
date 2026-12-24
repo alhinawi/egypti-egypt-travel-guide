@@ -41417,47 +41417,209 @@
   },
   "khafre-pyramid": {
     "history": {
-      "en": "Khafre built Giza’s second great pyramid on higher ground, so it can appear taller than Khufu’s despite being slightly shorter originally. Polished casing survives near its summit, while a causeway connects the mortuary and valley temples.",
-      "ar": "خفرع بنى الهرم الكبير التاني في الجيزة على أرض أعلى، فممكن يبان أطول من خوفو رغم إن ارتفاعه الأصلي أقل شوية. لسه فيه كسوة ناعمة قرب القمة، وطريق صاعد بيربط المعبد الجنائزي بمعبد الوادي.",
-      "items": [],
+      "en": "The middle pyramid at Giza, built for Khafre, the son of Khufu, and the only one of the three that still carries its smooth casing at the top. It looks taller than the Great Pyramid because it stands on bedrock about ten metres higher, which is the first thing to understand about it. Its complex is the best preserved at Giza: the valley temple below it survives almost intact, with granite pillars, an alabaster floor and the sockets where twenty-three statues of the king once stood. The two reference pages give slightly different figures for the base and the slope, so both are carried here.",
+      "ar": "الهرم اللي في النص في الجيزة، اتبنى لخفرع ابن خوفو، وهو الوحيد من التلاتة اللي لسه شايل كسوته الملساء عند القمة. وبيبان أطول من الهرم الأكبر لأنه واقف على صخر أعلى بحوالي عشرة متر، ودي أول حاجة تفهمها عنه. ومجموعته هي الأحفظ في الجيزة: معبد الوادي اللي تحته لسه شبه سليم، بأعمدة جرانيت وأرضية مرمر والمجاري اللي كانت واقف فيها 23 تمثال للملك. والمرجعين بيدوا أرقام مختلفة شوية للقاعدة والميل، فالاتنين مكتوبين هنا.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Khafre%27s_Pyramid",
+        "https://ar.wikipedia.org/wiki/%D9%87%D8%B1%D9%85_%D8%AE%D9%81%D8%B1%D8%B9"
+      ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/pyramid-complex-of-khafre-khefren/"
-      ]
-    },
-    "see": {
-      "en": "Look for these features where current access permits.",
-      "ar": "دور على التفاصيل دي في الأجزاء المتاحة للزيارة.",
+        "https://en.wikipedia.org/wiki/Khafre%27s_Pyramid",
+        "https://ar.wikipedia.org/wiki/%D9%87%D8%B1%D9%85_%D8%AE%D9%81%D8%B1%D8%B9"
+      ],
       "items": [
         {
           "text": {
-            "en": "The surviving limestone casing at the top.",
-            "ar": "بقايا الكسوة من الحجر الجيري عند القمة."
+            "en": "Start with why it looks wrong. Khafre's pyramid is the middle of the three at Giza, built for Khafre, the son of Khufu, who ruled around 2558 to 2532 BC, and it is the second tallest and second largest of the group; the English page records that it sits on bedrock about ten metres higher than the Great Pyramid, which is why it can appear taller than its father's despite being shorter. It is also the only one of the three that still has cladding at the top, so it is the one that shows what all three once looked like.",
+            "ar": "ابدأ بسبب إن شكله بيغلّط. هرم خفرع هو الأوسط في التلاتة في الجيزة، اتبنى لخفرع ابن خوفو، اللي حكم حوالي 2558 لسنة 2532 قبل الميلاد، وهو التاني في الطول والحجم في المجموعة؛ والصفحة الإنجليزية بتسجل إنه واقف على صخر أعلى بحوالي عشرة متر من الهرم الأكبر، وعشان كده بيقدر يبان أطول من بتاع أبوه رغم إنه أقصر. وهو كمان الوحيد من التلاتة اللي لسه عليه كسوة عند القمة، فهو اللي بيوريك شكل التلاتة زمان."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/pyramid-complex-of-khafre-khefren/"
+            "https://en.wikipedia.org/wiki/Khafre%27s_Pyramid",
+            "https://ar.wikipedia.org/wiki/%D9%87%D8%B1%D9%85_%D8%AE%D9%81%D8%B1%D8%B9"
           ]
         },
         {
           "text": {
-            "en": "The temple and causeway layout, within permitted visitor areas.",
-            "ar": "تخطيط المعابد والطريق الصاعد في الأجزاء المسموح بزيارتها."
+            "en": "The numbers differ between the pages and inside one of them, so all of them are given. The English infobox gives a base of 215.25 metres, or 411 cubits, an original height of 143.5 metres, 274 cubits, a current height of 136.4 metres, a volume of 2,211,096 cubic metres and a slope of 53 degrees 10 minutes; the same page's text says 215.5 metres and 53 degrees 8 minutes, and the Arabic page says 215.5 metres, 143.5 originally, 136.4 today and a slope of 53 degrees 13 minutes. The agreements are the heights; the base and the slope are given here as each page gives them.",
+            "ar": "الأرقام مختلفة بين الصفحتين وجوه واحدة منهم، فكلها مكتوبة. جدول الصفحة الإنجليزية بيدي قاعدة 215.25 متر، يعني 411 ذراع، وارتفاع أصلي 143.5 متر، يعني 274 ذراع، وارتفاع حالي 136.4 متر، وحجم 2,211,096 متر مكعب، وميل 53 درجة و10 دقايق؛ ونص نفس الصفحة بيقول 215.5 متر و53 درجة و8 دقايق، والصفحة العربية بتقول 215.5 متر، و143.5 في الأصل، و136.4 دلوقتي، وميل 53 درجة و13 دقيقة. والمتفق عليه هو الارتفاعات؛ والقاعدة والميل مكتوبين هنا زي ما كل صفحة بتديهم."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/pyramid-complex-of-khafre-khefren/"
+            "https://en.wikipedia.org/wiki/Khafre%27s_Pyramid",
+            "https://ar.wikipedia.org/wiki/%D9%87%D8%B1%D9%85_%D8%AE%D9%81%D8%B1%D8%B9"
           ]
         },
         {
           "text": {
-            "en": "Granite pillars and stonework of the valley temple where accessible.",
-            "ar": "أعمدة الجرانيت وأعمال الحجر في معبد الوادي لو متاح."
+            "en": "The building is a rock outcrop with a pyramid built around it. The English page records that, like the Great Pyramid, a rock outcropping was used in the core; that because of the slope of the plateau the northwest corner was cut ten metres down into the bedrock while the southeast corner was built up; that the stones are very large at the bottom and shrink to about 50 centimetres at the apex, with rough irregular courses for the first half of the height and a narrow band of regular masonry in the midsection; and that at the northwest corner the bedrock itself was dressed into steps.",
+            "ar": "المبنى نتوء صخري وهرم اتبنى حواليه. الصفحة الإنجليزية بتسجل إنه زي الهرم الأكبر اتستخدم نتوء صخري في القلب؛ وإنه بسبب ميل الهضبة الركن الشمالي الغربي اتقطع في الصخر عشرة متر والركن الجنوبي الشرقي اتبنى لفوق؛ وإن الحجارة كبيرة جدا تحت وبتصغر لحد حوالي 50 سنتي عند القمة، بمداميك خشنة غير منتظمة في نص الارتفاع الأول وشريط ضيق من البناء المنتظم في الوسط؛ وإن الصخر نفسه في الركن الشمالي الغربي اتشكل على شكل درج."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/pyramid-complex-of-khafre-khefren/"
+            "https://en.wikipedia.org/wiki/Khafre%27s_Pyramid",
+            "https://ar.wikipedia.org/wiki/%D9%87%D8%B1%D9%85_%D8%AE%D9%81%D8%B1%D8%B9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The casing is the surviving glory and it is only the top third. Both pages record that casing stones cover the upper third of the pyramid, that the pyramidion and part of the apex are missing, and that the bottom course of casing was pink granite while the rest was Tura limestone; the Arabic page records the casing as one of the reasons the pyramid still reads as a finished object. The English page records that close examination shows the corner edges of the surviving casing stones are not perfectly straight but staggered by a few millimetres, with one theory blaming settling from seismic activity and another the limited working space near the top, which forced the blocks to be cut to shape before placement.",
+            "ar": "الكسوة هي المجد الباقي وهي التلت العلوي بس. الصفحتين بتسجلوا إن حجر الكسوة بيغطي التلت العلوي من الهرم، وإن الهرم الصغير وجزء من القمة مفقودين، وإن الطبقة السفلى من الكسوة كانت جرانيت وردي والباقي حجر جيري من طرة؛ والصفحة العربية بتسجل الكسوة كواحد من أسباب إن الهرم لسه بيتقري كقطعة مكتملة. والصفحة الإنجليزية بتسجل إن الفحص القريب بيوري إن حواف زوايا حجر الكسوة الباقي مش مستقيمة تماما لكن متزحلقة شوية ملليمترات، بنظرية بتحملها هبوط من نشاط زلزالي ونظرية تانية بتحملها ضيق مساحة الشغل قرب القمة اللي فرض قطع الحجر على شكله قبل تركيبه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Khafre%27s_Pyramid",
+            "https://ar.wikipedia.org/wiki/%D9%87%D8%B1%D9%85_%D8%AE%D9%81%D8%B1%D8%B9"
+          ]
+        },
+        {
+          "text": {
+            "en": "There are two entrances, they are offset, and nobody is sure why. The English page records one entrance 11.54 metres up the north face and another at the base on the same axis, that the passages do not align with the centreline but are offset 12 metres to the east, and that the lower descending passage is cut entirely out of bedrock; it gives two theories for the pair, one that the northern base was meant to be shifted 30 metres further north to make the pyramid larger than Khufu's, which would have put the lower entrance inside the masonry, and one that the plan changed during construction. The Arabic page records the same two entrances and the same uncertainty.",
+            "ar": "فيه مدخلين، وهم متزحلقين، ومحدش متأكد ليه. الصفحة الإنجليزية بتسجل مدخل على ارتفاع 11.54 متر في الوش الشمالي وتاني في القاعدة على نفس المحور، وإن الممرات مش متوافقة مع خط المنتصف لكن متزحلقة 12 متر شرق، وإن الممر الهابط التحتاني محفور في الصخر بالكامل؛ وبتدي نظريتين للاتنين، واحدة إن القاعدة الشمالية كان مقصود تتنقل 30 متر شمال عشان يبقى الهرم أكبر من بتاع خوفو، وده كان هيحط المدخل التحتاني جوه البناء، وواحدة إن المخطط اتغير أثناء البناء. والصفحة العربية بتسجل نفس المدخلين ونفس عدم التأكد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Khafre%27s_Pyramid",
+            "https://ar.wikipedia.org/wiki/%D9%87%D8%B1%D9%85_%D8%AE%D9%81%D8%B1%D8%B9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The burial chamber is cut into the rock and the sarcophagus is sunk into its floor. The English page records the chamber cut out of a pit in the bedrock with a roof of gabled limestone beams, rectangular, 14.15 by 5 metres, oriented east to west; the sarcophagus carved from a solid block of granite and sunk partly into the floor; a second pit in the floor that probably held the canopic chest, its lid likely one of the pavement slabs; two small rectangular holes facing each other in the walls, resembling the openings of the air shafts in the Great Pyramid; and a subsidiary chamber west of the lower passage, equal in length to the King's Chamber at Giza, whose purpose is unknown.",
+            "ar": "حجرة الدفن محفورة في الصخر والتابوت مغروس في أرضيتها. الصفحة الإنجليزية بتسجل الحجرة محفورة من حفرة في الصخر بسقف من عوارض جيرية جمالونية، مستطيلة، 14.15 في 5 متر، متوجهة من الشرق للغرب؛ والتابوت منحوت من كتلة جرانيت واحدة ومغروس جزئيا في الأرضية؛ وحفرة تانية في الأرضية على الأرجح كان فيها صندوق الأواني الكانوبية، وغطاه غالبا واحد من ألواح الرصف؛ وثقبين صغيرين مستطيلين متقابلين في الحيطة بيشبهوا فتحات أبار الهوا في الهرم الأكبر؛ وحجرة فرعية غرب الممر التحتاني، طولها زي حجرة الملك في الجيزة، وغرضها مجهول."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Khafre%27s_Pyramid",
+            "https://ar.wikipedia.org/wiki/%D9%87%D8%B1%D9%85_%D8%AE%D9%81%D8%B1%D8%B9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The modern history is a sequence of openings, and one of them was recorded by an Arab historian. The English page records that the pyramid was probably robbed as early as the First Intermediate Period; that Ibn Abd al-Salam recorded it being opened in 1372, with an Arabic graffito on the burial chamber wall probably from the same time; that John Greaves in 1646 still found the surface smooth except on the south; that Giovanni Belzoni found the original entrance on 2 March 1818 and the chamber empty except for an open sarcophagus and its broken lid; that John Perring made the first complete exploration in 1837; and that Mariette partly excavated the valley temple in 1853 and found a diorite statue of Khafre there in 1858.",
+            "ar": "التاريخ الحديث سلسلة فتحات، وواحدة منهم سجلها مؤرخ عربي. الصفحة الإنجليزية بتسجل إن الهرم على الأرجح اتدفن وسرق من الفترة الانتقالية الأولى؛ وإن ابن عبد السلام سجل إنه اتفتح سنة 1372، وإن فيه نقش عربي على حيطة حجرة الدفن على الأرجح من نفس الوقت؛ وإن جون جريفز سنة 1646 لسه لقى السطح أملس غير الناحية الجنوبية؛ وإن جوفاني بلزوني لقى المدخل الأصلي في 2 مارس 1818 والحجرة فاضية غير تابوت مفتوح وغطاه مكسور؛ وإن جون بيرينج عمل أول استكشاف كامل سنة 1837؛ وإن مارييت حفر جزئيا في معبد الوادي سنة 1853 ولقى فيه تمثال ديوريت لخفرع سنة 1858."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Khafre%27s_Pyramid",
+            "https://ar.wikipedia.org/wiki/%D9%87%D8%B1%D9%85_%D8%AE%D9%81%D8%B1%D8%B9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The casing did not only fall off, it was taken, and part of the complex is intact. The Arabic page records that in the Nineteenth Dynasty the overseer of temple construction took the casing stones to build a temple at Heliopolis on the orders of Ramses II; the English page records that over fifty life-size statues of Khafre stood in the mortuary temple and were removed and recycled, possibly by Ramses II. The English page also records that the mortuary temple was the first to include all five standard elements of later temples, that the causeway runs 494.6 metres to the valley temple, and that in the 1960s Luis Alvarez used muon imaging to look for hidden chambers and reported in 1969 that none were found in the 19 per cent of the pyramid surveyed.",
+            "ar": "الكسوة ما وقعتش بس، اتاخدت، وجزء من المجموعة سليم. الصفحة العربية بتسجل إنه في الأسرة التسعتاشر مشرف بناء المعبد خد حجر الكسوة يبني بيه معبد في عين شمس بأوامر رمسيس التاني؛ والصفحة الإنجليزية بتسجل إن أكتر من خمسين تمثال بالحجم الطبيعي لخفرع كانوا في المعبد الجنائزي واتشالوا واتعاد تدويرهم، يمكن على إيد رمسيس التاني. والصفحة الإنجليزية كمان بتسجل إن المعبد الجنائزي كان أول معبد فيه الخمس عناصر القياسية للمعابد اللي بعده، وإن الطريق الصاعد طوله 494.6 متر لحد معبد الوادي، وإن لويس ألفاريز في الستينات استخدم تصوير الميونات يدور على حجرات مخفية وقال سنة 1969 إنه ملقاش ولا واحدة في اإلى 19 في المية اللي اتمسحت من الهرم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Khafre%27s_Pyramid",
+            "https://ar.wikipedia.org/wiki/%D9%87%D8%B1%D9%85_%D8%AE%D9%81%D8%B1%D8%B9"
           ]
         }
+      ]
+    },
+    "see": {
+      "en": "Khafre's pyramid from the Giza plateau: the only one of the three still carrying its smooth casing on the top third, a north face with two entrances and a granite-clad descending passage, a burial chamber with the sarcophagus sunk into the floor, and, below it, the best-preserved valley temple at Giza with granite pillars, an alabaster floor and the sockets that held twenty-three statues of the king. The interior is a separate, limited visit and the plateau is a working site, so read it from the paths and check the current position before you go.",
+      "ar": "هرم خفرع من هضبة الجيزة: الوحيد من التلاتة اللي لسه شايل كسوته الملساء على التلت العلوي، ووش شمالي فيه مدخلين وممر هابط مكسو بالجرانيت، وحجرة دفن تابوتها مغروس في الأرضية، وتحته معبد الوادي الأحفظ في الجيزة بأعمدة جرانيت وأرضية مرمر والمجاري اللي كانت شايلة 23 تمثال للملك. والداخل زيارة منفصلة ومحدودة والهضبة موقع شغال، فاقراها من المسارات وراجع الوضع الحالي قبل ما تروح.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Khafre%27s_Pyramid",
+        "https://ar.wikipedia.org/wiki/%D9%87%D8%B1%D9%85_%D8%AE%D9%81%D8%B1%D8%B9"
       ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/pyramid-complex-of-khafre-khefren/"
+        "https://en.wikipedia.org/wiki/Khafre%27s_Pyramid",
+        "https://ar.wikipedia.org/wiki/%D9%87%D8%B1%D9%85_%D8%AE%D9%81%D8%B1%D8%B9"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "The casing",
+            "ar": "الكسوة"
+          },
+          "text": {
+            "en": "Look up at the top before anything else, because that is the part no other pyramid here has. Casing stones cover the upper third, the bottom course of it pink granite and the rest Tura limestone, and the pyramidion and part of the apex are gone; the English page records that the corner edges of the surviving casing are staggered by a few millimetres, and that the explanation may be settling or the tight working space near the top. From the ground you can see the smooth band against the rough courses below it, which is the whole difference between a pyramid and a pile of stone.",
+            "ar": "بص لفوق على القمة قبل أي حاجة، لأن دي الحاجة اللي مفيش هرم تاني هنا عندها. حجر الكسوة بيغطي التلت العلوي، طبقتها السفلى جرانيت وردي والباقي حجر طرة، والهرم الصغير وجزء من القمة راحوا؛ والصفحة الإنجليزية بتسجل إن حواف الكسوة الباقية متزحلقة شوية ملليمترات، وإن التفسير يمكن هبوط أو ضيق مساحة الشغل قرب القمة. ومن الأرض تقدر تشوف الشريط الأملس جنب المداميك الخشنة اللي تحته، وده الفرق كله بين هرم وكومة حجر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Khafre%27s_Pyramid",
+            "https://ar.wikipedia.org/wiki/%D9%87%D8%B1%D9%85_%D8%AE%D9%81%D8%B1%D8%B9"
+          ]
+        },
+        {
+          "name": {
+            "en": "The entrances",
+            "ar": "المداخل"
+          },
+          "text": {
+            "en": "On the north face there are two entrances and neither is on the centreline. The English page records one entrance 11.54 metres up the face and another at the base, both offset 12 metres east of the centreline, and the lower descending passage cut entirely out of bedrock; the theories are that the base was meant to sit 30 metres further north, or that the plan changed while building. If the interior visit is open and suits you, the granite-clad upper passage is the one to notice, because the granite was brought from Aswan for it.",
+            "ar": "في الوش الشمالي فيه مدخلين ومفيش واحد فيهم على خط المنتصف. الصفحة الإنجليزية بتسجل مدخل على ارتفاع 11.54 متر في الوش وتاني في القاعدة، والاتنين متزحلقين 12 متر شرق خط المنتصف، والممر الهابط التحتاني محفور في الصخر بالكامل؛ والنظريات إن القاعدة كان مقصود تقعد 30 متر شمال، أو إن المخطط اتغير أثناء البناء. ولو زيارة الداخل مفتوحة ومناسبة ليك، الممر العلوي المكسو بالجرانيت هو اللي تخد بالك منه، لأن الجرانيت جه من أسوان عشانه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Khafre%27s_Pyramid",
+            "https://ar.wikipedia.org/wiki/%D9%87%D8%B1%D9%85_%D8%AE%D9%81%D8%B1%D8%B9"
+          ]
+        },
+        {
+          "name": {
+            "en": "The burial chamber",
+            "ar": "حجرة الدفن"
+          },
+          "text": {
+            "en": "Inside, the chamber is a room cut in the rock with a lid of stone beams. The English page records it as 14.15 by 5 metres, oriented east to west, with a gabled roof of limestone beams, the sarcophagus carved from a solid granite block and sunk partly into the floor, a second pit that probably held the canopic chest, and two small rectangular holes facing each other in the walls that resemble air-shaft openings. Belzoni found the chamber empty except for the open sarcophagus and its broken lid, with animal bones inside that may be a bull's.",
+            "ar": "من جوه، الحجرة أوضة محفورة في الصخر بسقف من عوارض حجر. الصفحة الإنجليزية بتسجل إنها 14.15 في 5 متر، متوجهة شرق غرب، بسقف جمالوني من عوارض جيرية، والتابوت منحوت من كتلة جرانيت واحدة ومغروس جزئيا في الأرضية، وحفرة تانية على الأرجح كان فيها صندوق الأواني الكانوبية، وثقبين صغيرين مستطيلين متقابلين في الحيطة بيشبهوا فتحات أبار الهوا. وبلزوني لقى الحجرة فاضية غير التابوت المفتوح وغطاه المكسور، وجواه عظام حيوان يمكن يكون ثور."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Khafre%27s_Pyramid",
+            "https://ar.wikipedia.org/wiki/%D9%87%D8%B1%D9%85_%D8%AE%D9%81%D8%B1%D8%B9"
+          ]
+        },
+        {
+          "name": {
+            "en": "The valley temple",
+            "ar": "معبد الوادي"
+          },
+          "text": {
+            "en": "The valley temple below is the best-preserved building at Giza and the reason to walk down. The English page records that it is substantially preserved, built of megalithic blocks sheathed in red granite, some exterior blocks over 100 tonnes, with square pillars of solid granite in a T-shaped hall, an alabaster floor, and sockets in the floor that fixed twenty-three statues of Khafre; the Arabic page records the diorite statues Mariette found there, one of them among the finest pieces of Egyptian sculpture, now in the Egyptian Museum. Look at the floor sockets and count them, because they are where the king's statues stood.",
+            "ar": "معبد الوادي تحت هو أحفظ مبنى في الجيزة وهو سبب إنك تنزل. الصفحة الإنجليزية بتسجل إنه محفوظ بشكل كبير، مبني من كتل ضخمة مكسوة بجرانيت أحمر، بعض الكتل البرانية أكتر من 100 طن، بأعمدة مربعة من جرانيت صلب في قاعة على شكل حرف تي، وأرضية مرمر، ومجاري في الأرضية كانت بتثبت 23 تمثال لخفرع؛ والصفحة العربية بتسجل تماثيل الديوريت اللي مارييت لقاها هناك، وواحد منهم من أجمل ما أنتجه النحت المصري، وهو دلوقتي في المتحف المصري. بص على مجاري الأرضية وعدّهم، لأنهم مكان تماثيل الملك."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Khafre%27s_Pyramid",
+            "https://ar.wikipedia.org/wiki/%D9%87%D8%B1%D9%85_%D8%AE%D9%81%D8%B1%D8%B9"
+          ]
+        },
+        {
+          "name": {
+            "en": "The causeway",
+            "ar": "الطريق الصاعد"
+          },
+          "text": {
+            "en": "The causeway and the mortuary temple above it are ruins that still show a plan. The English page records that the mortuary temple is larger than earlier temples and the first to include all five standard elements of later ones, an entrance hall, a columned court, five niches for statues, five storage chambers and an inner sanctuary, built of megalithic blocks with the largest estimated at 400 tonnes, and that the causeway runs 494.6 metres to the valley temple. Walk the line between the two and the complex stops being three separate ruins.",
+            "ar": "الطريق الصاعد والمعبد الجنائزي اللي فوقه خرابة لسه بتوري تخطيط. الصفحة الإنجليزية بتسجل إن المعبد الجنائزي أكبر من المعابد اللي قبله وأول واحد فيه الخمس عناصر القياسية، قاعة مدخل وفناء بأعمدة وخمس محاريب للتماثيل وخمس غرف تخزين ومحراب داخلي، واتبنى بكتل ضخمة أكبرها بحوالي 400 طن، وإن الطريق الصاعد طوله 494.6 متر لحد معبد الوادي. امشي الخط بين الاتنين والمجموعة بتبطّل تلات خرابات منفصلة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Khafre%27s_Pyramid",
+            "https://ar.wikipedia.org/wiki/%D9%87%D8%B1%D9%85_%D8%AE%D9%81%D8%B1%D8%B9"
+          ]
+        },
+        {
+          "name": {
+            "en": "The satellite and the Sphinx temple",
+            "ar": "الهرم التابع ومعبد أبو الهول"
+          },
+          "text": {
+            "en": "Then look sideways at the two smaller things. The English page records a satellite pyramid on the centreline to the south of which almost nothing remains except core blocks and the outline of the foundation, with two descending passages, one ending in a niche that held pieces of ritual furniture; it records the so-called temple of the Sphinx as not attested to any king, with structural similarities to Khafre's mortuary temple pointing to him as its builder. Neither is on the postcard, and both are part of the same design.",
+            "ar": "بعدها بص على جنب للاتنين الأصغر. الصفحة الإنجليزية بتسجل هرم تابع على خط المنتصف في الجنوب مفاضلش منه تقريبا غير كتل القلب وخط الأساس، بيه ممرين هابطين، واحد بينتهي بتجويف كان فيه قطع أثاث طقسي؛ وبتسجل معبد أبو الهول المسمى كده إنه مش موثق لأي ملك، وتشابهاته الإنشائية مع المعبد الجنائزي لخفرع بتشير ليه كبانيه. مفيش واحد فيهم على البطاقة، والاتنين جزء من نفس التصميم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Khafre%27s_Pyramid",
+            "https://ar.wikipedia.org/wiki/%D9%87%D8%B1%D9%85_%D8%AE%D9%81%D8%B1%D8%B9"
+          ]
+        },
+        {
+          "name": {
+            "en": "Planning the visit",
+            "ar": "ترتيب الزيارة"
+          },
+          "text": {
+            "en": "Plan it as one stop on a plateau and check the current position. The pyramid sits between Khufu's and Menkaure's, with the Sphinx and its temple a short walk east, so the sensible order is the plateau as a whole rather than one monument; the interior is a separate, limited visit and the climb is low and hot, and anything about openings or access is the administration's and changes, so confirm before you go. The pages for the Giza pyramids and the Great Sphinx cover the rest of the ground.",
+            "ar": "خططها كوقفة على هضبة وراجع الوضع الحالي. الهرم قاعد بين بتاع خوفو وبتاع منقرع، وأبو الهول ومعبده على مشية قصيرة شرق، فالترتيب المعقول هو الهضبة كلها مش أثر واحد؛ والداخل زيارة منفصلة ومحدودة والطلعة واطية وحارة، وأي حاجة عن الفتح أو الدخول بيد الإدارة وبتتغير، فأكد قبل ما تروح. وصفحات أهرامات الجيزة وأبو الهول بتغطي باقي الأرض."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Khafre%27s_Pyramid",
+            "https://ar.wikipedia.org/wiki/%D9%87%D8%B1%D9%85_%D8%AE%D9%81%D8%B1%D8%B9"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -41796,7 +41958,17 @@
         ]
       }
     },
-    "reviewedAt": "2026-11-15"
+    "reviewedAt": "2026-12-24",
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Khafre%27s_Pyramid": "Pyramid of Khafre, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D9%87%D8%B1%D9%85_%D8%AE%D9%81%D8%B1%D8%B9": "هرم خفرع, Arabic Wikipedia",
+      "https://egymonuments.gov.eg/en/monuments/pyramid-complex-of-khafre-khefren/": "Egyptian Ministry of Tourism and Antiquities"
+    },
+    "map": {
+      "lat": 29.97611,
+      "lon": 31.13083,
+      "source": "https://en.wikipedia.org/wiki/Khafre%27s_Pyramid"
+    }
   },
   "bent-pyramid": {
     "history": {
