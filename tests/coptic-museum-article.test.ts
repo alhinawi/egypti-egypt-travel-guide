@@ -17,11 +17,12 @@ test('the size of the collection is carried both ways',()=>{
   assert.match(h,/this page does not decide it/);
 });
 
-test('the Nag Hammadi library is stated as the page states it, with the open questions named',()=>{
+test('the manuscript card claims only what the sources support',()=>{
   const s=items('see');
-  assert.match(s,/1,200 manuscripts/);
-  assert.match(s,/specialist researchers only/);
-  assert.match(s,/does not say whether the 1,200 counts the Nag Hammadi codices or the museum's manuscript library/);
+  assert.match(s,/The museum holds decorated manuscripts/);
+  assert.match(s,/does not say what of that material is on display/);
+  assert.match(s,/makes no promise about seeing manuscripts/);
+  assert.doesNotMatch(s,/1,200|specialist researchers only|open to specialist/);
 });
 
 test('every history and see item is bilingual and sourced to https',()=>{
@@ -56,7 +57,6 @@ test('every count in the English copy reads as a number in the Arabic copy',()=>
     ['1992','1992'],
     ['16,000','16,000'],
     ['15,000','15,000'],
-    ['1,200','1,200'],
     ['7 main departments','7 أقسام رئيسية'],
     ['6 of them','عددها 6'],
   ];
