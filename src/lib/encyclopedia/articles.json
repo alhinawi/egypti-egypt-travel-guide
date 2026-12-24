@@ -17046,47 +17046,193 @@
   },
   "al-aqmar-mosque": {
     "history": {
-      "en": "The Fatimid al-Aqmar Mosque was commissioned in 1125 under Caliph al-Amir. Its street-aligned façade and the prayer orientation inside respond to different directions, a distinctive feature of its design. Later Mamluk restoration is recorded in the building.",
-      "ar": "جامع الأقمر الفاطمي أُنشئ سنة 1125 في عهد الخليفة الآمر. الواجهة ماشية مع اتجاه الشارع بينما اتجاه الصلاة جوّه مختلف، ودي سمة مميزة في تصميمه. المبنى كمان بيسجّل تجديدات مملوكية لاحقة.",
-      "items": [],
+      "en": "Al-Aqmar is a small Fatimid mosque on al-Mu'izz Street with the most decorated stone facade in Cairo and a plan that solved a real problem: the street runs one way and the qibla another. The vizier al-Ma'mun al-Bata'ihi built it in 1125 for the Caliph al-Amir, a Mamluk amir restored it at the end of the 14th century, and a 1993 renovation replaced part of what you see today.",
+      "ar": "الأقمر جامع فاطمي صغير على شارع المعز، بواجهة حجرية هي أكتر واجهة مزخرفة في القاهرة، وتخطيط حل مشكلة حقيقية: الشارع ماشي في اتجاه والقبلة في اتجاه تاني. بناه الوزير المأمون البطائحي سنة 1125 للخليفة الآمر، ورممه أمير مملوكي في آخر القرن 14، وترميم 1993 بدّل جزء من اللي بتشوفه النهارده.",
       "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/al-aqmar-mosque"
-      ]
-    },
-    "see": {
-      "en": "Architectural details worth looking for, subject to current visitor access.",
-      "ar": "تفاصيل معمارية تستاهل تبص عليها، حسب إتاحة الزيارة الحالية.",
+        "https://en.wikipedia.org/wiki/Aqmar_Mosque",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D9%85%D8%B1"
+      ],
       "items": [
         {
           "text": {
-            "en": "The carved stone façade and its layered geometric and vegetal decoration.",
-            "ar": "الواجهة الحجر المنحوتة وزخارفها الهندسية والنباتية."
+            "en": "The name is about light, like two mosques before it. The English page gives al-Aqmar as the moonlit mosque and records that, like al-Azhar and the mosque of al-Hakim, formerly called al-Anwar, its name is an epithet of the patron connected with light. The Ministry page gives the commission plainly: the Fatimid Caliph al-Amir bi-Ahkam Allah ordered it and the vizier al-Ma'mun al-Bata'ihi supervised the construction. Read the name as a statement about the caliph, not about the building.",
+            "ar": "الاسم عن النور، زي جامعين قبله. الصفحة الإنجليزية بتدي الأقمر بمعنى الجامع المقمّر، وبتسجل إنه زي الأزهر وجامع الحاكم اللي كان اسمه الأنور، اسمه لقب للراعي مرتبط بالنور. وصفحة الوزارة بتدي التكليف صريح: الخليفة الفاطمي الآمر بأحكام الله أمر بيه والوزير المأمون البطائحي أشرف على البناء. اقرا الاسم ككلام عن الخليفة، مش عن المبنى."
           },
           "source_urls": [
+            "https://en.wikipedia.org/wiki/Aqmar_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D9%85%D8%B1",
             "https://egymonuments.gov.eg/en/monuments/al-aqmar-mosque"
           ]
         },
         {
           "text": {
-            "en": "The inscriptions, including Kufic script, as part of the façade’s visual programme.",
-            "ar": "الكتابات، ومنها الخط الكوفي، كجزء من تصميم الواجهة."
+            "en": "The date is 1125 on two pages and 1125 or 1126 on the third. The English page records that the mosque was completed in 1125, documented by an inscription dating it to 519 AH; the Ministry page gives the same 519 AH and 1125; the Arabic page gives 1125 in its text and then lists both 1125 and 1126 as founding years in its summary. The inscription and the ministry agree, so 1125 is the one repeated here, with the second figure kept visible rather than dropped.",
+            "ar": "التاريخ 1125 في صفحتين و1125 أو 1126 في التالتة. الصفحة الإنجليزية بتسجل إن الجامع اتم سنة 1125، ومسجل بنقش بيأرخه بسنة 519 هجرية؛ وصفحة الوزارة بتدي نفس 519 هجرية و1125؛ والصفحة العربية بتدي 1125 في نصها وبعدها بتعد 1125 و1126 سنتي تأسيس في ملخصها. النقش والوزارة متفقين، فسنة 1125 هي اللي بتتكرر هنا، والرقم التاني مسيب ظاهر مش مشطوب."
           },
           "source_urls": [
+            "https://en.wikipedia.org/wiki/Aqmar_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D9%85%D8%B1",
             "https://egymonuments.gov.eg/en/monuments/al-aqmar-mosque"
           ]
         },
         {
           "text": {
-            "en": "The open courtyard and arcades, only when visitor access permits.",
-            "ar": "الصحن المكشوف والأروقة، لو تعليمات الزيارة سامحة بالدخول."
+            "en": "The man who built it was in a hurry and in trouble. The English page records that al-Ma'mun al-Bata'ihi served as vizier from 1121 to 1125 under Caliph al-Amir, in a period of political and spiritual crisis for the Fatimid state not long after the First Crusade, that he pushed reforms and revived the ceremonial of the caliphate, and that he was arrested in 1125 shortly after finishing the mosque and executed three years later. It also records that he grew up poor after his father died and had worked low-status jobs that reportedly taught him building skills.",
+            "ar": "اللي بناه كان مستعجل وعلى حافة الخطر. الصفحة الإنجليزية بتسجل إن المأمون البطائحي كان وزير من 1121 لحد 1125 في عهد الخليفة الآمر، في فترة أزمة سياسية وروحية للدولة الفاطمية بعد الحملة الصليبية الأولى بمدة مش طويلة، وإنه دفع إصلاحات وأحيا مراسم الخلافة، وإنه اتقبض عليه سنة 1125 بعد ما خلّص الجامع بمدة قصيرة واتعدم بعدها بتلات سنين. وبتسجل كمان إنه كبر فقير بعد موت أبوه واشتغل شغل وضيع بيقولوا إنه علّمه مهارات البناء."
           },
           "source_urls": [
+            "https://en.wikipedia.org/wiki/Aqmar_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D9%85%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "It was built against a palace wall, and that may be why it had no minaret. The English page records that the mosque stands at the north-eastern corner of the eastern Fatimid Great Palace and may have served both the neighbourhood and the people inside the palace, and that its closeness to the palace may be why it was built without a minaret, so that nobody could climb up and look down into the caliph's courtyards. A mosque with no tower is a political fact, not an unfinished building.",
+            "ar": "اتبنى على حيطة قصر، ويمكن ده سبب إنه مكنش ليه مأذنة. الصفحة الإنجليزية بتسجل إن الجامع قايم في الركن الشمالي الشرقي للقصر الفاطمي الشرقي الكبير وإنه يمكن خدم الحي والناس اللي جوه القصر، وإن قربه من القصر يمكن يكون سبب بنائه من غير مأذنة، عشان محدش يطلع يبص على حوش الخليفة من فوق. جامع من غير برج ده خبر سياسي، مش مبنى ناقص."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Aqmar_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D9%85%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Mamluk restoration has two dates on the same page. The English page records that the amir Yalbugha al-Salimi restored the mosque in 1393 or 1397, that he added a minaret which collapsed in 1412 and was later restored, and that he added shop stalls to the right of the entrance and restored or replaced the minbar, the mihrab and the ablutions area; the Ministry page gives the restoration as 799 AH, which it dates to 1397, under Prince Yalbugha al-Salmi. Both dates are carried; the ministry's year is the one the inscription would settle.",
+            "ar": "ترميم المماليك ليه تاريخين في نفس الصفحة. الصفحة الإنجليزية بتسجل إن الأمير يلبغا السالمي رمم الجامع سنة 1393 أو 1397، وإنه ضاف مأذنة اتقعت سنة 1412 واترممت بعدها، وإنه ضاف دكاكين على يمين المدخل ورمم أو بدّل المنبر والمحراب ومنطقة الوضوء؛ وصفحة الوزارة بتدي الترميم بسنة 799 هجرية وبتأرخها 1397، على إيد الأمير يلبغا السالمي. التاريخين مكتوبين؛ وسنة الوزارة هي اللي النقش بيحسمها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Aqmar_Mosque",
+            "https://egymonuments.gov.eg/en/monuments/al-aqmar-mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D9%85%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then came two more rounds of work, a century apart in kind. The English page records that the mosque was restored again in the 19th century, during the reign of Muhammad Ali from 1805 to 1848, by amir Sulayman Agha al-Silahdar, who also built a mosque across the street. It records the next round as the heavy one: in 1993 the Dawoodi Bohras renovated the mosque extensively, replaced al-Salimi's mihrab with a new marble one, and rebuilt the southern half of the exterior facade by copying the preserved northern half, and that renovation has been criticised for sacrificing historic elements, especially inside.",
+            "ar": "بعدها جت جولتين شغل بينهم قرن في النوع. الصفحة الإنجليزية بتسجل إن الجامع اترمم تاني في القرن 19، في عهد محمد علي من 1805 لحد 1848، على إيد الأمير سليمان آغا السلحدار، اللي بنى كمان جامع في الجهة التانية من الشارع. وبتسجل الجولة اللي بعدها كالتقيلة: في 1993 الطائفة الداودية البهرة جددت الجامع بشكل كبير، وبدلت محراب السالمي بمحراب رخام جديد، واعادت بناء النص الجنوبي من الواجهة الخارجية بنقل النص الشمالي المحفوظ، والترميم ده اتنقد إنه ضحى بعناصر تاريخية، خصوصًا من جوه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Aqmar_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D9%85%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "Al-Maqrizi says the site was a monastery before it was a mosque. The Arabic page records that al-Maqrizi reports the mosque was built on the site of one of the monasteries known as Bir al-Azama, because that monastery held something of that name. That is a historian's report about the ground under the building, not a description of anything you can see, so take it as the reason the address has an older story than the mosque on it.",
+            "ar": "المقريزي بيقول إن الموقع كان دير قبل ما يبقى جامع. الصفحة العربية بتسجل إن المقريزي بيروي إن الجامع اتبنى في مكان واحد من الأديرة اللي كانت بتسمى بئر العظمة، لأن الدير ده كان فيه حاجة بالاسم ده. ده كلام مؤرخ عن الأرض اللي تحت المبنى، مش وصف لحاجة تشوفها، فخده كسبب إن العنوان ليه حكاية أقدم من الجامع اللي عليه."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D9%85%D8%B1",
+            "https://en.wikipedia.org/wiki/Aqmar_Mosque"
+          ]
+        },
+        {
+          "text": {
+            "en": "It is called a seminal building for two reasons, and both are architectural. The English page records that the mosque is significant for the decoration of its facade and the design of its floor plan, and calls it the first building in Cairo with an adjustment to the street alignment. That is the whole point of the place: the street was there first, the qibla was fixed, and the building had to satisfy both without looking wrong from either side.",
+            "ar": "بيتسمى مبنى مؤسس لسببين، والاتنين معماريين. الصفحة الإنجليزية بتسجل إن الجامع مهم بسبب زخرفة واجهته وتصميم تخطيطه، وبتسميه أول مبنى في القاهرة بيعدّل على خط الشارع. ودي كل حكاية المكان: الشارع كان موجود الأول، والقبلة ثابتة، والمبنى كان لازم يرضي الاتنين من غير ما يبان غلط من أي ناحية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Aqmar_Mosque",
+            "https://egymonuments.gov.eg/en/monuments/al-aqmar-mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D9%85%D8%B1"
+          ]
+        }
+      ]
+    },
+    "see": {
+      "en": "Stand in the street and look at the facade: a pierced medallion over the door with Muhammad and Ali at its centre, shell hoods and muqarnas panels around it, and a corner cut at an angle so people can turn it. Then go in and see the plan that made the facade possible: a square courtyard with the prayer hall three bays deep on the qibla side, in a building whose walls are thicker on one side than the other.",
+      "ar": "قف في الشارع وبص على الواجهة: مدالية مخرمة فوق الباب وفي نصها محمد وعلي، وحواليها تجاويف بأصداف ومقرنصات، وركن مقطوع بزاوية عشان الناس تلفّه. وبعدها ادخل شوف التخطيط اللي عمل الواجهة دي ممكنة: صحن مربع وإيوان قبلة بعمق تلات بلاطات، في مبنى حياطه أتخن من ناحية من التانية.",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Aqmar_Mosque",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D9%85%D8%B1"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The facade is the reason the mosque is famous, and the Ministry page calls it one of the oldest surviving stone facades in Egypt. The English page goes further and records it as the earliest mosque in Cairo to have lavish decoration across the entire facade, which is why almost every history of Cairo architecture stops here. Give it ten minutes from the street before you go in: the building is small and the facade is where the money and the message went.",
+            "ar": "الواجهة هي سبب شهرة الجامع، وصفحة الوزارة بتسميها واحدة من أقدم الواجهات الحجرية الباقية في مصر. والصفحة الإنجليزية بتروح أبعد وبتسجلها أول جامع في القاهرة عليه زخرفة غنية على الواجهة كلها، وده سبب إن أغلب كتب عمارة القاهرة بتقف هنا. خدلها عشر دقايق من الشارع قبل ما تدخل: المبنى صغير والواجهة هي اللي فيها الفلوس والرسالة."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/al-aqmar-mosque",
+            "https://en.wikipedia.org/wiki/Aqmar_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D9%85%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The medallion over the entrance is the piece to find. The English page records it as a large epigraphic medallion in the hood of the main niche, pierced like a grille, with Muhammad and Ali at its centre and a Quranic inscription around them, and notes that the pierced grille is unique among Cairo's decorated facades; the Ministry page records the same repetition of the phrase Muhammad and Ali and the Quranic verses in Kufic script. The verse is the one about the People of the House, which the Fatimids read as a reference to themselves.",
+            "ar": "المدالية اللي فوق المدخل هي القطعة اللي تدور عليها. الصفحة الإنجليزية بتسجلها كمدالية كتابية كبيرة في تجويف الحنية الرئيسية، مخرمة زي مشربية، وفي نصها محمد وعلي وحواليها نقش قرآني، وبتنبه إن التخريم ده فريد في واجهات القاهرة المزخرفة؛ وصفحة الوزارة بتسجل نفس تكرار «محمد وعلي» وآيات القرآن بخط كوفي. والآية هي بتاعة أهل البيت، اللي الفاطميين قرواها كإشارة لنفسهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Aqmar_Mosque",
+            "https://egymonuments.gov.eg/en/monuments/al-aqmar-mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D9%85%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then read the facade as a set of different recesses rather than one pattern. The English page records that some niches, such as the main one above the entrance, have a scalloped shell hood with a medallion at its centre, while others, such as the niches flanking the main entrance, have flat muqarnas panels, and that the beveled corner on the left, topped by a muqarnas niche with the names of Muhammad and Ali, was cut to let traffic turn the corner, a feature it calls unique to Cairo. That corner is a pavement detail from the 12th century that still works.",
+            "ar": "بعدها اقرا الواجهة كتجاويف مختلفة مش كنقشة واحدة. الصفحة الإنجليزية بتسجل إن فيه حنيات ليها تجويف على شكل صدفة وفي نصه مدالية، زي الرئيسية فوق المدخل، وغيرها ليها ألواح مقرنصة مسطحة، زي الحنيات اللي على جنب المدخل، وإن الركن المشطوف على الشمال، اللي فوقه حنية مقرنصة بأسماء محمد وعلي، اتقطع عشان الحركة تلفّه، وبتسمي التفصيلة دي فريدة في القاهرة. الركن ده تفصيلة رصيف من القرن 12 ولسه شغالة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Aqmar_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D9%85%D8%B1",
+            "https://egymonuments.gov.eg/en/monuments/al-aqmar-mosque"
+          ]
+        },
+        {
+          "text": {
+            "en": "Half the facade you see is a modern copy, and it is worth knowing which half. The English page records that the right side of the portal was later covered by another building, that its present state is a modern restoration and reconstruction by the Bohras, and that this is why its stone is lighter and smoother than the original masonry of the rest of the facade; an old photograph on the same page shows the right half missing. Look at the colour change before you read the carving as one hand's work.",
+            "ar": "نص الواجهة اللي بتشوفه نسخة حديثة، ويستاهل تعرف أنهي نص. الصفحة الإنجليزية بتسجل إن يمين المدخل اتغطى بعدها بمبنى تاني، وإن حالته الحالية ترميم وإعادة بناء حديثة على إيد البهرة، وإن ده سبب إن حجره أفتح وأنعم من الحجر الأصلي في باقي الواجهة؛ وصورة قديمة في نفس الصفحة بتبين النص اليمين ناقص. بص على فرق اللون قبل ما تقرا النحت كشغل إيد واحدة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Aqmar_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D9%85%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The courtyard is a square and the Arabic page gives its side. It records an open square courtyard with a side of ten metres, surrounded by one arcade on three sides and three arcades on the south-eastern side, which is the qibla iwan; the English page describes the same hypostyle plan, with the prayer hall three bays deep on the qibla side and the galleries around the courtyard one bay deep, each bay covered by a shallow brick dome. That dome covering is the detail the English page flags as unusual for Fatimid buildings.",
+            "ar": "الصحن مربع والصفحة العربية بتدي ضلعه. بتسجل صحن مكشوف مربع طول ضلعه عشرة أمتار، حواليه رواق واحد من تلات جوانب وتلات أروقة في الجانب الجنوبي الشرقي، وهو إيوان القبلة؛ والصفحة الإنجليزية بتوصف نفس التخطيط، إيوان القبلة بعمق تلات بلاطات والمماشي حوالين الصحن بعمق بلاطة واحدة، وكل بلاطة مغطاة بقبة طوبية ضحلة. تغطية القباب دي هي التفصيلة اللي الصفحة الإنجليزية بتقول عليها غريبة على مباني العصر الفاطمي."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D9%85%D8%B1",
+            "https://en.wikipedia.org/wiki/Aqmar_Mosque"
+          ]
+        },
+        {
+          "text": {
+            "en": "The skew between street and prayer direction is the thing to feel standing inside. Both the Arabic and the Ministry pages record that the facade was built parallel to the street line instead of parallel to the courtyard, so that the qibla could sit in its correct position, and that the interior is therefore at an angle to the facade; the English page adds that the building keeps internal symmetry by varying the thickness of its walls. Stand in the courtyard and look back at the door: the room and the door are not square to each other, by design.",
+            "ar": "الميل بين الشارع واتجاه الصلاة هو الحاجة اللي تحسها وإنت جوه. الصفحة العربية وصفحة الوزارة بتسجلوا إن الواجهة اتبنت موازية لخط الشارع بدل ما تكون موازية للصحن، عشان القبلة تاخد وضعها الصح، وإن الداخل بالتالي مايل بالنسبة للواجهة؛ والصفحة الإنجليزية بتضيف إن المبنى حافظ على التماثل الداخلي بتغيير تخانة الحياط. قف في الصحن وبص على الباب: الحجرة والباب مش مربعين على بعض، وده بالقصد."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D9%85%D8%B1",
+            "https://egymonuments.gov.eg/en/monuments/al-aqmar-mosque",
+            "https://en.wikipedia.org/wiki/Aqmar_Mosque"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mihrab inside is not the medieval one. The English page records that the 1993 renovation replaced al-Salimi's mihrab with a new marble mihrab, and that the same renovation has been criticised for sacrificing historic elements, especially in the interior. The Ministry page describes the mosque's stone carving and Kufic inscriptions without claiming the interior is original. If you came for the Fatimid building, the facade is the part that survived the twentieth century best.",
+            "ar": "المحراب اللي جوه مش محراب العصور الوسطى. الصفحة الإنجليزية بتسجل إن ترميم 1993 بدّل محراب السالمي بمحراب رخام جديد، وإن نفس الترميم اتنقد إنه ضحى بعناصر تاريخية، خصوصًا في الداخل. وصفحة الوزارة بتوصف نحت الحجر والنقوش الكوفية من غير ما تدّعي إن الداخل أصلي. لو إنت جاي عشان المبنى الفاطمي، الواجهة هي الجزء اللي عاش القرن العشرين أحسن من غيره."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Aqmar_Mosque",
+            "https://egymonuments.gov.eg/en/monuments/al-aqmar-mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D9%85%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "Where it sits, and what to check before you go. Both pages put the mosque on al-Mu'izz Street, the Arabic page in al-Nahhasin and its summary in Bayn al-Qasrayn, next to where the Fatimid palaces stood, and the English page describes that street as the city's former ceremonial avenue. It is a working mosque on a street full of shops and people living above them, not a site behind a gate, so walk it as part of the street and dress and behave as you would in any mosque. Access and prayer times are the mosque's and change; check the current position before you go.",
+            "ar": "مكانه، واللي تتأكد منه قبل ما تروح. الصفحتين بيحطوا الجامع على شارع المعز، والصفحة العربية بتحطه في النحاسين وملخصها في بين القصرين، جنب مكان القصور الفاطمية، والصفحة الإنجليزية بتوصف الشارع ده كشارع الاحتفالات الرسمية القديم في المدينة. هو جامع شغال في شارع مليان دكاكين وناس ساكنة فوقها، مش موقع ورا بوابة، فامشيه كجزء من الشارع واتلبس واتصرف زي أي جامع. الدخول ومواعيد الصلاة عند الجامع وبتتغير؛ اتأكد من الوضع الحالي قبل ما تروح."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Aqmar_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D9%85%D8%B1",
             "https://egymonuments.gov.eg/en/monuments/al-aqmar-mosque"
           ]
         }
-      ],
-      "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/al-aqmar-mosque"
       ]
     },
     "nearby": {
@@ -17314,7 +17460,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-24",
     "photos": {
       "khan-photo-3": {
         "file": "khan-photo-3",
