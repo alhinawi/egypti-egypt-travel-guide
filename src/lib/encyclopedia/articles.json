@@ -32954,47 +32954,194 @@
   },
   "abu-serga-church": {
     "history": {
-      "en": "The Church of Saints Sergius and Bacchus, known as Abu Serga, is associated in Coptic tradition with the Holy Family’s stay in Egypt. It is named after two early Christian martyrs. Sources disagree about the church’s dating, so the present building is not assigned a single foundation year here.",
-      "ar": "كنيسة القديسين سرجيوس وواخس، المعروفة بأبو سرجة، مرتبطة في التقليد القبطي بإقامة العائلة المقدسة في مصر. اسمها راجع لشهيدين من أوائل المسيحية. المصادر مختلفة في تأريخ الكنيسة، فمش بننسب المبنى الحالي لسنة تأسيس واحدة هنا.",
-      "items": [],
+      "en": "Abu Serga is one of the oldest churches in Egypt and the one Copts point to when they tell the story of the Holy Family in Egypt: a basilica built inside the Roman fortress of Babylon in Old Cairo, with a crypt under the high altar where tradition says the family rested. Its date is argued over by three sources that do not agree, and the church has burned, been rebuilt and been restored more than once.",
+      "ar": "أبو سرجة واحدة من أقدم كنائس مصر، وهي اللي الأقباط بيشاوروا عليها لما يحكوا حكاية العيلة المقدسة في مصر: كنيسة على الطراز البازيليكي جوه حصن بابليون الروماني في مصر القديمة، وتحتها مغارة تحت الهيكل بيقول التقليد إن العيلة استرت فيها. تاريخها فيه خلاف بين تلات مصادر مش متفقين، والكنيسة اتحرقت واتعاد بناؤها واترممت أكتر من مرة.",
       "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/church-of-saint-sergius-and-bacchus"
-      ]
-    },
-    "see": {
-      "en": "Details to look for, subject to the areas open during your visit.",
-      "ar": "تفاصيل تستاهل تشوفها، حسب الأجزاء المفتوحة وقت زيارتك.",
+        "https://en.wikipedia.org/wiki/Saints_Sergius_and_Bacchus_Church_(Abu_Serga)",
+        "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3%D9%8A%D9%86_%D8%B3%D8%B1%D8%AC%D9%8A%D9%88%D8%B3_%D9%88%D8%A8%D8%A7%D8%AE%D9%88%D8%B3_(%D8%A3%D8%A8%D9%88_%D8%B3%D8%B1%D8%AC%D8%A9)"
+      ],
       "items": [
         {
           "text": {
-            "en": "The basilica arrangement of entrance, nave and sanctuary.",
-            "ar": "التقسيم البازيليكي للمدخل وصحن الكنيسة والهيكل."
+            "en": "The church is named after two soldiers, not after a local saint. Both Wikipedia pages record that it is dedicated to Sergius and Bacchus, who were martyred in the fourth century in Syria, and the Arabic page places the martyrdom at the hands of the Roman emperor Maximian; the Ministry page gives the place as al-Resafa in Syria. The Coptic name the English page records means the church of the martyrs Sergius and Bacchus in the cave, and the cave is the reason people come.",
+            "ar": "الكنيسة متسمية على عسكريين، مش على قديس محلي. الصفحتين بتسجلوا إنها مكرسة لسرجيوس وباخوس، اللي استشهدوا في القرن الرابع في سوريا، والصفحة العربية بتحط الاستشهاد على إيد الإمبراطور الروماني ماكسيميان؛ وصفحة الوزارة بتدي المكان باسم الرصافة في سوريا. والاسم القبطي اللي بتسجله الصفحة الإنجليزية معناه كنيسة الشهيدين سرجيوس وباخوس في المغارة، والمغارة هي سبب إن الناس بتيجي."
           },
           "source_urls": [
+            "https://en.wikipedia.org/wiki/Saints_Sergius_and_Bacchus_Church_(Abu_Serga)",
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3%D9%8A%D9%86_%D8%B3%D8%B1%D8%AC%D9%8A%D9%88%D8%B3_%D9%88%D8%A8%D8%A7%D8%AE%D9%88%D8%B3_(%D8%A3%D8%A8%D9%88_%D8%B3%D8%B1%D8%AC%D8%A9)",
             "https://egymonuments.gov.eg/en/monuments/church-of-saint-sergius-and-bacchus"
           ]
         },
         {
           "text": {
-            "en": "The underground crypt associated with the Holy Family, only if visitor access is allowed.",
-            "ar": "المغارة أسفل الهيكل المرتبطة بالعائلة المقدسة، لو دخول الزوار متاح."
+            "en": "Its date is a real disagreement, and the three pages do not settle it. The English page records that the church was founded in the late 7th century by Athanasius, a scribe of the Umayyad governor of Egypt Abd al-Aziz ibn Marwan, who ruled from 685 to 705, and that Athanasius came from Edessa in Syria; the Arabic page says it was built in the fourth century and perhaps finished in the fifth; the Ministry page records both positions, that some scholars date it to the late fourth to early fifth centuries and others to about the 17th century. All three are given here and none is chosen.",
+            "ar": "تاريخها خلاف حقيقي، والصفحات التلاتة مش بتحسمه. الصفحة الإنجليزية بتسجل إن الكنيسة اتأسست في آخر القرن 7 على إيد أثناسيوس، كاتب والي مصر الأموي عبد العزيز بن مروان، اللي حكم من 685 لحد 705، وإن أثناسيوس كان من الرها في سوريا؛ والصفحة العربية بتقول إنها اتبنت في القرن الرابع ويمكن خلصت في الخامس؛ وصفحة الوزارة بتسجل الرأيين، إن فيه علماء بيأرخوها من آخر القرن الرابع لأول الخامس وغيرهم بيأرخوها لحوالي القرن 17. التلاتة مكتوبين هنا ومحدش فيهم مختار."
           },
           "source_urls": [
+            "https://en.wikipedia.org/wiki/Saints_Sergius_and_Bacchus_Church_(Abu_Serga)",
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3%D9%8A%D9%86_%D8%B3%D8%B1%D8%AC%D9%8A%D9%88%D8%B3_%D9%88%D8%A8%D8%A7%D8%AE%D9%88%D8%B3_(%D8%A3%D8%A8%D9%88_%D8%B3%D8%B1%D8%AC%D8%A9)",
             "https://egymonuments.gov.eg/en/monuments/church-of-saint-sergius-and-bacchus"
           ]
         },
         {
           "text": {
-            "en": "The wood-and-ivory screen, pulpit and religious decoration.",
-            "ar": "الحجاب الخشب المطعّم بالعاج والمنبر والزخارف الدينية."
+            "en": "The Holy Family tradition is what the church is known for, and both pages mark it as tradition rather than record. The English page records that tradition holds the Holy Family rested here on the journey from Bethlehem to Egypt, and that the church was built above a crypt identified as their shelter; the Arabic page says the church stands on the place where the family stayed during the flight, with the cave of the flight under the altar. The Ministry page puts it plainly: the church has a special standing among Coptic churches because of its link to the journey through Egypt.",
+            "ar": "تقليد العيلة المقدسة هو اللي الكنيسة معروفة بيه، والصفحتين بيحطوه كتقليد مش كسجل. الصفحة الإنجليزية بتسجل إن التقليد بيقول إن العيلة المقدسة استرت هنا في الرحلة من بيت لحم لمصر، وإن الكنيسة اتبنت فوق مغارة بتتعرف إنها ملجأهم؛ والصفحة العربية بتقول إن الكنيسة قايمة على المكان اللي أقامت فيه العيلة أثناء الهروب، ومغارة الهروب تحت الهيكل. وصفحة الوزارة بتقولها صريح: الكنيسة لها مكانة خاصة بين الكنائس القبطية بسبب ارتباطها بالرحلة في مصر."
           },
           "source_urls": [
+            "https://en.wikipedia.org/wiki/Saints_Sergius_and_Bacchus_Church_(Abu_Serga)",
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3%D9%8A%D9%86_%D8%B3%D8%B1%D8%AC%D9%8A%D9%88%D8%B3_%D9%88%D8%A8%D8%A7%D8%AE%D9%88%D8%B3_(%D8%A3%D8%A8%D9%88_%D8%B3%D8%B1%D8%AC%D8%A9)",
             "https://egymonuments.gov.eg/en/monuments/church-of-saint-sergius-and-bacchus"
+          ]
+        },
+        {
+          "text": {
+            "en": "The church has burned and been rebuilt more than once, which is why its fabric is younger than its story. The English page records that it burned around 750 in the fire of Fustat during the reign of Marwan II and was restored in the eighth century; the Arabic page records the same fire and adds that it was rebuilt and restored continuously from the Middle Ages, while still counting as an example of early Coptic church design. The ministry's own page says the history is still debated. Read the building as a long argument between an old plan and newer repairs.",
+            "ar": "الكنيسة اتحرقت واتعاد بناؤها أكتر من مرة، وده سبب إن مبناها أحدث من حكايتها. الصفحة الإنجليزية بتسجل إنها اتحرقت حوالي 750 في حريق الفسطاط في عهد مروان الثاني واترممت في القرن 8؛ والصفحة العربية بتسجل نفس الحريق وبتضيف إنها اتعاد بناؤها واترممت باستمرار من العصور الوسطى، وبرضه بتتحسب نموذج للكنائس القبطية المبكرة. وصفحة الوزارة نفسها بتقول إن التاريخ لسه محل نقاش. اقرا المبنى كجدال طويل بين تخطيط قديم وترميمات أحدث."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Saints_Sergius_and_Bacchus_Church_(Abu_Serga)",
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3%D9%8A%D9%86_%D8%B3%D8%B1%D8%AC%D9%8A%D9%88%D8%B3_%D9%88%D8%A8%D8%A7%D8%AE%D9%88%D8%B3_(%D8%A3%D8%A8%D9%88_%D8%B3%D8%B1%D8%AC%D8%A9)",
+            "https://egymonuments.gov.eg/en/monuments/church-of-saint-sergius-and-bacchus"
+          ]
+        },
+        {
+          "text": {
+            "en": "For a while the church mattered beyond its own parish. The Arabic page records that by the 11th century the seat of the Coptic Orthodox patriarch of Alexandria had moved to Cairo, after the ruling authorities moved there following the Arab conquest, and that this happened during the time of Pope Christodoulos, who is associated with the church. That is the period to keep in mind when a guide tells you a patriarch sat here: the church's standing is tied to a move of the whole institution, not to one visit.",
+            "ar": "لفترة، الكنيسة كان ليها وزن أكبر من رعيتها. الصفحة العربية بتسجل إنه بحلول القرن 11 كان مقر بطريرك الإسكندرية الأقباط الأرثوذكس اتنقل للقاهرة، بعد ما السلطات الحاكمة اتنقلت هناك بعد الفتح العربي، وإن ده حصل في فترة البابا كريستودولوس اللي بيرتبط بالكنيسة. دي الفترة اللي تخليها في دماغك لما حد يقولك بطريرك قعد هنا: مكانة الكنيسة مربوطة بنقلة مؤسسة كاملة، مش بزيارة واحدة."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3%D9%8A%D9%86_%D8%B3%D8%B1%D8%AC%D9%8A%D9%88%D8%B3_%D9%88%D8%A8%D8%A7%D8%AE%D9%88%D8%B3_(%D8%A3%D8%A8%D9%88_%D8%B3%D8%B1%D8%AC%D8%A9)",
+            "https://en.wikipedia.org/wiki/Saints_Sergius_and_Bacchus_Church_(Abu_Serga)"
+          ]
+        },
+        {
+          "text": {
+            "en": "The plan is a basilica and the Arabic page gives its measurements. It records a rectangle 27 metres long and 17 metres wide, a nave that runs the full height of about 15 metres inside, side aisles built on two levels, and a main entrance on the north-western side that is no longer the one in use. The Ministry page describes the same three-part basilica arrangement, with the narthex first, then the nave, then the sanctuary. Those numbers are the page's; no measurement is verified on site here.",
+            "ar": "التخطيط بازيليكي والصفحة العربية بتدي مقاساته. بتسجل مستطيل بطول 27 متر وعرض 17 متر، وصحن رئيسي بالارتفاع الكامل حوالي 15 متر من جوه، ومماشي جانبية على دورين، ومدخل رئيسي في الناحية الشمالية الغربية مش هو المستخدم دلوقتي. وصفحة الوزارة بتوصف نفس الترتيب البازيليكي التلاتي، الأول النارتكس وبعده الصحن وبعده الهيكل. الأرقام دي بتاعة الصفحة؛ ومفيش قياس متحقق على الأرض هنا."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3%D9%8A%D9%86_%D8%B3%D8%B1%D8%AC%D9%8A%D9%88%D8%B3_%D9%88%D8%A8%D8%A7%D8%AE%D9%88%D8%B3_(%D8%A3%D8%A8%D9%88_%D8%B3%D8%B1%D8%AC%D8%A9)",
+            "https://en.wikipedia.org/wiki/Saints_Sergius_and_Bacchus_Church_(Abu_Serga)",
+            "https://egymonuments.gov.eg/en/monuments/church-of-saint-sergius-and-bacchus"
+          ]
+        },
+        {
+          "text": {
+            "en": "The crypt is the part everyone asks about, and the Arabic page gives its depth. It records the cave as about 10 metres deep under the church, and says that when the Nile rises the water often floods it. The English page places the crypt directly below the high altar. That is the practical detail for a visit: a rock-cut room below the water table of a river that used to rise every year is not a room that is always dry or always open.",
+            "ar": "المغارة هي الجزء اللي الكل بيسأل عنه، والصفحة العربية بتدي عمقها. بتسجل إن المغارة بعمق حوالي 10 متر تحت الكنيسة، وبتقول إن النيل لما يعلى المية بتغرقها كتير. والصفحة الإنجليزية بتحط المغارة تحت الهيكل مباشرة. دي التفصيلة العملية للزيارة: حجرة محفورة في الصخر تحت منسوب مية نهر كان بيعلى كل سنة مش حجرة دايمًا ناشفة ولا دايمًا مفتوحة."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3%D9%8A%D9%86_%D8%B3%D8%B1%D8%AC%D9%8A%D9%88%D8%B3_%D9%88%D8%A8%D8%A7%D8%AE%D9%88%D8%B3_(%D8%A3%D8%A8%D9%88_%D8%B3%D8%B1%D8%AC%D8%A9)",
+            "https://en.wikipedia.org/wiki/Saints_Sergius_and_Bacchus_Church_(Abu_Serga)"
+          ]
+        },
+        {
+          "text": {
+            "en": "The church sits inside the Roman fortress, in the lane Cairo calls the complex of religions. The Arabic page puts it inside the Babylon fortress, in what is now the Majma al-Adyan in Old Cairo, close to the Hanging Church and the Ben Ezra Synagogue; the English page gives the location as the Babylon Fortress in Coptic Cairo. That is a walk of a few minutes between four places of worship and a museum, which is why most people see it as one stop in a morning rather than a visit of its own.",
+            "ar": "الكنيسة جوه الحصن الروماني، في الحارة اللي القاهرة بتسميها مجمع الأديان. الصفحة العربية بتحطها جوه حصن بابليون، في اللي بيسمى دلوقتي مجمع الأديان في مصر القديمة، قريب من الكنيسة المعلقة ومعبد بن عزرا؛ والصفحة الإنجليزية بتحط الموقع في حصن بابليون في مصر القديمة القبطية. دي مشية كام دقيقة بين أربع دور عبادة ومتحف، وده سبب إن أغلب الناس بيشوفوها وقفة في صباح واحد مش زيارة لوحدها."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3%D9%8A%D9%86_%D8%B3%D8%B1%D8%AC%D9%8A%D9%88%D8%B3_%D9%88%D8%A8%D8%A7%D8%AE%D9%88%D8%B3_(%D8%A3%D8%A8%D9%88_%D8%B3%D8%B1%D8%AC%D8%A9)",
+            "https://en.wikipedia.org/wiki/Saints_Sergius_and_Bacchus_Church_(Abu_Serga)"
           ]
         }
-      ],
+      ]
+    },
+    "see": {
+      "en": "A basilica inside the Roman fortress of Babylon with a cave under the high altar, a wooden and ivory screen across the sanctuary, and a history that three sources date three different ways. Go for the cave and the woodwork, and see it as one stop in the Coptic Cairo lane.",
+      "ar": "كنيسة بازيليكية جوه حصن بابليون الروماني، وتحتها مغارة تحت الهيكل، وقدام الهيكل حجاب خشب وعاج، وتاريخ تلات مصادر بتحطه في تلات عصور مختلفة. روح عشان المغارة والخشب، وشوفها وقفة في حارة مصر القديمة.",
       "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/church-of-saint-sergius-and-bacchus"
+        "https://en.wikipedia.org/wiki/Saints_Sergius_and_Bacchus_Church_(Abu_Serga)",
+        "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3%D9%8A%D9%86_%D8%B3%D8%B1%D8%AC%D9%8A%D9%88%D8%B3_%D9%88%D8%A8%D8%A7%D8%AE%D9%88%D8%B3_(%D8%A3%D8%A8%D9%88_%D8%B3%D8%B1%D8%AC%D8%A9)"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Walk the three parts in order, because the plan is the visit. The Ministry page describes the church as a basilica in three parts, the narthex first, then the nave, then the sanctuary, with the cave below the sanctuary. The Arabic page adds that the main entrance is on the north-western side and is no longer the one in use, so look for the door people are actually going through rather than the oldest one.",
+            "ar": "امشي التلات أجزاء بالترتيب، لأن التخطيط هو الزيارة. صفحة الوزارة بتوصف الكنيسة كبازيليكا في تلات أجزاء، النارتكس الأول وبعده الصحن وبعده الهيكل، والمغارة تحت الهيكل. والصفحة العربية بتضيف إن المدخل الرئيسي في الناحية الشمالية الغربية ومش هو المستخدم دلوقتي، فدور على الباب اللي الناس داخلة منه فعلاً مش على الأقدم."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/church-of-saint-sergius-and-bacchus",
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3%D9%8A%D9%86_%D8%B3%D8%B1%D8%AC%D9%8A%D9%88%D8%B3_%D9%88%D8%A8%D8%A7%D8%AE%D9%88%D8%B3_(%D8%A3%D8%A8%D9%88_%D8%B3%D8%B1%D8%AC%D8%A9)",
+            "https://en.wikipedia.org/wiki/Saints_Sergius_and_Bacchus_Church_(Abu_Serga)"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then look up in the nave. The Arabic page gives the nave the full height of the church inside, about 15 metres, with the side aisles running on two levels, so the light comes in high above the aisle roofs and the space reads taller than a parish church. That two-storey aisle arrangement is the oldest thing you can see standing in the room, whatever the date of the walls around it.",
+            "ar": "بعدها بص لفوق في الصحن. الصفحة العربية بتدي الصحن الارتفاع الكامل للكنيسة من جوه، حوالي 15 متر، والمماشي الجانبية على دورين، فالنور بييجي عالي فوق سطوح المماشي والمكان بيقرا أطول من كنيسة رعية. ترتيب المماشي بالدورين ده أقدم حاجة تقدر تشوفها وإنت واقف في الحجرة، مهما كان تاريخ الحيطة اللي حواليها."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3%D9%8A%D9%86_%D8%B3%D8%B1%D8%AC%D9%8A%D9%88%D8%B3_%D9%88%D8%A8%D8%A7%D8%AE%D9%88%D8%B3_(%D8%A3%D8%A8%D9%88_%D8%B3%D8%B1%D8%AC%D8%A9)",
+            "https://egymonuments.gov.eg/en/monuments/church-of-saint-sergius-and-bacchus",
+            "https://en.wikipedia.org/wiki/Saints_Sergius_and_Bacchus_Church_(Abu_Serga)"
+          ]
+        },
+        {
+          "text": {
+            "en": "The screen in front of the sanctuary is the piece to spend time on. The Ministry page names an inlaid ivory and wood templon among the church's architectural and artistic elements, alongside the pulpit and the baptismal font. A templon is the screen that separates the sanctuary from the nave, and the ivory and wood inlay on this one is the part the ministry chose to single out. Ask before photographing it: this is a working church, not a gallery.",
+            "ar": "الحجاب اللي قدام الهيكل هو القطعة اللي تاخد وقتك فيها. صفحة الوزارة بتسمي حجاب مطعّم بالعاج والخشب من عناصر الكنيسة المعمارية والفنية، ومعاه المنبر وجرن المعمودية. الحجاب هو اللي بيفصل الهيكل عن الصحن، والتطعيم بالعاج والخشب في الحجاب ده هو اللي الوزارة اختارت تخصه بالذكر. استأذن قبل ما تصوره: دي كنيسة شغالة، مش جاليري."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/church-of-saint-sergius-and-bacchus",
+            "https://en.wikipedia.org/wiki/Saints_Sergius_and_Bacchus_Church_(Abu_Serga)",
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3%D9%8A%D9%86_%D8%B3%D8%B1%D8%AC%D9%8A%D9%88%D8%B3_%D9%88%D8%A8%D8%A7%D8%AE%D9%88%D8%B3_(%D8%A3%D8%A8%D9%88_%D8%B3%D8%B1%D8%AC%D8%A9)"
+          ]
+        },
+        {
+          "text": {
+            "en": "The pulpit and the font are the two movable pieces the ministry lists, and they are easy to walk past. The Ministry page names them with the templon as the church's characteristic elements; neither page dates them, so nothing here says whether they belong to the first building or to a later restoration. Look at how the pulpit is reached and how the font is set into the floor, and you can see how the furniture works with the basilica plan.",
+            "ar": "المنبر وجرن المعمودية هما القطعتين اللي الوزارة بتعددهم مع الحجاب، وسهل تعدي جنبهم. صفحة الوزارة بتسميهم مع الحجاب كعناصر الكنيسة المميزة؛ ومفيش صفحة منهم بتأرخهم، فمفيش هنا حاجة بتقول إنهم من المبنى الأول ولا من ترميم بعد كده. بص على المنبر بيتوصل له إزاي والجرن متحط في الأرض إزاي، وهتشوف الأثاث بيشتغل مع التخطيط البازيليكي إزاي."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/church-of-saint-sergius-and-bacchus",
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3%D9%8A%D9%86_%D8%B3%D8%B1%D8%AC%D9%8A%D9%88%D8%B3_%D9%88%D8%A8%D8%A7%D8%AE%D9%88%D8%B3_(%D8%A3%D8%A8%D9%88_%D8%B3%D8%B1%D8%AC%D8%A9)",
+            "https://en.wikipedia.org/wiki/Saints_Sergius_and_Bacchus_Church_(Abu_Serga)"
+          ]
+        },
+        {
+          "text": {
+            "en": "The cave is under the high altar and it has its own rules. The Arabic page records it about 10 metres deep and says the Nile used to flood it when the river rose; the English page places it directly below the high altar. Both pages describe it as a place of tradition rather than a verified room, so the honest way to see it is as the church's claim to the Holy Family, kept in stone. Whether you can go down is the church's decision on the day.",
+            "ar": "المغارة تحت الهيكل وليها قواعدها. الصفحة العربية بتسجلها بعمق حوالي 10 متر وبتقول إن النيل كان بيغرقها لما يعلى؛ والصفحة الإنجليزية بتحطها تحت الهيكل مباشرة. والصفحتين بيوصفوها كمكان تقليد مش حجرة متحقق منها، فأمانة المشاهدة إنك تشوفها كحجة الكنيسة على العيلة المقدسة محفوظة في حجر. والنزول فيها قرار الكنيسة في اليوم نفسه."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3%D9%8A%D9%86_%D8%B3%D8%B1%D8%AC%D9%8A%D9%88%D8%B3_%D9%88%D8%A8%D8%A7%D8%AE%D9%88%D8%B3_(%D8%A3%D8%A8%D9%88_%D8%B3%D8%B1%D8%AC%D8%A9)",
+            "https://en.wikipedia.org/wiki/Saints_Sergius_and_Bacchus_Church_(Abu_Serga)"
+          ]
+        },
+        {
+          "text": {
+            "en": "This is a parish that also happens to be a monument, and the two roles share one door. The Ministry page lists it among the monuments open to visitors, and the Coptic Orthodox diocese the English page records is still the one it belongs to. Dress as you would for a church, keep your voice down while anyone is praying, and take the cue from the people there about where you can stand during a service.",
+            "ar": "دي كنيسة رعية وأثر مسجل في نفس الوقت، والدورين على نفس الباب. صفحة الوزارة بتدرجها في المعالم المفتوحة للزيارة، والإيبارشية القبطية الأرثوذكسية اللي بتسجلها الصفحة الإنجليزية لسه هي اللي بتتبعها. اتلبس زي ما تتلبس للكنيسة، ووطّي صوتك وقت ما حد بيصلي، وخد الإشارة من الناس اللي هناك عن المكان اللي تقف فيه وقت القداس."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/church-of-saint-sergius-and-bacchus",
+            "https://en.wikipedia.org/wiki/Saints_Sergius_and_Bacchus_Church_(Abu_Serga)",
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3%D9%8A%D9%86_%D8%B3%D8%B1%D8%AC%D9%8A%D9%88%D8%B3_%D9%88%D8%A8%D8%A7%D8%AE%D9%88%D8%B3_(%D8%A3%D8%A8%D9%88_%D8%B3%D8%B1%D8%AC%D8%A9)"
+          ]
+        },
+        {
+          "text": {
+            "en": "Plan it as a walk, not a stop. The Arabic page puts the church inside the Babylon fortress in the lane now called the Majma al-Adyan, close to the Hanging Church and the Ben Ezra Synagogue, and the Coptic Museum is in the same quarter. That is four places and a museum inside a few minutes of each other, so the church is best seen in the middle of a morning rather than as a separate trip across the city.",
+            "ar": "خططها كمشية، مش كوقفة. الصفحة العربية بتحط الكنيسة جوه حصن بابليون في الحارة اللي بتسمى دلوقتي مجمع الأديان، قريب من الكنيسة المعلقة ومعبد بن عزرا، والمتحف القبطي في نفس الحتة. دول أربع أماكن ومتحف في كام دقيقة من بعض، فالكنيسة أحسن تتشاف في نص صباح مش كمشوار لوحده عبر المدينة."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3%D9%8A%D9%86_%D8%B3%D8%B1%D8%AC%D9%8A%D9%88%D8%B3_%D9%88%D8%A8%D8%A7%D8%AE%D9%88%D8%B3_(%D8%A3%D8%A8%D9%88_%D8%B3%D8%B1%D8%AC%D8%A9)",
+            "https://en.wikipedia.org/wiki/Saints_Sergius_and_Bacchus_Church_(Abu_Serga)"
+          ]
+        },
+        {
+          "text": {
+            "en": "Where it sits relative to the city people live in, and what to check. Old Cairo is a residential district, not an open-air site: the lane runs between lived-in buildings, and the church is one door among neighbours. Opening, access to the cave and any visitor arrangements are the church's and change; check the current position before you go rather than relying on a published schedule.",
+            "ar": "مكانها بالنسبة للمدينة اللي الناس عايشة فيها، واللي تتأكد منه. مصر القديمة حي سكني مش موقع مكشوف: الحارة ماشية بين مباني مسكونة، والكنيسة باب من أبواب الجيران. المواعيد والدخول للمغارة وأي ترتيبات للزيارة عند الكنيسة وبتتغير؛ اتأكد من الوضع الحالي قبل ما تروح بدل ما تعتمد على جدول منشور."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3%D9%8A%D9%86_%D8%B3%D8%B1%D8%AC%D9%8A%D9%88%D8%B3_%D9%88%D8%A8%D8%A7%D8%AE%D9%88%D8%B3_(%D8%A3%D8%A8%D9%88_%D8%B3%D8%B1%D8%AC%D8%A9)",
+            "https://egymonuments.gov.eg/en/monuments/church-of-saint-sergius-and-bacchus",
+            "https://en.wikipedia.org/wiki/Saints_Sergius_and_Bacchus_Church_(Abu_Serga)"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -33306,7 +33453,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-24",
     "photos": {
       "cairo-food-koshary": {
         "file": "cairo-food-koshary",
