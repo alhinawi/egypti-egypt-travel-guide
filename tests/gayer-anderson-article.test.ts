@@ -12,9 +12,16 @@ test('the house history runs from the two houses to the museum',()=>{
 
 test('the two dates and the period label are carried without a verdict',()=>{
   const h=items('history');
-  assert.match(h,/1632 in one place and 1631 in another/);
-  assert.match(h,/Mamluk where the Ministry page calls the two houses Ottoman/);
-  assert.match(h,/left as the pages give them/);
+  assert.match(h,/Start with the official dating/);
+  assert.match(h,/1632 in one passage/);
+  assert.match(h,/Mamluk label sits against a 1631 date/);
+  assert.match(h,/not as a second dating/);
+});
+
+test('the entrances are described, not read as a rule about the household',()=>{
+  const s=items('see');
+  assert.match(s,/Neither page says which door the household used day to day/);
+  assert.doesNotMatch(s,/only one of them was for the household/);
 });
 
 test('the collection is described with its condition, not as a gift alone',()=>{
