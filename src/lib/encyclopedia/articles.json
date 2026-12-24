@@ -33912,57 +33912,186 @@
   },
   "national-museum-egyptian-civilization": {
     "history": {
-      "en": "NMEC in Fustat presents Egyptian civilization from prehistory to modern and contemporary life, including popular heritage. Its approach crosses historical periods rather than focusing only on the pharaohs; the Royal Mummies Hall is a separate major part of the visit.",
-      "ar": "متحف الحضارة في الفسطاط بيعرض الحضارة المصرية من عصور ما قبل التاريخ للحياة الحديثة والمعاصرة، بما فيها التراث الشعبي. فكرته بتربط العصور ببعض بدل التركيز على الفراعنة بس، وقاعة المومياوات الملكية جزء رئيسي منفصل من الزيارة.",
-      "items": [],
+      "en": "The National Museum of Egyptian Civilization in Fustat is the first museum built to tell the whole Egyptian story in one line, from prehistory to the present, and it is where the royal mummies of the New Kingdom are kept. The idea was announced by UNESCO in 1982, the foundation stone went down in 2002, the museum opened in part in 2017, and it was inaugurated on 3 April 2021 with a parade that carried 22 royal mummies across Cairo from the Egyptian Museum.",
+      "ar": "المتحف القومي للحضارة المصرية في الفسطاط هو أول متحف اتبنى يحكي حكاية مصر كلها في خط واحد، من قبل التاريخ لحد النهارده، وهو المكان اللي فيه مومياوات ملوك الدولة الحديثة. الفكرة أعلنتها يونسكو سنة 1982، وحجر الأساس اتحط سنة 2002، والمتحف اتفتح جزئيًا سنة 2017، واتفتح رسميًا في 3 أبريل 2021 بموكب نقل 22 مومياء ملكية من المتحف المصري في وسط القاهرة.",
       "source_urls": [
-        "https://nmec.gov.eg/main-gallery/",
-        "https://nmec.gov.eg/mummies-hall/",
-        "https://nmec.gov.eg/"
-      ]
-    },
-    "see": {
-      "en": "Details to look for, subject to the areas open during your visit.",
-      "ar": "تفاصيل تستاهل تشوفها، حسب الأجزاء المفتوحة وقت زيارتك.",
+        "https://en.wikipedia.org/wiki/National_Museum_of_Egyptian_Civilization",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A_%D9%84%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+      ],
       "items": [
         {
           "text": {
-            "en": "The Main Gallery’s objects across ancient, Greco-Roman, Coptic, Islamic and modern Egypt.",
-            "ar": "قطع القاعة الرئيسية من مصر القديمة والعصر اليوناني الروماني والقبطي والإسلامي والحديث."
+            "en": "The museum started as a UNESCO campaign, not as a government building programme. The Arabic page records that the idea goes back to 1982, when UNESCO announced an international campaign to create the National Museum of Civilization and the Nubia Museum in Aswan, and the Ministry page calls the museum the first of its kind in Egypt and the Arab world. The English page begins its account with the building and the opening and does not give the 1982 campaign. Read the museum as a UNESCO-era idea that took four decades to open.",
+            "ar": "المتحف بدأ كحملة من يونسكو، مش كبرنامج مباني حكومي. الصفحة العربية بتسجل إن الفكرة بترجع لسنة 1982، لما يونسكو أعلنت حملة دولية لإنشاء المتحف القومي للحضارة ومتحف النوبة في أسوان، وصفحة الوزارة بتسمي المتحف الأول من نوعه في مصر والعالم العربي. والصفحة الإنجليزية بتبدأ حكايتها بالمبنى والافتتاح ومش بتدي حملة 1982. اقرا المتحف كفكرة من عصر يونسكو وخدت أربع عقود لحد ما تفتح."
           },
           "source_urls": [
-            "https://nmec.gov.eg/main-gallery/",
-            "https://nmec.gov.eg/mummies-hall/",
-            "https://nmec.gov.eg/"
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A_%D9%84%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9",
+            "https://egymonuments.gov.eg/en/museums/national-museum-of-egyptian-civilization-nmec/",
+            "https://en.wikipedia.org/wiki/National_Museum_of_Egyptian_Civilization"
           ]
         },
         {
           "text": {
-            "en": "The Royal Mummies Hall, designed to evoke a walk through the Valley of the Kings.",
-            "ar": "قاعة المومياوات الملكية المصممة علشان توحي بالمشي في وادي الملوك."
+            "en": "The site moved before the building was built. The Arabic page records that the current site in Fustat was chosen in 1999 instead of the museum's earlier site in Gezira, that archaeological excavation at the site ran from 2000 to 2005, and that the foundation stone of the museum building was laid in 2002 after the excavation work of 2000. That sequence matters on the ground: the ground was dug and recorded before anything was built on it.",
+            "ar": "الموقع اتغير قبل ما المبنى يتبني. الصفحة العربية بتسجل إن الموقع الحالي في الفسطاط اتاختار سنة 1999 بدل موقع المتحف الأول في الجزيرة، وإن الحفائر الأثرية في الموقع استمرت من 2000 لحد 2005، وإن حجر الأساس لمبنى المتحف اتحط سنة 2002 بعد أعمال الحفر اللي اتعملت سنة 2000. الترتيب ده مهم على الأرض: الأرض اتحفرت واتسجلت قبل ما يتبني عليها أي حاجة."
           },
           "source_urls": [
-            "https://nmec.gov.eg/main-gallery/",
-            "https://nmec.gov.eg/mummies-hall/",
-            "https://nmec.gov.eg/"
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A_%D9%84%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9",
+            "https://en.wikipedia.org/wiki/National_Museum_of_Egyptian_Civilization"
           ]
         },
         {
           "text": {
-            "en": "Craft and daily-life objects, including the coffin of Sennedjem and traditional heritage displays.",
-            "ar": "قطع الحرف والحياة اليومية، ومنها تابوت سن نجم ومعروضات التراث الشعبي."
+            "en": "The building is one architect's and the halls are another's. The Arabic page records that the architectural consultant for the museum was El-Ghazali Kaseba, professor of architecture at the Faculty of Fine Arts at Helwan University, and that the interior exhibition halls were designed by the Japanese architect Arata Isozaki; the English page gives the architect of the museum as El-Ghazali Kaseba. When a museum has an Egyptian shell and Japanese halls, the walk inside is the part to judge.",
+            "ar": "المبنى لمهندس والقاعات لمهندس تاني. الصفحة العربية بتسجل إن الاستشاري المعماري للمتحف كان الغزالي كسيبة، أستاذ العمارة بكلية الفنون الجميلة في جامعة حلوان، وإن قاعات العرض الداخلي صممها المعماري الياباني أراتا إيسوزاكي؛ والصفحة الإنجليزية بتدي مهندس المتحف الغزالي كسيبة. لما يبقى للمتحف هيكل مصري وقاعات يابانية، المشوار من جوه هو اللي تحكم عليه."
           },
           "source_urls": [
-            "https://nmec.gov.eg/main-gallery/",
-            "https://nmec.gov.eg/mummies-hall/",
-            "https://nmec.gov.eg/"
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A_%D9%84%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9",
+            "https://en.wikipedia.org/wiki/National_Museum_of_Egyptian_Civilization"
+          ]
+        },
+        {
+          "text": {
+            "en": "It was built with Egyptian funding and UNESCO advice. The Arabic page records that the museum is funded entirely from Egyptian sources, split 45 percent from the Nubia Fund for the rescue of antiquities and 55 percent from the Supreme Council of Antiquities, with UNESCO providing technical support in training and advice on how to carry the museum out; the English page records UNESCO's technical help. The percentages are given as the page gives them, and no money figure is carried here.",
+            "ar": "اتبنى بتمويل مصري ومشورة من يونسكو. الصفحة العربية بتسجل إن المتحف ممول بالكامل من مصادر مصرية، بنسبة 45 في المية من صندوق إنقاذ آثار النوبة و55 في المية من المجلس الأعلى للآثار، وإن يونسكو قدمت الدعم الفني في التدريب والاستشارات حول كيفية تنفيذ المتحف؛ والصفحة الإنجليزية بتسجل مساعدة يونسكو الفنية. النسب مكتوبة زي ما الصفحة أدتها، ومفيش رقم فلوس هنا."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A_%D9%84%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9",
+            "https://en.wikipedia.org/wiki/National_Museum_of_Egyptian_Civilization"
+          ]
+        },
+        {
+          "text": {
+            "en": "The plan is 9 halls, and only some of them are the exhibition. The Arabic page records that the collection is shown in 9 halls, one permanent main exhibition on the achievements of Egyptian civilization, six thematic galleries covering the dawn of civilization, the Nile, writing, state and society, culture, and beliefs and ideas, and the gallery of the royal mummies, with temporary exhibition spaces, a hall and centre for education and research, and a gallery on the development of Cairo. The English page gives the same split into chronological and thematic areas. Count the mummies hall as one of the 9, not as a separate museum inside.",
+            "ar": "الخطة 9 قاعات، ومنهم بس اللي معرض. الصفحة العربية بتسجل إن المقتنيات بتتعرض في 9 قاعات، فيها معرض رئيسي دائم عن أهم إنجازات الحضارة المصرية، وستة معارض موضوعية بتغطي فجر الحضارة والنيل والكتابة والدولة والمجتمع والثقافة والمعتقدات والأفكار، وقاعة المومياوات الملكية، ومعاها مساحات عرض مؤقتة وقاعة ومركز للتعليم والبحث ومعرض عن تطور مدينة القاهرة. والصفحة الإنجليزية بتدي نفس التقسيم بين ناحية زمنية وناحية موضوعية. عد قاعة المومياوات واحدة من 9 قاعات، مش متحف لوحده جوه."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A_%D9%84%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9",
+            "https://en.wikipedia.org/wiki/National_Museum_of_Egyptian_Civilization"
+          ]
+        },
+        {
+          "text": {
+            "en": "It opened twice. The English page records that the museum partially opened in 2017 and was officially inaugurated on 3 April 2021; the Arabic page gives 3 April 2021 as the official opening date and 2002 as the founding year. If you visited between those dates you saw part of it, and that is why accounts of the museum from those years describe fewer halls.",
+            "ar": "اتفتح مرتين. الصفحة الإنجليزية بتسجل إن المتحف اتفتح جزئيًا سنة 2017 واتفتح رسميًا في 3 أبريل 2021؛ والصفحة العربية بتدي 3 أبريل 2021 تاريخ الافتتاح الرسمي و2002 سنة التأسيس. لو زرته بين التاريخين دي، كنت شفت جزء منه، وده سبب إن كلام الناس عن المتحف في السنين دي بيوصف قاعات أقل."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/National_Museum_of_Egyptian_Civilization",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A_%D9%84%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The opening was the parade. Both pages record that 22 royal mummies, 18 kings and four queens, were moved from the Egyptian Museum in Tahrir for the inauguration on 3 April 2021, and the English page gives the event its name, the Pharaohs' Golden Parade. The Arabic page adds that the transfer was carried in a large musical and performance ceremony attended by the president and the prime minister, that more than 400 television channels carried it live, and names the directors of the show. The mummies arrived by road, in order, in front of the city.",
+            "ar": "الافتتاح كان الموكب. الصفحتين بتسجلوا إن 22 مومياء ملكية، 18 ملك وأربع ملكات، اتنقلوا من المتحف المصري في التحرير للافتتاح في 3 أبريل 2021، والصفحة الإنجليزية بتدي الحدث اسمه، موكب الذهب الفرعوني. والصفحة العربية بتضيف إن النقل تم في حفل استعراضي وموسيقي كبير بحضور رئيس الجمهورية ورئيس الوزراء، وإن أكتر من 400 قناة تليفزيونية نقلته على الهواء، وبتسمي مخرجي الحفل. المومياوات وصلت بالطريق، بالترتيب، وقدام المدينة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/National_Museum_of_Egyptian_Civilization",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A_%D9%84%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mummies hall holds a smaller number than the parade carried, and both pages say so. Both give the hall as 20 royal mummies, 18 kings and two queens, from the 17th to the 20th dynasty, against the 22, 18 kings and four queens, moved in the parade. The English page does not reconcile the two figures and neither does the Arabic page; the difference is left as the pages give it, and a visitor counting the cases will find 20.",
+            "ar": "قاعة المومياوات فيها عدد أقل من اللي الموكب نقله، والصفحتين بيقولوا كده. الاتنين بيدوا القاعة 20 مومياء ملكية، 18 ملك وملكتين، من الأسرة 17 للأسرة 20، مقابل 22، 18 ملك وأربع ملكات، اتنقلوا في الموكب. الصفحة الإنجليزية مش بتحسم الفرق ولا الصفحة العربية؛ والفرق سايب زي ما الصفحات أدته، والزائر اللي هيعد الفاترينات هيلاقي 20."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/National_Museum_of_Egyptian_Civilization",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A_%D9%84%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
           ]
         }
-      ],
+      ]
+    },
+    "see": {
+      "en": "A museum in Fustat that runs one line through the whole of Egyptian history, with the royal mummies of the New Kingdom in a hall built to feel like the Valley of the Kings. 9 halls, a textile gallery of about 600 pieces, a Fatimid dye house in the grounds and a lake in front of it. Come for the mummies and stay for the rest.",
+      "ar": "متحف في الفسطاط بيمشي خط واحد في تاريخ مصر كله، وفيه مومياوات ملوك الدولة الحديثة في قاعة مبنية تحس فيها إنك في وادي الملوك. 9 قاعات، وقاعة نسيج فيها حوالي 600 قطعة، ومصبغة فاطمية في الأرض، وبحيرة قدامه. تروح عشان المومياوات وتقعد عشان الباقي.",
       "source_urls": [
-        "https://nmec.gov.eg/main-gallery/",
-        "https://nmec.gov.eg/mummies-hall/",
-        "https://nmec.gov.eg/"
+        "https://en.wikipedia.org/wiki/National_Museum_of_Egyptian_Civilization",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A_%D9%84%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start outside, because the site carries as much as the halls. The Arabic page records that the museum stands in Fustat near the Babylon Fortress and overlooks Ain al-Sira lake, on about 33.5 feddans, which it also gives as 14.07 hectares, with 130,000 square metres of buildings, and the English page gives the location as the historic Fustat suburb of Old Cairo. The lake is not scenery: the same page says the area around it was developed from slums into a visitor site in 2022, with a restaurants area, an open-air theatre, green areas, wooden pergolas, fountains and a plant that purifies the lake water.",
+            "ar": "ابدأ من بره، لأن الأرض شايلة قد القاعات. الصفحة العربية بتسجل إن المتحف في الفسطاط قريب من حصن بابليون وبيطل على بحيرة عين الصيرة، على مساحة حوالي 33.5 فدان، وبتديها كمان 14.07 هكتار، وفيها 130,000 متر مربع مباني، والصفحة الإنجليزية بتحط الموقع في حي الفسطاط التاريخي في مصر القديمة. البحيرة مش منظر: نفس الصفحة بتقول إن المنطقة حواليها اتطورت من عشوائيات لموقع للزوار سنة 2022، وفيه منطقة مطاعم ومسرح مكشوف ومساحات خضرا وعرائش خشب ونوافير ومحطة بتنقي مياه البحيرة."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A_%D9%84%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9",
+            "https://en.wikipedia.org/wiki/National_Museum_of_Egyptian_Civilization"
+          ]
+        },
+        {
+          "text": {
+            "en": "The permanent collection is ordered two ways at once. The English page records that one region is chronological, Archaic, Pharaonic, Greco-Roman, Coptic, Medieval, Islamic, modern and contemporary, and the other is thematic, Dawn of Civilization, the Nile, Writing, State and Society, Material Culture, Beliefs and Thinking and the Gallery of Royal Mummies. Take the chronological side if you want the story in order and the thematic side if you want to compare one idea across the centuries; doing both in one visit is a long day.",
+            "ar": "المجموعة الدائمة مرتبة بطريقتين في نفس الوقت. الصفحة الإنجليزية بتسجل إن ناحية زمنية: العصور القديمة جدا والفرعوني واليوناني الروماني والقبطي والعصور الوسطى والإسلامي والحديث والمعاصر، وناحية موضوعية: فجر الحضارة والنيل والكتابة والدولة والمجتمع والثقافة المادية والمعتقدات والتفكير وقاعة المومياوات الملكية. خد الناحية الزمنية لو عايز الحكاية بالترتيب، والموضوعية لو عايز تقارن فكرة واحدة عبر القرون؛ الاتنين في زيارة واحدة يوم طويل."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/National_Museum_of_Egyptian_Civilization",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A_%D9%84%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The main gallery is where the line is drawn, and it has named pieces to look for. The English page records that it covers Egyptian civilization and its achievements from prehistoric times to the modern era plus the traditional culture Egyptians inherited, and names the Nazlet Khater Skeleton, the Tent of Purification, the coffin of Sennedjem, the Nilos Statue, the minbar of Aboubakr Ibn Mizhar and the Al Falaha Statue among its pieces. The skeleton is the oldest thing in the room and the minbar the newest kind of object; walking from one to the other is the argument the gallery makes.",
+            "ar": "القاعة الرئيسية هي اللي بيترسم فيها الخط، وفيها قطع بالاسم تدور عليها. الصفحة الإنجليزية بتسجل إنها بتغطي الحضارة المصرية وإنجازاتها من عصور ما قبل التاريخ للعصر الحديث، ومعاها الثقافة التقليدية اللي ورثها المصريين، وبتسمي هيكل نزلة خاطر وخيمة التطهير وتابوت سننجم وتمثال النيل ومنبر أبو بكر بن مظهر وتمثال الفلاحة من قطعها. الهيكل أقدم حاجة في القاعة والمنبر أحدث نوع من القطع؛ المشي من واحد للتاني هو الحجة اللي القاعة بتقولها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/National_Museum_of_Egyptian_Civilization",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A_%D9%84%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mummies hall is built as a place, not as a case. Both pages record that the hall is designed to give the visitor the feeling of walking in the Valley of the Kings, where most of these mummies were found, and the Ministry page adds that they are shown in an interactive display built to go beneath the wrappings and to set out the rituals and beliefs around them. The Arabic page names Seqenenre Tao, Thutmose III, Hatshepsut and others among the mummies. Expect a dark, quiet, deliberately slow room, and give it the time it was designed for.",
+            "ar": "قاعة المومياوات مبنية كمكان، مش كفاترينة. الصفحتين بتسجلوا إن القاعة مصممة تدي الزائر إحساس إنه بيمشي في وادي الملوك، اللي اتلاقت فيه أغلب المومياوات دي، وصفحة الوزارة بتضيف إنهم معروضين في عرض تفاعلي اتبنى عشان يعدي اللفايف ويحكي الطقوس والمعتقدات حواليها. والصفحة العربية بتسمي سقننرع وتحتمس التالت وحتشبسوت وغيرهم من المومياوات. استنى قاعة ضلمة وهادية وبطيئة عن قصد، وادّيها الوقت اللي اتصممت له."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/National_Museum_of_Egyptian_Civilization",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A_%D9%84%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9",
+            "https://egymonuments.gov.eg/en/museums/national-museum-of-egyptian-civilization-nmec/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The textile gallery is the quiet part of the museum and worth an hour. The English page records that the Egyptian Textile Gallery holds a collection of approximately 600 artefacts, and textiles are one of the collection categories the museum lists alongside prehistoric, ancient, Greek, Roman, Coptic, Islamic, medieval and modern material. Textiles are what a civilization wears and buries its dead in, and 600 of them in one gallery is a different kind of history from a hall of stone.",
+            "ar": "قاعة النسيج هي الجزء الهادي في المتحف وتستاهل ساعة. الصفحة الإنجليزية بتسجل إن قاعة النسيج المصري فيها مجموعة حوالي 600 قطعة، والنسيج واحد من فئات المجموعة اللي المتحف بيعددها مع قطع ما قبل التاريخ والقديمة واليونانية والرومانية والقبطية والإسلامية وقروض العصور الوسطى والحديثة. النسيج هو اللي الحضارة بتلبسه وبتدفن فيه موتاها، و600 قطعة في قاعة واحدة تاريخ من نوع تاني غير قاعة حجر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/National_Museum_of_Egyptian_Civilization",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A_%D9%84%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "There is a dye house in the grounds, and it is older than the museum by centuries. The English page records that the ancient dye house dates back to at least the first century of the Fatimid period and is the only surviving evidence of Cairo's old dye houses. It is the kind of thing most visitors walk past on the way in: a working building from the city the museum describes, sitting in the same plot as the building that describes it.",
+            "ar": "فيه مصبغة في الأرض، وهي أقدم من المتحف بقرون. الصفحة الإنجليزية بتسجل إن المصبغة القديمة بترجع لحاجة على الأقل لأول قرن من العصر الفاطمي، وإنها الدليل الوحيد الباقي على مصابغ القاهرة القديمة. دي حاجة أغلب الزوار بيعدوا جنبها وهما داخلين: مبنى شغال من المدينة اللي المتحف بيحكيها، قاعد في نفس الأرض مع المبنى اللي بيحكيها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/National_Museum_of_Egyptian_Civilization",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A_%D9%84%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Some of the pieces came from other museums, and that is the plan rather than a loan. The English page records that the collections are to be taken from other Egyptian museums, among them the Egyptian Museum, the Coptic Museum, the Museum of Islamic Art, the Manial Palace and Museum in Cairo and the Royal Jewelry Museum in Alexandria. If you have already seen a piece in one of those museums and find it here, you are looking at the redistribution the museum was built to carry out, and the older museum is the place to ask about the rest.",
+            "ar": "بعض القطع جت من متاحف تانية، وده الخطة مش إعارة. الصفحة الإنجليزية بتسجل إن المجموعات بتتاخد من متاحف مصرية تانية، منها المتحف المصري والمتحف القبطي ومتحف الفن الإسلامي وقصر ومتحف المنيل في القاهرة ومتحف المجوهرات الملكية في الإسكندرية. لو كنت شفت قطعة في واحد من المتاحف دي ولقيتها هنا، فإنت بتبص على إعادة التوزيع اللي المتحف اتبنى عشان يعملها، والمتحف الأقدم هو اللي تسأل فيه عن الباقي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/National_Museum_of_Egyptian_Civilization",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A_%D9%84%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Where it sits, and what to check before you go. The museum is in Fustat in Old Cairo, next to the Babylon Fortress and the Coptic quarter, and the English page lists Mar Gerges station on the Cairo metro as the public transport access. Plan it as the second half of a day that starts in the churches of Old Cairo, not as a stop on the way somewhere else, because the mummies hall alone takes an hour. Opening, access and visitor arrangements are the administration's and change; check the current position before you travel.",
+            "ar": "مكانه، واللي تتأكد منه قبل ما تروح. المتحف في الفسطاط في مصر القديمة، جنب حصن بابليون والحتة القبطية، والصفحة الإنجليزية بتحط محطة مار جرجس في مترو القاهرة كوسيلة الوصول. خططه كالنص التاني من يوم يبدأ من كنائس مصر القديمة، مش وقفة في السكة لحاجة تانية، لأن قاعة المومياوات لوحدها بتاخد ساعة. المواعيد والدخول وترتيبات الزيارة عند الإدارة وبتتغير؛ اتأكد من الوضع الحالي قبل ما تتحرك."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A_%D9%84%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9",
+            "https://en.wikipedia.org/wiki/National_Museum_of_Egyptian_Civilization",
+            "https://egymonuments.gov.eg/en/museums/national-museum-of-egyptian-civilization-nmec/"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -34272,7 +34401,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-24",
     "photos": {
       "cairo-food-koshary": {
         "file": "cairo-food-koshary",
