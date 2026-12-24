@@ -31339,47 +31339,191 @@
   },
   "coptic-museum": {
     "history": {
-      "en": "Marcus Simaika Pasha established the Coptic Museum, inaugurated in 1910, to preserve Coptic antiquities and architectural elements from older churches. Its collection traces Coptic art and its connections with Egypt’s ancient, Greek, Roman, Byzantine and Ottoman cultures.",
-      "ar": "مرقس سميكة باشا أسّس المتحف القبطي، اللي اتفتح سنة 1910، علشان يحافظ على الآثار القبطية وعناصر العمارة من الكنائس القديمة. المجموعة بتوضح تطور الفن القبطي وعلاقته بحضارات مصر القديمة واليونانية والرومانية والبيزنطية والعثمانية.",
-      "items": [],
+      "en": "The Coptic Museum holds the largest collection of Coptic Christian material in the world, and it stands inside the walls of the Roman fortress of Babylon in Old Cairo, with the churches of the old city around it. Marcus Simaika pushed the idea for years before there was a museum, the museum opened in 1910, and it has been a state museum since 1931. What you see is a collection arranged to carry Egypt from the pharaonic centuries through the Christian ones into the Islamic ones, in stone, wood, textile, ivory and manuscript.",
+      "ar": "المتحف القبطي شايل أكبر مجموعة آثار قبطية في العالم، وهو واقف جوه أسوار حصن بابليون الروماني في مصر القديمة، وكنائس البلد القديمة حواليه. مرقص سميكة دفع الفكرة سنين قبل ما يبقى فيه متحف، والمتحف اتفتح سنة 1910، وبقى متحف حكومي من سنة 1931. اللي بتشوفه مجموعة مترتبة تمشي بمصر من القرون الفرعونية للقرون المسيحية للإسلامية، في الحجر والخشب والنسيج والعاج والمخطوط.",
       "source_urls": [
-        "https://egymonuments.gov.eg/en/museums/the-coptic-museum"
-      ]
-    },
-    "see": {
-      "en": "Details to look for, subject to the areas open during your visit.",
-      "ar": "تفاصيل تستاهل تشوفها، حسب الأجزاء المفتوحة وقت زيارتك.",
+        "https://en.wikipedia.org/wiki/Coptic_Museum",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D8%A8%D8%B7%D9%8A"
+      ],
       "items": [
         {
           "text": {
-            "en": "Carved woodwork and architectural elements collected from historic churches.",
-            "ar": "الأخشاب المحفورة وعناصر العمارة اللي اتجمعت من كنائس تاريخية."
+            "en": "The museum began as a campaign, not a building. The Arabic page records that the idea of building it started in 1898, when the committee for the conservation of Arab antiquities recommended it after the efforts of Marcus Pasha Simaika, and that Simaika had asked in 1893 for Coptic antiquities to be taken into the committee's concerns; the English page credits Simaika with founding the museum in 1908. Read the dates together: a decade and a half of pushing before there was a museum at all.",
+            "ar": "المتحف بدأ حملة مش مبنى. الصفحة العربية بتسجل إن فكرة إنشائه بدأت سنة 1898، لما لجنة حفظ الآثار العربية أوصت بيه بعد جهود مرقص باشا سميكة، وإن سميكة كان طالب سنة 1893 إن الآثار القبطية تدخل في اهتمامات اللجنة؛ والصفحة الإنجليزية بتنسب لسميكة تأسيس المتحف سنة 1908. اقرا التواريخ مع بعض: خمسة عشر سنة من الدفع قبل ما يبقى فيه متحف أصلاً."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/museums/the-coptic-museum"
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D8%A8%D8%B7%D9%8A",
+            "https://en.wikipedia.org/wiki/Coptic_Museum"
           ]
         },
         {
           "text": {
-            "en": "Decorated manuscripts and painted icons.",
-            "ar": "المخطوطات المزخرفة والأيقونات."
+            "en": "The building itself came from the church and from the public. The English page records that after receiving approval and a number of silver antiquities from Pope Cyril V, and after raising funds by public subscription, Simaika built the museum and inaugurated it on 14 March 1910, on 8,000 square metres of land offered by the Coptic Orthodox Church under the guardianship of Pope Cyril V, and that the community donated vestments, frescoes and icons. The Arabic page dates the opening to 1910 and does not give the day.",
+            "ar": "المبنى نفسه جه من الكنيسة ومن الجمهور. الصفحة الإنجليزية بتسجل إنه بعد موافقة البابا كيرلس الخامس وبعض الفضة الأثرية اللي أدها، وبعد جمع تبرعات بالاكتتاب العام، سميكة بنى المتحف وافتتحه في 14 مارس سنة 1910، على 8,000 متر مربع أرض أدتها الكنيسة القبطية الأرثوذكسية تحت رعاية البابا كيرلس الخامس، وإن الطايفة تبرعت بملابس كنسية وجداريات وأيقونات. والصفحة العربية بتأرخ الافتتاح بسنة 1910 ومش بتدي اليوم."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/museums/the-coptic-museum"
+            "https://en.wikipedia.org/wiki/Coptic_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D8%A8%D8%B7%D9%8A"
           ]
         },
         {
           "text": {
-            "en": "Religious wall paintings recovered from monasteries and churches.",
-            "ar": "الرسوم الجدارية الدينية المنقولة من أديرة وكنائس."
+            "en": "A French Egyptologist opened the door for the collection before the museum existed. The Arabic page records that Maspero played an important part in the museum's beginnings by gathering works of Coptic art and giving them a hall of their own in the Egyptian Museum, and that Simaika's campaign followed from there. The English page starts the story with Simaika and the pope. Both accounts describe the same movement: the material was being pulled out of storage and into public view before it had a building of its own.",
+            "ar": "عالم مصريات فرنساوي فتح الباب للمجموعة قبل ما المتحف يبقى موجود. الصفحة العربية بتسجل إن ماسبيرو لعب دور مهم في نشأة المتحف لأنه جمع أعمال الفن القبطي وخصص لها قاعة في المتحف المصري، وإن حملة سميكة جت بعد كده. والصفحة الإنجليزية بتبدأ الحكاية من سميكة والبابا. الحسابين بيوصفوا نفس الحركة: المادة كانت بتطلع من المخازن للنور قبل ما يبقى ليها مبنى."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/museums/the-coptic-museum"
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D8%A8%D8%B7%D9%8A",
+            "https://en.wikipedia.org/wiki/Coptic_Museum"
+          ]
+        },
+        {
+          "text": {
+            "en": "The museum sits inside a fortress, and that is part of the visit. The Arabic page records that it stands in Old Cairo inside the limits of the fortress of Babylon, whose remains are behind the museum building, and that the fortress was begun in Persian times, with additions in the reigns of the Roman emperors Augustus and Trajan and further additions by the emperors who came after them. The English page places the museum in Coptic Cairo without describing the fortress. Look at the stone of the walls behind the building before you go in.",
+            "ar": "المتحف قاعد جوه حصن، وده جزء من الزيارة. الصفحة العربية بتسجل إنه في مصر القديمة جوه حدود حصن بابليون، اللي بقاياه ورا مبنى المتحف، وإن الحصن بدأ تشييده أيام الفرس، واتعملت عليه إضافات في عهد الإمبراطورين الرومانيين أغسطس وتراجان، وإضافات تانية على إيد الأباطرة اللي جم بعدهم. والصفحة الإنجليزية بتحط المتحف في مصر القبطية من غير ما توصف الحصن. بص على حجر الحيطة اللي ورا المبنى قبل ما تدخل."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D8%A8%D8%B7%D9%8A",
+            "https://en.wikipedia.org/wiki/Coptic_Museum"
+          ]
+        },
+        {
+          "text": {
+            "en": "The museum became a state institution and then took over the church material of the national collection. The English page records that in 1931 it came under the jurisdiction of the Department of Antiquities, and that in 1939 the collection of Christian antiquities in the Egyptian Museum was moved to it, housed in the New Wing completed in 1944; it also records that the Old Wing was closed because of damage in 1966. That is why the building reads as two halves rather than one: an old wing from the first decade and a new one built for a collection that arrived 30 years later.",
+            "ar": "المتحف بقى مؤسسة حكومية وبعدها خد آثار الكنيسة اللي كانت في المجموعة الوطنية. الصفحة الإنجليزية بتسجل إنه في 1931 دخل تحت إشراف مصلحة الآثار، وإنه في 1939 مجموعة الآثار المسيحية اللي في المتحف المصري اتنقلت إليه، واتحطت في الجناح الجديد اللي اكتمل سنة 1944؛ وبتسجل كمان إن الجناح القديم اتقفل بسبب تلف سنة 1966. وعشان كده المبنى بيتقري نصين مش نص واحد: جناح قديم من العشرية الأولى وجناح جديد اتبنى لمجموعة وصلت بعد 30 سنة من الجناح الأول."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Coptic_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D8%A8%D8%B7%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "The building has been repaired more than once, and one of those repairs saved it. The English page records that the whole museum was renovated between 1983 and 1984, that its foundations were strengthened and reinforced between 1986 and 1988, and that this work helped the museum survive the earthquake of 1992. When you look at the floors and the cases, remember that the collection has been moved, closed and reopened several times in living memory.",
+            "ar": "المبنى اترمم أكتر من مرة، وواحد من الترميمات دي أنقذه. الصفحة الإنجليزية بتسجل إن المتحف كله اتجدد بين 1983 و1984، وإن أساساته اتقوت واتعززت بين 1986 و1988، وإن الشغل ده ساعد المتحف يعدي زلزال سنة 1992. وأنت بتبص على الأرضيات والدواليب، افتكر إن المجموعة اتنقلت واتقفلت واتفتحت كذا مرة في عصر نعرفه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Coptic_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D8%A8%D8%B7%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "The size of the collection is given two ways, so both are here. The English page records 16,000 artefacts arranged in chronological order through twelve sections, and elsewhere in the same page says the total number of objects on display is around 15,000; the Arabic page gives about 16,000 pieces arranged by type into twelve sections and displayed in a scholarly order that keeps chronology as far as possible. The gap between the two figures is the difference between what the museum holds and what is on show, and neither page states which is which.",
+            "ar": "حجم المجموعة مكتوب بطريقتين، فالاتنين هنا. الصفحة الإنجليزية بتسجل 16,000 قطعة أثرية مترتبة ترتيب زمني في اثني عشر قسم، وفي مكان تاني في نفس الصفحة بتقول إن عدد المعروض حوالي 15,000؛ والصفحة العربية بتدي حوالي 16,000 قطعة مترتبة حسب النوعيات في اثني عشر قسم ومعروضة عرض علمي بيراعي الترتيب الزمني قدر الإمكان. الفرق بين الرقمين هو الفرق بين اللي المتحف بيحتفظ بيه واللي معروض، ومفيش صفحة بتقول مين فيهم مين."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Coptic_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D8%A8%D8%B7%D9%8A"
           ]
         }
-      ],
+      ]
+    },
+    "see": {
+      "en": "The Coptic Museum is the one place in Cairo where the Christian centuries of Egypt are laid out as a collection rather than as a church, and it sits in the middle of Old Cairo inside the fortress of Babylon, with six old churches around it. Inside you get stonework, woodwork, textiles, ivory, metal and manuscripts, arranged to show how Coptic art took from the pharaonic, Greek, Roman and Islamic work around it. The galleries, the library and the annexes belong to the administration, so check the current position before you go.",
+      "ar": "المتحف القبطي هو المكان الوحيد في القاهرة اللي القرون المسيحية في مصر فيه مترتبة كمجموعة مش ككنيسة، وهو قاعد في نص مصر القديمة جوه حصن بابليون، وحواليه ست كنائس قديمة. من جوه بتشوف الحجر والخشب والنسيج والعاج والمعدن والمخطوط، مترتبين يوروك إزاي الفن القبطي خد من الشغل الفرعوني واليوناني والروماني والإسلامي اللي حواليه. القاعات والمكتبة والملحقات بيد الإدارة، فراجع الوضع الحالي قبل ما تروح.",
       "source_urls": [
-        "https://egymonuments.gov.eg/en/museums/the-coptic-museum"
+        "https://en.wikipedia.org/wiki/Coptic_Museum",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D8%A8%D8%B7%D9%8A"
+      ],
+      "items": [
+        {
+          "name": {
+            "en": "The facade",
+            "ar": "الواجهة"
+          },
+          "text": {
+            "en": "The building announces itself in a borrowed style. The English page records that the museum's facade was made to resemble the facade of the Al-Aqmar Mosque, which it dates to the twelfth century, and that the interior is paved with mosaics and decorated with old mashrabiya screens. Look at the facade from the courtyard before you go in, then look for the same geometry on the Al-Aqmar mosque itself when you walk up the street, because the museum is quoting a building you can still visit.",
+            "ar": "المبنى بيعرّف نفسه بطراز مستعار. الصفحة الإنجليزية بتسجل إن واجهة المتحف اتعملت تشبه واجهة جامع الأقمر، اللي بترجعها للقرن الاتناشر، وإن الداخل مفروش بالفسيفساء ومزين بمشربيات قديمة. بص على الواجهة من الحوش قبل ما تدخل، وبعدها دوّر على نفس الهندسة على جامع الأقمر نفسه وأنت طالع الشارع، لأن المتحف بيقتبس مبنى لسه تقدر تزوره."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Coptic_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D8%A8%D8%B7%D9%8A"
+          ]
+        },
+        {
+          "name": {
+            "en": "The seven departments",
+            "ar": "الأقسام السبعة"
+          },
+          "text": {
+            "en": "The Arabic page divides the museum into 7 departments, and the list is the best plan for a visit: stones and plaster paintings; the development of Coptic writing and manuscripts; fabrics and textiles; ivory and icons; wood; metals; and pottery and glass. Walk them in that order if you have the time, because each one is a different material doing the same job of carrying a Christian visual language out of older Egyptian forms. The English page describes the same material grouped by medium rather than by department.",
+            "ar": "الصفحة العربية بتقسم المتحف إلى 7 أقسام، والقايمة دي أحسن خطة للزيارة: قسم الأحجار والرسوم الجصية؛ وقسم تطور الكتابة القبطية والمخطوطات؛ وقسم الأقمشة والمنسوجات؛ وقسم العاج والأيقونات؛ وقسم الأخشاب؛ وقسم المعادن؛ وقسم الفخار والزجاج. امشيهم بالترتيب ده لو عندك وقت، لأن كل واحد فيهم مادة مختلفة بتعمل نفس الشغل: تمشي بلغة بصرية مسيحية خارجة من أشكال مصرية أقدم. والصفحة الإنجليزية بتوصف نفس المادة مجمعة حسب الخامة مش حسب القسم."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D8%A8%D8%B7%D9%8A",
+            "https://en.wikipedia.org/wiki/Coptic_Museum"
+          ]
+        },
+        {
+          "name": {
+            "en": "Four pieces to look for",
+            "ar": "أربع قطع تدور عليها"
+          },
+          "text": {
+            "en": "The Arabic page names four objects that show the collection's range in four materials. A limestone gravestone at the end of the 4th century AD on which the cross and the ankh overlap; a piece of textile with Christian symbols from the 6th century; an ivory comb carved with some of the miracles of Christ from the 7th century; and a limestone column capital decorated with grape clusters, also from the 7th century. Look for the gravestone first, because the cross growing out of the ankh is the whole argument of Coptic art in one stone.",
+            "ar": "الصفحة العربية بتسمي أربع قطع بتوري مدى المجموعة في أربع خامات. شاهد قبر من الحجر الجيري في آخر القرن 4 ميلادي بيتداخل فيه الصليب والعنخ؛ وحتة نسيج عليها رموز مسيحية من القرن 6؛ ومشط من العاج منقوش عليه بعض معجزات المسيح من القرن 7؛ وتاج عمود من الحجر الجيري مزين بعناقيد عنب، من القرن 7 كمان. دوّر على شاهد القبر الأول، لأن الصليب اللي طالع من العنخ هو حجة الفن القبطي كلها في حجر واحد."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D8%A8%D8%B7%D9%8A",
+            "https://en.wikipedia.org/wiki/Coptic_Museum"
+          ]
+        },
+        {
+          "name": {
+            "en": "The Nag Hammadi library",
+            "ar": "مكتبة نجع حمادي"
+          },
+          "text": {
+            "en": "One room in the museum is not for visitors. The English page records that the museum houses a corpus of 1,200 Nag Hammadi manuscripts in a library open to specialist researchers only. That is worth knowing before you ask: the famous find is here, but it is a research collection rather than an exhibit, and the public galleries carry the rest of the story in stone, cloth and ivory instead.",
+            "ar": "فيه حجرة واحدة في المتحف مش للزوار. الصفحة الإنجليزية بتسجل إن المتحف شايل مجموعة من 1,200 مخطوط من نجع حمادي في مكتبة مفتوحة للباحثين المتخصصين بس. وده يستاهل تعرفه قبل ما تسأل: الكشف الشهير موجود هنا، بس هو مجموعة بحثية مش معروض، والقاعات العامة شايلة باقي الحكاية في الحجر والقماش والعاج بدلًا منه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Coptic_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D8%A8%D8%B7%D9%8A"
+          ]
+        },
+        {
+          "name": {
+            "en": "The churches around it",
+            "ar": "الكنائس اللي حواليه"
+          },
+          "text": {
+            "en": "The museum is not a single stop. The English page records that besides the museum buildings there are gardens and courtyards and that the area is surrounded by old Coptic churches, 6 of them, some with origins as early as the 5th century AD, including Saint Virgin Mary's Coptic Orthodox Church, known as the Hanging Church, and the church of Saints Sergius and Bacchus. Plan the museum and the churches as one walk through Old Cairo, because the collection makes more sense after you have stood in the buildings it came from.",
+            "ar": "المتحف مش وقفة واحدة. الصفحة الإنجليزية بتسجل إنه جانب مباني المتحف فيه حدائق وأحواش وإن المنطقة حواليها كنائس قبطية قديمة، عددها 6، بعضها بيرجع لأول القرن 5 ميلادي، منها كنيسة السيدة العذراء القبطية الأرثوذكسية المعروفة بالكنيسة المعلقة، وكنيسة القديسين سرجيوس وواخس. رتّب المتحف والكنائس كمشوار واحد في مصر القديمة، لأن المجموعة بتتقري أحسن بعد ما تقف في المباني اللي جت منها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Coptic_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D8%A8%D8%B7%D9%8A"
+          ]
+        },
+        {
+          "name": {
+            "en": "What the numbers mean",
+            "ar": "الأرقام معناها إيه"
+          },
+          "text": {
+            "en": "Two figures are worth holding while you walk. The English page gives 16,000 artefacts arranged through twelve sections and also says around 15,000 objects are on display; the Arabic page gives about 16,000 pieces in twelve sections. Read the difference as the gap between the stores and the galleries, and read twelve sections as the reason the visit feels chronological rather than thematic even though the objects are grouped by material.",
+            "ar": "فيه رقمين يستاهلوا تمسكهم وأنت ماشي. الصفحة الإنجليزية بتدي 16,000 قطعة أثرية مترتبة في اثني عشر قسم وبتقول كمان إن المعروض حوالي 15,000؛ والصفحة العربية بتدي حوالي 16,000 قطعة في اثني عشر قسم. اقرا الفرق كمسافة بين المخازن والقاعات، واقرا الاثني عشر قسم كسبب إن الزيارة حاسسها زمنية مش موضوعية رغم إن القطع متجمعة حسب الخامة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Coptic_Museum",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D8%A8%D8%B7%D9%8A"
+          ]
+        },
+        {
+          "name": {
+            "en": "Planning the visit",
+            "ar": "ترتيب الزيارة"
+          },
+          "text": {
+            "en": "The museum is in Old Cairo, in the middle of the city people live in, inside the fortress of Babylon and among the churches, so the visit is a walk through a neighbourhood rather than a trip out. The galleries, the library and the annexes are run by the administration and their state on any given day is not asserted here: check the current position before you go, and give the museum and the churches around it the better part of a day rather than an hour.",
+            "ar": "المتحف في مصر القديمة، في نص البلد اللي الناس عايشة فيه، جوه حصن بابليون وبين الكنائس، فالزيارة مشوار في حتة سكنية مش رحلة بره البلد. القاعات والمكتبة والملحقات بيد الإدارة وحالتها في أي يوم مش مؤكدة هنا: راجع الوضع الحالي قبل ما تروح، وادي المتحف والكنائس اللي حواليه نص يوم مش ساعة."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D8%A8%D8%B7%D9%8A",
+            "https://en.wikipedia.org/wiki/Coptic_Museum"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -31689,7 +31833,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-24",
     "photos": {
       "Q1784177-hero": {
         "file": "Q1784177-hero",
