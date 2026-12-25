@@ -1771,7 +1771,7 @@
         3
       ],
       "en": "Winter is best for sustained sightseeing. Summer daytime heat is severe; start exposed visits early and avoid long midday walks.",
-      "ar": "الشتا أحسن وقت للفات طويلة بين الآثار. حر الصيف شديد، فابدأ بدري وابعد عن المشي الطويل وقت الضهر.",
+      "ar": "الشتا أحسن وقت للزيارات الطويلة بين الآثار. حر الصيف شديد، فابدأ بدري وابعد عن المشي الطويل وقت الضهر.",
       "basis": "Editorial recommendation from station normals; not a weather forecast.",
       "sources": [
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/Luxor_62405.csv",
@@ -1783,7 +1783,7 @@
       "normal_period": "1991-2020",
       "coverage_note": {
         "en": "Winter is best for sustained sightseeing. Summer daytime heat is severe; start exposed visits early and avoid long midday walks.",
-        "ar": "الشتا أحسن وقت للفات طويلة بين الآثار. حر الصيف شديد، فابدأ بدري وابعد عن المشي الطويل وقت الضهر."
+        "ar": "الشتا أحسن وقت للزيارات الطويلة بين الآثار. حر الصيف شديد، فابدأ بدري وابعد عن المشي الطويل وقت الضهر."
       },
       "source_url": "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/Luxor_62405.csv",
       "months": [
