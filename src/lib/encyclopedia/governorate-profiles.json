@@ -258,7 +258,7 @@
         "en": "Primary WMO/NOAA station climate normals",
         "ar": "متوسطات محطة أرصاد من بيانات WMO/NOAA الأولية"
       },
-      "reference_location": "Cairo AP_62366"
+      "reference_location": "Cairo Airport_62366"
     },
     "food_specialties": [
       {
@@ -791,7 +791,7 @@
         "en": "Primary WMO/NOAA station climate normals",
         "ar": "متوسطات محطة أرصاد من بيانات WMO/NOAA الأولية"
       },
-      "reference_location": "Cairo AP_62366"
+      "reference_location": "Cairo Airport_62366"
     },
     "food_specialties": [
       {
@@ -2969,7 +2969,7 @@
         "en": "Primary WMO/NOAA station climate normals",
         "ar": "متوسطات محطة أرصاد من بيانات WMO/NOAA الأولية"
       },
-      "reference_location": "Hurghada AP_62463"
+      "reference_location": "Hurghada Airport_62463"
     },
     "food_specialties": [
       {
@@ -3510,7 +3510,7 @@
         "en": "Primary WMO/NOAA station climate normals",
         "ar": "متوسطات محطة أرصاد من بيانات WMO/NOAA الأولية"
       },
-      "reference_location": "Sharm El Sheikh AP_62460"
+      "reference_location": "Sharm El Sheikh Airport_62460"
     },
     "food_specialties": [
       {
@@ -5265,8 +5265,8 @@
           "precision_note": "Encyclopedia feature point, not necessarily an entrance or routing destination."
         },
         "summary": {
-          "en": "A city on the Nile opposite Mansoura.",
-          "ar": "مدينة على النيل قصاد المنصورة.",
+          "en": "Talkha stands on the west bank of the Damietta branch opposite Mansoura, with the two forming a connected urban area. The river and railway bridge help explain their relationship, alongside neighborhoods such as the Old Market and Al Rawda.",
+          "ar": "طلخا على الضفة الغربية لفرع دمياط قدام المنصورة، والمدينتين بيكوّنوا تجمع عمراني على الناحيتين. مشهد النيل والجسر الحديدي اللي بيربطهم مدخل لفهم علاقة المدينتين، ومعاه أحياء زي السوق القديم والروضة.",
           "sources": [
             "https://en.wikipedia.org/wiki/Talkha",
             "https://www.sis.gov.eg/Story/68563/Dakahlia-Governorate"
