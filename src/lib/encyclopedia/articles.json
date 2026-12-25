@@ -14280,7 +14280,7 @@
         ]
       }
     ],
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-25",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
@@ -14400,7 +14400,152 @@
       "en": "Lighthouse here is a reef site in central Dahab, so the subject is the sea rather than a tour inside a lighthouse tower. PADI describes large coral pinnacles with hard and soft corals, while the Egyptian tourism guide also identifies underwater sculptures in the Lighthouse area. Distinguish the natural reef formations from those modern additions; neither should be presented as ancient submerged ruins.",
       "source_urls": [
         "https://www.padi.com/dive-site/egypt/lighthouse-3/",
-        "https://www.experienceegypt.eg/en/city/33/dahab"
+        "https://www.experienceegypt.eg/en/city/33/dahab",
+        "https://en.wikipedia.org/wiki/Dahab",
+        "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Before it was a diving town it was a port. The Arabic page records that Dahab was known in the past as a seaport on the Gulf of Aqaba used by the Nabataean Arabs from the second century BCE until 106 CE to store their goods before carrying them overland through the Sinai valleys to the port of Suez, and that through that route they controlled the trade between east and west across Sinai. That is the deepest layer the pages give the place, and it is older than everything else on the waterfront.",
+            "ar": "قبل ما تبقى مدينة غوص كانت ميناء. الصفحة العربية بتسجل إن دهب كانت معروفة في الماضي كميناء بحري على خليج العقبة استخدمه العرب الأنباط من القرن التاني قبل الميلاد لحد سنة 106 ميلادي لتخزين بضاعتهم قبل نقلها برًا عبر أودية سيناء لميناء السويس، وإنهم بذلك الطريق تحكموا في التجارة بين الشرق والغرب عبر سيناء. دي أعمق طبقة الصفحات بتديها للمكان، وهي أقدم من أي حاجة تانية على الواجهة البحرية."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8",
+            "https://en.wikipedia.org/wiki/Dahab"
+          ]
+        },
+        {
+          "text": {
+            "en": "The town itself started as a fishing village, and the two pages say it with different words. The Arabic page records that the city grew as a small village of fishermen; the tourism guide records that Dahab was formerly a Bedouin fishing village and is now one of Egypt's top diving and windsurfing spots. Neither page gives a date for the fishing village, so none is offered here: the point is only that the diving town was built on a village that lived from the sea in a different way.",
+            "ar": "المدينة نفسها بدأت قرية صيادين، والصفحتين بيقولوا ده بكلام مختلف. الصفحة العربية بتسجل إن المدينة نشأت كقرية صغيرة لصيادي السمك؛ ودليل السياحة بيسجل إن دهب كانت قرية صيد بدوية وبقت واحدة من أهم مواقع الغوص وركوب الموج في مصر. مفيش صفحة بتدّي تاريخ لقرية الصيادين، فمفيش تاريخ مكتوب هنا: المقصود بس إن مدينة الغوص اتبنت على قرية كانت عايشة من البحر بطريقة تانية."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8",
+            "https://www.experienceegypt.eg/en/city/33/dahab"
+          ]
+        },
+        {
+          "text": {
+            "en": "The modern town has a date on it. The Arabic page records that after the October war and the liberation of Sinai, Egypt took the town back from the Israeli side in 1982, and that at that point there was only the old market in the town and a limited number of chalets. That is the baseline for everything that came after: the waterfront you walk today was almost empty of buildings in 1982, which is why nothing on it looks old.",
+            "ar": "المدينة الحديثة عليها تاريخ. الصفحة العربية بتسجل إنه بعد حرب أكتوبر وتحرير سيناء استلمت مصر المدينة من الجانب الإسرائيلي سنة 1982، وإنه وقتها ما كانش موجود غير السوق القديم في المدينة وعدد محدود من الشاليهات. وده خط الأساس لكل اللي جاء بعد كده: الواجهة البحرية اللي بتمشي فيها النهاردة كانت تقريبًا فاضية من المباني سنة 1982، وعشان كده مفيش حاجة عليها بتبان قديمة."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8",
+            "https://en.wikipedia.org/wiki/Dahab"
+          ]
+        },
+        {
+          "text": {
+            "en": "The 1990s built the town you see. The Arabic page records that Dahab became famous in the nineties after the Egyptian government gave it particular attention and built hotels and tourist villages in its heart, and that some Bedouin still live there now. The English page records the same shift without the decade, describing the town as the diving capital of South Sinai and one of the most famous diving destinations in the world, with sites that suit all levels. Both pages agree on the direction; only the Arabic page puts a decade on it.",
+            "ar": "التسعينيات بنت المدينة اللي بتشوفها. الصفحة العربية بتسجل إن دهب اشتهرت في التسعينيات بعد ما الحكومة المصرية أولتها اهتمام خاص وأقامت فنادق وقرى سياحية في قلبها، وإن بعض البدو لسه عايشين فيها لحد الآن. والصفحة الإنجليزية بتسجل نفس التحول من غير العقد، وبتوصف المدينة كعاصمة الغوص في جنوب سيناء وواحدة من أشهر وجهات الغوص في العالم بمواقع تناسب كل المستويات. الصفحتين متفقتين على الاتجاه، والعربية بس هي اللي بتحط عقد."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8",
+            "https://en.wikipedia.org/wiki/Dahab"
+          ]
+        },
+        {
+          "text": {
+            "en": "The town has parts, and the two pages count them differently. The English page divides Dahab into three: Masbat, which includes the Bedouin village of Asalah, in the north, Mashraba south of Masbat, and Medina in the south west. The Arabic page divides it into two: the Asalah village in the south, known for simple Bedouin life, and the northern part, which it calls the spirit and pulse of the city because it holds the markets and the entertainment. Three or two, the names to ask for are the same, and the Lighthouse is on the Masbat side.",
+            "ar": "المدينة ليها أقسام، والصفحتين بيعدوهم بشكل مختلف. الصفحة الإنجليزية بتقسم دهب لتلاتة: المسبط، وفيه قرية العسلة البدوية، في الشمال، والمشربة جنوب المسبط، ومدينة دهب في الجنوب الغربي. والصفحة العربية بتقسمها لاتنين: قرية العسلة في الجنوب ومعروفة بالحياة البدوية البسيطة، والجزء الشمالي اللي بتسميه روح المدينة ونبضها لأنه فيه الأسواق وأماكن الترفيه. تلاتة ولا اتنين، الأسماء اللي تسأل عليها هي هي، واللايت هاوس على ناحية المسبط."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Dahab",
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Lighthouse is named after a street, not a monument you tour. The Arabic page records that the Masbat area begins with Fanar street, which is the lighthouse street, then Masbat bay, and that the area holds a large number of shops, dive clubs, cafés, camps and hotels; it also lists the Lighthouse among the town's areas alongside the Il Garden and the Oasis. Neither page describes a lighthouse tower that visitors enter, and the PADI page places the dive site almost exactly in the centre of the town. So the name on the map is the name of a waterfront quarter.",
+            "ar": "اللايت هاوس متسمي على شارع، مش على أثر بتتفرج عليه. الصفحة العربية بتسجل إن منطقة المسبط بتبدأ بشارع الفنار، يعني شارع المنارة، وبعدها خليج المسبط، وإن المنطقة فيها عدد كبير من المحلات ونوادي الغوص والمقاهي والمخيمات والفنادق؛ وبتذكر اللايت هاوس كمان بين مناطق المدينة مع إيل جاردن والواحة. مفيش صفحة بتوصف برج منارة بيدخله الزوار، وصفحة بادي بتحط موقع الغوص في قلب المدينة تقريبًا. فالاسم اللي على الخريطة اسم حي على الواجهة البحرية."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8",
+            "https://en.wikipedia.org/wiki/Dahab",
+            "https://www.padi.com/dive-site/egypt/lighthouse-3/"
+          ]
+        },
+        {
+          "text": {
+            "en": "You walk in, you do not sail out. The PADI page records that the Lighthouse site is located almost exactly in the centre of the town, which is why the entry is from the shore and why the site is the one people use for a short dive or a night dive rather than a boat day. That single fact changes how to plan it: the Lighthouse is a place you pass on foot along the waterfront, not an excursion with a departure time.",
+            "ar": "بتدخل على رجلك، مش بمركب. صفحة بادي بتسجل إن موقع اللايت هاوس واقع في قلب المدينة تقريبًا، وعشان كده الدخول من الشط، وعشان كده الموقع هو اللي الناس بتستخدمه لغوصة قصيرة أو غوصة ليل مش يوم مركب. الحقيقة الواحدة دي بتغير طريقة التخطيط: اللايت هاوس مكان بتعدي عليه على رجلك على الواجهة، مش رحلة ليها ميعاد انطلاق."
+          },
+          "source_urls": [
+            "https://www.padi.com/dive-site/egypt/lighthouse-3/",
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8"
+          ]
+        },
+        {
+          "text": {
+            "en": "What is under the water is the reason to go in. The PADI page records a huge variety of marine life, starting with schools of barracuda, and says it is not rare to meet Napoleon wrasse, octopus, scorpionfish and crocodile fish between giant pinnacles full of soft and hard corals. That is the list to hold: the pinnacles are the structure and the fish are what moves around it, and the page describes both as the ordinary contents of the site rather than a lucky sighting.",
+            "ar": "اللي تحت الميّة هو سبب الدخول. صفحة بادي بتسجل تنوع كبير في الحياة البحرية، بيبدأ بأسراب البركودا، وبتقول إن مش نادر تقابل سمكة نابليون والأخطبوط والعقرب وسمكة التمساح بين تكوينات مرجانية عملاقة مليانة مرجان طري وصلب. دي القايمة اللي تمسكها: التكوينات هي الهيكل والسمك هو اللي بيتحرك حواليه، والصفحة بتوصف الاتنين كأنهم محتوى عادي للموقع مش مشاهدة حظ."
+          },
+          "source_urls": [
+            "https://www.padi.com/dive-site/egypt/lighthouse-3/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The page even describes a route. PADI records that one of its favourite approaches is coming in behind the giant pinnacles, swimming over the saddle into a coral garden with huge table corals and gorgonians, and then coming back over the saddle with the coloured reef on your right. The saddle is the low point between two structures: once you know that, the site reads as two pinnacles with a pass between them rather than a wall of coral, and the route the page describes is a loop through that pass.",
+            "ar": "الصفحة كمان بتوصف مسار. بادي بتسجل إن من أحب الطرق عندهم الدخول من ورا التكوينات العملاقة، والسباحة فوق السرج لداخل جنينة مرجان فيها مرجان طاولة ضخم وجورجونيات، وبعدها الرجوع فوق السرج والمرجان الملوّن على يمينك. والسرج هو النقطة الواطية بين تكوينين: لما تعرف ده، الموقع بيتقري كتكوينين بينهم ممر مش حيطة مرجان، والمسار اللي الصفحة بتوصفه لفة من الممر ده."
+          },
+          "source_urls": [
+            "https://www.padi.com/dive-site/egypt/lighthouse-3/"
+          ]
+        },
+        {
+          "text": {
+            "en": "Part of what is down there was put there on purpose. The Egyptian tourism guide identifies underwater sculptures in the Lighthouse area, and they are modern additions to the site, not ancient submerged ruins; the lead on this page says the same thing. Keep the two apart when you are in the water: the reef is natural and the sculptures are an installation, and a guide who tells you they are a sunken city is telling you something no source here says.",
+            "ar": "جزء من اللي تحت اتحط بنفسه. دليل السياحة المصري بيذكر منحوتات تحت الميّة في منطقة اللايت هاوس، وهي إضافات حديثة للموقع مش آثار غارقة قديمة؛ وليد الصفحة دي بيقول نفس الكلام. خلّي الاتنين منفصلين وانت في الميّة: الشعاب طبيعية والمنحوتات تركيب، والمرشد اللي يقولك إنها مدينة غارقة بيقولك حاجة مفيش مصدر هنا بيقولها."
+          },
+          "source_urls": [
+            "https://www.experienceegypt.eg/en/city/33/dahab",
+            "https://www.padi.com/dive-site/egypt/lighthouse-3/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The quarter around the site is the busiest part of town. The Arabic page records that the Masbat area begins with Fanar street and then Masbat bay, and that it holds a large number of shops, dive clubs, cafés, camps and hotels; the English page records Masbat as the northern part of Dahab and puts the Bedouin village of Asalah inside it. So the Lighthouse sits inside the commercial waterfront, which means the practical bits, the dive clubs and the cafés, are all within a walk of the entry point.",
+            "ar": "الحي اللي حوالين الموقع أزحم جزء في المدينة. الصفحة العربية بتسجل إن منطقة المسبط بتبدأ بشارع الفنار وبعدها خليج المسبط، وإن فيها عدد كبير من المحلات ونوادي الغوص والمقاهي والمخيمات والفنادق؛ والصفحة الإنجليزية بتسجل المسبط كالجزء الشمالي من دهب وبتدخل فيه قرية العسلة البدوية. يعني اللايت هاوس جوه الواجهة التجارية، ومعناه إن الحاجات العملية، نوادي الغوص والمقاهي، كلها على مشوار رجل من نقطة الدخول."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8",
+            "https://en.wikipedia.org/wiki/Dahab"
+          ]
+        },
+        {
+          "text": {
+            "en": "Dahab is two kinds of holiday in one town, and the site sits between them. The tourism guide records the town as one of Egypt's top diving and windsurfing spots and also as a place for a low tempo stay, and the English page records that Dahab is world renowned for windsurfing; the Arabic page records the beaches and the dive sites. That matters for the Lighthouse because the water in front of the town is used by divers and by windsurfers, and the two do not want the same conditions.",
+            "ar": "دهب نوعين إجازة في مدينة واحدة، والموقع بينهم. دليل السياحة بيسجل المدينة كواحدة من أهم مواقع الغوص وركوب الموج في مصر وكمان مكان لإقامة هادية، والصفحة الإنجليزية بتسجل إن دهب مشهورة عالميًا بركوب الموج؛ والصفحة العربية بتسجل الشواطئ ومواقع الغوص. وده مهم للايت هاوس لأن الميّة اللي قدام المدينة بيستخدمها الغواصين و راكبي الموج، والاتنين مش عايزين نفس الظروف."
+          },
+          "source_urls": [
+            "https://www.experienceegypt.eg/en/city/33/dahab",
+            "https://en.wikipedia.org/wiki/Dahab",
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8"
+          ]
+        },
+        {
+          "text": {
+            "en": "The people on the waterfront are part of what you are walking through. The English page records that local Bedouin children, sometimes encouraged by their families, come to beach cafés and restaurants to sell things such as woven bracelets to tourists; the Arabic page records that some Bedouin still live in the town. That is a fact about the place, not an attraction: the town is a working home for people who were here before the hotels, and the waterfront is where that meets the visitors.",
+            "ar": "الناس على الواجهة جزء من اللي بتمشي فيه. الصفحة الإنجليزية بتسجل إن أطفال بدو محليين، وأحيانًا بتشجيع من عيلاتهم، بيجوا كافيهات ومطاعم الشط يبيعوا حاجات زي أسورة مضفورة للسياح؛ والصفحة العربية بتسجل إن بعض البدو لسه عايشين في المدينة. دي حقيقة عن المكان مش فقرة جذب: المدينة بيت شغال لناس كانوا هنا قبل الفنادق، والواجهة هي المكان اللي ده بيتقابل فيه مع الزوار."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Dahab",
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8"
+          ]
+        },
+        {
+          "text": {
+            "en": "Where it sits relative to the city people live in, and what to check. The site is in the centre of Dahab, the town is about 80 to 100 kilometres from Sharm el-Sheikh depending on which page you read, and the waterfront was rebuilt from almost nothing after 1982, so everything around the reef is recent. Entering the water is not automatically suitable for every visitor, conditions change with the wind and the season, and the dive clubs set their own arrangements. Check the current position and the day's conditions before you plan to get in.",
+            "ar": "مكانه بالنسبة للمدينة اللي الناس عايشة فيها، واللي تراجعه. الموقع في قلب دهب، والمدينة على حوالي 80 لحد 100 كيلومتر من شرم الشيخ حسب الصفحة اللي بتقراها، والواجهة اتبنت من الصفر تقريبًا بعد 1982، فكل اللي حوالين الشعاب حديث. ودخول الميّة مش مناسب تلقائيًا لكل زائر، والظروف بتتغير مع الريح والموسم، ونوادي الغوص ليها ترتيباتها. اتأكد من الوضع الحالي وظروف اليوم قبل ما تخطط تنزل."
+          },
+          "source_urls": [
+            "https://www.padi.com/dive-site/egypt/lighthouse-3/",
+            "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8",
+            "https://en.wikipedia.org/wiki/Dahab"
+          ]
+        }
       ]
     },
     "nearby": {
