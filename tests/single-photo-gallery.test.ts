@@ -6,6 +6,7 @@ test('a place with one photograph shows it plainly, with no gallery button and n
   const at=src.indexOf('if(items.length===1){');
   const branch=src.slice(at,src.indexOf('</section>}',at));
   assert.match(branch,/gallery-single-photo/);
+  assert.match(branch,/if\(triggerLabel&&!imageTrigger\)return null/,'a one-photo set trigger must not cover the caller\'s own link');
   assert.doesNotMatch(branch,/aria-haspopup="dialog"/,'a single photo must not open a dialog');
   assert.doesNotMatch(branch,/setActive/,'a single photo must not open the lightbox');
 });
