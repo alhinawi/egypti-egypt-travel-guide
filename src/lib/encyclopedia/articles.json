@@ -22602,11 +22602,93 @@
   },
   "ahmad-al-badawi-mosque": {
     "see": {
-      "en": "Tanta's major mosque and shrine associated with the Sufi figure Ahmad al-Badawi.",
-      "ar": "جامع وضريح مهم في طنطا مرتبط بالسيد أحمد البدوي.",
-      "sources": [
+      "en": "A square mosque in the middle of Tanta with a covered courtyard under a high dome, the grave on the qibla side, three minarets and three domes, and a small collection of the saint's belongings. Go for the shrine and the mawlid if the timing suits you, and go early in the day if you want to see the building rather than the crowd.",
+      "ar": "جامع مربع في نص طنطا، صحنه مغطى بقبة عالية، والضريح في الجانب القبلي، وتلات مآذن وتلات قباب، ومجموعة صغيرة من حاجيات الولي. روح عشان الضريح والمولد لو التوقيت يناسبك، وروح بدري لو عايز تشوف المبنى مش الزحمة.",
+      "source_urls": [
         "https://en.wikipedia.org/wiki/Ahmad_al-Badawi_Mosque",
-        "https://sis.gov.eg/Story/181712/Gharbia-Governorate?lang=en-us"
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%A8%D8%AF%D9%88%D9%8A"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The grave is the first thing to look at, and the screen around it has a date and a name. The English page records that on the orders of Ali Bey al-Kabir, the Mamluk governor, a metal zarih was built around the grave of Ahmad al-Badawi, and the Arabic page records that the grave of al-Badawi and his student are on the qibla side of the mosque. A zarih is the screen that keeps people a step back from the tomb: look at it as the piece of furniture that makes the shrine work.",
+            "ar": "الضريح هو أول حاجة تبص عليها، والمقصورة اللي حواليه ليها تاريخ واسم. الصفحة الإنجليزية بتسجل إنه بأوامر علي بك الكبير، الوالي المملوكي، اتبنت مقصورة معدنية حوالين قبر أحمد البدوي، والصفحة العربية بتسجل إن قبر البدوي وتلميذه في الجانب القبلي من الجامع. المقصورة هي الحاجز اللي بيخلي الناس خطوة ورا القبر: بص عليها كالقطعة اللي مخليّة الضريح شغال."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ahmad_al-Badawi_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%A8%D8%AF%D9%88%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "The dome over the courtyard is what changes the light. The Arabic page records that the courtyard is covered by a high dome and that four arcades run around it, which means the space you stand in is roofed but still reads as an open court because of the height. Look up when you come in: the dome is the part of the building that tells you how big the mosque is when you are standing in the middle of it.",
+            "ar": "القبة اللي فوق الصحن هي اللي بتغير النور. الصفحة العربية بتسجل إن الصحن مغطى بقبة مرتفعة وإن أربع أروقة بتحيط بيه، ومعناه إن المكان اللي بتقف فيه مسقوف بس لسه بيقرا كصحن مفتوح بسبب الارتفاع. بص لفوق وإنت داخل: القبة هي الجزء اللي بيقولك الجامع قد إيه وإنت واقف في نصه."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%A8%D8%AF%D9%88%D9%8A",
+            "https://en.wikipedia.org/wiki/Ahmad_al-Badawi_Mosque"
+          ]
+        },
+        {
+          "text": {
+            "en": "The building carries three domes and three minarets, and both pages count them the same way. The English page's summary and the Arabic page's summary both give three minarets and three domes, and the English page adds that a new pair of minarets and an iwan came in the sixties. So at least one of the three is modern: look at the stone and the colour and you can usually tell which, and that is the honest way to read a building that has been rebuilt in parts.",
+            "ar": "المبنى شايل تلات قباب وتلات مآذن، والصفحتين بيعدوهم بنفس الطريقة. ملخص الصفحة الإنجليزية وملخص الصفحة العربية بيدوا تلات مآذن وتلات قباب، والصفحة الإنجليزية بتضيف إن مأذنتين جديدتين وإيوان جت في الستينات. يعني واحدة من التلاتة على الأقل حديثة: بص على الحجر واللون وهتعرف أنهي، ودي الطريقة الأمينة لقراءة مبنى اتعاد بناؤه أجزاء."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ahmad_al-Badawi_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%A8%D8%AF%D9%88%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "The muqarnas are the detail that dates the design. The English page records that the mosque was built in the Mamluk style and that muqarnas were used in both the exterior and the interior. Muqarnas are the stepped clusters of small vaults that fill the corners and the hoods of openings: once you know the shape you will find it in the entrance, in the transitions to the dome and around the mihrab, and it is the cheapest way to read a Mamluk building without a guide.",
+            "ar": "المقرنصات هي التفصيلة اللي بتأرخ التصميم. الصفحة الإنجليزية بتسجل إن الجامع اتبنى على الطراز المملوكي وإن المقرنصات استخدمت في الخارج والداخل. المقرنصات هي مجموعات العقود الصغيرة المتدرجة اللي بتملا الأركان وتجاويف الفتحات: لما تعرف الشكل هتلاقيه في المدخل وفي الانتقالات للقبة وحوالين المحراب، ودي أرخص طريقة تقرا مبنى مملوكي من غير مرشد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ahmad_al-Badawi_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%A8%D8%AF%D9%88%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mihrab is described as carrying rare mosaic material, and that is all the English page says about it. It records that the mihrab incorporates pieces of rare mosaic material, without naming the material or the date; no other page here adds to that. Look at it knowing you are looking at a claim the source makes in one line, and let the thing on the wall tell you the rest rather than a caption that would have to guess.",
+            "ar": "المحراب موصوف إنه شايل قطع من مادة فسيفساء نادرة، وده كل اللي الصفحة الإنجليزية بتقوله عنه. بتسجل إن المحراب فيه قطع من مادة فسيفساء نادرة، من غير ما تسمي المادة ولا التاريخ؛ ومفيش صفحة تانية هنا بتضيف على كده. بص عليه وإنت عارف إنك بتبص على كلام مصدره سطر واحد، وسيب اللي على الحيطة يقولك الباقي بدل لافتة هتضطر تخمّن."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ahmad_al-Badawi_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%A8%D8%AF%D9%88%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mosque keeps a small collection of the saint's belongings, and the rosary is the piece with a number attached. The English page records his rosary, given as 10 metres long and holding a thousand beads, along with his turban, his garb and a wooden staff kept in the mosque's private collection. A rosary that long is a processional object rather than a pocket one, which tells you how the order used it; ask whether the collection is on view before you count on seeing it.",
+            "ar": "الجامع بيحفظ مجموعة صغيرة من حاجيات الولي، والسبحة هي القطعة اللي عليها رقم. الصفحة الإنجليزية بتسجل سحبته، مكتوب إنها بطول 10 متر وفيها ألف حبة، ومعاها عمامته ولبسه وخشبة محفوظين في المجموعة الخاصة بالجامع. سبحة بالطول ده قطعة مواكب مش قطعة جيب، وده بيقولك الطريقة كانت بتستخدمها إزاي؛ اسأل إذا كانت المجموعة معروضة قبل ما تعوّل على إنك هتشوفها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ahmad_al-Badawi_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%A8%D8%AF%D9%88%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mawlid is the day the mosque stops being a building. The English page records that the celebration is held every year and that during it, and during Ramadan, sweet candies named after the saint are sold at the entrance. If you go then, expect crowds, a market and a queue at the shrine rather than a quiet visit; if you go at another time, the sweets are the thing to ask about because they are made for the season and not kept.",
+            "ar": "المولد هو اليوم اللي الجامع فيه بيبطّل يبقى مبنى. الصفحة الإنجليزية بتسجل إن الاحتفال بيتعمل كل سنة وإن فيه، وفي رمضان، بيتباع عند الباب حلويات متسمية على اسم الولي. لو رحت وقتها استنى زحمة وسوق وطابور على الضريح مش زيارة هادية؛ ولو رحت في وقت تاني، الحلويات هي الحاجة اللي تسأل عنها لأنها بتتعمل للموسم ومش بتتخزن."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ahmad_al-Badawi_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%A8%D8%AF%D9%88%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "Where it sits relative to the city people live in, and what to check. The mosque is in the middle of Tanta, the capital of Gharbia and the biggest city in the central Delta, and the Arabic page calls it the largest mosque in the city and the governorate, so it is a landmark people give directions by rather than a site at the edge of town. Access and the times when the shrine and the building are open to visitors are the mosque's and change, especially around the mawlid; check the current position before you go.",
+            "ar": "مكانه بالنسبة للمدينة اللي الناس عايشة فيها، واللي تتأكد منه. الجامع في نص طنطا، عاصمة الغربية وأكبر مدينة في وسط الدلتا، والصفحة العربية بتسميه أكبر مساجد المدينة والمحافظة، فهو علامة الناس بتوصف بيها الطريق مش موقع على طرف البلد. الدخول وأوقات فتح الضريح والمبنى للزوار عند الجامع وبتتغير، خصوصًا حوالين المولد؛ اتأكد من الوضع الحالي قبل ما تروح."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%A8%D8%AF%D9%88%D9%8A",
+            "https://en.wikipedia.org/wiki/Ahmad_al-Badawi_Mosque"
+          ]
+        }
       ]
     },
     "wear": [
@@ -22645,12 +22727,95 @@
         "https://en.wikipedia.org/wiki/Tanta"
       ]
     },
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-24",
     "history": {
-      "en": "The shrine grew after Ahmad al-Badawi's death in the thirteenth century. Mamluk and later rulers expanded and altered the complex, followed by further additions in the twentieth century. The present mosque is the result of several building phases.",
-      "ar": "الضريح اتطور بعد وفاة السيد أحمد البدوي في القرن التلتاشر. حكام مماليك واللي جم بعدهم وسعوا المجمع وعدّلوا فيه، وبعدهم إضافات في القرن العشرين. الجامع الحالي نتيجة مراحل بناء متعددة.",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Ahmad_al-Badawi_Mosque"
+      "en": "The Ahmad al-Badawi mosque in Tanta is the largest mosque in the city and in Gharbia, built around the grave of the Sufi mystic who founded the Badawiyya order and buried here in 1276. Mamluk sultans built and extended it, a Mamluk governor put a metal screen around the grave, and the 1960s added minarets and an iwan. It is a working shrine and the centre of a yearly mawlid, not a monument behind a rope.",
+      "ar": "مسجد أحمد البدوي في طنطا أكبر مسجد في المدينة وفي الغربية، اتبنى حوالين ضريح الصوفي اللي أسس الطريقة البدوية واتدفن هنا سنة 1276. سلاطين المماليك بنوه ووسعوه، ووالي مملوكي عمل مقصورة معدنية على الضريح، والستينات ضافت مأذنتين وإيوان. هو ضريح شغال ومركز مولود سنوي، مش أثر ورا حبل.",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Ahmad_al-Badawi_Mosque",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%A8%D8%AF%D9%88%D9%8A"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The mosque is named after the man buried in it. The English page records that it is a Sufi mosque and shrine complex in Tanta, in the Gharbia Governorate, that its name comes from the Sufi mystic Ahmad al-Badawi, founder of the Badawiyya order, and that he is buried in the shrine inside the building; the Arabic page calls it the largest mosque in Tanta and in Gharbia and records the shrine as that of one of the four poles of sainthood in Sunni Sufism. The building is a grave first and a mosque second.",
+            "ar": "المسجد متسمي على الراجل المدفون فيه. الصفحة الإنجليزية بتسجل إنه جامع صوفي ومجموعة ضريح في طنطا في محافظة الغربية، وإن اسمه من الصوفي أحمد البدوي مؤسس الطريقة البدوية، وإنه مدفون في الضريح جوه المبنى؛ والصفحة العربية بتسميه أكبر مساجد طنطا والغربية وبتسجل الضريح كضريح واحد من أقطاب الولاية الأربعة عند الصوفية السنة. المبنى قبر أولًا وجامع تانيًا."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ahmad_al-Badawi_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%A8%D8%AF%D9%88%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "The date of his death is given to the day on the Arabic page. It records that Ahmad al-Badawi died on Tuesday 12 Rabi al-Awwal in the year 675 AH, which it gives as 24 August 1276, in Tanta, at the age of 79; the English page places his death in the 13th century and gives the same year 1276 in its summary of the building. The two pages agree on the year, and only the Arabic page gives the day and the age.",
+            "ar": "تاريخ موته متسجل باليوم في الصفحة العربية. بتسجل إن أحمد البدوي مات يوم التلات 12 ربيع الأول سنة 675 هجرية، وبتقول إنها 24 أغسطس 1276، في طنطا، وعمره 79 سنة؛ والصفحة الإنجليزية بتحط موته في القرن 13 وبتدي نفس السنة 1276 في ملخصها عن المبنى. الصفحتين متفقين على السنة، والصفحة العربية بس هي اللي بتدي اليوم والعمر."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%A8%D8%AF%D9%88%D9%8A",
+            "https://en.wikipedia.org/wiki/Ahmad_al-Badawi_Mosque"
+          ]
+        },
+        {
+          "text": {
+            "en": "The first building was a small one put up by a student, and the two pages name him differently. The English page records that his trusted student Abd al-Mu'tal succeeded him and built a khanqah next to his grave; the Arabic page records that his student Abd al-Aal succeeded him and built his mosque, and that it began as a large khalwa beside the grave and then became a zawiya for the murids. The name differs and the description of the first building differs; both are carried and neither is corrected.",
+            "ar": "أول مبنى كان حاجة صغيرة عملها تلميذ، والصفحتين بيختلفوا في اسمه. الصفحة الإنجليزية بتسجل إن تلميذه الموثوق عبد المعتال خلفه وبنى خانقاه جنب قبره؛ والصفحة العربية بتسجل إن تلميذه عبد العال خلفه وبنى مسجده، وإنه بدأ خلوة كبيرة جنب القبر وبعدها بقى زاوية للمريدين. الاسم مختلف ووصف أول مبنى مختلف؛ الاتنين مكتوبين ومحدش فيهم اتصحح."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ahmad_al-Badawi_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%A8%D8%AF%D9%88%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Mamluk sultans made it a mosque, and the English page carries a date that does not fit its own founder. It records that the khanqah was eventually demolished and the site incorporated into a mosque by the Mamluk Sultan al-Nasir Muhammad, and its summary gives the founder as al-Nasir Muhammad with completion around 1276 CE, which is the year al-Badawi died and before al-Nasir Muhammad ruled. The Arabic page does not give a founding year for the mosque at all. The mismatch is left as it stands on the page.",
+            "ar": "سلاطين المماليك خلوه جامع، والصفحة الإنجليزية شايلة تاريخ مش ماشي مع بانيها. بتسجل إن الخانقاه اتهدت في الآخر والموقع دخل في جامع على إيد السلطان المملوكي الناصر محمد، وملخصها بيدي الباني الناصر محمد والانتهاء حوالي 1276 ميلادية، وهي سنة موت البدوي وقبل ما الناصر محمد يحكم. والصفحة العربية مش بتدي سنة تأسيس للجامع خالص. التعارض مسيب زي ما هو على الصفحة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ahmad_al-Badawi_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%A8%D8%AF%D9%88%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "Two later rulers each get credit for a different part. The English page records that Sultan Qaytbay expanded the mosque, and that on the orders of Ali Bey al-Kabir, the Mamluk governor, a metal zarih was built around the grave of Ahmad al-Badawi; the Arabic page records that Ali Bey al-Kabir built the mosque, the domes and the maqsura. So one page gives Ali Bey the screen and the other gives him the building: both are carried, and the zarih is the piece a visitor can still see.",
+            "ar": "حاكمين جايين بعد كده كل واحد ليه نسبة في جزء مختلف. الصفحة الإنجليزية بتسجل إن السلطان قايتباي وسّع الجامع، وإن بأوامر علي بك الكبير، الوالي المملوكي، اتبنت مقصورة معدنية حوالين قبر أحمد البدوي؛ والصفحة العربية بتسجل إن علي بك الكبير بنى الجامع والقباب والمقصورة. يعني صفحة بتدي علي بك المقصورة والتانية بتديه المبنى: الاتنين مكتوبين، والمقصورة هي الحاجة اللي الزائر لسه بيشوفها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ahmad_al-Badawi_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%A8%D8%AF%D9%88%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "The twentieth century rebuilt it, and both pages date that work by a different calendar. The English page records that in the sixties the mosque received a new pair of minarets and an iwan; the Arabic page says the mosque's area after its rebuilding in the fourteenth century AH reached one and a half feddans, which is the same twentieth-century work counted in hijri years. When one page counts in AH and the other in CE, read them as the same century rather than two campaigns.",
+            "ar": "القرن العشرين بناه من جديد، والصفحتين بيأرخوا الشغل بتقويم مختلف. الصفحة الإنجليزية بتسجل إنه في الستينات الجامع خد مأذنتين جديدتين وإيوان؛ والصفحة العربية بتقول إن مساحة الجامع بعد إعادة بنائه في القرن الرابع عشر الهجري وصلت فدان ونص، وهو نفس شغل القرن العشرين محسوب بالهجري. لما صفحة تحسب بالهجري والتانية بالميلادي، اقراهم كقرن واحد مش حملتين."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ahmad_al-Badawi_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%A8%D8%AF%D9%88%D9%8A"
+          ]
+        },
+        {
+          "text": {
+            "en": "The plan is a square courtyard with four arcades, and the Arabic page describes it plainly. It records a square mosque made of a courtyard surrounded by four arcades, with the courtyard covered by a high dome, and the grave of Ahmad al-Badawi and his student on the qibla side of the mosque. That is the shape to hold in your head before you go in: you walk into a covered courtyard with the grave on the side you face when you pray.",
+            "ar": "التخطيط صحن مربع حواليه أربع أروقة، والصفحة العربية بتوصفه ببساطة. بتسجل جامع مربع عبارة عن صحن يحيط بيه أربع أروقة، والصحن مغطى بقبة مرتفعة، وقبر أحمد البدوي وتلميذه في الجانب القبلي من الجامع. ده الشكل اللي تخليه في دماغك قبل ما تدخل: بتدخل صحن مغطى والضريح في الناحية اللي بتواجهها وإنت بتصلي."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%A8%D8%AF%D9%88%D9%8A",
+            "https://en.wikipedia.org/wiki/Ahmad_al-Badawi_Mosque"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mawlid is the reason the mosque is known outside the Delta. The English page records that the birthday celebration of Ahmad al-Badawi, known as the mawlid or milad, is held every year, and that during it and during Ramadan special sweet candies named after the saint are sold at the entrance of the mosque. That is the one time to avoid if you want the building quiet and the one time to go if you want to see what the shrine means to people.",
+            "ar": "المولد هو سبب إن الجامع معروف بره الدلتا. الصفحة الإنجليزية بتسجل إن احتفال مولد أحمد البدوي، المعروف بالمولد أو الميلاد، بيتعمل كل سنة، وإن فيه وفي رمضان بيتباع عند باب الجامع حلويات مخصوصة متسمية على اسم الولي. ده الوقت اللي تتجنبه لو عايز المبنى هادي، والوقت اللي تروح فيه لو عايز تشوف الضريح معناه إيه عند الناس."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Ahmad_al-Badawi_Mosque",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%A8%D8%AF%D9%88%D9%8A"
+          ]
+        }
       ]
     },
     "eat": [
