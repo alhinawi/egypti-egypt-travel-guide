@@ -4067,39 +4067,93 @@
   },
   "bahariya-oasis": {
     "see": {
-      "en": "Look for these features where current access permits.",
-      "ar": "دور على التفاصيل دي في الأجزاء المتاحة للزيارة.",
+      "en": "A desert depression with a town at its centre, springs in the fields, tombs and temples around the villages, and two deserts on its doorstep. Come for the antiquities, stay for the springs and the rock, and treat the oasis as a place where people live and farm rather than a site you drive through.",
+      "ar": "منخفض صحراوي في نصه مدينة، وعيون في الأراضي الزراعية، ومقابر ومعابد حوالين القرى، وصحراوين على بابه. روح عشان الآثار، واقعد عشان العيون والصخر، وتعامل مع الواحة كمكان ناس عايشة وبتزرع مش موقع بتعدي عليه.",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Bahariya_Oasis",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%A7%D8%AA_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9"
+      ],
       "items": [
         {
           "text": {
-            "en": "The oasis settlement and date-palm landscape.",
-            "ar": "عمران الواحة ومنظر النخيل."
+            "en": "The springs are the reason the oasis is green, and the Arabic page counts them. It records about 400 springs of mineral and sulphur water, warm and cold, in the depression, and the English page records that the valley is surrounded by mountains and has numerous springs. That is the number to hold on to when you see how much of the floor is cultivated: the agriculture is running on water that comes up out of the ground, not on rain, and the annual rainfall on the same pages is a few millimetres.",
+            "ar": "العيون هي سبب إن الواحة خضرا، والصفحة العربية بتعدها. بتسجل حوالي 400 عين مياه معدنية وكبريتية، دافية وباردة، في المنخفض، والصفحة الإنجليزية بتسجل إن الوادي محاط بجبال وفيه عيون كتير. ده الرقم اللي تمسكه وإنت شايف قد إيه من الأرض مزروع: الزراعة ماشية على مية طالعة من الأرض مش على مطر، والمطر السنوي في نفس الصفحتين كام ملليمتر."
           },
           "source_urls": [
-            "https://www.experienceegypt.eg/en/city/25/oasis-de-bahariya"
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%A7%D8%AA_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9",
+            "https://en.wikipedia.org/wiki/Bahariya_Oasis"
           ]
         },
         {
           "text": {
-            "en": "Archaeological sites associated with the Golden Mummies, with actual displays and access checked locally.",
-            "ar": "المواقع الأثرية المرتبطة بالمومياوات الذهبية، مع التأكد محليًا من المعروض وإتاحة الزيارة."
+            "en": "The oasis is a set of villages, not one town, and the distances matter when you plan a day. The English page records El Bawiti as the largest village and the administrative centre, Qasr as its neighbouring twin village, Mandishah and el-Zabu about ten kilometres to the east with el-'Aguz between Bawiti and Mandishah, Harrah as the easternmost village, and El Heiz as the southernmost, about 50 kilometres south of Bawiti, which the page says may not always be counted as part of Bahariya at all.",
+            "ar": "الواحة مجموعة قرى مش مدينة واحدة، والمسافات بتفرق لما تخطط يوم. الصفحة الإنجليزية بتسجل الباويطي أكبر قرية والمركز الإداري، وقصر القرية التوأم المجاورة، ومنديشة والزابو على حوالي عشرة كيلومتر شرق وبينهم العجوز، والحرة أبعد قرية شرق، والحيز أبعد قرية جنوب على حوالي 50 كيلومتر جنوب الباويطي، واللي الصفحة بتقول إنه مش دايمًا بيتحسب من الواحات أصلًا."
           },
           "source_urls": [
-            "https://www.experienceegypt.eg/en/city/25/oasis-de-bahariya"
+            "https://en.wikipedia.org/wiki/Bahariya_Oasis",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%A7%D8%AA_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9"
           ]
         },
         {
           "text": {
-            "en": "Desert landscapes around the oasis only through permitted, guided routes. White and Black Desert trips are separate excursions, not all inside the oasis itself.",
-            "ar": "المناظر الصحراوية حوالين الواحة على مسارات مصرح بيها ومع مرشد. رحلات الصحرا البيضا والسودا رحلات منفصلة، مش كلها جوّه الواحة نفسها."
+            "en": "The Arabic page gives the checklist of monuments to ask about. It lists the 26th Dynasty tombs, the cemetery of the sacred birds, the remains of the Roman triumphal arch, the ruins of the temple of Isis, the ruins of a temple from the era of Alexander the Great, and the Valley of the Golden Mummies. That is six different things in one depression, and no page gives a route between them: ask at El Bawiti what is open on the day and in what condition before you set a plan.",
+            "ar": "الصفحة العربية بتدي قايمة المعالم اللي تسأل عنها. بتعد مقابر الأسرة 26، وجبانة الطيور المقدسة، وبقايا قوس النصر الروماني، وأطلال معبد إيزيس، وأطلال معبد من عصر الإسكندر الأكبر، وجبانة وادي المومياوات الذهبية. دي ست حاجات مختلفة في منخفض واحد، ومفيش صفحة بتدي مسار بينهم: اسأل في الباويطي إيه المفتوح في اليوم وإيه حالته قبل ما تحط خطة."
           },
           "source_urls": [
-            "https://www.experienceegypt.eg/en/city/25/oasis-de-bahariya"
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%A7%D8%AA_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9",
+            "https://en.wikipedia.org/wiki/Bahariya_Oasis"
+          ]
+        },
+        {
+          "text": {
+            "en": "The deserts around the oasis are the other half of the visit, and the tours start here. The English page records that Wahati and foreign guides lead desert adventure tours based out of Bahariya to the surrounding White and Black Deserts, and occasionally to Siwa or the southern oases, and that tourism has grown because of the antiquities and the deserts. Book with a guide who is based in the oasis and knows the track, and ask what the vehicle, the water and the return time are before you agree.",
+            "ar": "الصحراوين اللي حوالين الواحة هما النص التاني من الزيارة، والرحلات بتبدأ من هنا. الصفحة الإنجليزية بتسجل إن مرشدين واحاتيين وأجانب بيعملوا رحلات سفاري صحراوية من الواحات البحرية للصحراوين البيضا والسودا اللي حواليها، وساعات لسيوة أو الواحات الجنوبية، وإن السياحة زادت بسبب الآثار والصحرا. احجز مع مرشد قاعد في الواحة ويعرف الدرب، واسأل عن العربية والمية ووقت الرجوع قبل ما توافق."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bahariya_Oasis",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%A7%D8%AA_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The fossils are in the rock, and one of them is in a museum in Cairo. The English page records that fossils of Spinosaurus, Bahariasaurus, Aegyptosaurus and Paralititan were found in the Bahariya Formation, and its photograph of the first caudal vertebra of Paralititan stromeri is credited to the Egyptian Geological Museum; the Arabic page records that the dinosaur skeleton found in 1912 went to Munich and was destroyed in the war, leaving only photographs and drawings. If you want to see bone rather than strata, that is the museum to ask about, not the oasis floor.",
+            "ar": "الحفريات في الصخر، وواحدة منهم في متحف في القاهرة. الصفحة الإنجليزية بتسجل إن حفريات سبينوصور وبحرياصور وإيجيبتوصور وباراليتيتان اتلاقت في تكوين البحرية، وصورتها لأول فقرة ذيلية من باراليتيتان ستروميري منسوبة للمتحف الجيولوجي المصري؛ والصفحة العربية بتسجل إن هيكل الديناصور اللي اتلاقى سنة 1912 راح ميونخ واتدمر في الحرب، وفضلت صور ورسومات بس. لو عايز تشوف عضم مش طبقات، ده المتحف اللي تسأل فيه، مش أرض الواحة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bahariya_Oasis",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%A7%D8%AA_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The people are called Wahati, and the English page describes who they are and what they play. It records that the Waḥātī are descendants of the oasis's ancient inhabitants, of tribes with links to western Egypt, eastern Libya and the north coast, and of people from the Nile Valley who settled here; that most are Muslims; that traditional music matters, with flutes, drums and the simsimiyya, a harp-like instrument, played at gatherings and especially at weddings; and that the Magaddil dress, named for its striped embroidery, has largely been replaced by floral prints.",
+            "ar": "الناس بيتسموا واحاتية، والصفحة الإنجليزية بتوصف مين هما وبيعزفوا إيه. بتسجل إن الواحاتية من نسل سكان الواحة القدامى، ومن قبائل ليها صلات بغرب مصر وشرق ليبيا والساحل الشمالي، ومن ناس من وادي النيل استقروا هنا؛ وإن أغلبهم مسلمين؛ وإن المزيكا التقليدية مهمة، بالناي والطبول والسمسمية، وهي آلة زي القيثارة، بتتعزف في اللمم وخصوصًا في الأفراح؛ وإن فستان المجدل، المتسمي على تطريزه المخطط، اتحل مكانه في الأغلب فساتين بطبعات زهور."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bahariya_Oasis",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%A7%D8%AA_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "What the oasis grows and what it digs are both visible from the road. The English page gives the main crops as guavas, mangos, dates and olives, and records that agriculture, iron ore mining and tourism are the main economic sectors, with the iron ore industry close to Bahariya providing jobs for many Wahati. Look at the fields as you come in: the green is a narrow band around each spring, and the desert starts again within a few hundred metres.",
+            "ar": "اللي الواحة بتزرعه واللي بتستخرجه الاتنين بيتشافوا من الطريق. الصفحة الإنجليزية بتدي المحاصيل الأساسية: الجوافة والمانجو والبلح والزيتون، وبتسجل إن الزراعة وتعدين خام الحديد والسياحة هي القطاعات الاقتصادية الأساسية، وإن صناعة الحديد قريبة من البحرية وبتوفر شغل لناس كتير من الواحاتية. بص على الأراضي وإنت داخل: الخضرة شريط ضيق حوالين كل عين، والصحرا بتبدأ تاني في كام مية متر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bahariya_Oasis",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%A7%D8%AA_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Where it sits relative to the people who live there, and what to check. Both pages record a population of 32,815 in the census of 2006, and the English page puts the administrative centre at El Bawiti; the Arabic page gives the Cairo-Oasis desert road as the connection to Cairo and Giza. This is a working district with farms, a school system and a hospital, not a camp: access, what is open at each monument and any permits for the desert are local and change, so check the current position before you go.",
+            "ar": "مكانها بالنسبة للناس اللي عايشة فيها، واللي تتأكد منه. الصفحتين بتسجلوا عدد سكان 32,815 في تعداد 2006، والصفحة الإنجليزية بتحط المركز الإداري في الباويطي؛ والصفحة العربية بتدي طريق القاهرة الواحات الصحراوي كوصلة للقاهرة والجيزة. دي منطقة شغالة فيها زراعة ومدارس ومستشفى، مش معسكر: الدخول واللي مفتوح في كل معلم وأي تصاريح للصحرا كلها محلية وبتتغير، فاتأكد من الوضع الحالي قبل ما تروح."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bahariya_Oasis",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%A7%D8%AA_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9"
           ]
         }
-      ],
-      "source_urls": [
-        "https://www.experienceegypt.eg/en/city/25/oasis-de-bahariya"
       ]
     },
     "wear": [
@@ -4114,7 +4168,7 @@
         ]
       }
     ],
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-24",
     "map": {
       "lat": 28.35148889,
       "lon": 28.862375,
@@ -4181,11 +4235,93 @@
       ]
     },
     "history": {
-      "en": "Bahariya is a Western Desert oasis within Giza Governorate, with palm groves, springs and archaeological remains reflecting ancient settlement and agriculture. Its Graeco-Roman discoveries include the Valley of the Golden Mummies. It is a regional destination, not a Cairo day-walk attraction.",
-      "ar": "البحرية واحة في الصحراء الغربية تابعة لمحافظة الجيزة، فيها زراعات نخيل وعيون مية وآثار بتعكس الاستقرار والزراعة من زمان. من اكتشافاتها اليونانية الرومانية وادي المومياوات الذهبية. دي وجهة إقليمية، مش مكان تتمشاله من القاهرة.",
-      "items": [],
+      "en": "Bahariya is a depression in the Western Desert about 370 kilometres from Cairo, in Giza Governorate, with a main town at El Bawiti, around 400 springs, and nearly 2,000 square kilometres of valley floor. It has been lived in since the Neolithic, it was prosperous in the Greco-Roman period, it is where the Valley of the Golden Mummies was found in 1995, and the rock under it holds dinosaurs from around 100 million years ago.",
+      "ar": "الواحات البحرية منخفض في الصحراء الغربية على حوالي 370 كيلومتر من القاهرة، في محافظة الجيزة، ومركزها مدينة الباويطي، وفيها حوالي 400 عين، ومساحة الوادي حوالي 2,000 كيلومتر مربع. مسكونة من العصر الحجري الحديث، وكانت مزدهرة في العصر اليوناني الروماني، وفيها اتلاقت جبانة وادي المومياوات الذهبية سنة 1995، والصخر اللي تحتها فيه ديناصورات من حوالي 100 مليون سنة.",
       "source_urls": [
-        "https://www.experienceegypt.eg/en/city/25/oasis-de-bahariya"
+        "https://en.wikipedia.org/wiki/Bahariya_Oasis",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%A7%D8%AA_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The shape of the place is the first fact, and the two pages measure it differently. The English page gives a roughly oval valley running north-east to south-west, 94 kilometres long, a maximum width of 42 kilometres and an area of about 2,000 square kilometres, about 370 kilometres from Cairo; the Arabic page gives the distance as 365 kilometres south-west of Giza and the depression as more than 2,000 square kilometres. Both are carried; neither is corrected.",
+            "ar": "شكل المكان هو أول حقيقة، والصفحتين بيقيسوه بشكل مختلف. الصفحة الإنجليزية بتدي وادي بيضاوي تقريبًا من الشمال الشرقي للجنوب الغربي، بطول 94 كيلومتر وأقصى عرض 42 كيلومتر ومساحة حوالي 2,000 كيلومتر مربع، وعلى حوالي 370 كيلومتر من القاهرة؛ والصفحة العربية بتدي المسافة 365 كيلومتر جنوب غرب الجيزة والمنخفض أكتر من 2,000 كيلومتر مربع. الاتنين مكتوبين، ومحدش فيهم اتصحح."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bahariya_Oasis",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%A7%D8%AA_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The oasis has had a new name in almost every period, and the English page follows them. It records Djesdjes, first mentioned on a scarab from the Middle Kingdom and used almost alone from the 25th Dynasty; the Northern Oasis, the name of the New Kingdom; Oasis parva, Small Oasis, in Latin from 45 CE; the Second Oasis for Strabo and the Third Oasis for the fifth-century historian Olympiodorus; the Oasis of Oxyrhynchus in Coptic times and the Oasis of Bahnasa after the Islamisation of Egypt; and the modern al-Wahat al-Bahriya, the Northern Oases.",
+            "ar": "الواحة ليها اسم جديد في كل عصر تقريبًا، والصفحة الإنجليزية بتتبعهم. بتسجل دجدجس، اللي اتذكرت أول مرة على جعران من الدولة الوسطى واستخدمت لوحدها من الأسرة 25؛ والواحة الشمالية، اسم الدولة الحديثة؛ وأوازيس بارفا، الواحة الصغيرة، باللاتيني من سنة 45 ميلادية؛ والواحة التانية عند سترابو والتالتة عند المؤرخ أوليمبيودوروس في القرن الخامس؛ وواحة أوكسيرنخوس في العصر القبطي وواحة البهنسا بعد دخول الإسلام مصر؛ والاسم الحديث الواحات البحرية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bahariya_Oasis",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%A7%D8%AA_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "People were here long before the temples. The English page records that the depression has been populated since the Neolithic, though the archaeological evidence is not continuous, and that at El Heiz a prehistoric hunter-gatherer site was found with grindstones, arrowheads, scrapers, chisels and ostrich eggshells; it also records an Old Kingdom settlement at Qarat el-Abyad, excavated by a Czech team led by Miroslav Barta, and Middle Kingdom rock inscriptions at el-Harrah. The Arabic page adds the 26th Dynasty tombs among the oasis's monuments.",
+            "ar": "الناس كانوا هنا قبل المعابد بكتير. الصفحة الإنجليزية بتسجل إن المنخفض مسكون من العصر الحجري الحديث، وإن الأدلة الأثرية مش متصلة، وإنه في الحيز اتلاقى موقع صيادين وجامعين من عصور ما قبل التاريخ فيه أحجار طحن ورؤوس سهام ومكاشط وأزاميل وقشر بيض نعام؛ وبتسجل كمان مستوطنة من الدولة القديمة في قارة الأبيض حفرها فريق تشيكي بقيادة ميروسلاف بارتا، ونقوش صخرية من الدولة الوسطى في الحرة. والصفحة العربية بتضيف مقابر الأسرة 26 لمعالم الواحة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bahariya_Oasis",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%A7%D8%AA_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Greco-Roman period is the oasis's richest layer, and Alexander is in it. The English page records the ruin of a temple dedicated to Ammon by Alexander the Great at Qasr el-Miqisba, at Ain et-Tibniya, and the belief among some Egyptologists that Alexander passed through Bahariya on his way back from the oracle of Ammon at Siwa; the Arabic page lists the remains of a temple of Isis and a temple from the era of Alexander among the monuments. A temple to Ammon in a desert depression is the Siwa route made visible.",
+            "ar": "العصر اليوناني الروماني هو أغنى طبقة في الواحة، والإسكندر جواها. الصفحة الإنجليزية بتسجل أطلال معبد مكرس للإله آمون على إيد الإسكندر الأكبر في قصر المقيسبة عند عين الطبنية، واعتقاد بعض علماء المصريات إن الإسكندر عدّى بالواحات البحرية وهو راجع من وحي آمون في سيوة؛ والصفحة العربية بتعد أطلال معبد إيزيس ومعبد من عصر الإسكندر بين المعالم. معبد لآمون في منخفض صحراوي هو طريق سيوة وقد بقى ظاهر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bahariya_Oasis",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%A7%D8%AA_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Valley of the Golden Mummies is the find the oasis is known for, and the English page gives its sequence. It records that the Greco-Roman necropolis was found in 1995, that excavations began in 1999, and that approximately 34 tombs have been excavated from the area; the Arabic page lists the cemetery among the oasis's monuments without the numbers. Note what the page does not say: it does not claim a total number of mummies in the ground, only what has been dug.",
+            "ar": "وادي المومياوات الذهبية هو الكشف اللي الواحة معروفة بيه، والصفحة الإنجليزية بتدي تسلسله. بتسجل إن جبانة العصر اليوناني الروماني اتلاقت سنة 1995، وإن الحفائر بدأت سنة 1999، وإن حوالي 34 مقبرة اتحفرت في المنطقة؛ والصفحة العربية بتعد الجبانة بين معالم الواحة من غير الأرقام. خد بالك من اللي الصفحة مش بتقوله: مش بتدعي رقم كلي للمومياوات اللي في الأرض، بس اللي اتحفر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bahariya_Oasis",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%A7%D8%AA_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The twentieth century arrived by rail and then by road. The English page records that the Baharia Military Railway was built during the First World War to give access to the oasis, and that an asphalt road connecting Bahariya to Cairo was finished in the early seventies, bringing electricity, cars, television and phone lines, and that the spread of people and ideas between the oasis and Cairo increased dramatically afterwards, with the Wahati dialect shifting under the influence of the Cairo speech heard on television and in music. That is the shortest honest history of modern Bahariya.",
+            "ar": "القرن العشرين وصل بالسكة وبعدها بالطريق. الصفحة الإنجليزية بتسجل إن سكة حديد البحرية العسكرية اتبنت في الحرب العالمية الأولى عشان توصل للواحة، وإن طريق أسفلت بين الواحات والقاهرة خلص في أول السبعينات، وجاب كهربا وعربيات وتليفزيون وتليفونات، وإن حركة الناس والأفكار بين الواحة والقاهرة زادت بشكل كبير بعد كده، ولهجة الواحات اتغيرت تحت تأثير كلام القاهرة اللي بيتسمع في التليفزيون والمزيكا. دي أقصر حكاية أمينة للواحات الحديثة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bahariya_Oasis",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%A7%D8%AA_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The digging has not stopped, and the recent finds are dated. The English page records a Roman-era female mummy unearthed at el-Harrah in the spring of 2010 with clay and glass vessels, coins, anthropoid masks and 14 Greco-Roman tombs; 19 structures and a church carved into the bedrock from the fifth century CE, decorated with Greek inscriptions, found in 2019; a complex with the ruins of three churches and monks' cells from the fifth century, found in 2021; and three tombs of different traditions at the Sheikh Sobi necropolis in August 2026, one of them a Late Period communal tomb with five mummies in limestone coffins.",
+            "ar": "الحفر مكمل، والكشوف الأخيرة متأرخة. الصفحة الإنجليزية بتسجل مومياء أنثى من العصر الروماني اتكشفت في الحرة في ربيع 2010 ومعاها أواني طين وزجاج وعملات وأقنعة وأنابيب و14 مقبرة يونانية رومانية؛ و19 مبنى وكنيسة محفورة في الصخر من القرن الخامس الميلادي مزينة بنقوش يونانية اتلاقوا سنة 2019؛ ومجموعة فيها أطلال تلات كنائس وقلايات رهبان من القرن الخامس اتلاقت سنة 2021؛ وتلات مقابر بتقاليد مختلفة في جبانة الشيخ سوبي في أغسطس 2026، واحدة منهم مقبرة جماعية من العصر المتأخر فيها خمس مومياوات في توابيت حجر جيري."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bahariya_Oasis",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%A7%D8%AA_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The dinosaurs under the oasis are older than everything else on this page. The English page records that fossils of Tameryraptor, Spinosaurus, Bahariasaurus, named for Bahariya, Aegyptosaurus and Paralititan have been found in the Bahariya Formation, whose rock layers date to the Cenomanian stage of the Late Cretaceous, around 100 to 95 million years ago, when north Africa bordered the Tethys Sea and the region was a mangrove coast of tidal flats and waterways; the Arabic page records that a dinosaur skeleton found in Bahariya in 1912 was kept in Munich and destroyed in the Second World War.",
+            "ar": "الديناصورات اللي تحت الواحة أقدم من كل حاجة تانية على الصفحة دي. الصفحة الإنجليزية بتسجل إن حفريات تاميري رابتور وسبينوصور وبحرياصور، المتسمي على البحرية، وإيجيبتوصور وباراليتيتان اتلاقت في تكوين البحرية، وطبقاته بترجع لمرحلة السينومانيان في العصر الطباشيري المتأخر، حوالي 100 لحد 95 مليون سنة، لما شمال أفريقيا كانت على حدود بحر تيثس والمنطقة كانت ساحل مانجروف فيه سهول مدية ومجاري مية؛ والصفحة العربية بتسجل إن هيكل ديناصور اتلاقى في البحرية سنة 1912 واتحفظ في ميونخ واتدمر في الحرب العالمية التانية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Bahariya_Oasis",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%A7%D8%AA_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9"
+          ]
+        }
       ]
     },
     "nearby": {
