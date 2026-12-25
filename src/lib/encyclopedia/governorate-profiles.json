@@ -161,7 +161,7 @@
       ]
     },
     "climate_by_month": {
-      "station_file": "CairoAP_62366.csv",
+      "station_file": "Cairo AP_62366.csv",
       "normal_period": "1991-2020",
       "coverage_note": {
         "en": "For long walks and monuments, favor the cooler months. Summer afternoons are hot; winter evenings need a layer.",
@@ -258,7 +258,7 @@
         "en": "Primary WMO/NOAA station climate normals",
         "ar": "متوسطات محطة أرصاد من بيانات WMO/NOAA الأولية"
       },
-      "reference_location": "CairoAP_62366"
+      "reference_location": "Cairo AP_62366"
     },
     "food_specialties": [
       {
@@ -694,7 +694,7 @@
       ]
     },
     "climate_by_month": {
-      "station_file": "CairoAP_62366.csv",
+      "station_file": "Cairo AP_62366.csv",
       "normal_period": "1991-2020",
       "coverage_note": {
         "en": "Cooler months suit exposed archaeological sites. Cairo Airport normals are a nearby urban proxy, not climate data for remote Bahariya.",
@@ -791,7 +791,7 @@
         "en": "Primary WMO/NOAA station climate normals",
         "ar": "متوسطات محطة أرصاد من بيانات WMO/NOAA الأولية"
       },
-      "reference_location": "CairoAP_62366"
+      "reference_location": "Cairo AP_62366"
     },
     "food_specialties": [
       {
@@ -1221,7 +1221,7 @@
       ]
     },
     "climate_by_month": {
-      "station_file": "AlexandriaNouzha_62318.csv",
+      "station_file": "Alexandria Nouzha_62318.csv",
       "normal_period": "1991-2020",
       "coverage_note": {
         "en": "Spring and early autumn balance outdoor sightseeing with milder temperatures. Summer suits a beach-focused visit; winter brings appreciable rain.",
@@ -1318,7 +1318,7 @@
         "en": "Primary WMO/NOAA station climate normals",
         "ar": "متوسطات محطة أرصاد من بيانات WMO/NOAA الأولية"
       },
-      "reference_location": "AlexandriaNouzha_62318"
+      "reference_location": "Alexandria Nouzha_62318"
     },
     "food_specialties": [
       {
@@ -2872,7 +2872,7 @@
       ]
     },
     "climate_by_month": {
-      "station_file": "HurghadaAP_62463.csv",
+      "station_file": "Hurghada AP_62463.csv",
       "normal_period": "1991-2020",
       "coverage_note": {
         "en": "Spring and autumn avoid the most intense summer heat. Coastal water and wind conditions matter separately; these air-temperature normals do not establish diving conditions.",
@@ -2969,7 +2969,7 @@
         "en": "Primary WMO/NOAA station climate normals",
         "ar": "متوسطات محطة أرصاد من بيانات WMO/NOAA الأولية"
       },
-      "reference_location": "HurghadaAP_62463"
+      "reference_location": "Hurghada AP_62463"
     },
     "food_specialties": [
       {
@@ -3413,7 +3413,7 @@
       ]
     },
     "climate_by_month": {
-      "station_file": "SharmElSheikhAP_62460.csv",
+      "station_file": "Sharm El Sheikh AP_62460.csv",
       "normal_period": "1991-2020",
       "coverage_note": {
         "en": "Spring and autumn are practical coastal defaults. Sharm airport normals must not be used for Saint Catherine's high mountains, where winter can be much colder.",
@@ -3510,7 +3510,7 @@
         "en": "Primary WMO/NOAA station climate normals",
         "ar": "متوسطات محطة أرصاد من بيانات WMO/NOAA الأولية"
       },
-      "reference_location": "SharmElSheikhAP_62460"
+      "reference_location": "Sharm El Sheikh AP_62460"
     },
     "food_specialties": [
       {
@@ -8181,7 +8181,7 @@
       ]
     },
     "climate_by_month": {
-      "station_file": "PortSaidElgamil_62332.csv",
+      "station_file": "Port Said Elgamil_62332.csv",
       "normal_period": "1991-2020",
       "quality": "primary_wmo_normals",
       "source_url": "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/PortSaidElgamil_62332.csv",
@@ -8267,7 +8267,7 @@
         "en": "Primary WMO/NOAA station climate normals",
         "ar": "متوسطات محطة أرصاد من بيانات WMO/NOAA الأولية"
       },
-      "reference_location": "PortSaidElgamil_62332"
+      "reference_location": "Port Said Elgamil_62332"
     },
     "food_specialties": [
       {
@@ -13908,7 +13908,7 @@
       ]
     },
     "climate_by_month": {
-      "station_file": "MersaMatruh_62306.csv",
+      "station_file": "Mersa Matruh_62306.csv",
       "normal_period": "1991-2020",
       "quality": "primary_wmo_normals",
       "source_url": "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/MersaMatruh_62306.csv",
@@ -13994,7 +13994,7 @@
         "en": "Primary WMO/NOAA station climate normals",
         "ar": "متوسطات محطة أرصاد من بيانات WMO/NOAA الأولية"
       },
-      "reference_location": "MersaMatruh_62306"
+      "reference_location": "Mersa Matruh_62306"
     },
     "food_specialties": [
       {
