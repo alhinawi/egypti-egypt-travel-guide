@@ -25,20 +25,18 @@ test('a full-size photo still advertises all three widths',()=>{
   assert.ok(srcSet.includes('-1400.webp')||srcSet.includes('.webp 1400w'));
 });
 
-test('every capped base really has a byte-identical 1400 variant on disk',()=>{
+test('a capped base ships no 1400 file at all',()=>{
   for(const base of Object.keys(cappedMap)){
-    const small='public/photos/places/'+base+'-780.webp';
-    const large='public/photos/places/'+base+'-1400.webp';
-    if(!existsSync(small)||!existsSync(large))continue;
-    assert.equal(statSync(small).size,statSync(large).size,base+' 1400 variant is not a copy of the 780 one');
+    assert.ok(!existsSync('public/photos/places/'+base+'-1400.webp'),base+' still ships a 1400 copy');
+    assert.ok(existsSync('public/photos/places/'+base+'-780.webp'),base+' lost its 780 file');
   }
 });
 
 test('the cap map is generated from the files and stays in step with them',()=>{
-  const onDisk:Record<string,number>={};
-  for(const base of Object.keys(cappedMap)){
-    const large='public/photos/places/'+base+'-1400.webp';
-    if(existsSync(large))onDisk[base]=780;
+  for(const [base,width] of Object.entries(cappedMap)){
+    assert.equal(width,780);
+    const small=existsSync('public/photos/places/'+base+'-780.webp');
+    const large=existsSync('public/photos/places/'+base+'-1400.webp');
+    assert.ok(!(small&&large),base+' still ships both a 780 and a 1400 file');
   }
-  assert.deepEqual(Object.keys(onDisk).sort(),Object.keys(cappedMap).sort());
 });
