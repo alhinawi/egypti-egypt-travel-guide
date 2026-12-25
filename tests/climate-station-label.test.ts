@@ -37,9 +37,9 @@ test('no station line prints a run-together camel-case name',()=>{
 
 test('stationLabel spaces a known station and a raw code the same way',()=>{
   assert.equal(stationLabel('AlexandriaNouzha'),'Alexandria Nouzha');
-  assert.equal(stationLabel('SharmElSheikhAP'),'Sharm El Sheikh AP');
+  assert.equal(stationLabel('SharmElSheikhAP'),'Sharm El Sheikh Airport');
   assert.equal(stationLabel('PortSaidElgamil'),'Port Said Elgamil');
-  assert.equal(stationLabel('SomewhereNewAP'),'Somewhere New AP');
+  assert.equal(stationLabel('SomewhereNewAP'),'Somewhere New Airport');
   assert.equal(stationLabel(undefined),'');
 });
 
@@ -47,6 +47,6 @@ test('hasCamelRun catches the shape that shipped and passes clean text',()=>{
   assert.ok(hasCamelRun('بيانات محطة AlexandriaNouzha على مستوى المنطقة'));
   assert.ok(hasCamelRun('Regional HurghadaAP station data'));
   assert.ok(!hasCamelRun('بيانات محطة Alexandria Nouzha على مستوى المنطقة'));
-  assert.ok(!hasCamelRun('Regional Hurghada AP station data'));
+  assert.ok(!hasCamelRun('Regional Hurghada Airport station data'));
   assert.ok(!hasCamelRun('Climate normals 1991-2020'));
 });

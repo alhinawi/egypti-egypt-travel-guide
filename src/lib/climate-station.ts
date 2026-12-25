@@ -1,10 +1,10 @@
 const KNOWN:Record<string,string>={
   AlexandriaNouzha:'Alexandria Nouzha',
-  CairoAP:'Cairo AP',
-  HurghadaAP:'Hurghada AP',
+  CairoAP:'Cairo Airport',
+  HurghadaAP:'Hurghada Airport',
   MersaMatruh:'Mersa Matruh',
   PortSaidElgamil:'Port Said Elgamil',
-  SharmElSheikhAP:'Sharm El Sheikh AP',
+  SharmElSheikhAP:'Sharm El Sheikh Airport',
 };
 
 export function stationLabel(raw?:string|null):string{
@@ -15,6 +15,7 @@ export function stationLabel(raw?:string|null):string{
     .replace(/([a-z])([A-Z])/g,'$1 $2')
     .replace(/([A-Z]{2,})([A-Z][a-z])/g,'$1 $2')
     .replace(/\s+/g,' ')
+    .replace(/\bAP\b/g,'Airport')
     .trim();
   return spaced;
 }
