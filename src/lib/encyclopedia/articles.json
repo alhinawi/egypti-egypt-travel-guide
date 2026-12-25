@@ -39658,47 +39658,183 @@
   },
   "al-azhar-park": {
     "history": {
-      "en": "Opened to the public in 2005, Al-Azhar Park transformed the Darassa rubble mound into landscaped public space through the Aga Khan Trust for Culture. The project also helped uncover the historic city wall and supported renewal in neighboring Darb al-Ahmar.",
-      "ar": "حديقة الأزهر اتفتحت للجمهور سنة 2005، وحوّلت تلال مخلفات الدراسة لمساحة خضرا بتنسيق حدائق من خلال مؤسسة الآغا خان للثقافة. المشروع ساعد كمان في كشف سور المدينة التاريخي وتجديد الدرب الأحمر المجاور.",
-      "items": [],
+      "en": "Al-Azhar Park is a 30-hectare public garden on the Darassa Hills at the edge of Historic Cairo, opened in 2005 on ground that had been a rubbish dump for centuries. It was an Aga Khan Trust for Culture project that went far past landscaping: it dug out a lost stretch of the Ayyubid wall, restored mosques and a school in the neighbourhood beside it, and turned a hill of fill into the only large green space in this part of the city.",
+      "ar": "حديقة الأزهر جنينة عامة على 30 هكتار على تلال الدراسة على حدود القاهرة التاريخية، اتفتحت سنة 2005 على أرض كانت مقلب زبالة لقرون. المشروع بتاع صندوق الآغا خان للثقافة وطلع أكبر من تنسيق حديقة: طلّع جزء ضايع من سور صلاح الدين الأيوبي، ورمم جواكع ومدرسة في الحي اللي جنبها، وحوّل تلة ردم لأكبر مساحة خضرا في الناحية دي من المدينة.",
       "source_urls": [
-        "https://azharpark.com/"
-      ]
-    },
-    "see": {
-      "en": "Look for these features where current access permits.",
-      "ar": "دور على التفاصيل دي في الأجزاء المتاحة للزيارة.",
+        "https://en.wikipedia.org/wiki/Al-Azhar_Park",
+        "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+      ],
       "items": [
         {
           "text": {
-            "en": "Formal garden axes, fountains and the lake.",
-            "ar": "محاور الحدائق المنتظمة والنافورات والبحيرة."
+            "en": "The park is a modern public garden, not a historic one, and both pages say when it opened. The English page gives it as created in May 2005, on 30 hectares, in the al-Darb al-Ahmar district of Historic Cairo; the Arabic page says it opened to visitors in 2005 and that building it took more than 7 years. That is the frame for everything else here: a twenty-first-century project standing on ground with a very old history underneath.",
+            "ar": "الحديقة جنينة عامة حديثة، مش تاريخية، والصفحتين بيقولوا امتى اتفتحت. الصفحة الإنجليزية بتديها متعملة في مايو 2005، على 30 هكتار، في حي الدرب الأحمر في القاهرة التاريخية؛ والصفحة العربية بتقول إنها اتفتحت للزوار سنة 2005 وإن بنائها خد أكتر من 7 سنين. ده الإطار لكل حاجة تانية هنا: مشروع من القرن الحادي والعشرين قايم على أرض تحتها تاريخ قديم جدًا."
           },
           "source_urls": [
-            "https://azharpark.com/"
+            "https://en.wikipedia.org/wiki/Al-Azhar_Park",
+            "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
           ]
         },
         {
           "text": {
-            "en": "Elevated views toward Historic Cairo and the Citadel.",
-            "ar": "الإطلالات العالية على القاهرة التاريخية والقلعة."
+            "en": "Before the park, the site was the city's dump, and the numbers are the story. The English page records that it was used as a landfill for debris from redevelopment, that the practice intensified in the 16th century under the Mamluk Sultanate, and that by the late 20th century the fill was 40 metres deep in some parts, too unstable to build on and too expensive to clear; the Arabic page says the ground had been a rubbish dump for more than a thousand years. Every lawn you sit on is on top of that.",
+            "ar": "قبل الحديقة، الموقع كان مقلب المدينة، والأرقام هي الحكاية. الصفحة الإنجليزية بتسجل إنه كان مستخدم كمقلب لمخلفات إعادة البناء، وإن الحكاية زادت في القرن 16 في عهد المماليك، وإنه بحلول آخر القرن 20 كان الردم بعمق 40 متر في بعض الأجزاء، وغير ثابت كفاية للبناء عليه وغالي جدًا في شيله؛ والصفحة العربية بتقول إن الأرض كانت مقلب زبالة أكتر من ألف سنة. كل نجيلة بتقعد عليها فوق ده."
           },
           "source_urls": [
-            "https://azharpark.com/"
+            "https://en.wikipedia.org/wiki/Al-Azhar_Park",
+            "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
           ]
         },
         {
           "text": {
-            "en": "Views of the restored Ayyubid wall, with access depending on the current route.",
-            "ar": "مشاهد السور الأيوبي المرمم، وإتاحة الدخول حسب المسار الحالي."
+            "en": "The park began as a gift with a date on it. The English page records that in 1984 Aga Khan IV decided to donate a park to Cairo after a conference organised by the Aga Khan Award for Architecture called The Expanding Metropolis: Coping with the Urban Growth of Cairo, and that the Darassa Hills were chosen for their closeness to the historic districts; the Arabic page gives the same 1984 announcement year. 21 years passed between the announcement and the opening, which is the honest measure of how much work the ground needed.",
+            "ar": "الحديقة بدأت كهدية عليها تاريخ. الصفحة الإنجليزية بتسجل إنه في 1984 قرر الآغا خان الرابع يهدي القاهرة جنينة بعد مؤتمر نظمته جائزة الآغا خان للعمارة اسمه المدينة المتوسعة: التعامل مع النمو العمراني للقاهرة، وإن تلال الدراسة اتاختارت لقربها من الأحياء التاريخية؛ والصفحة العربية بتدي نفس سنة الإعلان 1984. عدّى 21 سنة بين الإعلان والافتتاح، وده المقياس الأمين لحجم الشغل اللي الأرض كانت محتاجاه."
           },
           "source_urls": [
-            "https://azharpark.com/"
+            "https://en.wikipedia.org/wiki/Al-Azhar_Park",
+            "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "Clearing the site meant moving what was on it. The English page records that the existing occupants were relocated in the late eighties, including a police horse compound, and that the General Organization for Greater Cairo Water Supply then took over the site to build water tanks funded by the United States Agency for International Development. So the hill was cleared for water infrastructure before it was a garden, and the tanks are still part of what the park is built around.",
+            "ar": "تنضيف الموقع كان معناه تنقل اللي عليه. الصفحة الإنجليزية بتسجل إن اللي كانوا قاعدين على الأرض اتنقلوا في آخر التمانينات، ومنهم حوش خيول بوليس، وإن الهيئة العامة لمياه الشرب بالقاهرة الكبرى بعدها خدت الموقع لبناء خزانات مية بتمويل من الوكالة الأمريكية للتنمية الدولية. يعني التلة اتنضفت عشان بنية تحتية للمية قبل ما تبقى جنينة، والخزانات لسه جزء من اللي الحديقة اتبنت حواليه."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Azhar_Park",
+            "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The engineering is the part nobody photographs. The English page records that earthworks and grading began in 1997 while design continued, that the existing fill was unstable under load or when it absorbed water, that more than 1,000,000 cubic metres of fill were removed, and that replacement soil and a water-impervious clay layer were inserted, with older fill isolated from the irrigated and planted areas by similar barriers. A garden on a dump is a drainage and settlement problem before it is a landscape.",
+            "ar": "الهندسة هي الجزء اللي محدش بيصوره. الصفحة الإنجليزية بتسجل إن أعمال الحفر والتسوية بدأت سنة 1997 والتصميم لسه ماشي، وإن الردم الموجود كان غير ثابت تحت الحمل أو لما بيشرب مية، وإن أكتر من مليون متر مكعب ردم اتشالوا، وإن تربة بديلة وطبقة طفلة مناعة للمية اتحطوا، والردم القديم اتعزل عن المناطق المزروعة والمرتوية بحواجز شبهها. جنينة على مقلب مشكلة صرف وهبوط قبل ما تبقى منظر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Azhar_Park",
+            "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "Halfway through, the government added three cisterns and the design changed. The English page records that the government introduced the requirement at the midpoint to improve the supply of drinking water to Cairo, that works had to be interrupted and the design revised to fit three water tanks into the terrain, and that the layout was then redone around the hills and the tanks, divided into five sections by slope, leaving two hills. That is why the park's shape looks more geological than geometric.",
+            "ar": "في نص الطريق، الحكومة ضافت تلات خزانات والتصميم اتغير. الصفحة الإنجليزية بتسجل إن الحكومة حطت الشرط في نص المشروع لتحسين إمداد القاهرة بمية الشرب، وإن الشغل اتوقف والتصميم اتراجع عشان يدخل تلات خزانات في الطبيعة، وإن التخطيط اتعمل من جديد حوالين التلال والخزانات، واتقسم خمس أجزاء حسب الميل، وفضل تلين. وده سبب إن شكل الحديقة بيبان جيولوجي أكتر ما هو هندسي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Azhar_Park",
+            "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "Under the rubbish was a wall nobody had seen for centuries. The English page records that while the excavation was still going on, a stretch of the Ayyubid wall was uncovered 15 metres deep and 1.5 kilometres long, with round-fronted towers and curtain walls, and that it quickly became inseparable from the park project; it also records the deterioration the stone showed after being buried, flaking and disaggregation. A park that was supposed to sit beside history found the history under its own site.",
+            "ar": "تحت الزبالة كان فيه سور محدش شافه لقرون. الصفحة الإنجليزية بتسجل إنه وبينما الحفر لسه ماشي، اتكشف جزء من السور الأيوبي بعمق 15 متر وطول 1.5 كيلومتر، بأبراج دائرية الوش وستائر، وإنه بسرعة بقى جزء ما ينفصلش عن مشروع الحديقة؛ وبتسجل كمان التلف اللي ظهر على الحجر بعد الدفن، تقشير وتحلل. جنينة كان المفروض تقعد جنب التاريخ لقت التاريخ تحت أرضها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Azhar_Park",
+            "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The project was never only a park. The English page lists what came with it: the archaeology of the 12th-century Ayyubid wall, rehabilitation of the 14th-century Umm Sultan Shaban Mosque, the 13th-century Khayrbek complex and the Darb Shoughlan School, and quality-of-life work in the neighbourhood that needed training, area rehabilitation and support in health and education. Judge the park as the visible end of a programme that also repaired the district around it.",
+            "ar": "المشروع عمره ما كان جنينة بس. الصفحة الإنجليزية بتعد اللي جيه معاها: حفائر السور الأيوبي من القرن 12، وترميم جامع أم السلطان شعبان من القرن 14، ومجموعة خايربك من القرن 13، ومدرسة درب شغلان، وشغل على جودة الحياة في الحي احتاج تدريب وتأهيل للمنطقة ودعم في الصحة والتعليم. احكم على الحديقة كآخر جزء ظاهر من برنامج صلّح الحي اللي حواليها كمان."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Azhar_Park",
+            "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
           ]
         }
-      ],
+      ]
+    },
+    "see": {
+      "en": "A park on a hill above Historic Cairo with orchards, shaded sitting alcoves, water channels and a view of the Citadel, built on ground that was a dump and next to a wall that had been buried for centuries. Walk the length of the Ayyubid wall first, then sit somewhere high and look at the city it was built for.",
+      "ar": "جنينة على تلة فوق القاهرة التاريخية، فيها بساتين وأماكن قعدة مظللة ومجاري مية ومنظر للقلعة، اتبنت على أرض كانت مقلب وجنب سور كان مدفون لقرون. امشي طول السور الأيوبي الأول، وبعدها اقعد في مكان عالي وبص على المدينة اللي اتبنت عشانها.",
       "source_urls": [
-        "https://azharpark.com/"
+        "https://en.wikipedia.org/wiki/Al-Azhar_Park",
+        "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The design is deliberately traditional, and the English page lists the pieces. It records that the designers insisted on traditional Islamic landscape traditions in the planting and the layout, and names the bustan-like orchard spaces, the shaded sitting areas known as takhtaboush, the Fatimid archways used in the park buildings, and Persian and Timurid elements in the water channels and fountains. Look for those four things in the first ten minutes and the park stops looking like a lawn with trees.",
+            "ar": "التصميم متعمد إنه تقليدي، والصفحة الإنجليزية بتعد القطع. بتسجل إن المصممين أصروا على تقاليد تنسيق الحدائق الإسلامية في الزرع والتخطيط، وبتسمي مساحات البساتين، وأماكن القعدة المظللة المعروفة بالتكتبوش، والعقود الفاطمية في مباني الحديقة، وعناصر فارسية وتيمورية في مجاري المية والنوافير. دور على الأربع حاجات دي في أول عشر دقايق والحديقة بتبطّل تبان نجيلة وشجر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Azhar_Park",
+            "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The setting explains the views. The English page records that the park sits on the Darassa Hills, a 31-hectare area less than 4 kilometres from the Nile with a north-south stretch of hills, bounded west by the Ayyubid wall, east by cemeteries, with the Cairo Citadel to the south; the Arabic page gives the park's elevation as 62 metres. That is why the Muhammad Ali Mosque appears over your shoulder from the high ground, and why the walk back down is steeper than the walk up.",
+            "ar": "الموقع بيفسر المناظر. الصفحة الإنجليزية بتسجل إن الحديقة على تلال الدراسة، مساحة 31 هكتار على أقل من 4 كيلومتر من النيل، وفيها امتداد تلال من الشمال للجنوب، محدودة من الغرب بالسور الأيوبي ومن الشرق بالجبانات، والقلعة في الجنوب؛ والصفحة العربية بتدي ارتفاع الحديقة 62 متر. وده سبب إن جامع محمد علي بيبان على كتفك من الأرض العالية، وإن نزلة الرجوع أشد من الطلعة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Azhar_Park",
+            "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Ayyubid wall is the part of the park that is older than everything around it. The English page records that the wall was uncovered 15 metres deep and 1.5 kilometres long, with round-fronted towers and curtain walls, and that the excavated stretch includes the Bab al-Barqiyya gate. Walk the eastern face where the wall stands and read the towers as repeats in one piece of construction rather than a set of separate buildings.",
+            "ar": "السور الأيوبي هو الجزء اللي في الحديقة اللي أقدم من كل حاجة حواليها. الصفحة الإنجليزية بتسجل إن السور اتكشف بعمق 15 متر وطول 1.5 كيلومتر، بأبراج دائرية الوش وستائر، وإن الجزء المحفور فيه بوابة باب البرقية. امشي الوش الشرقي اللي السور واقف فيه واقرا الأبراج كتكرار في بناء واحد مش كمجموعة مباني منفصلة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Azhar_Park",
+            "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The park has two hills and five sections, and the shape is not a design whim. The English page records that the revised layout was divided into five sections according to slope, leaving two hills, because the ground had to work around the water tanks and the terrain. Walk from the low side to the high side once and you can feel where each section starts; the planting changes with the slope, not with a path.",
+            "ar": "الحديقة فيها تلين وخمس أقسام، والشكل مش مزاج تصميم. الصفحة الإنجليزية بتسجل إن التخطيط المعدل اتقسم خمس أقسام حسب الميل، وفضل تلين، لأن الأرض كان لازم تلف حوالين خزانات المية والطبيعة. امشي من الناحية الواطية للناحية العالية مرة وهتحس كل قسم بيبدأ فين؛ الزرع بيتغير مع الميل مش مع الممشى."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Azhar_Park",
+            "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The northern end was planned as a square with a museum, and the English page describes it as still under development. It records an Urban Plaza with underground parking, shops and cultural facilities, built with the Supreme Council of Antiquities, and a Museum of Historic Cairo with 4,000 square metres of exhibition space over two floors and 1,000 pieces expected. That description has been on the page for a while: treat the museum as planned and ask on the ground whether it has opened.",
+            "ar": "الناحية الشمالية كانت مخططة ميدان ومتحف، والصفحة الإنجليزية بتوصفها إنها لسه تحت التطوير. بتسجل ميدان حضري بباركينج تحت الأرض ودكاكين ومرافق ثقافية، اتبنى مع المجلس الأعلى للآثار، ومتحف للقاهرة التاريخية على 4,000 متر مربع عرض في دورين و1,000 قطعة متوقعة. الوصف ده قاعد على الصفحة من فترة: خد المتحف كخطة واسأل على الأرض إذا كان اتفتح."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Azhar_Park",
+            "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "The park has restaurants, and the view is the reason to sit in one. Both pages use a photograph taken from Studio Masr looking at the Mosque of Muhammad Ali, and the Arabic page labels it the same way. A table here is not an admission: you can walk the gardens and skip the restaurants, or sit for an hour and watch the Citadel change colour, which is what most people come for in the late afternoon.",
+            "ar": "الحديقة فيها مطاعم، والمنظر هو سبب القعدة في واحد منها. الصفحتين بيستخدموا صورة متصورة من مطعم ستوديو مصر بتبص على جامع محمد علي، والصفحة العربية بتسميها بنفس الطريقة. الترابيزة هنا مش تذكرة متحف: تقدر تمشي الجناين وتسيب المطاعم، أو تقعد ساعة وتشوف القلعة بتتغير لونها، وده اللي أغلب الناس بتيجي عشانه في آخر النهار."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Azhar_Park",
+            "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "It is a park with prizes, and the prizes are worth knowing because they are about being public. The English page records that it is listed among the 60 great public spaces of the world by Project for Public Spaces, and that it won a Travel + Leisure Global Vision Innovation Award in 2005; the Arabic page records the same listing. A park judged as a public space is judged on who uses it, not only on how it looks.",
+            "ar": "دي جنينة ليها جوايز، والجوايز تستاهل تعرفها لأنها عن كونها عامة. الصفحة الإنجليزية بتسجل إنها مدرجة في 60 مكان عام عظيم في العالم عند منظمة مشروع الأماكن العامة، وإنها خدت جايزة الرؤية العالمية للابتكار من مجلة ترافل آند ليجر سنة 2005؛ والصفحة العربية بتسجل نفس الإدراج. الجنينة اللي بتتحكم كمساحة عامة بتتحكم على مين بيستخدمها، مش على شكلها بس."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Azhar_Park",
+            "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+          ]
+        },
+        {
+          "text": {
+            "en": "Where it sits relative to the city people live in, and what to check. The park is in al-Darb al-Ahmar, a dense living district of Historic Cairo, and it is the green edge of that district rather than a separate attraction: people walk in from the neighbourhood side as well as arriving by car. Entry, opening hours and any charges are the operator's and change; check the current position before you go rather than relying on a published schedule.",
+            "ar": "مكانها بالنسبة للمدينة اللي الناس عايشة فيها، واللي تتأكد منه. الحديقة في الدرب الأحمر، حي سكني كثيف في القاهرة التاريخية، وهي الحافة الخضرا للحي ده مش مكان منفصل: الناس بتدخل من ناحية الحي زي ما بتيجي بالعربية. الدخول والمواعيد وأي رسوم عند المشغل وبتتغير؛ اتأكد من الوضع الحالي قبل ما تروح بدل ما تعتمد على جدول منشور."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Al-Azhar_Park",
+            "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -39994,7 +40130,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-11-18",
+    "reviewedAt": "2026-12-24",
     "photos": {
       "cairo-food-koshary": {
         "file": "cairo-food-koshary",
