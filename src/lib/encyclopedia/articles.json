@@ -16507,6 +16507,16 @@
           "source_urls": [
             "https://www.experienceegypt.eg/en/city/23/hurghada"
           ]
+        },
+        {
+          "text": {
+            "en": "The market quarter sits in a town that was a fishing village: Wikipedia records Ababda fishermen settling the harbour area in the late 19th century and the city being officially established in 1905, and the tourism guide still describes Hurghada as a former Bedouin fishing village. That is the layer under the resort strip, and it is the one the market keeps.",
+            "ar": "حي الأسواق قاعد في بلد كانت قرية صيادين: ويكيبيديا بتسجل إن صيادين من العبابدة سكنوا منطقة الميناء في آخر القرن 19 وإن المدينة اتأسست رسميًا سنة 1905، ودليل السياحة لسه بيوصف الغردقة كقرية صيادين بدو سابقة. دي الطبقة اللي تحت شريط المنتجعات، وهي اللي السوق محافظ عليها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hurghada",
+            "https://www.experienceegypt.eg/en/city/23/hurghada"
+          ]
         }
       ]
     },
@@ -22646,8 +22656,8 @@
         },
         {
           "name": {
-            "ar": "قاعات المتحف: اقرا الصورة قبل ما تعتبرها أثر",
-            "en": "Museum displays: read the image as well as the history"
+            "en": "Museum displays: the image as well as the history",
+            "ar": "قاعات المتحف: الصورة زي الأثر"
           },
           "text": {
             "ar": "الوصف الرسمي بيفرّق بين الدار التاريخية وصالة للتماثيل واللوحات، ومعرض للفنون والأنشطة الثقافية. اللوحات والتماثيل بتحكي أحداث الحملة وأسر الملك. صورة القاعة هنا من 2008 برضه، فترتيب المعروضات والقطع الموجودة دلوقتي محتاج تأكيد من المتحف.",
@@ -49107,8 +49117,8 @@
         },
         {
           "name": {
-            "ar": "فرّق بين البحيرة ومحمية أشتوم الجميل",
-            "en": "Distinguish the lake from Ashtum El Gamil Protected Area"
+            "en": "The lake and the protected area",
+            "ar": "البحيرة والمحمية"
           },
           "text": {
             "ar": "هيئة شؤون البيئة بتسجل محمية أشتوم الجميل وجزيرة تنيس تحت محافظة بورسعيد، وخطة إدارتها بتحط المحمية في الجزء الشمالي الشرقي من بحيرة المنزلة، وويكيبيديا بتحط البحيرة نفسها على الدلتا جنب بورسعيد وعلى مسافة قصيرة من أطلال تانيس. ذكر الدقهلية هنا بيعرّف بالبحيرة الأوسع؛ مش معناه إن البحيرة كلها محمية واحدة ولا إن كل مدخل فيها في الدقهلية.",
