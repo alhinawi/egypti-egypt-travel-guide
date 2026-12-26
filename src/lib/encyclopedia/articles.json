@@ -8464,7 +8464,8 @@
             "ar": "فيه وقفتين من جوه يستاهلوا تعرفهم، لأنهم اللي البلد بتقدمه لما الريح تعلى. المرجع الإنجليزي بيسجل متحف الغردقة كأول متحف آثار في محافظة البحر الأحمر، وفيه 2,000 قطعة، والأكواريوم الكبير إنه اتفتح سنة 2015 وإنه الأكبر في مصر والتاني في أفريقيا؛ وبيذكر كمان جامع المينا بمنارتيه اللي ارتفاعهم 40 متر كأكبر جامع في المحافظة، وده كلام المرجع نفسه ما وثقش مصدره."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Hurghada"
+            "https://en.wikipedia.org/wiki/Hurghada",
+            "https://egymonuments.gov.eg/en/museums/hurghada-museum"
           ]
         },
         {
@@ -8479,11 +8480,12 @@
         },
         {
           "text": {
-            "en": "Then go back to the reef with the numbers in mind. The English reference records a study finding the reefs down 50 percent in three decades and names oil spills, pollution, sewage and dredging among the causes. Whatever you do in the water, the reef is the thing that made the town and the thing the town has been hardest on, and both facts belong in the same sentence.",
-            "ar": "وبعدين ارجع للشعاب والأرقام في دماغك. المرجع الإنجليزي بيسجل دراسة لقيت الشعاب نزلت 50 في المية في تلات عقود، وبسمي بقع البترول والتلوث والصرف الصحي والتكريك من الأسباب. ومهما عملت في المية، الشعاب هي اللي عملت البلد وهي اللي البلد قسيت عليها أكتر، والحقيقتين مكانهم في نفس الجملة."
+            "en": "Then go back to the reef with that in mind. The English reference records studies finding the reef habitat sharply down in recent decades and names oil spills, pollution, sewage and dredging among the causes. Whatever you do in the water, the reef is the thing that made the town and the thing the town has been hardest on, and both facts belong in the same sentence.",
+            "ar": "وبعدين ارجع للشعاب وده في دماغك. المرجع الإنجليزي بيسجل دراسات لقيت موطن الشعاب نازل بحدة في العقود الأخيرة، وبسمي بقع البترول والتلوث والصرف الصحي والتكريك من الأسباب. ومهما عملت في المية، الشعاب هي اللي عملت البلد وهي اللي البلد قسيت عليها أكتر، والحقيقتين مكانهم في نفس الجملة."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Hurghada"
+            "https://en.wikipedia.org/wiki/Hurghada",
+            "https://www.tandfonline.com/doi/full/10.1080/01431161.2014.894656"
           ]
         },
         {
@@ -8626,7 +8628,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/HurghadaAP_62463.csv"
       ]
     },
-    "reviewedAt": "2026-12-19",
+    "reviewedAt": "2026-12-26",
     "map": {
       "lat": 27.25777778,
       "lon": 33.81166667,
@@ -8679,7 +8681,8 @@
             "ar": "كان في استيطان على الساحل ده قبل قرية الصيد بزمن. المرجع الإنجليزي بيسجل أبو شعر، على حوالي 20 كيلومتر شمال المدينة الحالية، اللي اتأسس حصن عسكري روماني لوحدة ألا نوفا مكسيميانا بين 309 و311 واتحول لمجتمع مسيحي حوالي 400، والحصن اتعاد استخدامه كنيسة، وفضل مكانه نقوش وكتابات وورقة بردي من القرن الخامس ومشمع عليه صليب؛ والمكان انحدر بعد الفتح. البلد اللي الناس بتزورها النهارده مش أول حاجة اتبنت على الشط ده."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Hurghada"
+            "https://en.wikipedia.org/wiki/Hurghada",
+            "https://aquila.zaw.uni-heidelberg.de/hgv/79054"
           ]
         },
         {
@@ -8698,7 +8701,8 @@
             "ar": "قبل السياح كان في بترول. المرجع الإنجليزي بيسجل إن البترول اتكشف في المنطقة سنة 1913 على إيد شركة أنجلو إجبشن أويلفيلدز، وده بيخلي أول صناعة حديثة في البلد معدنية مش شاطئية. والترتيب ده مهم وانت بتبص على المدينة النهارده: المنتجع جه في الآخر، وجه لأن الساحل والمطار خلوا ده ممكن، مش لأن المكان كان مصيف من الأول."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Hurghada"
+            "https://en.wikipedia.org/wiki/Hurghada",
+            "https://www.sis.gov.eg/Story/26367?lang=en-us"
           ]
         },
         {
@@ -8707,7 +8711,8 @@
             "ar": "التحول للمنتجعات حديث وبيتقاس بعقود مش بقرون. المرجع الإنجليزي بيرجع النمو لمقصد كبير لاستثمار مصري وأجنبي بدأ في التمانينات، وبيدي النتيجة كساحل قريب من 40 كيلومتر في مكان و36 كيلومتر في مكان تاني، فالرقمين مكتوبين هنا زي ما المرجع بيديهم. ونفس المرجع بيدي 214,247 نفس سنة 2023 وأكتر من 9 مليون زائر في السنة بحلول 2024."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Hurghada"
+            "https://en.wikipedia.org/wiki/Hurghada",
+            "https://www.citypopulation.de/en/egypt/cities/"
           ]
         },
         {
@@ -8716,16 +8721,18 @@
             "ar": "للمدينة شكل، والشكل هو الحكاية. المرجع الإنجليزي بسمي الأحياء الرئيسية الدهار والسقالة والأحياء، وبيعد الجزر اللي في نطاق المدينة: جفتون وأم قمر ومجاويش وأبو رمادة وأبو منقر وفنادير وشادوان. وبيحط البلد على 455 كيلومتر من القاهرة على طريق السخنة، وبيسمي المطار تاني أنشط مطار في مصر، وبيذكر إن الفنادق والمطاعم والمحلات الأحدث على طول الساحل في حين إن البلد القديمة متأخرة عنه."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Hurghada"
+            "https://en.wikipedia.org/wiki/Hurghada",
+            "https://www.masrawy.com/news/news_egypt/details/2024/1/5/2519581/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-26-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%88%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9-8-%D9%85%D9%84%D8%A7%D9%8A%D9%8A%D9%86-%D8%A3%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%B1%D9%83%D8%A7%D8%A8-%D8%A8%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-2023"
           ]
         },
         {
           "text": {
-            "en": "The bill for all of this is in the water. The English reference records that tourism has had a negative impact on the reefs, that a study found the reefs had declined by 50 percent in three decades, and that the causes include oil spills, pollution, sewage and dredging. That is not a reason to stay away; it is the reason the reef is the part of the visit worth treating carefully, and the reason a page about Hurghada should say so plainly rather than selling the beach.",
-            "ar": "فاتورة كل ده في المية. المرجع الإنجليزي بيسجل إن السياحة كان ليها أثر سلبي على الشعاب، وإن دراسة لقيت إن الشعاب نزلت 50 في المية في تلات عقود، وإن الأسباب منها بقع بترول وتلوث وصرف صحي وتكريك. وده مش سبب تبعد؛ ده سبب إن الشعاب هي الجزء اللي يستاهل تتعامل معاه بحرص، وسبب إن صفحة عن الغردقة لازم تقول كده بصراحة بدل ما تبيع الشط."
+            "en": "The bill for all of this is in the water. The English reference records that tourism has had a negative impact on the reefs, that studies record the reef habitat sharply down in recent decades, and that the causes include oil spills, pollution, sewage and dredging. That is not a reason to stay away; it is the reason the reef is the part of the visit worth treating carefully, and the reason a page about Hurghada should say so plainly rather than selling the beach.",
+            "ar": "فاتورة كل ده في المية. المرجع الإنجليزي بيسجل إن السياحة كان ليها أثر سلبي على الشعاب، وإن دراسات بتسجل تراجع حاد في موطن الشعاب في العقود الأخيرة، وإن الأسباب منها بقع بترول وتلوث وصرف صحي وتكريك. وده مش سبب تبعد؛ ده سبب إن الشعاب هي الجزء اللي يستاهل تتعامل معاه بحرص، وسبب إن صفحة عن الغردقة لازم تقول كده بصراحة بدل ما تبيع الشط."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Hurghada"
+            "https://en.wikipedia.org/wiki/Hurghada",
+            "https://www.tandfonline.com/doi/full/10.1080/01431161.2014.894656"
           ]
         }
       ]

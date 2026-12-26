@@ -6,7 +6,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the Hurghada history runs from the plant name to the reef bill',()=>{
   assert.equal(a.history.items.length,7);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['gharqad','beja','ababda','abu sha','309','ala nova maximiana','sekalla','1905','1913','anglo-egyptian','1980s','36 kilometres','40 kilometres','214,247','9 million','el dahar','el saqqala','giftun','shadwan','455','50 percent'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['gharqad','beja','ababda','abu sha','309','ala nova maximiana','sekalla','1905','1913','anglo-egyptian','1980s','36 kilometres','40 kilometres','214,247','9 million','el dahar','el saqqala','giftun','shadwan','455'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>350,'Arabic history lead is thin');
 });
 
@@ -40,10 +40,24 @@ test('the mosque claim is marked as unsourced by the reference itself',()=>{
   assert.match(itemTexts('see'),/a claim that reference itself does not source/);
 });
 
-test('the reef damage is stated with its figure and its causes',()=>{
+test('the reef damage is stated with its causes and no figure only one reference carries',()=>{
   const h=itemTexts('history');
-  assert.match(h,/50 percent in three decades/);
   assert.match(h,/oil spills, pollution, sewage and dredging/);
+  assert.doesNotMatch(h,/50 percent/);
+  const reefItems=[...a.history.items,...a.see.items].filter((i:any)=>/oil spills/.test(i.text.en));
+  assert.equal(reefItems.length,2,'the reef paragraph is expected in history and in see');
+  for(const i of reefItems)assert.ok(i.source_urls.some((u:string)=>u.includes('tandfonline.com')),'the reef paragraph carries the Landsat study');
+});
+
+test('every numbered item rests on two independent source families',()=>{
+  const family=(u:string)=>/wikipedia\.org|wikidata\.org|wikimedia\.org/.test(u)?'wikimedia':new URL(u).hostname.replace(/^www\./,'');
+  for(const k of['history','see']){
+    for(const i of a[k].items){
+      if(!/\d/.test(i.text.en))continue;
+      const fams=new Set(i.source_urls.map(family));
+      assert.ok(fams.size>=2,k+' item on one source family: '+i.text.en.slice(0,60));
+    }
+  }
 });
 
 test('the town is read as an old centre plus a resort strip plus desert',()=>{
@@ -76,5 +90,5 @@ test('the hero blurb matches the see lead in the red-sea profile',async()=>{
 });
 
 test('reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-19');
+  assert.equal(a.reviewedAt,'2026-12-26');
 });
