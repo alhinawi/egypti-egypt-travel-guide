@@ -649,7 +649,10 @@
     "author": "JMCC1",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "changes": "No additional changes made. Source photograph may have its own processing.; resized and converted to WebP; layout crop"
+    "changes": "No additional changes made. Source photograph may have its own processing.; resized and converted to WebP; layout crop",
+    "mobile": {
+      "file": "bab-zuweila-m"
+    }
   },
   "banha": {
     "file": "governorate-qalyubia",
@@ -1361,7 +1364,10 @@
     "author": "Berthold Werner",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "changes": "Resized and converted to WebP; layout crop"
+    "changes": "Resized and converted to WebP; layout crop",
+    "mobile": {
+      "file": "Q2422298-hero-m"
+    }
   },
   "ben-ezra-synagogue": {
     "file": "Q2474653-hero",
@@ -1482,7 +1488,10 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "changes": "resized, converted to WebP; layout crop",
-    "captured": "2008-07"
+    "captured": "2008-07",
+    "mobile": {
+      "file": "khan-nearby-2-m"
+    }
   },
   "al-hussein-mosque": {
     "file": "khan-nearby-4",
@@ -1519,7 +1528,10 @@
     "author": "Mohamedusrii",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "changes": "Resized and converted to WebP; layout crop"
+    "changes": "Resized and converted to WebP; layout crop",
+    "mobile": {
+      "file": "Q614684-hero-m"
+    }
   },
   "al-azhar-park": {
     "file": "Q286446-hero",
