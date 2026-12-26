@@ -1,6 +1,6 @@
 import{test}from'node:test';import assert from'node:assert/strict';import articles from'../src/lib/encyclopedia/articles.json';
 const A=articles as any;
-const verbs=new Set('distinguish read look notice walk start check compare plan follow see watch keep leave ask use take stand face stop turn explore remember think count measure trace find go listen enter climb cross sit wait judge separate tell identify treat get put hold'.split(''));
+const verbs=new Set('distinguish read look notice walk start check compare plan follow see watch keep leave ask use take stand face stop turn explore remember think count measure trace find go listen enter climb cross sit wait judge separate tell identify treat get put hold place begin arrive book bring wear eat buy stay head make give visit choose spend allow expect try avoid'.split(''));
 const names:any[]=[];
 for(const [id,a] of Object.entries<any>(A)){
   for(const sec of ['see','history','nearby','buy','eat','wear','visiting']){
