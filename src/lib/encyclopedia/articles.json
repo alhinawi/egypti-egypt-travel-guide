@@ -5675,7 +5675,8 @@
       ],
       "source_urls": [
         "https://en.wikipedia.org/wiki/Karnak",
-        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D9%86%D9%83"
+        "https://egymonuments.gov.eg/en/archaeological-sites/karnak",
+        "https://www.britannica.com/topic/Karnak"
       ],
       "items": [
         {
@@ -5685,34 +5686,37 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Karnak",
-            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D9%86%D9%83"
+            "https://egymonuments.gov.eg/en/archaeological-sites/karnak"
           ]
         },
         {
           "text": {
-            "en": "Walk in through the First Pylon and let it do its work. It is 113 metres long, 43 metres high and 15 metres thick, built by Nectanebo I, and it was the last major change to the precinct: what you enter through is the newest wall of the oldest part. The avenue of sphinxes that runs from here towards Luxor Temple is the old processional road, so the approach is not a car park with a gate, it is a route that connected two temples.",
-            "ar": "ادخل من البهو الأول وسيبه يعمل شغله. طوله 113 متر وارتفاعه 43 متر وسمكه 15 متر، بناه نختنبو الأول، وكان آخر تغيير كبير في القسم: اللي إنت داخل منه هو أحدث سور في أقدم جزء. وطريق الكباش اللي بيمشي من هنا ناحية معبد الأقصر هو الطريق الاحتفالي القديم، فالمدخل مش جراج وبوابة، ده طريق كان بيوصل معبدين."
+            "en": "Walk in through the First Pylon, the last major addition to the precinct and the newest wall of the oldest part. The two accounts measure it differently: Digital Karnak gives the base of each tower as 14.5 metres deep and 113 metres wide, with the towers standing about 21.7 and 31.65 metres today and meant to reach 38 to 40 metres, while Wikipedia gives the pylon as 113 metres long, 43 metres high and 15 metres thick. Digital Karnak adds that it was never finished, and the mud-brick ramps used to build it are still visible inside the court.",
+            "ar": "ادخل من الصاري الأول، وهو آخر إضافة كبيرة للمجموعة وأحدث حيطة في أقدم جزء. المصدرين بيقيسوه بطريقتين: ديجيتال كرنك بيدي قاعدة كل برج بعمق 14.5 متر وعرض 113 متر، والبرجين واقفين النهاردة على حوالي 21.7 و31.65 متر وكان المفروض يوصلوا 38 إلى 40 متر، وويكيبيديا بتدي الصاري بطول 113 متر وارتفاع 43 متر وسمك 15 متر. وديجيتال كرنك بيضيف إنه ما اكتملش، ومنحدرات الطوب اللبن اللي اتبني بيها لسه باينة جوه الفناء."
           },
           "source_urls": [
+            "https://digitalkarnak.ucsc.edu/1st-pylon/",
             "https://en.wikipedia.org/wiki/Karnak"
           ]
         },
         {
           "text": {
-            "en": "Give the Hypostyle Hall the time it needs, because the numbers do not land until you are inside. Five thousand square metres, 134 columns, 122 of them ten metres tall and twelve of them twenty-one metres with three-metre diameters, holding architraves of about 70 tons; the light comes down between them and the scale does the rest. Look for the unfinished pillar if you can find it, and remember that the stone came down the Nile from Gebel Silsila, 161 kilometres south.",
-            "ar": "ادي قاعة الأعمدة الوقت اللي تستحقه، لأن الأرقام مش بتحس إلا وإنت جوّه. خمسة آلاف متر مربع و134 عمود، 122 منهم بارتفاع عشرة متر واتناشر بارتفاع 21 متر وقطر تلات متر، شايلين كمرات حوالي 70 طن؛ والنور بينزل بينهم والحجم بيعمل الباقي. دوّر على العمود غير المكتمل لو قدرت توصله، وافتكر إن الحجر جه من النيل من جبل السلسلة على 161 كيلومتر جنوب."
+            "en": "Give the Hypostyle Hall the time it needs, because the numbers only land once you are inside. The ministry's site page records 134 columns, 15 metres high, with the twelve central ones standing 21 metres, and Britannica places the hall between the second and third pylons with the same 134 pillars and the reliefs on them. Britannica also counts ten pylons in the complex, so the hall is one room in a sequence rather than the whole visit.",
+            "ar": "ادي صالة الأعمدة وقتها، لأن الأرقام مش بتحس بيها غير وإنت جوه. صفحة الموقع عند الوزارة بتسجل 134 عمود بارتفاع 15 متر، والاتناشر اللي في النص واقفين على 21 متر، وبريتانيكا بتحط الصالة بين الصاري التاني والتالت بنفس 134 عمود والنقوش اللي عليها. وبريتانيكا بتعد عشرة صواري في المجمع، فالصالة أوضة واحدة في سلسلة مش الزيارة كلها."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Karnak"
+            "https://egymonuments.gov.eg/en/archaeological-sites/karnak",
+            "https://www.britannica.com/topic/Karnak"
           ]
         },
         {
           "text": {
-            "en": "Then the obelisks, which are the part that makes people look up. One of them stands 29 metres and weighs 328 tons, and Hatshepsut's obelisks and her Red Chapel are the royal statement in this precinct. The best part of the story is in Aswan rather than here: the obelisk that broke during construction and was left in the quarry is the unfinished obelisk, and it is the clearest lesson anywhere on how these things were cut.",
-            "ar": "وبعدين المسلات، وهي الجزء اللي بيخلي الناس تبص فوق. واحدة منهم واقفة على 29 متر ووزنها 328 طن، ومسلات حتشبسوت ومصلاها الأحمر هم البيان الملكي في القسم ده. وأحلى جزء في الحكاية في أسوان مش هنا: المسلة اللي اتكسرت وقت الشغل واتسبت في المحجر هي المسلة غير المكتملة، وهي أوضح درس في أي مكان على إزاي الحاجات دي كانت بتقطع."
+            "en": "Then the obelisks, the part that makes people look up. The sources count Hatshepsut's standing obelisk slightly differently, about 29 metres and 328 tons at Wikipedia against about 30 metres including the pedestal and 323 tons at the obelisk survey, so read it as roughly 30 metres and a bit over 320 tons. Her obelisks and her Red Chapel are the royal statement in this precinct, and the clearest lesson on how these were cut is not here but in Aswan, where the unfinished obelisk still lies in its quarry.",
+            "ar": "بعد كده المسلات، وهي الحاجة اللي بتخلي الناس تبص لفوق. المصادر بتعد مسلة حتشبسوت الواقفة بفرق بسيط: حوالي 29 متر و328 طن عند ويكيبيديا، مقابل حوالي 30 متر مع القاعدة و323 طن عند مسح المسلات، فخدها على إنها حوالي 30 متر وأكتر من 320 طن بشوية. مسلاتها ومقصورة حتشبسوت الحمراء هي البيان الملكي في المجموعة دي، وأوضح درس في إزاي اتحتتت الحاجات دي مش هنا لكن في أسوان، حيث المسلة غير المكتملة لسه راقدة في محجرها."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Karnak"
+            "https://en.wikipedia.org/wiki/Karnak",
+            "https://www.obelisks.org/en/karnak.htm"
           ]
         },
         {
@@ -5721,7 +5725,8 @@
             "ar": "البحيرة المقدسة والأرض المفتوحة هي المكان اللي الموقع فيه بيبطّل مجموعة آثار ويبقى مكان. قسم آمون رع محتفظ ببحيرته، والحجر الرملي والحيطان حواليه نفس مادة الأعمدة؛ واللف على المحيط هو اللي بيخليك تشوف السور كشكل مش كطابور. ودي كمان الحتة اللي بتتصور وحش في نص النهار وحلو بدري أو متأخر."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Karnak"
+            "https://en.wikipedia.org/wiki/Karnak",
+            "https://egymonuments.gov.eg/en/archaeological-sites/karnak"
           ]
         },
         {
@@ -5730,16 +5735,19 @@
             "ar": "اعدي جنوب لو مفتوح، لأن قسم موت هو النص الأهدى. المرجع الإنجليزي بيسجل إنه اتحفر واترمم على إيد فريق جامعة جونز هوبكنز بقيادة بيتسي برايان وبعدها اتفتح للجمهور، وإن ستمية تمثال من الجرانيت الأسود اتلقوا في صحن معبدها، وإن القسم ليه بحيرة مقدسة على شكل هلال. وبيسجل كمان قراءة برايان سنة 2006 لمهرجان فيه إفراط مقصود في الشرب، ومعاه سجلات بحضور عشرات الآلاف."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Karnak"
+            "https://en.wikipedia.org/wiki/Karnak",
+            "https://www.britannica.com/topic/Karnak"
           ]
         },
         {
           "text": {
-            "en": "And look for the Coptic layer on your way out, because it is the honest end of the story. When Constantius II ordered the pagan temples closed in 356, Karnak was already mostly abandoned, and churches were built among the ruins; the painted saints and Coptic inscriptions in the central hall of the Festival Hall of Thutmose III are still there. Most people walk past them to photograph a column, and they are the detail that explains how a temple becomes a quarry, a church and then a monument.",
-            "ar": "وبص على الطبقة القبطية وإنت خارج، لأنها النهاية الأمينة للحكاية. لما قسطنطيوس التاني أمر بإغلاق المعابد الوثنية سنة 356، الكرنك كان أصلاً شبه مهجور، وكنائس اتبنت وسط الخرابة؛ والرسوم والقديسين والنقوش القبطية في القاعة الوسطى من قاعة احتفالات تحتمس التالت لسه موجودة. معظم الناس بتعديها وهي رايحة تصور عمود، وهي التفصيل اللي بيفسر إزاي معبد يبقى محجر وكنيسة وبعدها أثر."
+            "en": "Look for the Coptic layer on your way out, because it is the honest end of the story. When Constantius II ordered the pagan temples closed, Karnak was already mostly abandoned and churches were built among the ruins; the painted saints and Coptic inscriptions in the central hall of the Festival Hall of Thutmose III are still there. The sources do not agree on the year of that order, 356 at Wikipedia against 336 at the World History Encyclopedia, and the Claremont Coptic Encyclopedia records Karnak's Christian period in its own right.",
+            "ar": "بص للطبقة القبطية وإنت خارج، لأنها النهاية الصادقة للحكاية. لما قسطنطيوس التاني أمر بإغلاق المعابد الوثنية، الكرنك كان أغلبها مهجور واتبنيت كنائس بين الأطلال؛ والقديسين المرسومين والنقوش القبطية في القاعة الوسطى من صالة الاحتفالات بتاعة تحتمس التالت لسه موجودين. المصادر مش متفقين على سنة الأمر، 356 عند ويكيبيديا مقابل 336 عند موسوعة تاريخ العالم، وموسوعة كليرمونت القبطية بتسجل العصر المسيحي للكرنك كحالة لوحدها."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Karnak"
+            "https://en.wikipedia.org/wiki/Karnak",
+            "https://www.worldhistory.org/Karnak/",
+            "https://ccdl.claremont.edu/digital/collection/cce/id/1167/rec/1"
           ]
         }
       ]
