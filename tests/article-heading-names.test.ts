@@ -83,20 +83,13 @@ const PENDING=new Set([
   'wikalat-al-ghuri',
   'zagazig',
   // red sea sinai
-  'dahab',
   'dahab-mountains',
   'eel-garden',
-  'el-gouna',
   'friday-market',
-  'hurghada',
   'hurghada-desert',
   'hurghada-marina',
   'hurghada-museum',
-  'lake-bardawil',
   'mount-sinai',
-  'ras-muhammad-national-park',
-  'saint-catherine-s-monastery',
-  'wadi-el-gemal-national-park',
 ]);
 const names:any[]=[];
 for(const [id,a] of Object.entries<any>(A)){
