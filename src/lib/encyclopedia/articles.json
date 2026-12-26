@@ -11636,41 +11636,54 @@
       ]
     },
     "see": {
-      "en": "Look at both the covered street and the textile work, and ask permission before photographing artisans.",
-      "ar": "اتفرج على الشارع المسقوف والشغل نفسه، واستأذن الحرفيين قبل التصوير.",
+      "en": "The Tentmakers’ Street in historic Cairo: a covered market of the mid-17th century, immediately south of Bab Zuwayla, where appliqué panels are still made and sold in the same street.",
+      "ar": "شارع الخيامية في القاهرة التاريخية: سوق مغطى من منتصف القرن 17، على طول جنوب باب زويلة، ولسه بيتعمل فيه ويتباع شغل الأبليك في نفس الشارع.",
       "items": [
         {
           "text": {
-            "en": "The wooden covered street with skylights, shops below and historic residential units above.",
-            "ar": "السقف الخشب بفتحات النور، والمحلات تحت والوحدات السكنية التاريخية فوق."
+            "en": "The street is a building as much as a market. Archnet records the Qasaba of Radwan Bey as built in the mid-17th century and the last surviving covered street in Cairo, with restoration of the upper western side in 2003 and of the eastern dwellings in 2004. The Textile Research Centre puts it in Qasabat Ridwan, built by Ridwan Bey al-Faqari, who died in 1656, with shops meant to supply Hajj pilgrims with saddles, water bags, ropes and tents.",
+            "ar": "الشارع مبني زي ما هو سوق. أركنت بيسجل قصباء رضوان بك كمبنى من منتصف القرن 17 وآخر شارع مغطى باقي في القاهرة، مع ترميم الجزء العلوي الغربي سنة 2003 والمساكن الشرقية سنة 2004. ومركز أبحاث النسيج بيحطه في قصبة رضوان، بناها رضوان بك الفقاري اللي اتوفى سنة 1656، ومحلاتها كانت بتجهز حجاج بيت الله بسروج وقرب مية وحبال وخيام."
           },
           "source_urls": [
-            "https://www.archnet.org/sites/2385"
+            "https://www.archnet.org/sites/2385",
+            "https://trc-leiden.nl/trc-needles/regional-traditions/middle-east-and-north-africa/pre-modern-middle-east-and-north-africa/street-of-the-tentmakers-cairo-egypt"
           ]
         },
         {
           "text": {
-            "en": "The hand-appliquéd panels, comparing stitching, color and pattern from one maker to another.",
-            "ar": "لوحات القماش المركّب يدويًا؛ قارن الخياطة والألوان والزخارف من صانع للتاني."
+            "en": "The craft itself: khayamiya is appliqué, patterned cotton pieces hand-stitched onto a heavy cotton back, three layers like a quilt, made to hang inside tents so shelter and ornament are the same object. Al-Ahram records the same technique on canvas and the materials the workshops use now, cotton, silk and satin among them, with the trade handed down inside families.",
+            "ar": "الشغل نفسه: الخيامية أبليك، قطع قطن منقوشة بتتخيط بالإيد على ظهر قطن تقيل، تلات طبقات زي اللحاف، وبتتعلق جوه الخيام فالغطا والزينة حاجة واحدة. والأهرام بتسجل نفس التقنية على القماش والخامات اللي الورش بتستخدمها دلوقتي، منها القطن والحرير والأطلس، والصنعة بتتورث في العيل."
           },
           "source_urls": [
-            "https://www.trcleiden.trc-leiden.nl/trc/index.php/en/blog/1764-new-additions-to-the-trc-collection-from-egypt"
+            "https://en.wikipedia.org/wiki/Khayamiya",
+            "https://english.ahram.org.eg/News/534321.aspx"
           ]
         },
         {
           "text": {
-            "en": "Bab Zuweila immediately to the north, as a separate monument on the same walking area.",
-            "ar": "باب زويلة شمال السوق مباشرة، كأثر منفصل في نفس منطقة التمشية."
+            "en": "What the designs are: the Textile Research Centre sorts them into geometric and Islamic work, calligraphic panels from Qur’anic texts, Pharaonic scenes made since the late 19th century and tied to the opening of the Suez Canal in 1869, and scenes of Egyptian daily life including Goha and the dervishes. Wikipedia lists the same families, with calligraphy shaped into objects and animals.",
+            "ar": "التصميمات إيه: مركز أبحاث النسيج بيقسمها لشغل هندسي وإسلامي، ولوحات خط من نصوص القرآن، ومشاهد فرعونية بتتعمل من آخر القرن 19 ومرتبطة بافتتاح قناة السويس سنة 1869، ومشاهد من الحياة المصرية فيها جحا والدراويش. وويكيبيديا بتذكر نفس العائلات، والخط فيها بيتشكل على هيئة أشياء وحيوانات."
           },
           "source_urls": [
-            "https://www.archnet.org/sites/2385"
+            "https://trc-leiden.nl/trc-needles/regional-traditions/middle-east-and-north-africa/pre-modern-middle-east-and-north-africa/street-of-the-tentmakers-cairo-egypt",
+            "https://en.wikipedia.org/wiki/Khayamiya"
+          ]
+        },
+        {
+          "text": {
+            "en": "The trade is under pressure: Al-Ahram records craftsmen saying the profession faces challenges that may threaten its existence, and Wikipedia gives the reason, competition from imported mass-printed fabrics that now stand in for the handmade panels at events. Most pieces made today are sold to visitors, so buying from a workshop is part of keeping the street working.",
+            "ar": "الصنعة تحت ضغط: الأهرام بتسجل شهادة الصناع إن المهنة بتواجه تحديات ممكن تهدد وجودها، وويكيبيديا بتدي السبب، وهو منافسة الأقمشة المستوردة المطبوعة بالماكينة اللي بقت بتقوم مقام اللوحات اليدوية في المناسبات. وأغلب الشغل اللي بيتعمل النهاردة بيتباع للزوار، فالشراء من ورشة جزء من إن الشارع يفضل شغال."
+          },
+          "source_urls": [
+            "https://english.ahram.org.eg/News/534321.aspx",
+            "https://en.wikipedia.org/wiki/Khayamiya"
           ]
         }
       ],
       "source_urls": [
         "https://www.archnet.org/sites/2385",
-        "https://www.trcleiden.trc-leiden.nl/trc/index.php/en/blog/1764-new-additions-to-the-trc-collection-from-egypt",
-        "https://www.lonelyplanet.com/articles/things-to-know-before-traveling-to-egypt"
+        "https://trc-leiden.nl/trc-needles/regional-traditions/middle-east-and-north-africa/pre-modern-middle-east-and-north-africa/street-of-the-tentmakers-cairo-egypt",
+        "https://en.wikipedia.org/wiki/Khayamiya"
       ]
     },
     "nearby": {
@@ -12044,38 +12057,52 @@
       ]
     },
     "see": {
-      "en": "Focus on the courtyard and the former trading-and-living structure. Performances are a separate, schedule-dependent experience.",
-      "ar": "ركّز على الفناء وترتيب أماكن التجارة والسكن القديمة. العروض تجربة منفصلة حسب جدولها.",
+      "en": "A Mamluk caravanserai on al-Tabliṭa street in al-Azhar, built by Sultan Qansuh al-Ghuri in 1504-1505: merchants lodged here, stored and sold their goods, and the building still turns around its courtyard.",
+      "ar": "وكالة من العصر المملوكي في شارع التبليطة بحي الأزهر، بناها السلطان قانصوه الغوري في 1504 و1505: التجار كانوا بينزلوا فيها ويخزنوا ويبيعوا بضايعهم، والمبنى لسه متلم على فنائه.",
       "items": [
         {
           "text": {
-            "en": "The open central courtyard and surrounding arcades.",
-            "ar": "الفناء الأوسط المكشوف والأروقة اللي حواليه."
+            "en": "A wikala is an urban caravanserai, a building that housed merchants and their goods and worked as a centre for trade, storage and transactions; the word means agency, which is why customs business could sit in the same building. The ministry describes this one the same way: a commercial building used to lodge incoming merchants, keep and sell goods and conclude trade deals.",
+            "ar": "الوكالة خان تجاري في المدينة، مبنى كان بيستضيف التجار وبضايعهم وبيشتغل مركز للتجارة والتخزين وعقد الصفقات؛ والكلمة معناها توكيل، وعشان كده كان ممكن يبقى فيها شغل جمركي. والوزارة بتوصفها بنفس الطريقة: مبنى تجاري كان بيستخدم لإقامة التجار الوافدين وحفظ وبيع البضائع وعقد الصفقات."
           },
           "source_urls": [
+            "https://en.wikipedia.org/wiki/Wikala_of_Al-Ghuri",
             "https://mota.gov.eg/ar/%D8%A7%D9%84%D8%A2%D8%AB%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D9%81/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A2%D8%AB%D8%A7%D8%B1/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF/%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%BA%D9%88%D8%B1%D9%8A/"
           ]
         },
         {
           "text": {
-            "en": "The lower storage rooms and the upper residential arrangement described by the ministry.",
-            "ar": "الحواصل في الأدوار السفلية وترتيب المساكن فوق، زي ما شرح الوزارة بيذكر."
+            "en": "The building and its date: Wikipedia records it as built by Sultan al-Ashraf Qansuh al-Ghuri in 1504-1505 as part of a complex with a mausoleum, a khanqah, a sabil-kuttab and a mosque-madrasa, five stories around a large rectangular courtyard, the first two in stone with a portico of tall arches and the upper three in brick. The ministry places it on al-Tabliṭa street in al-Azhar and records its other name, Wikalat al-Nakhla wa-l-Maṣbagha.",
+            "ar": "المبنى وتاريخه: ويكيبيديا بتسجله من بناء السلطان الأشرف قانصوه الغوري في 1504 و1505 كجزء من مجموعة فيها ضريح وخانقاه وسبيل وكتاب ومسجد ومدرسة، وخمس أدوار حوالين فناء مستطيل كبير، أول دورين بالحجر وبهم بواكي عقود عالية والتلاتة اللي فوق بالطوب. والوزارة بتحطه في شارع التبليطة بالأزهر وبتسجل اسمه التاني وكالة النخلة والمصبغة."
           },
           "source_urls": [
+            "https://en.wikipedia.org/wiki/Wikala_of_Al-Ghuri",
             "https://mota.gov.eg/ar/%D8%A7%D9%84%D8%A2%D8%AB%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D9%81/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A2%D8%AB%D8%A7%D8%B1/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF/%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%BA%D9%88%D8%B1%D9%8A/"
           ]
         },
         {
           "text": {
-            "en": "Tanoura performances are highlighted by Egypt’s tourism portal, but no current performance dates, tickets or times were verified.",
-            "ar": "بوابة السياحة المصرية بتذكر عروض التنورة هنا، بس ما اتأكدناش من مواعيد أو تذاكر عروض حالية."
+            "en": "Read it as commerce with a courtyard, not a mosque: the tall arched porticoes of the lower floors are the merchant side, the brick upper floors are where the building lived, and the open centre is what made it workable for loading and trading rather than for ceremony.",
+            "ar": "اقراها تجارة بفناء، مش جامع: بواكي الأدوار السفلية بعقودها العالية هي ناحية التجار، والأدوار العليا بالطوب هي السكن، والوسط المفتوح هو اللي خلاها عملية للتحميل والبيع مش للاحتفالات."
           },
           "source_urls": [
+            "https://en.wikipedia.org/wiki/Wikala_of_Al-Ghuri",
+            "https://mota.gov.eg/ar/%D8%A7%D9%84%D8%A2%D8%AB%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D9%81/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A2%D8%AB%D8%A7%D8%B1/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF/%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%BA%D9%88%D8%B1%D9%8A/"
+          ]
+        },
+        {
+          "text": {
+            "en": "It is in use again: Wikipedia records a restoration in 2004 and that the building now holds workshops and studios for artisans and local offices, and hosts cultural shows including Sufi whirling aimed mostly at visitors, which the tourism portal also lists. Performances are an event with its own schedule, so check the current position before you plan an evening around one.",
+            "ar": "رجعت للاستخدام: ويكيبيديا بتسجل ترميم سنة 2004 وإن المبنى بقى فيه ورش واستوديوهات للحرفيين ومكاتب محلية، وبيستضيف عروض ثقافية منها التنورة الصوفية الموجهة أساسًا للزوار، وبوابة السياحة بتذكرها كمان. العروض حدث له موعده، فاسأل عن الموقف الحالي قبل ما ترتب ليلة على عرض."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wikala_of_Al-Ghuri",
             "https://www.experienceegypt.eg/en/city/1/cairo-e-giza"
           ]
         }
       ],
       "source_urls": [
+        "https://en.wikipedia.org/wiki/Wikala_of_Al-Ghuri",
         "https://mota.gov.eg/ar/%D8%A7%D9%84%D8%A2%D8%AB%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D9%81/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A2%D8%AB%D8%A7%D8%B1/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF/%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%BA%D9%88%D8%B1%D9%8A/",
         "https://www.experienceegypt.eg/en/city/1/cairo-e-giza"
       ]
