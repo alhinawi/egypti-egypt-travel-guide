@@ -15448,7 +15448,7 @@
         ]
       }
     ],
-    "reviewedAt": "2026-11-18",
+    "reviewedAt": "2026-12-26",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
@@ -15569,17 +15569,182 @@
       ]
     },
     "history": {
-      "ar": "مارينا الغردقة مشروع حديث على واجهة السقالة البحرية، مش ميناء أثري. الموقع الرسمي بيذكر إن البناء بدأ في أوائل الألفينات وإن المارينا بدأت التشغيل رسميا سنة 2008. المشروع جمع مرسى اليخوت مع ممشى ومحلات ومطاعم، وأضاف للمدينة مساحة خروج على البحر خارج حدود الفنادق. تاريخه جزء من نمو الغردقة كمدينة سياحة بحرية حديثة.",
-      "en": "Hurghada Marina is a modern waterfront development in Sakkala, rather than an ancient harbour. Its official website dates construction to the early 2000s and the start of formal operations to 2008. The development brings yacht berths together with a boulevard, shops and restaurants, adding a waterfront outing beyond the hotels. Its story belongs to Hurghada's growth as a modern Red Sea resort city.",
+      "en": "The marina was created by Republican Decree 141 of 2003 on a stretch of shore where a fishing village already worked, designed by the French firm SOGREAH and opened in 2008 after a decade of work, as the waterfront district Hurghada built to answer Sharm El-Sheikh. Its berths are sized for about 188 yachts, while the Ministry of Transport's records put traffic at about 30 a year.",
+      "ar": "المارينا اتعملت بقرار جمهوري 141 لسنة 2003 على حتة شط كان فيها قرية صيادين شغالة، وصممتها شركة سوجريا الفرنسية، وافتتحت سنة 2008 بعد عشر سنين شغل، كالحي اللي الغردقة بنته ترد بيه على شرم الشيخ. مراسيها متسابة لحوالي 188 يخت، وسجلات وزارة النقل بتحط التردد في حدود 30 يخت في السنة، والفرق بين الرقمين جزء من حكايتها.",
+      "items": [
+        {
+          "text": {
+            "en": "The marina stands where a fishing village already worked the shore. The operator's own account says the boulevard was developed in the early 2000s as part of an urban renewal push, and that before it the area was a run-down waterfront neighbourhood of narrow streets and old buildings with no public space; the Arabic page places the marina next to the fishing village in al-Saqala, the first district of Hurghada, and records that the waterfront project's development works began in the first half of that decade.",
+            "ar": "المارينا واقفة في مكان كان فيه قرية صيادين شغالة على الشط من قبله. حكاية الشركة المشغلة بتقول إن البوليفارد اتطور في أول الألفينات، يعني من سنة 2000، ضمن دفع للتجديد الحضري، وإن المنطقة قبله كانت حي على البحر مهدود بشوارع ضيقة ومباني قديمة ومن غير مساحات عامة؛ والصفحة العربية بتحط المارينا جنب قرية الصيادين في حي السقالة، القسم الأول من مدينة الغردقة، وبتسجل إن أعمال تطوير مشروع الممشى البحري بدأت في النص الأول من العقد ده."
+          },
+          "source_urls": [
+            "https://hurghada-marina.com/about-marina/",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The marina exists by decree. The Arabic page and the Maritime Transport Sector both record Republican Decree 141 of 2003 as the instrument that created it, and give the Hurghada Marina Tourist Company the job of running and managing it locally to receive tourist yachts and pleasure boats. The sector's page lists the licence as standing, which is the plainest fact about the place: it is a licensed port, not a promenade that happened to grow a few moorings.",
+            "ar": "المارينا موجودة بقرار. الصفحة العربية وقطاع النقل البحري بيسجلوا القرار الجمهوري 141 لسنة 2003 كالأداة اللي أنشأت المارينا، وكلّفت شركة مارينا الغردقة السياحية بتشغيلها وإدارتها محليًا لاستقبال اليخوت السياحية وقوارب النزهة. وصفحة القطاع بتسجل إن الترخيص قائم، وده أبسط حقيقة عن المكان: ميناء مرخّص، مش ممشى كبرت جنبه كام مرسى."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+            "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/"
+          ]
+        },
+        {
+          "text": {
+            "en": "It was designed by a French firm. The Arabic page records that the French company SOGREAH designed the project and that ASA, an engineering consultancy, handled the consultancy and site supervision in Egypt. That split is worth keeping: the design came from outside, the supervision on the ground was Egyptian, and the result is a marina laid out to a plan rather than a quay that grew by use.",
+            "ar": "اتصمم على إيد شركة فرنسية. الصفحة العربية بتسجل إن شركة سوجريا الفرنسية صممت المشروع، وإن شركة إيه إس إيه للاستشارات الهندسية تولت الاستشارات والإشراف على المشروع في مصر. والتقسيم ده يستاهل يتقال: التصميم جه من بره، والإشراف على الأرض كان مصري، والناتج مارينا مرسومة على تخطيط، مش رصيف كبر بالاستعمال."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The opening was a show. The Arabic page records that the waterfront began operating in 2008; the Daily News Egypt report of June 2008 describes the grand opening that closed a project ten years in the making, with fireworks, two local and four international bands, European street performers along the waterfront and an after-party that ran until morning. The paper also framed the marina as Hurghada's answer to Sharm El-Sheikh, quoting a local operator saying the gap between the two resorts was finally bridged.",
+            "ar": "الافتتاح كان عرض. الصفحة العربية بتسجل إن الممشى بدأ تشغيله سنة 2008؛ وتقرير ديلي نيوز إيجيبت في يونيه 2008 بيوصف الافتتاح الكبير اللي قفل مشروع شغال عليه عشر سنين، بالألعاب النارية وفرقتين محليين وأربعة عالميين وفنانين شارع أوروبيين على الواجهة وحفلة بعدها كملت لحد الصبح. والجريدة كمان حطت المارينا كرد الغردقة على شرم الشيخ، ونقلت عن مسؤول محلي إن الفجوة بين المنتجين اتقفلت أخيرًا."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+            "https://dailynewsegypt.com/2008/06/13/change-on-the-horizon-for-hurghada-with-new-marina/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The opening numbers were promises about a district, not just a dock. The same 2008 report lists 180 apartments, a small hotel, close to 100 shops, international restaurants, cafés and bars, and says the 8,000 square metres of retail space had nearly all been sold three months before the opening, with every apartment sold. Read them as the shape the project was sold in: a waterfront neighbourhood built around a marina, with the boats as the reason for the shops rather than the other way round.",
+            "ar": "أرقام الافتتاح كانت وعود عن حي، مش عن رصيف بس. نفس تقرير 2008 بيعدد 180 شقة وفندق صغير وقريب من 100 محل ومطاعم عالمية وكافيهات وبارات، وبيقول إن 8,000 متر مربع من المساحات التجارية كادت تتباع كلها قبل الافتتاح بتلات شهور، وإن كل الشقق اتباعت. اقرأها كالشكل اللي المشروع اتباع بيه: حي على البحر متبني حول مارينا، والمراكب هي سبب المحلات مش العكس."
+          },
+          "source_urls": [
+            "https://dailynewsegypt.com/2008/06/13/change-on-the-horizon-for-hurghada-with-new-marina/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The state measures it in three numbers. The Maritime Transport Sector gives the marina a total area of about 150,000 square metres, of which 61,497 square metres are water and 88,504 square metres are land, and the Arabic page repeats the same three figures from the sector's data. That is a large piece of the shoreline: the water half is the part the boats use, and the land half is the promenade, the outlets and the service buildings.",
+            "ar": "الدولة بتقيسه بتلات أرقام. قطاع النقل البحري بيدي المارينا مساحة كلية حوالي 150,000 متر مربع، منها 61,497 متر مربع مساحة مائية و88,504 متر مربع مساحة أرضية، والصفحة العربية بتكرر نفس التلات أرقام من بيانات القطاع. دي حتة كبيرة من الشط: النص المائي هو اللي بتستخدمه المراكب، والنص الأرضي هو الممشى والمحلات ومباني الخدمة."
+          },
+          "source_urls": [
+            "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Two numbers about boats, and they do not measure the same thing. The Arabic page records a capacity of about 188 yachts, taken from the Egyptian State Information Service and a sailing guide to Egypt, against a yacht traffic rate of about 30 yachts a year recorded in the Ministry of Transport's data. Capacity is what the berths can hold; traffic is how many came. A marina can be built for 188 and log 30, and both figures are carried here rather than one being dropped for looking smaller.",
+            "ar": "رقمين عن المراكب، ومابيقيسوش نفس الحاجة. الصفحة العربية بتسجل سعة حوالي 188 يخت، من هيئة الاستعلامات المصرية ودليل سياحة الإبحار في مصر، مقابل معدل تردد يخوت حوالي 30 يخت في السنة مسجل في بيانات وزارة النقل. السعة هي اللي المراسي تقدر تشيله؛ والتردد هو عدد اللي جه. مارينا ممكن تتبني لسعة 188 وتسجل 30، والرقمين مكتوبين هنا بدل ما يتشال واحد لأنه أصغر."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+            "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The marina changed what Hurghada does with its coast. The Arabic page records that daily sea trips leave from it on yachts and tourist launches for the nearby islands and the Red Sea's dive and snorkelling sites, with the Giftun islands among the main destinations, and that boat movement rises in the tourist season. The fishing port next door is the older economy; the marina is the newer one, and the two share the same stretch of shore.",
+            "ar": "المارينا غيّرت الغردقة بتعمل إيه بساحلها. الصفحة العربية بتسجل إن رحلات بحرية يومية بتنطلق منها على اليخوت واللنشات السياحية للجزر القريبة ومواقع الغوص والغطس في البحر الأحمر، وجزر الجفتون من أبرز الوجهات، وإن حركة القوارب بتزيد في موسم السياحة. ميناء الصيد اللي جنبها هو الاقتصاد الأقدم؛ والمارينا هي الأحدث، والاتنين بيتشاركوا نفس الحتة من الشط."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
+          ]
+        }
+      ],
       "source_urls": [
-        "https://hurghada-marina.com/"
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+        "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/",
+        "https://dailynewsegypt.com/2008/06/13/change-on-the-horizon-for-hurghada-with-new-marina/",
+        "https://hurghada-marina.com/about-marina/"
       ]
     },
     "see": {
-      "ar": "ابدأ بالممشى المواجه لليخوت وشوف العلاقة بين الرصيف والمباني والمحلات حواليه. المارينا في منطقة السقالة، فالمشهد هنا واجهة بحرية متخططة للخروج والمطاعم، مختلف عن زيارة شاطئ أو شعاب مرجانية. ركز على حركة المرسى ومنظر القوارب وتفاصيل الواجهة؛ ده المدخل الأساسي لفهم المكان كمشروع مدينة حديث.",
-      "en": "Start with the boulevard facing the yacht berths and notice how the quayside, buildings and outlets fit together. In Sakkala, this is a waterfront designed for strolling and dining, a different experience from a beach or coral reef. The boats, harbour activity and planned frontage are the main subjects to look at, and help explain the place as a modern urban development.",
+      "en": "A licensed yacht marina in al-Saqala beside the fishing village, with 61,497 square metres of water and 88,504 on land, a palm-lined promenade of shops and restaurants, and daily boat trips to the Giftun islands and the dive sites of the Red Sea.",
+      "ar": "مارينا يخوت مرخّصة في السقالة جنب قرية الصيادين، فيها 61,497 متر مربع ميّة و88,504 على الأرض، وممشى بالنخل فيه محلات ومطاعم، ورحلات بحرية يومية لجزر الجفتون ومواقع الغوص في البحر الأحمر.",
+      "items": [
+        {
+          "text": {
+            "en": "Start with the edges, because they explain the place. The marina sits in al-Saqala, the first district of Hurghada, next to the fishing village; the Red Sea is its eastern boundary, the fishing port and the fish auction its northern one, open land and the governorate's public beach its southern one, and the fishing village's buildings its western one. An asphalt road runs between it and the marina from opposite the Royal City hotel to the fish auction, where it meets the road to the Grand Port Mosque and Hurghada port.",
+            "ar": "ابدأ من الحدود، لأنها بتفسر المكان. المارينا في حي السقالة، القسم الأول من الغردقة، جنب قرية الصيادين؛ البحر الأحمر حدها الشرقي، وميناء الصيد وحلقة السمك حدها الشمالي، وأرض فضاء وشاطئ عام تابع للمحافظة حدها الجنوبي، ومباني قرية الصيادين حدها الغربي. وطريق أسفلتي بيفصل بينها وبين المارينا من مواجهة فندق رويال سيتي لحد حلقة السمك، وهناك بيلتقي بالطريق المتجه لمسجد الميناء الكبير وميناء الغردقة."
+          },
+          "source_urls": [
+            "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The place is two halves, and only one of them is for walking. The sector's figures put 61,497 square metres in the water and 88,504 square metres on land, out of about 150,000 in all. The water half is the berthing and the manoeuvring; the land half is the promenade, the outlets and the service buildings. Knowing which half you are standing in explains why the marina reads as a street with boats beside it.",
+            "ar": "المكان نصين، وواحد بس منهم للمشي. أرقام القطاع بتحط 61,497 متر مربع في الميّة و88,504 متر مربع على الأرض، من حوالي 150,000 في الإجمالي. النص المائي هو المراسي والمناورة؛ والنص الأرضي هو الممشى والمحلات ومباني الخدمة. معرفة أنت واقف في أنهي نص بتفسر ليه المارينا بتتقري كشارع جنبه مراكب."
+          },
+          "source_urls": [
+            "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The promenade is the part most visitors come for: a walk along the quays lined with palms, boutiques and shops, restaurants, cafés and bars, with the boats on one side and the town on the other. The Arabic page records that it draws both tourists and residents and fills especially in the evening, and the operator describes the same boulevard as the place the boats and the sea are watched from. Go late in the day if you want it alive; go early if you want it to yourself.",
+            "ar": "الممشى هو الجزء اللي معظم الزوار بييجوا عشانه: مشية على الأرصفة وعلى حافتها نخل وبوتيكات ومحلات ومطاعم وكافيهات وبارات، والمراكب على ناحية والبلد على الناحية التانية. الصفحة العربية بتسجل إنه بيجذب السياح والمقيمين وبيتزحم خصوصًا بالليل، والشركة المشغلة بتوصف نفس البوليفارد كمكان بتتفرج منه على المراكب والبحر. روح متأخر لو عايزه حي، وبدري لو عايزه لك لوحدك."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+            "https://hurghada-marina.com/about-marina/"
+          ]
+        },
+        {
+          "text": {
+            "en": "It is a working marina, not a display. Yachts and tourist launches leave from it every day for the nearby islands and the Red Sea's dive and snorkelling sites, with the Giftun islands among the main destinations, and the boats get busier in season. If you are taking a sea trip, this is where the day starts; if you are only walking, the departures are the part of the promenade worth standing and watching.",
+            "ar": "دي مارينا شغالة، مش معرض. يخوت ولنشات سياحية بتطلع منها كل يوم للجزر القريبة ومواقع الغوص والغطس في البحر الأحمر، وجزر الجفتون من أبرز الوجهات، والقوارب بتزيد في الموسم. لو رايح رحلة بحرية، هنا بداية اليوم؛ ولو ماشي بس، فمواعيد الخروج هي الجزء اللي يستاهل تقف وتتفرج عليه في الممشى."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Look north and west as well as at the water. The fishing port and the fish auction are the marina's northern neighbours, which is why the smell of the place changes with the wind; a short way off stands the Grand Port Mosque, one of Hurghada's best-known buildings, which the Arabic page records as receiving visits and holding a cultural centre and a library with material in several languages. The old economy and the new one sit within a few minutes of each other.",
+            "ar": "بص شمال وغرب، مش على الميّة بس. ميناء الصيد وحلقة السمك جيران المارينا من الشمال، وده سبب إن ريحة المكان بتتغير مع الهوا؛ وقريب منها مسجد الميناء الكبير، واحد من أشهر مباني الغردقة، والصفحة العربية بتسجل إنه بيستقبل زيارات وفيه مركز ثقافي ومكتبة بمواد بعدة لغات. الاقتصاد القديم والجديد قاعدين على كام دقيقة من بعض."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The operator's own list of what the marina does is about boats first: docking, maintenance and repair services, then the leisure side. The Arabic page adds the visitor-facing facilities it records on site, including information points, security and wireless communication. That is the practical layer of the place: it is set up to receive vessels and to keep a crowd moving along the water, not only to look good in the evening.",
+            "ar": "قائمة الشركة المشغلة عن اللي بتعمله المارينا بتبدأ بالمراكب: خدمات الرسو والصيانة والإصلاح، وبعدها جانب الترفيه. والصفحة العربية بتضيف المرافق اللي بتسجلها في المكان للزوار، ومنها نقاط استعلامات وأمن واتصال لاسلكي. دي الطبقة العملية في المكان: متظبط لاستقبال الوحدات وتسيير زحمة على الميّة، مش بس إنه يبان حلو بالليل."
+          },
+          "source_urls": [
+            "https://hurghada-marina.com/about-marina/",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Hold the boat numbers lightly when you look at the basin. The published capacity is about 188 yachts, while the Ministry of Transport's recorded traffic is about 30 yachts a year, so a quiet afternoon with plenty of empty berths is the normal state of the place and not a sign that you came on the wrong day. The life you see on the promenade is the shops and the walks; the berths are the part that runs on its own clock.",
+            "ar": "خد أرقام المراكب بخفة وأنت بتتفرج على الحوض. السعة المنشورة حوالي 188 يخت، والتردد المسجل في وزارة النقل حوالي 30 يخت في السنة، يعني عصر هادي فيه مراسي فاضية كتير هو الحالة الطبيعية للمكان، مش دليل إنك جيت في اليوم الغلط. الحياة اللي بتشوفها على الممشى هي المحلات والمشية؛ والمراسي هي الجزء اللي ماشي على ساعته."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+            "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/"
+          ]
+        },
+        {
+          "text": {
+            "en": "Before you go, take the position as it is rather than as the opening promised. The 2008 reports describe a district of apartments, a hotel and close to 100 shops; what is open on any given evening is a matter for the operator and the tenants, and boat trips, events and outlet hours all move with the season. Check the current position on the day instead of planning around a list from a decade-old page.",
+            "ar": "قبل ما تروح، خد الموقف زي ما هو مش زي ما الافتتاح وعد. تقارير 2008 بتوصف حي فيه شقق وفندق وقريب من 100 محل؛ واللي فاتح في أي ليلة دي حاجة ترجع للمشغل والمستأجرين، ورحلات القوارب والفعاليات ومواعيد المحلات كلها بتتحرك مع الموسم. اسأل على الوضع الحالي في نفس اليوم بدل ما تخطط على قايمة من صفحة عمرها عشر سنين."
+          },
+          "source_urls": [
+            "https://dailynewsegypt.com/2008/06/13/change-on-the-horizon-for-hurghada-with-new-marina/",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
+          ]
+        }
+      ],
       "source_urls": [
-        "https://hurghada-marina.com/"
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+        "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/",
+        "https://dailynewsegypt.com/2008/06/13/change-on-the-horizon-for-hurghada-with-new-marina/",
+        "https://hurghada-marina.com/about-marina/"
       ]
     },
     "nearby": {
