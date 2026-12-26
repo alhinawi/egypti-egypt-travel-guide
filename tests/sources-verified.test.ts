@@ -16,6 +16,14 @@ const sites=(urls:string[]|undefined):string[]=>{
 };
 const numbered=(text:string|undefined):boolean=>/[0-9]/.test(text||'');
 
+/**
+ * An item may keep a sourced fact that has only one publisher if the item says why, in writing,
+ * in `singleSource`. The reason is required: an exemption without one fails the tests below, and
+ * every exemption is listed in docs/qa/single-source-exemptions.md so it stays visible and counted.
+ */
+const MIN_REASON=40;
+const exempt=(item:any):boolean=>typeof item?.singleSource==='string'&&item.singleSource.trim().length>=MIN_REASON;
+
 const pages=Object.entries(articles as Record<string,any>).filter(([,article])=>article?.sources_verified===true);
 
 test('the flag is a boolean true, never a count or a date',()=>{
@@ -31,6 +39,7 @@ test('a verified page carries two independent sites on every numbered item',()=>
       if(!block)continue;
       for(const [index,item] of (block.items||[]).entries()){
         if(!numbered(item.text?.en))continue;
+        if(exempt(item))continue;
         assert.ok(sites(item.source_urls).length>=2,`${id} ${section} item ${index}: a number on ${sites(item.source_urls).length} site(s)`);
       }
       for(const paragraph of String(block.en||'').split('\n\n')){
@@ -43,6 +52,7 @@ test('a verified page carries two independent sites on every numbered item',()=>
       if(!Array.isArray(list))continue;
       for(const [index,item] of list.entries()){
         if(!numbered(item.text?.en))continue;
+        if(exempt(item))continue;
         assert.ok(sites(item.source_urls).length>=2,`${id} ${section} item ${index}: a number on ${sites(item.source_urls).length} site(s)`);
       }
     }
@@ -79,4 +89,40 @@ test('a verified page names its lead-ins instead of instructing the reader',()=>
       assert.ok(!commands.has(first),`${id} ${section} lead-in is a command: "${head}"`);
     }
   }
+});
+
+const allItems=(article:any):[string,any][]=>{
+  const out:[string,any][]=[];
+  for(const section of ['history','see'])for(const [i,item] of (article?.[section]?.items||[]).entries())out.push([`${section} item ${i}`,item]);
+  for(const section of ['eat','wear','buy','nearby'])if(Array.isArray(article?.[section]))article[section].forEach((item:any,i:number)=>out.push([`${section} item ${i}`,item]));
+  return out;
+};
+
+test('a single-source exemption carries a written reason',()=>{
+  for(const [id,article] of Object.entries(articles as Record<string,any>)){
+    for(const [where,item] of allItems(article)){
+      if(!item||typeof item!=='object'||!('singleSource' in item))continue;
+      assert.equal(typeof item.singleSource,'string',`${id} ${where}: singleSource is not a string`);
+      assert.ok(item.singleSource.trim().length>=MIN_REASON,`${id} ${where}: singleSource has no usable reason`);
+    }
+  }
+});
+
+test('the single-source exemption list matches the articles',async()=>{
+  const fs=await import('node:fs/promises');
+  const file=await fs.readFile(new URL('../docs/qa/single-source-exemptions.md',import.meta.url),'utf8');
+  const listed=new Set<string>();
+  for(const line of file.split('\n')){
+    const cells=line.split('|').map(c=>c.trim());
+    if(cells.length<4||cells[1]==='Page'||cells[1].startsWith('---')||cells[1]==='')continue;
+    listed.add(`${cells[1]} ${cells[2]}`);
+    assert.ok(cells[3].length>=MIN_REASON,`${cells[1]} ${cells[2]}: the list has no reason`);
+  }
+  const actual=new Set<string>();
+  for(const [id,article] of Object.entries(articles as Record<string,any>)){
+    for(const [where,item] of allItems(article)){
+      if(item&&typeof item==='object'&&typeof item.singleSource==='string')actual.add(`${id} ${where}`);
+    }
+  }
+  assert.deepEqual([...listed].sort(),[...actual].sort(),'docs/qa/single-source-exemptions.md is out of date: run node scripts/single-source-exemptions.mjs');
 });
