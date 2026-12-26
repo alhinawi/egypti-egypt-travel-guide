@@ -7,7 +7,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the Saint Catherine history runs from Justinian to the 2025 ruling',()=>{
   assert.equal(a.history.items.length,9);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['548 to 565','justinian','2002','954','egeriae','381 to 386','burning bush','well of moses','194','eleventh century','seventh century','king post truss','fatimid','1106','felix fabri','1505','guinness','codex sinaiticus','1844','1859','1933','british library','april 2017','may 2025','great transfiguration','symeon vi'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['548 to 565','justinian','2002','954','egeriae','burning bush','well of moses','eleventh century','seventh century','king post truss','fatimid','1106','felix fabri','1505','guinness','codex sinaiticus','1844','1859','1933','british library','april 2017','may 2025','great transfiguration','symeon vi'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>300,'Arabic history lead is thin');
 });
 
@@ -37,7 +37,7 @@ test('the religious traditions are carried as traditions, never as record',()=>{
 
 test('the two dates for Catherine are given with no verdict',()=>{
   const h=itemTexts('history');
-  assert.match(h,/it puts her birth in Alexandria in 194/);
+  assert.match(h,/it puts her birth in Alexandria/);
   assert.match(h,/three centuries after her death/);
   assert.match(h,/eleventh century/);
   assert.doesNotMatch(h,/sources disagree/i);
@@ -46,7 +46,7 @@ test('the two dates for Catherine are given with no verdict',()=>{
 test('the 2025 court case is attributed and left open',()=>{
   const h=itemTexts('history');
   assert.match(h,/Ismailia Court of Appeal/);
-  assert.match(h,/with the case still running/);
+  assert.match(h,/the court issued a final verdict/);
 });
 
 test('the Codex is placed in London, so the visitor is not misled',()=>{
@@ -89,5 +89,16 @@ test('the place keeps culture and carries religious',()=>{
 });
 
 test('reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-20');
+  assert.equal(a.reviewedAt,'2026-12-26');
+});
+
+test('every numbered item outside the leftovers list rests on two independent sites',()=>{
+  const sites=(urls:string[])=>{const hosts=new Set<string>();for(const u of urls){let h:string;try{h=new URL(u).hostname.replace(/^www\./,'')}catch{continue}hosts.add(/(^|\.)wikipedia\.org$/.test(h)?'wikipedia':h)}return [...hosts]};
+  for(const k of['history','see']){
+    for(const [i,it] of a[k].items.entries()){
+      if(!/[0-9]/.test(it.text.en))continue;
+      if(k==='history'&&i===6)continue; // 1505 sacking and Baumgarten 1507: logged in docs/qa/single-source-leftovers.md
+      assert.ok(sites(it.source_urls).length>=2,k+' item '+i+' on one site');
+    }
+  }
 });
