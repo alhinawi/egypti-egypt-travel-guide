@@ -7163,50 +7163,58 @@
   },
   "philae": {
     "see": {
-      "en": "Read the complex in the order it was built and the visit holds together: the approach over water, the first pylon and its colonnade, the sanctuary of Isis with the birth room beside it, then the kiosk and the smaller temples round the edge, and finally the Christian layer on top of all of it. Then remember that the ground under you was shaped by engineers, and look at the water instead, because the original island is still out there under it.",
-      "ar": "اقرا المجموعة بالترتيب اللي اتبنت بيه والزيارة هتتماسك: الوصول على المية، وبعدها البوابة الأولى وأعمدتها، وبعدها قدس أقداس إيزيس وحجرة الولادة جنبه، وبعدها المقصورة والمعابد الصغيرة على الحواف، وفي الآخر الطبقة المسيحية فوق كل ده. وبعدين افتكر إن الأرض اللي تحت رجلك مهندسين هما اللي شكلوها، وبص على المية بدلها، لأن الجزيرة الأصلية لسه هناك تحتها.",
+      "en": "The complex reads in the order it was built and the visit holds together: the approach over water, the first pylon and its colonnade, the sanctuary of Isis with the birth room beside it, then the kiosk and the smaller temples round the edge, and finally the Christian layer on top of all of it. The ground under you was shaped by engineers as well, and the original island is still out there under the water a few hundred metres away.",
+      "ar": "المجموعة بتتقرا بالترتيب اللي اتبنت بيه والزيارة بتتماسك: الوصول على المية، وبعدها البوابة الأولى وأعمدتها، وبعدها قدس أقداس إيزيس وحجرة الولادة جنبه، وبعدها المقصورة والمعابد الصغيرة على الحواف، وفي الآخر الطبقة المسيحية فوق كل ده. والأرض اللي تحت رجلك مهندسين شكلوها هي كمان، والجزيرة الأصلية لسه هناك تحت المية على بعد كام مية متر.",
       "sources": [
         "https://en.wikipedia.org/wiki/Philae_temple_complex",
         "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9",
         "https://whc.unesco.org/en/list/88/",
         "https://egymonuments.gov.eg/en/archaeological-sites/philae",
-        "https://egymonuments.gov.eg/ar/archaeological-sites/philae"
+        "https://egymonuments.gov.eg/ar/archaeological-sites/philae",
+        "https://www.britannica.com/place/Philae-island-Egypt",
+        "https://escholarship.org/uc/item/6061m848"
       ],
       "source_urls": [
         "https://en.wikipedia.org/wiki/Philae_temple_complex",
         "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9",
         "https://whc.unesco.org/en/list/88/",
         "https://egymonuments.gov.eg/en/archaeological-sites/philae",
-        "https://egymonuments.gov.eg/ar/archaeological-sites/philae"
+        "https://egymonuments.gov.eg/ar/archaeological-sites/philae",
+        "https://www.britannica.com/place/Philae-island-Egypt",
+        "https://escholarship.org/uc/item/6061m848"
       ],
       "items": [
         {
           "text": {
-            "en": "The water is the whole reason the temple stands where it does. The complex sits on Agilkia, an island in the reservoir of the Aswan Low Dam, and the original Philae island is a few hundred metres away under the same water. The Arabic reference records the engineering in detail, including the 3,000 steel plates and the sand washed in from the cataract quarries five kilometres off, which is worth knowing before you look at a temple that appears to have always been there.",
+            "en": "The water is the whole reason the temple stands where it does. The complex sits on Agilkia, an island in the reservoir of the Aswan Low Dam, and the original Philae island is a few hundred metres away under the same water. The Arabic reference records the engineering in detail, including the 3,000 steel plates and the sand washed in from the cataract quarries five kilometres off, which is worth knowing before you look at a temple that appears to have always been there. The encyclopedia gives the island's size before the dam, 460 by 150 metres, and records the move to higher ground on Agilkia.",
             "ar": "المية هي السبب الكامل إن المعبد في المكان ده. المجموعة على أجيليكا، جزيرة في بحيرة سد أسوان الأول، وجزيرة فيلة الأصلية على بعد كام مية متر تحت نفس المية. والمرجع العربي بيسجل الهندسة بالتفصيل، ومنها 3,000 لوح صلب والرمل اللي اتغسل من محاجر الشلال على بعد خمس كيلومتر، وده يستاهل تعرفه قبل ما تبص لمعبد شكله كأنه كان هنا من الأول."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Philae_temple_complex",
-            "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9"
+            "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9",
+            "https://www.britannica.com/place/Philae-island-Egypt",
+            "https://whc.unesco.org/en/list/88/"
           ]
         },
         {
           "text": {
-            "en": "Then the first pylon and the colonnade behind it, which is where the site announces itself. The English reference records Latin inscriptions left at the first pylon by three Romans, perhaps ambassadors, in the summer of 116 BC, the oldest known Latin inscriptions in Egypt, and notes that Nectanebo I's gateway was later built into that same pylon, so the entrance carries four centuries of building in one wall.",
+            "en": "Then the first pylon and the colonnade behind it, which is where the site announces itself. The English reference records Latin inscriptions left at the first pylon by three Romans, perhaps ambassadors, in the summer of 116 BC, the oldest known Latin inscriptions in Egypt, and notes that Nectanebo I's gateway was later built into that same pylon, so the entrance carries four centuries of building in one wall. The encyclopedia credits the present colonnade to Nectanebo II and the completion of the Isis complex to Ptolemy II and Ptolemy III, which is the same wall read in sequence.",
             "ar": "وبعدها البوابة الأولى والأعمدة اللي وراها، وهنا المكان بيعلن عن نفسه. المرجع الإنجليزي بيسجل نقوش لاتينية سابها عند البوابة الأولى تلات رومان، يمكن سفراء، في صيف سنة 116 قبل الميلاد، وهي أقدم نقوش لاتينية معروفة في مصر، وبيذكر إن بوابة نختنبو الأول اتحطت بعد كده في نفس البوابة، فالمدخل شايل أربع قرون من البناء في حيط واحد."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Philae_temple_complex"
+            "https://en.wikipedia.org/wiki/Philae_temple_complex",
+            "https://www.britannica.com/place/Philae-island-Egypt"
           ]
         },
         {
           "text": {
-            "en": "The sanctuary of Isis is the heart of it, and the birth room beside it is the part most people walk past. The ministry describes the temple as begun by Ptolemy II for Isis, mother of Horus, and points to the mammisi scene where Isis suckles her son in the marshes, which is the theological point of the whole complex: kingship, birth and protection in one room. Read the wall for that scene before reading it for decoration.",
+            "en": "The sanctuary of Isis is the heart of it, and the birth room beside it is the part most people walk past. The ministry describes the temple as begun by Ptolemy II for Isis, mother of Horus, and points to the mammisi scene where Isis suckles her son in the marshes, which is the theological point of the whole complex: kingship, birth and protection in one room. Read the wall for that scene before reading it for decoration. The encyclopedia has the Isis complex completed by Ptolemy II and his successor Ptolemy III, so the ministry's beginning and the encyclopedia's completion sit in the same reign.",
             "ar": "قدس أقداس إيزيس هو القلب، وحجرة الولادة جنبه هي الجزء اللي أغلب الناس بتعديه. الوزارة بتوصف المعبد إنه بدأه بطلميوس الثاني لإيزيس أم حورس، وبتشاور على منظر الماميزي اللي إيزيس فيه بترضع ابنها في الأحراش، ودي النقطة اللاهوتية للمجموعة كلها: الملكية والولادة والحماية في أوضة واحدة. اقرا الحيط عشان المنظر ده قبل ما تقراه كزينة."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/archaeological-sites/philae",
-            "https://egymonuments.gov.eg/ar/archaeological-sites/philae"
+            "https://egymonuments.gov.eg/ar/archaeological-sites/philae",
+            "https://www.britannica.com/place/Philae-island-Egypt"
           ]
         },
         {
@@ -7232,7 +7240,7 @@
         },
         {
           "text": {
-            "en": "Then look for the church, because the Christian layer is not hidden away in a corner. The ministry says the temple was converted into a church and many inscriptions were deliberately destroyed; the English reference records a Christian altar in the first hypostyle hall and a petition from a bishop of Syene in the mid fifth century showing several churches working on the island alongside the temples; the Arabic reference describes the colonnade hall being adapted and stone taken from older structures to build churches. The damage and the reuse are the same fact seen twice.",
+            "en": "The church is the piece most visitors read as damage, and the Christian layer is not hidden away in a corner. The ministry says the temple was converted into a church and many inscriptions were deliberately destroyed; the English reference records a Christian altar in the first hypostyle hall and a petition from a bishop of Syene in the mid fifth century showing several churches working on the island alongside the temples; the Arabic reference describes the colonnade hall being adapted and stone taken from older structures to build churches. The damage and the reuse are the same fact seen twice.",
             "ar": "وبعدين دوّر على الكنيسة، لأن الطبقة المسيحية مش مستخبية في ركن. الوزارة بتقول إن المعبد اتحول لكنيسة وإن نقوش كتير اتمحيت عن قصد؛ والمرجع الإنجليزي بيسجل مذبح مسيحي في قاعة الأعمدة الأولى وعرايض من أسقف أسوان في نص القرن الخامس بتبين كنايس كتير شغالة على الجزيرة جنب المعابد؛ والمرجع العربي بيوصف قاعة الأعمدة وهي بتتظبط والحجر اللي اتاخد من مباين أقدم لبناء الكنايس. والتخريب وإعادة الاستخدام حقيقة واحدة بتتشاف مرتين."
           },
           "source_urls": [
@@ -7243,11 +7251,12 @@
         },
         {
           "text": {
-            "en": "The last thing to do is walk to the water's edge and look back at the whole island as a piece of engineering. The English reference says Agilkia had its top removed and was levelled to match the old contours of Philae as closely as possible, which means the shoreline you are looking at is a drawing made in the 1970s of a shore that no longer exists. That is not a reason to value the place less; it is the most interesting thing about it.",
+            "en": "The last thing to do is walk to the water's edge and look back at the whole island as a piece of engineering. The English reference says Agilkia had its top removed and was levelled to match the old contours of Philae as closely as possible, which means the shoreline you are looking at is a drawing made in the 1970s of a shore that no longer exists. That is not a reason to value the place less; it is the most interesting thing about it. The encyclopedia records the same operation from the other end: the temples were removed to higher ground on Agilkia, the island was levelled to resemble the original Philae, and they reopened there in 1980.",
             "ar": "آخر حاجة تعملها تمشي على حرف المية وتبص على الجزيرة كلها كعمل هندسي. المرجع الإنجليزي بيقول إن قمة أجيليكا اتشالت واتسوّت عشان تطابق خطوط فيلة القديمة على أقرب ما يمكن، ومعنى ده إن الشط اللي بتبص عليه رسم اتعمل في السبعينات لشط مابقاش موجود. وده مش سبب تقلل من قيمة المكان، ده أكتر حاجة مثيرة فيه."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Philae_temple_complex"
+            "https://en.wikipedia.org/wiki/Philae_temple_complex",
+            "https://www.britannica.com/place/Philae-island-Egypt"
           ]
         }
       ]
@@ -7361,6 +7370,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/Asswan_62414.csv"
       ]
     },
+    "sources_verified": true,
     "reviewedAt": "2026-12-18",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
@@ -7379,41 +7389,47 @@
       }
     ],
     "history": {
-      "en": "A temple complex that was taken apart and put back together somewhere else, which is the first thing to understand about it: what you walk on is a reconstruction of an island that is now under water a few hundred metres away. The reason to go is that the move did not empty the place. It is still the best complete Ptolemaic temple group in Egypt, and the last place where the old religion was practised, which is why its walls carry the final inscriptions in the old scripts.",
+      "en": "This temple complex was taken apart and put back together somewhere else, which is the first thing to understand about it: what you walk on is a reconstruction of an island that is now under water a few hundred metres away. The reason to go is that the move did not empty the place. It is still the best complete Ptolemaic temple group in Egypt, and the last place where the old religion was practised, which is why its walls carry the final inscriptions in the old scripts.",
       "ar": "مجموعة معابد اتفككت واتجمعت تاني في مكان تاني، ودي أول حاجة تفهمها عنها: اللي بتمشي عليه إعادة بناء لجزيرة بقت تحت المية على بعد كام مية متر. وسبب الزيارة إن النقل ما فرّغش المكان. لسه أحسن مجموعة معابد بطلمية كاملة في مصر، وآخر مكان اتعبست فيه الديانة القديمة، وعشان كده حيطانه شايلة آخر النقوش بالخطوط القديمة. والحكاية كلها في اسم اتفسر بأكتر من طريقة، وفي معبد كبير اتبني على مدى قرون، وفي كنيسة اتبنت جوه المعبد، وفي عملية إنقاذ اتعملت على مراحل.",
       "sources": [
         "https://en.wikipedia.org/wiki/Philae_temple_complex",
         "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9",
         "https://whc.unesco.org/en/list/88/",
         "https://egymonuments.gov.eg/en/archaeological-sites/philae",
-        "https://egymonuments.gov.eg/ar/archaeological-sites/philae"
+        "https://egymonuments.gov.eg/ar/archaeological-sites/philae",
+        "https://www.britannica.com/place/Philae-island-Egypt",
+        "https://escholarship.org/uc/item/6061m848"
       ],
       "source_urls": [
         "https://en.wikipedia.org/wiki/Philae_temple_complex",
         "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9",
         "https://whc.unesco.org/en/list/88/",
         "https://egymonuments.gov.eg/en/archaeological-sites/philae",
-        "https://egymonuments.gov.eg/ar/archaeological-sites/philae"
+        "https://egymonuments.gov.eg/ar/archaeological-sites/philae",
+        "https://www.britannica.com/place/Philae-island-Egypt",
+        "https://escholarship.org/uc/item/6061m848"
       ],
       "items": [
         {
           "text": {
-            "en": "The name has three readings and none of them settles the others. The English reference gives the ancient Egyptian name of the smaller island as meaning 'boundary', which fits a place at the southern edge of the country; the Arabic reference gives the Egyptian name as Bilak or Bilakh with the same sense, the limit or the end, and gives the Greek Philai as 'the beloved'; it also records the Arabic name Anas al-Wujud, taken from the hero of a tale in the Thousand and One Nights, which is a story about the name rather than an etymology. All three are given as their sources have them.",
+            "en": "The name has three readings and none of them settles the others. The English reference gives the ancient Egyptian name of the smaller island as meaning 'boundary', which fits a place at the southern edge of the country; the Arabic reference gives the Egyptian name as Bilak or Bilakh with the same sense, the limit or the end, and gives the Greek Philai as 'the beloved'; it also records the Arabic name Anas al-Wujud, taken from the hero of a tale in the Thousand and One Nights, which is a story about the name rather than an etymology. All three are given as their sources have them. The encyclopedia carries the same set of names independently, P-aaleq for the island, the Coptic Pilak as the end or the remote place, the Greek Philae, and the local Qasr Anas al-Wujud, so the boundary sense is not one reference's invention.",
             "ar": "الاسم ليه تلات قراءات ومفيش واحدة فيهم بتحسم التانية. المرجع الإنجليزي بيدي الاسم المصري القديم للجزيرة الصغيرة بمعنى الحد، وده يناسب مكان على آخر البلد من ناحية الجنوب؛ والمرجع العربي بيدي الاسم المصري بيلاك أو بيلاخ بنفس المعنى، الحد أو النهاية، وبييدي اليوناني فيلاي بمعنى الحبيبة؛ وبيعرض كمان الاسم العربي أنس الوجود، مأخوذ من بطل حكاية في ألف ليلة وليلة، ودي حكاية عن الاسم مش أصل لغوي. والتلاتة مكتوبين زي ما كل مصدر بيقولهم."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Philae_temple_complex",
-            "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9"
+            "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9",
+            "https://www.britannica.com/place/Philae-island-Egypt"
           ]
         },
         {
           "text": {
-            "en": "The first buildings are older than the Ptolemaic temple everyone comes for. The English reference has a shrine built by Taharqa of the Twenty-Fifth Dynasty as the first religious structure on the island, probably for Amun and known only from blocks reused in later walls, and then a kiosk of Psamtik II as the oldest temple certainly there and the first evidence of Isis worship, followed by work under Amasis II and Nectanebo I, of which two pieces survive: a kiosk that was the vestibule of the old Isis temple and a gateway later built into the first pylon. The Arabic reference instead calls the temples of Thutmose III the oldest on the island, so the two references start the sequence at different points and both are given.",
+            "en": "The first buildings are older than the Ptolemaic temple everyone comes for. The English reference has a shrine built by Taharqa of the Twenty-Fifth Dynasty as the first religious structure on the island, probably for Amun and known only from blocks reused in later walls, and then a kiosk of Psamtik II as the oldest temple certainly there and the first evidence of Isis worship, followed by work under Amasis II and Nectanebo I, of which two pieces survive: a kiosk that was the vestibule of the old Isis temple and a gateway later built into the first pylon. The Arabic reference instead calls the temples of Thutmose III the oldest on the island, so the two references start the sequence at different points and both are given. The encyclopedia starts the sequence the same way and carries it further: structures of Taharqa first, the Saites' earliest-known temple found dismantled and reused in the Ptolemaic work, and the present colonnade credited to Nectanebo II.",
             "ar": "أول المباني أقدم من المعبد البطلمي اللي الناس بتروح عشانه. المرجع الإنجليزي بيحط ضريح بناه طهرقا من الأسرة الخامسة والعشرين كأول مبنى ديني على الجزيرة، وغالباً كان للإله آمون ومعروف بس من بلوكات اتعاد استخدامها في حيطان أحدث، وبعده مقصورة لبسماتيك الثاني كأقدم معبد مؤكد عليها وأول دليل على عبادة إيزيس، وبعدهم شغل في عهد أحمس الثاني ونختنبو الأول، فضل منه حاجتين: مقصورة كانت مدخل معبد إيزيس القديم، وبوابة اتحطت بعد كده في البوابة الأولى. أما المرجع العربي فبيسمي معابد تحتمس الثالث أقدم اللي على الجزيرة، فالمرجعين بيبدأوا السلسلة من نقط مختلفة والاتنين مكتوبين."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Philae_temple_complex",
-            "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9"
+            "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9",
+            "https://www.britannica.com/place/Philae-island-Egypt"
           ]
         },
         {
@@ -7428,20 +7444,22 @@
         },
         {
           "text": {
-            "en": "The Ptolemies were not the only builders and the island's politics are visible in its stone. The English reference records contributions from the Nubian king Arqamani to the temple of Arensnuphis and the birth room, and a stela of his successor Adikhalamani, and says experts read those additions two ways: as collaboration between the Nubian and Ptolemaic governments, or as a Nubian occupation of the region enabled by the revolt in Upper Egypt. Arqamani's cartouches were later erased by Ptolemy V and Adikhalamani's stela ended up as filling under the floor of the pronaos, which is a fair summary of how the argument went.",
+            "en": "The Ptolemies were not the only builders and the island's politics are visible in its stone. The English reference records contributions from the Nubian king Arqamani to the temple of Arensnuphis and the birth room, and a stela of his successor Adikhalamani, and says experts read those additions two ways: as collaboration between the Nubian and Ptolemaic governments, or as a Nubian occupation of the region enabled by the revolt in Upper Egypt. Arqamani's cartouches were later erased by Ptolemy V and Adikhalamani's stela ended up as filling under the floor of the pronaos, which is a fair summary of how the argument went. The UCLA Encyclopedia of Egyptology records the same two kings at Philae: Arqamani added to the Arensnuphis temple of Ptolemy IV, which was finished by Ptolemy V once the Upper Egyptian revolt was put down, and a fragment of a stela of Adikhalamani was reused in the floor of the Isis temple. It also argues against reading the period as joint rule at all, which is a third position in the same argument.",
             "ar": "البطالمة ما كانوش البناة الوحيدين، وسياسة الجزيرة باينة في حجرها. المرجع الإنجليزي بيسجل مشاركات من الملك النوبي أرقاماني في معبد أرنسنوفيس وحجرة الولادة، ولوحة لخليفته أدخالاماني، وبيقول إن الخبراء بيقروا الإضافات دي بطريقتين: تعاون بين الحكومتين النوبية والبطلمية، أو احتلال نوبي للمنطقة استغله ثورة الصعيد. وخراطيش أرقاماني اتمحيت بعد كده على إيد بطلميوس الخامس، ولوحة أدخالاماني خلصت ردْم تحت أرضية الصالة، وده تلخيص عادل للخلاف."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Philae_temple_complex"
+            "https://en.wikipedia.org/wiki/Philae_temple_complex",
+            "https://escholarship.org/uc/item/6061m848"
           ]
         },
         {
           "text": {
-            "en": "The Roman layer is the last building phase and the beginning of the end. The English reference records additions down to Caracalla and a triple arch built by Diocletian, and the political fact behind the architecture: in 298 Diocletian ceded Roman territory south of the First Cataract to the Nobades and pulled the frontier back to about Philae itself, after which the Kushite king Yesebokheamani made a pilgrimage there and may have taken over the Roman position. A relief in the so-called Meroitic chamber shows a Kushite delegation in two processions, which is the island still working as a diplomatic meeting point.",
+            "en": "The Roman layer is the last building phase and the beginning of the end. The English reference records additions down to Caracalla and a triple arch built by Diocletian, and the political fact behind the architecture: in 298 Diocletian ceded Roman territory south of the First Cataract to the Nobades and pulled the frontier back to about Philae itself, after which the Kushite king Yesebokheamani made a pilgrimage there and may have taken over the Roman position. A relief in the so-called Meroitic chamber shows a Kushite delegation in two processions, which is the island still working as a diplomatic meeting point. The UCLA Encyclopedia of Egyptology dates the Kushite king it calls Amaniyesebokhe to Diocletian's reign, at the end of the third century, which is the same moment the frontier moved.",
             "ar": "الطبقة الرومانية هي آخر مرحلة بناء وبداية النهاية. المرجع الإنجليزي بيسجل إضافات لحد كاراكلا وقوس تلاتي بناه دقلديانوس، والحقيقة السياسية ورا العمارة: سنة 298 دقلديانوس تنازل عن الأرض الرومانية جنوب الشلال الأول للنوباديين ورقّم الحدود لحد فيلة نفسها، وبعدها الملك الكوشي يسيبوخياماني عمل حج هناك ويمكن خد مكان الرومان. وفي نقش في الحجرة المعروفة بالمروية بعثة كوشية في موكبين، وده بيبين الجزيرة لسه شغالة كنقطة لقاء دبلوماسي."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Philae_temple_complex"
+            "https://en.wikipedia.org/wiki/Philae_temple_complex",
+            "https://escholarship.org/uc/item/6061m848"
           ]
         },
         {
@@ -7517,6 +7535,8 @@
       }
     ],
     "sourceLabels": {
+      "https://www.britannica.com/place/Philae-island-Egypt": "Philae, Encyclopaedia Britannica",
+      "https://escholarship.org/uc/item/6061m848": "Meroe and Egypt, UCLA Encyclopedia of Egyptology (Kuckertz, 2021)",
       "https://en.wikipedia.org/wiki/Philae_temple_complex": "Philae temple complex, English Wikipedia",
       "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9": "فيلة, Arabic Wikipedia",
       "https://whc.unesco.org/en/list/88/": "UNESCO World Heritage Centre, Nubian Monuments from Abu Simbel to Philae",
