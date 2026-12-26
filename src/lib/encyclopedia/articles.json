@@ -42120,39 +42120,54 @@
       ]
     },
     "see": {
-      "en": "Look for these features where current access permits.",
-      "ar": "دور على التفاصيل دي في الأجزاء المتاحة للزيارة.",
+      "en": "A dry limestone valley on the eastern edge of Cairo, running east to west for about 30 kilometres, with walls of roughly 50 metres on both sides and smaller valleys feeding into it: the city’s own desert canyon rather than a remote protectorate.",
+      "ar": "وادي جيري جاف على الحرف الشرقي من القاهرة، ماشي من الشرق للغرب لحوالي 30 كيلومتر، وحيطانه حوالي 50 متر على الناحيتين، ووديان أصغر بتصب فيه: كانيون صحراوي بتاع المدينة نفسها مش محمية بعيدة.",
       "items": [
         {
           "text": {
-            "en": "Limestone canyon walls and the branching dry valley.",
-            "ar": "جوانب الوادي من الحجر الجيري ومجاريه الجافة المتفرعة."
+            "en": "The rock is marine: the Cairo portal records the limestone as deposited in a marine environment in the Eocene, around 60 million years ago, which is why the valley is rich in fossils. Nature Conservation Egypt describes the same ground as steep limestone escarpments and deep wadis, part of the Northern Eastern Desert geological system.",
+            "ar": "الصخر بحري الأصل: بوابة القاهرة بتسجل إن الحجر الجيري اترسب في بيئة بحرية في عصر الإيوسين، حوالي 60 مليون سنة، وعشان كده الوادي غني بالحفريات. وجمعية صون الطبيعة في مصر بتوصف نفس الأرض بحواف جيرية شديدة ونطاقات وديان عميقة، جزء من النظام الجيولوجي للصحراء الشرقية الشمالية."
           },
           "source_urls": [
-            "https://cairo.gov.eg/en/tourism/tourism-destinations/nature-reserves/"
+            "https://cairo.gov.eg/en/tourism/tourism-destinations/nature-reserves/",
+            "https://natureegypt.org/what-we-do/massage/wadi-degla-virtual-museum"
           ]
         },
         {
           "text": {
-            "en": "Rock layers and geological detail without removing fossils.",
-            "ar": "طبقات الصخور وتفاصيلها الجيولوجية من غير أخذ حفريات."
+            "en": "The canyon shape comes from water: rain running down the falls cut into the limestone over time, which is what the portal compares to the Grand Canyon, and the same process left the rock layers the valley is read by today.",
+            "ar": "شكل الكانيون جاي من المية: مية المطر وهي نازلة الشلالات حفرت في الحجر الجيري على مدى الزمن، وده اللي البوابة بتقارنه بالجراند كانيون، ونفس العملية سابت طبقات الصخر اللي الوادي بيتقري بيها النهاردة."
           },
           "source_urls": [
-            "https://cairo.gov.eg/en/tourism/tourism-destinations/nature-reserves/"
+            "https://cairo.gov.eg/en/tourism/tourism-destinations/nature-reserves/",
+            "https://natureegypt.org/what-we-do/massage/wadi-degla-virtual-museum"
           ]
         },
         {
           "text": {
-            "en": "Desert scenery along permitted routes; wildlife sightings are not guaranteed.",
-            "ar": "المنظر الصحراوي على المسارات المسموح بيها؛ مشاهدة الحيوانات مش مضمونة."
+            "en": "It is a protected area, declared in 1999: the cabinet decree of 17 January 1999 brought the area east of Maadi under the 1983 protected areas law, and Nature Conservation Egypt records 1999 as the year the area was officially declared.",
+            "ar": "المكان محمية، واتعلن سنة 1999: قرار مجلس الوزراء بتاريخ 17 يناير 1999 حط المنطقة شرق المعادي تحت قانون المحميات لسنة 1983، وجمعية صون الطبيعة في مصر بتسجل 1999 كسنة الإعلان الرسمي."
           },
           "source_urls": [
+            "https://mksegypt.org/ar/decisions/28062",
+            "https://natureegypt.org/what-we-do/massage/wadi-degla-virtual-museum"
+          ]
+        },
+        {
+          "text": {
+            "en": "It is an urban-edge reserve under pressure from the city’s expansion, recreational overuse and infrastructure, so walk the permitted routes, leave the fossils and the rock where they are, and check the current position on access with the reserve before you go.",
+            "ar": "محمية على حرف المدينة وبتتعرض لضغط من التوسع العمراني والاستخدام الترفيهي الزايد والبنية التحتية، فامشي في المسارات المسموح بيها، وسيب الحفريات والصخر في مكانهم، واسأل المحمية عن موقف الدخول الحالي قبل ما تروح."
+          },
+          "source_urls": [
+            "https://natureegypt.org/what-we-do/massage/wadi-degla-virtual-museum",
             "https://cairo.gov.eg/en/tourism/tourism-destinations/nature-reserves/"
           ]
         }
       ],
       "source_urls": [
-        "https://cairo.gov.eg/en/tourism/tourism-destinations/nature-reserves/"
+        "https://cairo.gov.eg/en/tourism/tourism-destinations/nature-reserves/",
+        "https://natureegypt.org/what-we-do/massage/wadi-degla-virtual-museum",
+        "https://mksegypt.org/ar/decisions/28062"
       ]
     },
     "nearby": {
@@ -44049,39 +44064,54 @@
       ]
     },
     "see": {
-      "en": "Look for these features where current access permits.",
-      "ar": "دور على التفاصيل دي في الأجزاء المتاحة للزيارة.",
+      "en": "A fossil forest in the desert east of Cairo, at a hill called Gebel El Khashab, Wood Mountain, about 30 kilometres from the city and also known as the Maadi or New Cairo Petrified Forest: Oligocene sediments holding silicified tree trunks, described in the geological literature as one of the most spectacular fossil forests in the world.",
+      "ar": "غابة متحجرة في صحرا شرق القاهرة، عند تل اسمه جبل الخشب، على حوالي 30 كيلومتر من المدينة، ومعروفة كمان بغابة المعادي المتحجرة أو غابة القاهرة الجديدة: رواسب أوليجوسينية فيها جذوع شجر متسيّلة، وبيوصفها البحث الجيولوجي كواحدة من أروع الغابات المتحجرة في العالم.",
       "items": [
         {
           "text": {
-            "en": "Petrified wood fragments and cylindrical trunk sections, where access permits.",
-            "ar": "قطع الخشب المتحجر ومقاطع الجذوع الأسطوانية، في الأجزاء المتاحة."
+            "en": "The Cairo portal records the Gebel El-Khashab Formation as layers of sand, gravel, clay and petrified wood between 70 and 100 metres thick, and the geological study places the fossil forest in Oligocene sediments in the same formation.",
+            "ar": "بوابة القاهرة بتسجل تكوين جبل الخشب كطبقات رمل وحصى وطين وخشب متحجر سمكها بين 70 و100 متر، والدراسة الجيولوجية بتحط الغابة المتحجرة في رواسب أوليجوسينية في نفس التكوين."
           },
           "source_urls": [
+            "https://cairo.gov.eg/en/tourism/tourism-destinations/nature-reserves/",
+            "https://www.scup.com/doi/full/10.18261/let.56.3.6"
+          ]
+        },
+        {
+          "text": {
+            "en": "The trunks are the reason to go: the study records fossilised trunks up to 28 metres long, and the portal describes the pieces as rock-like sections with cylindrical cross-sections from a few centimetres to several metres.",
+            "ar": "الجذوع هي سبب الزيارة: الدراسة بتسجل جذوع متحجرة بطول يوصل إلى 28 متر، والبوابة بتوصف القطع كأجزاء شبه صخرية بمقاطع أسطوانية من كام سنتيمتر لكام متر."
+          },
+          "source_urls": [
+            "https://www.scup.com/doi/full/10.18261/let.56.3.6",
             "https://cairo.gov.eg/en/tourism/tourism-destinations/nature-reserves/"
           ]
         },
         {
           "text": {
-            "en": "The surrounding sand, gravel and clay geological layers.",
-            "ar": "الطبقات الجيولوجية المحيطة من رمل وحصى وطين."
+            "en": "How the wood got here: the portal explains that a branch of the ancient Nile carried the trees over long distances and dropped them at this spot, where they fossilised. The study adds that the wood is mineralised with silica, and reports bone fragments in the same strata, including the thigh bone of a large Oligocene mammal.",
+            "ar": "إزاي الخشب وصل هنا: البوابة بتشرح إن فرع من النيل القديم شال الشجر مسافات طويلة ورماه في المكان ده، وهناك اتحجر. والدراسة بتضيف إن الخشب اتمعدن بالسليكا، وبتذكر قطع عظم في نفس الطبقات، منها عظمة فخذ لحيوان ثديي كبير من العصر الأوليجوسيني."
           },
           "source_urls": [
-            "https://cairo.gov.eg/en/tourism/tourism-destinations/nature-reserves/"
+            "https://cairo.gov.eg/en/tourism/tourism-destinations/nature-reserves/",
+            "https://www.scup.com/doi/full/10.18261/let.56.3.6"
           ]
         },
         {
           "text": {
-            "en": "The story of ancient wood transport and fossilization, rather than expecting shade or dense trees.",
-            "ar": "حكاية نقل الأخشاب القديمة وتحجرها، بدل توقع ضل وأشجار كثيفة."
+            "en": "It has been protected since 1989: FAO records Prime Minister’s Decree No. 944 of 1989 establishing the reserve and its executive council, and the geological study also dates the protected area to 1989. Do not take fossil wood away, and check the current position on access before you go.",
+            "ar": "المكان محمي من سنة 1989: منظمة الأغذية والزراعة بتسجل قرار رئيس الوزراء رقم 944 لسنة 1989 اللي أنشأ المحمية ومجلسها التنفيذي، والدراسة الجيولوجية كمان بترجع المحمية لسنة 1989. متاخدش خشب متحجر معاك، واسأل عن موقف الدخول الحالي قبل ما تروح."
           },
           "source_urls": [
-            "https://cairo.gov.eg/en/tourism/tourism-destinations/nature-reserves/"
+            "https://www.fao.org/faolex/en/documents/LEX-FAOC207822/prime-minister-s-decree-no-944-of-1989-concerning-the-establ-egy-1989",
+            "https://www.scup.com/doi/full/10.18261/let.56.3.6"
           ]
         }
       ],
       "source_urls": [
-        "https://cairo.gov.eg/en/tourism/tourism-destinations/nature-reserves/"
+        "https://cairo.gov.eg/en/tourism/tourism-destinations/nature-reserves/",
+        "https://www.scup.com/doi/full/10.18261/let.56.3.6",
+        "https://www.fao.org/faolex/en/documents/LEX-FAOC207822/prime-minister-s-decree-no-944-of-1989-concerning-the-establ-egy-1989"
       ]
     },
     "nearby": {
