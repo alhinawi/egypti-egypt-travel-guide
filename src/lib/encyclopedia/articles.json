@@ -16313,7 +16313,37 @@
       "ar": "دليل السياحة المصري بيذكر الأسواق التقليدية ضمن مشاهد اليابسة في الغردقة، جنب المارينا والأماكن الثقافية. ده مشهد مختلف عن واجهة المدينة السياحية وممشى المارينا. ركز في اللفة على واجهات المحلات وتنوع المعروض وحركة البيع اليومية، علشان تشوف جانب من المدينة بعيد عن الشواطئ والمنتجعات.",
       "en": "Egypt’s tourism guide lists traditional markets among Hurghada’s land-based sights, next to the marina and the cultural spots. That is a different setting from the resort seafront and the marina boulevard. Notice the shopfronts, the variety of goods and everyday trading, for a view of the city beyond its beaches and resorts.",
       "source_urls": [
-        "https://www.experienceegypt.eg/en/city/23/hurghada"
+        "https://www.experienceegypt.eg/en/city/23/hurghada",
+        "https://en.wikipedia.org/wiki/Hurghada"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "El Dahar is where the city's traditional bazaar sits, and Wikipedia also puts the post office and the long-distance bus stations there, so it is the quarter you pass through on the way in and out of Hurghada. The oldest part of town is Sakala, settled by Ababda fishermen along its natural harbour, and Sheraton Road in Sakala is the busiest stretch of shops and restaurants.",
+            "ar": "الدهار هو مكان البازار التقليدي في المدينة، وويكيبيديا بتحط فيه كمان مكتب البريد ومحطات الأتوبيسات الطويلة، فهو الحي اللي بتعدي عليه وإنت داخل الغردقة أو خارج منها. وأقدم جزء في البلد هو السقالة، اللي سكنها صيادون من العبابدة على الميناء الطبيعي، وشارع شيراتون في السقالة هو أنشط جزء فيه محلات ومطاعم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hurghada"
+          ]
+        },
+        {
+          "text": {
+            "en": "The city's main districts are El Dahar, El Saqqala and El Ahyaa, and Hurghada has grown from a fishing village into one of the largest resort destinations on the Red Sea coast, stretching close to 40 kilometres. That is why the market quarter and the resort strip read as two different towns: one is the working town, the other is built for visitors.",
+            "ar": "أحياء المدينة الرئيسية هي الدهار والسقالة والأحياء، والغردقة كبرت من قرية صيادين لواحدة من أكبر الوجهات السياحية على ساحل البحر الأحمر، وممتدة لحوالي 40 كيلومتر. عشان كده حي الأسواق وشريط المنتجعات بيتقروا كأنهم بلدين: واحد بلد شغال، والتاني مبني للزائر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hurghada"
+          ]
+        },
+        {
+          "text": {
+            "en": "The tourism guide lists the traditional markets next to the marina and the cultural spots as the city's land-based sights, so give the market its own hour rather than folding it into a beach day. Walk the streets off the main one as well as the main one: the trading is spread through the quarter, not lined up in a single row.",
+            "ar": "دليل السياحة المصري بيحط الأسواق التقليدية جنب المارينا والأماكن الثقافية ضمن مشاهد اليابسة، فخد للسوق ساعته لوحده بدل ما تحشره في يوم شط. امشي الشوارع الجانبية مع الرئيسي: البيع منتشر في الحي كله، مش مصفوف في شارع واحد."
+          },
+          "source_urls": [
+            "https://www.experienceegypt.eg/en/city/23/hurghada"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -16460,10 +16490,50 @@
       ]
     },
     "see": {
-      "ar": "صحراء الغردقة بتفتح وجه تاني للمدينة غير البحر. دليل السياحة المصري بيذكر الكثبان ضمن مشاهد اليابسة، وبيحط ركوب الجمل مع مرشد بدوي والزيارة لقرية بدوية قريبة في نفس الباب. بص لاختلاف الأرض المفتوحة عن الكتل الصخرية البعيدة، ولتغير الظلال مع حركة الشمس. المقصود هنا مش معلم أثري واحد، لكن مشهد صحراوي واسع.",
-      "en": "Hurghada’s desert offers a different side of the city from its seafront. Egypt’s tourism guide includes sand dunes among the city’s land-based sights, and puts camel rides with a Bedouin guide and trips to a nearby Bedouin village in the same land category. Notice the contrast between open ground and distant rocky masses, and the changing shadows as the sun moves. This is a broad desert landscape rather than one archaeological landmark.",
+      "ar": "صحراء الغردقة بتفتح وجه تاني للمدينة غير البحر. دليل السياحة المصري بيذكر الكثبان ضمن مشاهد اليابسة، وبيحط رحلة الجمل مع مرشد بدوي في نفس الباب. بص لاختلاف الأرض المفتوحة عن الكتل الصخرية البعيدة، ولتغير الظلال مع حركة الشمس. المقصود هنا مش معلم أثري واحد، لكن مشهد صحراوي واسع، والتفاصيل اللي بعده بتقول إزاي توصل له.",
+      "en": "Hurghada’s desert offers a different side of the city from its seafront. Egypt’s tourism guide includes sand dunes among the city’s land-based sights, and puts camel rides with a Bedouin guide in the same land category. Notice the contrast between open ground and distant rocky masses, and the changing shadows as the sun moves. This is a broad desert landscape rather than one archaeological landmark, and the detail below is about how you reach it.",
       "source_urls": [
-        "https://www.experienceegypt.eg/en/city/23/hurghada"
+        "https://www.experienceegypt.eg/en/city/23/hurghada",
+        "https://en.wikipedia.org/wiki/Hurghada"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Get the geography straight first. Hurghada runs about 36 kilometres along the coast but does not reach far into the desert, and Wikipedia puts the Red Sea Mountains along its western side, so the desert here is the ground immediately behind the city rather than a far-off landscape of its own.",
+            "ar": "ظبط الجغرافيا الأول. الغردقة ممتدة لحوالي 36 كيلومتر على الساحل، بس مش بتوغل كتير في الصحرا، وويكيبيديا بتحط جبال البحر الأحمر على ناحيتها الغربية، يعني الصحرا هنا هي الأرض اللي ورا المدينة على طول، مش مشهد بعيد لوحده."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Hurghada"
+          ]
+        },
+        {
+          "text": {
+            "en": "The tourism guide names the ways people use the dunes: a quad bike, a dune buggy or a jeep. Those are motorised trips over open ground, so go with a licensed operator and ask what safety arrangements and permits the trip carries before you commit to it.",
+            "ar": "دليل السياحة المصري بيسمّي طرق استخدام الكثبان: دراجة رباعية، أو عربية دفع رباعي، أو جيب. دي رحلات بموتور على أرض مفتوحة، فخدها مع مشغّل مرخّص واسأل عن ترتيبات الأمان والتصاريح قبل ما تحجز."
+          },
+          "source_urls": [
+            "https://www.experienceegypt.eg/en/city/23/hurghada"
+          ]
+        },
+        {
+          "text": {
+            "en": "The same page describes a camel ride along the shore with a Bedouin guide, and a longer trip to a nearby Bedouin village to see a different side of Hurghada. Both are arranged trips rather than something you pick up on the beach, so agree the route, the length and the return before you set off.",
+            "ar": "نفس الصفحة بتوصف ركوب جمل على الشط مع مرشد بدوي، ورحلة أطول لقربة بدوية قريبة علشان تشوف وجه تاني من الغردقة. الاتنين رحلات مرتبة مش حاجة بتلاقيها على الشط، فاتفق على الطريق والطول والرجوع قبل ما تتحرك."
+          },
+          "source_urls": [
+            "https://www.experienceegypt.eg/en/city/23/hurghada"
+          ]
+        },
+        {
+          "text": {
+            "en": "Treat the desert as a place with its own rules rather than an empty backdrop: the light and the ground change through the day, and a trip that starts in the afternoon can end after dark. Take water and sun cover, and check the current position on the route and on permits with the operator before you go.",
+            "ar": "تعامل مع الصحرا كإنها مكان له قواعده، مش خلفية فاضية: النور والأرض بيتغيروا على مدار اليوم، ورحلة بتبدأ بعد الضهر ممكن تخلص بعد ما يليل. خد مية وغطا للشمس، واسأل المشغّل عن موقف الطريق والتصاريح الحالي قبل ما تروح."
+          },
+          "source_urls": [
+            "https://www.experienceegypt.eg/en/city/23/hurghada",
+            "https://en.wikipedia.org/wiki/Hurghada"
+          ]
+        }
       ]
     },
     "nearby": {
