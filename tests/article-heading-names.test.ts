@@ -85,10 +85,8 @@ const PENDING=new Set([
   // red sea sinai
   'dahab-mountains',
   'eel-garden',
-  'friday-market',
   'hurghada-desert',
   'hurghada-marina',
-  'hurghada-museum',
   'mount-sinai',
 ]);
 const names:any[]=[];
