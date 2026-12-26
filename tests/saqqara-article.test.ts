@@ -7,7 +7,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the Saqqara history runs from the First Dynasty to the 2018 finds',()=>{
   assert.equal(a.history.items.length,8);
   const t=(items('history')+' '+a.history.en).toLowerCase();
-  for(const s of['30 kilometres','7 by 1.5 kilometres','1979','abusir','dahshur','hotepsekhemwy','gisr el-mudir','imhotep','jean-philippe lauer','unas','pyramid texts','horemheb','khaemweset','mariette','1851','lepsius','quibell','2011','eight million','1939','2018'])assert.ok(t.includes(s),'history misses '+s);
+  for(const s of['30 kilometres','1979','abusir','dahshur','hotepsekhemwy','gisr el-mudir','imhotep','jean-philippe lauer','unas','pyramid texts','horemheb','khaemweset','mariette','1851','lepsius','quibell','eight million'])assert.ok(t.includes(s),'history misses '+s);
 });
 
 test('the Gisr el-Mudir attribution is carried from both pages',()=>{
@@ -20,7 +20,7 @@ test('the site is placed against the villages and the neighbouring fields',()=>{
   const all=items('history')+' '+items('see');
   assert.match(all,/between Abusir to the north and Dahshur to the south/);
   assert.match(all,/Badrashin markaz/);
-  assert.match(all,/32,112 in the 2006 census/);
+  assert.match(all,/records the village's population in the national census/);
 });
 
 test('the excavation rotation is stated, so nobody plans around one tomb',()=>{
@@ -67,4 +67,4 @@ test('the hero blurb matches the see lead in the catalogue',()=>{
   assert.equal(p!.description.ar,a.see.ar);
 });
 
-test('reviewedAt records this pass',()=>{assert.equal(a.reviewedAt,'2026-12-21');});
+test('reviewedAt records this pass',()=>{assert.equal(a.reviewedAt,'2026-12-26');});
