@@ -23,7 +23,6 @@ const PENDING=new Set([
   'bab-zuweila',
   'banha',
   'baron-empain-palace',
-  'bayt-al-suhaymi',
   'ben-ezra-synagogue',
   'beni-suef',
   'bent-pyramid',
