@@ -2564,12 +2564,14 @@
             "ar": "الهرم الأكبر من بره"
           },
           "text": {
-            "en": "At the Great Pyramid, look at the base and the skyline rather than at the entrance. A few casing stones of the fine white Tura limestone survive at the bottom, which is the only place you can see what the whole building once looked like; the rest was stripped and the English reference says the stone may have gone into medieval building work in Cairo. The mass is about 5.5 million tonnes of limestone and 8,000 tonnes of granite, most of it quarried on the spot, and the blocks run from about a tonne to eight or more, so the scale is best read from a distance and then up close at the base course.",
-            "ar": "عند الهرم الأكبر، بص على القاعدة وأفق المبنى مش على المدخل. شوية أحجار كسوة من حجر طرة الأبيض الناعم فاضلة تحت، وهي المكان الوحيد اللي تقدر تشوف فيه الشكل اللي كان عليه المبنى كله؛ والباقي اتشال والمرجع الإنجليزي بيقول إن الحجر ممكن يكون راح في بناء في القاهرة في العصور الوسطى. والكتلة حوالي 5.5 مليون طن جيري و8,000 طن جرانيت، أغلبها اتقطع من المكان نفسه، والبلوك من حوالي طن لتمانية أو أكتر، فالحجم بيتقري من بعيد وبعدها من قريب عند المدماك الأول."
+            "en": "At the Great Pyramid, look at the base and the skyline rather than at the entrance. A few casing stones of the fine white Tura limestone survive at the bottom, which is the only place you can see what the whole building once looked like; the rest was stripped, the English reference says the stone may have gone into medieval building work in Cairo, and the ministry's page records that the casing came from Turah by ship. The English reference puts the mass at about 5.5 million tonnes of limestone and 8,000 tonnes of granite, Britannica gives 2.3 million blocks and a 5.75-million-ton structure, and the blocks run from about a tonne to eight or more, so the scale is best read from a distance and then up close at the base course.",
+            "ar": "عند الهرم الأكبر، بص على القاعدة وأفق المبنى مش على المدخل. شوية أحجار كسوة من حجر طرة الأبيض الناعم فاضلة تحت، وهي المكان الوحيد اللي تقدر تشوف فيه الشكل اللي كان عليه المبنى كله؛ والباقي اتشال، والمرجع الإنجليزي بيقول إن الحجر ممكن يكون راح في بناء في القاهرة في العصور الوسطى، وصفحة الوزارة بتسجل إن الكسوة كانت بتيجي من طرة بالمراكب. والمرجع الإنجليزي بيحط الكتلة حوالي 5.5 مليون طن جيري و8,000 طن جرانيت، وبريتانيكا بتدي 2.3 مليون بلوكة ومبنى وزنه 5.75 مليون طن، والبلوك من حوالي طن لتمانية أو أكتر، فالحجم بيتقري من بعيد وبعدها من قريب عند المدماك الأول."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
-            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
+            "https://www.britannica.com/topic/Pyramids-of-Giza",
+            "https://egymonuments.gov.eg/en/monuments/the-great-pyramid/"
           ]
         },
         {
@@ -2578,8 +2580,8 @@
             "ar": "هرم خفرع ومعبد الوادي"
           },
           "text": {
-            "en": "Khafre's pyramid and its valley temple are the pair to slow down for. The pyramid keeps the cap of casing stones at its apex, the one place on the plateau where you can see the original smooth finish still in place on a pyramid, and the valley temple below it is where Mariette found a group of Khafre's statues in a well in the temple floor in 1860, with more found by later excavators. The temple is also the building from which the Sphinx is closest, so the two are read together rather than as separate stops.",
-            "ar": "هرم خفرع ومعبده في الوادي هما الاتنين اللي تهدي عندهم. الهرم فاضل فيه غطاء الكسوة عند قمته، وهو المكان الوحيد على الهضبة اللي تشوف فيه التشطيب الملسا الأصلي لسه في مكانه على هرم، والمعبد اللي تحته هو اللي لقى فيه مارييت مجموعة تماثيل خفرع في بئر في أرضية المعبد سنة 1860، ولقى المنقبين بعده غيرها. والمعبد كمان هو المبنى اللي منه أبو الهول أقرب، فالاتنين بيتقروا مع بعض مش كمحطتين منفصلتين."
+            "en": "Khafre's pyramid and its valley temple are the pair to slow down for. The pyramid keeps the cap of casing stones at its apex, the one place on the plateau where you can see the original smooth finish still in place on a pyramid, and the valley temple below it is where Mariette found a group of Khafre's statues in a well in the temple floor, with more found by later excavators. The temple is also the building from which the Sphinx is closest, so the two are read together rather than as separate stops.",
+            "ar": "هرم خفرع ومعبده في الوادي هما الاتنين اللي تهدي عندهم. الهرم فاضل فيه غطاء الكسوة عند قمته، وهو المكان الوحيد على الهضبة اللي تشوف فيه التشطيب الملسا الأصلي لسه في مكانه على هرم، والمعبد اللي تحته هو اللي لقى فيه مارييت مجموعة تماثيل خفرع في بئر في أرضية المعبد، ولقى المنقبين بعده غيرها. والمعبد كمان هو المبنى اللي منه أبو الهول أقرب، فالاتنين بيتقروا مع بعض مش كمحطتين منفصلتين."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
@@ -2592,8 +2594,8 @@
             "ar": "هرم منقرع"
           },
           "text": {
-            "en": "Menkaure's pyramid is the one that shows its bones. It is the smallest of the three, completed around 2510 BC, with three queens' pyramids beside it, and it is the only one of the four major monuments on the plateau that keeps none of its polished limestone casing, so what you see is the granite courses as they were laid and the step where the casing stopped. It is also the quietest of the three, which makes it the place to look at how a pyramid is put together instead of at how big it is.",
-            "ar": "هرم منقرع هو اللي بيوري عضمه. هو الأصغر في التلاتة، وخلص حوالي 2510 قبل الميلاد، وجنبه تلات أهرامات للملكات، وهو الوحيد من الأربع آثار الكبيرة على الهضبة اللي مفاضلوش أي كسوة جيرية مصقولة، فاللي بتشوفه مداميك الجرانيت زي ما اتركبت والمستوى اللي الكسوة وقفت عنده. وهو كمان أهدى واحد في التلاتة، وده بيخليه المكان اللي تبص فيه على إزاي الهرم متبني بدل ما تبص على حجمه."
+            "en": "Menkaure's pyramid is the one that shows its bones. It is the smallest of the three, with three queens' pyramids beside it, and it is the only one of the four major monuments on the plateau that keeps none of its polished limestone casing, so what you see is the granite courses as they were laid and the step where the casing stopped. It is also the quietest of the three, which makes it the place to look at how a pyramid is put together instead of at how big it is.",
+            "ar": "هرم منقرع هو اللي بيوري عضمه. هو الأصغر في التلاتة، وجنبه تلات أهرامات للملكات، وهو الوحيد من الأربع آثار الكبيرة على الهضبة اللي مفاضلوش أي كسوة جيرية مصقولة، فاللي بتشوفه مداميك الجرانيت زي ما اتركبت والمستوى اللي الكسوة وقفت عنده. وهو كمان أهدى واحد في التلاتة، وده بيخليه المكان اللي تبص فيه على إزاي الهرم متبني بدل ما تبص على حجمه."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
@@ -2840,25 +2842,27 @@
       }
     ],
     "history": {
-      "en": "The three Fourth Dynasty pyramids of Khufu, Khafre and Menkaure, the Great Sphinx, their temples, causeways and cemeteries, and the remains of the village where the workers lived, on a limestone plateau at the edge of the Western Desert about nine kilometres west of the Nile. They were built between about 2600 and 2500 BC as royal tombs, and the Great Pyramid is the only one of the Seven Wonders of the ancient world still standing.",
-      "ar": "تلات أهرامات الأسرة الرابعة لخوفو وخفرع ومنقرع، وأبو الهول، ومعابدهم وطرقهم الصاعدة ومقابرهم، وبقايا قرية العمال، على هضبة جيرية على حافة الصحرا الغربية على حوالي تسع كيلومترات غرب النيل. اتبنوا بين حوالي 2600 و2500 قبل الميلاد كمقابر ملكية، والهرم الأكبر هو الوحيد الباقي من عجائب الدنيا السبع القديمة.",
+      "en": "The three Fourth Dynasty pyramids of Khufu, Khafre and Menkaure, the Great Sphinx, their temples, causeways and cemeteries, and the remains of the village where the workers lived, on a limestone plateau at the edge of the Western Desert west of the Nile. They were built in the Fourth Dynasty, between about 2613 and 2494 BC, as royal tombs, and the Great Pyramid is the only one of the Seven Wonders of the ancient world still standing.",
+      "ar": "تلات أهرامات الأسرة الرابعة لخوفو وخفرع ومنقرع، وأبو الهول، ومعابدهم وطرقهم الصاعدة ومقابرهم، وبقايا قرية العمال، على هضبة جيرية على حافة الصحرا الغربية غرب النيل. اتبنوا في الأسرة الرابعة، بين حوالي 2613 و2494 قبل الميلاد، كمقابر ملكية، والهرم الأكبر هو الوحيد الباقي من عجائب الدنيا السبع القديمة.",
       "sources": [
         "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
         "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
       ],
       "source_urls": [
         "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
-        "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+        "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
+        "https://egymonuments.gov.eg/en/archaeological-sites/giza-plateau"
       ],
       "items": [
         {
           "text": {
-            "en": "Start with where it is, because most people arrive expecting desert and find a city. The plateau is at the edge of the Western Desert about nine kilometres west of the Nile in Giza, and about thirteen kilometres southwest of central Cairo; it is the northernmost part of the pyramid fields of Memphis, inscribed by UNESCO in 1979 across some 16,000 hectares that also take in Saqqara, Dahshur and Abusir. The living city comes right up to it: the English reference records that Khufu's valley temple is buried under the village of Nazlet el-Samman and that the causeway was largely destroyed when the village was built, and the Arabic reference records the long fight over urban encroachment and the roads and tunnels proposed beside the site.",
-            "ar": "ابدأ بالمكان، لأن أغلب الناس بتوصل متوقعة صحرا وتلاقي مدينة. الهضبة على حافة الصحرا الغربية على حوالي تسع كيلومترات غرب النيل في الجيزة، وعلى حوالي تلتاشر كيلومتر جنوب غرب وسط القاهرة؛ وهي الجزء الشمالي من حقول أهرامات ممفيس، اللي اليونسكو سجلتها سنة 1979 على مساحة حوالي 16,000 هكتار بتشمل كمان سقارة ودهشور وأبو صير. والمدينة نفسها واصلة لسور الموقع: المرجع الإنجليزي بيسجل إن معبد الوادي بتاع خوفو مدفون تحت قرية نزلة السمان وإن الطريق الصاعد اتدمر أغلبها لما القرية اتبنت، والمرجع العربي بيسجل الخلاف الطويل على الزحف العمراني والطرق والأنفاق اللي اتقترحت جنب الموقع."
+            "en": "Start with where it is, because most people arrive expecting desert and find a city. The plateau is at the edge of the Western Desert in Giza, southwest of central Cairo, and it is the northernmost part of the pyramid fields of Memphis, the UNESCO property that runs from Giza to Dahshur and also takes in Saqqara and Abusir. The living city comes right up to it: the English reference records that Khufu's valley temple is buried under the village of Nazlet el-Samman and that the causeway was largely destroyed when the village was built, and the Arabic reference records the long fight over urban encroachment and the roads and tunnels proposed beside the site.",
+            "ar": "ابدأ بالمكان، لأن أغلب الناس بتوصل متوقعة صحرا وتلاقي مدينة. الهضبة على حافة الصحرا الغربية في الجيزة، جنوب غرب وسط القاهرة، وهي الجزء الشمالي من حقول أهرامات ممفيس، الموقع المسجل في اليونسكو اللي بيمتد من الجيزة لدهشور وبيشمل كمان سقارة وأبو صير. والمدينة نفسها واصلة لسور الموقع: المرجع الإنجليزي بيسجل إن معبد الوادي بتاع خوفو مدفون تحت قرية نزلة السمان وإن الطريق الصاعد اتدمر أغلبها لما القرية اتبنت، والمرجع العربي بيسجل الخلاف الطويل على الزحف العمراني والطرق والأنفاق اللي اتقترحت جنب الموقع."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
-            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
+            "https://whc.unesco.org/en/list/86/"
           ]
         },
         {
@@ -2884,12 +2888,14 @@
         },
         {
           "text": {
-            "en": "The Great Pyramid's numbers are the part the sources do not agree on, including inside one page. The Arabic text gives an original height of 146 metres, about 137 today, and a base side of 230 metres, and then the same page's UNESCO section gives the Great Pyramid at 138.8 metres, Khafre at 136.4 and Menkaure at 65.5. The English reference puts the mass at 5.5 million tonnes of limestone and 8,000 tonnes of granite, with most of the limestone quarried on site, the fine white casing from Tura across the river, and the granite for the chambers from Aswan; the Arabic reference adds that individual blocks run from about one tonne to eight or more. Both heights are carried here, and so is the disagreement about which is current.",
-            "ar": "أرقام الهرم الأكبر هي الجزء اللي المصادر مش متفقاه، حتى جوه صفحة واحدة. النص العربي بيدي ارتفاع أصلي 146 متر، وحوالي 137 دلوقتي، وضلع قاعدة 230 متر، وبعدها قسم اليونسكو في نفس الصفحة بيدي الهرم الأكبر 138.8 متر وخفرع 136.4 ومنقرع 65.5. والمرجع الإنجليزي بيحط الكتلة 5.5 مليون طن حجر جيري و8,000 طن جرانيت، وأغلب الجيري اتقطع من الموقع نفسه، والكسوة البيضا من طرة على الناحية التانية من النيل، والجرانيت بتاع الحجرات من أسوان؛ والمرجع العربي بيضيف إن البلوك الواحد من حوالي طن لتمانية أو أكتر. والارتفاعين مكتوبين هنا، ومعاهم الخلاف على أنهي واحد صح دلوقتي."
+            "en": "The Great Pyramid's numbers are the part the sources do not agree on, including inside one page. The Arabic text gives an original height of 146 metres, about 137 today, and a base side of 230 metres, and then the same page's UNESCO section gives the Great Pyramid at 138.8 metres, Khafre at 136.4 and Menkaure at 65.5. Britannica gives 147, 143 and 66 metres for the three, and the ministry's own page gives the Great Pyramid an original height of 146.5 metres. The English reference puts the mass at 5.5 million tonnes of limestone and 8,000 tonnes of granite, with most of the limestone quarried on site, the fine white casing from Tura across the river, and the granite for the chambers from Aswan; the Arabic reference adds that individual blocks run from about one tonne to eight or more. Every one of those heights is carried here, and so is the disagreement about which is current.",
+            "ar": "أرقام الهرم الأكبر هي الجزء اللي المصادر مش متفقاه، حتى جوه صفحة واحدة. النص العربي بيدي ارتفاع أصلي 146 متر، وحوالي 137 دلوقتي، وضلع قاعدة 230 متر، وبعدها قسم اليونسكو في نفس الصفحة بيدي الهرم الأكبر 138.8 متر وخفرع 136.4 ومنقرع 65.5. وبريتانيكا بتدي 147 و143 و66 متر للتلاتة، وصفحة الوزارة نفسها بتدي الهرم الأكبر ارتفاع أصلي 146.5 متر. والمرجع الإنجليزي بيحط الكتلة 5.5 مليون طن حجر جيري و8,000 طن جرانيت، وأغلب الجيري اتقطع من الموقع نفسه، والكسوة البيضا من طرة على الناحية التانية من النيل، والجرانيت بتاع الحجرات من أسوان؛ والمرجع العربي بيضيف إن البلوك الواحد من حوالي طن لتمانية أو أكتر. وكل الارتفاعات دي مكتوبة هنا، ومعاها الخلاف على أنهي واحد صح دلوقتي."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
-            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
+            "https://www.britannica.com/topic/Pyramids-of-Giza",
+            "https://egymonuments.gov.eg/en/monuments/the-great-pyramid/"
           ]
         },
         {
@@ -2914,12 +2920,13 @@
         },
         {
           "text": {
-            "en": "Who built them and how has changed completely in the last thirty years, and the change is archaeological. The English reference records the 2013 find of the Wadi el-Jarf papyri, including the diary of an inspector called Merer whose team was delivering Tura limestone to Giza, which is a written record of the logistics from inside the operation. It also records Mark Lehner's excavation of the workers' town outside the wall to the southeast of the Khafre and Menkaure complexes, with communal sleeping quarters, bakeries, breweries, kitchens, a copper workshop, a hospital and a cemetery where some skeletons show injuries consistent with building-site accidents. The town dates to the middle Fourth Dynasty, roughly 2520 to 2472 BC, and the archaeology is what argues against the old slave-labour story.",
-            "ar": "اللي بنى الأهرامات وإزاي اتغيروا خالص في التلاتين سنة الأخيرة، والتغيير جاي من الحفر. المرجع الإنجليزي بيسجل اكتشاف برديات وادي الجرف سنة 2013، ومنها يوميات مفتش اسمه مرر فريقه كان بيوصل حجر طرة الجيري للجيزة، وده سجل مكتوب للوجستيات من جوه العملية. وبيسجل كمان حفر مارك لينر لمدينة العمال بره السور جنوب شرق مجمعي خفرع ومنقرع، وفيها عنابر نوم جماعية ومخابز ومصانع بيرة ومطابخ وورشة نحاس ومستشفى وجبانة فيها هياكل عظام عليها إصابات تشبه حوادث مواقع البناء. والمدينة مؤرخة بأواسط الأسرة الرابعة، حوالي 2520 إلى 2472 قبل الميلاد، والحفر هو اللي بيحارب حكاية العمالة بالسخرة القديمة."
+            "en": "Who built them and how has changed completely in the last thirty years, and the change is archaeological. The English reference records the Wadi el-Jarf papyri, including the diary of an inspector called Merer whose team was delivering Tura limestone to Giza, which is a written record of the logistics from inside the operation, and AERA, the project that publishes the papyri work with the Giza excavators, treats them as part of the same story as the town. The English reference records Mark Lehner's excavation of the workers' town outside the wall to the southeast of the Khafre and Menkaure complexes, with communal sleeping quarters, bakeries, breweries, kitchens, a copper workshop, a hospital and a cemetery where some skeletons show injuries consistent with building-site accidents. AERA has been digging that town since 1988, and the archaeology is what argues against the old slave-labour story.",
+            "ar": "اللي بنى الأهرامات وإزاي اتغيروا خالص في التلاتين سنة الأخيرة، والتغيير جاي من الحفر. المرجع الإنجليزي بيسجل برديات وادي الجرف، ومنها يوميات مفتش اسمه مرر فريقه كان بيوصل حجر طرة الجيري للجيزة، وده سجل مكتوب للوجستيات من جوه العملية، والمشروع اللي بينشر شغل البرديات مع حفاري الجيزة بيحطها في نفس الحكاية مع المدينة. والمرجع الإنجليزي بيسجل حفر مارك لينر لمدينة العمال بره السور جنوب شرق مجمعي خفرع ومنقرع، وفيها عنابر نوم جماعية ومخابز ومصانع بيرة ومطابخ وورشة نحاس ومستشفى وجبانة فيها هياكل عظام عليها إصابات تشبه حوادث مواقع البناء. والمشروع ده بيحفر المدينة من 1988، والحفر هو اللي بيحارب حكاية العمالة بالسخرة القديمة."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
-            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
+            "https://aeraweb.org/projects/lost-city/"
           ]
         },
         {
@@ -2929,7 +2936,8 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
-            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
+            "https://www.britannica.com/topic/Pyramids-of-Giza"
           ]
         },
         {
@@ -2939,17 +2947,19 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
-            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
+            "https://www.britannica.com/topic/Pyramids-of-Giza"
           ]
         },
         {
           "text": {
-            "en": "The site has been fought over in the present tense too, and that is part of its history. The Arabic reference records the warnings from Egyptian archaeologists, including a former head of the Supreme Council of Antiquities, about urban creep towards Giza and about the roads and tunnels cut or proposed beside the site; it records that a highway project started in the mid-1990s and was stopped by a presidential order after UNESCO threatened to remove the pyramids from the World Heritage list, and that a proposed tunnel south of the pyramids was refused by the Ministry of Culture and the Supreme Council while the Ministry of Housing wanted it. UNESCO inscribed the site in 1979 and the argument about what happens at its edges has not stopped since.",
-            "ar": "الموقع اتحارب عليه في الحاضر كمان، وده جزء من تاريخه. المرجع العربي بيسجل تحذيرات من أثريين مصريين، منهم رئيس سابق للمجلس الأعلى للآثار، من الزحف العمراني ناحية الجيزة ومن الطرق والأنفاق اللي اتشقت أو اتقترحت جنب الموقع؛ وبيسجل إن مشروع طريق سريع بدأ في نص التسعينات واتوقف بقرار رئاسي بعد ما اليونسكو هددت بشطب الأهرامات من قائمة التراث العالمي، وإن نفق مقترح جنوب الأهرامات رفضته وزارة الثقافة والمجلس الأعلى بينما وزارة الإسكان كانت عايزاه. واليونسكو سجلت الموقع سنة 1979 والخلاف على اللي بيحصل على حدوده ما وقفش من ساعتها."
+            "en": "The site has been fought over in the present tense too, and that is part of its history. UNESCO's own 1994 decision on the property records the construction of a highway cutting the World Heritage site in two at Zawyat al-Eryan, about two kilometres south of the Sphinx, the building of about 3,000 lodgings in the buffer zone at Kafr el Gabal and houses on the site itself, new encroachments by military camps, and a tarmac road inside the site serving two new refuse dumps; it asked Egypt to stop the works, repair the damage and report back, with the question of the List of World Heritage in Danger on the table. The Arabic reference records the warnings from Egyptian archaeologists, including a former head of the Supreme Council of Antiquities, and a proposed tunnel south of the pyramids that the Ministry of Culture and the Supreme Council refused while the Ministry of Housing wanted it. The argument about what happens at the site's edges has not stopped since.",
+            "ar": "الموقع اتحارب عليه في الحاضر كمان، وده جزء من تاريخه. قرار اليونسكو نفسه سنة 1994 على الموقع بيسجل إنشاء طريق سريع بيقطع موقع التراث العالمي نصين عند زاوية العريان، على حوالي كيلومترين جنوب أبو الهول، وبناء حوالي 3,000 وحدة سكنية في المنطقة العازلة في كفر الجبل وبيوت على الموقع نفسه، وتعديات جديدة من معسكرات الجيش، وطريق أسفلت جوه الموقع بيوصل لمقلبين جداد؛ وطلبت من مصر توقف الأعمال وتصلّح اللي اتخرب وترجع تقرير، وكان احتمال إدراج الموقع في قائمة التراث العالمي المعرض للخطر مطروح. والمرجع العربي بيسجل تحذيرات من أثريين مصريين، منهم رئيس سابق للمجلس الأعلى للآثار، ونفق مقترح جنوب الأهرامات رفضته وزارة الثقافة والمجلس الأعلى بينما وزارة الإسكان كانت عايزاه. والخلاف على اللي بيحصل على حدود الموقع ما وقفش من ساعتها."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
-            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
+            "https://whc.unesco.org/en/decisions/3161/"
           ]
         }
       ]
@@ -3097,7 +3107,8 @@
       "lat": 29.97611,
       "lon": 31.13278,
       "source": "https://en.wikipedia.org/wiki/Giza_pyramid_complex"
-    }
+    },
+    "sources_verified": true
   },
   "saqqara": {
     "see": {

@@ -7,12 +7,12 @@ const arItems=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].
 test('the Giza history runs from the plateau to the present-day fights',()=>{
   assert.equal(a.history.items.length,10);
   const t=(items('history')+' '+items('see')+' '+a.history.en).toLowerCase();
-  for(const s of['nazlet el-samman','2600','2500 bc','khufu','khafre','menkaure','djoser','sneferu','dahshur','akhet khufu','146 metres','137','230 metres','138.8','136.4','65.5','5.5 million tonnes','8,000 tonnes','tura','aswan','hetepheres','hemiunu','seneb','wadi el-jarf','merer','lehner','2520','herodotus','100,000','400,000','20,000 to 30,000','1979','unesco'])assert.ok(t.includes(s),'history misses '+s);
+  for(const s of['nazlet el-samman','2613','2494','khufu','khafre','menkaure','djoser','sneferu','dahshur','akhet khufu','146 metres','137','230 metres','138.8','136.4','65.5','5.5 million tonnes','8,000 tonnes','tura','aswan','hetepheres','hemiunu','seneb','wadi el-jarf','merer','lehner','herodotus','100,000','400,000','20,000 to 30,000','unesco','britannica','146.5'])assert.ok(t.includes(s),'history misses '+s);
 });
 
 test('the location and the city around it are stated first',()=>{
   const h=items('history');
-  assert.match(h,/about nine kilometres west of the Nile/);
+  assert.match(h,/at the edge of the Western Desert in Giza/);
   assert.match(h,/Khufu's valley temple is buried under the village of Nazlet el-Samman/);
   assert.match(h,/urban encroachment/);
 });
