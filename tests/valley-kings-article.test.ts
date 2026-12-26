@@ -60,7 +60,7 @@ test('the curse is labelled as a story about the find',()=>{
 test('the see copy reads the two valleys, the peak, the walls and the emptiness',()=>{
   const see=itemTexts('see');
   for(const s of['East Valley','Valley of the Monkeys','Mistress of the West','KV5','robbed in antiquity','bent axis'])assert.ok(see.includes(s),'see copy misses '+s);
-  assert.match(a.see.en,/Start with the landscape/);
+  assert.match(a.see.en,/The landscape is the first thing to read/);
   assert.match(arAll('see'),/الوادي الشرقي/);
 });
 
