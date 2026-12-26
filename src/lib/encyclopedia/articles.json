@@ -51528,5 +51528,338 @@
       }
     ],
     "reviewedAt": "2026-12-14"
+  },
+  "edfu": {
+    "see": {
+      "en": "The visit runs in one line from the pylon to the sanctuary, and the two things worth slowing down for are the entrance and the small rooms at the back. The pylon is the wall with the two towers and the granite Horus statues in front of it, the halls after it are the temple's argument in stone, and the sanctuary is where the oldest object in the building sits.",
+      "ar": "الزيارة ماشية في خط واحد من الصرح لحد قدس الأقداس، والحاجتين اللي يستاهلوا التمهّل هما المدخل والأوض الصغيرة اللي في الآخر. الصرح هو الحيطة اللي فيها البرجين وتماثيل حورس الجرانيت قدامه، والقاعات اللي بعده هي حجة المعبد في الحجر، وقدس الأقداس هو اللي فيه أقدم حاجة في المبنى.",
+      "sources": [
+        "https://egymonuments.gov.eg/en/monuments/temple-of-edfu",
+        "https://www.britannica.com/place/Idfu",
+        "https://en.wikipedia.org/wiki/Edfu_Temple",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%A5%D8%AF%D9%81%D9%88",
+        "https://adw-goe.de/en/research/completed-research-projects/academies-programme/the-inscriptions-of-the-ptolemaic-temple-of-edfu/"
+      ],
+      "source_urls": [
+        "https://egymonuments.gov.eg/en/monuments/temple-of-edfu",
+        "https://www.britannica.com/place/Idfu",
+        "https://en.wikipedia.org/wiki/Edfu_Temple",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%A5%D8%AF%D9%81%D9%88",
+        "https://adw-goe.de/en/research/completed-research-projects/academies-programme/the-inscriptions-of-the-ptolemaic-temple-of-edfu/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The entrance is two towers and a pair of birds. The ministry records two massive pylons carrying scenes of Ptolemy XII conquering his enemies and worshipping the gods, with two large granite statues of Horus standing in front of them, and the English reference photographs the same first pylon as the temple's main entrance. The height of the wall is the part that does not photograph: stand back far enough to see both towers at once.",
+            "ar": "المدخل برجين وطيرين. الوزارة بتسجل صرحين ضخمين عليهم مناظر لبطلميوس الثاني عشر وهو بيقهر أعداءه وبيعبد المعبودات، وقدامهم تمثالين كبار من الجرانيت لحورس، والمرجع الإنجليزي بيصور نفس الصرح الأول كالمدخل الرئيسي للمعبد. اللي مبيتصورش هو ارتفاع الحيطة: ابعد لورا قد ما تقدر عشان تشوف البرجين مع بعض."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/temple-of-edfu",
+            "https://en.wikipedia.org/wiki/Edfu_Temple"
+          ]
+        },
+        {
+          "text": {
+            "en": "Inside the entrance the space opens into a court ringed with columns. The ministry describes a large peristyle court lined with columns whose capitals are carved as flowers, which is the part of the temple where the building stops being a wall and becomes a room without a roof.",
+            "ar": "جوه المدخل المساحة بتفتح على صحن محوط بأعمدة. الوزارة بتوصف صحن كبير محوط بأعمدة تيجانها متشكلة زي الزهور، وده الجزء اللي المبنى فيه بيبطّل حيطة ويبقى أوضة من غير سقف."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/temple-of-edfu",
+            "https://en.wikipedia.org/wiki/Edfu_Temple"
+          ]
+        },
+        {
+          "text": {
+            "en": "The first of the two columned halls is about the foundation. The ministry records that its walls show the king at the founding of the temple, engaged in worship, which is the Egyptian way of saying that the building is an act of religion before it is an act of architecture.",
+            "ar": "أول قاعة من القاعتين المسقوفتين عن التأسيس. الوزارة بتسجل إن حيطانها بتوري الملك وقت تأسيس المعبد وهو بيعبد، ودي الطريقة المصرية في القول إن المبنى فعل ديني قبل ما يكون فعل معماري."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/temple-of-edfu",
+            "https://en.wikipedia.org/wiki/Edfu_Temple"
+          ]
+        },
+        {
+          "text": {
+            "en": "The second hall is the one to read slowly, because it carries the story the temple exists for. The ministry describes scenes of Horus's journey in the sacred bark accompanied by Hathor, which is the annual visit the whole building is arranged around.",
+            "ar": "القاعة التانية هي اللي تتقرا على مهلك، لأنها شايلة الحكاية اللي المعبد موجود عشانها. الوزارة بتوصف مناظر رحلة حورس في المركب المقدسة ومعاه حتحور، ودي الزيارة السنوية اللي المبنى كله متظبط حواليها."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/temple-of-edfu",
+            "https://en.wikipedia.org/wiki/Edfu_Temple"
+          ]
+        },
+        {
+          "text": {
+            "en": "At the back the rooms get small and dark, and the oldest object in the building is here. The English reference records a naos of Nectanebo II kept in the inner sanctuary, a relic from an earlier building, and says the barque sanctuary is surrounded by nine chapels; the ministry's sequence ends at the same sanctuary by way of a transverse hall.",
+            "ar": "في الآخر الاوض بتبقى صغيرة ومظلمة، وأقدم حاجة في المبنى موجودة هنا. المرجع الإنجليزي بيسجل مقصورة لنختنبو الثاني محفوظة في قدس الأقداس، وهي من مبنى أقدم، وبيقول إن مقصورة المركب محوطة بتسع مقاصير؛ وتسلسل الوزارة بينتهي عند نفس قدس الأقداس بعد قاعة عرضية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Edfu_Temple",
+            "https://egymonuments.gov.eg/en/monuments/temple-of-edfu"
+          ]
+        },
+        {
+          "text": {
+            "en": "One small room on the west side of the inner hall is the most human thing in the temple. The English reference records a chamber known as the laboratory whose walls carry the ingredients and the preparation methods for the scented ointments and incense used in the rituals, which turns a list of substances into the closest thing the building has to a recipe book.",
+            "ar": "أوضة صغيرة على الناحية الغربية من القاعة الداخلية هي أكتر حاجة إنسانية في المعبد. المرجع الإنجليزي بيسجل أوضة معروفة بالمعمل حيطانها شايلة المكونات وطرق تحضير المراهم المعطرة والبخور اللي كان بيستخدم في الطقوس، وده بيحوّل قايمة مواد لأقرب حاجة لكتاب وصفات في المبنى."
+          },
+          "singleSource": "The laboratory chamber and the recipes on its walls are described by the English reference only; the ministry page and the encyclopedia do not cover the chamber, so the fact stays with one publisher rather than being dropped.",
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Edfu_Temple"
+          ]
+        }
+      ]
+    },
+    "nearby": {
+      "scope": "regional",
+      "items": [
+        {
+          "text": {
+            "en": "The temple is in Edfu town in Aswan Governorate, on the west bank, about a hundred kilometres south of Luxor by the Gottingen project's measure. Esna and Kom Ombo are the other temples on the same stretch of river, and the sandstone for this building and for much of Egypt came from the quarries at Mount Silsilah to the south, which the encyclopedia records.",
+            "ar": "المعبد في مدينة إدفو بمحافظة أسوان، على الضفة الغربية، على حوالي مية كيلومتر جنوب الأقصر بمقياس مشروع جوتنجن. إسنا وكوم أمبو هما المعابد التانية على نفس الجزء من النهر، والحجر الرملي بتاع المبنى ده وباع حاجات كتير في مصر جه من محاجر جبل السلسلة اللي في الجنوب، وده اللي الموسوعة البريطانية بتسجله."
+          },
+          "source_urls": [
+            "https://adw-goe.de/en/research/completed-research-projects/academies-programme/the-inscriptions-of-the-ptolemaic-temple-of-edfu/",
+            "https://www.britannica.com/place/Idfu"
+          ]
+        }
+      ]
+    },
+    "wear": [
+      {
+        "text": {
+          "en": "For outdoor visits, bring sun protection and comfortable shoes. Cover arms and legs when required at religious sites.",
+          "ar": "للزيارات الخارجية خد معاك حماية من الشمس وجزمة مريحة، وغطّي الذراعين والرجلين لما المكان الديني يطلب كده."
+        },
+        "source_urls": [
+          "https://www.experienceegypt.eg/en/usefulinfo"
+        ]
+      }
+    ],
+    "weather": {
+  "ar": "اختار الشهور الأبرد لزيارة المعابد. محطة أسوان في البيانات دي بتوصف المنطقة حوالين المدينة، وهي نفس النطاق المناخي بتاع إدفو.",
+  "en": "Choose the cooler months for temple visits. The Aswan station in this dataset describes the region around the city, which is the same climate band as Edfu.",
+  "station_note": {
+    "ar": "متوسطات محطة Asswan للمنطقة، مش قياس في المكان أو توقعات اليوم.",
+    "en": "Regional Asswan station normals, not on-site measurements or today’s forecast."
+  },
+  "period": "1991-2020",
+  "months": [
+    {
+      "month": 1,
+      "precipitation_mm": 0.1,
+      "high_c": 23.24,
+      "low_c": 9.98,
+      "mean_c": 16.32
+    },
+    {
+      "month": 2,
+      "precipitation_mm": 0.02,
+      "high_c": 25.86,
+      "low_c": 11.7,
+      "mean_c": 18.61
+    },
+    {
+      "month": 3,
+      "precipitation_mm": 0.59,
+      "high_c": 30.26,
+      "low_c": 15.47,
+      "mean_c": 22.87
+    },
+    {
+      "month": 4,
+      "precipitation_mm": 0.32,
+      "high_c": 35.49,
+      "low_c": 20.09,
+      "mean_c": 27.95
+    },
+    {
+      "month": 5,
+      "precipitation_mm": 0.1,
+      "high_c": 39.46,
+      "low_c": 24.57,
+      "mean_c": 32.24
+    },
+    {
+      "month": 6,
+      "precipitation_mm": 0,
+      "high_c": 41.61,
+      "low_c": 26.73,
+      "mean_c": 34.39
+    },
+    {
+      "month": 7,
+      "precipitation_mm": 0,
+      "high_c": 41.91,
+      "low_c": 27.76,
+      "mean_c": 35.07
+    },
+    {
+      "month": 8,
+      "precipitation_mm": 0,
+      "high_c": 41.92,
+      "low_c": 27.93,
+      "mean_c": 34.98
+    },
+    {
+      "month": 9,
+      "precipitation_mm": 0.13,
+      "high_c": 39.97,
+      "low_c": 25.49,
+      "mean_c": 32.69
+    },
+    {
+      "month": 10,
+      "precipitation_mm": 0.72,
+      "high_c": 36.39,
+      "low_c": 22.31,
+      "mean_c": 29.16
+    },
+    {
+      "month": 11,
+      "precipitation_mm": 0,
+      "high_c": 29.77,
+      "low_c": 16.2,
+      "mean_c": 22.7
+    },
+    {
+      "month": 12,
+      "precipitation_mm": 0.05,
+      "high_c": 24.47,
+      "low_c": 11.35,
+      "mean_c": 17.55
+    }
+  ],
+  "source_urls": [
+    "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/Asswan_62414.csv"
+  ]
+},
+    "sources_verified": true,
+    "reviewedAt": "2026-12-26",
+    "map": {
+      "lat": 24.97777778,
+      "lon": 32.87333333,
+      "source": "https://en.wikipedia.org/wiki/Edfu"
+    },
+    "eat_note": {
+      "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate.",
+      "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة."
+    },
+    "eat": [
+      {
+        "name": {
+          "en": "Hibiscus tea",
+          "ar": "كركديه"
+        },
+        "source_urls": [
+          "https://www.experienceegypt.eg/en/home/culture",
+          "https://www.experienceegypt.eg/en/city/9/aswan-abu-simbel"
+        ]
+      }
+    ],
+    "history": {
+      "en": "The temple at Edfu is the one that explains what an Egyptian temple was, because it is the most complete of them and its walls carry the text that says how it worked. It was built for Horus of Behdet over nearly two centuries, from the first stone under Ptolemy III to the last decoration under Ptolemy XII, while Upper Egypt was in revolt around the building site, and then it went under sand and under the houses of the village that grew over it. What stands there now is a building that was buried, dug out and read.\n\nThe reading is the part that is easy to miss. The inscriptions are one of the largest surviving collections of hieroglyphic text from the Ptolemaic period, which is why they have their own translation project, and they describe the temple's construction as well as the myth the building was meant to hold. The plan they sit on is the simple one: a single axis from the pylon to the sanctuary, which is why this is the temple used to explain the type.",
+      "ar": "معبد إدفو هو اللي بيشرح المعبد المصري كان إيه، لأنه أكملهم وحيطانه شايلة النص اللي بيقول اشتغل إزاي. اتبنى لحورس البهتيتي على مدى قرنين تقريباً، من أول حجر في عهد بطلميوس الثالث لآخر زينة في عهد بطلميوس الثاني عشر، والصعيد حوالين موقع البناء كان في ثورة، وبعدها غاب تحت الرمل وتحت بيوت القرية اللي كبرت فوقه. اللي واقف هناك دلوقتي مبنى اتدفن واتشال عنه الرمل واتقرا.\n\nوالقراية هي الجزء اللي بيفوت بسهولة. النقوش واحدة من أكبر مجموعات النصوص الهيروغليفية الباقية من العصر البطلمي، وعشان كده ليه مشروع ترجمة خاص، وبتوصف بناء المعبد وكمان الأسطورة اللي المبنى كان شايلها. والتخطيط اللي النقوش قاعدة عليه هو البسيط: محور واحد من الصرح لحد قدس الأقداس، وعشان كده المعبد ده هو اللي بيتشرح بيه النوع.",
+      "sources": [
+        "https://egymonuments.gov.eg/en/monuments/temple-of-edfu",
+        "https://www.britannica.com/place/Idfu",
+        "https://en.wikipedia.org/wiki/Edfu_Temple",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%A5%D8%AF%D9%81%D9%88",
+        "https://adw-goe.de/en/research/completed-research-projects/academies-programme/the-inscriptions-of-the-ptolemaic-temple-of-edfu/",
+        "https://egymonuments.gov.eg/en/news/the-edfu-temple-restoration-project-reveals-colored-inscriptions-on-the-roof-of-the-temple-for-the-first-time"
+      ],
+      "source_urls": [
+        "https://egymonuments.gov.eg/en/monuments/temple-of-edfu",
+        "https://www.britannica.com/place/Idfu",
+        "https://en.wikipedia.org/wiki/Edfu_Temple",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%A5%D8%AF%D9%81%D9%88",
+        "https://adw-goe.de/en/research/completed-research-projects/academies-programme/the-inscriptions-of-the-ptolemaic-temple-of-edfu/",
+        "https://egymonuments.gov.eg/en/news/the-edfu-temple-restoration-project-reveals-colored-inscriptions-on-the-roof-of-the-temple-for-the-first-time"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The temple belongs to a pair of gods, and that is the first thing to hold on to. Edfu is the house of Horus of the Winged Disk, the Behdetite, and his consort was Hathor of Dendera, whose statue came down the river by boat once a year for a visit that was the occasion of a festival and a pilgrimage. The encyclopedia says it plainly: this is the largest temple built for Horus and Hathor of Dendera.",
+            "ar": "المعبد بيخص اتنين معبودات، ودي أول حاجة تتمسك بيها. إدفو بيت حورس صاحب القرص المجنح، البهتيتي، وزوجته حتحور الدندرة، اللي تمثالها كان بييجي في النيل بالمركب مرة كل سنة في زيارة كانت مناسبة عيد وحج. والموسوعة البريطانية بتقولها بصراحة: ده أكبر معبد اتبني لحورس ولحتحور الدندرة."
+          },
+          "source_urls": [
+            "https://www.britannica.com/place/Idfu",
+            "https://en.wikipedia.org/wiki/Edfu_Temple"
+          ]
+        },
+        {
+          "text": {
+            "en": "The dates are firm and the name of the king who finished it is not. Both the ministry and the English reference start the building on 23 August 237 BC under Ptolemy III Euergetes and end it in 57 BC, and the ministry names Ptolemy XII as the king in whose reign it was completed, as does the English reference; the encyclopedia gives the same year but calls the king Ptolemy XI. Same year, two names, and both are given here.",
+            "ar": "التواريخ ثابتة لكن اسم الملك اللي خلّصه مش ثابت. الوزارة والمرجع الإنجليزي بيبدأوا البناء في 23 اغسطس سنة 237 قبل الميلاد في عهد بطلميوس الثالث يورجيتس، وبيخلصوه سنة 57 قبل الميلاد، والوزارة بتسمي بطلميوس الثاني عشر كالملك اللي اكتمل في عهده، والمرجع الإنجليزي كمان؛ أما الموسوعة البريطانية فبتدي نفس السنة لكن بتسمي الملك بطلميوس الحادي عشر. نفس السنة واسمين، والاتنين مكتوبين هنا."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/temple-of-edfu",
+            "https://en.wikipedia.org/wiki/Edfu_Temple",
+            "https://www.britannica.com/place/Idfu"
+          ]
+        },
+        {
+          "text": {
+            "en": "It took that long because the country was not quiet. The encyclopedia records that the work was frequently interrupted by nationalistic revolts in Upper Egypt, and the ministry's own arithmetic runs from 237 to 57 BC, which is a hundred and eighty years of building on one site.",
+            "ar": "خد كل ده لأن البلد مكانتش هادية. الموسوعة البريطانية بتسجل إن الشغل اتقطع كتير بسبب ثورات وطنية في الصعيد، وحساب الوزارة نفسه ماشي من 237 لسنة 57 قبل الميلاد، وده مية وتمانين سنة بناء على نفس الموقع."
+          },
+          "source_urls": [
+            "https://www.britannica.com/place/Idfu",
+            "https://egymonuments.gov.eg/en/monuments/temple-of-edfu"
+          ]
+        },
+        {
+          "text": {
+            "en": "The reason there is so much left is that it was buried. The English reference records that the temple sat under twelve metres of drifting sand and river silt, with houses built directly over the old ground, that only the tops of the pylons showed in 1798 when a French expedition identified it, and that Auguste Mariette began clearing it in 1860; the ministry says the same about the debris and about Mariette.",
+            "ar": "السبب في اللي فاضل منها كتير إنها كانت مدفونة. المرجع الإنجليزي بيسجل إن المعبد كان تحت اتناشر متر من الرمل الزاحف وطمي النهر، وإن ناس بنت بيوتها فوق الأرض القديمة، وإن اللي كان باين سنة 1798 لما حملة فرنسية عرفته هو قمم الصرحين بس، وإن أوجست مارييت بدأ يفضيه سنة 1860؛ والوزارة بتقول نفس الكلام عن الردم وعن مارييت."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Edfu_Temple",
+            "https://egymonuments.gov.eg/en/monuments/temple-of-edfu"
+          ]
+        },
+        {
+          "text": {
+            "en": "The walls carry one of the biggest surviving collections of hieroglyphic text from the Ptolemaic period, which is why the temple has its own translation project. The Gottingen academy records that the inscriptions are among the most extensive of the period and that its scholars translated, annotated and digitised them, with Dieter Kurth as principal investigator; the English reference points to the same project for the translations.",
+            "ar": "الحيطان شايلة واحدة من أكبر مجموعات النصوص الهيروغليفية الباقية من العصر البطلمي، وعشان كده المعبد ليه مشروع ترجمة خاص بيه. أكاديمية جوتنجن بتسجل إن النقوش من أوسع نصوص العصر ده وإن علماءها ترجموها وعلقوا عليها وحولوها لبيانات رقمية، وإن ديتير كورت كان المسؤول عن المشروع؛ والمرجع الإنجليزي بيحيل على نفس المشروع في الترجمات."
+          },
+          "source_urls": [
+            "https://adw-goe.de/en/research/completed-research-projects/academies-programme/the-inscriptions-of-the-ptolemaic-temple-of-edfu/",
+            "https://en.wikipedia.org/wiki/Edfu_Temple"
+          ]
+        },
+        {
+          "text": {
+            "en": "The plan is the reason this temple is the one used to explain what an Egyptian temple is. The encyclopedia calls its single main axis the classic example of the type, gives it 138 metres by 76, and places it on the site of an earlier temple of the eighteenth dynasty; the English reference adds that the older building ran east to west rather than north to south, and that a ruined pylon to the east carries evidence of building under Ramesses I, Seti I and Ramesses II.",
+            "ar": "التخطيط هو السبب إن المعبد ده هو اللي بيتشرح بيه شكل المعبد المصري. الموسوعة البريطانية بتسمي محوره الواحد المثال الكلاسيكي للنوع، وبتديه 138 متر في 76، وبتحطه على موقع معبد أقدم من الأسرة التمنتاشر؛ والمرجع الإنجليزي بيضيف إن المبنى الأقدم كان ماشي من الشرق للغرب مش من الشمال للجنوب، وإن فيه صرح متهدم في الشرق عليه دليل بناء في عهد رمسيس الأول وسيتي الأول ورمسيس الثاني."
+          },
+          "source_urls": [
+            "https://www.britannica.com/place/Idfu",
+            "https://en.wikipedia.org/wiki/Edfu_Temple"
+          ]
+        },
+        {
+          "text": {
+            "en": "The modern chapter is still being written on the roof. The ministry records that a joint mission of the Supreme Council of Antiquities and the University of Wurzburg uncovered the original painted scenes and a number of inscriptions on the roof for the first time, as part of a restoration project that began in 2021, and that remains of the original colour over the carved reliefs came out with them.",
+            "ar": "الفصل الحديث لسه بيتكتب على السطح. الوزارة بتسجل إن بعثة مشتركة بين المجلس الأعلى للآثار وجامعة فورتسبورج كشفت لأول مرة المناظر الملونة الأصلية وعدد من النقوش على سطح المعبد، في إطار مشروع ترميم بدأ سنة 2021، وإن بقايا اللون الأصلي فوق النقوش البارزة طلعت معاهم."
+          },
+          "singleSource": "The 2021 roof restoration and the Wurzburg mission that uncovered the painted scenes are reported by the ministry's own news page; no independent report of that work was found, so the fact stays with one publisher rather than being dropped.",
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/news/the-edfu-temple-restoration-project-reveals-colored-inscriptions-on-the-roof-of-the-temple-for-the-first-time"
+          ]
+        }
+      ]
+    },
+    "sourceLabels": {
+      "https://egymonuments.gov.eg/en/monuments/temple-of-edfu": "Ministry of Tourism and Antiquities, Edfu Temple",
+      "https://www.britannica.com/place/Idfu": "Idfu, Encyclopaedia Britannica",
+      "https://en.wikipedia.org/wiki/Edfu_Temple": "Edfu Temple, English Wikipedia",
+      "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%A5%D8%AF%D9%81%D9%88": "معبد إدفو, Arabic Wikipedia",
+      "https://adw-goe.de/en/research/completed-research-projects/academies-programme/the-inscriptions-of-the-ptolemaic-temple-of-edfu/": "The Inscriptions of the Ptolemaic Temple of Edfu, Academy of Sciences and Humanities Gottingen",
+      "https://egymonuments.gov.eg/en/news/the-edfu-temple-restoration-project-reveals-colored-inscriptions-on-the-roof-of-the-temple-for-the-first-time": "Ministry of Tourism and Antiquities, Edfu roof restoration",
+      "https://www.experienceegypt.eg/en/home/culture": "Experience Egypt, culture",
+      "https://www.experienceegypt.eg/en/city/9/aswan-abu-simbel": "Experience Egypt, Aswan and Abu Simbel",
+      "https://www.experienceegypt.eg/en/usefulinfo": "Experience Egypt, useful information"
+    }
   }
 }

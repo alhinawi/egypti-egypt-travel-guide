@@ -1880,5 +1880,17 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
     "changes": "Resized and converted to WebP; layout crop",
     "heroSuitable": false
+  },
+  "edfu": {
+    "file": "edfu-temple",
+    "alt": {
+      "en": "The first pylon of the temple of Horus at Edfu, with its two towers and the entrance between them.",
+      "ar": "الصرح الأول لمعبد حورس في إدفو، ببرجيه والمدخل بينهم."
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Temple_Edfou_Egypte.jpg",
+    "author": "Patrick.reb",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "resized, converted to WebP"
   }
 }

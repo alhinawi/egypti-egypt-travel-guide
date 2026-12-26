@@ -1881,5 +1881,19 @@
       "https://en.wikipedia.org/wiki/Farafra,_Egypt",
       "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/"
     ]
+  },
+  "edfu": {
+    "governorate": "aswan",
+    "vibes": [
+      "historic"
+    ],
+    "eras": [
+      "ancient-egypt"
+    ],
+    "classification": "editorial",
+    "source_basis": [
+      "https://egymonuments.gov.eg/en/monuments/temple-of-edfu",
+      "https://www.britannica.com/place/Idfu"
+    ]
   }
 }
