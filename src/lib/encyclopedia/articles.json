@@ -2787,7 +2787,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-12-22",
+    "reviewedAt": "2026-12-26",
     "eat_note": {
       "ar": "أفكار لأكل مصري قبل الزيارة أو بعدها، مش منيو للمكان نفسه. مفيش مطعم أو توفر حالي متأكد منه هنا.",
       "en": "Egyptian food ideas for before or after the visit, not a claim about an on-site menu. No restaurant or current availability is asserted."
@@ -2868,7 +2868,8 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
-            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
+            "https://egymonuments.gov.eg/en/archaeological-sites/giza-plateau"
           ]
         },
         {
@@ -36821,7 +36822,8 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Roda_Island",
-            "https://en.wikipedia.org/wiki/Nilometer"
+            "https://en.wikipedia.org/wiki/Nilometer",
+            "https://whc.unesco.org/en/tentativelists/1826/"
           ]
         },
         {
@@ -37251,7 +37253,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-12-17",
+    "reviewedAt": "2026-12-26",
     "photos": {
       "cairo-food-koshary": {
         "file": "cairo-food-koshary",
