@@ -9386,11 +9386,60 @@
   },
   "wadi-el-gemal-national-park": {
     "see": {
-      "ar": "محمية بتجمع بيئات ساحلية وبحرية ومناطق من الصحراء الشرقية.",
-      "en": "A protected area combining coastal, marine and Eastern Desert environments.",
+      "en": "A protected area on the southern Red Sea coast, with mangroves, coral reefs, five islands and desert behind the coast. It is a national park of 7,450 square kilometres, most of it land, declared in 2003, and what you see depends on which part you reach: the shore, the islands, or the wadi inland.",
+      "ar": "محمية على ساحل البحر الأحمر الجنوبي، فيها مانجروف وشعاب مرجانية وخمس جزر وصحرا ورا الساحل. مساحتها 7450 كيلومتر مربع، أغلبها يابسة والباقي بحري، واتعلنت محمية سنة 2003، واللي هتشوفه بيتوقف على الجزء اللي توصل له: الشط وجزره، ولا الوادي اللي ورا الساحل، وكل واحد فيهم له ترتيب مختلف.",
       "source_urls": [
         "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park",
-        "https://www.experienceegypt.eg/en/region/13/the-red-sea"
+        "https://www.experienceegypt.eg/en/city/21/marsa-alam-"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Start with the shoreline. Wikipedia describes the coast as semi-rocky, mostly coarse to medium-grained sand, with stretches dominated by mangroves, and puts the widest mangrove stands in the south of the park, where it records the largest mangrove forest of the whole Red Sea. The Egyptian tourism guide describes the same water as shallow translucent pools of turquoise where the mangroves sit.",
+            "ar": "ابدأ من الشط. ويكيبيديا بتوصف الساحل بأنه نصف صخري، وأغلبه رمل خشن لمتوسط، وفيه مساحات المانجروف هي الغالبة، وأوسعها في جنوب المحمية، وبتسجل هناك أكبر غابة مانجروف في البحر الأحمر كله. ودليل السياحة المصري بيوصف نفس المية ببرك ضحلة لونها تركواز والمانجروف واقف فيها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park",
+            "https://www.experienceegypt.eg/en/city/21/marsa-alam-"
+          ]
+        },
+        {
+          "text": {
+            "en": "In the water, the reefs carry about 450 species of coral and more than 1,200 species of fish, from the blue-spotted fantail ray and the emperor angelfish to the giant moray, the Red Sea bannerfish and the clearfin lionfish, and roughly one fifth of that marine life is native to the region and the wider Red Sea. The sea-grass beds feed the dugong and the green turtle.",
+            "ar": "جوه المية، الشعاب فيها حوالي 450 نوع كورال وأكتر من 1200 نوع سمك، من الراي المبقّع الأزرق وسمكة الملاك الإمبراطور للموراي العملاق وراية البحر الأحمر وسمكة الأسد، وحوالي خمس الكائنات دي مستوطنة في المنطقة والبحر الأحمر الأوسع. وحشائش البحر بتغذي الأطوم والسلحفاة الخضراء."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park"
+          ]
+        },
+        {
+          "text": {
+            "en": "Five islands belong to the park, Wadi El Gemal Island among them, and they work as breeding ground for water and coastal birds, the African spoonbill and the Caspian tern among the ones Wikipedia lists. The inland half is desert species: aoudad, also called Barbary sheep, Dorcas gazelle, jerboa and Nubian ibex.",
+            "ar": "المحمية فيها خمس جزر، منها جزيرة وادي الجمال، والجزر دي محطة تعشيش لطيور المية والساحل، منها أبو ملعقة الأفريقي وخطاف البحر القزويني. والنص التاني صحرا: أروي، وهو خروف بربري، وغزال دوركاس، وجربوع، ووعل نوبي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park"
+          ]
+        },
+        {
+          "text": {
+            "en": "The way most people see it is a camel safari through the protectorate with a stop at a Bedouin family. The tourism guide mentions camel cheese there, and coffee ground with ginger and cardamom and brewed in a gebena, the long-necked clay pot. Camping and stargazing inside the reserves is the other night the same page describes.",
+            "ar": "الطريقة اللي أغلب الناس بتشوف بيها المحمية رحلة جمل جواها مع وقفة عند عيلة بدوية. دليل السياحة المصري بيذكر هناك جبنة الجمل، وقهوة متطحنة بالجنزبيل والهيل ومتعمولة في الجبّنة، البرنية الطويلة الرقبة. والتخييم ورصد النجوم جوه المحميات هو الليل التاني اللي نفس الصفحة بتوصفه."
+          },
+          "source_urls": [
+            "https://www.experienceegypt.eg/en/city/21/marsa-alam-"
+          ]
+        },
+        {
+          "text": {
+            "en": "Plan the part, not the park. The protected area runs from the shore and its islands to the wadi behind it, and the coastal stop and the inland stop are reached differently, so agree the exact stop and the return with a licensed operator, and check the current position on permits before you go.",
+            "ar": "رتّب الجزء، مش المحمية كلها. المساحة بتمتد من الشط وجزره للوادي اللي وراه، والمحطة الساحلية والمحطة البرية بيتوصل لهم بطريقتين مختلفتين، فاتفق على المحطة بالاسم وعلى الرجوع مع مشغّل مرخّص، واسأل عن موقف التصاريح الحالي قبل ما تروح."
+          },
+          "source_urls": [
+            "https://www.experienceegypt.eg/en/city/21/marsa-alam-",
+            "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park"
+          ]
+        }
       ]
     },
     "nearby": {
@@ -9517,7 +9566,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/HurghadaAP_62463.csv"
       ]
     },
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-26",
     "map": {
       "lat": 24.352101,
       "lon": 35.048675,
@@ -9540,10 +9589,49 @@
       }
     ],
     "history": {
-      "en": "Declared a national park in 2003, Wadi El Gemal also contains older evidence of human activity, including rock art and remains connected with ancient mining. Its story combines desert ecology, coastal life and archaeological traces.",
-      "ar": "وادي الجمال اتعلن محمية سنة 2003، وفيه كمان شواهد أقدم على نشاط البشر، منها فنون صخرية وبقايا مرتبطة بالتعدين القديم. حكايته بتجمع بيئة الصحرا والساحل وآثار النشاط البشري.",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park"
+      "en": "Wadi El Gemal became a national park in 2003, and the desert behind the coast carries the older layer: prehistoric rock art, Ptolemaic and Roman ruins, and the emerald mines at Sikait, the oldest known emerald mines in the world.",
+      "ar": "وادي الجمال بقى محمية وطنية سنة 2003، والصحرا اللي ورا الساحل فيها الطبقة الأقدم من تاريخ المكان: رسوم صخرية من عصور ما قبل التاريخ، وأطلال بطلمية ورومانية، ومناجم الزمرد في سيكيت، وهي أقدم مناجم زمرد معروفة في العالم، واشتغل فيها الرومان والبيزنطيون.",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park",
+        "https://en.wikipedia.org/wiki/Mons_Smaragdus"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The park was established in 2003 as an IUCN Category II protected area. It covers 7,450 square kilometres, of which 4,770 are land and 2,100 are marine space.",
+            "ar": "المحمية اتعلنت سنة 2003 ضمن الفئة التانية في تصنيف الاتحاد الدولي لصون الطبيعة. ومساحتها 7450 كيلومتر مربع، منها 4770 يابسة و2100 مساحة بحرية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park"
+          ]
+        },
+        {
+          "text": {
+            "en": "The park is the site of prehistoric rock art as well as Ptolemaic and Roman ruins, and Mons Smaragdus inside it is the site of small mining communities that date back to ancient Egypt.",
+            "ar": "المحمية فيها رسوم صخرية من عصور ما قبل التاريخ، وأطلال بطلمية ورومانية، ومونس سماراجدوس جواها موقع مجتمعات تعدين صغيرة بترجع للعصر المصري القديم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mines at Sikait, also called Mons Smaragdus or the Cleopatra Mines, sit about 24 kilometres from the Red Sea coast and are the oldest known emerald mines in the world. Archaeology dates most of the work to the Roman and Byzantine periods, the worker camp was founded in the 3rd century BC, and in the Roman period these were the only emerald mines in the whole empire. Pliny the Elder lists them in his Natural History and Ptolemy mentions them in the second century AD.",
+            "ar": "مناجم سيكيت، والمعروفة كمان بمونس سماراجدوس أو مناجم كليوباترا، على حوالي 24 كيلومتر من ساحل البحر الأحمر، وهي أقدم مناجم زمرد معروفة في العالم. وأغلب الشغل فيها بيرجع للعصرين الروماني والبيزنطي، ومخيم العمال اتأسس في القرن التالت قبل الميلاد، وفي العصر الروماني كانت دي مناجم الزمرد الوحيدة في الإمبراطورية كلها. وبليبيوس الأكبر بيذكرها، وبطليموس بيسجلها في القرن التاني الميلادي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mons_Smaragdus"
+          ]
+        },
+        {
+          "text": {
+            "en": "The mines were lost for centuries and were found again around 1817 by Frédéric Cailliaud near Wadi Sikait, while he was looking for sulphur. The Romans built a small temple at Mons Smaragdus dedicated to Serapis, and remains of Roman buildings have been found at the site.",
+            "ar": "المناجم اتنسيت قرون، واتلقت تاني حوالي سنة 1817 على إيد فريدريك كاييو قريب من وادي سيكيت وهو بيدوّر على الكبريت. والرومان بنوا معبد صغير في مونس سماراجدوس مخصص لسرابيس، واتلقت بقايا مباني رومانية في الموقع."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mons_Smaragdus"
+          ]
+        }
       ]
     }
   },
