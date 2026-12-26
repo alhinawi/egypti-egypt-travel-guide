@@ -8981,7 +8981,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/HurghadaAP_62463.csv"
       ]
     },
-    "reviewedAt": "2026-12-17",
+    "reviewedAt": "2026-12-26",
     "map": {
       "lat": 27.385,
       "lon": 33.67916667,
@@ -9025,12 +9025,14 @@
       "items": [
         {
           "text": {
-            "en": "The town is recent and its origin is on the record. The English reference gives El Gouna as created in 1990 and owned and developed by Samih Sawiris's Orascom Development, and the Arabic reference gives the same year and the same company, dating the start to Orascom Hotels and Development laying the resort out on a group of islands on the Red Sea coast.",
-            "ar": "البلد حديثة وأصلها متسجل. المرجع الإنجليزي بيقول إن الجونة اتعملت سنة 1990 وإن أوراسكوم للتنمية بتاعة سميح ساويرس بتملكها وبتطورها، والمرجع العربي بيدي نفس السنة ونفس الشركة، وبيأرخ البداية لما أوراسكوم للفنادق والتنمية خططت المنتجع على مجموعة جزر على ساحل البحر الأحمر."
+            "en": "The town is recent and its origin is on the record. The English reference gives El Gouna as created in 1990 and owned and developed by Samih Sawiris's Orascom Development, and the Arabic reference gives the same year and the same company, dating the start to Orascom Hotels and Development laying the resort out on a group of islands on the Red Sea coast. The developer's own record puts the start a year earlier, with construction beginning in 1989.",
+            "ar": "البلد حديثة وأصلها متسجل. المرجع الإنجليزي بيقول إن الجونة اتعملت سنة 1990 وإن أوراسكوم للتنمية بتاعة سميح ساويرس بتملكها وبتطورها، والمرجع العربي بيدي نفس السنة ونفس الشركة، وبيأرخ البداية لما أوراسكوم للفنادق والتنمية خططت المنتجع على مجموعة جزر على ساحل البحر الأحمر. وسجل الشركة نفسها بيحط البداية سنة أبكر، ببدء الإنشاءات في 1989."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/El_Gouna",
-            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D9%88%D9%86%D8%A9"
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D9%88%D9%86%D8%A9",
+            "https://www.elgouna.com/the-town/story",
+            "https://orascomhm.com/30-years-for-el-gouna/"
           ]
         },
         {
@@ -9077,7 +9079,8 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/El_Gouna_Film_Festival",
-            "https://en.wikipedia.org/wiki/El_Gouna"
+            "https://en.wikipedia.org/wiki/El_Gouna",
+            "https://elgounafilmfestival.com/about-us/"
           ]
         },
         {
@@ -9086,7 +9089,8 @@
             "ar": "المارينا هي الجزء اللي بيفضل يكبر. الصحافة المصرية سجلت افتتاح مارينا فنادير سنة 2024، وفيها 80 مرسى على مساحة 30,600 متر مربع، وده خلّى البلد عندها أربع مارينا شغالة وأكتر من 680 مرسى، وهو رقم المدير التنفيذي للمدينة وصفه بإنه بيخليها أكبر مشغل مارينا خاص في مصر."
           },
           "source_urls": [
-            "https://www.dailynewsegypt.com/2024/06/27/el-gouna-city-unveils-fanadir-marina-becoming-egypts-largest-private-yacht-operator/"
+            "https://www.dailynewsegypt.com/2024/06/27/el-gouna-city-unveils-fanadir-marina-becoming-egypts-largest-private-yacht-operator/",
+            "https://invest-gate.me/news/el-gouna-launches-fanadir-marina-becomes-egypts-largest-private-sector-yacht-operator/"
           ]
         }
       ]
