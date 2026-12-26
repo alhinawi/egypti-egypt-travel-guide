@@ -315,14 +315,14 @@
   "hurghada-museum": {
     "file": "hurghada-museum",
     "alt": {
-      "ar": "مدخل مبنى متحف الغردقة",
-      "en": "Entrance to the Hurghada Museum building"
+      "en": "Entrance sign of the Hurghada Museum above the portal of the building",
+      "ar": "لافتة مدخل متحف الغردقة فوق بوابة المبنى"
     },
     "source": "https://commons.wikimedia.org/wiki/File:Hurghada_Museum_building_in_September_2023.jpg",
     "author": "Mosbatho",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "resized, WebP; cropped from the right to remove a shopfront at the frame edge",
+    "changes": "resized, WebP; cropped from the 5600-pixel original to frame the entrance sign and cut a shopfront at the frame edge",
     "captured": "Date September 2023"
   },
   "hurghada-markets": {
