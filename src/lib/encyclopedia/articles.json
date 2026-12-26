@@ -15775,7 +15775,7 @@
         ]
       }
     ],
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-26",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
@@ -15891,19 +15891,191 @@
       ]
     },
     "history": {
-      "ar": "متحف الغردقة اتفتح يوم 29 فبراير 2020 كأول متحف آثار في محافظة البحر الأحمر. اتعمل بشراكة بين الدولة والقطاع الخاص، مع مسؤولية وزارة السياحة والآثار عن المجموعة الأثرية وإدارتها وحمايتها. فكرته تربط إجازة البحر بتاريخ مصر، بمعروضات من عصور مصر القديمة والعصرين اليوناني والروماني، وصولا للتراث اليهودي والمسيحي والإسلامي والعصر الحديث.",
-      "en": "Hurghada Museum opened on 29 February 2020 as the first archaeological museum in the Red Sea Governorate. It was created through a public-private partnership, with the Ministry of Tourism and Antiquities responsible for the archaeological collection, its management and protection. Its purpose links a seaside holiday with Egyptian history, spanning ancient Egypt, the Greek and Roman periods, Jewish, Christian and Islamic heritage, and the modern era.",
+      "en": "Hurghada had no antiquities museum before this one: the first in the Red Sea governorate, the first museum in Egypt built in partnership with the private sector, and opened on 29 February 2020 by Prime Minister Mostafa Madbouli, with the ministry keeping the collection, the archaeological supervision and the security while the partner built it and runs its facilities.",
+      "ar": "الغردقة ما كانش فيها متحف آثار قبل ده: أول متحف في محافظة البحر الأحمر، وأول متحف في مصر يتعمل بشراكة مع القطاع الخاص، واتفتح يوم 29 فبراير 2020 وافتتحه رئيس الوزراء مصطفى مدبولي، والوزارة محتفظة بالمجموعة والإشراف الأثري والتأمين الأمني، والشريك هو اللي بناه وبيشغل مرافقه.",
+      "items": [
+        {
+          "text": {
+            "en": "Hurghada had no antiquities museum until this one. The Ministry of Tourism and Antiquities records the opening of the Hurghada Antiquities Museum as the first museum of antiquities in the Red Sea governorate, and the Arabic page records it as the first museum in Egypt built under a partnership between the ministry and the private sector: a private company financed and carried out the construction, while the ministry keeps the collection, the archaeological supervision and the security.",
+            "ar": "الغردقة ما كانش فيها متحف آثار قبل ده. وزارة السياحة والآثار بتسجل افتتاح متحف آثار الغردقة كأول متحف للآثار في محافظة البحر الأحمر، والصفحة العربية بتسجله كأول متحف في مصر يتعمل بشراكة بين الوزارة والقطاع الخاص: شركة خاصة مولت ونفذت الإنشاءات، والوزارة بتحتفظ بالمجموعة والإشراف الأثري والتأمين الأمني."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/ar/news/hurghada-museum-1",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "It opened on 29 February 2020. The ministry's account and Al-Masry Al-Youm both record Prime Minister Mostafa Madbouli opening it with Khaled El-Enany, then minister of tourism and antiquities, in the presence of the Red Sea governor and a number of ambassadors, with local and international coverage. Ahram Weekly, writing on 4 March, called it the city's newest attraction and the first of its kind on the Red Sea coast.",
+            "ar": "اتفتح يوم 29 فبراير 2020. بيان الوزارة والمصري اليوم بيسجلوا إن رئيس الوزراء مصطفى مدبولي افتتحه مع خالد العناني، وزير السياحة والآثار وقتها، بحضور محافظ البحر الأحمر وعدد من السفراء، وسط تغطية محلية ودولية. والأهرام ويكلي في 4 مارس وصفت المتحف بأنه أحدث معالم المدينة وأول حاجة من نوعها على ساحل البحر الأحمر."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/ar/news/hurghada-museum-1",
+            "https://www.almasryalyoum.com/news/details/1475983",
+            "https://english.ahram.org.eg/NewsContent/50/1207/364642/AlAhram-Weekly/Heritage/Beauty-and-luxury-in-Hurghada.aspx"
+          ]
+        },
+        {
+          "text": {
+            "en": "The reason given for building it was the kind of holiday Hurghada sells. The ministry describes the museum as part of its direction to link cultural tourism with leisure and beach tourism; El-Enany, quoted by Ahram Weekly, called it a leading Egyptian experience in joining maritime and leisure tourism with cultural tourism, and said the ministry would repeat it at the Sharm El-Sheikh Museum, then scheduled to open in April.",
+            "ar": "السبب اللي اتقال لبنائه هو نوع الإجازة اللي الغردقة بتبيعها. الوزارة بتوصف المتحف كجزء من اتجاهها لربط السياحة الثقافية بالسياحة الترفيهية والشاطئية؛ والعناني، في نقل الأهرام ويكلي عنه، سماه تجربة مصرية رائدة في ربط سياحة البحر والترفيه بالسياحة الثقافية، وقال إن الوزارة هتكررها في متحف شرم الشيخ، اللي كان محدد له الافتتاح في أبريل."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/ar/news/hurghada-museum-1",
+            "https://english.ahram.org.eg/NewsContent/50/1207/364642/AlAhram-Weekly/Heritage/Beauty-and-luxury-in-Hurghada.aspx"
+          ]
+        },
+        {
+          "text": {
+            "en": "It stands in the southern part of the city, not on the marina side. The Arabic page places it in southern Hurghada near Hurghada International Airport, with the address given as al-Nasr, first district of Hurghada; El-Watan, writing on the museum's fourth anniversary, says it sits on the tourist promenade road. That is the practical fact for a visitor: it is a drive from the marina and the hotel strip, not a stop on the waterfront walk.",
+            "ar": "المتحف في الجزء الجنوبي من المدينة، مش ناحية المارينا. الصفحة العربية بتحطه في جنوب الغردقة قريب من مطار الغردقة الدولي، والعنوان مكتوب النصر، قسم أول الغردقة؛ والوطن في الذكرى الرابعة بتقول إنه على طريق الممشى السياحي. دي الحقيقة العملية للزائر: مشوار بالعربية من المارينا ومن منطقة الفنادق، مش محطة على مشية البحر."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+            "https://www.elwatannews.com/news/details/7179034"
+          ]
+        },
+        {
+          "text": {
+            "en": "The published size does not settle on one figure, and the three are carried as printed. The Arabic page gives a complex of about 10,000 square metres, with about 3,000 of them display halls over two floors; Al-Masry Al-Youm at the opening describes a 100,000 square metre site with 3,000 square metres for the display; El-Watan in 2024 gives 22,000 square metres. A site, a building and a display area are three different measurements, and the pages do not always say which one they mean.",
+            "ar": "المساحة المنشورة ما استقرتش على رقم واحد، والتلاتة مكتوبين زي ما هما. الصفحة العربية بتدي مجمع بحوالي 10,000 متر مربع، منها حوالي 3,000 لقاعات العرض على دورين؛ والمصري اليوم وقت الافتتاح بتوصف موقع على 100,000 متر مربع فيه 3,000 متر مربع للعرض؛ والوطن سنة 2024 بتدي 22,000 متر مربع. الموقع والمبنى ومساحة العرض تلات قياسات مختلفة، والصفحات ما بتقولش دايمًا هي تقصد أنهي واحد."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+            "https://www.almasryalyoum.com/news/details/1475983",
+            "https://www.elwatannews.com/news/details/7179034"
+          ]
+        },
+        {
+          "text": {
+            "en": "The collection was assembled to run the whole sequence. The ministry puts it at close to 2,000 pieces telling the history of Egyptian civilisation from the ancient Egyptian, Greek and Roman periods through the Christian and Islamic eras to the modern one, and names the unique statue of Meret-Amon, daughter of Ramses II and Nefertari, as the museum's central piece; Ahram Weekly records the exhibition theme as Beauty and Luxury. The Arabic page divides the displays into five sections, with the ancient Egyptian one the largest.",
+            "ar": "المجموعة اتجمعت عشان تمشي التسلسل كله. الوزارة بتحطها في حدود 2,000 قطعة بتحكي تاريخ الحضارة المصرية من العصور المصرية القديمة واليونانية والرومانية مرورًا بالعصور المسيحية والإسلامية وصولًا للعصر الحديث، وبتسمي التمثال الفريد لمريت آمون، بنت رمسيس الثاني ونفرتاري، كالقطعة المحورية في المتحف؛ والأهرام ويكلي بتسجل إن محور العرض «الجمال والرفاهية». والصفحة العربية بتقسم المعروضات لخمسة أقسام، أكبرها القسم المصري القديم."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/ar/news/hurghada-museum-1",
+            "https://english.ahram.org.eg/NewsContent/50/1207/364642/AlAhram-Weekly/Heritage/Beauty-and-luxury-in-Hurghada.aspx",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Egyptian section is built around a few pieces and one idea. The Arabic page records Meret-Amon in white limestone from the nineteenth dynasty as the museum's iconic object, a black granite statue of Horus beside it, and a case called the Other World that documents beliefs about resurrection and eternity through coffins, mummies, offering tables and canopic jars; a wing beside it holds musical instruments, cosmetic tools, kitchen equipment and preserved fruit. Al-Masry Al-Youm describes the Other World case as a tomb of 120 square metres, with more than one coffin, two golden mummies, a child's mummy, canopic vessels and dozens of ushabti figures.",
+            "ar": "القسم المصري مبني على كام قطعة وفكرة واحدة. الصفحة العربية بتسجل ميريت آمون بالحجر الجيري الأبيض من الأسرة التسعتاشر كالقطعة الأيقونية في المتحف، وتمثال حورس بالجرانيت الأسود جنبها، وفاترينة اسمها العالم الآخر بتوثق معتقدات البعث والخلود بتوابيت ومومياوات وموائد قرابين وأوانٍ كانوبية؛ وجناح جنبها فيه آلات موسيقية وأدوات تجميل وأدوات مطبخ وفاكهة محفوظة. والمصري اليوم بتوصف فاترينة العالم الآخر بأنها مقبرة مساحتها 120 متر مربع، فيها أكتر من تابوت ومومياوتين ذهبيتين ومومياء طفل وأواني أحشاء وعشرات تماثيل الأوشابتي."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+            "https://www.almasryalyoum.com/news/details/1475983"
+          ]
+        },
+        {
+          "text": {
+            "en": "The rest of the museum ties the collection to the sea and to the modern state. The Arabic page records a Greco-Roman section led by the Resting Heracles, a white marble statue found at Kom el-Tawil in Kafr El-Sheikh and dated to the last decades of the second century AD; a section for the Muhammad Ali family with medals, personal items, jewellery and furniture; and an independent maritime heritage section that documents the Red Sea's trade routes, traditional fishing gear and finds from wrecks. Al-Masry Al-Youm records that the opening included 24 pieces from the wreck of the Sadana, which lies 5.3 kilometres south of Hurghada at a depth of 27 to 45 metres, a ship 50 metres long and 18 metres wide that could carry 900 tons.",
+            "ar": "باقي المتحف بيربط المجموعة بالبحر وبالدولة الحديثة. الصفحة العربية بتسجل قسم يوناني وروماني على راسه هرقل المسترخي، تمثال رخام أبيض اتلقى في كوم الطويل بكفر الشيخ ويرجع لآخر عقود القرن التاني الميلادي؛ وقسم لأسرة محمد علي فيه أوسمة وأدوات شخصية وحلي وأثاث؛ وقسم مستقل للتراث البحري بيوثق طرق التجارة في البحر الأحمر وأدوات الصيد التقليدية ومقتنيات من حطام سفن. والمصري اليوم بتسجل إن الافتتاح ضم 24 قطعة من حطام سفينة سعدانة، اللي على بعد 5.3 كيلومتر جنوب الغردقة وعلى عمق من 27 لحد 45 متر، سفينة طولها 50 متر وعرضها 18 متر وكانت تقدر تشيل 900 طن."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+            "https://www.almasryalyoum.com/news/details/1475983"
+          ]
+        }
+      ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/news/hurghada-museum-1/",
-        "https://english.ahram.org.eg/News/364380.aspx"
+        "https://egymonuments.gov.eg/ar/news/hurghada-museum-1",
+        "https://english.ahram.org.eg/News/364380.aspx",
+        "https://english.ahram.org.eg/NewsContent/50/1207/364642/AlAhram-Weekly/Heritage/Beauty-and-luxury-in-Hurghada.aspx",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+        "https://www.almasryalyoum.com/news/details/1475983",
+        "https://www.elwatannews.com/news/details/7179034"
       ]
     },
     "see": {
-      "ar": "تغطية الافتتاح بتشرح إن محور العرض هو «الجمال والرفاهية». بص لتفاصيل الحياة اليومية زي أدوات التجميل والعطور والحلي وإكسسوارات الشعر، وبعدها المعروضات المرتبطة بالموسيقى والصيد وصناعة الأثاث. تنوع القطع بيساعدك تقارن بين استخدام الزينة والراحة عبر العصور، بدل ما تبقى الزيارة مجرد مرور على أسماء الملوك.",
-      "en": "Opening coverage describes the exhibition theme as \"Beauty and Luxury\". Look for everyday-life objects connected with cosmetics, perfume, jewellery and hair accessories, then displays about music, hunting and furniture. These themes offer a way to compare personal adornment and comfort across periods, rather than treating the visit only as a sequence of rulers and dates.",
+      "en": "The first antiquities museum on the Red Sea coast, in southern Hurghada near the airport: five sections running from prehistory to the Muhammad Ali family, built around the theme Beauty and Luxury, with the Meret-Amon statue as the piece the collection turns on.",
+      "ar": "أول متحف آثار على ساحل البحر الأحمر، في جنوب الغردقة قريب من المطار: خمسة أقسام من عصور ما قبل التاريخ لأسرة محمد علي، مبنية على محور «الجمال والرفاهية»، وتمثال ميريت آمون هو القطعة اللي المجموعة كلها بتلف حولها.",
+      "items": [
+        {
+          "text": {
+            "en": "Get the geography right before anything else: the museum is in southern Hurghada, near the international airport, addressed to al-Nasr in the first district, and El-Watan places it on the tourist promenade road. That is away from the marina and the hotel beaches, so treat it as a separate outing with a car rather than a stop on a walk.",
+            "ar": "ظبط الجغرافيا قبل أي حاجة: المتحف في جنوب الغردقة، قريب من المطار الدولي، وعنوانه النصر في القسم الأول، والوطن بتحطه على طريق الممشى السياحي. ده بعيد عن المارينا وشواطئ الفنادق، فخده خروجة لوحدها بعربية مش محطة على مشية."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+            "https://www.elwatannews.com/news/details/7179034"
+          ]
+        },
+        {
+          "text": {
+            "en": "Start with the theme rather than the chronology. The exhibition was built around Beauty and Luxury, so look first for the objects of daily adornment and comfort: cosmetics, perfume, jewellery and hair accessories, then the displays about music, hunting and furniture. Read them as a comparison across periods, not a list of rulers and dates, which is how the museum's own sections are arranged.",
+            "ar": "ابدأ بالمحور مش بالتسلسل الزمني. العرض اتبني على «الجمال والرفاهية»، فبص الأول على أدوات الزينة والراحة في الحياة اليومية: أدوات التجميل والعطور والحلي وإكسسوارات الشعر، وبعدها المعروضات اللي عن الموسيقى والصيد والأثاث. اقرأها مقارنة بين العصور، مش قايمة ملوك وتواريخ، وده نفس ترتيب أقسام المتحف."
+          },
+          "source_urls": [
+            "https://english.ahram.org.eg/NewsContent/50/1207/364642/AlAhram-Weekly/Heritage/Beauty-and-luxury-in-Hurghada.aspx",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "One object is the museum's centre, and the labels will take you to it: the statue of Meret-Amon, daughter of Ramses II and Nefertari, carved in white limestone and dated by the Arabic page to the nineteenth dynasty. The ministry names it the museum's central piece and the Arabic page calls it the iconic object of the collection, so it is the one to stand in front of before the rooms start to blur.",
+            "ar": "فيه قطعة هي قلب المتحف، واللوحات هتوديك لها: تمثال ميريت آمون، بنت رمسيس الثاني ونفرتاري، منحوت في الحجر الجيري الأبيض والصفحة العربية بترجعه للأسرة التسعتاشر. الوزارة بتسميه القطعة المحورية في المتحف والصفحة العربية بتسميه القطعة الأيقونية في المجموعة، فهو اللي تستاهل تقف قدامه قبل ما الأوض تتداخل."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/ar/news/hurghada-museum-1",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then look for the case called the Other World. It is a tomb built inside a showcase: coffins, offering tables and canopic jars in the Arabic page's account, and by Al-Masry Al-Youm's description 120 square metres holding more than one coffin, two golden mummies, a child's mummy, canopic vessels and dozens of ushabti figures. It is the part of the museum that explains what the objects were for, not only how they looked.",
+            "ar": "وبعدها دوّر على الفاترينة اللي اسمها العالم الآخر. دي مقبرة متبنية جوّه فاترينة: توابيت وموائد قرابين وأوانٍ كانوبية في حكاية الصفحة العربية، وبتوصيف المصري اليوم 120 متر مربع فيها أكتر من تابوت واتنين مومياوات دهبية ومومياء طفل وأواني أحشاء وعشرات تماثيل الأوشابتي. دي الحتة اللي بتفسر المعروضات كانت ليه، مش شكلها بس."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+            "https://www.almasryalyoum.com/news/details/1425983"
+          ]
+        },
+        {
+          "text": {
+            "en": "In the Greco-Roman room, find the Resting Heracles: white marble, found at Kom el-Tawil in Kafr El-Sheikh, dated to the last decades of the second century AD, the hero leaning on his club and the skin of the Nemean lion in the classical Roman manner. It is the clearest single example in the building of Egypt inside the wider Mediterranean world, and the Arabic page gives its findspot, which most labels in a small museum do not.",
+            "ar": "في قاعة اليوناني والروماني، دوّر على هرقل المسترخي: رخام أبيض، اتلقى في كوم الطويل بكفر الشيخ، ويرجع لآخر عقود القرن التاني الميلادي، البطل مستند على دبوسه وجلد أسد نيميا على الطراز الروماني الكلاسيكي. ده أوضح مثال واحد في المبنى على مصر جوّه عالم المتوسط الأوسع، والصفحة العربية بتدي مكان اكتشافه، وده حاجة لوحات كتير في متحف صغير ماتقولهاش."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Do not skip the maritime section, which is the one part of the museum that could only exist here. The Arabic page records it as an independent section documenting the Red Sea's old trade routes and traditional fishing gear alongside material raised from wrecks, and Al-Masry Al-Youm records 24 pieces from the Sadana wreck shown at the opening, from a ship 5.3 kilometres south of Hurghada lying at 27 to 45 metres. It is the collection's link to the water the visitors came for.",
+            "ar": "ماتعدّيش قسم التراث البحري، فهو الجزء الوحيد في المتحف اللي ماكانش ممكن يقوم غير هنا. الصفحة العربية بتسجله كقسم مستقل بيوثق طرق التجارة القديمة في البحر الأحمر وأدوات الصيد التقليدية جنب مقتنيات من حطام سفن، والمصري اليوم بتسجل 24 قطعة من حطام سعدانة اتعرضوا في الافتتاح، من سفينة على بعد 5.3 كيلومتر جنوب الغردقة وعلى عمق من 27 لحد 45 متر. ده رابط المجموعة بالميّة اللي الزوار جم عشانها."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+            "https://www.almasryalyoum.com/news/details/1425983"
+          ]
+        },
+        {
+          "text": {
+            "en": "The last rooms run to the modern state: the Arabic page records a section for the Muhammad Ali family with medals and orders, personal items, jewellery and furniture from the nineteenth and early twentieth centuries. Read it as the end of the sequence the museum set out to tell, from prehistory to a royal household, and as the reason the collection is not only Pharaonic.",
+            "ar": "الأوض الأخيرة بتوصل للدولة الحديثة: الصفحة العربية بتسجل قسم لأسرة محمد علي فيه أوسمة ونياشين عسكرية ومدنية وأدوات شخصية وحلي وقطع أثاث من القرن التسعتاشر وأول القرن العشرين. اقرأه كنهاية التسلسل اللي المتحف حطّه لنفسه، من عصور ما قبل التاريخ لبيت ملكي، وكسبب إن المجموعة مش فرعونية بس."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Before you go, take the counts as published rather than fixed. The ministry and the opening coverage put the collection at close to 2,000 pieces, while the museum's director told El-Watan in 2024 that it holds about 1,392, which is what a reinstallation does to a number. Displays rotate, halls close for work, and the hours and arrangements change, so check the current position on the day instead of planning around a figure or a timetable from an older page.",
+            "ar": "قبل ما تروح، خد الأرقام كمنشورة مش كثابتة. الوزارة وتغطية الافتتاح بيحطوا المجموعة في حدود 2,000 قطعة، ومدير المتحف قال للوطن في 2024 إن فيها حوالي 1,392، وده اللي بيعمله إعادة العرض في الرقم. المعروضات بتتدور والقاعات بتتقفل للشغل والمواعيد والترتيبات بتتغير، فاسأل على الوضع الحالي في نفس اليوم بدل ما تخطط على رقم أو جدول من صفحة قديمة."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/ar/news/hurghada-museum-1",
+            "https://www.elwatannews.com/news/details/7179034"
+          ]
+        }
+      ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/news/hurghada-museum-1/",
-        "https://english.ahram.org.eg/News/364380.aspx"
+        "https://egymonuments.gov.eg/ar/news/hurghada-museum-1",
+        "https://english.ahram.org.eg/NewsContent/50/1207/364642/AlAhram-Weekly/Heritage/Beauty-and-luxury-in-Hurghada.aspx",
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+        "https://www.almasryalyoum.com/news/details/1475983",
+        "https://www.elwatannews.com/news/details/7179034"
       ]
     },
     "nearby": {
