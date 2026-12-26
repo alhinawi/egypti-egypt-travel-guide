@@ -7468,11 +7468,11 @@
             "ar": "العبادة خلصت هنا متأخر عن أي مكان تاني في مصر، والدليل على الحيطان. صفحة الوزارة بتسمي الكاهن اسمت-أخوم كاللي نقش آخر نص هيروغليفي بتاريخ، سنة 394، وبتقول إن المعبد فضل شغال لحد ما جستنيان الأول أمر بإغلاق المعابد الوثنية؛ والمرجع الإنجليزي بيضيف آخر نص ديموطيقي معروف، سنة 452، وتحويل المبنى لكنيسة، ومحو نقوش كتير عن قصد. والمرجع العربي بيوصف نفس التحول من الناحية التانية: العبادة قاومت مرسوم ثيودوسيوس، والمسيحية وصلت في القرن السادس، وقاعة الأعمدة اتظبطت للديانة الجديدة، وحجر اتاخد من مباين أقدم لبناء كنايس، وقرية كبرت حوالين المعبد. وقايمة اليونسكو بتحط النهاية متأخرة أكتر، وبتقول إن شعاير عبادة إيزيس فضلت هناك لحد القرن التاسع الميلادي، فتاريخ جستنيان والتاريخ المتأخر الاتنين مكتوبين."
           },
           "source_urls": [
-  "https://egymonuments.gov.eg/en/archaeological-sites/philae",
-  "https://en.wikipedia.org/wiki/Philae_temple_complex",
-  "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9",
-  "https://whc.unesco.org/en/list/88/"
-]
+            "https://egymonuments.gov.eg/en/archaeological-sites/philae",
+            "https://en.wikipedia.org/wiki/Philae_temple_complex",
+            "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9",
+            "https://whc.unesco.org/en/list/88/"
+          ]
         },
         {
           "text": {
@@ -7556,68 +7556,81 @@
       "ar": "معبدين منحوتين في الصخر لرمسيس التاني على الضفة الغربية لبحيرة ناصر قريب من الحدود السودانية، اتنقلوا قطعة قطعة لأرض أعلى في الستينات عشان ينجوا من المية اللي كانت بترتفع، وهما دلوقتي جزء من آثار النوبة المسجلة في اليونسكو.",
       "sources": [
         "https://en.wikipedia.org/wiki/Abu_Simbel",
-        "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84"
+        "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84",
+        "https://www.britannica.com/place/Abu-Simbel",
+        "https://egymonuments.gov.eg/en/archaeological-sites/abu-simbel"
       ],
       "source_urls": [
         "https://en.wikipedia.org/wiki/Abu_Simbel",
-        "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84"
+        "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84",
+        "https://www.britannica.com/place/Abu-Simbel",
+        "https://egymonuments.gov.eg/en/archaeological-sites/abu-simbel"
       ],
       "items": [
         {
           "text": {
-            "en": "It is a place of its own rather than a stop on the way to Aswan. Abu Simbel is about 230 kilometres south-west of the city, or around 300 by road, in Nubia near the Sudanese border, on the western bank of Lake Nasser; the English reference gives one figure and the Arabic another, so treat both as the references' and check your own route. Visitors reach it by road or by the airport the references say was built for the site, and the arrangements for both change, so check the current position before you commit a day to it.",
-            "ar": "هو مكان لوحده مش محطة وإنت رايح أسوان. أبو سمبل على حوالي 230 كيلومتر جنوب غرب المدينة، أو حوالي 300 بالطريق، في النوبة قريب من الحدود السودانية، على الضفة الغربية لبحيرة ناصر؛ المرجع الإنجليزي بيدي رقم والعربي بيدي رقم تاني، فخد الاتنين كأرقام المراجع وراجع طريقك إنت. والزوار بيوصلوا بالطريق أو بالمطار اللي المراجع بتقول إنه اتبنى للموقع، والترتيبات في الحالتين بتتغير، فراجع الوضع الحالي قبل ما تخصص له يوم."
+            "en": "It is a place of its own rather than a stop on the way to Aswan. Abu Simbel is about 230 kilometres south-west of the city, or around 300 by road, in Nubia near the Sudanese border, on the western bank of Lake Nasser; the English reference gives one figure and the Arabic another, so treat both as the references' and check your own route. Visitors reach it by road or by the airport the references say was built for the site, and the arrangements for both change, so check the current position before you commit a day to it. The encyclopedia puts it in the same place in the same terms, on the southern frontier of pharaonic Egypt facing Nubia.",
+            "ar": "هو مكان لوحده مش محطة وإنت رايح أسوان. أبو سمبل على حوالي 230 كيلومتر جنوب غرب المدينة، أو حوالي 300 بالطريق، في النوبة قريب من الحدود السودانية، على الضفة الغربية لبحيرة ناصر؛ المرجع الإنجليزي بيدي رقم والعربي بيدي رقم تاني، فخد الاتنين كأرقام المراجع وراجع طريقك إنت. والزوار بيوصلوا بالطريق أو بالمطار اللي المراجع بتقول إنه اتبنى للموقع، والترتيبات في الحالتين بتتغير، فراجع الوضع الحالي قبل ما تخصص له يوم. والموسوعة البريطانية بتحطه في نفس المكان بنفس الكلام، على الحدود الجنوبية لمصر الفرعونية في مواجهة النوبة."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Abu_Simbel",
-            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84"
+            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84",
+            "https://www.britannica.com/place/Abu-Simbel"
           ]
         },
         {
           "text": {
-            "en": "The façade reads as a billboard. Four seated colossi up to 20 metres tall, a front 35 metres wide, 22 baboons along the cornice with their arms up, and smaller royal figures at the legs; the colossus left of the door is the broken one, damaged in an earthquake, and the head and torso are still visible at its feet. This is the part of the visit that is crowded and short, so take it in before the light hardens.",
-            "ar": "الواجهة بتتقري كلوحة إعلان. أربع تماثيل جالسة بارتفاع يوصل 20 متر، وواجهة عرضها 35 متر، و22 قرد رباح على الكورنيش بأذرع مرفوعة، وتماثيل ملكية أصغر عند الرجلين؛ والتمثال اللي على شمال الباب هو المكسور، اللي اتضرر في زلزال، والراس والجذع لسه باينين تحت رجليه. ودي الحتة اللي فيها زحمة وقصيرة، فخدها قبل ما النور يشتد."
-          },
-          "source_urls": [
-            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84"
-          ]
-        },
-        {
-          "text": {
-            "en": "Inside, go slowly through the halls and look at the bottom of the walls. The hypostyle hall is 18 metres by 16.7 on eight Osirid pillars, and the battle reliefs are carved low, where hands and eyes actually reach: Kadesh, the king on his chariot, the prisoners, and the campaigns in Libya and Nubia. Most visitors photograph the ceiling and leave before the wall that carries the argument.",
-            "ar": "من جوّه، امشي على مهلك في القاعات وبص على أسفل الحيطان. قاعة الأعمدة 18 متر في 16.7 على تمانية أعمدة أوزيرية، ومشاهد المعارك محفورة على الأسفل، في المكان اللي الإيدين والعينين بيوصلوه فعلاً: قادش، والملك على عربته، والأسرى، وحملات ليبيا والنوبة. ومعظم الزوار بيصوروا السقف ويمشوا قبل الحيطة اللي شايلة الحجة."
+            "en": "The façade reads as a billboard. Four seated colossi up to 20 metres tall, a front 35 metres wide, 22 baboons along the cornice with their arms up, and smaller royal figures at the legs; the colossus left of the door is the broken one, damaged in an earthquake, and the head and torso are still visible at its feet. This is the part of the visit that is crowded and short, so take it in before the light hardens. The encyclopedia gives the four seated colossi at 66 feet, and the ministry records that one of them came down in an ancient earthquake, with the fragments still on the ground.",
+            "ar": "الواجهة بتتقري كلوحة إعلان. أربع تماثيل جالسة بارتفاع يوصل 20 متر، وواجهة عرضها 35 متر، و22 قرد رباح على الكورنيش بأذرع مرفوعة، وتماثيل ملكية أصغر عند الرجلين؛ والتمثال اللي على شمال الباب هو المكسور، اللي اتضرر في زلزال، والراس والجذع لسه باينين تحت رجليه. ودي الحتة اللي فيها زحمة وقصيرة، فخدها قبل ما النور يشتد. والموسوعة البريطانية بتقول إن الأربع تماثيل الجالسة 66 قدم، والوزارة بتسجل إن واحد منهم وقع في زلزال قديم وشرايحه لسه على الأرض."
           },
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84",
-            "https://en.wikipedia.org/wiki/Abu_Simbel"
+            "https://www.britannica.com/place/Abu-Simbel",
+            "https://egymonuments.gov.eg/en/archaeological-sites/abu-simbel"
           ]
         },
         {
           "text": {
-            "en": "Do not skip the Small Temple. It is the Hathor temple, with Nefertari on its façade at a scale queens did not usually get, and it is quieter than the Great Temple by a wide margin. If you only have the energy for one interior, the Great Temple is the one; if you have an hour more, the Small Temple is where the visit turns from a monument into a pair.",
-            "ar": "ماتعديش المعبد الصغير. ده معبد حتحور، ونفرتاري على واجهته بمقاس الملكات ما كانوش بياخدوه عادة، وهو أهدى من المعبد الكبير بفرق كبير. لو عندك طاقة لداخل واحد بس، الكبير هو اللي تختاره؛ ولو عندك ساعة زيادة، الصغير هو اللي بيحوّل الزيارة من أثر لمجموعة."
+            "en": "Inside, go slowly through the halls and look at the bottom of the walls. The hypostyle hall is 18 metres by 16.7 on eight Osirid pillars, and the battle reliefs are carved low, where hands and eyes actually reach: Kadesh, the king on his chariot, the prisoners, and the campaigns in Libya and Nubia. Most visitors photograph the ceiling and leave before the wall that carries the argument. The ministry's page follows it through to the sanctuary, where four deities sit: Amun-Ra, Ra Horakhty, Ptah and a deified Ramesses.",
+            "ar": "من جوّه، امشي على مهلك في القاعات وبص على أسفل الحيطان. قاعة الأعمدة 18 متر في 16.7 على تمانية أعمدة أوزيرية، ومشاهد المعارك محفورة على الأسفل، في المكان اللي الإيدين والعينين بيوصلوه فعلاً: قادش، والملك على عربته، والأسرى، وحملات ليبيا والنوبة. ومعظم الزوار بيصوروا السقف ويمشوا قبل الحيطة اللي شايلة الحجة. وصفحة الوزارة بتكمل المشوار لحد قدس الأقداس، وفيه أربع معبودات جالسة: أمون رع ورع حوراختي وبتاح ورمسيس المؤله."
           },
           "source_urls": [
-            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84"
+            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84",
+            "https://en.wikipedia.org/wiki/Abu_Simbel",
+            "https://egymonuments.gov.eg/en/archaeological-sites/abu-simbel"
           ]
         },
         {
           "text": {
-            "en": "Then look for the move itself, because it is visible once you know. The temples now sit on an artificial hill built from a domed structure, which is why the rock above them looks like a lid rather than a cliff; the Arabic reference records the new position as 65 metres higher and 200 metres back from the river, and the Nubian Museum in Aswan keeps a scale model showing the old and new positions against the water level. That model is the clearest way to understand what the 1960s actually did.",
-            "ar": "وبعدين دوّر على النقل نفسه، لأنه باين لما تعرف. المعابد دلوقتي على تلة صناعية اتبنت من هيكل قبة، وعشان كده الصخر اللي فوقها شكله غطا مش جبل؛ والمرجع العربي بيسجل إن الموقع الجديد أعلى ب65 متر وبعيد عن النهر 200 متر، ومتحف النوبة في أسوان فيه مجسم بيوضح الموقع القديم والجديد بالنسبة لمستوى المية. والمجسم ده أوضح طريقة تفهم بيها اللي حصل في الستينات."
+            "en": "Do not skip the Small Temple. It is the Hathor temple, with Nefertari on its façade at a scale queens did not usually get, and it is quieter than the Great Temple by a wide margin. If you only have the energy for one interior, the Great Temple is the one; if you have an hour more, the Small Temple is where the visit turns from a monument into a pair. The encyclopedia gives the same dedication, Nefertari for the worship of Hathor, and the ministry notes that her colossi are the same size as her husband's, a very rare display.",
+            "ar": "ماتعديش المعبد الصغير. ده معبد حتحور، ونفرتاري على واجهته بمقاس الملكات ما كانوش بياخدوه عادة، وهو أهدى من المعبد الكبير بفرق كبير. لو عندك طاقة لداخل واحد بس، الكبير هو اللي تختاره؛ ولو عندك ساعة زيادة، الصغير هو اللي بيحوّل الزيارة من أثر لمجموعة. والموسوعة البريطانية بتدي نفس الإهداء، نفرتاري لعبادة حتحور، والوزارة بتذكر إن تماثيلها بنفس حجم تماثيل جوزها، وده عرض نادر جدا."
           },
           "source_urls": [
-            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84"
+            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84",
+            "https://www.britannica.com/place/Abu-Simbel",
+            "https://egymonuments.gov.eg/en/archaeological-sites/abu-simbel"
           ]
         },
         {
           "text": {
-            "en": "And set the day up for heat and distance, not for a museum. This is open desert ground beside a lake, the walking is outside, and the site is far from anywhere you are staying; the references record that the numbers of visitors jumped once the rescue was in the news, which is a reminder that this is one of the busiest sites in the country. Water, a hat and an early start are the practical part, and the opening arrangements are the thing to check the current position on.",
-            "ar": "وظبط اليوم للحرارة والمسافة، مش لمتحف. دي أرض صحرا مفتوحة جانب بحيرة، والمشي برّه، والموقع بعيد عن أي مكان إنت قاعد فيه؛ والمراجع بتسجل إن عدد الزوار قفز لما الإنقاذ بقى في الأخبار، وده تذكير إنه واحد من أكتر المواقع زحمة في البلد. مية وطاقية وبداية بدري هي الجزء العملي، وترتيبات الفتح هي اللي تراجع الوضع الحالي فيها."
+            "en": "Then look for the move itself, because it is visible once you know. The temples now sit on an artificial hill built from a domed structure, which is why the rock above them looks like a lid rather than a cliff; the Arabic reference records the new position as 65 metres higher and 200 metres back from the river, and the Nubian Museum in Aswan keeps a scale model showing the old and new positions against the water level. That model is the clearest way to understand what the 1960s actually did. The ministry dates the move to 1968 and credits the UNESCO-led effort, and the encyclopedia records the same operation as a dismantling and a reconstruction on higher ground.",
+            "ar": "وبعدين دوّر على النقل نفسه، لأنه باين لما تعرف. المعابد دلوقتي على تلة صناعية اتبنت من هيكل قبة، وعشان كده الصخر اللي فوقها شكله غطا مش جبل؛ والمرجع العربي بيسجل إن الموقع الجديد أعلى ب65 متر وبعيد عن النهر 200 متر، ومتحف النوبة في أسوان فيه مجسم بيوضح الموقع القديم والجديد بالنسبة لمستوى المية. والمجسم ده أوضح طريقة تفهم بيها اللي حصل في الستينات. والوزارة بتحط النقل في 1968 وبتنسبه للمجهود اللي قاده اليونسكو، والموسوعة البريطانية بتسجل نفس العملية: تفكيك وإعادة بناء على أرض أعلى."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84",
+            "https://www.britannica.com/place/Abu-Simbel",
+            "https://egymonuments.gov.eg/en/archaeological-sites/abu-simbel"
+          ]
+        },
+        {
+          "text": {
+            "en": "And set the day up for heat and distance, not for a museum. This is open desert ground beside a lake, the walking is outside, and the site is far from anywhere you are staying; the ministry's page opens by calling it among the most awe-inspiring monuments of Egypt, and the site is far enough from Aswan that the day has to be built around the journey. Water, a hat and an early start are the practical part, and the opening arrangements are the thing to check the current position on.",
+            "ar": "وظبط اليوم للحرارة والمسافة، مش لمتحف. دي أرض صحرا مفتوحة جانب بحيرة، والمشي برّه، والموقع بعيد عن أي مكان إنت قاعد فيه؛ وصفحة الوزارة بتفتح بإنه من أكتر آثار مصر اللي بتاخد اللب، والموقع بعيد عن أسوان لدرجة إن اليوم لازم يتبني حوالين المشوار. مية وطاقية وبداية بدري هي الجزء العملي، وترتيبات الفتح هي اللي تراجع الوضع الحالي فيها."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Abu_Simbel",
-            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84"
+            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84",
+            "https://egymonuments.gov.eg/en/archaeological-sites/abu-simbel"
           ]
         }
       ]
@@ -7747,6 +7760,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/Asswan_62414.csv"
       ]
     },
+    "sources_verified": true,
     "reviewedAt": "2026-12-20",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
@@ -7759,8 +7773,9 @@
           "ar": "كركديه"
         },
         "source_urls": [
-          "https://www.experienceegypt.eg/en/home/culture",
-          "https://www.experienceegypt.eg/en/city/9/aswan-abu-simbel"
+          "https://en.wikipedia.org/wiki/Abu_Simbel",
+          "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84",
+          "https://www.britannica.com/place/Abu-Simbel"
         ]
       }
     ],
@@ -7769,94 +7784,113 @@
       "ar": "معبدين محفورين في جبل نوبي بأمر فرعون عايز الجنوب يفتكره، وبعدها اتقطعوا من الجبل تاني في الستينات واتبنوا من جديد على تلة فوق بحيرة كانت هتغرقهم. الحكايتين مع بعض هما اللي بيخلوا أبو سمبل مختلف عن أي معبد تاني في مصر: إنت بتتفرج على أثر وعلى أكبر عملية إنقاذ آثار اتعملت، في نفس الزيارة.",
       "sources": [
         "https://en.wikipedia.org/wiki/Abu_Simbel",
-        "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84"
+        "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84",
+        "https://www.britannica.com/place/Abu-Simbel",
+        "https://egymonuments.gov.eg/en/archaeological-sites/abu-simbel",
+        "https://whc.unesco.org/en/list/88/"
       ],
       "source_urls": [
         "https://en.wikipedia.org/wiki/Abu_Simbel",
-        "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84"
+        "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84",
+        "https://www.britannica.com/place/Abu-Simbel",
+        "https://egymonuments.gov.eg/en/archaeological-sites/abu-simbel",
+        "https://whc.unesco.org/en/list/88/"
       ],
       "items": [
         {
           "text": {
-            "en": "The position explains the mood of the place. Abu Simbel is a village and an archaeological site in Aswan governorate, in Nubia, near the border with Sudan, on the western bank of Lake Nasser. The English reference gives the distance from Aswan as about 230 kilometres to the south-west, or about 300 by road; the Arabic reference gives about 290 kilometres south-west of the city. It is part of the UNESCO World Heritage Site called the Nubian Monuments from Abu Simbel to Philae, listed in 1979 under reference 88.",
-            "ar": "المكان هو اللي بيفسر إحساس الموقع. أبو سمبل قرية وموقع أثري في محافظة أسوان، في النوبة، قريب من الحدود السودانية، على الضفة الغربية لبحيرة ناصر. المرجع الإنجليزي بيدي المسافة من أسوان حوالي 230 كيلومتر جنوب غرب، أو حوالي 300 بالطريق؛ والمرجع العربي بيدي حوالي 290 كيلومتر جنوب غرب المدينة. والموقع جزء من موقع اليونسكو المسمى آثار النوبة من أبو سمبل لفيلة، المسجل سنة 1979 برقم 88."
+            "en": "The position explains the mood of the place. Abu Simbel is a village and an archaeological site in Aswan governorate, in Nubia, near the border with Sudan, on the western bank of Lake Nasser. The English reference gives the distance from Aswan as about 230 kilometres to the south-west, or about 300 by road; the Arabic reference gives about 290 kilometres south-west of the city. It is part of the UNESCO World Heritage Site called the Nubian Monuments from Abu Simbel to Philae, listed in 1979 under reference 88. The encyclopedia places the same site on the southern frontier of pharaonic Egypt facing Nubia, in Aswan governorate.",
+            "ar": "المكان هو اللي بيفسر إحساس الموقع. أبو سمبل قرية وموقع أثري في محافظة أسوان، في النوبة، قريب من الحدود السودانية، على الضفة الغربية لبحيرة ناصر. المرجع الإنجليزي بيدي المسافة من أسوان حوالي 230 كيلومتر جنوب غرب، أو حوالي 300 بالطريق؛ والمرجع العربي بيدي حوالي 290 كيلومتر جنوب غرب المدينة. والموقع جزء من موقع اليونسكو المسمى آثار النوبة من أبو سمبل لفيلة، المسجل سنة 1979 برقم 88. والموسوعة البريطانية بتحط نفس المكان على الحدود الجنوبية لمصر الفرعونية في مواجهة النوبة، في محافظة أسوان."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Abu_Simbel",
-            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84"
+            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84",
+            "https://www.britannica.com/place/Abu-Simbel"
           ]
         },
         {
           "text": {
-            "en": "The temples were part of a building programme, not a single monument. The English reference records that Ramesses II built across Egypt and Nubia, that Nubia mattered as a source of gold and trade goods, and that he raised grand temples there to impress the Nubians with Egypt's might and to Egyptianise them; the two rock-cut temples stand at the Second Cataract, on the border between Lower and Upper Nubia. There are two: the Great Temple, dedicated to Ramesses himself, and the Small Temple, dedicated to his chief wife Nefertari, and the complex was known as the Temple of Ramesses, Beloved by Amun.",
-            "ar": "المعابد كانت جزء من برنامج بناء، مش نصب واحد. المرجع الإنجليزي بيسجل إن رمسيس التاني بنى في مصر والنوبة، وإن النوبة كانت مهمة كمصدر للدهب والبضائع، وإنه بنى هناك معابد ضخمة عشان يبهر النوبيين بقوة مصر ويمصرهم؛ والمعبدين المنحوتين في الصخر واقفين عند الشلال التاني، على الحدود بين النوبة السفلى والعليا. وفيه اتنين: المعبد الكبير المخصص لرمسيس نفسه، والصغير المخصص لمراته الرئيسية نفرتاري، والمجمع كان معروف بمعبد رمسيس المحبوب من آمون."
+            "en": "The temples were part of a building programme, not a single monument. The English reference records that Ramesses II built across Egypt and Nubia, that Nubia mattered as a source of gold and trade goods, and that he raised grand temples there to impress the Nubians with Egypt's might and to Egyptianise them; the two rock-cut temples stand at the Second Cataract, on the border between Lower and Upper Nubia. There are two: the Great Temple, dedicated to Ramesses himself, and the Small Temple, dedicated to his chief wife Nefertari, and the complex was known as the Temple of Ramesses, Beloved by Amun. The encyclopedia agrees on the pair and on the purpose: two temples built by Ramesses, the main one honouring Amon-Re and Re-Horakhte, the smaller one dedicated to Nefertari for the worship of Hathor, both cut from a sandstone cliff on the west bank.",
+            "ar": "المعابد كانت جزء من برنامج بناء، مش نصب واحد. المرجع الإنجليزي بيسجل إن رمسيس التاني بنى في مصر والنوبة، وإن النوبة كانت مهمة كمصدر للدهب والبضائع، وإنه بنى هناك معابد ضخمة عشان يبهر النوبيين بقوة مصر ويمصرهم؛ والمعبدين المنحوتين في الصخر واقفين عند الشلال التاني، على الحدود بين النوبة السفلى والعليا. وفيه اتنين: المعبد الكبير المخصص لرمسيس نفسه، والصغير المخصص لمراته الرئيسية نفرتاري، والمجمع كان معروف بمعبد رمسيس المحبوب من آمون. والموسوعة البريطانية بتتفق على الاتنين وعلى الغرض: معبدين بناهم رمسيس، الكبير مخصص لأمون رع ورع حوراختي، والصغير مخصص لنفرتاري لعبادة حتحور، والاتنين محفورين في جرف من الحجر الرملي على الضفة الغربية."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Abu_Simbel",
-            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84"
+            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84",
+            "https://www.britannica.com/place/Abu-Simbel"
           ]
         },
         {
           "text": {
-            "en": "The dates on the pages do not fully agree, and both are given. The body text of both references dates the construction from about 1264 to 1244 BCE, over roughly twenty years; the Arabic reference's infobox gives 1274 BCE for the foundation, while its own text keeps 1264 to 1244 and says the Great Temple was finished around the twenty-fourth year of the reign. The copy carries the range and the single earlier figure side by side and resolves nothing.",
-            "ar": "التواريخ على الصفحات مش متطابقة تماماً، والاتنين مكتوبين. نص المرجعين بيأرخ البناء من حوالي 1264 لحد 1244 قبل الميلاد، على حوالي عشرين سنة؛ وصندوق المعلومات في المرجع العربي بيدي 1274 قبل الميلاد كتاريخ تأسيس، بينما نصه هو نفسه بيفضل على الفترة من 1264 لحد 1244 وبيقول إن المعبد الكبير خلص في حدود السنة الرابعة والعشرين من الحكم. والنص بيشيل الفترة والرقم الأقدم جنب بعض ومبيحلش حاجة."
+            "en": "The dates on the pages do not fully agree, and both are given. The body text of both references dates the construction from about 1264 to 1244 BCE, over roughly twenty years; the Arabic reference's infobox gives 1274 BCE for the foundation, while its own text keeps 1264 to 1244 and says the Great Temple was finished around the twenty-fourth year of the reign. The copy carries the range and the single earlier figure side by side and resolves nothing. The encyclopedia dates the reign itself to 1279 to 1213 BCE and gives no construction range at all, so it leaves the two references' figures where they are.",
+            "ar": "التواريخ على الصفحات مش متطابقة تماماً، والاتنين مكتوبين. نص المرجعين بيأرخ البناء من حوالي 1264 لحد 1244 قبل الميلاد، على حوالي عشرين سنة؛ وصندوق المعلومات في المرجع العربي بيدي 1274 قبل الميلاد كتاريخ تأسيس، بينما نصه هو نفسه بيفضل على الفترة من 1264 لحد 1244 وبيقول إن المعبد الكبير خلص في حدود السنة الرابعة والعشرين من الحكم. والنص بيشيل الفترة والرقم الأقدم جنب بعض ومبيحلش حاجة. والموسوعة البريطانية بترجع حكم رمسيس نفسه لحدود 1279 لسنة 1213 قبل الميلاد ومبتديش مدى لبناء المعبد، فبتسيب رقمي المرجعين زي ما هما."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Abu_Simbel",
-            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84"
+            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84",
+            "https://www.britannica.com/place/Abu-Simbel"
           ]
         },
         {
           "text": {
-            "en": "The Great Temple's façade is the image everyone knows, and the numbers behind it are worth having. The Arabic reference gives the four seated colossi of Ramesses at up to 20 metres each, a façade 35 metres wide, and a cornice crowned with 22 baboons whose arms are raised as if greeting the rising sun; the colossus to the left of the entrance was damaged in an earthquake and only its lower part survives, with the head and torso visible at its feet. Smaller figures at the legs are Nefertari, the queen mother Mutay, and the royal children.",
-            "ar": "واجهة المعبد الكبير هي الصورة اللي كل الناس عارفاها، والأرقام اللي وراها تستاهل تعرفها. المرجع العربي بيدي الأربع تماثيل الجالسة لرمسيس بارتفاع يوصل 20 متر لكل واحد، وواجهة عرضها 35 متر، وكورنيش متوّج ب22 قرد رباح أذرعهم مرفوعة كأنهم بيرحبوا بالشمس الطالعة؛ والتمثال اللي على شمال المدخل اتضرر في زلزال وما فضلش منه غير الجزء السفلي، والراس والجذع باينين تحت رجليه. والتماثيل الأصغر عند الرجلين هي نفرتاري والأم الملكية موتاي وأولاد الملك."
-          },
-          "source_urls": [
-            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84"
-          ]
-        },
-        {
-          "text": {
-            "en": "Inside, the plan is the Egyptian one and the reliefs are the reason to slow down. The Arabic reference describes the hypostyle hall as 18 metres long and 16.7 wide, carried on eight Osirid pillars showing Ramesses linked with Osiris, with the colossal figures on one wall in the white crown of Upper Egypt and the double crown on the other, and the battle scenes carved low on the walls: Kadesh on the Orontes, the king on a chariot shooting at fleeing enemies, and other victories in Libya and Nubia. The English reference records that the sculptures inside commemorate Ramesses' leadership at Kadesh.",
-            "ar": "من جوّه، التخطيط مصري والتاريخ المنقور هو سبب إنك تهدّي. المرجع العربي بيوصف قاعة الأعمدة بحوالي 18 متر طول و16.7 عرض، شايلها تمانية أعمدة أوزيرية بتمثل رمسيس متحد مع أوزيريس، والتماثيل الضخمة على حيطة بالتاج الأبيض للوجه القبلي وعلى التانية بالتاج المزدوج، ومشاهد المعارك محفورة على أسفل الحيطان: قادش على العاصي، والملك على عربة بيرمي على أعداء هاربين، وانتصارات تانية في ليبيا والنوبة. والمرجع الإنجليزي بيسجل إن النحت اللي جوّه بيخلد قيادة رمسيس في قادش."
+            "en": "The Great Temple's façade is the image everyone knows, and the numbers behind it are worth having. The Arabic reference gives the four seated colossi of Ramesses at up to 20 metres each, a façade 35 metres wide, and a cornice crowned with 22 baboons whose arms are raised as if greeting the rising sun; the colossus to the left of the entrance was damaged in an earthquake and only its lower part survives, with the head and torso visible at its feet. Smaller figures at the legs are Nefertari, the queen mother Mutay, and the royal children. The encyclopedia gives the four seated colossi at 66 feet, which is the same figure in feet rather than metres.",
+            "ar": "واجهة المعبد الكبير هي الصورة اللي كل الناس عارفاها، والأرقام اللي وراها تستاهل تعرفها. المرجع العربي بيدي الأربع تماثيل الجالسة لرمسيس بارتفاع يوصل 20 متر لكل واحد، وواجهة عرضها 35 متر، وكورنيش متوّج ب22 قرد رباح أذرعهم مرفوعة كأنهم بيرحبوا بالشمس الطالعة؛ والتمثال اللي على شمال المدخل اتضرر في زلزال وما فضلش منه غير الجزء السفلي، والراس والجذع باينين تحت رجليه. والتماثيل الأصغر عند الرجلين هي نفرتاري والأم الملكية موتاي وأولاد الملك. والموسوعة البريطانية بتقول إن الأربع تماثيل الجالسة 66 قدم، وده نفس الرقم بالقدم مش بالمتر."
           },
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84",
-            "https://en.wikipedia.org/wiki/Abu_Simbel"
+            "https://www.britannica.com/place/Abu-Simbel"
           ]
         },
         {
           "text": {
-            "en": "The Small Temple is the one people walk past too fast. It is dedicated to Hathor, embodied in Nefertari, and the Arabic reference notes that she is the wife Ramesses loved most; the figures on its façade put the queen at a scale a queen rarely gets, which is the detail worth standing in front of. Between the two temples you get the whole royal argument: the king as a god at the door, and the queen beside him at a size that was a statement in itself.",
-            "ar": "المعبد الصغير هو اللي الناس بتعديه بسرعة. مخصص لحتحور متجسدة في نفرتاري، والمرجع العربي بيسجل إنها مرات رمسيس الأكتر حباً لقلبه؛ والتماثيل على واجهته بتحط الملكة بمقاس ملكة نادراً ما بتاخده، وده التفصيل اللي يستاهل تقف قدامه. وبين المعبدين بتاخد الحجة الملكية كلها: الملك إله على الباب، والملكة جنبه بمقاس كان في نفسه بيان."
+            "en": "Inside, the plan is the Egyptian one and the reliefs are the reason to slow down. The Arabic reference describes the hypostyle hall as 18 metres long and 16.7 wide, carried on eight Osirid pillars showing Ramesses linked with Osiris, with the colossal figures on one wall in the white crown of Upper Egypt and the double crown on the other, and the battle scenes carved low on the walls: Kadesh on the Orontes, the king on a chariot shooting at fleeing enemies, and other victories in Libya and Nubia. The English reference records that the sculptures inside commemorate Ramesses' leadership at Kadesh. The ministry's page follows the same plan to its end: colossal standing statues line the main hall, and the sanctuary holds four seated deities, Amun-Ra, Ra Horakhty, Ptah and a deified Ramesses.",
+            "ar": "من جوّه، التخطيط مصري والتاريخ المنقور هو سبب إنك تهدّي. المرجع العربي بيوصف قاعة الأعمدة بحوالي 18 متر طول و16.7 عرض، شايلها تمانية أعمدة أوزيرية بتمثل رمسيس متحد مع أوزيريس، والتماثيل الضخمة على حيطة بالتاج الأبيض للوجه القبلي وعلى التانية بالتاج المزدوج، ومشاهد المعارك محفورة على أسفل الحيطان: قادش على العاصي، والملك على عربة بيرمي على أعداء هاربين، وانتصارات تانية في ليبيا والنوبة. والمرجع الإنجليزي بيسجل إن النحت اللي جوّه بيخلد قيادة رمسيس في قادش. وصفحة الوزارة بتكمل نفس التخطيط لآخره: تماثيل واقفة ضخمة على جانبي القاعة الكبيرة، وفي قدس الأقداس أربع معبودات جالسة، أمون رع ورع حوراختي وبتاح ورمسيس المؤله."
           },
           "source_urls": [
-            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84"
+            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84",
+            "https://en.wikipedia.org/wiki/Abu_Simbel",
+            "https://egymonuments.gov.eg/en/archaeological-sites/abu-simbel"
           ]
         },
         {
           "text": {
-            "en": "Then the part that makes the site modern: it was lost and found. The English reference records that the temples fell out of use and the Great Temple was eventually mostly under a sand dune, that by the sixth century BCE the sand already reached the knees of the statues, and that in March 1813 the Swiss researcher Johann Ludwig Burckhardt found the small temple and the top frieze of the main one; the Arabic reference adds that Belzoni returned in 1817 and got inside. The name, as the Arabic reference records it, is tied by local guides to a boy who led explorers back to the buried temple.",
-            "ar": "وبعدها الجزء اللي بيخلي الموقع حديث: اتدفن واتلقى. المرجع الإنجليزي بيسجل إن المعابد خرجت من الاستخدام وإن المعبد الكبير في الآخر بقى معظمه تحت كثيب رمل، وإنه في القرن السادس قبل الميلاد الرمل كان وصل لركب التماثيل، وإنه في مارس 1813 الباحث السويسري يوهان لودفيج بوركهارت لقى المعبد الصغير والكورنيش العلوي بتاع الكبير؛ والمرجع العربي بيضيف إن بيلزوني رجع سنة 1817 ودخل جوّه. والاسم، زي ما المرجع العربي بيسجله، بيربطه المرشدون المحليون بولد صغير قاد المستكشفين تاني للمعبد المدفون."
+            "en": "The Small Temple is the one people walk past too fast. It is dedicated to Hathor, embodied in Nefertari, and the Arabic reference notes that she is the wife Ramesses loved most; the figures on its façade put the queen at a scale a queen rarely gets, which is the detail worth standing in front of. Between the two temples you get the whole royal argument: the king as a god at the door, and the queen beside him at a size that was a statement in itself. The encyclopedia names the dedication the same way, Nefertari for the worship of Hathor, and the ministry's page adds the detail that matters: her colossi on the facade are the same size as her husband's, which it calls a very rare example.",
+            "ar": "المعبد الصغير هو اللي الناس بتعديه بسرعة. مخصص لحتحور متجسدة في نفرتاري، والمرجع العربي بيسجل إنها مرات رمسيس الأكتر حباً لقلبه؛ والتماثيل على واجهته بتحط الملكة بمقاس ملكة نادراً ما بتاخده، وده التفصيل اللي يستاهل تقف قدامه. وبين المعبدين بتاخد الحجة الملكية كلها: الملك إله على الباب، والملكة جنبه بمقاس كان في نفسه بيان. والموسوعة البريطانية بتسمي الإهداء بنفس الطريقة، نفرتاري لعبادة حتحور، وصفحة الوزارة بتضيف التفصيلة المهمة: تماثيلها على الواجهة بنفس حجم تماثيل جوزها، وبتسمي ده مثال نادر جدا."
+          },
+          "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84",
+            "https://www.britannica.com/place/Abu-Simbel",
+            "https://egymonuments.gov.eg/en/archaeological-sites/abu-simbel"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then the part that makes the site modern: it was lost and found. The English reference records that the temples fell out of use and the Great Temple was eventually mostly under a sand dune, that by the sixth century BCE the sand already reached the knees of the statues, and that in March 1813 the Swiss researcher Johann Ludwig Burckhardt found the small temple and the top frieze of the main one; the Arabic reference adds that Belzoni returned in 1817 and got inside. The name, as the Arabic reference records it, is tied by local guides to a boy who led explorers back to the buried temple. The encyclopedia carries the same rediscovery and dates it: the temples were unknown until Burckhardt found them in 1813, and they were dismantled and rebuilt on higher ground in the 1960s.",
+            "ar": "وبعدها الجزء اللي بيخلي الموقع حديث: اتدفن واتلقى. المرجع الإنجليزي بيسجل إن المعابد خرجت من الاستخدام وإن المعبد الكبير في الآخر بقى معظمه تحت كثيب رمل، وإنه في القرن السادس قبل الميلاد الرمل كان وصل لركب التماثيل، وإنه في مارس 1813 الباحث السويسري يوهان لودفيج بوركهارت لقى المعبد الصغير والكورنيش العلوي بتاع الكبير؛ والمرجع العربي بيضيف إن بيلزوني رجع سنة 1817 ودخل جوّه. والاسم، زي ما المرجع العربي بيسجله، بيربطه المرشدون المحليون بولد صغير قاد المستكشفين تاني للمعبد المدفون. والموسوعة البريطانية بتحكي نفس الاكتشاف وبتأرخه: المعابد كانت مجهولة لحد ما وجدها بركهاردت سنة 1813، واتفككت واتعاد بناؤها على أرض أعلى في الستينات."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Abu_Simbel",
-            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84"
+            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84",
+            "https://www.britannica.com/place/Abu-Simbel"
           ]
         },
         {
           "text": {
-            "en": "The rescue is the reason there is still something to see, and its numbers are the story. The English reference records the 1959 international campaign, that the new lake would raise the water at Abu Simbel by up to 60 metres and that submerging the sandstone would destroy it, the rival schemes to dam, float or raise the temples, and the choice of the Swedish VBB proposal in June 1963: cut the temples into blocks, lift them and rebuild them. The Arabic reference gives the blocks as up to 30 tons with an average of 20, and the new site as 65 metres higher and 200 metres back from the river, with the work running from 1964 and the complex in its new place by 1968.",
-            "ar": "الإنقاذ هو سبب إن فيه حاجة لسه تتشاف، وأرقامه هي الحكاية. المرجع الإنجليزي بيسجل الحملة الدولية سنة 1959، وإن البحيرة الجديدة كانت هترفع المية عند أبو سمبل لحد 60 متر وإن غرق الحجر الرملي كان هيدمره، والمشاريع المنافسة اللي اقترحت سد أو تعويم أو رفع المعابد، واختيار مشروع الشركة السويدية في يونيو 1963: تقطيع المعابد لكتل ورفعها وإعادة بنائها. والمرجع العربي بيدي الكتل بحد أقصى 30 طن ومتوسط 20، والموقع الجديد أعلى ب65 متر وبعيد عن النهر 200 متر، والشغل من 1964 والمجمع في مكانه الجديد بحلول 1968."
+            "en": "The rescue is the reason there is still something to see, and its numbers are the story. The English reference records the 1959 international campaign, that the new lake would raise the water at Abu Simbel by up to 60 metres and that submerging the sandstone would destroy it, the rival schemes to dam, float or raise the temples, and the choice of the Swedish VBB proposal in June 1963: cut the temples into blocks, lift them and rebuild them. The Arabic reference gives the blocks as up to 30 tons with an average of 20, and the new site as 65 metres higher and 200 metres back from the river, with the work running from 1964 and the complex in its new place by 1968. The ministry dates the move to 1968 and credits the international effort led by UNESCO, and the UNESCO listing describes the campaign as running from 1960 to 1980 and names Abu Simbel among the monuments moved to save them from the water.",
+            "ar": "الإنقاذ هو سبب إن فيه حاجة لسه تتشاف، وأرقامه هي الحكاية. المرجع الإنجليزي بيسجل الحملة الدولية سنة 1959، وإن البحيرة الجديدة كانت هترفع المية عند أبو سمبل لحد 60 متر وإن غرق الحجر الرملي كان هيدمره، والمشاريع المنافسة اللي اقترحت سد أو تعويم أو رفع المعابد، واختيار مشروع الشركة السويدية في يونيو 1963: تقطيع المعابد لكتل ورفعها وإعادة بنائها. والمرجع العربي بيدي الكتل بحد أقصى 30 طن ومتوسط 20، والموقع الجديد أعلى ب65 متر وبعيد عن النهر 200 متر، والشغل من 1964 والمجمع في مكانه الجديد بحلول 1968. وصفحة الوزارة بتحط النقل في 1968 وبتنسبه لمجهود دولي قاده اليونسكو، وقايمة اليونسكو بتقول إن الحملة اشتغلت من 1960 لسنة 1980 وبتسمي أبو سمبل ضمن الآثار اللي اتنقلت عشان تنجو من المية."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Abu_Simbel",
-            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84"
+            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84",
+            "https://egymonuments.gov.eg/en/archaeological-sites/abu-simbel",
+            "https://whc.unesco.org/en/list/88/"
           ]
         }
       ]
     },
     "sourceLabels": {
+      "https://www.britannica.com/place/Abu-Simbel": "Abu Simbel, Encyclopaedia Britannica",
+      "https://egymonuments.gov.eg/en/archaeological-sites/abu-simbel": "Ministry of Tourism and Antiquities, Abu Simbel",
+      "https://whc.unesco.org/en/list/88/": "UNESCO World Heritage Centre, Nubian Monuments from Abu Simbel to Philae",
       "https://en.wikipedia.org/wiki/Abu_Simbel": "Abu Simbel, English Wikipedia",
       "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84": "أبو سمبل, Arabic Wikipedia"
     },
