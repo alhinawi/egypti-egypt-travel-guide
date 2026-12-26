@@ -61,3 +61,22 @@ test('a verified page is bilingual and dated',()=>{
     assert.match(String(article.reviewedAt||''),/^\d{4}-\d{2}-\d{2}$/,id+' has no reviewedAt date');
   }
 });
+
+/**
+ * A lead paragraph's first clause before a colon is set as a bold lead-in, so it
+ * reads as a heading. It names what follows; it does not tell the reader what to do.
+ */
+const commands=new Set('distinguish read look notice walk start check compare plan follow see watch keep leave ask use take stand face stop turn explore remember think count measure trace find go listen enter climb cross sit wait judge separate tell identify treat get put hold place begin arrive book bring wear eat buy stay head make give visit choose spend allow expect try avoid'.split(''));
+
+test('a verified page names its lead-ins instead of instructing the reader',()=>{
+  for(const [id,article] of pages){
+    for(const section of ['history','see']){
+      const block=article[section];
+      if(!block||typeof block.en!=='string')continue;
+      const head=block.en.split(/[:\uFF1A]/)[0].trim();
+      if(!head||head.length>=80||head.includes('. '))continue;
+      const first=head.split(/\s+/)[0].toLowerCase().replace(/[,.:]$/,'');
+      assert.ok(!commands.has(first),`${id} ${section} lead-in is a command: "${head}"`);
+    }
+  }
+});
