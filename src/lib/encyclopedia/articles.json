@@ -45506,31 +45506,41 @@
       ]
     },
     "see": {
-      "en": "Look for these features where current access permits.",
-      "ar": "دور على التفاصيل دي في الأجزاء المتاحة للزيارة.",
+      "en": "Sneferu’s second pyramid, at Dahshur about 40 kilometres south of Cairo: it starts at 54 degrees and changes to 43 degrees partway up, which is the bend it is named for and the reason it reads as an experiment between the step pyramids and the smooth ones.",
+      "ar": "تاني هرم لسنفرو، في دهشور على حوالي 40 كيلومتر جنوب القاهرة: بيبدأ بميل 54 درجة ويتحول لميل 43 درجة في نص الطريق لفوق، وده الانحناء اللي اتسمى بيه، وهو السبب إنه بيتقري كتجربة بين الأهرامات المدرجة والملساء.",
       "items": [
         {
           "text": {
-            "en": "The change in angle visible on all sides.",
-            "ar": "تغيّر زاوية الميل الواضح على الأوجه."
+            "en": "The numbers: it rises 104.7 metres, about 47 of them below the bend and 57.7 above it, on a base of 189.4 metres that narrows to 123.6 at the bend, with slopes of 54 degrees 27 minutes below and 43 degrees 22 minutes above.",
+            "ar": "الأرقام: بيرتفع 104.7 متر، منها حوالي 47 تحت الانحناء و57.7 فوقه، على قاعدة 189.4 متر بتضيق لتصبح 123.6 عند الانحناء، وبميل 54 درجة و27 دقيقة تحت و43 درجة و22 دقيقة فوق."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/the-bent-pyramid/"
+            "https://en.wikipedia.org/wiki/Bent_Pyramid"
           ]
         },
         {
           "text": {
-            "en": "The surviving smooth exterior casing.",
-            "ar": "الكسوة الخارجية الناعمة الباقية."
+            "en": "Why it bends is still argued. The usual explanation is that the steep angle showed signs of instability during construction and the builders dropped to a shallower one, which the Red Pyramid being built at 43 degrees from its base supports; the counter-argument is that no deformation is visible in the structure, so the reason stays open.",
+            "ar": "سبب الانحناء لسه محل نقاش. التفسير الشائع إن الميل الشديد بان عليه علامات عدم استقرار أثناء البناء فالعمال نزلوا لميل أقل، وده بيدعمه إن الهرم الأحمر اتبنى بميل 43 درجة من قاعدته؛ والرأي المقابل إن مفيش تشوهات ظاهرة في البناء، فالسبب لسه مفتوح."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/the-bent-pyramid/"
+            "https://en.wikipedia.org/wiki/Bent_Pyramid"
           ]
         },
         {
           "text": {
-            "en": "Its position within Sneferu’s Dahshur landscape; interior access must be checked separately.",
-            "ar": "موقعه ضمن منطقة سنفرو في دهشور؛ دخول الداخل لازم يتراجع لوحده."
+            "en": "Place it in its sequence: the Bent Pyramid is the second of the three Sneferu built, and the third, the Red Pyramid, stands about a kilometre to its north. Seeing the two together is the clearest way to read how the smooth-sided pyramid was arrived at.",
+            "ar": "حطّه في تسلسله: الهرم المنحني هو التاني من تلاتة بناهم سنفرو، والتالت، الهرم الأحمر، واقف على حوالي كيلومتر شماله. مشاهدة الاتنين مع بعض أوضح طريقة تفهم بيها إزاي وصلوا للهرم الملساء."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Red_Pyramid",
+            "https://en.wikipedia.org/wiki/Bent_Pyramid"
+          ]
+        },
+        {
+          "text": {
+            "en": "Interior access is arranged separately from the site visit and changes with the day, so check the current position before you plan on going inside rather than assuming it from an older description.",
+            "ar": "الدخول من جوه بيتظبط لوحده بعيد عن زيارة الموقع وبيتغير من يوم ليوم، فاسأل عن الموقف الحالي قبل ما تخطط للدخول، ومتعتمدش على وصف قديم."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/the-bent-pyramid/"
@@ -45538,6 +45548,7 @@
         }
       ],
       "source_urls": [
+        "https://en.wikipedia.org/wiki/Bent_Pyramid",
         "https://egymonuments.gov.eg/en/monuments/the-bent-pyramid/"
       ]
     },
@@ -45889,31 +45900,40 @@
       ]
     },
     "see": {
-      "en": "Look for these features where current access permits.",
-      "ar": "دور على التفاصيل دي في الأجزاء المتاحة للزيارة.",
+      "en": "Sneferu’s third pyramid and Egypt’s first successful smooth-sided one: it takes its name from the rusty red of the exposed core limestone, which shows strongest in the low light of sunrise and sunset.",
+      "ar": "تالت هرم لسنفرو وأول هرم ملساء ناجح في مصر: اسمه جاي من اللون الأحمر الصدئ للحجر الجيري المكشوف في قلبه، وبيبان أقوى في نور الفجر والمغرب.",
       "items": [
         {
           "text": {
-            "en": "Its broad profile and reddish core stone.",
-            "ar": "شكله العريض ولون أحجار القلب المائل للأحمر."
+            "en": "Its size is the point: 105 metres high on a 220-metre base with a 43-degree slope, which makes it the largest pyramid at Dahshur and the third largest in Egypt outside Giza.",
+            "ar": "حجمه هو الحكاية: 105 متر ارتفاع على قاعدة 220 متر وبميل 43 درجة، وده بيخليه أكبر هرم في دهشور وتالت أكبر هرم في مصر بره الجيزة."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/the-red-pyramid/"
+            "https://en.wikipedia.org/wiki/Red_Pyramid"
           ]
         },
         {
           "text": {
-            "en": "The northern entrance, with interior access dependent on the day’s arrangements.",
-            "ar": "المدخل الشمالي، ودخول الداخل حسب ترتيبات يوم الزيارة."
+            "en": "Local residents call it el-heram el-watwaat, the Bat Pyramid, a name that sits beside the formal one and is the name you are more likely to hear at Dahshur.",
+            "ar": "أهل المكان بيسمّوه الهرم الوطواط، والاسم ده ماشي جنب الاسم الرسمي وهو اللي هتسمعه أكتر في دهشور."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/the-red-pyramid/"
+            "https://en.wikipedia.org/wiki/Red_Pyramid"
           ]
         },
         {
           "text": {
-            "en": "The corbelled interior chambers if open and physically suitable for the visitor.",
-            "ar": "الحجرات الداخلية بأسقفها المتدرجة، لو مفتوحة ومناسبة لقدرة الزائر."
+            "en": "It was built at the same shallow 43-degree angle as the upper part of the Bent Pyramid and stands about a kilometre north of it, which is why it looks squat next to pyramids of similar height elsewhere.",
+            "ar": "اتبني بنفس الميل الخفيف 43 درجة بتاع الجزء العلوي من الهرم المنحني، وواقف على حوالي كيلومتر شماله، وعشان كده شكله قعيد جنب أهرامات بنفس الارتفاع في أماكن تانية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Red_Pyramid"
+          ]
+        },
+        {
+          "text": {
+            "en": "The northern entrance leads to the interior chambers, and whether they are open is an arrangement of the day rather than a fixed feature, so check the current position before you count on going in.",
+            "ar": "المدخل الشمالي بيوصل للحجرات الداخلية، وكونها مفتوحة أو لأ ترتيب يوم مش حاجة ثابتة، فاسأل عن الموقف الحالي قبل ما تحسب إنك هتدخل."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/the-red-pyramid/"
@@ -45921,6 +45941,7 @@
         }
       ],
       "source_urls": [
+        "https://en.wikipedia.org/wiki/Red_Pyramid",
         "https://egymonuments.gov.eg/en/monuments/the-red-pyramid/"
       ]
     },
@@ -46272,31 +46293,40 @@
       ]
     },
     "see": {
-      "en": "Look for these features where current access permits.",
-      "ar": "دور على التفاصيل دي في الأجزاء المتاحة للزيارة.",
+      "en": "Egypt’s first pyramid and the earliest colossal stone building in the country: six tiers of limestone raised in the 27th century BC in the 3rd Dynasty for King Djoser, standing inside a mortuary complex of ceremonial courts, a South Tomb and an enclosure wall.",
+      "ar": "أول هرم في مصر وأول بناء ضخم من الحجر فيها: ست مصاطب من الحجر الجيري اتبنت في القرن السابع والعشرين قبل الميلاد في الأسرة التالتة للملك زوسر، واقفة جوه مجموعة جنائزية فيها أفنية احتفالية والمقبرة الجنوبية وسور حوالين المجموعة.",
       "items": [
         {
           "text": {
-            "en": "The six-tiered form of the pyramid.",
-            "ar": "شكل الهرم بمستوياته الستة."
+            "en": "The structure rises about 62.5 metres on a base of roughly 109 by 121 metres and was clad in polished white limestone. Wikipedia notes the figures are given differently between sources, so read the numbers as approximate, and names Imhotep as the architect.",
+            "ar": "البناء بيرتفع لحوالي 62.5 متر على قاعدة عرضها حوالي 109 في 121 متر، وكان متكسّي بحجر جيري أبيض مصقول. ويكيبيديا بتذكر إن الأرقام بتختلف بين المصادر، فخدها على إنها تقريبية، وبتذكر إمحوتب كمهندس المجموعة."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/the-step-pyramid-complex-of-djoser/"
+            "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
           ]
         },
         {
           "text": {
-            "en": "The ceremonial courts associated with the Sed festival.",
-            "ar": "الأفنية الاحتفالية المرتبطة بعيد السد."
+            "en": "It is the first Egyptian pyramid and the earliest large-scale cut-stone construction, and that priority is still argued: some Egyptologists suggest the enclosure wall nearby, Gisr el-Mudir, predates the complex, so the earliest date is a live question rather than a settled line.",
+            "ar": "ده أول هرم مصري وأقدم بناء كبير مقطوع من الحجر، والأسبقية دي لسه عليها نقاش: فيه علماء مصريات بيرجحوا إن سور الجسر المدير القريب أقدم من المجموعة، فتاريخ الأقدمية سؤال مفتوح مش سطر محسوم."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/the-step-pyramid-complex-of-djoser/"
+            "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
           ]
         },
         {
           "text": {
-            "en": "The South Tomb’s place in the complex, without assuming it is included in basic admission.",
-            "ar": "موقع المقبرة الجنوبية في المجموعة، من غير افتراض دخولها بالتذكرة الأساسية."
+            "en": "The pyramid was closed for a 14-year restoration that began in 2006, paused in 2011, and it reopened to visitors in March 2020, so what you can enter today is the result of that work rather than the state earlier guidebooks describe.",
+            "ar": "الهرم اتقفل لفترة ترميم استمرت 14 سنة بدأت سنة 2006 واتوقفت سنة 2011، واتفتح للزوار تاني في مارس 2020، فاللي بتدخله النهاردة نتيجة الشغل ده مش الحالة اللي الكتب القديمة بتوصفها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
+          ]
+        },
+        {
+          "text": {
+            "en": "Read the complex as one design: the six tiers, the Sed-festival courts, the South Tomb and the wall. The ministry's monument page lists these as the elements of the site, and access to the interiors changes, so check the current position on what is open before you plan the day.",
+            "ar": "اقرا المجموعة كتصميم واحد: المصاطب الست، وأفنية عيد السد، والمقبرة الجنوبية، والسور. صفحة وزارة الآثار بتسجل العناصر دي كأجزاء الموقع، والدخول لجوه بيتغير، فاسأل عن موقف اللي مفتوح حاليًا قبل ما ترتّب اليوم."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/the-step-pyramid-complex-of-djoser/"
@@ -46304,6 +46334,7 @@
         }
       ],
       "source_urls": [
+        "https://en.wikipedia.org/wiki/Pyramid_of_Djoser",
         "https://egymonuments.gov.eg/en/monuments/the-step-pyramid-complex-of-djoser/"
       ]
     },
