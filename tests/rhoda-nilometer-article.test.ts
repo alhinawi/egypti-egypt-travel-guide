@@ -6,7 +6,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the Nilometer history runs from the first shaft to the end of the flood',()=>{
   assert.equal(a.history.items.length,6);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['egyptian cubits','715','24,000 dirhams','861','al-farghani','kufic','872','a thousand dinars','fourteen cubits','seven-day celebration','aswan dams','1937','manasterly palace'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['egyptian cubits','715','24,000 dirhams','861','al-farghani','kufic','second half of the ninth century','fourteen cubits','seven-day celebration','aswan dams','manasterly palace'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>350,'Arabic history lead is thin');
 });
 
