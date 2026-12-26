@@ -39,7 +39,9 @@ test('the coffeehouse date disagrees and both years stay',()=>{
 
 test('the attacks are recorded without claims about what followed',()=>{
   const h=items('history');
-  assert.match(h,/7 April 2005 that killed 21 people/);
+  assert.match(h,/7 April 2005/);
+  assert.match(h,/four dead by 11 April/);
+  assert.doesNotMatch(h,/killed 21 people/);
   assert.match(h,/22 February 2009/);
   assert.match(h,/what happened to visitor numbers afterwards is not claimed here/);
 });
