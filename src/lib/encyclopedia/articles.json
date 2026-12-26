@@ -6066,31 +6066,34 @@
   },
   "luxor-temple": {
     "see": {
-      "en": "Walk it along its axis rather than round it: the pylon and the obelisks, the courtyard, the long colonnade, then the dark rooms at the back where the barque shrines are. Look up at the mosque on the pylon on the way in, and look down at the street level you came from on the way out, because the whole temple was buried to the capitals a century and a half ago.",
+      "en": "The visit runs along its axis rather than round it: the pylon and the obelisks, the courtyard, the long colonnade, then the dark rooms at the back where the barque shrines are. Look up at the mosque on the pylon on the way in, and look down at the street level you came from on the way out, because the whole temple was buried to the capitals a century and a half ago.",
       "ar": "امشيه على محوره مش حواليه: الصرح والمسلتين، وبعده الصالة المكشوفة، وبعدها ممر الأساطين الطويل، وفي الآخر الاوض المظلمة اللي فيها مقاصير المراكب. بص فوق على الجامع اللي على الصرح وأنت داخل، وبص تحت على مستوى الشارع اللي جيت منه وأنت خارج، لأن المعبد كله كان مدفون لحد التيجان قبل قرن ونص.",
       "sources": [
         "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
         "https://egymonuments.gov.eg/ar/monuments/luxor-temple/",
         "https://en.wikipedia.org/wiki/Luxor_Temple",
         "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1",
-        "https://whc.unesco.org/en/list/87/"
+        "https://whc.unesco.org/en/list/87/",
+        "https://arce.org/project/luxor-temple-abul-hajjaj-mosque-documentation/"
       ],
       "source_urls": [
         "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
         "https://egymonuments.gov.eg/ar/monuments/luxor-temple/",
         "https://en.wikipedia.org/wiki/Luxor_Temple",
         "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1",
-        "https://whc.unesco.org/en/list/87/"
+        "https://whc.unesco.org/en/list/87/",
+        "https://arce.org/project/luxor-temple-abul-hajjaj-mosque-documentation/"
       ],
       "items": [
         {
           "text": {
-            "en": "The axis is the first thing to get straight. The temple stands about three kilometres south of Karnak on the same line, and the processional way that joined them was bordered with sphinxes and ram-headed sphinxes, which is why the building does not face the river like the rest of the east bank. You are standing on a road that was a route for gods.",
-            "ar": "المحور هو أول حاجة تتظبط. المعبد واقف على حوالي تلات كيلومتر جنوب الكرنك على نفس الخط، والطريق المسير اللي كان بيوصلهم كان محدد بتماثيل أبو الهول وأبو الهول براس كبش، وعشان كده المبنى مش متجه للنيل زي باقي البر الشرقي. انت واقف على شارع كان يوم من الأيام طريق آلهة."
+            "en": "The axis is the first thing to get straight. The temple stands about three kilometres south of Karnak on the same line by the ministry’s description, and the avenue between them ran in a straight line of about 2.7 kilometres, lined with human-headed sphinxes. That is why the building does not face the river like the rest of the east bank. You are standing on a road that was a route for gods.",
+            "ar": "المحور هو أول حاجة تتظبط. المعبد واقف جنوب الكرنك على نفس الخط، والوزارة بتقول على حوالي تلات كيلومتر، والطريق اللي كان بيوصلهم كان ماشي في خط مستقيم حوالي 2.7 كيلومتر ومحدد بتماثيل أبو الهول براس آدمي. وعشان كده المبنى مش متجه للنيل زي باقي البر الشرقي. انت واقف على شارع كان يوم من الأيام طريق آلهة."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
-            "https://egymonuments.gov.eg/ar/monuments/luxor-temple/"
+            "https://egymonuments.gov.eg/ar/monuments/luxor-temple/",
+            "https://en.wikipedia.org/wiki/Luxor_Temple"
           ]
         },
         {
@@ -6105,11 +6108,13 @@
         },
         {
           "text": {
-            "en": "The Great Colonnade is the walk between the courtyard and the dark rooms, and it is the best place to look up. Two rows of seven colossal columns, with the Opet Festival scenes that were finished under Tutankhamun and Horemheb rather than under the king who began the colonnade, which is worth knowing because the decoration is what most people read as one hand.",
-            "ar": "ممر الأساطين الكبير هو المشوار بين الصالة والاوض المظلمة، وهو أحسن مكان تبص فيه لفوق. صفين في كل صف سبع أساطين ضخمة، ومناظر عيد الأوبت اكتملت في عهد توت عنخ آمون وحور محب مش في عهد الملك اللي بدأ الممر، وده يستاهل تعرفه لأن الزينة هي اللي معظم الناس بتقراها كإيد واحدة."
+            "en": "The Great Colonnade is the walk between the courtyard and the dark rooms, and it is the best place to look up. The ministry’s description gives two rows of seven colossal columns, and the Opet Festival scenes on them were finished under Tutankhamun and Horemheb rather than under the king who began the colonnade, which is worth knowing because the decoration is what most people read as one hand.",
+            "ar": "ممر الأساطين الكبير هو المشوار بين الصالة والاوض المظلمة، وهو أحسن مكان تبص فيه لفوق. وصف الوزارة بيقول صفين في كل صف سبع أساطين ضخمة، ومناظر عيد الأوبت عليهم اكتملت في عهد توت عنخ آمون وحور محب مش في عهد الملك اللي بدأ الممر، وده يستاهل تعرفه لأن الزينة هي اللي معظم الناس بتقراها كإيد واحدة."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/luxor-temple/"
+            "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
+            "https://egymonuments.gov.eg/ar/monuments/luxor-temple/",
+            "https://en.wikipedia.org/wiki/Luxor_Temple"
           ]
         },
         {
@@ -6125,20 +6130,24 @@
         },
         {
           "text": {
-            "en": "Then look up, because the mosque is the strangest fact about the place. The English reference records a working mosque inside the temple that was never removed during the excavation, and the clearance around it, which means the building has been in continuous use by the neighbourhood for centuries and is still in use now. That is not a curiosity at the edge of the visit; it is the reason the temple survived as a building rather than as a ruin.",
-            "ar": "وبعدين بص فوق، لأن الجامع أغرب حقيقة في المكان. المرجع الإنجليزي بيسجل جامع شغال جوه المعبد ما اتشالش وقت الحفر، والحفر حواليه، ومعنى ده إن المبنى فضل مستخدم من الحتة اللي حواليه لقرون ولسه مستخدم دلوقتي. وده مش طرفة على هامش الزيارة؛ ده السبب إن المعبد فضل مبنى مش خرابة."
+            "en": "The working mosque is the strangest fact about the place. It stands about nine metres above ground level on the corner of Ramesses II’s court, which is street level from outside, and it was never removed when the temple was cleared. The documentation survey records it as the only part of the old town of Luxor that survived the clearance, still in continuous use by the neighbourhood. That is not a curiosity at the edge of the visit; it is the reason the temple survived as a building rather than as a ruin.",
+            "ar": "الجامع أغرب حقيقة في المكان. واقف على حوالي تسع امتار فوق مستوى الارض على ركن صالة رمسيس الثاني، واللي هو مستوى الشارع من بره، وما اتشالش وقت ما المعبد اتكشف. ودراسة التوثيق بتسجله كآخر حاجة فاضلة من بلدة الأقصر القديمة بعد الإزالة، ولسه مستخدم بشكل متصل من الحتة اللي حواليه. وده مش طرفة على هامش الزيارة؛ ده السبب إن المعبد فضل مبنى مش خرابة."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Luxor_Temple"
+            "https://en.wikipedia.org/wiki/Luxor_Temple",
+            "https://arce.org/project/luxor-temple-abul-hajjaj-mosque-documentation/"
           ]
         },
         {
           "text": {
-            "en": "The Roman paint is the layer most visitors miss. The ministry records that the legionary camp's builders plastered the pharaonic reliefs and painted Diocletian with three of his co-rulers over them, and that the paintings have largely gone, with work under way to bring them back. When you find a patch of colour that does not belong to a pharaoh, that is what you are looking at.",
-            "ar": "الدهان الروماني هو الطبقة اللي أكتر الزوار بيفوتوها. الوزارة بتسجل إن بناة الثكنة غطوا النقوش الفرعونية بالجص ورسموا فوقها دقلديانوس وتلات من ولاة عهده، وإن الرسومات اختفت في معظمها والشغل مستمر على إرجاعها. لما تلاقي بقعة لون مش بتاعة فرعون، دي هي الحاجة اللي بتبص عليها."
+            "en": "The Roman paint is the layer most visitors miss. The ministry records that the fort’s builders plastered the pharaonic reliefs and painted Diocletian with three of his co-rulers over them, and that the paintings have largely gone, with work under way to bring them back. The English reference and the American Research Center in Egypt describe the same takeover from the other end: the temple and its surroundings became a legionary fortress and the seat of Roman government in the area, and it stayed an active military base into the sixth century. When you find a patch of colour that does not belong to a pharaoh, that is what you are looking at.",
+            "ar": "الدهان الروماني هو الطبقة اللي أكتر الزوار بيفوتوها. الوزارة بتسجل إن بناة الحصن غطوا النقوش الفرعونية بالجص ورسموا فوقها دقلديانوس وتلات من ولاة عهده، وإن الرسومات اختفت في معظمها والشغل مستمر على إرجاعها. والمرجع الإنجليزي والمركز الامريكي للبحوث في مصر بيوصفوا نفس الاستيلاء من الناحية التانية: المعبد واللي حواليه بقوا حصن فيلق ومقر الحكم الروماني في المنطقة، وفضل قاعدة عسكرية شغالة لحد النص التاني من القرن السادس. لما تلاقي بقعة لون مش بتاعة فرعون، دي هي الحاجة اللي بتبص عليها."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/luxor-temple/"
+            "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
+            "https://egymonuments.gov.eg/ar/monuments/luxor-temple/",
+            "https://en.wikipedia.org/wiki/Luxor_Temple",
+            "https://arce.org/project/luxor-temple-abul-hajjaj-mosque-documentation/"
           ]
         }
       ]
@@ -6252,6 +6261,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/Luxor_62405.csv"
       ]
     },
+    "sources_verified": true,
     "reviewedAt": "2026-12-18",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
@@ -6270,7 +6280,7 @@
       }
     ],
     "history": {
-      "en": "A temple that is still part of the town around it: it stands in the middle of the living city, and the street runs along what used to be its front. The reason to go is that it is the best-preserved complete temple in Egypt, and the one whose purpose was unusual. It was not built for a god's cult image in the ordinary sense; it was built for the renewal of kingship, and the walls were cut to say so.",
+      "en": "The temple is still part of the town around it: it stands in the middle of the living city, and the street runs along what used to be its front. The reason to go is that it is the best-preserved complete temple in Egypt, and the one whose purpose was unusual. It was not built for a god's cult image in the ordinary sense; it was built for the renewal of kingship, and the walls were cut to say so.",
       "ar": "معبد لسه جزء من البلد اللي حواليه: واقف في نص المدينة اللي الناس عايشة فيها، والشارع ماشي على طول اللي كان قدامه. وسبب الزيارة إنه أحسن معبد كامل محفوظ في مصر، وإن وظيفته كانت غريبة. ما اتبناش لصورة معبود تتعبَد بالمعنى العادي، اتبنى لتجديد الملكية، وحيطانه محفورة عشان تقول كده. والحكاية كلها في محور ممدود ناحية الكرنك، وفي ملوك كل واحد زوّد حاجة، وفي مدينة لسه بتستخدم المكان لحد النهارده.",
       "sources": [
         "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
@@ -6390,6 +6400,7 @@
       "scope": "regional"
     },
     "sourceLabels": {
+      "https://arce.org/project/luxor-temple-abul-hajjaj-mosque-documentation/": "American Research Center in Egypt, Luxor Temple Abu’l Hajjaj Mosque documentation",
       "https://en.wikipedia.org/wiki/Luxor_Temple": "Luxor Temple, English Wikipedia",
       "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1": "معبد الأقصر, Arabic Wikipedia",
       "https://whc.unesco.org/en/list/87/": "UNESCO World Heritage Centre, Ancient Thebes with its Necropolis",

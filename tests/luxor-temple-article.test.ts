@@ -55,7 +55,7 @@ test('the burial and the excavation are given with their numbers',()=>{
 test('the see copy reads the axis, the pylon, the colonnade, the dark rooms and the mosque',()=>{
   const see=itemTexts('see');
   for(const s of['three kilometres south of Karnak','Place de la Concorde','seven colossal columns','Divine Birth','working mosque','Diocletian'])assert.ok(see.includes(s),'see copy misses '+s);
-  assert.match(a.see.en,/Walk it along its axis/);
+  assert.match(a.see.en,/runs along its axis/);
   assert.match(arAll('see'),/ممر الأساطين/);
 });
 
