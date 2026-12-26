@@ -36856,8 +36856,8 @@
         },
         {
           "text": {
-            "en": "Ibn Tulun interfered with the inscription. The English reference dates his restoration to 872 to 873 and puts his spending at a thousand dinars, and records that al-Mutawakkil's name was removed from the Kufic inscription; Creswell is quoted saying there is little doubt Ibn Tulun had it taken out, and that he did not put his own name in its place, perhaps because he did not feel secure enough to do it.",
-            "ar": "ابن طولون تدخّل في النقش. المرجع الإنجليزي بيحدد ترميمه بسنتي 872 و873 وبيحط مصروفه بألف دينار، وبيذكر إن اسم المتوكل اتشال من النقش الكوفي؛ وبيستشهد بكريسول وهو بيقول إنه مفيش شك إن ابن طولون هو اللي شاله، وإنه ماحطّش اسمه هو مكانه، يمكن لأنه ماكانش حاسس إنه أمّن نفسه كفاية."
+            "en": "Ibn Tulun interfered with the inscription. The English reference dates his restoration to the second half of the ninth century and records that al-Mutawakkil's name was removed from the Kufic inscription; Creswell is quoted saying there is little doubt Ibn Tulun had it taken out, and that he did not put his own name in its place, perhaps because he did not feel secure enough to do it.",
+            "ar": "ابن طولون اتدخل في النقش. المرجع الإنجليزي بيأرخ ترميمه للنص التاني من القرن التاسع ويسجل إن اسم المتوكل اتشال من النقش الكوفي؛ وكريسويل منقول عنه إن مفيش شك إن ابن طولون هو اللي شاله، وإنه ماحطش اسمه مكانه، يمكن لأنه ماكانش حاسس إنه أمّن نفسه كفاية."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Nilometer"
@@ -36875,8 +36875,8 @@
         },
         {
           "text": {
-            "en": "Then the job ended. The English reference says the Aswan dams first cut the annual flood and then removed it, which left every nilometer without a purpose, and it records that draining and excavating the Rawda well began in 1937 under Kamil Bey Ghalib of the public works ministry. What is left is a monument on an island that is now an ordinary Cairo neighbourhood: the reference on the island calls it a bustling neighbourhood of Cairo, with the Manasterly Palace built in 1851 at the same southern tip on the ruins of an Ayyubid palace that stood near the nilometer.",
-            "ar": "وبعدها الشغل خلص. المرجع الإنجليزي بيقول إن سدود أسوان قلّلت الفيضان الأول وبعدها شالته، فكل مقاييس النيل بقت من غير وظيفة، وبيذكر إن تنشيف وحفر بئر الروضة بدأ سنة 1937 على إيد كامل بك غالب من وزارة الأشغال. اللي فضل أثر في جزيرة بقت حي قاهري عادي: المرجع بتاع الجزيرة بيوصفها بأنها حي مليان حركة في القاهرة، وقصر المانسترلي اتبنى سنة 1851 على نفس الطرف القبلي فوق أطلال قصر أيوبي كان جنب المقياس."
+            "en": "Then the job ended. The English reference says the Aswan dams first cut the annual flood and then removed it, which left every nilometer without a purpose, and it records that draining and excavating the Rawda well began under Kamil Bey Ghalib of the public works ministry. What is left is a monument on an island that is now an ordinary Cairo neighbourhood: the reference on the island calls it a bustling neighbourhood of Cairo, with the Manasterly Palace at the same southern tip.",
+            "ar": "وبعدها الشغل خلص. المرجع الإنجليزي بيقول إن سدود أسوان الأول قطعت الفيضان السنوي وبعدها شالته، وده ساب كل مقياس نيل من غير شغل، ويسجل إن تجفيف وحفر بير الروضة بدأ تحت إشراف كامل بك غالب في وزارة الأشغال. واللي فاضل أثر في جزيرة بقت حي عادي من أحياء القاهرة: المرجع بتاع الجزيرة بيسميها حي نابض في القاهرة، وفيها قصر المنسترلي عند نفس الطرف الجنوبي."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Nilometer",
@@ -37315,7 +37315,8 @@
       "https://en.wikipedia.org/wiki/Nilometer": "Nilometer, English Wikipedia",
       "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D9%8A%D8%A7%D8%B3_%D8%A7%D9%84%D9%86%D9%8A%D9%84": "مقياس النيل, Arabic Wikipedia",
       "https://en.wikipedia.org/wiki/Roda_Island": "Roda Island, English Wikipedia"
-    }
+    },
+    "sources_verified": true
   },
   "manial-palace": {
     "history": {

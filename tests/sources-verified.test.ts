@@ -66,7 +66,7 @@ test('a verified page is bilingual and dated',()=>{
  * A lead paragraph's first clause before a colon is set as a bold lead-in, so it
  * reads as a heading. It names what follows; it does not tell the reader what to do.
  */
-const commands=new Set('distinguish read look notice walk start check compare plan follow see watch keep leave ask use take stand face stop turn explore remember think count measure trace find go listen enter climb cross sit wait judge separate tell identify treat get put hold place begin arrive book bring wear eat buy stay head make give visit choose spend allow expect try avoid'.split(''));
+const commands=new Set('distinguish read look notice walk start check compare plan follow see watch keep leave ask use take stand face stop turn explore remember think count measure trace find go listen enter climb cross sit wait judge separate tell identify treat get put hold place begin arrive book bring wear eat buy stay head make give visit choose spend allow expect try avoid'.split(' '));
 
 test('a verified page names its lead-ins instead of instructing the reader',()=>{
   for(const [id,article] of pages){
