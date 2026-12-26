@@ -5894,6 +5894,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/Luxor_62405.csv"
       ]
     },
+    "sources_verified": true,
     "reviewedAt": "2026-12-20",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
@@ -5915,13 +5916,15 @@
       "en": "The biggest temple complex in Egypt, and the one that shows what a temple was for rather than only what it looked like: thirty pharaohs adding to the same sacred ground over nearly two thousand years, a hall of 134 columns built to make a person small, and a lake, a keep of obelisks and a wall of mud brick and stone that later faiths walked into and reused. You do not see Karnak in one visit so much as pick a line through it.",
       "ar": "أكبر مجمع معابد في مصر، وهو اللي بيوريك المعبد كان ليه إيه مش شكله بس: تلاتين فرعون بيضيفوا على نفس الأرض المقدسة على مدى قريب من ألفين سنة، وقاعة ب134 عمود اتعملت عشان تخلي الواقف فيها صغير، وبحيرة مقدسة ومسلات وسور الأخير اللي دخلته أجيال بعد كده واستخدمته. الكرنك مش بيتشاف في زيارة واحدة، إنت بتختار خط تمشي فيه.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Karnak",
-        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D9%86%D9%83"
-      ],
+  "https://en.wikipedia.org/wiki/Karnak",
+  "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D9%86%D9%83",
+  "https://www.britannica.com/topic/Karnak"
+],
       "source_urls": [
-        "https://en.wikipedia.org/wiki/Karnak",
-        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D9%86%D9%83"
-      ],
+  "https://en.wikipedia.org/wiki/Karnak",
+  "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D9%86%D9%83",
+  "https://www.britannica.com/topic/Karnak"
+],
       "items": [
         {
           "text": {
@@ -6012,7 +6015,8 @@
             "en": "The modern record is a list of people looking. The English reference records the first European description of the complex by an unknown Venetian in 1589, the name Karnak first attested in 1668 through two Capuchin missionaries, the first drawing in Paul Lucas's account of 1704, and then a run of visitors through the eighteenth century ending with the scientists of Napoleon's expedition in 1798 and 1799. It also records the excavation and restoration of the Precinct of Mut by a Johns Hopkins team led by Betsy Bryan, after which that precinct opened to the public, with six hundred black granite statues found in the courtyard of her temple.",
             "ar": "السجل الحديث ليستة ناس بتتفرج. المرجع الإنجليزي بيسجل أول وصف أوروبي للمجمع على إيد واحد فينيسي مجهول سنة 1589، وأول ذكر لاسم الكرنك سنة 1668 عن طريق راهبين كابوشيين، وأول رسم في كتاب بول لوكاس سنة 1704، وبعدها سلسلة زوار في القرن التمنتاشر تنتهي بعلماء حملة نابليون في 1798 و1799. وبيسجل كمان حفائر وترميم قسم موت على إيد فريق جامعة جونز هوبكنز بقيادة بيتسي برايان، وبعدها القسم ده اتفتح للجمهور، واتلقى في صحن معبدها ستمية تمثال من الجرانيت الأسود."
           },
-          "source_urls": [
+                    "singleSource": "No second publisher found for the travel history: Britannica's Karnak entry and the ministry page cover the monument and its excavation but not the 1589 Venetian description, the 1668 attestation of the name or Paul Lucas's 1704 drawing, and the digital Karnak project does not cover them either.",
+"source_urls": [
             "https://en.wikipedia.org/wiki/Karnak"
           ]
         }

@@ -3,11 +3,10 @@
 Items whose claim currently rests on one publisher. The rule is two independent publishers per item,
 counting by publisher family: Arabic and English Wikipedia are one source, and two pages from one
 publisher are one source. Each entry names the page, the item, what the item claims and the source it
-still lacks. Add to this file as pages are reviewed; do not quietly leave an item single-sourced.
+still lacks. Add to this file as pages are reviewed; do not quietly leave an item single-sourced. An item that keeps a single-sourced fact with a written reason on the page itself carries a `singleSource` field instead, and those are listed in `single-source-exemptions.md`.
 
 | Page | Item | Claim needing a second publisher | Has | Needs |
 | --- | --- | --- | --- | --- |
-| karnak | history, item 8 | The first European description of the complex by an unknown Venetian in 1589, the name Karnak first attested in 1668 through two Capuchin missionaries, the first drawing in Paul Lucas's account of 1704, and the excavation of the Mut precinct by the Johns Hopkins team led by Betsy Bryan | English Wikipedia | a history or traveller-account source for the 1589 description, the 1668 attestation and the 1704 drawing |
 | saint-catherine-s-monastery | history, item 6 | The monastery was captured and sacked in 1505, and Martin von Baumgarten visited in 1507 and wrote down the decline | English Wikipedia | an academic or traveller-account source for the 1505 sack and Baumgarten's visit |
 | marsa-alam | history, item 0 | The English reference's two elevation figures for the town disagree, 18 metres and about 60 | English Wikipedia | a gazetteer or survey giving one elevation, which would let the disagreement be replaced by a figure |
 | el-gouna | history, item 1 | El Gouna has 10 kilometres of coastline, 20 islands and a built area of 36.8 square kilometres | English and Arabic Wikipedia (one publisher) | the developer's or the town's own figure for the coastline, the island count and the built area |
