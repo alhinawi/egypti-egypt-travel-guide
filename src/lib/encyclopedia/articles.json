@@ -11651,8 +11651,8 @@
         },
         {
           "text": {
-            "en": "The craft itself: khayamiya is appliqué, patterned cotton pieces hand-stitched onto a heavy cotton back, three layers like a quilt, made to hang inside tents so shelter and ornament are the same object. Al-Ahram records the same technique on canvas and the materials the workshops use now, cotton, silk and satin among them, with the trade handed down inside families.",
-            "ar": "الشغل نفسه: الخيامية أبليك، قطع قطن منقوشة بتتخيط بالإيد على ظهر قطن تقيل، تلات طبقات زي اللحاف، وبتتعلق جوه الخيام فالغطا والزينة حاجة واحدة. والأهرام بتسجل نفس التقنية على القماش والخامات اللي الورش بتستخدمها دلوقتي، منها القطن والحرير والأطلس، والصنعة بتتورث في العيل."
+            "en": "The craft itself: khayamiya is appliqué in layers, patterned cotton pieces hand-stitched onto a heavy cotton back, made to hang inside tents so shelter and ornament are the same object. Al-Ahram records the same technique on canvas and the materials the workshops use now, cotton, silk and satin among them, with the trade handed down inside families.",
+            "ar": "الشغل نفسه: الخيامية أبليك طبقات، قطع قطن منقوشة بتتخيط بالإيد على ظهر قطن تقيل، وبتتعلق جوه الخيام فالغطا والزينة حاجة واحدة. والأهرام بتسجل نفس التقنية على القماش والخامات اللي الورش بتستخدمها دلوقتي، منها القطن والحرير والأطلس، والصنعة بتتورث في العيل."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Khayamiya",
@@ -22609,14 +22609,24 @@
       ]
     },
     "see": {
-      "ar": "ابدأ بفهم المدينة على النيل، وبعدها اقرا حكاية دار ابن لقمان ومتحف المنصورة القومي.",
-      "en": "Start with the riverside city, then explore the story of Dar Ibn Luqman and Mansoura National Museum.",
+      "ar": "عروسة النيل: مدينة على الضفة الشرقية لفرع دمياط وعاصمة الدقهلية، واسمها جاي من معركة 1250 اللي اتأسر فيها لويس التاسع ملك فرنسا، والبيت اللي اتحبس فيه بقى المتحف القومي.",
+      "en": "The Nile’s bride: a city on the east bank of the Damietta branch and the capital of Dakahlia, named for the 1250 battle in which Louis IX of France was taken, with the house that held him now the national museum.",
       "sources": [
         "http://www.mans.edu.eg/en/about/history-and-facts/history/101-info/768-about-mansoura-city",
         "https://www.fineart.gov.eg/arb/musem/Musem.asp?IDS=9",
         "https://www.sis.gov.eg/Story/68563/Dakahlia-Governorate"
       ],
       "items": [
+        {
+          "text": {
+            "en": "The name is the history: Mansoura means the victorious, and the city is named after the battle of 1250 against Louis IX in the Seventh Crusade. The state information service marks the same event as the governorate's national day on 7 May, the anniversary of the victory and of the king's capture.",
+            "ar": "الاسم هو التاريخ: المنصورة معناها المنتصرة، والمدينة اتسمت على معركة 1250 ضد لويس التاسع في الحملة الصليبية السابعة. وهيئة الاستعلامات بتحتفل بنفس الحدث كعيد قومي للمحافظة في 7 مايو، ذكرى الانتصار وأسر الملك."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mansoura",
+            "https://www.sis.gov.eg/Story/68563/Dakahlia-Governorate"
+          ]
+        },
         {
           "name": {
             "ar": "دار ابن لقمان: البيت والحكاية",
@@ -22659,9 +22669,25 @@
             "en": "Mansoura University places the city on the east bank of the Damietta branch, opposite Talkha. Use that to understand the map, not as a promise of a continuous promenade or a suitable pedestrian crossing. Choose an arrival point and check the actual route before setting off."
           },
           "source_urls": [
-            "http://www.mans.edu.eg/en/about/history-and-facts/history/101-info/768-about-mansoura-city"
+            "http://www.mans.edu.eg/en/about/history-and-facts/history/101-info/768-about-mansoura-city",
+            "https://en.wikipedia.org/wiki/Mansoura"
+          ]
+        },
+        {
+          "text": {
+            "en": "Then read the museum as a house with a story: Wikipedia records that the national museum was Dar Ibn Lockman, the house where the king was held in 1250, and that it displays the crusaders' mail and swords, maps and large paintings of the battle, while the fine arts sector describes the same building as a historic house with a hall of paintings and sculptures and a gallery for cultural activity.",
+            "ar": "بعد كده اقرا المتحف كبيت له حكاية: ويكيبيديا بتسجل إن المتحف القومي كان دار ابن لقمان، البيت اللي اتحبس فيه الملك سنة 1250، وإنه بيعرض دروع وسيوف الصليبيين وخرايط ولوحات كبيرة عن المعركة، وقطاع الفنون بيوصف نفس المبنى كبيت تاريخي فيه قاعة لوحات وتماثيل وصالة نشاط ثقافي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mansoura",
+            "https://www.fineart.gov.eg/arb/musem/Musem.asp?IDS=9"
           ]
         }
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Mansoura",
+        "https://www.sis.gov.eg/Story/68563/Dakahlia-Governorate",
+        "https://www.fineart.gov.eg/arb/musem/Musem.asp?IDS=9"
       ]
     },
     "wear": [
@@ -22698,7 +22724,7 @@
         "https://en.wikipedia.org/wiki/Mansoura,_Egypt"
       ]
     },
-    "reviewedAt": "2026-11-25",
+    "reviewedAt": "2026-12-26",
     "eat": [
       {
         "name": {
@@ -49044,8 +49070,8 @@
   },
   "lake-manzala": {
     "see": {
-      "ar": "بص للمنزلة كبحيرة شغّالة ونظام بيئي، مش كشاطئ واحد ليه بوابة. المياه ومناطق الصيد والطيور ليهم سياق مختلف عن مصيف البحر.",
-      "en": "Read Manzala as a working lake and a wetland ecosystem, not as one beach with an entrance gate. Its water, fishing areas and birds have a different context from a seaside resort.",
+      "ar": "بحيرة مية مالحة شوية على الدلتا جنب بورسعيد، على مسافة قصيرة من أطلال تانيس: بيشتغل عليها مجتمع صيد، وبتستخدمها الطيور المهاجرة، وبتتقري كبحيرة ليها أجزاء مش شاطئ واحد ببوابة.",
+      "en": "A brackish lake on the Delta beside Port Said, a short distance from the ruins at Tanis: worked by fishing communities, used by migratory birds, and read as a lake with several parts rather than one beach with a gate.",
       "sources": [
         "https://www.eeaa.gov.eg/Uploads/Topics/Files/20221213131238146.pdf",
         "https://www.natureegypt.org/what-we-do/monitoring/winter-waterbird-count-2"
@@ -49085,14 +49111,30 @@
             "en": "Distinguish the lake from Ashtum El Gamil Protected Area"
           },
           "text": {
-            "ar": "دليل جهاز شئون البيئة بيصنّف محمية أشتوم الجميل وجزيرة تنيس ضمن محافظة بورسعيد، وخطة الإدارة بتحطها في الجزء الشمالي الشرقي من بحيرة المنزلة. إدراج البحيرة هنا في الدقهلية مجرد مدخل للمنطقة الأوسع، مش معناه إن كل البحيرة محمية واحدة أو إن مداخلها كلها في الدقهلية.",
-            "en": "EEAA lists Ashtum El Gamil and Tinnis Island Protected Area under Port Said Governorate; its management plan places it in the northeastern part of Lake Manzala. This Dakahlia listing introduces the wider lake. It does not mean the entire lake is one protected area or that every access point lies in Dakahlia."
+            "ar": "هيئة شؤون البيئة بتسجل محمية أشتوم الجميل وجزيرة تنيس تحت محافظة بورسعيد، وخطة إدارتها بتحط المحمية في الجزء الشمالي الشرقي من بحيرة المنزلة، وويكيبيديا بتحط البحيرة نفسها على الدلتا جنب بورسعيد وعلى مسافة قصيرة من أطلال تانيس. ذكر الدقهلية هنا بيعرّف بالبحيرة الأوسع؛ مش معناه إن البحيرة كلها محمية واحدة ولا إن كل مدخل فيها في الدقهلية.",
+            "en": "EEAA lists Ashtum El Gamil and Tinnis Island Protected Area under Port Said Governorate, and its management plan places the protected area in the northeastern part of Lake Manzala, while Wikipedia puts the lake itself on the Delta beside Port Said and a short distance from the ruins at Tanis. This Dakahlia listing introduces the wider lake; it does not mean the entire lake is one protected area or that every access point lies in Dakahlia."
           },
           "source_urls": [
             "https://www.eeaa.gov.eg/Topics/85/36/65/Details",
+            "https://www.eeaa.gov.eg/Uploads/Topics/Files/20221213131238146.pdf",
+            "https://en.wikipedia.org/wiki/Lake_Manzala"
+          ]
+        },
+        {
+          "text": {
+            "en": "The lake is brackish and sits on the Delta beside Port Said, a short distance from the ruins at Tanis, and Wikipedia calls it the largest of Egypt's northern deltaic lakes. The EEAA management plan for Ashtum El Gamil describes the same water as a mix of open lake, islands, saltmarsh and vegetation inside the northeastern part of Manzala, which is the part the protected area covers.",
+            "ar": "البحيرة مية مالحة شوية وعلى الدلتا جنب بورسعيد، على مسافة قصيرة من أطلال تانيس، وويكيبيديا بتسميها أكبر بحيرات شمال الدلتا في مصر. وخطة إدارة أشتوم الجميل بتوصف نفس المية كخليط من بحيرة مفتوحة وجزر وسبخات ملحية وغطاء نباتي في الجزء الشمالي الشرقي من المنزلة، وهو الجزء اللي بتغطيه المحمية."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Lake_Manzala",
             "https://www.eeaa.gov.eg/Uploads/Topics/Files/20221213131238146.pdf"
           ]
         }
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Lake_Manzala",
+        "https://www.eeaa.gov.eg/Uploads/Topics/Files/20221213131238146.pdf",
+        "https://www.natureegypt.org/what-we-do/monitoring/winter-waterbird-count-2"
       ]
     },
     "nearby": {
@@ -49130,7 +49172,7 @@
         ]
       }
     ],
-    "reviewedAt": "2026-11-26",
+    "reviewedAt": "2026-12-26",
     "history": {
       "ar": "بحيرة المنزلة ليها حكاية مرتبطة بالصيد وتحولات الساحل وشق قناة السويس. بورسعيد اتأسست جنبها في القرن التاسع عشر لخدمة أعمال القناة والملاحة، واتحفر مجرى للسفن في البحيرة الضحلة. عمليات التجفيف والتلوث غيّرت مساحة البحيرة وبيئتها على مدار الزمن.",
       "en": "Lake Manzala’s history links fishing, coastal change and the construction of the Suez Canal. Port Said developed beside it in the nineteenth century to support canal works and navigation, and a shipping channel was dug through the shallow lake. Drainage and pollution have changed the lagoon’s extent and ecology over time.",
