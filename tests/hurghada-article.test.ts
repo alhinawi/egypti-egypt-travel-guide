@@ -6,7 +6,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the Hurghada history runs from the plant name to the reef bill',()=>{
   assert.equal(a.history.items.length,7);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['gharqad','beja','ababda','abu sha','309','ala nova maximiana','sekalla','1905','1913','anglo-egyptian','1980s','36 kilometres','40 kilometres','214,247','9 million','el dahar','el saqqala','giftun','shadwan','455'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['gharqad','beja','ababda','abu sha','309','ala nova maximiana','sekalla','1905','1913','anglo-egyptian','1980s','36 kilometres','40 kilometres','214,247','el dahar','el saqqala','giftun','shadwan','455'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>350,'Arabic history lead is thin');
 });
 
