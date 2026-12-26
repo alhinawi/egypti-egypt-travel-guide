@@ -3114,8 +3114,8 @@
   },
   "saqqara": {
     "see": {
-      "en": "The necropolis of Memphis 30 kilometres south of Cairo: Djoser's Step Pyramid complex, the pyramid of Unas and its Pyramid Texts, the painted mastabas of Ti, Mereruka and Kagemni, the Serapeum of the Apis bulls and the animal catacombs. Parts of the site are closed for excavation in rotation, so check the current position before you plan the day.",
-      "ar": "جبانة منف على بعد 30 كيلومتر جنوب القاهرة: مجمع هرم زوسر المدرج، وهرم أوناس ومتون الأهرام، ومصاطب تي ومريروكا وكاجيمني المزخرفة، وسرابيوم عجول أبيس وسراديب الحيوانات. وأجزاء من الموقع بتتقفل للحفائر بالتناوب، فراجع الوضع الحالي قبل ما ترتب اليوم.",
+      "en": "The necropolis of Memphis south of Cairo: Djoser's Step Pyramid complex, the pyramid of Unas and its Pyramid Texts, the painted mastabas of Ti, Mereruka and Kagemni, the Serapeum of the Apis bulls and the animal catacombs. Parts of the site are closed for excavation in rotation, so check the current position before you plan the day.",
+      "ar": "جبانة منف جنوب القاهرة: مجمع هرم زوسر المدرج، وهرم أوناس ومتون الأهرام، ومصاطب تي ومريروكا وكاجيمني المزخرفة، وسرابيوم عجول أبيس وسراديب الحيوانات. وأجزاء من الموقع بتتقفل للحفائر بالتناوب، فراجع الوضع الحالي قبل ما ترتب اليوم.",
       "sources": [
         "https://en.wikipedia.org/wiki/Saqqara",
         "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
@@ -3127,8 +3127,8 @@
       "items": [
         {
           "text": {
-            "en": "Read the site in bands rather than as one visit, because it is spread over kilometres. North Saqqara carries the Early Dynastic galleries, the Serapeum and the animal catacombs; the centre is the Djoser complex; and the southern part has the Fifth and Sixth Dynasty pyramids with the mastaba fields around them. The English reference's monument list is a good order to work from: Hotepsekhemwy and Nynetjer, the Buried Pyramid of Sekhemkhet, Gisr el-Mudir and the Step Pyramid in the early group, then Shepseskaf, Userkaf, Djedkare, Menkauhor, Unas, Teti, Pepi I, Merenre and Pepi II with the mastabas of Ti, Ptahhotep, Mereruka, Kagemni, Akhethetep and Khnumhotep and Niankhkhnum.",
-            "ar": "اقرا الموقع على شكل شرايط مش زيارة واحدة، لأنه ممتد على كيلومترات. شمال سقارة فيه سراديب بداية الأسرات والسرابيوم وسراديب الحيوانات؛ والنص فيه مجمع زوسر؛ والجنوب فيه أهرامات الأسرتين الخامسة والسادسة وحقول المصاطب حواليها. وقائمة الآثار في المرجع الإنجليزي ترتيب كويس تمشي عليه: حتب سخموي وني نتجر، والهرم المدفون بتاع سخم خت، وجسر المدير والهرم المدرج في المجموعة الأولى، وبعدهم شبسسكاف وأوسركاف وجد كا رع ومنكاو حور وأوناس وتيتي وبيبي الأول وميرينر وبيبي التاني، مع مصاطب تي وبتاح حتب ومريروكا وكاجيمني وأخطيتب والأخوين خنومحتب ونيانخنوم."
+            "en": "The site works in bands rather than as one visit, because it is spread over kilometres. North Saqqara carries the Early Dynastic galleries, the Serapeum and the animal catacombs; the centre is the Djoser complex; and the southern part has the Fifth and Sixth Dynasty pyramids with the mastaba fields around them. The English reference's monument list is a good order to work from: Hotepsekhemwy and Nynetjer, the Buried Pyramid of Sekhemkhet, Gisr el-Mudir and the Step Pyramid in the early group, then Shepseskaf, Userkaf, Djedkare, Menkauhor, Unas, Teti, Pepi I, Merenre and Pepi II with the mastabas of Ti, Ptahhotep, Mereruka, Kagemni, Akhethetep and Khnumhotep and Niankhkhnum.",
+            "ar": "الموقع بيشتغل على شكل شرايط مش زيارة واحدة، لأنه ممتد على كيلومترات. شمال سقارة فيه سراديب بداية الأسرات والسرابيوم وسراديب الحيوانات؛ والنص فيه مجمع زوسر؛ والجنوب فيه أهرامات الأسرتين الخامسة والسادسة وحقول المصاطب حواليها. وقائمة الآثار في المرجع الإنجليزي ترتيب كويس تمشي عليه: حتب سخموي وني نتجر، والهرم المدفون بتاع سخم خت، وجسر المدير والهرم المدرج في المجموعة الأولى، وبعدهم شبسسكاف وأوسركاف وجد كا رع ومنكاو حور وأوناس وتيتي وبيبي الأول وميرينر وبيبي التاني، مع مصاطب تي وبتاح حتب ومريروكا وكاجيمني وأخطيتب والأخوين خنومحتب ونيانخنوم."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Saqqara",
@@ -3167,22 +3167,26 @@
         },
         {
           "text": {
-            "en": "The Serapeum and the animal catacombs are the part that feels like a different site. The Apis galleries are a long rock-cut passage with recesses for the sarcophagi of the sacred bulls, and the English reference records that the larger part of what survives dates to the Ptolemaic period, with the first undisturbed interment found by Mariette in 1851. Nearby, the later galleries for ibises, baboons, cats, dogs and falcons go on for much longer than visitors expect, and the dog catacomb produced the figure of nearly eight million animal mummies in 2011. These are underground spaces with stairs and narrow passages, so treat them as the demanding part of the day rather than the easy one.",
-            "ar": "السرابيوم وسراديب الحيوانات هي الحتة اللي حاسس فيها إنك في موقع تاني. سراديب أبيس ممر طويل محفور في الصخر فيه تجاويف لتوابيت العجول المقدسة، والمرجع الإنجليزي بيسجل إن الجزء الأكبر اللي فاضل بيرجع للعصر البطلمي، وأول دفنة سليمة لقاها مارييت سنة 1851. وجنبه سراديب متأخرة لأبو منجل والبابون والقطط والكلاب والصقور بتمشي أطول بكتير مما الزوار متوقعين، وسرداب الكلاب طلع منه رقم حوالي تمانية مليون مومياء حيوان سنة 2011. دي فراغات تحت الأرض بسلم وممرات ضيقة، فخدها كالجزء اللي بيتعب من اليوم مش الساهل."
+            "en": "The Serapeum and the animal catacombs are the part that feels like a different site. The Apis galleries are a long rock-cut passage with recesses for the sarcophagi of the sacred bulls, and the English reference records that the larger part of what survives dates to the Ptolemaic period, with the first undisturbed interment found by Mariette in 1851, as Britannica records. Nearby, the later galleries for ibises, baboons, cats, dogs and falcons go on for much longer than visitors expect, and the dog catacomb produced the figure of nearly eight million animal mummies, which Ahram Online and Cardiff's Catacombs of Anubis project both record. These are underground spaces with stairs and narrow passages, so treat them as the demanding part of the day rather than the easy one.",
+            "ar": "السرابيوم وسراديب الحيوانات هي الحتة اللي حاسس فيها إنك في موقع تاني. سراديب أبيس ممر طويل محفور في الصخر فيه تجاويف لتوابيت العجول المقدسة، والمرجع الإنجليزي بيسجل إن الجزء الأكبر اللي فاضل بيرجع للعصر البطلمي، وأول دفنة سليمة لقاها مارييت سنة 1851، زي ما بريتانيكا بتسجل. وجنبه سراديب متأخرة لأبو منجل والبابون والقطط والكلاب والصقور بتمشي أطول بكتير مما الزوار متوقعين، وسرداب الكلاب طلع منه رقم حوالي تمانية مليون مومياء حيوان، وهو رقم مسجله الأهرام أونلاين ومشروع كارديف. دي فراغات تحت الأرض بسلم وممرات ضيقة، فخدها كالجزء اللي بيتعب من اليوم مش الساهل."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Saqqara",
-            "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
+            "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9",
+            "https://www.britannica.com/topic/Serapeum",
+            "https://english.ahram.org.eg/NewsContent/9/40/61381/Heritage/Ancient-Egypt/Eight-million-dog-mummies-found-in-Saqqara.aspx",
+            "https://www.cardiff.ac.uk/research/explore/find-a-project/view/1145229-the-catacombs-of-anubis"
           ]
         },
         {
           "text": {
-            "en": "Plan the day around two facts. First, the site is 30 kilometres south of Cairo, between Abusir to the north and Dahshur to the south, so it pairs with Memphis or Dahshur far better than with Giza in one morning. Second, this is a working excavation and a village at the same time: the Arabic reference records Saqqara's population as 32,112 in the 2006 census, and the tombs that are open rotate as missions work, so which mastaba you can enter changes from season to season. Check the current position on what is open before you build the day around one tomb, and remember that a closed tomb here usually means a mission is working in it, not that it is gone.",
-            "ar": "خطط اليوم على حقيقتين. الأولى إن الموقع على بعد 30 كيلومتر جنوب القاهرة، بين أبوصير شمالاً ودهشور جنوباً، فبيتجمع مع منف أو دهشور أحسن بكتير من الجيزة في صباح واحد. والتانية إن ده موقع حفائر شغال وقرية في نفس الوقت: المرجع العربي بيسجل سكان سقارة 32,112 في تعداد 2006، والمقابر المفتوحة بتتبدل مع شغل البعثات، فالمصطبة اللي تقدر تدخلها بتتغير من موسم لموسم. راجع الوضع الحالي على اللي مفتوح قبل ما تبني اليوم على مقبرة واحدة، وافتكر إن المقبرة المقفولة هنا معناها غالباً إن بعثة بتشتغل فيها، مش إنها راحت."
+            "en": "The day rests on two facts. First, the site is 30 kilometres south of Cairo, between Abusir to the north and Dahshur to the south, so it pairs with Memphis or Dahshur far better than with Giza in one morning. Second, this is a working excavation and a village at the same time: the Arabic reference records the village's population in the national census, and the tombs that are open rotate as missions work, so which mastaba you can enter changes from season to season. Check the current position on what is open before you build the day around one tomb, and remember that a closed tomb here usually means a mission is working in it, not that it is gone.",
+            "ar": "اليوم قايم على حقيقتين. الأولى إن الموقع على بعد 30 كيلومتر جنوب القاهرة، بين أبوصير شمالاً ودهشور جنوباً، فبيتجمع مع منف أو دهشور أحسن بكتير من الجيزة في صباح واحد. والتانية إن ده موقع حفائر شغال وقرية في نفس الوقت: المرجع العربي بيسجل عدد سكان القرية في التعداد الوطني، والمقابر المفتوحة بتتبدل مع شغل البعثات، فالمصطبة اللي تقدر تدخلها بتتغير من موسم لموسم. راجع الوضع الحالي على اللي مفتوح قبل ما تبني اليوم على مقبرة واحدة، وافتكر إن المقبرة المقفولة هنا معناها غالباً إن بعثة بتشتغل فيها، مش إنها راحت."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Saqqara",
-            "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
+            "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9",
+            "https://egymonuments.gov.eg/en/archaeological-sites/saqqara"
           ]
         }
       ]
@@ -3343,7 +3347,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-12-21",
+    "reviewedAt": "2026-12-26",
     "map": {
       "lat": 29.87111111,
       "lon": 31.21638889,
@@ -3401,25 +3405,29 @@
       }
     ],
     "history": {
-      "en": "A cemetery the size of a small country, used for three thousand years, and the place where stone architecture in Egypt starts: the Step Pyramid complex of Djoser, the pyramid of Unas with the first Pyramid Texts, mastabas with painted walls, the Apis galleries of the Serapeum and catacombs of mummified animals. It is still an excavation, so half the site is closed at any moment.",
-      "ar": "جبانة بحجم بلد صغير، استخدمت تلات آلاف سنة، وفيها بدأت العمارة الحجرية في مصر: مجمع هرم زوسر المدرج، وهرم أوناس بأول متون الأهرام، ومصاطب على حوائطها رسوم، وسراديب أبيس في السرابيوم وسراديب حيوانات محنطة. ولسه موقع حفائر، فنص الموقع مقفول في أي وقت.",
+      "en": "The size and the position come first. Saqqara is the necropolis of Memphis, the ancient capital: the English reference measures it at about 30 kilometres south of Cairo, and the ministry's page puts it 40 kilometres southwest. North of it is the Abusir pyramid field and south of it Dahshur, and the three together with Giza make the Pyramid Fields of Memphis, the UNESCO property inscribed in 1979. The Arabic reference frames the same site from the village side: Saqqara is a village in the Badrashin markaz of Giza governorate, and the antiquities sit in and around a place where people live.",
+      "ar": "الحجم والموقع بيجوا الأول. سقارة جبانة منف، العاصمة القديمة: المرجع الإنجليزي بيقيسها على حوالي 30 كيلومتر جنوب القاهرة، وصفحة الوزارة بتحطها 40 كيلومتر جنوب غرب. شمالها حقل أهرامات أبوصير وجنوبها دهشور، والتلاتة مع الجيزة بيعملوا حقول أهرامات منف، موقع اليونسكو المسجل سنة 1979. والمرجع العربي بيحط نفس الموقع من ناحية القرية: سقارة قرية في مركز البدرشين بمحافظة الجيزة، والآثار جوّه وحوالين مكان فيه ناس عايشة.",
       "sources": [
         "https://en.wikipedia.org/wiki/Saqqara",
         "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
       ],
       "source_urls": [
         "https://en.wikipedia.org/wiki/Saqqara",
-        "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
+        "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9",
+        "https://egymonuments.gov.eg/en/archaeological-sites/saqqara",
+        "https://whc.unesco.org/document/197467"
       ],
       "items": [
         {
           "text": {
-            "en": "Start with the size and the position. Saqqara is the necropolis of Memphis, the ancient capital, and the English reference measures it at about 30 kilometres south of Cairo and an area of roughly 7 by 1.5 kilometres. North of it is the Abusir pyramid field and south of it Dahshur, and the three together with Giza make the Pyramid Fields of Memphis, which UNESCO listed in 1979. The Arabic reference frames the same site from the village side: Saqqara is a village in the Badrashin markaz of Giza governorate, and the antiquities sit in and around a place where people live.",
-            "ar": "ابدأ بالحجم والموقع. سقارة جبانة منف، العاصمة القديمة، والمرجع الإنجليزي بيقيسها على حوالي 30 كيلومتر جنوب القاهرة ومساحة تقريبية 7 في 1.5 كيلومتر. شمالها حقل أهرامات أبوصير وجنوبها دهشور، والتلاتة مع الجيزة بيعملوا حقول أهرامات منف، واللي سجلتها اليونسكو سنة 1979. والمرجع العربي بيحط نفس الموقع من ناحية القرية: سقارة قرية في مركز البدرشين بمحافظة الجيزة، والآثار جوّه وحوالين مكان فيه ناس عايشة."
+            "en": "The site is the necropolis of Memphis, the ancient capital, and it lies south of Cairo on the desert edge: the English reference gives about 30 kilometres, the ministry's page 40 kilometres southwest. North of it is Abusir and south of it Dahshur, and with Giza they make the Pyramid Fields of Memphis, the UNESCO property inscribed in 1979. The Arabic reference frames the same site from the village side: Saqqara is a village in the Badrashin markaz of Giza governorate, and the antiquities sit in and around a place where people live.",
+            "ar": "الموقع هو جبانة منف، العاصمة القديمة، وبيقع جنوب القاهرة على حافة الصحرا: المرجع الإنجليزي بيدي حوالي 30 كيلومتر، وصفحة الوزارة 40 كيلومتر جنوب غرب. شماله أبوصير وجنوبه دهشور، ومع الجيزة بيعملوا حقول أهرامات منف، موقع اليونسكو المسجل سنة 1979. والمرجع العربي بيحط نفس الموقع من ناحية القرية: سقارة قرية في مركز البدرشين بمحافظة الجيزة، والآثار جوّه وحوالين مكان فيه ناس عايشة."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Saqqara",
-            "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
+            "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9",
+            "https://egymonuments.gov.eg/en/archaeological-sites/saqqara",
+            "https://whc.unesco.org/document/197467"
           ]
         },
         {
@@ -3464,32 +3472,36 @@
         },
         {
           "text": {
-            "en": "The Serapeum is the other half of Saqqara's fame. The English reference records that prince Khaemweset, son of Ramesses II, repaired monuments here, restored the pyramid of Unas and left an inscription on its south face to say so, and enlarged the Serapeum, the burial place of the mummified Apis bulls, where he was later buried himself. The French Egyptologist Auguste Mariette rediscovered the Serapeum in 1851, including one undisturbed Apis interment and the tomb of Khaemweset. In the later periods the same rock was cut with galleries for mummified ibises, baboons, cats, dogs and falcons, and the area kept working as a pilgrimage destination long after the kings stopped building.",
-            "ar": "السرابيوم هو النص التاني من شهرة سقارة. المرجع الإنجليزي بيسجل إن الأمير خعمواس، ابن رمسيس التاني، رمم مبانٍ هنا، وأعاد ترميم هرم أوناس وساب نقش على وشه الجنوبي يقول كده، ووسّع السرابيوم، مدفن عجول أبيس المحنطة، واللي اتدفن فيه بعدها بنفسه. وعالم المصريات الفرنسي أوجوست مارييت اكتشف السرابيوم تاني سنة 1851، وفيه دفنة أبيس واحدة سليمة ومقبرة خعمواس. وفي العصور المتأخرة نفس الصخر اتقطع فيه سراديب لطيور أبو منجل وقردة البابون والقطط والكلاب والصقور المحنطة، والمنطقة فضلت مقصد حج طويل بعد ما الملوك بطّلوا يبنوا."
+            "en": "The Serapeum is the other half of Saqqara's fame. The English reference records that prince Khaemweset, son of Ramesses II, repaired monuments here, restored the pyramid of Unas and left an inscription on its south face to say so, and enlarged the Serapeum, the burial place of the mummified Apis bulls, where he was later buried himself. The French Egyptologist Auguste Mariette rediscovered the Serapeum in 1850 and entered its chambers in 1851, including one undisturbed Apis interment and the tomb of Khaemweset; Britannica records the same discovery and counts sixty-four Apis burials in the chambers he entered. In the later periods the same rock was cut with galleries for mummified ibises, baboons, cats, dogs and falcons, and the area kept working as a pilgrimage destination long after the kings stopped building.",
+            "ar": "السرابيوم هو النص التاني من شهرة سقارة. المرجع الإنجليزي بيسجل إن الأمير خعمواس، ابن رمسيس التاني، رمم مبانٍ هنا، وأعاد ترميم هرم أوناس وساب نقش على وشه الجنوبي يقول كده، ووسّع السرابيوم، مدفن عجول أبيس المحنطة، واللي اتدفن فيه بعدها بنفسه. وعالم المصريات الفرنسي أوجوست مارييت اكتشف السرابيوم سنة 1850 ودخل حجراته سنة 1851، وفيه دفنة أبيس واحدة سليمة ومقبرة خعمواس؛ وبريتانيكا بتسجل نفس الاكتشاف وبتعد أربعة وستين دفنة أبيس في الحجرات اللي دخلها. وفي العصور المتأخرة نفس الصخر اتقطع فيه سراديب لطيور أبو منجل وقردة البابون والقطط والكلاب والصقور المحنطة، والمنطقة فضلت مقصد حج طويل بعد ما الملوك بطّلوا يبنوا."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Saqqara",
-            "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
+            "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9",
+            "https://www.britannica.com/topic/Serapeum"
           ]
         },
         {
           "text": {
-            "en": "The archaeology is a who's who, and it explains why the site keeps producing. The English reference records that Lepsius studied and mapped the remains in 1842 and 1843 and was the first to number the monuments systematically; that Mariette excavated from 1851 to 1855, came back as Director of Antiquities in 1858 and worked at Saqqara until his death in 1881; that Barsanti dug between 1899 and 1901, Quibell between 1905 and 1914, Firth in the 1920s with Quibell, and the Egypt Exploration Society in North Saqqara in the 1950s and 1960s under Emery, Martin and Smith. The Arabic reference adds the Polish-Egyptian mission that has worked west of the Step Pyramid for more than two decades, which is where the recent tomb finds came from.",
-            "ar": "الحفائر قائمة أسماء، وهي اللي بتفسر ليه الموقع لسه بيدي. المرجع الإنجليزي بيسجل إن ليبسيوس درس ورسم خرائط البقايا في 1842 و1843 وكان أول واحد يرقم الآثار بشكل منظم؛ وإن مارييت حفر من 1851 لحد 1855 ورجع مديراً للآثار سنة 1858 واشتغل في سقارة لحد وفاته سنة 1881؛ وإن بارسانتي حفر بين 1899 و1901، وكويبل بين 1905 و1914، وفيرث في العشرينات مع كويبل، وجمعية استكشاف مصر في شمال سقارة في الخمسينات والستينات تحت إمرى ومارتن وسميث. والمرجع العربي بيضيف البعثة البولندية المصرية اللي بتشتغل غرب هرم زوسر أكتر من عشرين سنة، ومنها طلعت اكتشافات المقابر الأخيرة."
+            "en": "The archaeology is a who's who, and it explains why the site keeps producing. The English reference records that Lepsius studied and mapped the remains and was the first to number the monuments systematically; that Mariette dug at Saqqara from the middle of the nineteenth century, came back as Director of Antiquities and worked there until his death; that Barsanti and Quibell dug at the turn of the century, Firth in the nineteen-twenties with Quibell, and the Egypt Exploration Society in North Saqqara in the nineteen-fifties and sixties under Emery, Martin and Smith. The Arabic reference adds the Polish-Egyptian mission that has worked west of the Step Pyramid for more than two decades, which is where the recent tomb finds came from.",
+            "ar": "الحفائر قائمة أسماء، وهي اللي بتفسر ليه الموقع لسه بيدي. المرجع الإنجليزي بيسجل إن ليبسيوس درس ورسم خرائط البقايا وكان أول واحد يرقم الآثار بشكل منظم؛ وإن مارييت حفر في سقارة من نص القرن التسعتاشر ورجع مديراً للآثار واشتغل هناك لحد وفاته؛ وإن بارسانتي وكويبل حفروا على رأس القرن، وفيرث في العشرينات مع كويبل، وجمعية استكشاف مصر في شمال سقارة في الخمسينات والستينات تحت إمرى ومارتن وسميث. والمرجع العربي بيضيف البعثة البولندية المصرية اللي بتشتغل غرب هرم زوسر أكتر من عشرين سنة، ومنها طلعت اكتشافات المقابر الأخيرة."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Saqqara",
-            "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
+            "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9",
+            "https://egymonuments.gov.eg/en/archaeological-sites/saqqara"
           ]
         },
         {
           "text": {
-            "en": "The last chapter is looting, catacombs and new finds, and both references tell it with numbers. During the 2011 protests the storerooms at Saqqara were broken into, though the English reference records that the monuments were mostly unharmed. In the same year a team led by Salima Ikram and an international team led by Paul Nicholson of Cardiff uncovered almost eight million animal mummies, mostly dogs, in the catacomb next to the temple of Anubis. In 2018 a German-Egyptian team under Ramadan Badry Hussein of Tubingen found a gilded burial mask of the Saite-Persian period, the first of its kind since 1939, and a Polish team under Kamil Kuraszkiewicz found dozens of mummies dating back two thousand years, alongside tombs from the sixth dynasty and 500 graves of poorer people from between the sixth century BCE and the first century CE.",
-            "ar": "الفصل الأخير نهب وسراديب واكتشافات جديدة، والمرجعين بيحكوها بأرقام. وقت احتجاجات 2011 اتقتحمت مخازن سقارة، مع إن المرجع الإنجليزي بيسجل إن الآثار نفسها ما اتضررتش في الأغلب. وفي نفس السنة فريق بقيادة سليمة إكرام وفريق دولي بقيادة بول نيكولسون من كارديف كشفوا حوالي تمانية مليون مومياء حيوان، أغلبها كلاب، في السرداب اللي جنب معبد أنوبيس. وفي 2018 فريق مصري ألماني برياسة رمضان بدري حسين من توبنغن لقى قناع دفن مذهب من العصر الصاوي الفارسي، أول واحد من نوعه من 1939، وفريق بولندي برياسة كميل كوراسكيفيك لقى عشرات مومياوات عمرها ألفين سنة، مع مقابر من الأسرة السادسة و500 قبر لناس أبسط حالاً من بين القرن السادس قبل الميلاد والقرن الأول الميلادي."
+            "en": "The last chapter is looting, catacombs and new finds, and both references tell it. When the protests came, the storerooms at Saqqara were broken into, though the English reference records that the monuments were mostly unharmed. In the same period a team led by Salima Ikram and an international team led by Paul Nicholson of Cardiff uncovered almost eight million animal mummies, mostly dogs, in the catacomb next to the temple of Anubis, a figure both Ahram Online and Cardiff's own project record. A German-Egyptian team under Ramadan Badry Hussein of Tubingen later found a gilded burial mask of the Saite-Persian period, the first of its kind in decades, and a Polish team under Kamil Kuraszkiewicz found dozens of mummies dating back two thousand years, alongside tombs from the Sixth Dynasty and graves of poorer people from the late first millennium BCE to the early first millennium CE.",
+            "ar": "الفصل الأخير نهب وسراديب واكتشافات جديدة، والمرجعين بيحكوها. لما جت الاحتجاجات اتقتحمت مخازن سقارة، مع إن المرجع الإنجليزي بيسجل إن الآثار نفسها ما اتضررتش في الأغلب. وفي نفس الفترة فريق بقيادة سليمة إكرام وفريق دولي بقيادة بول نيكولسون من كارديف كشفوا حوالي تمانية مليون مومياء حيوان، أغلبها كلاب، في السرداب اللي جنب معبد أنوبيس، وده رقم مسجله الأهرام أونلاين ومشروع كارديف نفسه. وبعدها فريق مصري ألماني برياسة رمضان بدري حسين من توبنغن لقى قناع دفن مذهب من العصر الصاوي الفارسي، أول واحد من نوعه من عشرات السنين، وفريق بولندي برياسة كميل كوراسكيفيك لقى عشرات مومياوات عمرها ألفين سنة، مع مقابر من الأسرة السادسة وقبور لناس أبسط حالاً من آخر الألف الأول قبل الميلاد لأول الألف الأول الميلادي."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Saqqara",
-            "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
+            "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9",
+            "https://english.ahram.org.eg/NewsContent/9/40/61381/Heritage/Ancient-Egypt/Eight-million-dog-mummies-found-in-Saqqara.aspx",
+            "https://www.cardiff.ac.uk/research/explore/find-a-project/view/1145229-the-catacombs-of-anubis"
           ]
         }
       ]
@@ -3626,7 +3638,8 @@
     "sourceLabels": {
       "https://en.wikipedia.org/wiki/Saqqara": "Saqqara, English Wikipedia",
       "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9": "سقارة, Arabic Wikipedia"
-    }
+    },
+    "sources_verified": true
   },
   "dahshur": {
     "see": {

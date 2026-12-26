@@ -71,7 +71,6 @@ const PENDING=new Set([
   'ras-el-barr',
   'samannud',
   'sannur-cave',
-  'saqqara',
   'shibin-el-kom',
   'shubra-el-kheima',
   'suez-port',
