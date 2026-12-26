@@ -27,9 +27,9 @@ test('the measurements disagree and every figure is carried',()=>{
 
 test('the visit is framed around the working site, not a monument',()=>{
   const s=items('see');
-  assert.match(s,/Start at the rim of the trench/);
+  assert.match(s,/The shape reads from the rim of the trench/);
   assert.match(s,/The tool marks are the closest you get to the people who cut it/);
-  assert.match(s,/check the current position/);
+  assert.match(s,/the current position needs checking/);
 });
 
 test('the UNESCO listing note keeps the English page caveat',()=>{

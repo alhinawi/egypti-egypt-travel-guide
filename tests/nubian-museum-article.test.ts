@@ -37,9 +37,9 @@ test('the reconstructed house is marked as an explanation, not an ancient buildi
 
 test('the visit is framed around sequence and labels',()=>{
   const s=items('see');
-  assert.match(s,/Start with the plan, because the building is organised by depth/);
-  assert.match(s,/Read the labels/);
-  assert.match(s,/check the current position/);
+  assert.match(s,/The building is organised by depth/);
+  assert.match(s,/The labels do the work the objects cannot/);
+  assert.match(s,/the current position needs checking/);
 });
 
 test('every history and see item is bilingual and sourced to https',()=>{
