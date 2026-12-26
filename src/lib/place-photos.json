@@ -322,7 +322,10 @@
     "author": "Mosbatho",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "resized, WebP; cropped from the 5600-pixel original to centre the entrance sign in the band the cover layout shows, with the portal below and a shopfront at the frame edge cut out",
+    "changes": "resized, WebP; cropped from the 5600-pixel original into two framings, a wide 2.76:1 band for the desktop hero and a 1.15:1 version for the phone hero, both keeping the whole entrance sign and the portal below and leaving the neighbouring shopfront out of frame",
+    "mobile": {
+      "file": "hurghada-museum-m"
+    },
     "captured": "Date September 2023"
   },
   "hurghada-markets": {
