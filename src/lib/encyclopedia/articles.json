@@ -9148,7 +9148,8 @@
             "ar": "وادي الجمال هو النص التاني من المشوار وهو كبير يكفي يوم لوحده. المرجع الإنجليزي بيدي المحمية حوالي 7,450 كيلومتر مربع، منها 4,770 بر و2,100 بحر، و60 كيلومتر من ساحل البحر الأحمر، وجزر وادي الجمال بشعابها وحشائشها البحرية، وجبل حماطة في بداية المحمية، وعين مية عذبة جارية بتختلط بمية البحر وتعمل مستنقع قليل الملوحة؛ وبيسجل كمان إن الجزيرة فيها تاني أكبر تجمع للصقر الأسحم. والتلات أجزاء اللي بيسردها مش مجموعها الرقم الكلي اللي بيديه، وده متسجل هنا مش مصحح."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Marsa_Alam"
+            "https://en.wikipedia.org/wiki/Marsa_Alam",
+            "https://www.sis.gov.eg/Story/1073?lang=en-us"
           ]
         },
         {
@@ -9162,12 +9163,13 @@
         },
         {
           "text": {
-            "en": "The desert side is not empty and it is not all nature. The English reference puts historic emerald mines near the town and the Temple of Seti I at Khanais, and the Arabic reference puts the Sukari gold operation about 25 kilometres south-west, which means the drive inland passes a working industrial landscape as well as a protected one. Plan those as separate permissions and separate days rather than stops on the way to the beach.",
-            "ar": "ناحية الصحرا مش فاضية ومش كلها طبيعة. المرجع الإنجليزي بيحط مناجم زمرد تاريخية قريب من المدينة ومعبد سيتي الأول في خانايس، والمرجع العربي بيحط منجم السكري على حوالي 25 كيلومتر جنوب غرب، يعني الطريق جوّه بيعدي على مشهد صناعي شغال جنب مشهد محمي. خطط للحاجات دي كتصاريح منفصلة وأيام منفصلة مش وقفات في السكة للشط."
+            "en": "The desert side is not empty and it is not all nature. The English reference puts historic emerald mines near the town and the Temple of Seti I at Khanais, and the Arabic reference puts the Sukari gold operation inland from the coast, which means the drive inland passes a working industrial landscape as well as a protected one. Plan those as separate permissions and separate days rather than stops on the way to the beach.",
+            "ar": "ناحية الصحرا مش فاضية ومش كلها طبيعة. المرجع الإنجليزي بيحط مناجم زمرد تاريخية قريب من المدينة ومعبد سيتي الأول في خانايس، والمرجع العربي بيحط منجم السكري جوّه الصحرا ورا الساحل، يعني الطريق جوّه بيعدي على مشهد صناعي شغال جنب مشهد محمي. خطط للحاجات دي كتصاريح منفصلة وأيام منفصلة مش وقفات في السكة للشط."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Marsa_Alam",
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B3%D9%89_%D8%B9%D9%84%D9%85"
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B3%D9%89_%D8%B9%D9%84%D9%85",
+            "https://www.emra.gov.eg/al-sukari-gold-mines-company"
           ]
         },
         {
@@ -9314,7 +9316,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/HurghadaAP_62463.csv"
       ]
     },
-    "reviewedAt": "2026-12-19",
+    "reviewedAt": "2026-12-26",
     "map": {
       "lat": 25.06666667,
       "lon": 34.9,
@@ -9380,12 +9382,13 @@
         },
         {
           "text": {
-            "en": "The desert behind the coast is a mining country and it is still working. The Arabic reference places the Sukari mine among the ten largest gold producers in the world, about 25 kilometres south-west of the town, with a 160 square kilometre concession, a company formed in May 2005 and a full complex including a gold bullion plant built with about 420 million dollars of Australian investment. The English reference adds the older layer: historic emerald mines near the town, and the Temple of Seti I at Khanais.",
-            "ar": "الصحرا ورا الساحل بلد تعدين ولسه شغالة. المرجع العربي بيحط منجم السكري ضمن أكبر عشر منتجين للذهب في العالم، على حوالي 25 كيلومتر جنوب غرب المدينة، بامتياز 160 كيلومتر مربع، وشركة اتأسست في مايو 2005، ومجمع كامل فيه مصنع لسبائك الذهب باستثمارات أسترالية حوالي 420 مليون دولار. والمرجع الإنجليزي بيضيف الطبقة الأقدم: مناجم زمرد تاريخية قريب من المدينة، ومعبد سيتي الأول في خانايس."
+            "en": "The desert behind the coast is a mining country and it is still working. The Arabic reference places the Sukari mine among the ten largest gold producers in the world, with a 160 square kilometre concession, a company formed in May 2005 and a full complex including a gold bullion plant built with about 420 million dollars of Australian investment. The English reference adds the older layer: historic emerald mines near the town, and the Temple of Seti I at Khanais.",
+            "ar": "الصحرا ورا الساحل بلد تعدين ولسه شغالة. المرجع العربي بيحط منجم السكري ضمن أكبر عشر منتجين للذهب في العالم، بامتياز 160 كيلومتر مربع، وشركة اتأسست في مايو 2005، ومجمع كامل فيه مصنع لسبائك الذهب باستثمارات أسترالية حوالي 420 مليون دولار. والمرجع الإنجليزي بيضيف الطبقة الأقدم: مناجم زمرد تاريخية قريب من المدينة، ومعبد سيتي الأول في خانايس."
           },
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B3%D9%89_%D8%B9%D9%84%D9%85",
-            "https://en.wikipedia.org/wiki/Marsa_Alam"
+            "https://en.wikipedia.org/wiki/Marsa_Alam",
+            "https://www.emra.gov.eg/al-sukari-gold-mines-company"
           ]
         },
         {
