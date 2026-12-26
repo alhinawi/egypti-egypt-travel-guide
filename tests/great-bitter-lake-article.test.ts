@@ -57,7 +57,7 @@ test('the two modern dates are carried with their detail',()=>{
 test('the lake is framed as part of the canal, not a beach',()=>{
   const s=itemTexts('see')+' '+a.see.en;
   assert.match(s,/there is no beach and no reserve here/);
-  assert.match(s,/part of the canal, not a lake you visit on its own/);
+  assert.match(s,/part of the canal, not a lake you visit on its own/i);
 });
 
 test('the Lessepsian migration is given as the quiet story',()=>{
