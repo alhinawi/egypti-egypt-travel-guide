@@ -36,9 +36,12 @@ test('the distance and the date conflicts are carried with both figures and no v
   assert.doesNotMatch(h,/sources disagree/i);
 });
 
-test('the sun-alignment legend is not asserted anywhere',()=>{
-  const all=itemTexts('history')+' '+itemTexts('see')+' '+a.see.en;
-  assert.doesNotMatch(all,/22 February|22 October|twice a year|sun alignment|solar alignment/i);
+test('the sun dates are given with both sources named, and the birthday reading is not asserted',()=>{
+  const all=itemTexts('history')+' '+itemTexts('see');
+  assert.match(all,/22 February and 22 October/);
+  assert.match(all,/equinoxes/);
+  assert.match(all,/UNESCO/);
+  assert.match(all,/neither of those pages says it/);
 });
 
 test('the rescue is given with its scheme and its numbers',()=>{
