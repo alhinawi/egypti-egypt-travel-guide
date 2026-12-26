@@ -98,5 +98,5 @@ test('the hero blurb matches the see lead in the north-sinai profile and the atl
 });
 
 test('reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-19');
+  assert.equal(a.reviewedAt,'2026-12-26');
 });
