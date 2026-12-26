@@ -91,5 +91,5 @@ test('there is no atlas entry, and the article carries its own point',()=>{
 });
 
 test('reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-19');
+  assert.equal(a.reviewedAt,'2026-12-26');
 });
