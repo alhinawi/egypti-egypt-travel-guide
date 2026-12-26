@@ -82,5 +82,5 @@ test('el-gouna has no atlas-places entry, so the atlas keeps its own places',asy
 });
 
 test('reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-17');
+  assert.equal(a.reviewedAt,'2026-12-26');
 });
