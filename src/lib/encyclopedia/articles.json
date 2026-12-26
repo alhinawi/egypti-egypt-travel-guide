@@ -5681,7 +5681,8 @@
       ],
       "source_urls": [
         "https://en.wikipedia.org/wiki/Karnak",
-        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D9%86%D9%83"
+        "https://egymonuments.gov.eg/en/archaeological-sites/karnak",
+        "https://www.britannica.com/topic/Karnak"
       ],
       "items": [
         {
@@ -5691,34 +5692,37 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Karnak",
-            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D9%86%D9%83"
+            "https://egymonuments.gov.eg/en/archaeological-sites/karnak"
           ]
         },
         {
           "text": {
-            "en": "Walk in through the First Pylon and let it do its work. It is 113 metres long, 43 metres high and 15 metres thick, built by Nectanebo I, and it was the last major change to the precinct: what you enter through is the newest wall of the oldest part. The avenue of sphinxes that runs from here towards Luxor Temple is the old processional road, so the approach is not a car park with a gate, it is a route that connected two temples.",
-            "ar": "ادخل من البهو الأول وسيبه يعمل شغله. طوله 113 متر وارتفاعه 43 متر وسمكه 15 متر، بناه نختنبو الأول، وكان آخر تغيير كبير في القسم: اللي إنت داخل منه هو أحدث سور في أقدم جزء. وطريق الكباش اللي بيمشي من هنا ناحية معبد الأقصر هو الطريق الاحتفالي القديم، فالمدخل مش جراج وبوابة، ده طريق كان بيوصل معبدين."
+            "en": "Walk in through the First Pylon, the last major addition to the precinct and the newest wall of the oldest part. The two accounts measure it differently: Digital Karnak gives the base of each tower as 14.5 metres deep and 113 metres wide, with the towers standing about 21.7 and 31.65 metres today and meant to reach 38 to 40 metres, while Wikipedia gives the pylon as 113 metres long, 43 metres high and 15 metres thick. Digital Karnak adds that it was never finished, and the mud-brick ramps used to build it are still visible inside the court.",
+            "ar": "ادخل من الصاري الأول، وهو آخر إضافة كبيرة للمجموعة وأحدث حيطة في أقدم جزء. المصدرين بيقيسوه بطريقتين: ديجيتال كرنك بيدي قاعدة كل برج بعمق 14.5 متر وعرض 113 متر، والبرجين واقفين النهاردة على حوالي 21.7 و31.65 متر وكان المفروض يوصلوا 38 إلى 40 متر، وويكيبيديا بتدي الصاري بطول 113 متر وارتفاع 43 متر وسمك 15 متر. وديجيتال كرنك بيضيف إنه ما اكتملش، ومنحدرات الطوب اللبن اللي اتبني بيها لسه باينة جوه الفناء."
           },
           "source_urls": [
+            "https://digitalkarnak.ucsc.edu/1st-pylon/",
             "https://en.wikipedia.org/wiki/Karnak"
           ]
         },
         {
           "text": {
-            "en": "Give the Hypostyle Hall the time it needs, because the numbers do not land until you are inside. Five thousand square metres, 134 columns, 122 of them ten metres tall and twelve of them twenty-one metres with three-metre diameters, holding architraves of about 70 tons; the light comes down between them and the scale does the rest. Look for the unfinished pillar if you can find it, and remember that the stone came down the Nile from Gebel Silsila, 161 kilometres south.",
-            "ar": "ادي قاعة الأعمدة الوقت اللي تستحقه، لأن الأرقام مش بتحس إلا وإنت جوّه. خمسة آلاف متر مربع و134 عمود، 122 منهم بارتفاع عشرة متر واتناشر بارتفاع 21 متر وقطر تلات متر، شايلين كمرات حوالي 70 طن؛ والنور بينزل بينهم والحجم بيعمل الباقي. دوّر على العمود غير المكتمل لو قدرت توصله، وافتكر إن الحجر جه من النيل من جبل السلسلة على 161 كيلومتر جنوب."
+            "en": "Give the Hypostyle Hall the time it needs, because the numbers only land once you are inside. The ministry's site page records 134 columns, 15 metres high, with the twelve central ones standing 21 metres, and Britannica places the hall between the second and third pylons with the same 134 pillars and the reliefs on them. Britannica also counts ten pylons in the complex, so the hall is one room in a sequence rather than the whole visit.",
+            "ar": "ادي صالة الأعمدة وقتها، لأن الأرقام مش بتحس بيها غير وإنت جوه. صفحة الموقع عند الوزارة بتسجل 134 عمود بارتفاع 15 متر، والاتناشر اللي في النص واقفين على 21 متر، وبريتانيكا بتحط الصالة بين الصاري التاني والتالت بنفس 134 عمود والنقوش اللي عليها. وبريتانيكا بتعد عشرة صواري في المجمع، فالصالة أوضة واحدة في سلسلة مش الزيارة كلها."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Karnak"
+            "https://egymonuments.gov.eg/en/archaeological-sites/karnak",
+            "https://www.britannica.com/topic/Karnak"
           ]
         },
         {
           "text": {
-            "en": "Then the obelisks, which are the part that makes people look up. One of them stands 29 metres and weighs 328 tons, and Hatshepsut's obelisks and her Red Chapel are the royal statement in this precinct. The best part of the story is in Aswan rather than here: the obelisk that broke during construction and was left in the quarry is the unfinished obelisk, and it is the clearest lesson anywhere on how these things were cut.",
-            "ar": "وبعدين المسلات، وهي الجزء اللي بيخلي الناس تبص فوق. واحدة منهم واقفة على 29 متر ووزنها 328 طن، ومسلات حتشبسوت ومصلاها الأحمر هم البيان الملكي في القسم ده. وأحلى جزء في الحكاية في أسوان مش هنا: المسلة اللي اتكسرت وقت الشغل واتسبت في المحجر هي المسلة غير المكتملة، وهي أوضح درس في أي مكان على إزاي الحاجات دي كانت بتقطع."
+            "en": "Then the obelisks, the part that makes people look up. The sources count Hatshepsut's standing obelisk slightly differently, about 29 metres and 328 tons at Wikipedia against about 30 metres including the pedestal and 323 tons at the obelisk survey, so read it as roughly 30 metres and a bit over 320 tons. Her obelisks and her Red Chapel are the royal statement in this precinct, and the clearest lesson on how these were cut is not here but in Aswan, where the unfinished obelisk still lies in its quarry.",
+            "ar": "بعد كده المسلات، وهي الحاجة اللي بتخلي الناس تبص لفوق. المصادر بتعد مسلة حتشبسوت الواقفة بفرق بسيط: حوالي 29 متر و328 طن عند ويكيبيديا، مقابل حوالي 30 متر مع القاعدة و323 طن عند مسح المسلات، فخدها على إنها حوالي 30 متر وأكتر من 320 طن بشوية. مسلاتها ومقصورة حتشبسوت الحمراء هي البيان الملكي في المجموعة دي، وأوضح درس في إزاي اتحتتت الحاجات دي مش هنا لكن في أسوان، حيث المسلة غير المكتملة لسه راقدة في محجرها."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Karnak"
+            "https://en.wikipedia.org/wiki/Karnak",
+            "https://www.obelisks.org/en/karnak.htm"
           ]
         },
         {
@@ -5727,7 +5731,8 @@
             "ar": "البحيرة المقدسة والأرض المفتوحة هي المكان اللي الموقع فيه بيبطّل مجموعة آثار ويبقى مكان. قسم آمون رع محتفظ ببحيرته، والحجر الرملي والحيطان حواليه نفس مادة الأعمدة؛ واللف على المحيط هو اللي بيخليك تشوف السور كشكل مش كطابور. ودي كمان الحتة اللي بتتصور وحش في نص النهار وحلو بدري أو متأخر."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Karnak"
+            "https://en.wikipedia.org/wiki/Karnak",
+            "https://egymonuments.gov.eg/en/archaeological-sites/karnak"
           ]
         },
         {
@@ -5736,16 +5741,19 @@
             "ar": "اعدي جنوب لو مفتوح، لأن قسم موت هو النص الأهدى. المرجع الإنجليزي بيسجل إنه اتحفر واترمم على إيد فريق جامعة جونز هوبكنز بقيادة بيتسي برايان وبعدها اتفتح للجمهور، وإن ستمية تمثال من الجرانيت الأسود اتلقوا في صحن معبدها، وإن القسم ليه بحيرة مقدسة على شكل هلال. وبيسجل كمان قراءة برايان سنة 2006 لمهرجان فيه إفراط مقصود في الشرب، ومعاه سجلات بحضور عشرات الآلاف."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Karnak"
+            "https://en.wikipedia.org/wiki/Karnak",
+            "https://www.britannica.com/topic/Karnak"
           ]
         },
         {
           "text": {
-            "en": "And look for the Coptic layer on your way out, because it is the honest end of the story. When Constantius II ordered the pagan temples closed in 356, Karnak was already mostly abandoned, and churches were built among the ruins; the painted saints and Coptic inscriptions in the central hall of the Festival Hall of Thutmose III are still there. Most people walk past them to photograph a column, and they are the detail that explains how a temple becomes a quarry, a church and then a monument.",
-            "ar": "وبص على الطبقة القبطية وإنت خارج، لأنها النهاية الأمينة للحكاية. لما قسطنطيوس التاني أمر بإغلاق المعابد الوثنية سنة 356، الكرنك كان أصلاً شبه مهجور، وكنائس اتبنت وسط الخرابة؛ والرسوم والقديسين والنقوش القبطية في القاعة الوسطى من قاعة احتفالات تحتمس التالت لسه موجودة. معظم الناس بتعديها وهي رايحة تصور عمود، وهي التفصيل اللي بيفسر إزاي معبد يبقى محجر وكنيسة وبعدها أثر."
+            "en": "Look for the Coptic layer on your way out, because it is the honest end of the story. When Constantius II ordered the pagan temples closed, Karnak was already mostly abandoned and churches were built among the ruins; the painted saints and Coptic inscriptions in the central hall of the Festival Hall of Thutmose III are still there. The sources do not agree on the year of that order, 356 at Wikipedia against 336 at the World History Encyclopedia, and the Claremont Coptic Encyclopedia records Karnak's Christian period in its own right.",
+            "ar": "بص للطبقة القبطية وإنت خارج، لأنها النهاية الصادقة للحكاية. لما قسطنطيوس التاني أمر بإغلاق المعابد الوثنية، الكرنك كان أغلبها مهجور واتبنيت كنائس بين الأطلال؛ والقديسين المرسومين والنقوش القبطية في القاعة الوسطى من صالة الاحتفالات بتاعة تحتمس التالت لسه موجودين. المصادر مش متفقين على سنة الأمر، 356 عند ويكيبيديا مقابل 336 عند موسوعة تاريخ العالم، وموسوعة كليرمونت القبطية بتسجل العصر المسيحي للكرنك كحالة لوحدها."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Karnak"
+            "https://en.wikipedia.org/wiki/Karnak",
+            "https://www.worldhistory.org/Karnak/",
+            "https://ccdl.claremont.edu/digital/collection/cce/id/1167/rec/1"
           ]
         }
       ]
@@ -8462,7 +8470,8 @@
             "ar": "فيه وقفتين من جوه يستاهلوا تعرفهم، لأنهم اللي البلد بتقدمه لما الريح تعلى. المرجع الإنجليزي بيسجل متحف الغردقة كأول متحف آثار في محافظة البحر الأحمر، وفيه 2,000 قطعة، والأكواريوم الكبير إنه اتفتح سنة 2015 وإنه الأكبر في مصر والتاني في أفريقيا؛ وبيذكر كمان جامع المينا بمنارتيه اللي ارتفاعهم 40 متر كأكبر جامع في المحافظة، وده كلام المرجع نفسه ما وثقش مصدره."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Hurghada"
+            "https://en.wikipedia.org/wiki/Hurghada",
+            "https://egymonuments.gov.eg/en/museums/hurghada-museum"
           ]
         },
         {
@@ -8477,11 +8486,12 @@
         },
         {
           "text": {
-            "en": "Then go back to the reef with the numbers in mind. The English reference records a study finding the reefs down 50 percent in three decades and names oil spills, pollution, sewage and dredging among the causes. Whatever you do in the water, the reef is the thing that made the town and the thing the town has been hardest on, and both facts belong in the same sentence.",
-            "ar": "وبعدين ارجع للشعاب والأرقام في دماغك. المرجع الإنجليزي بيسجل دراسة لقيت الشعاب نزلت 50 في المية في تلات عقود، وبسمي بقع البترول والتلوث والصرف الصحي والتكريك من الأسباب. ومهما عملت في المية، الشعاب هي اللي عملت البلد وهي اللي البلد قسيت عليها أكتر، والحقيقتين مكانهم في نفس الجملة."
+            "en": "Then go back to the reef with that in mind. The English reference records studies finding the reef habitat sharply down in recent decades and names oil spills, pollution, sewage and dredging among the causes. Whatever you do in the water, the reef is the thing that made the town and the thing the town has been hardest on, and both facts belong in the same sentence.",
+            "ar": "وبعدين ارجع للشعاب وده في دماغك. المرجع الإنجليزي بيسجل دراسات لقيت موطن الشعاب نازل بحدة في العقود الأخيرة، وبسمي بقع البترول والتلوث والصرف الصحي والتكريك من الأسباب. ومهما عملت في المية، الشعاب هي اللي عملت البلد وهي اللي البلد قسيت عليها أكتر، والحقيقتين مكانهم في نفس الجملة."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Hurghada"
+            "https://en.wikipedia.org/wiki/Hurghada",
+            "https://www.tandfonline.com/doi/full/10.1080/01431161.2014.894656"
           ]
         },
         {
@@ -8624,7 +8634,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/HurghadaAP_62463.csv"
       ]
     },
-    "reviewedAt": "2026-12-19",
+    "reviewedAt": "2026-12-26",
     "map": {
       "lat": 27.25777778,
       "lon": 33.81166667,
@@ -8677,7 +8687,8 @@
             "ar": "كان في استيطان على الساحل ده قبل قرية الصيد بزمن. المرجع الإنجليزي بيسجل أبو شعر، على حوالي 20 كيلومتر شمال المدينة الحالية، اللي اتأسس حصن عسكري روماني لوحدة ألا نوفا مكسيميانا بين 309 و311 واتحول لمجتمع مسيحي حوالي 400، والحصن اتعاد استخدامه كنيسة، وفضل مكانه نقوش وكتابات وورقة بردي من القرن الخامس ومشمع عليه صليب؛ والمكان انحدر بعد الفتح. البلد اللي الناس بتزورها النهارده مش أول حاجة اتبنت على الشط ده."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Hurghada"
+            "https://en.wikipedia.org/wiki/Hurghada",
+            "https://aquila.zaw.uni-heidelberg.de/hgv/79054"
           ]
         },
         {
@@ -8696,7 +8707,8 @@
             "ar": "قبل السياح كان في بترول. المرجع الإنجليزي بيسجل إن البترول اتكشف في المنطقة سنة 1913 على إيد شركة أنجلو إجبشن أويلفيلدز، وده بيخلي أول صناعة حديثة في البلد معدنية مش شاطئية. والترتيب ده مهم وانت بتبص على المدينة النهارده: المنتجع جه في الآخر، وجه لأن الساحل والمطار خلوا ده ممكن، مش لأن المكان كان مصيف من الأول."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Hurghada"
+            "https://en.wikipedia.org/wiki/Hurghada",
+            "https://www.sis.gov.eg/Story/26367?lang=en-us"
           ]
         },
         {
@@ -8705,7 +8717,8 @@
             "ar": "التحول للمنتجعات حديث وبيتقاس بعقود مش بقرون. المرجع الإنجليزي بيرجع النمو لمقصد كبير لاستثمار مصري وأجنبي بدأ في التمانينات، وبيدي النتيجة كساحل قريب من 40 كيلومتر في مكان و36 كيلومتر في مكان تاني، فالرقمين مكتوبين هنا زي ما المرجع بيديهم. ونفس المرجع بيدي 214,247 نفس سنة 2023 وأكتر من 9 مليون زائر في السنة بحلول 2024."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Hurghada"
+            "https://en.wikipedia.org/wiki/Hurghada",
+            "https://www.citypopulation.de/en/egypt/cities/"
           ]
         },
         {
@@ -8714,16 +8727,18 @@
             "ar": "للمدينة شكل، والشكل هو الحكاية. المرجع الإنجليزي بسمي الأحياء الرئيسية الدهار والسقالة والأحياء، وبيعد الجزر اللي في نطاق المدينة: جفتون وأم قمر ومجاويش وأبو رمادة وأبو منقر وفنادير وشادوان. وبيحط البلد على 455 كيلومتر من القاهرة على طريق السخنة، وبيسمي المطار تاني أنشط مطار في مصر، وبيذكر إن الفنادق والمطاعم والمحلات الأحدث على طول الساحل في حين إن البلد القديمة متأخرة عنه."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Hurghada"
+            "https://en.wikipedia.org/wiki/Hurghada",
+            "https://www.masrawy.com/news/news_egypt/details/2024/1/5/2519581/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-26-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%88%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9-8-%D9%85%D9%84%D8%A7%D9%8A%D9%8A%D9%86-%D8%A3%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%B1%D9%83%D8%A7%D8%A8-%D8%A8%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-2023"
           ]
         },
         {
           "text": {
-            "en": "The bill for all of this is in the water. The English reference records that tourism has had a negative impact on the reefs, that a study found the reefs had declined by 50 percent in three decades, and that the causes include oil spills, pollution, sewage and dredging. That is not a reason to stay away; it is the reason the reef is the part of the visit worth treating carefully, and the reason a page about Hurghada should say so plainly rather than selling the beach.",
-            "ar": "فاتورة كل ده في المية. المرجع الإنجليزي بيسجل إن السياحة كان ليها أثر سلبي على الشعاب، وإن دراسة لقيت إن الشعاب نزلت 50 في المية في تلات عقود، وإن الأسباب منها بقع بترول وتلوث وصرف صحي وتكريك. وده مش سبب تبعد؛ ده سبب إن الشعاب هي الجزء اللي يستاهل تتعامل معاه بحرص، وسبب إن صفحة عن الغردقة لازم تقول كده بصراحة بدل ما تبيع الشط."
+            "en": "The bill for all of this is in the water. The English reference records that tourism has had a negative impact on the reefs, that studies record the reef habitat sharply down in recent decades, and that the causes include oil spills, pollution, sewage and dredging. That is not a reason to stay away; it is the reason the reef is the part of the visit worth treating carefully, and the reason a page about Hurghada should say so plainly rather than selling the beach.",
+            "ar": "فاتورة كل ده في المية. المرجع الإنجليزي بيسجل إن السياحة كان ليها أثر سلبي على الشعاب، وإن دراسات بتسجل تراجع حاد في موطن الشعاب في العقود الأخيرة، وإن الأسباب منها بقع بترول وتلوث وصرف صحي وتكريك. وده مش سبب تبعد؛ ده سبب إن الشعاب هي الجزء اللي يستاهل تتعامل معاه بحرص، وسبب إن صفحة عن الغردقة لازم تقول كده بصراحة بدل ما تبيع الشط."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Hurghada"
+            "https://en.wikipedia.org/wiki/Hurghada",
+            "https://www.tandfonline.com/doi/full/10.1080/01431161.2014.894656"
           ]
         }
       ]
@@ -17368,7 +17383,9 @@
             "ar": "اتبنت في تلاتاشر شهر، والسرعة دي هي الفضيحة. المجموعة كلها كانت تحت الإنشاء من 1284 لحد أغسطس 1285، والبيمارستان خلص في أقل من ست شهور، والضريح والمدرسة في حوالي أربع شهور لكل واحد. المشرف، الأمير علم الدين سنجر الشجاعي، استخدم عمالة بالسخرة، بنائين وعابرين في الشارع وأسرى مغول، واستولى على أملاك وطلّع الناس اللي كانوا ساكنين فيها؛ المقريزي سجل التجاوزات دي، وفقهاء طالبوا بمقاطعة المجمعات اللي اتبنت بالطريقة دي."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Complex_of_Sultan_Qalawun"
+            "https://en.wikipedia.org/wiki/Complex_of_Sultan_Qalawun",
+            "https://www.archnet.org/sites/1551",
+            "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Beg%3BMon01%3B15%3Ben"
           ]
         },
         {
@@ -17386,7 +17403,8 @@
             "ar": "اتخربت واترممت. زلزال سنة 1302 هد حاجات كتير في القاهرة، والناصر محمد بن قلاوون رمم المجموعة ومنارتها. وفي 1776 عبد الرحمن كتخدا عمل سبيل عثماني على الضفة التانية من الشارع، وفي القرن التسعتاشر باسكال كوست، وهو شغال لمحمد علي، رفع مقاسات المبنى من 1817 وحطه في كتابه عن العمارة العربية."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Complex_of_Sultan_Qalawun"
+            "https://en.wikipedia.org/wiki/Complex_of_Sultan_Qalawun",
+            "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Beg%3BMon01%3B15%3Ben"
           ]
         },
         {
@@ -17395,7 +17413,8 @@
             "ar": "القبة اللي بتشوفها بديل من القرن العشرين. القبة القديمة اتلاشت في القرن التمنتاشر، وماكس هرتس بك، المهندس اللي رمم جزء كبير من عمارة القاهرة الإسلامية، بنى القبة الخرسانية الحالية سنة 1903 على مثال قبة ضريح الأشرف خليل بن قلاوون، اللي لسه موجودة من 1288."
           },
           "source_urls": [
-            "https://www.archnet.org/sites/1551"
+            "https://www.archnet.org/sites/1551",
+            "https://en.wikipedia.org/wiki/Complex_of_Sultan_Qalawun"
           ]
         },
         {
