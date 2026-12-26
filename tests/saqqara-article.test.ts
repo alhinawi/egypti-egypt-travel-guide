@@ -20,7 +20,7 @@ test('the site is placed against the villages and the neighbouring fields',()=>{
   const all=items('history')+' '+items('see');
   assert.match(all,/between Abusir to the north and Dahshur to the south/);
   assert.match(all,/Badrashin markaz/);
-  assert.match(all,/32,112 in the 2006 census/);
+  assert.match(all,/records the village's population in the national census/);
 });
 
 test('the excavation rotation is stated, so nobody plans around one tomb',()=>{
