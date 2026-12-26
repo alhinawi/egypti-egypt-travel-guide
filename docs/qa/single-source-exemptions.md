@@ -8,4 +8,6 @@ hidden. Regenerate with `node scripts/single-source-exemptions.mjs`.
 
 | Page | Item | Why one publisher |
 | --- | --- | --- |
+| edfu | history item 6 | The 2021 roof restoration and the Wurzburg mission that uncovered the painted scenes are reported by the ministry's own news page; no independent report of that work was found, so the fact stays with one publisher rather than being dropped. |
+| edfu | see item 5 | The laboratory chamber and the recipes on its walls are described by the English reference only; the ministry page and the encyclopedia do not cover the chamber, so the fact stays with one publisher rather than being dropped. |
 | karnak | history item 8 | No second publisher found for the travel history: Britannica's Karnak entry and the ministry page cover the monument and its excavation but not the 1589 Venetian description, the 1668 attestation of the name or Paul Lucas's 1704 drawing, and the digital Karnak project does not cover them either. |

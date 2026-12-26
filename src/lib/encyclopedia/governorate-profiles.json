@@ -2503,6 +2503,27 @@
     ],
     "vibes_note": "Editorial discovery tags, not measured facts.",
     "key_places": [
+  {
+    "place_id": "edfu",
+    "name": {
+      "en": "Temple of Edfu",
+      "ar": "معبد إدفو"
+    },
+    "coordinates": {
+      "lat": 24.97777778,
+      "lon": 32.87333333,
+      "source_url": "https://en.wikipedia.org/wiki/Edfu",
+      "precision_note": "Encyclopedia map point, not necessarily an entrance or routing destination."
+    },
+    "summary": {
+      "en": "The most completely preserved temple of the Ptolemaic period, built for Horus of Behdet over nearly two centuries.",
+      "ar": "أكمل معبد بطلمي محفوظ، اتبنى لحورس البهتيتي على مدى قرنين تقريباً.",
+      "sources": [
+        "https://egymonuments.gov.eg/en/monuments/temple-of-edfu",
+        "https://www.britannica.com/place/Idfu"
+      ]
+    }
+  },
       {
         "place_id": "philae",
         "name": {

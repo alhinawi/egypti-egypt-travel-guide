@@ -2437,5 +2437,21 @@
     },
     "url": "https://www.youtube.com/watch?v=62VPg94Qjt4",
     "source": "https://www.youtube.com/watch?v=62VPg94Qjt4"
+  },
+  {
+    "placeId": "edfu",
+    "provider": "Wikimedia Commons",
+    "kind": "archive",
+    "title": {
+      "ar": "أرشيف: الصرح الأول في صورة",
+      "en": "Archive: the first pylon in a photograph"
+    },
+    "scope": {
+      "ar": "صورة أرشيفية واحدة للصرح الأول، مش جولة مصورة للمعبد ومش بديل عن زيارة الموقع.",
+      "en": "A single archival photograph of the first pylon. It is not a walkthrough of the temple and not a substitute for the visit."
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Temple_Edfou_Egypte.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Temple_Edfou_Egypte.jpg",
+    "checkedAt": "2026-12-26"
   }
 ]
