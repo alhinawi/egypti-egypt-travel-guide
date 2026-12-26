@@ -73,5 +73,5 @@ test('the Arabic copy is clean of Latin, hyphen ranges, tatweel and foreign lett
 });
 
 test('reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-16');
+  assert.equal(a.reviewedAt,'2026-12-26');
 });
