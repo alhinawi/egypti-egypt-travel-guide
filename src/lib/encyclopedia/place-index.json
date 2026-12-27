@@ -1,1913 +1,1927 @@
 {
-  "giza-pyramids": {
-    "governorate": "giza",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [
-      "ancient-egypt"
-    ],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "grand-egyptian-museum": {
-    "governorate": "giza",
-    "vibes": [
-      "museum",
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "egyptian-museum": {
-    "governorate": "cairo",
-    "vibes": [
-      "museum",
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "khayyamiyya": {
-    "governorate": "cairo",
-    "vibes": [
-      "crafts",
-      "historic",
-      "shopping"
-    ],
-    "eras": [
-      "islamic"
-    ],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "wikalat-al-ghuri": {
-    "governorate": "cairo",
-    "vibes": [
-      "crafts",
-      "historic"
-    ],
-    "eras": [
-      "islamic"
-    ],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "qaitbay": {
-    "governorate": "alexandria",
-    "vibes": [
-      "historic",
-      "sea"
-    ],
-    "eras": [
-      "islamic"
-    ],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "bibliotheca": {
-    "governorate": "alexandria",
-    "vibes": [
-      "arts"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "montazah": {
-    "governorate": "alexandria",
-    "vibes": [
-      "gardens",
-      "relaxing"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "cavafy": {
-    "governorate": "alexandria",
-    "vibes": [
-      "arts"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "antoniadis": {
-    "governorate": "alexandria",
-    "vibes": [
-      "gardens",
-      "relaxing"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "menna-tt69": {
-    "governorate": "luxor",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [
-      "ancient-egypt"
-    ],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "karnak": {
-    "governorate": "luxor",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [
-      "ancient-egypt"
-    ],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "luxor-temple": {
-    "governorate": "luxor",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [
-      "ancient-egypt"
-    ],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "valley-kings": {
-    "governorate": "luxor",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [
-      "ancient-egypt"
-    ],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "hatshepsut": {
-    "governorate": "luxor",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [
-      "ancient-egypt"
-    ],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "luxor-museum": {
-    "governorate": "luxor",
-    "vibes": [
-      "museum",
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "philae": {
-    "governorate": "aswan",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [
-      "ancient-egypt"
-    ],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "elephantine": {
-    "governorate": "aswan",
-    "vibes": [
-      "nature",
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "nubian-museum": {
-    "governorate": "aswan",
-    "vibes": [
-      "museum",
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "unfinished-obelisk": {
-    "governorate": "aswan",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [
-      "ancient-egypt"
-    ],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "abu-simbel": {
-    "governorate": "aswan",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [
-      "ancient-egypt"
-    ],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "eel-garden": {
-    "governorate": "south-sinai",
-    "vibes": [
-      "sea",
-      "nature"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "lighthouse": {
-    "governorate": "south-sinai",
-    "vibes": [
-      "sea",
-      "nature"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "friday-market": {
-    "governorate": "south-sinai",
-    "vibes": [
-      "shopping",
-      "foodie",
-      "crafts",
-      "lively"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "existing cited place description",
-      "https://www.experienceegypt.eg/en/city/33/dahab"
-    ]
-  },
-  "blue-lagoon": {
-    "governorate": "south-sinai",
-    "vibes": [
-      "sea",
-      "nature",
-      "relaxing"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "dahab-mountains": {
-    "governorate": "south-sinai",
-    "vibes": [
-      "nature",
-      "adventure"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "giftun": {
-    "governorate": "red-sea",
-    "vibes": [
-      "sea",
-      "nature"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "hurghada-marina": {
-    "governorate": "red-sea",
-    "vibes": [
-      "sea",
-      "city",
-      "foodie",
-      "lively"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "existing cited place description",
-      "https://hurghada-marina.com/"
-    ]
-  },
-  "hurghada-museum": {
-    "governorate": "red-sea",
-    "vibes": [
-      "museum",
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "hurghada-markets": {
-    "governorate": "red-sea",
-    "vibes": [
-      "shopping"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "hurghada-desert": {
-    "governorate": "red-sea",
-    "vibes": [
-      "nature",
-      "adventure"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": "existing cited place description"
-  },
-  "khan-el-khalili": {
-    "governorate": "cairo",
-    "vibes": [
-      "historic",
-      "shopping",
-      "crafts",
-      "foodie",
-      "lively"
-    ],
-    "eras": [
-      "islamic"
-    ],
-    "classification": "editorial",
-    "source_basis": [
-      "https://www.cairo.gov.eg/en/tourism/tourism-destinations/cultural/khan-al-khalili/",
-      "https://www.lonelyplanet.com/points-of-interest/khan-el-khalili/406432",
-      "https://cairo.gov.eg/en/culture/cairo-history/modern-landmarks/cairo-s-famous-coffeehouses/"
-    ]
-  },
-  "cairo-citadel": {
-    "governorate": "cairo",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [
-      "islamic"
-    ],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Cairo_Citadel",
-      "https://www.experienceegypt.eg/en/city/1/cairo-giza"
-    ]
-  },
-  "mosque-of-ibn-tulun": {
-    "governorate": "cairo",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [
-      "islamic"
-    ],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
-      "https://www.experienceegypt.eg/en/city/1/cairo-giza"
-    ]
-  },
-  "saqqara": {
-    "governorate": "giza",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [
-      "ancient-egypt"
-    ],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Saqqara",
-      "https://www.experienceegypt.eg/en/city/1/cairo-giza"
-    ]
-  },
-  "dahshur": {
-    "governorate": "giza",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [
-      "ancient-egypt"
-    ],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Dahshur",
-      "https://www.experienceegypt.eg/en/city/1/cairo-giza"
-    ]
-  },
-  "bahariya-oasis": {
-    "governorate": "giza",
-    "vibes": [
-      "nature",
-      "adventure"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Bahariya_Oasis",
-      "https://www.experienceegypt.eg/en/city/1/cairo-giza"
-    ]
-  },
-  "catacombs-of-kom-el-shoqafa": {
-    "governorate": "alexandria",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa",
-      "https://www.experienceegypt.eg/en/city/27/alexandria"
-    ]
-  },
-  "kom-ombo-temple": {
-    "governorate": "aswan",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [
-      "ancient-egypt"
-    ],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo",
-      "https://www.experienceegypt.eg/en/city/9/aswan-abu-simbel"
-    ]
-  },
-  "hurghada": {
-    "governorate": "red-sea",
-    "vibes": [
-      "sea",
-      "relaxing"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Hurghada",
-      "https://www.experienceegypt.eg/en/region/13/the-red-sea"
-    ]
-  },
-  "el-gouna": {
-    "governorate": "red-sea",
-    "vibes": [
-      "sea",
-      "relaxing"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/El_Gouna",
-      "https://www.experienceegypt.eg/en/region/13/the-red-sea"
-    ]
-  },
-  "marsa-alam": {
-    "governorate": "red-sea",
-    "vibes": [
-      "sea",
-      "relaxing"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Marsa_Alam",
-      "https://www.experienceegypt.eg/en/region/13/the-red-sea"
-    ]
-  },
-  "wadi-el-gemal-national-park": {
-    "governorate": "red-sea",
-    "vibes": [
-      "nature",
-      "adventure"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park",
-      "https://www.experienceegypt.eg/en/region/13/the-red-sea"
-    ]
-  },
-  "ras-muhammad-national-park": {
-    "governorate": "south-sinai",
-    "vibes": [
-      "nature",
-      "adventure"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park",
-      "https://www.experienceegypt.eg/en/city/16/sharm-al-sheikh"
-    ]
-  },
-  "dahab": {
-    "governorate": "south-sinai",
-    "vibes": [
-      "sea",
-      "relaxing",
-      "foodie"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Dahab",
-      "https://www.experienceegypt.eg/en/city/16/sharm-al-sheikh",
-      "https://www.experienceegypt.eg/en/city/33/dahab"
-    ]
-  },
-  "saint-catherine-s-monastery": {
-    "governorate": "south-sinai",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery",
-      "https://www.experienceegypt.eg/en/city/16/sharm-al-sheikh"
-    ]
-  },
-  "mount-sinai": {
-    "governorate": "south-sinai",
-    "vibes": [
-      "nature",
-      "adventure"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Mount_Sinai",
-      "https://www.experienceegypt.eg/en/city/16/sharm-al-sheikh"
-    ]
-  },
-  "al-muizz-street": {
-    "governorate": "cairo",
-    "vibes": [
-      "historic",
-      "shopping",
-      "crafts"
-    ],
-    "eras": [
-      "islamic"
-    ],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/archaeological-sites/al-muizz-street/"
-    ]
-  },
-  "qalawun-complex": {
-    "governorate": "cairo",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [
-      "islamic"
-    ],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Qalawun_complex"
-    ]
-  },
-  "sultan-barquq-complex": {
-    "governorate": "cairo",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [
-      "islamic"
-    ],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/monuments/madrasa-and-khanaqah-of-sultan-al-zahir-barquq"
-    ]
-  },
-  "al-aqmar-mosque": {
-    "governorate": "cairo",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [
-      "islamic"
-    ],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/monuments/al-aqmar-mosque"
-    ]
-  },
-  "bayt-al-suhaymi": {
-    "governorate": "cairo",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [
-      "islamic"
-    ],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/monuments/bayt-al-suhaymi-house-of-suhaymi"
-    ]
-  },
-  "bab-al-futuh": {
-    "governorate": "cairo",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [
-      "islamic"
-    ],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/"
-    ]
-  },
-  "bab-al-nasr": {
-    "governorate": "cairo",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [
-      "islamic"
-    ],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/monuments/bab-al-nasr"
-    ]
-  },
-  "bab-zuweila": {
-    "governorate": "cairo",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [
-      "islamic"
-    ],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/monuments/bab-zuwayla/"
-    ]
-  },
-  "banha": {
-    "governorate": "qalyubia",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Banha",
-      "https://sis.gov.eg/en/egypt/system-of-government/executive-authority/qalyubia/"
-    ]
-  },
-  "el-qanater-el-khayreya": {
-    "governorate": "qalyubia",
-    "vibes": [
-      "city",
-      "gardens",
-      "relaxing"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/El_Qanater_El_Khayreya",
-      "https://sis.gov.eg/en/egypt/system-of-government/executive-authority/qalyubia/",
-      "https://www.mwri.gov.eg/?p=12228"
-    ]
-  },
-  "damietta": {
-    "governorate": "damietta",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Damietta",
-      "https://sis.gov.eg/Story/26537"
-    ]
-  },
-  "ras-el-barr": {
-    "governorate": "damietta",
-    "vibes": [
-      "sea",
-      "relaxing"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Ras_el-Barr",
-      "https://sis.gov.eg/Story/26537"
-    ]
-  },
-  "amr-ibn-al-as-mosque-damietta": {
-    "governorate": "damietta",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Amr_ibn_al-As_Mosque_(Damietta)",
-      "https://sis.gov.eg/Story/26537"
-    ]
-  },
-  "mansoura-egypt": {
-    "governorate": "dakahlia",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Mansoura,_Egypt",
-      "https://www.sis.gov.eg/Story/68563/Dakahlia-Governorate"
-    ]
-  },
-  "zagazig": {
-    "governorate": "sharqia",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Zagazig",
-      "https://www.sis.gov.eg/Story/68564?lang=en-us"
-    ]
-  },
-  "bubastis": {
-    "governorate": "sharqia",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Bubastis",
-      "https://www.sis.gov.eg/Story/68564?lang=en-us"
-    ]
-  },
-  "tanis": {
-    "governorate": "sharqia",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Tanis",
-      "https://www.sis.gov.eg/Story/68564?lang=en-us"
-    ]
-  },
-  "bilbeis": {
-    "governorate": "sharqia",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Bilbeis",
-      "https://www.sis.gov.eg/Story/68564?lang=en-us"
-    ]
-  },
-  "tanta": {
-    "governorate": "gharbia",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Tanta",
-      "https://sis.gov.eg/Story/181712/Gharbia-Governorate?lang=en-us"
-    ]
-  },
-  "el-mahalla-el-kubra": {
-    "governorate": "gharbia",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/El_Mahalla_El_Kubra",
-      "https://sis.gov.eg/Story/181712/Gharbia-Governorate?lang=en-us"
-    ]
-  },
-  "ahmad-al-badawi-mosque": {
-    "governorate": "gharbia",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Ahmad_al-Badawi_Mosque",
-      "https://sis.gov.eg/Story/181712/Gharbia-Governorate?lang=en-us"
-    ]
-  },
-  "samannud": {
-    "governorate": "gharbia",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Samannud",
-      "https://sis.gov.eg/Story/181712/Gharbia-Governorate?lang=en-us"
-    ]
-  },
-  "shibin-el-kom": {
-    "governorate": "monufia",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Shibin_El_Kom",
-      "https://sis.gov.eg/Story/180527/Menofia-Governorate?lang=en-us"
-    ]
-  },
-  "menouf": {
-    "governorate": "monufia",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Menouf",
-      "https://sis.gov.eg/Story/180527/Menofia-Governorate?lang=en-us"
-    ]
-  },
-  "buto": {
-    "governorate": "kafr-el-sheikh",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Buto",
-      "https://sis.gov.eg/Story/180185/Kafr-El-Sheikh-Governorate?lang=en-us"
-    ]
-  },
-  "lake-burullus": {
-    "governorate": "kafr-el-sheikh",
-    "vibes": [
-      "nature"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Lake_Burullus",
-      "https://sis.gov.eg/Story/180185/Kafr-El-Sheikh-Governorate?lang=en-us"
-    ]
-  },
-  "fuwwah": {
-    "governorate": "kafr-el-sheikh",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Fuwwah",
-      "https://sis.gov.eg/Story/180185/Kafr-El-Sheikh-Governorate?lang=en-us"
-    ]
-  },
-  "rosetta": {
-    "governorate": "beheira",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Rosetta",
-      "https://www.sis.gov.eg/Story/170578/Beheira-Governorate?lang=en-us"
-    ]
-  },
-  "wadi-el-natrun": {
-    "governorate": "beheira",
-    "vibes": [
-      "nature"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Wadi_El_Natrun",
-      "https://www.sis.gov.eg/Story/170578/Beheira-Governorate?lang=en-us"
-    ]
-  },
-  "damanhur": {
-    "governorate": "beheira",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Damanhur",
-      "https://www.sis.gov.eg/Story/170578/Beheira-Governorate?lang=en-us"
-    ]
-  },
-  "monastery-of-saint-macarius-the-great": {
-    "governorate": "beheira",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great",
-      "https://www.sis.gov.eg/Story/170578/Beheira-Governorate?lang=en-us"
-    ]
-  },
-  "port-said-lighthouse": {
-    "governorate": "port-said",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Port_Said_Lighthouse",
-      "https://sis.gov.eg/Story/68561/Port-Said-Governorate?lang=en-us"
-    ]
-  },
-  "port-fuad": {
-    "governorate": "port-said",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Port_Fuad",
-      "https://sis.gov.eg/Story/68561/Port-Said-Governorate?lang=en-us"
-    ]
-  },
-  "port-said": {
-    "governorate": "port-said",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Port_Said",
-      "https://sis.gov.eg/Story/68561/Port-Said-Governorate?lang=en-us"
-    ]
-  },
-  "suez": {
-    "governorate": "suez",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Suez",
-      "https://www.sis.gov.eg/Story/168167/Suez-Governorate?lang=en-us"
-    ]
-  },
-  "ain-sokhna": {
-    "governorate": "suez",
-    "vibes": [
-      "sea",
-      "relaxing"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Ain_Sokhna",
-      "https://www.sis.gov.eg/Story/168167/Suez-Governorate?lang=en-us"
-    ]
-  },
-  "suez-port": {
-    "governorate": "suez",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Suez_Port",
-      "https://www.sis.gov.eg/Story/168167/Suez-Governorate?lang=en-us"
-    ]
-  },
-  "ismailia": {
-    "governorate": "ismailia",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Ismailia",
-      "https://www.sis.gov.eg/Story/172210/Ismailia-Governorate?lang=en-us"
-    ]
-  },
-  "lake-timsah": {
-    "governorate": "ismailia",
-    "vibes": [
-      "nature"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Lake_Timsah",
-      "https://www.sis.gov.eg/Story/172210/Ismailia-Governorate?lang=en-us"
-    ]
-  },
-  "great-bitter-lake": {
-    "governorate": "ismailia",
-    "vibes": [
-      "nature"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Great_Bitter_Lake",
-      "https://www.sis.gov.eg/Story/172210/Ismailia-Governorate?lang=en-us"
-    ]
-  },
-  "arish": {
-    "governorate": "north-sinai",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Arish",
-      "https://www.sis.gov.eg/Story/171927/North-Sinai?lang=en"
-    ]
-  },
-  "lake-bardawil": {
-    "governorate": "north-sinai",
-    "vibes": [
-      "nature"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Lake_Bardawil",
-      "https://www.sis.gov.eg/Story/171927/North-Sinai?lang=en"
-    ]
-  },
-  "wadi-al-hitan": {
-    "governorate": "fayoum",
-    "vibes": [
-      "nature"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Wadi_al_Hitan",
-      "https://www.sis.gov.eg/Story/68572"
-    ]
-  },
-  "wadi-el-rayan": {
-    "governorate": "fayoum",
-    "vibes": [
-      "nature"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Wadi_El_Rayan",
-      "https://www.sis.gov.eg/Story/68572"
-    ]
-  },
-  "meidum": {
-    "governorate": "beni-suef",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Meidum",
-      "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/beni-suef/"
-    ]
-  },
-  "beni-suef": {
-    "governorate": "beni-suef",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Beni_Suef",
-      "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/beni-suef/"
-    ]
-  },
-  "sannur-cave": {
-    "governorate": "beni-suef",
-    "vibes": [
-      "nature"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Sannur_Cave",
-      "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/beni-suef/"
-    ]
-  },
-  "beni-hasan": {
-    "governorate": "minya",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Beni_Hasan",
-      "https://tourism.minya.gov.eg/about-us"
-    ]
-  },
-  "amarna": {
-    "governorate": "minya",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Amarna",
-      "https://tourism.minya.gov.eg/about-us"
-    ]
-  },
-  "hermopolis": {
-    "governorate": "minya",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Hermopolis",
-      "https://tourism.minya.gov.eg/about-us"
-    ]
-  },
-  "asyut": {
-    "governorate": "asyut",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Asyut",
-      "https://www.sis.gov.eg/Story/180455/Assiut-Governorate?lang=en-us"
-    ]
-  },
-  "deir-el-muharraq": {
-    "governorate": "asyut",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Deir_el-Muharraq",
-      "https://www.sis.gov.eg/Story/180455/Assiut-Governorate?lang=en-us"
-    ]
-  },
-  "abydos-egypt": {
-    "governorate": "sohag",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Abydos,_Egypt",
-      "https://www.sis.gov.eg/Story/68574/Sohag-Governorate"
-    ]
-  },
-  "white-monastery": {
-    "governorate": "sohag",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/White_Monastery",
-      "https://www.sis.gov.eg/Story/68574/Sohag-Governorate"
-    ]
-  },
-  "red-monastery": {
-    "governorate": "sohag",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Red_Monastery",
-      "https://www.sis.gov.eg/Story/68574/Sohag-Governorate"
-    ]
-  },
-  "dendera-temple-complex": {
-    "governorate": "qena",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Dendera_temple_complex",
-      "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us"
-    ]
-  },
-  "qena": {
-    "governorate": "qena",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Qena",
-      "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us"
-    ]
-  },
-  "qift": {
-    "governorate": "qena",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Qift",
-      "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us"
-    ]
-  },
-  "qus": {
-    "governorate": "qena",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Qus",
-      "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us"
-    ]
-  },
-  "kharga-oasis": {
-    "governorate": "new-valley",
-    "vibes": [
-      "nature"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Kharga_Oasis",
-      "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/"
-    ]
-  },
-  "dakhla-oasis": {
-    "governorate": "new-valley",
-    "vibes": [
-      "nature"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Dakhla_Oasis",
-      "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/"
-    ]
-  },
-  "white-desert-national-park": {
-    "governorate": "new-valley",
-    "vibes": [
-      "nature"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/White_Desert_National_Park",
-      "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/"
-    ]
-  },
-  "siwa-oasis": {
-    "governorate": "matrouh",
-    "vibes": [
-      "nature"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Siwa_Oasis",
-      "https://www.sis.gov.eg/Story/1145/Siwa?lang=en-us"
-    ]
-  },
-  "el-alamein": {
-    "governorate": "matrouh",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/El_Alamein",
-      "https://www.sis.gov.eg/Story/1145/Siwa?lang=en-us"
-    ]
-  },
-  "marsa-matrouh": {
-    "governorate": "matrouh",
-    "vibes": [
-      "sea",
-      "relaxing"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Marsa_Matrouh",
-      "https://www.sis.gov.eg/Story/1145/Siwa?lang=en-us"
-    ]
-  },
-  "coptic-museum": {
-    "governorate": "cairo",
-    "vibes": [
-      "historic",
-      "museum",
-      "arts"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/museums/the-coptic-museum",
-      "https://en.wikipedia.org/wiki/Coptic_Museum",
-      "https://egymonuments.gov.eg/en/museums/the-coptic-museum"
-    ]
-  },
-  "hanging-church": {
-    "governorate": "cairo",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/monuments/the-hanging-church",
-      "https://en.wikipedia.org/wiki/Hanging_Church"
-    ]
-  },
-  "ben-ezra-synagogue": {
-    "governorate": "cairo",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/monuments/ben-ezra-synagogue",
-      "https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue"
-    ]
-  },
-  "abu-serga-church": {
-    "governorate": "cairo",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/monuments/church-of-saint-sergius-and-bacchus",
-      "https://en.wikipedia.org/wiki/Saints_Sergius_and_Bacchus_Church"
-    ]
-  },
-  "amr-ibn-al-as-mosque": {
-    "governorate": "cairo",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/monuments/the-mosque-of-amr-ibn-al-as",
-      "https://en.wikipedia.org/wiki/Amr_ibn_al-As_Mosque"
-    ]
-  },
-  "national-museum-egyptian-civilization": {
-    "governorate": "cairo",
-    "vibes": [
-      "historic",
-      "museum"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://nmec.gov.eg/main-gallery/",
-      "https://nmec.gov.eg/mummies-hall/",
-      "https://nmec.gov.eg/",
-      "https://en.wikipedia.org/wiki/National_Museum_of_Egyptian_Civilization",
-      "https://nmec.gov.eg/main-gallery/"
-    ]
-  },
-  "rhoda-nilometer": {
-    "governorate": "cairo",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer",
-      "https://www.wikidata.org/wiki/Q1992209"
-    ]
-  },
-  "manial-palace": {
-    "governorate": "cairo",
-    "vibes": [
-      "historic",
-      "museum",
-      "arts"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/museums/manial-palace-museum/",
-      "https://en.wikipedia.org/wiki/Manial_Palace_and_Museum",
-      "https://egymonuments.gov.eg/en/museums/manial-palace-museum/"
-    ]
-  },
-  "muhammad-ali-mosque": {
-    "governorate": "cairo",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/monuments/muhammad-ali-mosque/",
-      "https://egymonuments.gov.eg/en/archaeological-sites/cairo-citadel/",
-      "https://en.wikipedia.org/wiki/Muhammad_Ali_Mosque"
-    ]
-  },
-  "sultan-hassan-mosque": {
-    "governorate": "cairo",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/monuments/mosque-and-madrasa-of-sultan-hasan/",
-      "https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan"
-    ]
-  },
-  "al-rifai-mosque": {
-    "governorate": "cairo",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/monuments/al-rifa-i-mosque/",
-      "https://en.wikipedia.org/wiki/Al-Rifa%27i_Mosque"
-    ]
-  },
-  "al-azhar-mosque": {
-    "governorate": "cairo",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://www.cairo.gov.eg/en/culture/cairo-history/mosques-and-churches/cairo-mosques/",
-      "https://en.wikipedia.org/wiki/Al-Azhar_Mosque"
-    ]
-  },
-  "al-hussein-mosque": {
-    "governorate": "cairo",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://www.cairo.gov.eg/en/culture/cairo-history/mosques-and-churches/cairo-mosques/",
-      "https://en.wikipedia.org/wiki/Al-Hussein_Mosque"
-    ]
-  },
-  "abdeen-palace": {
-    "governorate": "cairo",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://www.presidency.eg/en/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86/",
-      "https://en.wikipedia.org/wiki/Abdeen_Palace"
-    ]
-  },
-  "cairo-tower": {
-    "governorate": "cairo",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://www.cairo.gov.eg/en/culture/cairo-history/modern-landmarks/cairo-tower/",
-      "https://en.wikipedia.org/wiki/Cairo_Tower"
-    ]
-  },
-  "al-azhar-park": {
-    "governorate": "cairo",
-    "vibes": [
-      "relaxing",
-      "nature",
-      "gardens",
-      "foodie"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://azharpark.com/",
-      "https://en.wikipedia.org/wiki/Al-Azhar_Park",
-      "https://azharpark.com/"
-    ]
-  },
-  "wadi-degla": {
-    "governorate": "cairo",
-    "vibes": [
-      "nature",
-      "adventure"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://cairo.gov.eg/en/tourism/tourism-destinations/nature-reserves/",
-      "https://www.natureegypt.org/what-we-do/massage/wadi-degla-virtual-museum"
-    ]
-  },
-  "baron-empain-palace": {
-    "governorate": "cairo",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/monuments/baron-empain-palace",
-      "https://en.wikipedia.org/wiki/Baron_Empain_Palace"
-    ]
-  },
-  "museum-islamic-art": {
-    "governorate": "cairo",
-    "vibes": [
-      "museum",
-      "historic",
-      "arts"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/museums/museum-of-islamic-art/",
-      "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art,_Cairo",
-      "https://egymonuments.gov.eg/en/museums/museum-of-islamic-art/"
-    ]
-  },
-  "gayer-anderson-museum": {
-    "governorate": "cairo",
-    "vibes": [
-      "museum",
-      "historic",
-      "arts"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/museums/gayer-anderson-museum/",
-      "https://en.wikipedia.org/wiki/Gayer-Anderson_Museum",
-      "https://egymonuments.gov.eg/en/museums/gayer-anderson-museum/"
-    ]
-  },
-  "petrified-forest-cairo": {
-    "governorate": "cairo",
-    "vibes": [
-      "nature"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://cairo.gov.eg/en/tourism/tourism-destinations/nature-reserves/"
-    ]
-  },
-  "great-pyramid-khufu": {
-    "governorate": "giza",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/monuments/the-great-pyramid/",
-      "https://egymonuments.gov.eg/archaeological-sites/giza-plateau/",
-      "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
-    ]
-  },
-  "khafre-pyramid": {
-    "governorate": "giza",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/monuments/pyramid-complex-of-khafre-khefren/",
-      "https://egymonuments.gov.eg/archaeological-sites/giza-plateau/",
-      "https://en.wikipedia.org/wiki/Pyramid_of_Khafre"
-    ]
-  },
-  "bent-pyramid": {
-    "governorate": "giza",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/monuments/the-bent-pyramid/",
-      "https://egymonuments.gov.eg/en/archaeological-sites/dahshur/",
-      "https://en.wikipedia.org/wiki/Bent_Pyramid"
-    ]
-  },
-  "red-pyramid": {
-    "governorate": "giza",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/monuments/the-red-pyramid/",
-      "https://egymonuments.gov.eg/en/archaeological-sites/dahshur/",
-      "https://en.wikipedia.org/wiki/Red_Pyramid"
-    ]
-  },
-  "djoser-step-pyramid": {
-    "governorate": "giza",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/monuments/the-step-pyramid-complex-of-djoser/",
-      "https://egymonuments.gov.eg/archaeological-sites/saqqara/",
-      "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
-    ]
-  },
-  "menkaure-pyramid": {
-    "governorate": "giza",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/monuments/pyramid-complex-of-menkaure/",
-      "https://egymonuments.gov.eg/archaeological-sites/giza-plateau/",
-      "https://en.wikipedia.org/wiki/Pyramid_of_Menkaure"
-    ]
-  },
-  "great-sphinx": {
-    "governorate": "giza",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/monuments/the-great-sphinx/",
-      "https://egymonuments.gov.eg/archaeological-sites/giza-plateau/",
-      "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza"
-    ]
-  },
-  "serapeum-saqqara": {
-    "governorate": "giza",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/monuments/serapeum/",
-      "https://egymonuments.gov.eg/archaeological-sites/saqqara/",
-      "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
-    ]
-  },
-  "memphis-mit-rahina": {
-    "governorate": "giza",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/world-heritage/memphis-and-its-necropolis/",
-      "https://en.wikipedia.org/wiki/Memphis%2C_Egypt",
-      "https://en.wikipedia.org/wiki/Memphis,_Egypt"
-    ]
-  },
-  "shubra-el-kheima": {
-    "governorate": "qalyubia",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Shubra_El_Kheima",
-      "https://sis.gov.eg/en/egypt/system-of-government/executive-authority/qalyubia/"
-    ]
-  },
-  "hawara": {
-    "governorate": "fayoum",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Hawara",
-      "https://www.sis.gov.eg/Story/68572"
-    ]
-  },
-  "lake-manzala": {
-    "governorate": "dakahlia",
-    "vibes": [
-      "nature"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Lake_Manzala",
-      "https://www.sis.gov.eg/Story/68563/Dakahlia-Governorate"
-    ]
-  },
-  "meir-egypt": {
-    "governorate": "asyut",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Meir,_Egypt",
-      "https://www.sis.gov.eg/Story/180455/Assiut-Governorate?lang=en-us"
-    ]
-  },
-  "tuna-el-gebel": {
-    "governorate": "minya",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Tuna_el-Gebel",
-      "https://tourism.minya.gov.eg/about-us"
-    ]
-  },
-  "talkha": {
-    "governorate": "dakahlia",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Talkha",
-      "https://www.sis.gov.eg/Story/68563/Dakahlia-Governorate"
-    ]
-  },
-  "baltim": {
-    "governorate": "kafr-el-sheikh",
-    "vibes": [
-      "sea"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Baltim",
-      "https://sis.gov.eg/Story/180185/Kafr-El-Sheikh-Governorate?lang=en-us"
-    ]
-  },
-  "faiyum-oasis": {
-    "governorate": "fayoum",
-    "vibes": [
-      "nature"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Faiyum_Oasis",
-      "https://www.sis.gov.eg/Story/68572"
-    ]
-  },
-  "heracleopolis-magna": {
-    "governorate": "beni-suef",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Heracleopolis_Magna",
-      "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/beni-suef/"
-    ]
-  },
-  "akhmim": {
-    "governorate": "sohag",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Akhmim",
-      "https://www.sis.gov.eg/Story/68574/Sohag-Governorate"
-    ]
-  },
-  "ezbet-el-borg": {
-    "governorate": "damietta",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Ezbet_El_Borg",
-      "https://sis.gov.eg/Story/26537"
-    ]
-  },
-  "farafra-egypt": {
-    "governorate": "new-valley",
-    "vibes": [
-      "city"
-    ],
-    "eras": [],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Farafra,_Egypt",
-      "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/"
-    ]
-  },
-  "edfu": {
-    "governorate": "aswan",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [
-      "ancient-egypt"
-    ],
-    "classification": "editorial",
-    "source_basis": [
-      "https://egymonuments.gov.eg/en/monuments/temple-of-edfu",
-      "https://www.britannica.com/place/Idfu"
-    ]
-  },
-  "esna": {
-    "governorate": "qena",
-    "vibes": [
-      "historic"
-    ],
-    "eras": [
-      "ancient-egypt"
-    ],
-    "classification": "editorial",
-    "source_basis": [
-      "https://en.wikipedia.org/wiki/Temple_of_Esna",
-      "https://escholarship.org/uc/item/6k78t4w9"
-    ]
-  }
+ "giza-pyramids": {
+  "governorate": "giza",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [
+   "ancient-egypt"
+  ],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "grand-egyptian-museum": {
+  "governorate": "giza",
+  "vibes": [
+   "museum",
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "egyptian-museum": {
+  "governorate": "cairo",
+  "vibes": [
+   "museum",
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "khayyamiyya": {
+  "governorate": "cairo",
+  "vibes": [
+   "crafts",
+   "historic",
+   "shopping"
+  ],
+  "eras": [
+   "islamic"
+  ],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "wikalat-al-ghuri": {
+  "governorate": "cairo",
+  "vibes": [
+   "crafts",
+   "historic"
+  ],
+  "eras": [
+   "islamic"
+  ],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "qaitbay": {
+  "governorate": "alexandria",
+  "vibes": [
+   "historic",
+   "sea"
+  ],
+  "eras": [
+   "islamic"
+  ],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "bibliotheca": {
+  "governorate": "alexandria",
+  "vibes": [
+   "arts"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "montazah": {
+  "governorate": "alexandria",
+  "vibes": [
+   "gardens",
+   "relaxing"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "cavafy": {
+  "governorate": "alexandria",
+  "vibes": [
+   "arts"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "antoniadis": {
+  "governorate": "alexandria",
+  "vibes": [
+   "gardens",
+   "relaxing"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "menna-tt69": {
+  "governorate": "luxor",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [
+   "ancient-egypt"
+  ],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "karnak": {
+  "governorate": "luxor",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [
+   "ancient-egypt"
+  ],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "luxor-temple": {
+  "governorate": "luxor",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [
+   "ancient-egypt"
+  ],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "valley-kings": {
+  "governorate": "luxor",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [
+   "ancient-egypt"
+  ],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "hatshepsut": {
+  "governorate": "luxor",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [
+   "ancient-egypt"
+  ],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "luxor-museum": {
+  "governorate": "luxor",
+  "vibes": [
+   "museum",
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "philae": {
+  "governorate": "aswan",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [
+   "ancient-egypt"
+  ],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "elephantine": {
+  "governorate": "aswan",
+  "vibes": [
+   "nature",
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "nubian-museum": {
+  "governorate": "aswan",
+  "vibes": [
+   "museum",
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "unfinished-obelisk": {
+  "governorate": "aswan",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [
+   "ancient-egypt"
+  ],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "abu-simbel": {
+  "governorate": "aswan",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [
+   "ancient-egypt"
+  ],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "eel-garden": {
+  "governorate": "south-sinai",
+  "vibes": [
+   "sea",
+   "nature"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "lighthouse": {
+  "governorate": "south-sinai",
+  "vibes": [
+   "sea",
+   "nature"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "friday-market": {
+  "governorate": "south-sinai",
+  "vibes": [
+   "shopping",
+   "foodie",
+   "crafts",
+   "lively"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "existing cited place description",
+   "https://www.experienceegypt.eg/en/city/33/dahab"
+  ]
+ },
+ "blue-lagoon": {
+  "governorate": "south-sinai",
+  "vibes": [
+   "sea",
+   "nature",
+   "relaxing"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "dahab-mountains": {
+  "governorate": "south-sinai",
+  "vibes": [
+   "nature",
+   "adventure"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "giftun": {
+  "governorate": "red-sea",
+  "vibes": [
+   "sea",
+   "nature"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "hurghada-marina": {
+  "governorate": "red-sea",
+  "vibes": [
+   "sea",
+   "city",
+   "foodie",
+   "lively"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "existing cited place description",
+   "https://hurghada-marina.com/"
+  ]
+ },
+ "hurghada-museum": {
+  "governorate": "red-sea",
+  "vibes": [
+   "museum",
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "hurghada-markets": {
+  "governorate": "red-sea",
+  "vibes": [
+   "shopping"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "hurghada-desert": {
+  "governorate": "red-sea",
+  "vibes": [
+   "nature",
+   "adventure"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": "existing cited place description"
+ },
+ "khan-el-khalili": {
+  "governorate": "cairo",
+  "vibes": [
+   "historic",
+   "shopping",
+   "crafts",
+   "foodie",
+   "lively"
+  ],
+  "eras": [
+   "islamic"
+  ],
+  "classification": "editorial",
+  "source_basis": [
+   "https://www.cairo.gov.eg/en/tourism/tourism-destinations/cultural/khan-al-khalili/",
+   "https://www.lonelyplanet.com/points-of-interest/khan-el-khalili/406432",
+   "https://cairo.gov.eg/en/culture/cairo-history/modern-landmarks/cairo-s-famous-coffeehouses/"
+  ]
+ },
+ "cairo-citadel": {
+  "governorate": "cairo",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [
+   "islamic"
+  ],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Cairo_Citadel",
+   "https://www.experienceegypt.eg/en/city/1/cairo-giza"
+  ]
+ },
+ "mosque-of-ibn-tulun": {
+  "governorate": "cairo",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [
+   "islamic"
+  ],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
+   "https://www.experienceegypt.eg/en/city/1/cairo-giza"
+  ]
+ },
+ "saqqara": {
+  "governorate": "giza",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [
+   "ancient-egypt"
+  ],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Saqqara",
+   "https://www.experienceegypt.eg/en/city/1/cairo-giza"
+  ]
+ },
+ "dahshur": {
+  "governorate": "giza",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [
+   "ancient-egypt"
+  ],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Dahshur",
+   "https://www.experienceegypt.eg/en/city/1/cairo-giza"
+  ]
+ },
+ "bahariya-oasis": {
+  "governorate": "giza",
+  "vibes": [
+   "nature",
+   "adventure"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Bahariya_Oasis",
+   "https://www.experienceegypt.eg/en/city/1/cairo-giza"
+  ]
+ },
+ "catacombs-of-kom-el-shoqafa": {
+  "governorate": "alexandria",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa",
+   "https://www.experienceegypt.eg/en/city/27/alexandria"
+  ]
+ },
+ "kom-ombo-temple": {
+  "governorate": "aswan",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [
+   "ancient-egypt"
+  ],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo",
+   "https://www.experienceegypt.eg/en/city/9/aswan-abu-simbel"
+  ]
+ },
+ "hurghada": {
+  "governorate": "red-sea",
+  "vibes": [
+   "sea",
+   "relaxing"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Hurghada",
+   "https://www.experienceegypt.eg/en/region/13/the-red-sea"
+  ]
+ },
+ "el-gouna": {
+  "governorate": "red-sea",
+  "vibes": [
+   "sea",
+   "relaxing"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/El_Gouna",
+   "https://www.experienceegypt.eg/en/region/13/the-red-sea"
+  ]
+ },
+ "marsa-alam": {
+  "governorate": "red-sea",
+  "vibes": [
+   "sea",
+   "relaxing"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Marsa_Alam",
+   "https://www.experienceegypt.eg/en/region/13/the-red-sea"
+  ]
+ },
+ "wadi-el-gemal-national-park": {
+  "governorate": "red-sea",
+  "vibes": [
+   "nature",
+   "adventure"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park",
+   "https://www.experienceegypt.eg/en/region/13/the-red-sea"
+  ]
+ },
+ "ras-muhammad-national-park": {
+  "governorate": "south-sinai",
+  "vibes": [
+   "nature",
+   "adventure"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park",
+   "https://www.experienceegypt.eg/en/city/16/sharm-al-sheikh"
+  ]
+ },
+ "dahab": {
+  "governorate": "south-sinai",
+  "vibes": [
+   "sea",
+   "relaxing",
+   "foodie"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Dahab",
+   "https://www.experienceegypt.eg/en/city/16/sharm-al-sheikh",
+   "https://www.experienceegypt.eg/en/city/33/dahab"
+  ]
+ },
+ "saint-catherine-s-monastery": {
+  "governorate": "south-sinai",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery",
+   "https://www.experienceegypt.eg/en/city/16/sharm-al-sheikh"
+  ]
+ },
+ "mount-sinai": {
+  "governorate": "south-sinai",
+  "vibes": [
+   "nature",
+   "adventure"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Mount_Sinai",
+   "https://www.experienceegypt.eg/en/city/16/sharm-al-sheikh"
+  ]
+ },
+ "al-muizz-street": {
+  "governorate": "cairo",
+  "vibes": [
+   "historic",
+   "shopping",
+   "crafts"
+  ],
+  "eras": [
+   "islamic"
+  ],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/archaeological-sites/al-muizz-street/"
+  ]
+ },
+ "qalawun-complex": {
+  "governorate": "cairo",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [
+   "islamic"
+  ],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Qalawun_complex"
+  ]
+ },
+ "sultan-barquq-complex": {
+  "governorate": "cairo",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [
+   "islamic"
+  ],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/monuments/madrasa-and-khanaqah-of-sultan-al-zahir-barquq"
+  ]
+ },
+ "al-aqmar-mosque": {
+  "governorate": "cairo",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [
+   "islamic"
+  ],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/monuments/al-aqmar-mosque"
+  ]
+ },
+ "bayt-al-suhaymi": {
+  "governorate": "cairo",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [
+   "islamic"
+  ],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/monuments/bayt-al-suhaymi-house-of-suhaymi"
+  ]
+ },
+ "bab-al-futuh": {
+  "governorate": "cairo",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [
+   "islamic"
+  ],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/"
+  ]
+ },
+ "bab-al-nasr": {
+  "governorate": "cairo",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [
+   "islamic"
+  ],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/monuments/bab-al-nasr"
+  ]
+ },
+ "bab-zuweila": {
+  "governorate": "cairo",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [
+   "islamic"
+  ],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/monuments/bab-zuwayla/"
+  ]
+ },
+ "banha": {
+  "governorate": "qalyubia",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Banha",
+   "https://sis.gov.eg/en/egypt/system-of-government/executive-authority/qalyubia/"
+  ]
+ },
+ "el-qanater-el-khayreya": {
+  "governorate": "qalyubia",
+  "vibes": [
+   "city",
+   "gardens",
+   "relaxing"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/El_Qanater_El_Khayreya",
+   "https://sis.gov.eg/en/egypt/system-of-government/executive-authority/qalyubia/",
+   "https://www.mwri.gov.eg/?p=12228"
+  ]
+ },
+ "damietta": {
+  "governorate": "damietta",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Damietta",
+   "https://sis.gov.eg/Story/26537"
+  ]
+ },
+ "ras-el-barr": {
+  "governorate": "damietta",
+  "vibes": [
+   "sea",
+   "relaxing"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Ras_el-Barr",
+   "https://sis.gov.eg/Story/26537"
+  ]
+ },
+ "amr-ibn-al-as-mosque-damietta": {
+  "governorate": "damietta",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Amr_ibn_al-As_Mosque_(Damietta)",
+   "https://sis.gov.eg/Story/26537"
+  ]
+ },
+ "mansoura-egypt": {
+  "governorate": "dakahlia",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Mansoura,_Egypt",
+   "https://www.sis.gov.eg/Story/68563/Dakahlia-Governorate"
+  ]
+ },
+ "zagazig": {
+  "governorate": "sharqia",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Zagazig",
+   "https://www.sis.gov.eg/Story/68564?lang=en-us"
+  ]
+ },
+ "bubastis": {
+  "governorate": "sharqia",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Bubastis",
+   "https://www.sis.gov.eg/Story/68564?lang=en-us"
+  ]
+ },
+ "tanis": {
+  "governorate": "sharqia",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Tanis",
+   "https://www.sis.gov.eg/Story/68564?lang=en-us"
+  ]
+ },
+ "bilbeis": {
+  "governorate": "sharqia",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Bilbeis",
+   "https://www.sis.gov.eg/Story/68564?lang=en-us"
+  ]
+ },
+ "tanta": {
+  "governorate": "gharbia",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Tanta",
+   "https://sis.gov.eg/Story/181712/Gharbia-Governorate?lang=en-us"
+  ]
+ },
+ "el-mahalla-el-kubra": {
+  "governorate": "gharbia",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/El_Mahalla_El_Kubra",
+   "https://sis.gov.eg/Story/181712/Gharbia-Governorate?lang=en-us"
+  ]
+ },
+ "ahmad-al-badawi-mosque": {
+  "governorate": "gharbia",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Ahmad_al-Badawi_Mosque",
+   "https://sis.gov.eg/Story/181712/Gharbia-Governorate?lang=en-us"
+  ]
+ },
+ "samannud": {
+  "governorate": "gharbia",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Samannud",
+   "https://sis.gov.eg/Story/181712/Gharbia-Governorate?lang=en-us"
+  ]
+ },
+ "shibin-el-kom": {
+  "governorate": "monufia",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Shibin_El_Kom",
+   "https://sis.gov.eg/Story/180527/Menofia-Governorate?lang=en-us"
+  ]
+ },
+ "menouf": {
+  "governorate": "monufia",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Menouf",
+   "https://sis.gov.eg/Story/180527/Menofia-Governorate?lang=en-us"
+  ]
+ },
+ "buto": {
+  "governorate": "kafr-el-sheikh",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Buto",
+   "https://sis.gov.eg/Story/180185/Kafr-El-Sheikh-Governorate?lang=en-us"
+  ]
+ },
+ "lake-burullus": {
+  "governorate": "kafr-el-sheikh",
+  "vibes": [
+   "nature"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Lake_Burullus",
+   "https://sis.gov.eg/Story/180185/Kafr-El-Sheikh-Governorate?lang=en-us"
+  ]
+ },
+ "fuwwah": {
+  "governorate": "kafr-el-sheikh",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Fuwwah",
+   "https://sis.gov.eg/Story/180185/Kafr-El-Sheikh-Governorate?lang=en-us"
+  ]
+ },
+ "rosetta": {
+  "governorate": "beheira",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Rosetta",
+   "https://www.sis.gov.eg/Story/170578/Beheira-Governorate?lang=en-us"
+  ]
+ },
+ "wadi-el-natrun": {
+  "governorate": "beheira",
+  "vibes": [
+   "nature"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Wadi_El_Natrun",
+   "https://www.sis.gov.eg/Story/170578/Beheira-Governorate?lang=en-us"
+  ]
+ },
+ "damanhur": {
+  "governorate": "beheira",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Damanhur",
+   "https://www.sis.gov.eg/Story/170578/Beheira-Governorate?lang=en-us"
+  ]
+ },
+ "monastery-of-saint-macarius-the-great": {
+  "governorate": "beheira",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great",
+   "https://www.sis.gov.eg/Story/170578/Beheira-Governorate?lang=en-us"
+  ]
+ },
+ "port-said-lighthouse": {
+  "governorate": "port-said",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Port_Said_Lighthouse",
+   "https://sis.gov.eg/Story/68561/Port-Said-Governorate?lang=en-us"
+  ]
+ },
+ "port-fuad": {
+  "governorate": "port-said",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Port_Fuad",
+   "https://sis.gov.eg/Story/68561/Port-Said-Governorate?lang=en-us"
+  ]
+ },
+ "port-said": {
+  "governorate": "port-said",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Port_Said",
+   "https://sis.gov.eg/Story/68561/Port-Said-Governorate?lang=en-us"
+  ]
+ },
+ "suez": {
+  "governorate": "suez",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Suez",
+   "https://www.sis.gov.eg/Story/168167/Suez-Governorate?lang=en-us"
+  ]
+ },
+ "ain-sokhna": {
+  "governorate": "suez",
+  "vibes": [
+   "sea",
+   "relaxing"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Ain_Sokhna",
+   "https://www.sis.gov.eg/Story/168167/Suez-Governorate?lang=en-us"
+  ]
+ },
+ "suez-port": {
+  "governorate": "suez",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Suez_Port",
+   "https://www.sis.gov.eg/Story/168167/Suez-Governorate?lang=en-us"
+  ]
+ },
+ "ismailia": {
+  "governorate": "ismailia",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Ismailia",
+   "https://www.sis.gov.eg/Story/172210/Ismailia-Governorate?lang=en-us"
+  ]
+ },
+ "lake-timsah": {
+  "governorate": "ismailia",
+  "vibes": [
+   "nature"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Lake_Timsah",
+   "https://www.sis.gov.eg/Story/172210/Ismailia-Governorate?lang=en-us"
+  ]
+ },
+ "great-bitter-lake": {
+  "governorate": "ismailia",
+  "vibes": [
+   "nature"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Great_Bitter_Lake",
+   "https://www.sis.gov.eg/Story/172210/Ismailia-Governorate?lang=en-us"
+  ]
+ },
+ "arish": {
+  "governorate": "north-sinai",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Arish",
+   "https://www.sis.gov.eg/Story/171927/North-Sinai?lang=en"
+  ]
+ },
+ "lake-bardawil": {
+  "governorate": "north-sinai",
+  "vibes": [
+   "nature"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Lake_Bardawil",
+   "https://www.sis.gov.eg/Story/171927/North-Sinai?lang=en"
+  ]
+ },
+ "wadi-al-hitan": {
+  "governorate": "fayoum",
+  "vibes": [
+   "nature"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Wadi_al_Hitan",
+   "https://www.sis.gov.eg/Story/68572"
+  ]
+ },
+ "wadi-el-rayan": {
+  "governorate": "fayoum",
+  "vibes": [
+   "nature"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Wadi_El_Rayan",
+   "https://www.sis.gov.eg/Story/68572"
+  ]
+ },
+ "meidum": {
+  "governorate": "beni-suef",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Meidum",
+   "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/beni-suef/"
+  ]
+ },
+ "beni-suef": {
+  "governorate": "beni-suef",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Beni_Suef",
+   "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/beni-suef/"
+  ]
+ },
+ "sannur-cave": {
+  "governorate": "beni-suef",
+  "vibes": [
+   "nature"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Sannur_Cave",
+   "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/beni-suef/"
+  ]
+ },
+ "beni-hasan": {
+  "governorate": "minya",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Beni_Hasan",
+   "https://tourism.minya.gov.eg/about-us"
+  ]
+ },
+ "amarna": {
+  "governorate": "minya",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Amarna",
+   "https://tourism.minya.gov.eg/about-us"
+  ]
+ },
+ "hermopolis": {
+  "governorate": "minya",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Hermopolis",
+   "https://tourism.minya.gov.eg/about-us"
+  ]
+ },
+ "asyut": {
+  "governorate": "asyut",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Asyut",
+   "https://www.sis.gov.eg/Story/180455/Assiut-Governorate?lang=en-us"
+  ]
+ },
+ "deir-el-muharraq": {
+  "governorate": "asyut",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Deir_el-Muharraq",
+   "https://www.sis.gov.eg/Story/180455/Assiut-Governorate?lang=en-us"
+  ]
+ },
+ "abydos-egypt": {
+  "governorate": "sohag",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Abydos,_Egypt",
+   "https://www.sis.gov.eg/Story/68574/Sohag-Governorate"
+  ]
+ },
+ "white-monastery": {
+  "governorate": "sohag",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/White_Monastery",
+   "https://www.sis.gov.eg/Story/68574/Sohag-Governorate"
+  ]
+ },
+ "red-monastery": {
+  "governorate": "sohag",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Red_Monastery",
+   "https://www.sis.gov.eg/Story/68574/Sohag-Governorate"
+  ]
+ },
+ "dendera-temple-complex": {
+  "governorate": "qena",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Dendera_temple_complex",
+   "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us"
+  ]
+ },
+ "qena": {
+  "governorate": "qena",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Qena",
+   "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us"
+  ]
+ },
+ "qift": {
+  "governorate": "qena",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Qift",
+   "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us"
+  ]
+ },
+ "qus": {
+  "governorate": "qena",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Qus",
+   "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us"
+  ]
+ },
+ "kharga-oasis": {
+  "governorate": "new-valley",
+  "vibes": [
+   "nature"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Kharga_Oasis",
+   "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/"
+  ]
+ },
+ "dakhla-oasis": {
+  "governorate": "new-valley",
+  "vibes": [
+   "nature"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Dakhla_Oasis",
+   "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/"
+  ]
+ },
+ "white-desert-national-park": {
+  "governorate": "new-valley",
+  "vibes": [
+   "nature"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/White_Desert_National_Park",
+   "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/"
+  ]
+ },
+ "siwa-oasis": {
+  "governorate": "matrouh",
+  "vibes": [
+   "nature"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Siwa_Oasis",
+   "https://www.sis.gov.eg/Story/1145/Siwa?lang=en-us"
+  ]
+ },
+ "el-alamein": {
+  "governorate": "matrouh",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/El_Alamein",
+   "https://www.sis.gov.eg/Story/1145/Siwa?lang=en-us"
+  ]
+ },
+ "marsa-matrouh": {
+  "governorate": "matrouh",
+  "vibes": [
+   "sea",
+   "relaxing"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Marsa_Matrouh",
+   "https://www.sis.gov.eg/Story/1145/Siwa?lang=en-us"
+  ]
+ },
+ "coptic-museum": {
+  "governorate": "cairo",
+  "vibes": [
+   "historic",
+   "museum",
+   "arts"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/museums/the-coptic-museum",
+   "https://en.wikipedia.org/wiki/Coptic_Museum",
+   "https://egymonuments.gov.eg/en/museums/the-coptic-museum"
+  ]
+ },
+ "hanging-church": {
+  "governorate": "cairo",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/monuments/the-hanging-church",
+   "https://en.wikipedia.org/wiki/Hanging_Church"
+  ]
+ },
+ "ben-ezra-synagogue": {
+  "governorate": "cairo",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/monuments/ben-ezra-synagogue",
+   "https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue"
+  ]
+ },
+ "abu-serga-church": {
+  "governorate": "cairo",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/monuments/church-of-saint-sergius-and-bacchus",
+   "https://en.wikipedia.org/wiki/Saints_Sergius_and_Bacchus_Church"
+  ]
+ },
+ "amr-ibn-al-as-mosque": {
+  "governorate": "cairo",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/monuments/the-mosque-of-amr-ibn-al-as",
+   "https://en.wikipedia.org/wiki/Amr_ibn_al-As_Mosque"
+  ]
+ },
+ "national-museum-egyptian-civilization": {
+  "governorate": "cairo",
+  "vibes": [
+   "historic",
+   "museum"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://nmec.gov.eg/main-gallery/",
+   "https://nmec.gov.eg/mummies-hall/",
+   "https://nmec.gov.eg/",
+   "https://en.wikipedia.org/wiki/National_Museum_of_Egyptian_Civilization",
+   "https://nmec.gov.eg/main-gallery/"
+  ]
+ },
+ "rhoda-nilometer": {
+  "governorate": "cairo",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer",
+   "https://www.wikidata.org/wiki/Q1992209"
+  ]
+ },
+ "manial-palace": {
+  "governorate": "cairo",
+  "vibes": [
+   "historic",
+   "museum",
+   "arts"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/museums/manial-palace-museum/",
+   "https://en.wikipedia.org/wiki/Manial_Palace_and_Museum",
+   "https://egymonuments.gov.eg/en/museums/manial-palace-museum/"
+  ]
+ },
+ "muhammad-ali-mosque": {
+  "governorate": "cairo",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/monuments/muhammad-ali-mosque/",
+   "https://egymonuments.gov.eg/en/archaeological-sites/cairo-citadel/",
+   "https://en.wikipedia.org/wiki/Muhammad_Ali_Mosque"
+  ]
+ },
+ "sultan-hassan-mosque": {
+  "governorate": "cairo",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/monuments/mosque-and-madrasa-of-sultan-hasan/",
+   "https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan"
+  ]
+ },
+ "al-rifai-mosque": {
+  "governorate": "cairo",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/monuments/al-rifa-i-mosque/",
+   "https://en.wikipedia.org/wiki/Al-Rifa%27i_Mosque"
+  ]
+ },
+ "al-azhar-mosque": {
+  "governorate": "cairo",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://www.cairo.gov.eg/en/culture/cairo-history/mosques-and-churches/cairo-mosques/",
+   "https://en.wikipedia.org/wiki/Al-Azhar_Mosque"
+  ]
+ },
+ "al-hussein-mosque": {
+  "governorate": "cairo",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://www.cairo.gov.eg/en/culture/cairo-history/mosques-and-churches/cairo-mosques/",
+   "https://en.wikipedia.org/wiki/Al-Hussein_Mosque"
+  ]
+ },
+ "abdeen-palace": {
+  "governorate": "cairo",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://www.presidency.eg/en/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86/",
+   "https://en.wikipedia.org/wiki/Abdeen_Palace"
+  ]
+ },
+ "cairo-tower": {
+  "governorate": "cairo",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://www.cairo.gov.eg/en/culture/cairo-history/modern-landmarks/cairo-tower/",
+   "https://en.wikipedia.org/wiki/Cairo_Tower"
+  ]
+ },
+ "al-azhar-park": {
+  "governorate": "cairo",
+  "vibes": [
+   "relaxing",
+   "nature",
+   "gardens",
+   "foodie"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://azharpark.com/",
+   "https://en.wikipedia.org/wiki/Al-Azhar_Park",
+   "https://azharpark.com/"
+  ]
+ },
+ "wadi-degla": {
+  "governorate": "cairo",
+  "vibes": [
+   "nature",
+   "adventure"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://cairo.gov.eg/en/tourism/tourism-destinations/nature-reserves/",
+   "https://www.natureegypt.org/what-we-do/massage/wadi-degla-virtual-museum"
+  ]
+ },
+ "baron-empain-palace": {
+  "governorate": "cairo",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/monuments/baron-empain-palace",
+   "https://en.wikipedia.org/wiki/Baron_Empain_Palace"
+  ]
+ },
+ "museum-islamic-art": {
+  "governorate": "cairo",
+  "vibes": [
+   "museum",
+   "historic",
+   "arts"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/museums/museum-of-islamic-art/",
+   "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art,_Cairo",
+   "https://egymonuments.gov.eg/en/museums/museum-of-islamic-art/"
+  ]
+ },
+ "gayer-anderson-museum": {
+  "governorate": "cairo",
+  "vibes": [
+   "museum",
+   "historic",
+   "arts"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/museums/gayer-anderson-museum/",
+   "https://en.wikipedia.org/wiki/Gayer-Anderson_Museum",
+   "https://egymonuments.gov.eg/en/museums/gayer-anderson-museum/"
+  ]
+ },
+ "petrified-forest-cairo": {
+  "governorate": "cairo",
+  "vibes": [
+   "nature"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://cairo.gov.eg/en/tourism/tourism-destinations/nature-reserves/"
+  ]
+ },
+ "great-pyramid-khufu": {
+  "governorate": "giza",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/monuments/the-great-pyramid/",
+   "https://egymonuments.gov.eg/archaeological-sites/giza-plateau/",
+   "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+  ]
+ },
+ "khafre-pyramid": {
+  "governorate": "giza",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/monuments/pyramid-complex-of-khafre-khefren/",
+   "https://egymonuments.gov.eg/archaeological-sites/giza-plateau/",
+   "https://en.wikipedia.org/wiki/Pyramid_of_Khafre"
+  ]
+ },
+ "bent-pyramid": {
+  "governorate": "giza",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/monuments/the-bent-pyramid/",
+   "https://egymonuments.gov.eg/en/archaeological-sites/dahshur/",
+   "https://en.wikipedia.org/wiki/Bent_Pyramid"
+  ]
+ },
+ "red-pyramid": {
+  "governorate": "giza",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/monuments/the-red-pyramid/",
+   "https://egymonuments.gov.eg/en/archaeological-sites/dahshur/",
+   "https://en.wikipedia.org/wiki/Red_Pyramid"
+  ]
+ },
+ "djoser-step-pyramid": {
+  "governorate": "giza",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/monuments/the-step-pyramid-complex-of-djoser/",
+   "https://egymonuments.gov.eg/archaeological-sites/saqqara/",
+   "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
+  ]
+ },
+ "menkaure-pyramid": {
+  "governorate": "giza",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/monuments/pyramid-complex-of-menkaure/",
+   "https://egymonuments.gov.eg/archaeological-sites/giza-plateau/",
+   "https://en.wikipedia.org/wiki/Pyramid_of_Menkaure"
+  ]
+ },
+ "great-sphinx": {
+  "governorate": "giza",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/monuments/the-great-sphinx/",
+   "https://egymonuments.gov.eg/archaeological-sites/giza-plateau/",
+   "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza"
+  ]
+ },
+ "serapeum-saqqara": {
+  "governorate": "giza",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/monuments/serapeum/",
+   "https://egymonuments.gov.eg/archaeological-sites/saqqara/",
+   "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+  ]
+ },
+ "memphis-mit-rahina": {
+  "governorate": "giza",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/world-heritage/memphis-and-its-necropolis/",
+   "https://en.wikipedia.org/wiki/Memphis%2C_Egypt",
+   "https://en.wikipedia.org/wiki/Memphis,_Egypt"
+  ]
+ },
+ "shubra-el-kheima": {
+  "governorate": "qalyubia",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Shubra_El_Kheima",
+   "https://sis.gov.eg/en/egypt/system-of-government/executive-authority/qalyubia/"
+  ]
+ },
+ "hawara": {
+  "governorate": "fayoum",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Hawara",
+   "https://www.sis.gov.eg/Story/68572"
+  ]
+ },
+ "lake-manzala": {
+  "governorate": "dakahlia",
+  "vibes": [
+   "nature"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Lake_Manzala",
+   "https://www.sis.gov.eg/Story/68563/Dakahlia-Governorate"
+  ]
+ },
+ "meir-egypt": {
+  "governorate": "asyut",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Meir,_Egypt",
+   "https://www.sis.gov.eg/Story/180455/Assiut-Governorate?lang=en-us"
+  ]
+ },
+ "tuna-el-gebel": {
+  "governorate": "minya",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Tuna_el-Gebel",
+   "https://tourism.minya.gov.eg/about-us"
+  ]
+ },
+ "talkha": {
+  "governorate": "dakahlia",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Talkha",
+   "https://www.sis.gov.eg/Story/68563/Dakahlia-Governorate"
+  ]
+ },
+ "baltim": {
+  "governorate": "kafr-el-sheikh",
+  "vibes": [
+   "sea"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Baltim",
+   "https://sis.gov.eg/Story/180185/Kafr-El-Sheikh-Governorate?lang=en-us"
+  ]
+ },
+ "faiyum-oasis": {
+  "governorate": "fayoum",
+  "vibes": [
+   "nature"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Faiyum_Oasis",
+   "https://www.sis.gov.eg/Story/68572"
+  ]
+ },
+ "heracleopolis-magna": {
+  "governorate": "beni-suef",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Heracleopolis_Magna",
+   "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/beni-suef/"
+  ]
+ },
+ "akhmim": {
+  "governorate": "sohag",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Akhmim",
+   "https://www.sis.gov.eg/Story/68574/Sohag-Governorate"
+  ]
+ },
+ "ezbet-el-borg": {
+  "governorate": "damietta",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Ezbet_El_Borg",
+   "https://sis.gov.eg/Story/26537"
+  ]
+ },
+ "farafra-egypt": {
+  "governorate": "new-valley",
+  "vibes": [
+   "city"
+  ],
+  "eras": [],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Farafra,_Egypt",
+   "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/"
+  ]
+ },
+ "edfu": {
+  "governorate": "aswan",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [
+   "ancient-egypt"
+  ],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/monuments/temple-of-edfu",
+   "https://www.britannica.com/place/Idfu"
+  ]
+ },
+ "esna": {
+  "governorate": "qena",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [
+   "ancient-egypt"
+  ],
+  "classification": "editorial",
+  "source_basis": [
+   "https://en.wikipedia.org/wiki/Temple_of_Esna",
+   "https://escholarship.org/uc/item/6k78t4w9"
+  ]
+ },
+ "kalabsha": {
+  "governorate": "aswan",
+  "vibes": [
+   "historic"
+  ],
+  "eras": [
+   "ancient-egypt"
+  ],
+  "classification": "editorial",
+  "source_basis": [
+   "https://egymonuments.gov.eg/en/monuments/kalabsha-temple/",
+   "https://en.wikipedia.org/wiki/Temple_of_Kalabsha"
+  ]
+ }
 }
