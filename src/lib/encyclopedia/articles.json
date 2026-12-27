@@ -16853,11 +16853,12 @@
       "items": [
         {
           "text": {
-            "en": "Get the geography straight first. Hurghada runs about 36 kilometres along the coast but does not reach far into the desert, and Wikipedia puts the Red Sea Mountains along its western side, so the desert here is the ground immediately behind the city rather than a far-off landscape of its own.",
-            "ar": "ظبط الجغرافيا الأول. الغردقة ممتدة لحوالي 36 كيلومتر على الساحل، بس مش بتوغل كتير في الصحرا، وويكيبيديا بتحط جبال البحر الأحمر على ناحيتها الغربية، يعني الصحرا هنا هي الأرض اللي ورا المدينة على طول، مش مشهد بعيد لوحده."
+            "en": "The geography comes first. Hurghada runs along the coast but does not reach far into the desert, and Wikipedia puts the Red Sea Mountains along its western side, so the desert here is the ground immediately behind the city rather than a far-off landscape of its own.",
+            "ar": "الجغرافيا بتيجي الأول. الغردقة ممتدة على الساحل، بس مش بتوغل كتير في الصحرا، وويكيبيديا بتحط جبال البحر الأحمر على ناحيتها الغربية، يعني الصحرا هنا هي الأرض اللي ورا المدينة على طول، مش مشهد بعيد لوحده."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Hurghada"
+            "https://en.wikipedia.org/wiki/Hurghada",
+            "https://www.redsea.gov.eg/cityDetails/3"
           ]
         },
         {
@@ -16880,8 +16881,8 @@
         },
         {
           "text": {
-            "en": "Treat the desert as a place with its own rules rather than an empty backdrop: the light and the ground change through the day, and a trip that starts in the afternoon can end after dark. Take water and sun cover, and check the current position on the route and on permits with the operator before you go.",
-            "ar": "تعامل مع الصحرا كإنها مكان له قواعده، مش خلفية فاضية: النور والأرض بيتغيروا على مدار اليوم، ورحلة بتبدأ بعد الضهر ممكن تخلص بعد ما يليل. خد مية وغطا للشمس، واسأل المشغّل عن موقف الطريق والتصاريح الحالي قبل ما تروح."
+            "en": "The desert is a place with its own rules rather than an empty backdrop: the light and the ground change through the day, and a trip that starts in the afternoon can end after dark. Take water and sun cover, and check the current position on the route and on permits with the operator before you go.",
+            "ar": "الصحرا مكان له قواعده، مش خلفية فاضية: النور والأرض بيتغيروا على مدار اليوم، ورحلة بتبدأ بعد الضهر ممكن تخلص بعد ما يليل. خد مية وغطا للشمس، واسأل المشغّل عن موقف الطريق والتصاريح الحالي قبل ما تروح."
           },
           "source_urls": [
             "https://www.experienceegypt.eg/en/city/23/hurghada",
