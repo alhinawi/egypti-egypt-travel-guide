@@ -1247,16 +1247,17 @@
     "changes": "Resized and converted to WebP; layout crop"
   },
   "qift": {
-    "file": "atlas-qift",
+    "file": "qift",
     "alt": {
-      "en": "A view in Qift",
-      "ar": "منظر في قفط"
+      "ar": "قفط وقت الغروب: النيل والنخل والبيوت على الشط",
+      "en": "Qift at sunset: the Nile, the palms and the houses along the bank"
     },
-    "source": "https://commons.wikimedia.org/wiki/File:Madinet_Qaft,_Qift,_Qena_Governorate,_Egypt_-_panoramio_(3).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Madinet_Qaft,_Qift,_Qena_Governorate,_Egypt_-_panoramio_(12).jpg",
     "author": "Максим Улитин",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-    "changes": "Resized and converted to WebP; layout crop"
+    "changes": "resized, WebP; layout crop",
+    "captured": "12 July 2015"
   },
   "qus": {
     "file": "QusTown1",
