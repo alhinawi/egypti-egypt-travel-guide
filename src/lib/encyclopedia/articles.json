@@ -15608,11 +15608,12 @@
       "items": [
         {
           "text": {
-            "en": "Start with the setting. The state information service describes the Sinai mountains dropping straight into the sea in front of Dahab, and puts the town about 90 kilometres from Sharm el-Sheikh and 87 from Nuweiba, so the mountain wall is part of the town rather than a separate trip from another base.",
-            "ar": "ابدأ بالمكان نفسه. هيئة الاستعلامات بتوصف جبال سينا وهي نازلة على البحر على طول قدام دهب، وبتحدد المدينة على حوالي 90 كيلومتر من شرم الشيخ و87 من نويبع، يعني حيطة الجبل جزء من البلد مش رحلة من قاعدة تانية."
+            "en": "The setting comes first. The state information service describes the Sinai mountains dropping straight into the sea in front of Dahab, and puts the town about 90 kilometres from Sharm el-Sheikh and 87 from Nuweiba, so the mountain wall is part of the town rather than a separate trip from another base.",
+            "ar": "المكان نفسه بييجي الأول. هيئة الاستعلامات بتوصف جبال سينا وهي نازلة على البحر على طول قدام دهب، وبتحدد المدينة على حوالي 90 كيلومتر من شرم الشيخ و87 من نويبع، يعني حيطة الجبل جزء من البلد مش رحلة من قاعدة تانية."
           },
           "source_urls": [
-            "https://www.sis.gov.eg/Story/169628/Dahab?lang=en-us"
+            "https://www.sis.gov.eg/Story/169628/Dahab?lang=en-us",
+            "https://www.experienceegypt.eg/en/city/33/dahab"
           ]
         },
         {
@@ -15644,8 +15645,8 @@
         },
         {
           "text": {
-            "en": "Plan the walk before the view. Do not take a route alone: agree it with a licensed local guide, check the current position on permits, and carry water and sun cover, because the ground and the light change faster here than on the coast.",
-            "ar": "رتّب المشية قبل المنظر. متاخدش طريق لوحدك: اتفق عليه مع دليل محلي مرخّص، واسأل عن موقف التصاريح الحالي، وخد مية وغطا للشمس، لأن الأرض والنور بيتغيروا هنا أسرع من الساحل."
+            "en": "The walk is planned before the view. Do not take a route alone: agree it with a licensed local guide, check the current position on permits, and carry water and sun cover, because the ground and the light change faster here than on the coast.",
+            "ar": "المشية بتترتب قبل المنظر. متاخدش طريق لوحدك: اتفق عليه مع دليل محلي مرخّص، واسأل عن موقف التصاريح الحالي، وخد مية وغطا للشمس، لأن الأرض والنور بيتغيروا هنا أسرع من الساحل."
           },
           "source_urls": [
             "https://www.experienceegypt.eg/en/usefulinfo",
