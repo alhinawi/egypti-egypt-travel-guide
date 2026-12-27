@@ -7,7 +7,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('Qus history runs from the names to the loss of the caravan road',()=>{
   assert.equal(a.history.items.length,5);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['ksa','apollonopolis parva','diocletianopolis','kos berbir','qift','aydhab','fatimid','mint','1122','coptic','churches','baybars','sinai'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['ksa','apollonopolis parva','diocletianopolis','kos berbir','qift','aydhab','fatimid','mint','coptic','churches','baybars','sinai'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>350,'Arabic history lead is thin');
 });
 
@@ -78,5 +78,6 @@ test('the atlas and the Qena profile carry the Qus see lead and keep their sourc
 });
 
 test('Qus reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-13');
+  assert.equal(a.reviewedAt,'2026-12-27');
+  assert.equal(a.sources_verified,true);
 });

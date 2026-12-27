@@ -32519,9 +32519,10 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Qus",
         "https://ccdl.claremont.edu/digital/collection/cce/id/1650/",
+        "https://www.ifao.egnet.net/recherche/archeologie/qous/",
         "https://www.regions-in-flux.org/el-amri-mosque-qus/",
-        "https://awkafonline.gov.eg/about/mosques/55/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D9%8A-%D8%A8%D9%82%D9%88%D8%B5-%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D9%82%D9%86%D8%A7",
-        "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us"
+        "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us",
+        "https://awkafonline.gov.eg/about/mosques/55/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D9%8A-%D8%A8%D9%82%D9%88%D8%B5-%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D9%82%D9%86%D8%A7"
       ],
       "items": [
         {
@@ -32550,7 +32551,8 @@
             "ar": "المعبد برجين ومفيش معبد. كانوا بتوع معبد حورس الأكبر وحقت، إلهة الضفدع، اللي اتبنى في العهد البطلمي؛ والبوابتين لسه عليهم مناظر لبطلميوس بيصطاد فرس النهر، وبيقدم قرابين لحورس، وبيقدم تيجان لحورس وحقت، وعليهم خراطيش بطلميوس التاسع وأمه كليوباترا التالتة. وفيه ناووس بازلت أخضر مهدى لحورس من بطلميوس التاني اتلقى قريب من الموقع وبيُفترض إنه جه من المعبد ده. وما تستغربش لو ترقيم البطالمة في مصدر مش زي التاني؛ الصفحات المرجعية بتقول كده بنفسها وبتستعمل اصطلاحين. واللي بتتفرج عليه هو بوابة معبد جسمه تحت البلد."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Qus"
+            "https://en.wikipedia.org/wiki/Qus",
+            "https://www.ifao.egnet.net/recherche/archeologie/qous/"
           ]
         },
         {
@@ -32569,9 +32571,18 @@
             "ar": "قوص مش متجهزة للزوار، ويستاهل تعرف ده قبل ما توصل. دي بلد مركزية فيها نص مليون نفس، عيشتها من الزرع وموسم القصب ومصنع السكر اللي بيشتغل طول موسم العصر، وفنادقها ومطاعمها لأهلها مش للسياح. وده مش تحذير، ده الموضوع نفسه: هتشوف بلد سوق صعيدية حقيقية مش بلد مرمّمة، وهتكون انت الزائر الوحيد في الجامع. خططها كام ساعة جوه يوم قايم على قنا، وراجع الوضع الحالي لموسم المصنع ولللي مفتوح قبل ما تروح."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Qus"
+            "https://en.wikipedia.org/wiki/Qus",
+            "https://www.ifao.egnet.net/recherche/archeologie/qous/"
           ]
         }
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Qus",
+        "https://ccdl.claremont.edu/digital/collection/cce/id/1650/",
+        "https://www.ifao.egnet.net/recherche/archeologie/qous/",
+        "https://www.regions-in-flux.org/el-amri-mosque-qus/",
+        "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us",
+        "https://awkafonline.gov.eg/about/mosques/55/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D9%8A-%D8%A8%D9%82%D9%88%D8%B5-%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D9%82%D9%86%D8%A7"
       ]
     },
     "buy": [
@@ -32621,15 +32632,17 @@
         "https://en.wikipedia.org/wiki/Qena"
       ]
     },
-    "reviewedAt": "2026-12-13",
+    "reviewedAt": "2026-12-27",
     "history": {
       "en": "Qus is a river town that was, for a stretch of the Middle Ages, the second city of Egypt, and is now a market town that travellers pass on the road south. Its fortune was never its own: it lived off the shortest desert crossing from the Nile to the Red Sea, and it lost the traffic when the caravans were sent another way. What it kept is a dense old centre with one of the finest old mosques in the country, two ruined temple pylons standing among houses, and a trading story that explains the shape of the whole town.",
       "ar": "قوص بلد على النيل كانت في فترة من العصور الوسطى تاني أهم مدينة في مصر، ودلوقتي هي بلد سوق الناس بتعدي عليها وهي رايحة جنوب. حظها عمره ما كان منها: عاشت على أقصر عدية صحراوية من النيل للبحر الأحمر، وخسرت الحركة دي لما القوايل اتوجهت لمكان تاني. واللي فضل ليها نص بلد قديم متزحم، فيه واحد من أحسن الجوامع القديمة في البلد، وبرجين معبد خربانين واقفين بين البيوت، وحكاية تجارة بتفسر شكل البلد كله.",
       "sources": [
         "https://en.wikipedia.org/wiki/Qus",
         "https://ccdl.claremont.edu/digital/collection/cce/id/1650/",
+        "https://www.ifao.egnet.net/recherche/archeologie/qous/",
         "https://www.regions-in-flux.org/el-amri-mosque-qus/",
-        "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us"
+        "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us",
+        "https://awkafonline.gov.eg/about/mosques/55/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D9%8A-%D8%A8%D9%82%D9%88%D8%B5-%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D9%82%D9%86%D8%A7"
       ],
       "items": [
         {
@@ -32654,20 +32667,23 @@
         },
         {
           "text": {
-            "en": "The town's great age came from a decision made in Cairo. The Fatimids wanted the Indian Ocean trade to reach the Mediterranean through Egypt rather than through Abbasid territory, so they pushed it back onto the Red Sea ports, and Aydhab, at the outlet of the Wadi Allaqi gold country, became a busy anchorage. Every Upper Egyptian town gained, and Qus gained most: after the crises of the eleventh century the Aydhab caravan route was diverted from Aswan to Qus, the officer who kept order in the Upper Said settled there, and the town became the administrative centre of the whole south. A mint was working in the town by 1122, and the military force at the governor's disposal made Qus the most important posting in the country after the vizierate itself.",
+            "en": "The town's great age came from a decision made in Cairo. The Fatimids wanted the Indian Ocean trade to reach the Mediterranean through Egypt rather than through Abbasid territory, so they pushed it back onto the Red Sea ports, and Aydhab, at the outlet of the Wadi Allaqi gold country, became a busy anchorage. Every Upper Egyptian town gained, and Qus gained most: after the crises of the eleventh century the Aydhab caravan route was diverted from Aswan to Qus, the officer who kept order in the Upper Said settled there, and the town became the administrative centre of the whole south. A mint was working in the town in the Fatimid period, and the military force at the governor's disposal made Qus the most important posting in the country after the vizierate itself.",
             "ar": "عصر قوص الكبير جه من قرار اتاخد في القاهرة. الفاطميين كانوا عايزين تجارة المحيط الهندي توصل للبحر المتوسط عن طريق مصر مش عن طريق أرض العباسيين، فدفعوها ترجع لمواني البحر الأحمر، وعيذاب، عند مخرج بلاد دهب وادي العلاقي، بقت مرسى مشغول. وكل بلد في الصعيد كسب، وقوص كسبت أكتر: بعد أزمات القرن الحداشر اتحوّل طريق قافلة عيذاب من أسوان لقوص، والضابط اللي كان بيحفظ النظام في الصعيد الأعلى استقر هناك، والبلد بقت المركز الإداري للجنوب كله. وكان فيه دار ضرب شغالة في البلد سنة 1122، والقوة العسكرية اللي كانت تحت إيد الوالي خلت قوص أهم مركز في البلد بعد الوزارة نفسها."
           },
           "source_urls": [
-            "https://ccdl.claremont.edu/digital/collection/cce/id/1650/"
+            "https://ccdl.claremont.edu/digital/collection/cce/id/1650/",
+            "https://en.wikipedia.org/wiki/Qus",
+            "https://www.ifao.egnet.net/recherche/archeologie/qous/"
           ]
         },
         {
           "text": {
-            "en": "It is worth knowing that the Fatimids made their southern capital in a town that was mostly Christian. The Coptic Encyclopedia's account is that Muslims were few in Qus, that Sunnism was still the majority faith among them, and that a Shiite caliphate had reason to prefer a place where it had little to lose; it also argues that the trade enriched the Christian community, whose services to the authorities gave it its standing, and that this is when the dozen churches of Qus and its neighbourhood were built or rebuilt. A description of Egypt's churches compiled under the Ayyubids lists them, and treats Qus together with the opposite bank between Naqada and Qamula. The reading is the encyclopedia's and it is an argument, but it explains why a town this size carried so many churches.",
-            "ar": "يستاهل تعرف إن الفاطميين عملوا عاصمتهم الجنوبية في بلد معظمها مسيحي. حكاية الموسوعة القبطية إن المسلمين كانوا قليلين في قوص، وإن السنة كانوا لسه الأغلبية بينهم، وإن خلافة شيعية كان ليها سبب تفضّل مكان مفيش فيه حاجة تخسرها؛ وبتقول كمان إن التجارة غنّت المجتمع المسيحي، واللي خدماتهم للسلطة هي اللي أدّت لهم مكانتهم، وإن ده الوقت اللي اتبنت أو اتعمرت فيه دزينة الكنايس بتاعة قوص وجوارها. ووصف لكنايس مصر اتجمع في العهد الأيوبي بيسجلهم، وبيتعامل مع قوص مع البر التاني بين نقادة وقمولا. والقراية دي بتاعة الموسوعة وهي رأي، لكنها بتفسر ليه بلد بالحجم ده شايلة كنايس بالعدد ده."
+            "en": "It is worth knowing that the Fatimids made their southern capital in a town that was mostly Christian. The Coptic Encyclopedia's account is that Muslims were few in Qus, that Sunnism was still the majority faith among them, and that a Shiite caliphate had reason to prefer a place where it had little to lose; it also argues that the trade enriched the Christian community, whose services to the authorities gave it its standing, and that this is when the dozen churches of Qus and its neighbourhood were built or rebuilt. A description of Egypt's churches compiled under the Ayyubids lists them, and treats Qus together with the opposite bank between Naqada and Qamula. The reading is the encyclopedia's and it is an argument, but it explains why a town this size carried so many churches. The French institute's survey of the site records the same Christian layer in stone: a baptistery and Byzantine houses found about twenty metres from the two temple gates, built with pharaonic blocks taken from the temple that is now under the mound.",
+            "ar": "يستاهل تعرف إن الفاطميين عملوا عاصمتهم الجنوبية في بلد معظمها مسيحي. حكاية الموسوعة القبطية إن المسلمين كانوا قليلين في قوص، وإن السنة كانوا لسه الأغلبية بينهم، وإن خلافة شيعية كان ليها سبب تفضّل مكان مفيش فيه حاجة تخسرها؛ وبتقول كمان إن التجارة غنّت المجتمع المسيحي، واللي خدماتهم للسلطة هي اللي أدّت لهم مكانتهم، وإن ده الوقت اللي اتبنت أو اتعمرت فيه دزينة الكنايس بتاعة قوص وجوارها. ووصف لكنايس مصر اتجمع في العهد الأيوبي بيسجلهم، وبيتعامل مع قوص مع البر التاني بين نقادة وقمولا. والقراية دي بتاعة الموسوعة وهي رأي، لكنها بتفسر ليه بلد بالحجم ده شايلة كنايس بالعدد ده. ومسح المعهد الفرنساوي للموقع بيسجل نفس الطبقة المسيحية في الحجر: بيزينة وبيوت بيزنطية اتلقت على حوالي عشرين متر من بوابتين المعبد، مبنية ببلوكات فرعونية متاخدة من المعبد اللي دلوقتي تحت الكوم."
           },
           "source_urls": [
-            "https://ccdl.claremont.edu/digital/collection/cce/id/1650/"
+            "https://ccdl.claremont.edu/digital/collection/cce/id/1650/",
+            "https://www.ifao.egnet.net/recherche/archeologie/qous/"
           ]
         },
         {
@@ -32680,6 +32696,14 @@
             "https://en.wikipedia.org/wiki/Qus"
           ]
         }
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Qus",
+        "https://ccdl.claremont.edu/digital/collection/cce/id/1650/",
+        "https://www.ifao.egnet.net/recherche/archeologie/qous/",
+        "https://www.regions-in-flux.org/el-amri-mosque-qus/",
+        "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us",
+        "https://awkafonline.gov.eg/about/mosques/55/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D9%8A-%D8%A8%D9%82%D9%88%D8%B5-%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D9%82%D9%86%D8%A7"
       ]
     },
     "eat": [
@@ -32717,7 +32741,16 @@
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
-    }
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Qus": "Qus, English Wikipedia",
+      "https://ccdl.claremont.edu/digital/collection/cce/id/1650/": "The Coptic Encyclopedia, Qus (Claremont digital collection)",
+      "https://www.ifao.egnet.net/recherche/archeologie/qous/": "Institut français d'archéologie orientale, Qous",
+      "https://www.regions-in-flux.org/el-amri-mosque-qus/": "Regions in Flux, the Amri mosque at Qus",
+      "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us": "Egypt State Information Service, Qena governorate",
+      "https://awkafonline.gov.eg/about/mosques/55/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D9%8A-%D8%A8%D9%82%D9%88%D8%B5-%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D9%82%D9%86%D8%A7": "Ministry of Awqaf, the Amri mosque at Qus"
+    },
+    "sources_verified": true
   },
   "kharga-oasis": {
     "history": {
