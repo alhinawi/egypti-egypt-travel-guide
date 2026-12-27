@@ -2581,5 +2581,21 @@
     "url": "https://commons.wikimedia.org/wiki/File:Assuan_Fatimidischer_Friedhof_04.JPG",
     "source": "https://commons.wikimedia.org/wiki/File:Assuan_Fatimidischer_Friedhof_04.JPG",
     "checkedAt": "2026-12-27"
+  },
+  {
+    "placeId": "medinet-habu",
+    "provider": "Wikimedia Commons",
+    "kind": "archive",
+    "title": {
+      "ar": "أرشيف: البوابة الأولى",
+      "en": "Archive: the first pylon"
+    },
+    "scope": {
+      "ar": "صورة أرشيفية واحدة للبوابة الأولى وبرجيها. مش جولة مصورة للمعبد ومش بديل عن الزيارة.",
+      "en": "A single archival photograph of the first pylon and its two towers. It is not a walkthrough of the temple and not a substitute for the visit."
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Erster_Pylon_01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Erster_Pylon_01.jpg",
+    "checkedAt": "2026-12-27"
   }
 ]

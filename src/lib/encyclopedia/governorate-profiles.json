@@ -2077,6 +2077,27 @@
             "https://www.experienceegypt.eg/en/city/22/luxor"
           ]
         }
+      },
+      {
+        "place_id": "medinet-habu",
+        "name": {
+          "en": "Medinet Habu",
+          "ar": "مدينة هابو"
+        },
+        "coordinates": {
+          "lat": 25.71972222,
+          "lon": 32.60083333,
+          "source_url": "https://en.wikipedia.org/wiki/Medinet_Habu",
+          "precision_note": "Encyclopedia map point, not necessarily an entrance or routing destination."
+        },
+        "summary": {
+          "en": "The walled precinct on the west bank at Luxor whose main building is the mortuary temple of Ramesses III, the largest and best preserved of the West Bank temples.",
+          "ar": "الحوش المسوّر في البر الغربي في الأقصر، وأهم مبنى فيه المعبد الجنائزي لرمسيس التالت، أكبر معابد البر الغربي وأحسنها حفظًا.",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Medinet_Habu",
+            "https://egymonuments.gov.eg/en/monuments/the-temple-of-medinet-habu/"
+          ]
+        }
       }
     ],
     "photos": [
