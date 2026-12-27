@@ -4,10 +4,10 @@ const a=(articles as any)['elephantine'];
 const itemTexts=(k:string)=>a[k].items.map((i:any)=>i.text.en).join(' ');
 const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar;
 
-test('the Elephantine history runs from the name to the 1822 demolition',()=>{
+test('the Elephantine history runs from the name to the mound and the museum',()=>{
   assert.equal(a.history.items.length,7);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['elephant','ivory','first cataract','3000 bc','first dynasty','granite','satet','khnum','anuket','1893 and 1910','410 bc','berlin','nilometer','90 steps','strabo','1822','muhammad ali'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['elephant','ivory','first cataract','3000 bc','first dynasty','granite','satet','khnum','anuket','1893 and 1910','410 bc','berlin','nilometer','strabo','excavation museum'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>320,'Arabic history lead is thin');
 });
 
@@ -45,19 +45,19 @@ test('the Eratosthenes well is placed where Strabo placed it',()=>{
   assert.match(h,/neither nilometer on the island would serve the purpose/);
 });
 
-test('the 1822 demolition is carried as its reference states it, flagged unsourced',()=>{
+test('the mound and the excavation museum are carried from the two institutes',()=>{
   const h=itemTexts('history');
-  assert.match(h,/Thutmose III and Amenhotep III/);
-  assert.match(h,/marks that statement as unsourced/);
+  assert.match(h,/raised the settlement mound above twenty metres/);
+  assert.match(h,/abandonment to the tenth or eleventh century AD/);
+  assert.match(h,/excavation museum in 1998/);
 });
 
-test('the living villages are separate from the ruins and given their numbers',()=>{
+test('the living villages are separate from the ruins',()=>{
   const s=itemTexts('see');
-  assert.match(s,/5,800 residents/);
+  assert.match(s,/two villages in the middle of it, Siyu and Kuti/);
   assert.match(s,/Siyu and Kuti/);
   assert.match(s,/sandy streets and coloured houses/);
   assert.match(arAll('see'),/سيو وكوتي/);
-  assert.match(arAll('see'),/5,800/);
 });
 
 test('the triad debate is reported and not resolved',()=>{
@@ -94,5 +94,6 @@ test('there is no atlas entry for this place, and the article carries its own po
 });
 
 test('reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-19');
+  assert.equal(a.reviewedAt,'2026-12-27');
+  assert.equal(a.sources_verified,true);
 });
