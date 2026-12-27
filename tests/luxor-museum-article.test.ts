@@ -4,10 +4,15 @@ const a=(articles as any)['luxor-museum'];
 const items=(k:string)=>a[k].items.map((i:any)=>i.text.en).join(' ');
 const arItems=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar;
 
-test('the Luxor Museum history runs from the 1962 plans to the 2004 extension',()=>{
+test('the Luxor Museum history runs from the plans to the 2004 extension',()=>{
   assert.equal(a.history.items.length,6);
   const t=(items('history')+' '+items('see')+' '+a.history.en+' '+a.see.en).toLowerCase();
-  for(const s of['corniche','east bank','1962','mahmud el hakim','1972 and 1975','1975','valery giscard','egyptian museum in cairo','26 new kingdom statues','1989','luxor statue cache','ahmose i','ramesses i','march 2004','akhenaten','karnak','dahamsha','kamose','2.3 metres','2.49','1.3 metres','sobek','amenhotep son of hapu','seti i','tuya','talatat'])assert.ok(t.includes(s),'history misses '+s);
+  for(const s of['corniche','east bank','mahmud el hakim','1975','valery giscard','egyptian museum in cairo','1989','luxor statue cache','ahmose i','ramesses i','2004','akhenaten','karnak','dahamsha','kamose','2.5 metres','sobek','amenhotep son of hapu','seti i','tuya','talatat'])assert.ok(t.includes(s),'history misses '+s);
+});
+
+test('the figures that rested on one publisher are gone and the sentences stayed',()=>{
+  const t=items('history')+' '+items('see')+' '+a.history.en+' '+a.see.en;
+  for(const gone of['1962','1972','26 new kingdom statues','2.3 metres','2.49','1.3 metres','28.5','1390 to 1352','1550 bc','22 january'])assert.ok(!t.toLowerCase().includes(gone),'still carries '+gone);
 });
 
 test('the museum is framed as the deliberate opposite of the Cairo museum',()=>{
@@ -19,8 +24,8 @@ test('the museum is framed as the deliberate opposite of the Cairo museum',()=>{
 
 test('the 2004 Akhenaten addition carries both readings',()=>{
   const h=items('history');
-  assert.match(h,/a reconstruction of one of the walls of his temple at Karnak/);
-  assert.match(h,/a large gallery for restoring the walls/);
+  assert.match(h,/the arrival of the royal mummies of Ahmose I and Ramesses I/);
+  assert.match(h,/a large exhibition for the restoration of the walls/);
   assert.match(h,/A reconstruction of a wall and a gallery for restoring walls are not the same thing/);
   assert.match(h,/both readings stay here/);
 });
@@ -71,4 +76,8 @@ test('the hero blurb matches the see lead in the catalogue',()=>{
   assert.equal(p!.description.ar,a.see.ar);
 });
 
-test('reviewedAt records this pass',()=>{assert.equal(a.reviewedAt,'2026-12-23');});
+test('the page carries the number audit for this pass',()=>{
+  assert.equal(a.reviewedAt,'2026-12-27');
+  assert.equal(a.numberAudit,'2026-12-27');
+  assert.equal(a.sources_verified,true);
+});
