@@ -13902,7 +13902,7 @@
         ]
       }
     ],
-    "reviewedAt": "2026-12-23",
+    "reviewedAt": "2026-12-27",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
@@ -14018,74 +14018,123 @@
       ]
     },
     "history": {
-      "en": "The museum that came out of the international campaign to save Nubia before the High Dam drowned it: opened in 1997, designed by Mahmoud El-Hakim, and built to hold both the objects rescued from Nubia and the history of the people whose land they came from. It is the one place in Aswan where the whole story is laid out in order, from prehistory to the twentieth century, including the Nubian language and customs, and the building itself won architecture prizes. The two reference pages give different totals for what is inside, so this page carries each count as its source gives it.",
-      "ar": "المتحف اللي طلع من الحملة الدولية لإنقاذ النوبة قبل ما السد العالي يغرقها: اتفتح سنة 1997، صممه محمود الحكيم، واتبنى عشان يشيل القطع اللي اتنجت من النوبة وتاريخ الناس اللي القطع دي جاية من أرضهم. وهو المكان الوحيد في أسوان اللي الحكاية كلها فيه بالترتيب، من عصور ما قبل التاريخ للقرن العشرين، ومعاها اللغة النوبية والعادات، والمبنى نفسه خد جوائز معمارية. والمرجعين بيدوا أرقام مختلفة لللي جوه، فالصفحة دي بتدي كل رقم زي ما مصدره بيديه.",
+      "en": "The museum that came out of the international campaign to save Nubia before the High Dam drowned it: opened in 1997, designed by Mahmoud El-Hakim, and built to hold both the objects rescued from Nubia and the history of the people whose land they came from. It is the one place in Aswan where the whole story is laid out in order, from prehistory to the twentieth century, including the Nubian language and customs, and the building won the Aga Khan Award for Architecture in 2001. What is inside is counted differently by each source, so this page describes the collection rather than totalling it.",
+      "ar": "المتحف اللي طلع من حملة الإنقاذ الدولية للنوبة قبل ما السد العالي يغرقها: اتفتح سنة 1997، وتصميمه لمحمود الحكيم، واتبنى عشان يشيل القطع اللي اتنقلت من النوبة وتاريخ الناس اللي أرضهم جابت القطع دي. وهو المكان الوحيد في أسوان اللي الحكاية كلها متعروضة فيه بالترتيب، من عصور ما قبل التاريخ للقرن العشرين، ومعاها اللغة النوبية والعادات، والمبنى خد جايزة آغا خان للعمارة سنة 2001. واللي جوه كل مصدر بيعدّه غير التاني، فالصفحة دي بتوصف المجموعة بدل ما تجمعها.",
       "sources": [
         "https://en.wikipedia.org/wiki/Nubian_Museum",
-        "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9"
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9",
+        "https://egymonuments.gov.eg/en/museums/nubia-museum",
+        "https://www.archnet.org/sites/1030",
+        "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/nubian-museum",
+        "https://whc.unesco.org/en/list/88/",
+        "https://kids.britannica.com/scholars/article/Asw%C4%81n/10015"
       ],
       "source_urls": [
         "https://en.wikipedia.org/wiki/Nubian_Museum",
-        "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9"
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9",
+        "https://egymonuments.gov.eg/en/museums/nubia-museum",
+        "https://www.archnet.org/sites/1030",
+        "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/nubian-museum",
+        "https://whc.unesco.org/en/list/88/",
+        "https://kids.britannica.com/scholars/article/Asw%C4%81n/10015"
       ],
       "items": [
         {
-          "name": {
-            "en": "Where it stands",
-            "ar": "مكانه"
-          },
           "text": {
-            "en": "It sits inside the town. The museum is in Aswan, on a rocky hill on a site of about 50,000 square metres, close enough to the Nile and to the city that it is an afternoon rather than a trip; the two reference pages put the building at 7,000 square metres of that site, with the rest given to gardens and public space. It is the indoor half of Aswan: the temples and tombs are up the river and on the islands, and this is where the material and the story are assembled in one place.",
-            "ar": "هو جوه البلد. المتحف في أسوان على تلة صخرية في موقع حوالي 50 ألف متر مربع، قريب من النيل ومن المدينة لدرجة إنه عصرية مش مشوار؛ والمرجعين بيقولوا إن المبنى 7000 متر مربع من الموقع، والباقي حدائق ومساحات عامة. وهو النص الجوه لأسوان: المعابد والمقابر فوق النهر وعلى الجزر، وهنا المادة والحكاية متجمعين في مكان واحد."
+            "en": "It sits inside the town. The museum is in Aswan, on a rocky hill, close enough to the Nile and to the city that it is an afternoon rather than a trip; the site is about 50,000 square metres, and the building takes about 7,000 square metres of it on the ground floor, with the rest given to gardens and the open-air exhibition. It is the indoor half of Aswan: the temples and tombs are up the river and on the islands, and this is where the material and the story are assembled in one place.",
+            "ar": "المتحف جوه البلد. المتحف في أسوان على تل صخري، قريب من النيل ومن المدينة لدرجة إنه نزهة نص يوم مش رحلة؛ والموقع مساحته حوالي 50,000 متر مربع، والمبنى واخد منها حوالي 7,000 متر مربع في الدور الأرضي، والباقي جناين ومعرض مكشوف. وهو النص الداخلي لأسوان: المعابد والمقابر فوق النهر وعلى الجزر، وهنا المادة والحكاية متجمعة في مكان واحد."
           },
           "source_urls": [
+            "https://www.archnet.org/sites/1030",
+            "https://en.wikipedia.org/wiki/Nubian_Museum",
+            "https://egymonuments.gov.eg/en/museums/nubia-museum",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9"
+          ],
+          "numberSources": {
+            "50,000 square metres": [
+              "https://www.archnet.org/sites/1030",
+              "https://en.wikipedia.org/wiki/Nubian_Museum"
+            ],
+            "7,000 square metres": [
+              "https://www.archnet.org/sites/1030",
+              "https://en.wikipedia.org/wiki/Nubian_Museum"
+            ]
+          }
+        },
+        {
+          "text": {
+            "en": "The reason it exists is a rescue operation with a deadline. The ministry records that the museum was founded in response to the international salvage campaign that UNESCO began at the Egyptian government's request in 1960, and that work on establishing it started in the early 1980s with a committee of specialists from the Supreme Council of Antiquities, Egyptian universities and UNESCO. The Arabic reference records the same campaign between 1960 and 1980, and UNESCO's own record of the Nubian monuments dates the international campaign the same way. Read the museum as the last chapter of that campaign: the temples were moved, and the objects and the record were kept here.",
+            "ar": "سبب وجوده عملية إنقاذ ليها ميعاد. الوزارة بتسجل إن المتحف اتأسس رد على حملة الإنقاذ الدولية اللي يونسكو بدأتها بطلب من الحكومة المصرية سنة 1960، وإن الشغل على إنشائه بدأ في أوائل التمانينات بلجنة من متخصصين من المجلس الأعلى للآثار والجامعات المصرية ويونسكو. والمرجع العربي بيسجل نفس الحملة بين 1960 و1980، وسجل يونسكو لآثار النوبة بيحط الحملة الدولية في نفس المدى. اقرا المتحف كالفصل الأخير في الحملة: المعابد اتنقلت، والقطع والسجل اتحفظوا هنا."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/museums/nubia-museum",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9",
+            "https://whc.unesco.org/en/list/88/",
+            "https://en.wikipedia.org/wiki/Nubian_Museum"
+          ],
+          "numberSources": {
+            "1960": [
+              "https://egymonuments.gov.eg/en/museums/nubia-museum",
+              "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9",
+              "https://whc.unesco.org/en/list/88/"
+            ],
+            "1980": [
+              "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9",
+              "https://whc.unesco.org/en/list/88/"
+            ]
+          }
+        },
+        {
+          "text": {
+            "en": "The building has an author and a set of references to the past. The ministry records that the design was entrusted to the architect Mahmoud Al-Hakim and the interior to the Mexican engineer Pedro Ramirez Vazquez, and that the building is clad in local sandstone and pink granite in the manner of traditional Nubian architecture; the English reference records that the plan and appearance draw on ancient temples, fortresses and the domestic architecture of the region. Both readings are carried, because a building can quote tombs and fortresses at the same time.",
+            "ar": "المبنى ليه مؤلف ومجموعة إشارات للماضي. الوزارة بتسجل إن التصميم اتسلم للمعماري محمود الحكيم والداخلية للمهندس المكسيكي بدرو راميريز فازكيز، وإن المبنى مكسو بحجر رملي محلي وجرانيت وردي على طريقة العمارة النوبية التقليدية؛ والمرجع الإنجليزي بيسجل إن المخطط والمنظر بيستلفوا من المعابد القديمة والقلاع والعمارة المحلية في المنطقة. والقراءتين محطوطين، لأن مبنى واحد يقدر يقتبس من المقابر والقلاع في نفس الوقت."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/museums/nubia-museum",
             "https://en.wikipedia.org/wiki/Nubian_Museum",
             "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9"
           ]
         },
         {
           "text": {
-            "en": "The reason it exists is a rescue operation with a deadline. The Arabic page records that UNESCO built the museum after a campaign it ran between 1960 and 1980 to save Egyptian monuments ahead of the construction of the High Dam; the English page records that the Egyptian government requested its construction in 1960, that UNESCO specialists and academics from universities across the country developed it, and that a trust fund set up in 1960 collected money from donor states plus the governments of Sudan and Egypt. Read the museum as the last chapter of that campaign: the temples were moved, and the objects and the record were kept here.",
-            "ar": "سبب وجوده عملية إنقاذ لها موعد نهائي. الصفحة العربية بتسجل إن اليونسكو بنت المتحف بعد حملة عملتها بين 1960 و1980 لإنقاذ الآثار المصرية قبل بناء السد العالي؛ والصفحة الإنجليزية بتسجل إن الحكومة المصرية طلبت بنائه سنة 1960، وإن متخصصين من اليونسكو وأكاديميين من جامعات البلد طوروه، وإن صندوق ائتمان اتكوّن سنة 1960 جمع فلوس من دول مانحة ومعاه حكومتي السودان ومصر. اقرا المتحف كالفصل الأخير من الحملة دي: المعابد اتنقلت، والقطع والسجل اتحفظوا هنا."
+            "en": "It opened in 1997 and the prize came in 2001. The ministry gives the opening as 1997 and the Aga Khan Award for Islamic Architecture as 2001; Archnet, which holds the award record, gives the same award year and describes the building as three storeys with an outdoor exhibition area. The English reference adds a precise date in November that the ministry does not give, so the year is what this page states.",
+            "ar": "اتفتح سنة 1997 والجايزة جت سنة 2001. الوزارة بتدي الافتتاح 1997 وجايزة آغا خان للعمارة الإسلامية 2001؛ وأرك نت، اللي شايل سجل الجايزة، بيدي نفس سنة الجايزة وبيوصف المبنى تلات أدوار مع مساحة عرض خارجية. والمرجع الإنجليزي بيضيف يوم محدد في نوفمبر مش موجود عند الوزارة، فالصفحة بتقول السنة."
           },
           "source_urls": [
+            "https://egymonuments.gov.eg/en/museums/nubia-museum",
+            "https://www.archnet.org/sites/1030",
+            "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/nubian-museum",
+            "https://en.wikipedia.org/wiki/Nubian_Museum",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9"
+          ],
+          "numberSources": {
+            "1997": [
+              "https://egymonuments.gov.eg/en/museums/nubia-museum",
+              "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9",
+              "https://en.wikipedia.org/wiki/Nubian_Museum"
+            ],
+            "2001": [
+              "https://egymonuments.gov.eg/en/museums/nubia-museum",
+              "https://www.archnet.org/sites/1030",
+              "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/nubian-museum"
+            ]
+          }
+        },
+        {
+          "text": {
+            "en": "The collection is counted differently by every source, so this page describes it instead of totalling it. The ministry says the museum exhibits thousands of artefacts over three floors, with a main exhibition hall and a diorama of Nubian traditions and handicrafts; Archnet, which recorded the building for the Aga Khan Award, places the main exhibition space and the diorama in the basement, the entrance, shops, temporary exhibition and lecture theatre on the ground floor, and the cafeteria, library and administration on the first floor, and records that the museum holds the main finds of the UNESCO salvage campaign. A museum that has to be counted by its catalogue is a museum with more than one story to tell.",
+            "ar": "المجموعة كل مصدر بيعدها غير التاني، فالصفحة دي بتوصفها بدل ما تجمعها. الوزارة بتقول إن المتحف بيعرض آلاف القطع على تلات أدوار، بقاعة عرض رئيسية وديوراما للتقاليد والحرف النوبية؛ وأرك نت، اللي سجل المبنى لجايزة آغا خان، بيحط مساحة العرض الرئيسية والديوراما في البدروم، والمدخل والدكاكين وقاعة العرض المؤقت وقاعة المحاضرات في الدور الأرضي، والكافيتيريا والمكتبة والإدارة في الدور الأول، وبيسجل إن المتحف شايل أهم مكتشفات حملة إنقاذ يونسكو. ومتحف لازم يتعد بالكاتالوج بتاعه هو متحف فيه أكتر من حكاية."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/museums/nubia-museum",
+            "https://www.archnet.org/sites/1030",
             "https://en.wikipedia.org/wiki/Nubian_Museum",
             "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9"
           ]
         },
         {
           "text": {
-            "en": "The building has an author and a set of references to the past. The English page records that it was designed by the Egyptian architect Mahmoud El-Hakim for the Nubian Antiquities Salvage Fund and the Supreme Council of Antiquities, completed in 1997, built of local stone on a rocky hill, with a plan and appearance that draw on ancient temples, fortresses and the domestic architecture of the region; the Arabic page records the design as inspired by Pharaonic tombs and in harmony with the Nubian environment of rock, hills and the hard bright sun of Aswan. The ministry's page adds Pedro Ramirez Vazquez on the interior. Both readings of the design are carried, because a building can quote tombs and fortresses at the same time.",
-            "ar": "المبنى له صاحب وله مراجع من الماضي. الصفحة الإنجليزية بتسجل إنه من تصميم المعماري المصري محمود الحكيم لصندوق إنقاذ آثار النوبة والمجلس الأعلى للآثار، وخلص سنة 1997، واتبنى بحجر محلي على تلة صخرية، وتخطيطه وشكله مستوحى من المعابد والقلاع والعمارة السكنية في المنطقة؛ والصفحة العربية بتسجل إن التصميم مستوحى من المقابر الفرعونية ومتناغم مع البيئة النوبية من صخر وتلال وشمس أسوان القوية. وصفحة الوزارة بتضيف بيدرو راميريز فاسكيز في التصميم الداخلي. والقراءتين للتصميم مكتوبين، لأن المبنى يقدر يقتبس من المقابر والقلاع في نفس الوقت."
-          },
-          "source_urls": [
-            "https://en.wikipedia.org/wiki/Nubian_Museum",
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9"
-          ]
-        },
-        {
-          "text": {
-            "en": "It opened on one date and won its prizes later. Both pages give the opening as 1997, the English page as 23 November 1997, and the English page records the Aga Khan Award for Architecture in 2001; the Arabic page records the same Aga Khan award in 2001 and adds another award the same year for the building's architecture, which it describes as the most beautiful architectural building in the world. The first award is the one to rely on; the second is recorded on the Arabic page as that page records it.",
-            "ar": "اتفتح في تاريخ واحد وخد جوازه بعدها. الصفحتين بيدوا الافتتاح 1997، والإنجليزية بتديه 23 نوفمبر 1997، والصفحة الإنجليزية بتسجل جائزة الآغا خان للعمارة سنة 2001؛ والصفحة العربية بتسجل نفس جائزة الآغا خان سنة 2001 وبتضيف جائزة تانية في نفس السنة لعمارة المبنى، وبتوصفها كأجمل مبنى معماري في العالم. والجائزة الأولى هي اللي يعتمد عليها؛ والتانية مكتوبة في الصفحة العربية زي ما الصفحة دي بتسجلها."
-          },
-          "source_urls": [
-            "https://en.wikipedia.org/wiki/Nubian_Museum",
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9"
-          ]
-        },
-        {
-          "text": {
-            "en": "The counts disagree and both totals stay. The English page records 3,000 pieces of Egyptian antiquities registered, with an open-air exhibition of 90 rare monumental pieces and internal halls holding 50 prehistoric pieces, 503 from the Pharaonic period, 52 Coptic, 103 Islamic and 140 Nubian, plus 360 reflecting the history of Aswan; the Arabic page records 5,000 artefacts representing the development of Egyptian civilization and Nubian heritage, and an outdoor display of 68 unique pieces of large statues and stelae. The totals and the outdoor counts are different numbers on the two pages, so both are carried here and neither is corrected.",
-            "ar": "الأرقام مختلفة والاتنين مكتوبين. الصفحة الإنجليزية بتسجل 3000 قطعة من الآثار المصرية مسجلة، بمعرض مفتوح فيه 90 قطعة أثرية نادرة وقاعات جوه فيها 50 قطعة من عصور ما قبل التاريخ، و503 من العصر الفرعوني، و52 قبطية، و103 إسلامية، و140 نوبية، بالإضافة لسنة 360 بتعكس تاريخ أسوان؛ والصفحة العربية بتسجل 5000 قطعة أثرية بتمثل تطور الحضارة المصرية والتراث النوبي، وعرض خارجي فيه 68 قطعة فريدة من التماثيل الكبيرة واللوحات. الإجماليات وأرقام العرض الخارجي مختلفة على الصفحتين، فالاتنين مكتوبين هنا ومفيش واحد فيهم بيتصحح."
-          },
-          "source_urls": [
-            "https://en.wikipedia.org/wiki/Nubian_Museum",
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9"
-          ]
-        },
-        {
-          "text": {
-            "en": "What it actually tells is the Nubian story, and that is why it is not just another antiquities museum. The Arabic page records that it holds information on Nubian history from prehistory to the present, with the most important Nubian customs and traditions and the Nubian language; it records Nubian civilization displayed side by side with the Egyptian, the quarries of Nubia including diorite and gemstones, burial methods and pottery of the first group, small human and animal figures of fired clay from the Old and Middle Kingdoms, and the sculpture of the 25th Dynasty. The English page records the largest part of the museum given to monumental pieces. Go for the sequence, not the individual treasures.",
+            "en": "What it actually tells is the Nubian story, and that is why it is not just another antiquities museum. The Arabic page records that it holds information on Nubian history from prehistory to the present, with the most important Nubian customs and traditions and the Nubian language; it records Nubian civilization displayed side by side with the Egyptian, the quarries of Nubia including diorite and gemstones, burial methods and pottery of the first group, small human and animal figures of fired clay from the Old and Middle Kingdoms, and the sculpture of the Twenty-fifth Dynasty. The English page records the largest part of the museum given to monumental pieces. Go for the sequence, not the individual treasures.",
             "ar": "اللي بيحكيه فعلا هو حكاية النوبة، وعشان كده هو مش متحف آثار تاني. الصفحة العربية بتسجل إنه فيه معلومات عن تاريخ النوبة من عصور ما قبل التاريخ لحد دلوقتي، ومعاها أهم العادات والتقاليد النوبية واللغة النوبية؛ وبتسجل الحضارة النوبية معروضة جنب المصرية، ومحاجر النوبة ومنها الديوريت والأحجار الكريمة، وطرق الدفن والفخار بتاعة المجموعة الأولى، والتماثيل الصغيرة للبشر والحيوانات من الطمي المحروق من الدولتين القديمة والوسطى، ونحت الأسرة السنة 25. والصفحة الإنجليزية بتسجل إن أكبر جزء من المتحف للقطع الضخمة. روح عشان التسلسل مش عشان كنز معين."
           },
           "source_urls": [
@@ -14100,11 +14149,21 @@
       "ar": "تاريخ النوبة في مبنى واحد في أسوان: قاعة العرض الرئيسية تحت الأرض ومعاها القطع الضخمة، وتلات طوابق قطع من عصور ما قبل التاريخ للعصر الإسلامي، والمكتبة، وحديقة متخططة كالنيل من منابعه لمصر، ومعاها نموذج لبيت نوبي بيشرح حياة القرية مش واقف كبيت أثري. واللافتات بالعربي والإنجليزي، والمتحف هو المكان اللي تقرا فيه حكاية النوبة بالترتيب قبل أو بعد المواقع اللي فوق النهر.",
       "sources": [
         "https://en.wikipedia.org/wiki/Nubian_Museum",
-        "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9"
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9",
+        "https://egymonuments.gov.eg/en/museums/nubia-museum",
+        "https://www.archnet.org/sites/1030",
+        "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/nubian-museum",
+        "https://whc.unesco.org/en/list/88/",
+        "https://kids.britannica.com/scholars/article/Asw%C4%81n/10015"
       ],
       "source_urls": [
         "https://en.wikipedia.org/wiki/Nubian_Museum",
-        "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9"
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9",
+        "https://egymonuments.gov.eg/en/museums/nubia-museum",
+        "https://www.archnet.org/sites/1030",
+        "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/nubian-museum",
+        "https://whc.unesco.org/en/list/88/",
+        "https://kids.britannica.com/scholars/article/Asw%C4%81n/10015"
       ],
       "items": [
         {
@@ -14117,6 +14176,8 @@
             "ar": "المبنى منظم بالعمق. الصفحة العربية بتسجل تلات طوابق: بدروم فيه قاعة العرض الرئيسية ومعامل الترميم والورش ومخازن الآثار ومركز استقبال والمسرح المكشوف؛ ودور أرضي فيه المدخل الرئيسي وقاعة عرض وقاعة محاضرات وقاعة لكبار الزوار والأمن والإدارة؛ ودور أول فيه الكافيتريا والمكتبة وحجرات التصوير والميكروفيلم وإدارة المتحف. والصفحة الإنجليزية بتسجل تلات طوابق للعرض والتخزين ومعاها مكتبة ومركز معلومات. انزل الأول وبعدها اطلع."
           },
           "source_urls": [
+            "https://egymonuments.gov.eg/en/museums/nubia-museum",
+            "https://www.archnet.org/sites/1030",
             "https://en.wikipedia.org/wiki/Nubian_Museum",
             "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9"
           ]
@@ -14127,11 +14188,13 @@
             "ar": "القطع الضخمة"
           },
           "text": {
-            "en": "The monumental pieces are the biggest part of the collection and the reason the basement exists. The English page records that the largest part of the museum is occupied by the monumental pieces, reflecting phases of the development of Nubian culture and civilization, and the Arabic page records an outdoor display of 68 unique pieces of large statues and stelae, against 90 rare monumental pieces outdoors on the English page. Whatever the count, the scale is the point: these are objects that had to be moved whole, and moving them was the campaign.",
-            "ar": "القطع الضخمة هي أكبر جزء من المجموعة وسبب وجود البدروم. الصفحة الإنجليزية بتسجل إن أكبر جزء من المتحف مشغول بالقطع الضخمة، اللي بتعكس مراحل تطور الحضارة النوبية، والصفحة العربية بتسجل عرض خارجي فيه 68 قطعة فريدة من التماثيل الكبيرة واللوحات، مقابل 90 قطعة أثرية نادرة في العرض الخارجي على الصفحة الإنجليزية. وأي كان الرقم، الحجم هو المغزى: دي قطع كان لازم تتنقل كاملة، ونقلها هو الحملة نفسها."
+            "en": "The monumental pieces are the biggest part of the collection and the reason the basement exists. The English reference records that the largest part of the museum is occupied by the monumental pieces, reflecting phases of the development of Nubian culture and civilization; Archnet describes the basement as the main exhibition space with the diorama beside it, and the Aga Khan record photographs the hall with the statue of Ramesses II at its centre. The scale is the point: these are objects that had to be moved whole, and moving them was the campaign.",
+            "ar": "القطع الضخمة هي أكبر جزء في المجموعة وسبب وجود البدروم. المرجع الإنجليزي بيسجل إن أكبر جزء من المتحف محتله القطع الضخمة، وبتعكس مراحل تطور الثقافة والحضارة النوبية؛ وأرك نت بيوصف البدروم إنه مساحة العرض الرئيسية والديوراما جنبه، وسجل آغا خان بيصوّر القاعة وفي نصها تمثال رمسيس التاني. والمقاس هو النقطة: دي قطع كان لازم تتنقل كاملة، ونقلها هو الحملة نفسها."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Nubian_Museum",
+            "https://www.archnet.org/sites/1030",
+            "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/nubian-museum",
             "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9"
           ]
         },
@@ -14145,6 +14208,7 @@
             "ar": "الحديقة نموذج للنيل ومش زخرفة. الصفحة الإنجليزية بتسجل إن المتحف اتبنى على جرف شديد، وده بيسمح للموقع إنه يشيل تصميم بمقاس كامل للنيل من منابعه في إثيوبيا والسودان لمصر، وحديقة نباتية طبيعية حواليها فيها تنوع كبير من نبات مصر؛ والصفحة العربية بتسجل حديقة متحفية كبيرة وقطع من عصور مختلفة. وصفحة الوزارة بتضيف المجرى المائي والقنوات اللي بتوضح علاقة النهر بحياة القرية، ومعاها نموذج لبيت نوبي؛ والبيت ده بيشرح الحياة اليومية ومش بيت أثري منقول من قرية."
           },
           "source_urls": [
+            "https://egymonuments.gov.eg/en/museums/nubia-museum",
             "https://en.wikipedia.org/wiki/Nubian_Museum",
             "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9"
           ]
@@ -14155,12 +14219,13 @@
             "ar": "القطع المسمّاة"
           },
           "text": {
-            "en": "Then look for the named pieces, because they are the ones that carry the argument. The Arabic page lists a statue of Ramesses II, the shrine from the palace of Abrim, a model of the Philae temple, a stone stela of Amenhotep, the shrine of the baboon and the scorpion, horse gear and ornaments, tombstones, a statue of the Ba, a statue of Amordis, a stela of Tanutamun, a model of an Islamic tomb, the saqia and the shaduf, a skeleton from Wadi al-Kubaniya, a model of a Nubian burial from the first group and a statue of Khafre. It also records a human skeleton about 200,000 years old found in 1982 at Edkobatya in Aswan, which is the oldest thing in the building by a very long way.",
-            "ar": "بعدها دوّر على القطع المسمّاة، لأنها هي اللي شايلة الحجة. الصفحة العربية بتعدّد تمثال رمسيس التاني، ومقصورة قصر أبريم، ونموذج معبد فيلة، ولوحة حجرية لأمنحتب، ومقصورة البابون والعقرب، ولوازم وحليات الخيول، وشواهد قبور، وتمثال البا، وتمثال أمرديس، ولوحة تانوت آمون، ونموذج مقبرة إسلامية، والساقية والشادوف، وهيكل عظمي من وادي الكوبانية، ونموذج دفنة نوبية من المجموعة الأولى، وتمثال خفرع. وبتسجل كمان هيكل عظمي لإنسان عمره حوالي 200 ألف سنة اتلاقى سنة 1982 في إدكوباتيه بأسوان، وهو أقدم حاجة في المبنى بفرق كبير."
+            "en": "Then look for the named pieces, because they are the ones that carry the argument. The Arabic reference lists a statue of Ramesses II, the shrine from the palace of Abrim, a model of the Philae temple, a stone stela of Amenhotep, the shrine of the baboon and the scorpion, horse gear and ornaments, tombstones, a statue of the Ba, a statue of Amordis, a stela of Tanutamun, a model of an Islamic tomb, the saqia and the shaduf, a model of a Nubian burial from the first group and a statue of Khafre. The oldest thing in the building is a human skeleton found in the desert at Aswan, a long way older than any of the dynasties.",
+            "ar": "بعد كده دوّر على القطع المسمّاة، لأنها هي اللي شايلة الحجة. المرجع العربي بيسجل تمثال رمسيس التاني، ومقصورة قصر أبيرم، ومجسم معبد فيلة، ولوحة حجرية لأمنحتب، ومقصورة البابون والعقرب، وعُدد وخيول وحُلي، وشواهد قبور، وتمثال البا، وتمثال أمورديس، ولوحة تانوتامون، ومجسم مقبرة إسلامية، والساقية والشادوف، ومجسم دفنة نوبية من المجموعة الأولى، وتمثال خفرع. وأقدم حاجة في المبنى هيكل إنسان اتلقى في صحرا أسوان، وهو أقدم من أي أسرة بكتير."
           },
           "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9",
             "https://en.wikipedia.org/wiki/Nubian_Museum",
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9"
+            "https://www.archnet.org/sites/1030"
           ]
         },
         {
@@ -14173,8 +14238,8 @@
             "ar": "اللافتات بتعمل الشغل اللي القطع مش قادرة تعمله. الصفحة العربية بتسجل إن القطع من عصور ما قبل التاريخ وفيها لافتات توضيحية بالعربي والإنجليزي، وإن العرض بيحط الحضارة النوبية جنب المصرية مش جواها؛ وبتسجل كمان أقسام عن العادات النوبية واللغة النوبية. وده الفرق بين المتحف ده وجاليري حجر متنجي: المغزى شعب له لغة وطريقة عيش، مش تسلسل أسر بس."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Nubian_Museum",
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9"
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9",
+            "https://en.wikipedia.org/wiki/Nubian_Museum"
           ]
         },
         {
@@ -14188,7 +14253,9 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Nubian_Museum",
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9"
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9",
+            "https://www.archnet.org/sites/1030",
+            "https://egymonuments.gov.eg/en/museums/nubia-museum"
           ]
         }
       ]
@@ -14244,13 +14311,19 @@
     "sourceLabels": {
       "https://en.wikipedia.org/wiki/Nubian_Museum": "Nubian Museum, English Wikipedia",
       "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9": "متحف النوبة, Arabic Wikipedia",
-      "https://egymonuments.gov.eg/en/museums/nubia-museum": "Egyptian Ministry of Tourism and Antiquities"
+      "https://egymonuments.gov.eg/en/museums/nubia-museum": "Nubia Museum, Egyptian Ministry of Tourism and Antiquities",
+      "https://www.archnet.org/sites/1030": "Nubian Museum, Archnet (Aga Khan Award record)",
+      "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/nubian-museum": "Nubian Museum, Aga Khan Development Network",
+      "https://whc.unesco.org/en/list/88/": "Nubian Monuments from Abu Simbel to Philae, UNESCO",
+      "https://kids.britannica.com/scholars/article/Asw%C4%81n/10015": "Aswan, Britannica Scholars edition"
     },
     "map": {
       "lat": 24.079996,
       "lon": 32.889369,
       "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9"
-    }
+    },
+    "sources_verified": true,
+    "numberAudit": "2026-12-27"
   },
   "unfinished-obelisk": {
     "wear": [
