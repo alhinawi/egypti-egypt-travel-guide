@@ -13061,6 +13061,27 @@
     "vibes_note": "Editorial discovery tags, not measured facts.",
     "key_places": [
       {
+        "place_id": "esna",
+        "name": {
+          "en": "Temple of Esna",
+          "ar": "معبد إسنا"
+        },
+        "coordinates": {
+          "lat": 25.3,
+          "lon": 32.55,
+          "source_url": "https://en.wikipedia.org/wiki/Esna",
+          "precision_note": "Encyclopedia map point, not necessarily an entrance or routing destination."
+        },
+        "summary": {
+          "en": "The last temple in Egypt to be decorated with hieroglyphs, of which the hypostyle hall survives.",
+          "ar": "آخر معبد في مصر اتزين بالهيروغليفية، وفاضل منه قاعة الأعمدة.",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Temple_of_Esna",
+            "https://escholarship.org/uc/item/6k78t4w9"
+          ]
+        }
+      },
+      {
         "place_id": "dendera-temple-complex",
         "name": {
           "en": "Dendera temple complex",

@@ -1895,5 +1895,19 @@
       "https://egymonuments.gov.eg/en/monuments/temple-of-edfu",
       "https://www.britannica.com/place/Idfu"
     ]
+  },
+  "esna": {
+    "governorate": "qena",
+    "vibes": [
+      "historic"
+    ],
+    "eras": [
+      "ancient-egypt"
+    ],
+    "classification": "editorial",
+    "source_basis": [
+      "https://en.wikipedia.org/wiki/Temple_of_Esna",
+      "https://escholarship.org/uc/item/6k78t4w9"
+    ]
   }
 }

@@ -1892,5 +1892,17 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "changes": "resized, converted to WebP"
+  },
+  "esna": {
+    "file": "esna-temple",
+    "alt": {
+      "en": "The hypostyle hall of the temple of Esna, its columns and ceiling.",
+      "ar": "قاعة الأعمدة في معبد إسنا، أعمدتها وسقفها."
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Esna_31.jpg",
+    "author": "Olaf Tausch",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "changes": "resized, converted to WebP"
   }
 }

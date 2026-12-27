@@ -51861,5 +51861,307 @@
       "https://www.experienceegypt.eg/en/city/9/aswan-abu-simbel": "Experience Egypt, Aswan and Abu Simbel",
       "https://www.experienceegypt.eg/en/usefulinfo": "Experience Egypt, useful information"
     }
+  },
+  "esna": {
+    "see": {
+      "en": "Esna is one room and a set of columns, and both are worth the stop: the hall is what is left of a bigger temple whose sanctuary is under the streets around it, the ceiling carries a sky, and the columns carry a liturgy that survives nowhere else in Egypt.",
+      "ar": "إسنا أوضة واحدة ومجموعة أعمدة، والاتنين يستاهلوا الوقفة: القاعة هي اللي فاضل من معبد أكبر وقدس أقداسه تحت الشوارع اللي حواليه، والسقف شايل سما، والأعمدة شايلة نص طقسي مش محفوظ في مكان تاني في مصر.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Temple_of_Esna",
+        "https://escholarship.org/uc/item/6k78t4w9",
+        "https://egymonuments.gov.eg/en/news/restoration-works-on-the-ceiling-of-esna-temple/",
+        "https://egymonuments.gov.eg/en/news/new-scene-details-on-the-walls-and-columns-of-esna-temple"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Temple_of_Esna",
+        "https://escholarship.org/uc/item/6k78t4w9",
+        "https://egymonuments.gov.eg/en/news/restoration-works-on-the-ceiling-of-esna-temple/",
+        "https://egymonuments.gov.eg/en/news/new-scene-details-on-the-walls-and-columns-of-esna-temple"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The first thing to notice is how much of the town is missing. What stands is the hypostyle hall of a bigger temple whose sanctuary and side rooms are under the streets around it, so the visit is one room and a set of columns rather than a sequence of courts.",
+            "ar": "أول حاجة تاخد بالك منها هي قد إيه من المدينة ناقص. اللي واقف هو قاعة أعمدة معبد أكبر، وقدس أقداسه واوضه الجانبية تحت شوارع حواليه، فالزيارة أوضة واحدة ومجموعة أعمدة مش سلسلة صحون."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Temple_of_Esna",
+            "https://escholarship.org/uc/item/6k78t4w9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The ceiling comes before the walls. It carries astronomical imagery, stars and planets and constellations and the zodiac, and it is the part of the building most people walk through without raising their head.",
+            "ar": "السقف قبل الحيطان. شايل صور فلكية، نجوم وكواكب وأبراج ودائرة البروج، وهو الجزء اللي أكتر الناس بتعديه من غير ما ترفع راسها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Temple_of_Esna",
+            "https://escholarship.org/uc/item/6k78t4w9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The columns are the text. Fourteen of them keep parts of a temple ritual, and the encyclopedia says the whole ritual survives here and nowhere else, which makes a row of columns the most complete liturgy left from ancient Egypt.",
+            "ar": "الأعمدة هي النص. أربعتاشر عمود محتفظين بأجزاء من طقس معبدي، والموسوعة بتقول إن الطقس كله محفوظ هنا ومش محفوظ في مكان تاني، وده بيخلي صف أعمدة أكمل نص طقسي فاضل من مصر القديمة."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Temple_of_Esna",
+            "https://escholarship.org/uc/item/6k78t4w9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Two of the scenes are the reason photographers stop. The dance of the pharaoh before the gods and the catching of fish and birds with a clap net appear on these walls and are described as unique, and the ministry has recorded further scene details coming out on the walls and columns as work continues.",
+            "ar": "منظرين هما السبب إن المصورين بيقفوا. رقصة الملك قدام المعبودات وصيد السمك والطير بالشبكة القافلة موجودين على الحيطان وموصوفين كفريدين، والوزارة سجلت تفاصيل مناظر تانية بتطلع على الحيطان والأعمدة مع استمرار الشغل."
+          },
+          "source_urls": [
+            "https://escholarship.org/uc/item/6k78t4w9",
+            "https://egymonuments.gov.eg/en/news/new-scene-details-on-the-walls-and-columns-of-esna-temple"
+          ]
+        },
+        {
+          "text": {
+            "en": "The end of the story is the part worth carrying out of the door. This is the last temple in Egypt that received hieroglyphic decoration, and the encyclopedia ties that to the script itself: Middle Egyptian with some Demotic influence, and priestly writers stretching the signs with the acrophonic principle to say more with fewer glyphs.",
+            "ar": "آخر الحكاية هو الجزء اللي يستاهل تخرجه معاك من الباب. ده آخر معبد في مصر اتزين بالهيروغليفية، والموسوعة بتربط ده بالخط نفسه: مصري وسيط بتأثير ديموطيقي، وكتّاب من الكهنة بيستخدموا مبدأ القيمة الصوتية للحرف الأول عشان يقولوا أكتر بحروف أقل."
+          },
+          "source_urls": [
+            "https://escholarship.org/uc/item/6k78t4w9",
+            "https://en.wikipedia.org/wiki/Temple_of_Esna"
+          ]
+        }
+      ]
+    },
+    "nearby": {
+      "scope": "regional",
+      "items": [
+        {
+          "text": {
+            "en": "Esna is in Qena Governorate on the west bank, about sixty-four kilometres south of Luxor by both sources' measure. Luxor and its temples are the nearest big group, and Edfu is the next temple south on the same river.",
+            "ar": "إسنا في محافظة قنا على الضفة الغربية، على حوالي أربعة وستين كيلومتر جنوب الأقصر بمقياس المصدرين. الأقصر ومعابدها أقرب مجموعة كبيرة، وإدفو هو المعبد اللي بعده في الجنوب على نفس النهر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Temple_of_Esna",
+            "https://escholarship.org/uc/item/6k78t4w9"
+          ]
+        }
+      ]
+    },
+    "wear": [
+      {
+        "text": {
+          "en": "For outdoor visits, bring sun protection and comfortable shoes. Cover arms and legs when required at religious sites.",
+          "ar": "للزيارات الخارجية خد معاك حماية من الشمس وجزمة مريحة، وغطّي الذراعين والرجلين لما المكان الديني يطلب كده."
+        },
+        "source_urls": [
+          "https://www.experienceegypt.eg/en/usefulinfo"
+        ]
+      }
+    ],
+    "weather": {
+      "en": "Choose the cooler months for temple visits. The station normals here describe the region around Luxor and Qena, which is the same climate band as Esna.",
+      "ar": "اختار الشهور الأبرد لزيارة المعابد. متوسطات المحطة هنا بتوصف المنطقة حوالين الأقصر وقنا، وهي نفس النطاق المناخي بتاع إسنا.",
+      "station_note": {
+        "ar": "متوسطات محطة Asswan للمنطقة، مش قياس في المكان أو توقعات اليوم.",
+        "en": "Regional Asswan station normals, not on-site measurements or today’s forecast."
+      },
+      "period": "1991-2020",
+      "months": [
+        {
+          "month": 1,
+          "precipitation_mm": 0.1,
+          "high_c": 23.24,
+          "low_c": 9.98,
+          "mean_c": 16.32
+        },
+        {
+          "month": 2,
+          "precipitation_mm": 0.02,
+          "high_c": 25.86,
+          "low_c": 11.7,
+          "mean_c": 18.61
+        },
+        {
+          "month": 3,
+          "precipitation_mm": 0.59,
+          "high_c": 30.26,
+          "low_c": 15.47,
+          "mean_c": 22.87
+        },
+        {
+          "month": 4,
+          "precipitation_mm": 0.32,
+          "high_c": 35.49,
+          "low_c": 20.09,
+          "mean_c": 27.95
+        },
+        {
+          "month": 5,
+          "precipitation_mm": 0.1,
+          "high_c": 39.46,
+          "low_c": 24.57,
+          "mean_c": 32.24
+        },
+        {
+          "month": 6,
+          "precipitation_mm": 0,
+          "high_c": 41.61,
+          "low_c": 26.73,
+          "mean_c": 34.39
+        },
+        {
+          "month": 7,
+          "precipitation_mm": 0,
+          "high_c": 41.91,
+          "low_c": 27.76,
+          "mean_c": 35.07
+        },
+        {
+          "month": 8,
+          "precipitation_mm": 0,
+          "high_c": 41.92,
+          "low_c": 27.93,
+          "mean_c": 34.98
+        },
+        {
+          "month": 9,
+          "precipitation_mm": 0.13,
+          "high_c": 39.97,
+          "low_c": 25.49,
+          "mean_c": 32.69
+        },
+        {
+          "month": 10,
+          "precipitation_mm": 0.72,
+          "high_c": 36.39,
+          "low_c": 22.31,
+          "mean_c": 29.16
+        },
+        {
+          "month": 11,
+          "precipitation_mm": 0,
+          "high_c": 29.77,
+          "low_c": 16.2,
+          "mean_c": 22.7
+        },
+        {
+          "month": 12,
+          "precipitation_mm": 0.05,
+          "high_c": 24.47,
+          "low_c": 11.35,
+          "mean_c": 17.55
+        }
+      ]
+    },
+    "sources_verified": true,
+    "reviewedAt": "2026-12-27",
+    "map": {
+      "lat": 25.3,
+      "lon": 32.55,
+      "source": "https://en.wikipedia.org/wiki/Esna"
+    },
+    "eat_note": {
+      "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate.",
+      "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة."
+    },
+    "eat": [
+      {
+        "name": {
+          "en": "Hibiscus tea",
+          "ar": "كركديه"
+        },
+        "source_urls": [
+          "https://www.experienceegypt.eg/en/home/culture",
+          "https://www.experienceegypt.eg/en/usefulinfo"
+        ]
+      }
+    ],
+    "history": {
+      "en": "Esna is where the writing stops. Its temple is the last one in Egypt that received hieroglyphic decoration, and what stands of it is a single hypostyle hall with a sky on the ceiling and a liturgy on the columns, while the sanctuary it once led to is under the streets of the town around it. The site is older than the building: there was an important town here from the Middle Kingdom at least, and the temple that survives is a Ptolemaic one with a Roman hall added to it.\n\nThe god is the reason the texts read the way they do. This was a temple to a creator who was not fixed as male or female, appearing as Khnum or Khnum-Ra and as the goddess Neith, and the priests who wrote on these walls were working in a tradition near its end, stretching the signs to say more with fewer glyphs.",
+      "ar": "إسنا هي المكان اللي الكتابة بتقف فيه. معبدها هو آخر معبد في مصر اتزين بالهيروغليفية، واللي واقف منه قاعة أعمدة واحدة بس، سقفها سما وأعمدتها نص طقسي، أما قدس الأقداس اللي كانت بتوصّل ليه فبقى تحت شوارع البلد اللي حواليه. والموقع أقدم من المبنى: كانت هنا مدينة مهمة من الدولة الوسطى على الأقل، والمعبد اللي فاضل بطلمي، واتضافت ليه قاعة في العصر الروماني.\n\nوالمعبود هو سبب إن النصوص بتتقرا بالشكل ده. ده كان معبد لخالق مش متحدد ذكر ولا أنثى، بيظهر كخنوم أو خنوم رع وكالإلهة نيت، والكهنة اللي كتبوا على الحيطان دي كانوا شغالين في تقليد قرب من آخره، وبيستخدموا العلامات بطريقة تطلع معنى أكتر بحروف أقل.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Temple_of_Esna",
+        "https://escholarship.org/uc/item/6k78t4w9",
+        "https://egymonuments.gov.eg/en/news/restoration-works-on-the-ceiling-of-esna-temple/",
+        "https://egymonuments.gov.eg/en/news/new-scene-details-on-the-walls-and-columns-of-esna-temple"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Temple_of_Esna",
+        "https://escholarship.org/uc/item/6k78t4w9",
+        "https://egymonuments.gov.eg/en/news/restoration-works-on-the-ceiling-of-esna-temple/",
+        "https://egymonuments.gov.eg/en/news/new-scene-details-on-the-walls-and-columns-of-esna-temple"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Esna is the last temple in Egypt that was still being written on. The encyclopedia dates its decoration to the Roman period and calls it the last Egyptian temple decorated with hieroglyphic texts, which is why its walls are a record of a religion at the end of its long run rather than at its height. The site itself is older than the building: the encyclopedia notes archaeological evidence from as early as the Middle Kingdom, when this was already an important town on the west bank.",
+            "ar": "إسنا هي آخر معبد في مصر كان لسه بيتكتب عليه. الموسوعة بتأرخ زينته للعصر الروماني وبتسميه آخر معبد مصري اتزين بنصوص هيروغليفية، وعشان كده حيطانه سجل لدين في آخر مشواره الطويل مش في قمته. والموقع نفسه أقدم من المبنى: الموسوعة بتذكر أدلة أثرية من عهد الدولة الوسطى على الأقل، لما كانت المدينة دي أصلًا مدينة مهمة على الضفة الغربية."
+          },
+          "source_urls": [
+            "https://escholarship.org/uc/item/6k78t4w9",
+            "https://en.wikipedia.org/wiki/Temple_of_Esna"
+          ]
+        },
+        {
+          "text": {
+            "en": "The god here is not a simple one. Both sources describe a temple to an androgynous creator who could be male or female, appearing as Khnum or Khnum-Ra and as the goddess Neith, with Heka, Menhyt and Nebetu also worshipped in it. That is a different theology from the usual temple with one god and his family, and it is the reason the texts here are worth reading rather than counting.",
+            "ar": "المعبود هنا مش بسيط. المصدرين بيوصفوا معبد لخالق يجمع الذكر والأنثى، بيظهر كخنوم أو خنوم رع وكالإلهة نيت، ومعاهم حكا ومنحيت ونبتو. دي لاهوت مختلف عن المعبد المعتاد بمعبود واحد وأسرته، وعشان كده النصوص هنا تستاهل تتقرا مش تتعد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Temple_of_Esna",
+            "https://escholarship.org/uc/item/6k78t4w9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The building is Ptolemaic with a Roman extension. The English reference records the start under Ptolemy V Epiphanes, decoration continuing under Ptolemy VI Philometor, Ptolemy VIII and Cleopatra II, and a large columned hall added in the Roman period, probably under Claudius, with decoration running on to the reign of Decius in the third century. The encyclopedia gives the same outline: erected in the Ptolemaic period, enlarged with a hypostyle hall decorated mainly in Roman times.",
+            "ar": "المبنى بطلمي بامتداد روماني. المرجع الإنجليزي بيسجل البداية في عهد بطلميوس الخامس إبيفانيس، والزينة مستمرة في عهد بطلميوس السادس فيلوميتور وبطلميوس الثامن وكليوباترا الثانية، وقاعة أعمدة كبيرة اتضافت في العصر الروماني، على الأرجح في عهد كلوديوس، والزينة كملت لحد عهد ديسيوس في القرن التالت. والموسوعة بتدي نفس الخط: اتبنى في العصر البطلمي واتوسع بقاعة أعمدة اتزينت أغلبها في العصر الروماني."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Temple_of_Esna",
+            "https://escholarship.org/uc/item/6k78t4w9"
+          ]
+        },
+        {
+          "text": {
+            "en": "What survives is one room, and the rest is under the town. Both sources say it plainly: only the large hypostyle hall still stands, while the sanctuary and the other rooms have gone or lie beneath the modern city. That is the fact to hold on to while walking round it, because the hall is not a small temple, it is the front of a big one with the back cut off.",
+            "ar": "اللي فاضل أوضة واحدة، والباقي تحت البلد. المصدرين بيقولوها صريحة: قاعة الأعمدة الكبيرة بس هي اللي واقفة، أما قدس الأقداس وباقي الاوض فاتشالوا أو بقوا تحت المدينة الحديثة. دي الحقيقة اللي تتمسك بيها وانت بتلف حوالين المكان، لأن القاعة مش معبد صغير، هي وش معبد كبير اتقطع ضهره."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Temple_of_Esna",
+            "https://escholarship.org/uc/item/6k78t4w9"
+          ]
+        },
+        {
+          "text": {
+            "en": "The ceiling is a sky and the columns are a liturgy. The English reference describes the ceiling decorated with stars, planets, constellations and the zodiac, and the walls carrying religious texts, calendars, hymns and offering scenes; the encyclopedia adds that fourteen of the columns preserve parts of a temple ritual and that it is the only temple ritual of ancient Egypt preserved in its entirety.",
+            "ar": "السقف سما والأعمدة طقس. المرجع الإنجليزي بيوصف السقف مزين بنجوم وكواكب وأبراج ودائرة البروج، والحيطان شايلة نصوص دينية وتقاويم وتراتيل ومناظر تقديم القرابين؛ والموسوعة بتضيف إن أربعتاشر عمود محتفظين بأجزاء من طقس معبدي وإنه الطقس الوحيد من مصر القديمة المحفوظ بالكامل."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Temple_of_Esna",
+            "https://escholarship.org/uc/item/6k78t4w9"
+          ]
+        },
+        {
+          "text": {
+            "en": "Two scenes on these walls have no parallel, and the ministry has been adding to the list. The encyclopedia names the dance of the pharaoh before the gods and the catching of fish and birds with a clap net as unique ritual scenes; the ministry's own news records new scene details coming out on the walls and columns, and restoration work on the ceiling of the hall.",
+            "ar": "فيه منظرين على الحيطان ملهومش مثيل، والوزارة بتضيف للقايمة. الموسوعة بتسمي رقصة الملك قدام المعبودات وصيد السمك والطير بالشبكة القافلة كمناظر طقسية فريدة؛ وأخبار الوزارة بتسجل تفاصيل مناظر جديدة بتطلع على الحيطان والأعمدة، وشغل ترميم على سقف القاعة."
+          },
+          "source_urls": [
+            "https://escholarship.org/uc/item/6k78t4w9",
+            "https://egymonuments.gov.eg/en/news/restoration-works-on-the-ceiling-of-esna-temple/",
+            "https://egymonuments.gov.eg/en/news/new-scene-details-on-the-walls-and-columns-of-esna-temple"
+          ]
+        }
+      ]
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Temple_of_Esna": "Temple of Esna, English Wikipedia",
+      "https://escholarship.org/uc/item/6k78t4w9": "Esna, UCLA Encyclopedia of Egyptology (Hallof, 2011)",
+      "https://egymonuments.gov.eg/en/news/restoration-works-on-the-ceiling-of-esna-temple/": "Ministry of Tourism and Antiquities, restoration of the Esna ceiling",
+      "https://egymonuments.gov.eg/en/news/new-scene-details-on-the-walls-and-columns-of-esna-temple": "Ministry of Tourism and Antiquities, new scene details at Esna",
+      "https://www.experienceegypt.eg/en/home/culture": "Experience Egypt, culture",
+      "https://www.experienceegypt.eg/en/usefulinfo": "Experience Egypt, Qena and Luxor",
+      "https://www.experienceegypt.eg/en/usefulinfo": "Experience Egypt, useful information"
+    }
   }
 }
