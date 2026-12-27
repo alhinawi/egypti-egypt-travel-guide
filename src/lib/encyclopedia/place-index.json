@@ -1910,6 +1910,20 @@
    "https://escholarship.org/uc/item/6k78t4w9"
   ]
  },
+ "wadi-es-sebua": {
+     "governorate": "aswan",
+     "vibes": [
+      "historic"
+     ],
+     "eras": [
+      "ancient-egypt"
+     ],
+     "classification": "editorial",
+     "source_basis": [
+      "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
+      "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua"
+     ]
+    },
  "amada": {
      "governorate": "aswan",
      "vibes": [
