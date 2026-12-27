@@ -73,7 +73,7 @@ test('every source is https and the article records its review date',()=>{
     assert.ok(a[k].source_urls.every((s:string)=>s.startsWith('https://')));
     for(const i of a[k].items)assert.ok(i.source_urls.every((s:string)=>s.startsWith('https://')));
   }
-  assert.equal(a.reviewedAt,'2026-12-22');
+  assert.equal(a.reviewedAt,'2026-12-27');
 });
 
 test('the Egyptian temple name is transliterated, not left as the word for bridge',()=>{
@@ -81,4 +81,18 @@ test('the Egyptian temple name is transliterated, not left as the word for bridg
   assert.ok(h.includes('دجسر دجسرو'),'the Arabic must carry the temple name');
   assert.ok(!h.includes('جسر جسرو'),'جسر جسرو reads as bridge bridge, not the temple name');
   assert.doesNotMatch(h,/سموه جسر/);
+});
+
+test('the re-verified history items each carry a publisher outside Wikipedia',()=>{
+  for(const n of [0,1,2,4,5,8,9,10]){
+    const fams=new Set(a.history.items[n].source_urls.map((u:string)=>new URL(u).hostname.replace(/^www\./,'')));
+    const outside=[...fams].filter(f=>!/wikipedia\.org$/.test(f as string));
+    assert.ok(outside.length>0,`history item ${n+1} rests on Wikipedia alone`);
+  }
+});
+
+test('the three published reign spans are all named',()=>{
+  const h=items('history');
+  assert.match(h,/coregency of about 1479 to 1473 and a sole reign of about 1473 to 1458/);
+  assert.match(h,/the Ministry dates her to about 1473 to 1458/);
 });
