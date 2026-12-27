@@ -2504,6 +2504,27 @@
     "vibes_note": "Editorial discovery tags, not measured facts.",
     "key_places": [
       {
+        "place_id": "amada",
+        "name": {
+          "en": "Temple of Amada",
+          "ar": "معبد أمادا"
+        },
+        "coordinates": {
+          "lat": 22.73115,
+          "lon": 32.26261,
+          "source_url": "https://en.wikipedia.org/wiki/Temple_of_Amada",
+          "precision_note": "Encyclopedia map point, not necessarily an entrance or routing destination."
+        },
+        "summary": {
+          "en": "One of the oldest Egyptian temples in Nubia, built by three kings of the Eighteenth Dynasty and moved whole on rails in the 1960s.",
+          "ar": "واحد من أقدم المعابد المصرية في النوبة، بناه تلات ملوك من الأسرة الثامنة عشر واتنقل بكله على قضبان في الستينات.",
+          "sources": [
+            "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+            "https://en.wikipedia.org/wiki/Temple_of_Amada"
+          ]
+        }
+      },
+      {
         "place_id": "kalabsha",
         "name": {
           "en": "Temple of Kalabsha",

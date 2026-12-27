@@ -2485,5 +2485,21 @@
     "url": "https://commons.wikimedia.org/wiki/File:DSC07643_Kalabsha_-_main_pilons.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:DSC07643_Kalabsha_-_main_pilons.jpg",
     "checkedAt": "2026-12-27"
+  },
+  {
+    "placeId": "amada",
+    "provider": "Wikimedia Commons",
+    "kind": "archive",
+    "title": {
+      "ar": "أرشيف: النقوش المرسومة",
+      "en": "Archive: the painted reliefs"
+    },
+    "scope": {
+      "ar": "صورة أرشيفية واحدة للنقوش المرسومة من جوه، مش جولة مصورة للمعبد ومش بديل عن زيارة الموقع.",
+      "en": "A single archival photograph of the painted reliefs inside. It is not a walkthrough of the temple and not a substitute for the visit."
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Tempel_Amada_105.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tempel_Amada_105.jpg",
+    "checkedAt": "2026-12-27"
   }
 ]
