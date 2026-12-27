@@ -5916,15 +5916,15 @@
       "en": "The biggest temple complex in Egypt, and the one that shows what a temple was for rather than only what it looked like: thirty pharaohs adding to the same sacred ground over nearly two thousand years, a hall of 134 columns built to make a person small, and a lake, a keep of obelisks and a wall of mud brick and stone that later faiths walked into and reused. You do not see Karnak in one visit so much as pick a line through it.",
       "ar": "أكبر مجمع معابد في مصر، وهو اللي بيوريك المعبد كان ليه إيه مش شكله بس: تلاتين فرعون بيضيفوا على نفس الأرض المقدسة على مدى قريب من ألفين سنة، وقاعة ب134 عمود اتعملت عشان تخلي الواقف فيها صغير، وبحيرة مقدسة ومسلات وسور الأخير اللي دخلته أجيال بعد كده واستخدمته. الكرنك مش بيتشاف في زيارة واحدة، إنت بتختار خط تمشي فيه.",
       "sources": [
-  "https://en.wikipedia.org/wiki/Karnak",
-  "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D9%86%D9%83",
-  "https://www.britannica.com/topic/Karnak"
-],
+        "https://en.wikipedia.org/wiki/Karnak",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D9%86%D9%83",
+        "https://www.britannica.com/topic/Karnak"
+      ],
       "source_urls": [
-  "https://en.wikipedia.org/wiki/Karnak",
-  "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D9%86%D9%83",
-  "https://www.britannica.com/topic/Karnak"
-],
+        "https://en.wikipedia.org/wiki/Karnak",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D9%86%D9%83",
+        "https://www.britannica.com/topic/Karnak"
+      ],
       "items": [
         {
           "text": {
@@ -5944,9 +5944,9 @@
             "ar": "الاسم حديث وهو اسم بلد. المرجع الإنجليزي بيسجل إن الكرنك خد اسمه من قرية الكرنك القريبة، على حوالي 2.5 كيلومتر شمال الأقصر، وإن اسم القرية معناه القرية المحصنة. يعني الموقع اللي اليونانيين والرومان كتبوا عنه كجزء من طيبة بيتسمى النهارده على اسم بلد كبرت جانبه، وده يستاهل تفتكره لما حجم المكان يخليه يبان مجرد. والموسوعة البريطانية بتتعامل مع القرية كمصدر الاسم بنفس الطريقة: بتوصف الكرنك كقرية في محافظة الأقصر وهي اللي إدت اسمها للنص الشمالي من أطلال طيبة."
           },
           "source_urls": [
-  "https://en.wikipedia.org/wiki/Karnak",
-  "https://www.britannica.com/topic/Karnak"
-]
+            "https://en.wikipedia.org/wiki/Karnak",
+            "https://www.britannica.com/topic/Karnak"
+          ]
         },
         {
           "text": {
@@ -6015,8 +6015,8 @@
             "en": "The modern record is a list of people looking. The English reference records the first European description of the complex by an unknown Venetian in 1589, the name Karnak first attested in 1668 through two Capuchin missionaries, the first drawing in Paul Lucas's account of 1704, and then a run of visitors through the eighteenth century ending with the scientists of Napoleon's expedition in 1798 and 1799. It also records the excavation and restoration of the Precinct of Mut by a Johns Hopkins team led by Betsy Bryan, after which that precinct opened to the public, with six hundred black granite statues found in the courtyard of her temple.",
             "ar": "السجل الحديث ليستة ناس بتتفرج. المرجع الإنجليزي بيسجل أول وصف أوروبي للمجمع على إيد واحد فينيسي مجهول سنة 1589، وأول ذكر لاسم الكرنك سنة 1668 عن طريق راهبين كابوشيين، وأول رسم في كتاب بول لوكاس سنة 1704، وبعدها سلسلة زوار في القرن التمنتاشر تنتهي بعلماء حملة نابليون في 1798 و1799. وبيسجل كمان حفائر وترميم قسم موت على إيد فريق جامعة جونز هوبكنز بقيادة بيتسي برايان، وبعدها القسم ده اتفتح للجمهور، واتلقى في صحن معبدها ستمية تمثال من الجرانيت الأسود."
           },
-                    "singleSource": "No second publisher found for the travel history: Britannica's Karnak entry and the ministry page cover the monument and its excavation but not the 1589 Venetian description, the 1668 attestation of the name or Paul Lucas's 1704 drawing, and the digital Karnak project does not cover them either.",
-"source_urls": [
+          "singleSource": "No second publisher found for the travel history: Britannica's Karnak entry and the ministry page cover the monument and its excavation but not the 1589 Venetian description, the 1668 attestation of the name or Paul Lucas's 1704 drawing, and the digital Karnak project does not cover them either.",
+          "source_urls": [
             "https://en.wikipedia.org/wiki/Karnak"
           ]
         }
@@ -6779,7 +6779,6 @@
       "https://en.wikipedia.org/wiki/Valley_of_the_Kings": "Valley of the Kings, English Wikipedia",
       "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83": "وادي الملوك, Arabic Wikipedia",
       "https://whc.unesco.org/en/list/87/": "UNESCO World Heritage Centre, Ancient Thebes with its Necropolis",
-      "https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings": "Ministry of Tourism and Antiquities, Valley of the Kings",
       "https://egymonuments.gov.eg/ar/archaeological-sites/valley-of-the-kings": "وادي الملوك, Arabic ministry page"
     },
     "map": {
@@ -51637,103 +51636,103 @@
       }
     ],
     "weather": {
-  "ar": "اختار الشهور الأبرد لزيارة المعابد. محطة أسوان في البيانات دي بتوصف المنطقة حوالين المدينة، وهي نفس النطاق المناخي بتاع إدفو.",
-  "en": "Choose the cooler months for temple visits. The Aswan station in this dataset describes the region around the city, which is the same climate band as Edfu.",
-  "station_note": {
-    "ar": "متوسطات محطة Asswan للمنطقة، مش قياس في المكان أو توقعات اليوم.",
-    "en": "Regional Asswan station normals, not on-site measurements or today’s forecast."
-  },
-  "period": "1991-2020",
-  "months": [
-    {
-      "month": 1,
-      "precipitation_mm": 0.1,
-      "high_c": 23.24,
-      "low_c": 9.98,
-      "mean_c": 16.32
+      "ar": "اختار الشهور الأبرد لزيارة المعابد. محطة أسوان في البيانات دي بتوصف المنطقة حوالين المدينة، وهي نفس النطاق المناخي بتاع إدفو.",
+      "en": "Choose the cooler months for temple visits. The Aswan station in this dataset describes the region around the city, which is the same climate band as Edfu.",
+      "station_note": {
+        "ar": "متوسطات محطة Asswan للمنطقة، مش قياس في المكان أو توقعات اليوم.",
+        "en": "Regional Asswan station normals, not on-site measurements or today’s forecast."
+      },
+      "period": "1991-2020",
+      "months": [
+        {
+          "month": 1,
+          "precipitation_mm": 0.1,
+          "high_c": 23.24,
+          "low_c": 9.98,
+          "mean_c": 16.32
+        },
+        {
+          "month": 2,
+          "precipitation_mm": 0.02,
+          "high_c": 25.86,
+          "low_c": 11.7,
+          "mean_c": 18.61
+        },
+        {
+          "month": 3,
+          "precipitation_mm": 0.59,
+          "high_c": 30.26,
+          "low_c": 15.47,
+          "mean_c": 22.87
+        },
+        {
+          "month": 4,
+          "precipitation_mm": 0.32,
+          "high_c": 35.49,
+          "low_c": 20.09,
+          "mean_c": 27.95
+        },
+        {
+          "month": 5,
+          "precipitation_mm": 0.1,
+          "high_c": 39.46,
+          "low_c": 24.57,
+          "mean_c": 32.24
+        },
+        {
+          "month": 6,
+          "precipitation_mm": 0,
+          "high_c": 41.61,
+          "low_c": 26.73,
+          "mean_c": 34.39
+        },
+        {
+          "month": 7,
+          "precipitation_mm": 0,
+          "high_c": 41.91,
+          "low_c": 27.76,
+          "mean_c": 35.07
+        },
+        {
+          "month": 8,
+          "precipitation_mm": 0,
+          "high_c": 41.92,
+          "low_c": 27.93,
+          "mean_c": 34.98
+        },
+        {
+          "month": 9,
+          "precipitation_mm": 0.13,
+          "high_c": 39.97,
+          "low_c": 25.49,
+          "mean_c": 32.69
+        },
+        {
+          "month": 10,
+          "precipitation_mm": 0.72,
+          "high_c": 36.39,
+          "low_c": 22.31,
+          "mean_c": 29.16
+        },
+        {
+          "month": 11,
+          "precipitation_mm": 0,
+          "high_c": 29.77,
+          "low_c": 16.2,
+          "mean_c": 22.7
+        },
+        {
+          "month": 12,
+          "precipitation_mm": 0.05,
+          "high_c": 24.47,
+          "low_c": 11.35,
+          "mean_c": 17.55
+        }
+      ],
+      "source_urls": [
+        "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/Asswan_62414.csv"
+      ]
     },
-    {
-      "month": 2,
-      "precipitation_mm": 0.02,
-      "high_c": 25.86,
-      "low_c": 11.7,
-      "mean_c": 18.61
-    },
-    {
-      "month": 3,
-      "precipitation_mm": 0.59,
-      "high_c": 30.26,
-      "low_c": 15.47,
-      "mean_c": 22.87
-    },
-    {
-      "month": 4,
-      "precipitation_mm": 0.32,
-      "high_c": 35.49,
-      "low_c": 20.09,
-      "mean_c": 27.95
-    },
-    {
-      "month": 5,
-      "precipitation_mm": 0.1,
-      "high_c": 39.46,
-      "low_c": 24.57,
-      "mean_c": 32.24
-    },
-    {
-      "month": 6,
-      "precipitation_mm": 0,
-      "high_c": 41.61,
-      "low_c": 26.73,
-      "mean_c": 34.39
-    },
-    {
-      "month": 7,
-      "precipitation_mm": 0,
-      "high_c": 41.91,
-      "low_c": 27.76,
-      "mean_c": 35.07
-    },
-    {
-      "month": 8,
-      "precipitation_mm": 0,
-      "high_c": 41.92,
-      "low_c": 27.93,
-      "mean_c": 34.98
-    },
-    {
-      "month": 9,
-      "precipitation_mm": 0.13,
-      "high_c": 39.97,
-      "low_c": 25.49,
-      "mean_c": 32.69
-    },
-    {
-      "month": 10,
-      "precipitation_mm": 0.72,
-      "high_c": 36.39,
-      "low_c": 22.31,
-      "mean_c": 29.16
-    },
-    {
-      "month": 11,
-      "precipitation_mm": 0,
-      "high_c": 29.77,
-      "low_c": 16.2,
-      "mean_c": 22.7
-    },
-    {
-      "month": 12,
-      "precipitation_mm": 0.05,
-      "high_c": 24.47,
-      "low_c": 11.35,
-      "mean_c": 17.55
-    }
-  ],
-  "source_urls": [
-    "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/Asswan_62414.csv"
-  ]
-},
     "sources_verified": true,
     "reviewedAt": "2026-12-26",
     "map": {
@@ -52160,7 +52159,6 @@
       "https://egymonuments.gov.eg/en/news/restoration-works-on-the-ceiling-of-esna-temple/": "Ministry of Tourism and Antiquities, restoration of the Esna ceiling",
       "https://egymonuments.gov.eg/en/news/new-scene-details-on-the-walls-and-columns-of-esna-temple": "Ministry of Tourism and Antiquities, new scene details at Esna",
       "https://www.experienceegypt.eg/en/home/culture": "Experience Egypt, culture",
-      "https://www.experienceegypt.eg/en/usefulinfo": "Experience Egypt, Qena and Luxor",
       "https://www.experienceegypt.eg/en/usefulinfo": "Experience Egypt, useful information"
     }
   },
@@ -52440,562 +52438,840 @@
       "https://www.experienceegypt.eg/en/usefulinfo": "Experience Egypt, useful information"
     }
   },
-    "amada": {
-      "history": {
-        "en": "Amada is the oldest Egyptian temple still standing in Nubia, and the reason it can still be read is a piece of luck: a church plastered over the walls and kept the paint underneath out of the light for a thousand years. Three kings of the Eighteenth Dynasty built it in the fifteenth century BC, and it has been moved once, whole, which is a different story from the temples around it that came apart block by block. The temple was built for Amun-Ra and Ra-Horakhty, and its decoration keeps the king walking in to meet one or the other of them, which is the ritual the rooms were shaped around. What the trouble buys is small and complete: a facade that gives nothing away, and behind it the finest painted reliefs of any temple on Lake Nasser, with two royal inscriptions that historians still quote.",
-        "ar": "أمادا أقدم معبد مصري لسه واقف في النوبة، والسبب إنه لسه بيتقرا حظ: كنيسة طيّنت على الحيطة وحفظت الألوان اللي تحتها من الضوء ألف سنة. تلات ملوك من الأسرة الثامنة عشر بنوه في القرن الخامس عشر قبل الميلاد، واتنقل مرة واحدة وبكله على بعضه، ودي حكاية مختلفة عن المعابد اللي حواليه اللي اتفكّت بلوك بلوك. اللي بتاخده مقابل المشوار صغير وكامل: واجهة مش بتديك حاجة، ووراها أنضف نقوش مرسومة في أي معبد على بحيرة ناصر، ومعاها نقشين ملكيين المؤرخين لسه بينقلوا منهم. والمعبد نفسه مش كبير، والحكاية كلها في الحيطة اللي جوه، والكنيسة اللي طيّنتها هي اللي خلّتها توصلنا.",
-        "sources": [
-          "https://egymonuments.gov.eg/en/monuments/amada-temple/",
-          "https://en.wikipedia.org/wiki/Temple_of_Amada",
-          "https://whc.unesco.org/en/list/88/"
-        ],
-        "source_urls": [
-          "https://egymonuments.gov.eg/en/monuments/amada-temple/",
-          "https://en.wikipedia.org/wiki/Temple_of_Amada",
-          "https://whc.unesco.org/en/list/88/"
-        ],
-        "items": [
-          {
-            "text": {
-              "en": "The building is one of the oldest Egyptian temples left in Nubia, and three generations put it up: Thutmose III and his son Amenhotep II made the core in the fifteenth century BC, and Thutmose IV added the columned hall in front. UNESCO lists it as constructed by Tuthmosis III and Amenophis II, in the same entry as the other Nubian monuments.",
-              "ar": "المبنى واحد من أقدم المعابد المصرية اللي لسه في النوبة، وتلات أجيال بنوه: تحتمس التالت وابنه أمنحتب التاني عملوا القلب في القرن الخامس عشر قبل الميلاد، وتحتمس الرابع زوّد قاعة الأعمدة اللي قدام. واليونسكو بتسجله كمبنى شيده تحتمس التالت وأمنحتب التاني، في نفس القيد مع باقي آثار النوبة."
-            },
-            "source_urls": [
-              "https://egymonuments.gov.eg/en/monuments/amada-temple/",
-              "https://whc.unesco.org/en/list/88/"
-            ]
-          },
-          {
-            "text": {
-              "en": "The plan is the textbook one and the roof is what changed it. The original design ran pylon, forecourt, portico and sanctuary; Thutmose IV put a roof over the open forecourt and turned it into a hall, with his own offering scenes on the left and Thutmose III and Amenhotep II on the right.",
-              "ar": "التخطيط هو المعتاد، والسقف هو اللي غيّره. التصميم الأصلي كان صرح وصحن مكشوف وبوابة وقدس أقداس، وتحتمس الرابع حط سقف على الصحن المكشوف وحوّله قاعة، وحط مشاهد القرابين بتاعته على الشمال وتحتمس التالت وأمنحتب التاني على اليمين."
-            },
-            "source_urls": [
-              "https://egymonuments.gov.eg/en/monuments/amada-temple/",
-              "https://en.wikipedia.org/wiki/Temple_of_Amada"
-            ]
-          },
-          {
-            "text": {
-              "en": "Two texts on the walls are why historians stop here. On the rear wall of the sanctuary Amenhotep II recorded his campaign in the Levant in his third year, down to the seven chiefs he killed and hung from the prow of his boat; on the left thickness of the doorway Merenptah recorded a Libyan invasion beaten back in his fourth year.",
-              "ar": "نصين على الحيطة هما سبب وقوف المؤرخين هنا. على حيطة قدس الأقداس الخلفية أمنحتب التاني سجّل حملته في بلاد الشام في سنته التالتة، لحد السبعة رؤسا اللي قتلهم وعلّقهم على مقدمة مركبه؛ وعلى سمك الباب الشمال مرنبتاح سجّل غزوة ليبية اتردّت في سنته الرابعة."
-            },
-            "source_urls": [
-              "https://egymonuments.gov.eg/en/monuments/amada-temple/",
-              "https://en.wikipedia.org/wiki/Temple_of_Amada"
-            ]
-          },
-          {
-            "text": {
-              "en": "Amada survived because it stopped being a temple. It was turned into a church, probably in the sixth century, and the Christians plastered the hieroglyphs and painted their own figures over them, which is why the reliefs underneath came out of the plaster as bright as they are. Travellers drew the paintings in the eighteenth and nineteenth centuries, and they were destroyed soon after 1830, once the Egyptian art underneath was judged the more valuable of the two.",
-              "ar": "أمادا عاشت لأنها بطّلت تكون معبد. اتحوّلت كنيسة، على الأرجح في القرن السادس، والمسيحيين طيّنوا الهيروغليفية ورسموا شخصياتهم فوقها، وده سبب إن النقوش اللي تحتها طلعت من الطينة بنفس زهوة ألوانها. الرحّالة رسموا اللوحات في القرنين الثامن عشر والتاسع عشر، واتدمّرت بعد 1830 بشوية، لما الفن المصري اللي تحتها اتشاف إنه أغلى منهم."
-            },
-            "source_urls": [
-              "https://egymonuments.gov.eg/en/monuments/amada-temple/",
-              "https://en.wikipedia.org/wiki/Temple_of_Amada"
-            ]
-          },
-          {
-            "text": {
-              "en": "The other Nubian temples came apart block by block; Amada did not, because its plastered reliefs would not survive it. Engineers moved the whole building on rails to higher ground about 2.5 km away between 1964 and 1965. The ministry gives the distance, and the English reference gives the argument: taking it to pieces was judged too damaging to the painted walls in its seven halls.",
-              "ar": "معابد النوبة التانية اتفكّت بلوك بلوك، أما أمادا فمش، لأن نقوشها المطيّنة كانت مش هتستحمل. المهندسين نقلوا المبنى كله على قضبان لأرض أعلى على بعد حوالي 2.5 كيلومتر بين 1964 و1965. الوزارة بتدي المسافة، والمرجع الإنجليزي بيدي الحجة: التفكيك اتشاف إنه هيبوّظ الحيطة المرسومة في سبع قاعات."
-            },
-            "source_urls": [
-              "https://egymonuments.gov.eg/en/monuments/amada-temple/",
-              "https://en.wikipedia.org/wiki/Temple_of_Amada"
-            ]
-          }
-        ]
-      },
-      "see": {
-        "en": "The visit is short and almost all of it is inside. From the outside Amada is a low shell with a single doorway; the painted rooms behind it are the reason the drive is worth it.",
-        "ar": "الزيارة قصيرة وكلها تقريباً من جوه. من بره أمادا هيكل واطي وباب واحد، والأوض المرسومة اللي وراه هي سبب إن المشوار يستاهل.",
-        "sources": [
-          "https://egymonuments.gov.eg/en/monuments/amada-temple/",
-          "https://en.wikipedia.org/wiki/Temple_of_Amada",
-          "https://whc.unesco.org/en/list/88/"
-        ],
-        "source_urls": [
-          "https://egymonuments.gov.eg/en/monuments/amada-temple/",
-          "https://en.wikipedia.org/wiki/Temple_of_Amada",
-          "https://whc.unesco.org/en/list/88/"
-        ],
-        "items": [
-          {
-            "text": {
-              "en": "The interior is the visit. From outside Amada looks like a mudbrick storehouse with a gate, and nothing prepares you for the colour two rooms in: the innermost reliefs of Thutmose III and Amenhotep II are the finest cut and the best preserved of any temple on Lake Nasser.",
-              "ar": "الجوّه هو الزيارة. من بره أمادا شبه مخزن طوب لبن وباب، ومفيش حاجة بتجهزك للألوان اللي على بعد أوضتين: النقوش اللي في أعمق جزء، لتحتمس التالت وأمنحتب التاني، أنضف نقش وأحسن حفظاً من أي معبد على بحيرة ناصر."
-            },
-            "source_urls": [
-              "https://egymonuments.gov.eg/en/monuments/amada-temple/",
-              "https://en.wikipedia.org/wiki/Temple_of_Amada"
-            ]
-          },
-          {
-            "text": {
-              "en": "The doorway is a document. Merenptah's stela is cut into the left thickness of the entrance at eye level, and it reads as a report rather than as decoration: a Libyan invasion, his fourth year, and how it ended.",
-              "ar": "الباب وثيقة. لوحة مرنبتاح محفورة في سمك المدخل الشمال على مستوى العين، وبتتقرا تقرير مش زينة: غزوة ليبية، في سنته الرابعة، وإزاي انتهت."
-            },
-            "source_urls": [
-              "https://egymonuments.gov.eg/en/monuments/amada-temple/",
-              "https://en.wikipedia.org/wiki/Temple_of_Amada"
-            ]
-          },
-          {
-            "text": {
-              "en": "The sanctuary wall carries Amenhotep II's own account of the Levant campaign, and it is the same wall the church plastered, so the text survives in patches rather than in one run.",
-              "ar": "حيطة قدس الأقداس شايلة رواية أمنحتب التاني لحملته في الشام، وهي نفس الحيطة اللي الكنيسة طيّنتها، فالنص لسه موجود على قطع مش على بعضه."
-            },
-            "source_urls": [
-              "https://egymonuments.gov.eg/en/monuments/amada-temple/",
-              "https://en.wikipedia.org/wiki/Temple_of_Amada"
-            ]
-          },
-          {
-            "text": {
-              "en": "The ceiling Thutmose IV added is the reason the paint is there at all, and the columns under it still carry his offering scenes on the left and his father's and grandfather's on the right.",
-              "ar": "السقف اللي تحتمس الرابع حطه هو سبب وجود الألوان أصلاً، والأعمدة اللي تحته لسه شايلة مشاهد قرابينه على الشمال، ومشاهد أبوه وجده على اليمين."
-            },
-            "source_urls": [
-              "https://egymonuments.gov.eg/en/monuments/amada-temple/",
-              "https://en.wikipedia.org/wiki/Temple_of_Amada"
-            ]
-          }
-        ]
-      },
-      "nearby": {
-        "scope": "regional",
-        "items": [
-          {
-            "text": {
-              "en": "Amada stands alone in the desert at New Amada, a short way from the site it was built on. The other monuments of the same rescue campaign are the next stops on the Lake Nasser run, Wadi es-Sebua with Dakka and Maharraqa, and Kalabsha by the High Dam, and Aswan is the base for all of them.",
-              "ar": "أمادا واقفة لوحدها في الصحرا في أمادا الجديدة، على بعد مشوار قصير من الموقع اللي اتبنت فيه. وباقي آثار نفس حملة الإنقاذ هي الوقفات اللي بعدها في خط بحيرة ناصر، وادي السبوع ومعاها الدكة والمحرقة، وكلابشة جنب السد العالي، وأسوان هي القاعدة لكل ده."
-            },
-            "source_urls": [
-              "https://egymonuments.gov.eg/en/monuments/amada-temple/",
-              "https://en.wikipedia.org/wiki/Temple_of_Amada",
-              "https://whc.unesco.org/en/list/88/"
-            ]
-          }
-        ]
-      },
-      "wear": [
+  "amada": {
+    "history": {
+      "en": "Amada is the oldest Egyptian temple still standing in Nubia, and the reason it can still be read is a piece of luck: a church plastered over the walls and kept the paint underneath out of the light for a thousand years. Three kings of the Eighteenth Dynasty built it in the fifteenth century BC, and it has been moved once, whole, which is a different story from the temples around it that came apart block by block. The temple was built for Amun-Ra and Ra-Horakhty, and its decoration keeps the king walking in to meet one or the other of them, which is the ritual the rooms were shaped around. What the trouble buys is small and complete: a facade that gives nothing away, and behind it the finest painted reliefs of any temple on Lake Nasser, with two royal inscriptions that historians still quote.",
+      "ar": "أمادا أقدم معبد مصري لسه واقف في النوبة، والسبب إنه لسه بيتقرا حظ: كنيسة طيّنت على الحيطة وحفظت الألوان اللي تحتها من الضوء ألف سنة. تلات ملوك من الأسرة الثامنة عشر بنوه في القرن الخامس عشر قبل الميلاد، واتنقل مرة واحدة وبكله على بعضه، ودي حكاية مختلفة عن المعابد اللي حواليه اللي اتفكّت بلوك بلوك. اللي بتاخده مقابل المشوار صغير وكامل: واجهة مش بتديك حاجة، ووراها أنضف نقوش مرسومة في أي معبد على بحيرة ناصر، ومعاها نقشين ملكيين المؤرخين لسه بينقلوا منهم. والمعبد نفسه مش كبير، والحكاية كلها في الحيطة اللي جوه، والكنيسة اللي طيّنتها هي اللي خلّتها توصلنا.",
+      "sources": [
+        "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+        "https://en.wikipedia.org/wiki/Temple_of_Amada",
+        "https://whc.unesco.org/en/list/88/"
+      ],
+      "source_urls": [
+        "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+        "https://en.wikipedia.org/wiki/Temple_of_Amada",
+        "https://whc.unesco.org/en/list/88/"
+      ],
+      "items": [
         {
           "text": {
-            "en": "For outdoor visits, bring sun protection and comfortable shoes. Cover arms and legs when required at religious sites.",
-            "ar": "للزيارات الخارجية خد معاك حماية من الشمس وجزمة مريحة، وغطّي الذراعين والرجلين لما المكان الديني يطلب كده."
+            "en": "The building is one of the oldest Egyptian temples left in Nubia, and three generations put it up: Thutmose III and his son Amenhotep II made the core in the fifteenth century BC, and Thutmose IV added the columned hall in front. UNESCO lists it as constructed by Tuthmosis III and Amenophis II, in the same entry as the other Nubian monuments.",
+            "ar": "المبنى واحد من أقدم المعابد المصرية اللي لسه في النوبة، وتلات أجيال بنوه: تحتمس التالت وابنه أمنحتب التاني عملوا القلب في القرن الخامس عشر قبل الميلاد، وتحتمس الرابع زوّد قاعة الأعمدة اللي قدام. واليونسكو بتسجله كمبنى شيده تحتمس التالت وأمنحتب التاني، في نفس القيد مع باقي آثار النوبة."
           },
           "source_urls": [
-            "https://www.experienceegypt.eg/en/usefulinfo"
+            "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+            "https://whc.unesco.org/en/list/88/"
           ]
-        }
-      ],
-      "weather": {
-        "en": "Choose the cooler months for temple visits. The station normals here describe the region around Aswan, which is the same climate band as New Kalabsha.",
-        "ar": "اختار الشهور الأبرد لزيارة المعابد. متوسطات المحطة هنا بتوصف المنطقة حوالين أسوان، وهي نفس النطاق المناخي بتاع كلابشة الجديدة.",
-        "station_note": {
-          "ar": "متوسطات محطة Asswan للمنطقة، مش قياس في المكان أو توقعات اليوم.",
-          "en": "Regional Asswan station normals, not on-site measurements or today’s forecast."
         },
-        "period": "1991-2020",
-        "months": [
-          {
-            "month": 1,
-            "precipitation_mm": 0.1,
-            "high_c": 23.24,
-            "low_c": 9.98,
-            "mean_c": 16.32
-          },
-          {
-            "month": 2,
-            "precipitation_mm": 0.02,
-            "high_c": 25.86,
-            "low_c": 11.7,
-            "mean_c": 18.61
-          },
-          {
-            "month": 3,
-            "precipitation_mm": 0.59,
-            "high_c": 30.26,
-            "low_c": 15.47,
-            "mean_c": 22.87
-          },
-          {
-            "month": 4,
-            "precipitation_mm": 0.32,
-            "high_c": 35.49,
-            "low_c": 20.09,
-            "mean_c": 27.95
-          },
-          {
-            "month": 5,
-            "precipitation_mm": 0.1,
-            "high_c": 39.46,
-            "low_c": 24.57,
-            "mean_c": 32.24
-          },
-          {
-            "month": 6,
-            "precipitation_mm": 0,
-            "high_c": 41.61,
-            "low_c": 26.73,
-            "mean_c": 34.39
-          },
-          {
-            "month": 7,
-            "precipitation_mm": 0,
-            "high_c": 41.91,
-            "low_c": 27.76,
-            "mean_c": 35.07
-          },
-          {
-            "month": 8,
-            "precipitation_mm": 0,
-            "high_c": 41.92,
-            "low_c": 27.93,
-            "mean_c": 34.98
-          },
-          {
-            "month": 9,
-            "precipitation_mm": 0.13,
-            "high_c": 39.97,
-            "low_c": 25.49,
-            "mean_c": 32.69
-          },
-          {
-            "month": 10,
-            "precipitation_mm": 0.72,
-            "high_c": 36.39,
-            "low_c": 22.31,
-            "mean_c": 29.16
-          },
-          {
-            "month": 11,
-            "precipitation_mm": 0,
-            "high_c": 29.77,
-            "low_c": 16.2,
-            "mean_c": 22.7
-          },
-          {
-            "month": 12,
-            "precipitation_mm": 0.05,
-            "high_c": 24.47,
-            "low_c": 11.35,
-            "mean_c": 17.55
-          }
-        ]
-      },
-      "eat": [
         {
-          "name": {
-            "en": "Hibiscus tea",
-            "ar": "كركديه"
+          "text": {
+            "en": "The plan is the textbook one and the roof is what changed it. The original design ran pylon, forecourt, portico and sanctuary; Thutmose IV put a roof over the open forecourt and turned it into a hall, with his own offering scenes on the left and Thutmose III and Amenhotep II on the right.",
+            "ar": "التخطيط هو المعتاد، والسقف هو اللي غيّره. التصميم الأصلي كان صرح وصحن مكشوف وبوابة وقدس أقداس، وتحتمس الرابع حط سقف على الصحن المكشوف وحوّله قاعة، وحط مشاهد القرابين بتاعته على الشمال وتحتمس التالت وأمنحتب التاني على اليمين."
           },
           "source_urls": [
-            "https://www.experienceegypt.eg/en/home/culture",
-            "https://www.experienceegypt.eg/en/usefulinfo"
+            "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+            "https://en.wikipedia.org/wiki/Temple_of_Amada"
+          ]
+        },
+        {
+          "text": {
+            "en": "Two texts on the walls are why historians stop here. On the rear wall of the sanctuary Amenhotep II recorded his campaign in the Levant in his third year, down to the seven chiefs he killed and hung from the prow of his boat; on the left thickness of the doorway Merenptah recorded a Libyan invasion beaten back in his fourth year.",
+            "ar": "نصين على الحيطة هما سبب وقوف المؤرخين هنا. على حيطة قدس الأقداس الخلفية أمنحتب التاني سجّل حملته في بلاد الشام في سنته التالتة، لحد السبعة رؤسا اللي قتلهم وعلّقهم على مقدمة مركبه؛ وعلى سمك الباب الشمال مرنبتاح سجّل غزوة ليبية اتردّت في سنته الرابعة."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+            "https://en.wikipedia.org/wiki/Temple_of_Amada"
+          ]
+        },
+        {
+          "text": {
+            "en": "Amada survived because it stopped being a temple. It was turned into a church, probably in the sixth century, and the Christians plastered the hieroglyphs and painted their own figures over them, which is why the reliefs underneath came out of the plaster as bright as they are. Travellers drew the paintings in the eighteenth and nineteenth centuries, and they were destroyed soon after 1830, once the Egyptian art underneath was judged the more valuable of the two.",
+            "ar": "أمادا عاشت لأنها بطّلت تكون معبد. اتحوّلت كنيسة، على الأرجح في القرن السادس، والمسيحيين طيّنوا الهيروغليفية ورسموا شخصياتهم فوقها، وده سبب إن النقوش اللي تحتها طلعت من الطينة بنفس زهوة ألوانها. الرحّالة رسموا اللوحات في القرنين الثامن عشر والتاسع عشر، واتدمّرت بعد 1830 بشوية، لما الفن المصري اللي تحتها اتشاف إنه أغلى منهم."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+            "https://en.wikipedia.org/wiki/Temple_of_Amada"
+          ]
+        },
+        {
+          "text": {
+            "en": "The other Nubian temples came apart block by block; Amada did not, because its plastered reliefs would not survive it. Engineers moved the whole building on rails to higher ground about 2.5 km away between 1964 and 1965. The ministry gives the distance, and the English reference gives the argument: taking it to pieces was judged too damaging to the painted walls in its seven halls.",
+            "ar": "معابد النوبة التانية اتفكّت بلوك بلوك، أما أمادا فمش، لأن نقوشها المطيّنة كانت مش هتستحمل. المهندسين نقلوا المبنى كله على قضبان لأرض أعلى على بعد حوالي 2.5 كيلومتر بين 1964 و1965. الوزارة بتدي المسافة، والمرجع الإنجليزي بيدي الحجة: التفكيك اتشاف إنه هيبوّظ الحيطة المرسومة في سبع قاعات."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+            "https://en.wikipedia.org/wiki/Temple_of_Amada"
           ]
         }
-      ],
-      "eat_note": {
-        "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate.",
-        "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة."
-      },
-      "sources_verified": true,
-      "reviewedAt": "2026-12-27",
-      "map": {
-        "lat": 22.73115,
-        "lon": 32.26261,
-        "source": "https://en.wikipedia.org/wiki/Temple_of_Amada"
-      },
-      "sourceLabels": {
-        "https://egymonuments.gov.eg/en/monuments/amada-temple/": "Ministry of Tourism and Antiquities, Amada Temple",
-        "https://en.wikipedia.org/wiki/Temple_of_Amada": "Temple of Amada, English Wikipedia",
-        "https://whc.unesco.org/en/list/88/": "UNESCO World Heritage Centre, Nubian Monuments from Abu Simbel to Philae",
-        "https://www.experienceegypt.eg/en/home/culture": "Experience Egypt, culture",
-        "https://www.experienceegypt.eg/en/usefulinfo": "Experience Egypt, useful information"
-      }
+      ]
     },
-    "wadi-es-sebua": {
-      "history": {
-        "en": "Wadi es-Sebua means the Valley of the Lions, and the name is a description of the site: sphinxes lined the way up to the temple courts, and the people who came after named the place for them. Two temples stood here, the rock-cut temple Ramesses II cut for Amun and the older mud-brick temple of Amenhotep III about 200 m to its south, and both were taken down and rebuilt about 4 km from the original ground when the dam filled. The patch of desert you reach now holds the two of them plus Dakka and Maharraqa, the Graeco-Roman temple of Thoth and the small Roman one for Isis and Serapis, so one stop covers the Eighteenth Dynasty, the Ramesside period and the Roman one, and the sphinxes are still the thread between the three.",
-        "ar": "وادي السبوع اسمه معناه وادي السباع، والاسم ده وصف للمكان: أبو الهول كانت مصفوفة على الطريق لقاعات المعبد، والناس اللي جم بعد كده سمّوا المكان عليهم. كان هنا معبدين، معبد رمسيس التاني المنحوت في الصخر لأمون، ومعبد أمنحتب التالت الأقدم المبني بالطوب اللبن على بعد حوالي 200 متر جنوبه، والاتنين اتفكّوا واتبنوا تاني على بعد حوالي 4 كيلومتر من الأرض الأصلية لما السد اتملا. الحتة اللي بتوصلها دلوقتي فيها الاتنين ومعاهم دكة والمحرقة، فالمشوار الواحد بيغطي الأسرة الثامنة عشر والعصر الرمسيسي والعصر الروماني، وأبو الهول لسه الخيط اللي رابط التلاتة.",
-        "sources": [
-          "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
-          "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
-          "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
-          "https://whc.unesco.org/en/list/88/"
-        ],
-        "source_urls": [
-          "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
-          "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
-          "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
-          "https://whc.unesco.org/en/list/88/"
-        ],
-        "items": [
-          {
-            "text": {
-              "en": "The name came after the temples, not before them. Wadi es-Sebua is Arabic for the Valley of the Lions, and it was given by the people living there because of the sphinxes that lined the approach to the forecourts. The ancient name of the Ramesses II temple was longer and official: Ramesses, beloved of Amun, in the domain of Amun.",
-              "ar": "الاسم جه بعد المعابد مش قبلها. وادي السبوع معناه وادي السباع، والناس اللي عايشة هناك ادته للمكان بسبب أبو الهول اللي كانت مصفوفة على طريق الصحون. أما الاسم القديم لمعبد رمسيس التاني فكان أطول ورسمي: رمسيس محبوب آمون في مجال آمون."
-            },
-            "source_urls": [
-              "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
-              "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/"
-            ]
-          },
-          {
-            "text": {
-              "en": "The older temple is Amenhotep III's, and it was mostly mud brick against the cliff. Behind two courtyards an elongated hall about 4 to 8 m across sat under mud-brick vaulting, with a small room on each side, and at the back a sanctuary cut in the rock about 2.5 to 3 m wide and 1.5 m high. The walls were mud-plastered, lime-washed and painted in strong colour, and seven panels of that decoration were cut out in 1964 and taken to the Egyptian Museum in Cairo, which is why the paintings outlived the building.",
-              "ar": "المعبد الأقدم بتاع أمنحتب التالت، وكان أغلبه طوب لبن على وش الجبل. ورا صحنين كانت فيه قاعة طويلة بين 4 و8 متر تحت قبو من الطوب اللبن، ومعاها أوضة صغيرة على كل جنب، وفي الآخر قدس أقداس محفور في الصخر بين 2.5 و3 متر عرض و1.5 متر ارتفاع. وحيطانه كانت مطيّنة ومطليّة جير ومرسومة بألوان قوية، وسبع لوحات من الزينة دي اتفكّت سنة 1964 واتنقلت للمتحف المصري في القاهرة، وده سبب إن اللوحات عاشت أكتر من المبنى."
-            },
-            "source_urls": [
-              "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
-              "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua"
-            ]
-          },
-          {
-            "text": {
-              "en": "Ramesses II built his own temple about 150 m northeast of it and gave the work to Setau, the viceroy of Kush, who ran it somewhere between the thirty-fifth and fiftieth years of the reign. The plan was the Nubian one he used elsewhere: two open courts lined with sphinxes, a court of Osiride pillars, and the rock-cut rooms at the back, part free-standing and part cut into the cliff.",
-              "ar": "رمسيس التاني بنى معبده على بعد حوالي 150 متر شمال شرق الأول، وسلّم الشغل لستاو والي كوش، اللي شغّله في حدود السنة الخمسة وتلاتين والخمسين من حكم الملك. والتخطيط هو النوبي اللي استخدمه في مكان تاني: صحنين مكشوفين مصفوفة عليهم أبو الهول، وصحن بأعمدة عثمانية، والأوض المنحوتة في الصخر في الآخر، جزء قايم لوحده وجزء محفور في الجبل."
-            },
-            "source_urls": [
-              "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
-              "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/"
-            ]
-          },
-          {
-            "text": {
-              "en": "The place was chosen for the river, not the view. It sat about 150 km south of Aswan on the west bank, at the outlet of the desert roads, it was the residence of the viceroy of Kush, and the Nile there was hard to row against, so the temple doubled as a resting place for boats coming downstream. The sculpture of the court is judged poorer than the king's other Nubian temples, which the same scholarship puts down to an untrained workforce and cheap stone.",
-              "ar": "المكان اتختار عشان النهر مش عشان المنظر. كان على بعد حوالي 150 كيلومتر جنوب أسوان على الضفة الغربية، عند مخرج دروب الصحرا، وكان مقر والي كوش، والنيل هناك صعب يتجدّف ضده، فالمعبد كان كمان مكان راحة للمراكب اللي جاية من فوق. ونحت الصحن بيتقيّم إنه أضعف من معابد الملك التانية في النوبة، والبحث نفسه بيرجع ده لعمالة مش متدربة وحجر رخيص."
-            },
-            "source_urls": [
-              "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
-              "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf"
-            ]
-          },
-          {
-            "text": {
-              "en": "The move was a dismantling, not a lift. The temples were taken down in 1964 with American support and rebuilt on the new site, and the ministry puts that site about 4 km northwest of the original ground. What stands there now is a group: the Ramessid temple for Amun-Ra and Ra-Horakhty, the Graeco-Roman temple of Dakka for Thoth, and the small Roman temple of Maharraqa for Isis and Serapis, all inside the UNESCO listing of 1979.",
-              "ar": "النقلة كانت تفكيك مش رفع. المعابد اتفكّت سنة 1964 بدعم أمريكي واتبنيت تاني في الموقع الجديد، والوزارة بتحط الموقع على بعد حوالي 4 كيلومتر شمال غرب الأرض الأصلية. واللي واقف هناك دلوقتي مجموعة: معبد رمسيس لأمون رع ورع حوراختي، ومعبد دكة اليوناني الروماني لتحوت، ومعبد المحرقة الروماني الصغير لإيزيس وسيرابيس، وكلهم جوه تسجيل اليونسكو سنة 1979."
-            },
-            "source_urls": [
-              "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
-              "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
-              "https://whc.unesco.org/en/list/88/"
-            ]
-          }
-        ]
-      },
-      "see": {
-        "en": "The visit is one loop on foot. Three temples stand within a few hundred metres of each other, the sphinxes are the thread between them, and the ground between the buildings is open desert.",
-        "ar": "الزيارة لفة واحدة على رجلك. تلات معابد على بعد كام مية متر من بعض، وأبو الهول هي الخيط بينهم، والأرض بين المباني صحرا مفتوحة.",
-        "sources": [
-          "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
-          "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
-          "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
-          "https://whc.unesco.org/en/list/88/"
-        ],
-        "source_urls": [
-          "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
-          "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
-          "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
-          "https://whc.unesco.org/en/list/88/"
-        ],
-        "items": [
-          {
-            "text": {
-              "en": "The forecourt is the photograph. Sphinxes and statue bases stand in rows in front of the pylon, some still on their plinths, and the line of them is what gave the site its Arabic name.",
-              "ar": "الصحن المكشوف هو الصورة. أبو الهول وقواعد التماثيل واقفة في صفوف قدام الصرح، بعضها لسه على قواعده، والصف ده هو اللي إدى المكان اسمه العربي."
-            },
-            "source_urls": [
-              "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
-              "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/"
-            ]
-          },
-          {
-            "text": {
-              "en": "Ramesses II's temple reads in three steps: the open courts, then the court of Osiride pillars where the king stands wrapped as Osiris, then the rooms cut into the rock at the back. The mix is the point, because half the building is masonry and half is the cliff.",
-              "ar": "معبد رمسيس التاني بيتقرا على تلات خطوات: الصحون المكشوفة، وبعدها صحن الأعمدة العثمانية اللي الملك واقف فيه ملفوف زي أوزيريس، وبعدها الأوض المنحوتة في الصخر في الآخر. والخلطة هي الحكاية، لأن نص المبنى بناء ونصه الجبل."
-            },
-            "source_urls": [
-              "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
-              "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/"
-            ]
-          },
-          {
-            "text": {
-              "en": "The Amenhotep III temple is the quiet one, and most of it is gone: mud brick, two courtyards, and a rock-cut sanctuary whose painted panels are in Cairo rather than here. It is the only substantial remains of a cult building from that king's reign in northern Nubia.",
-              "ar": "معبد أمنحتب التالت هو الهادي، وأغلبه راح: طوب لبن وصحنين وقدس أقداس محفور في الصخر لوحاته المرسومة في القاهرة مش هنا. وهو أهم بقايا مبنى عبادة من عهد الملك ده في شمال النوبة."
-            },
-            "source_urls": [
-              "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
-              "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua"
-            ]
-          },
-          {
-            "text": {
-              "en": "Dakka and Maharraqa are the bonus of the same stop: a Graeco-Roman temple built for Thoth and a small Roman one for Isis and Serapis, standing on the same ground, so the walk covers three periods of Egyptian building in one place.",
-              "ar": "دكة والمحرقة هما الزيادة في نفس الوقفة: معبد يوناني روماني اتبنى لتحوت ومعبد روماني صغير لإيزيس وسيرابيس، واقفين على نفس الأرض، فالمشية بتغطي تلات عصور من البنا المصري في مكان واحد."
-            },
-            "source_urls": [
-              "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
-              "https://whc.unesco.org/en/list/88/"
-            ]
-          }
-        ]
-      },
-      "nearby": {
-        "scope": "regional",
-        "items": [
-          {
-            "text": {
-              "en": "Wadi es-Sebua is on the Lake Nasser run south of Aswan, the same route as Amada and Kalabsha, and the three together are the reason to give the lake a day. The temples here were moved as a group, so Dakka and Maharraqa sit on the same ground rather than on separate stops.",
-              "ar": "وادي السبوع على خط بحيرة ناصر جنوب أسوان، نفس خط أمادا وكلابشة، والتلاتة مع بعض هما سبب إنك تدّي البحيرة يوم. والمعابد هنا اتنقلت كمجموعة، فدكة والمحرقة على نفس الأرض مش وقفات لوحدها."
-            },
-            "source_urls": [
-              "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
-              "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
-              "https://whc.unesco.org/en/list/88/"
-            ]
-          }
-        ]
-      },
-      "wear": [
+    "see": {
+      "en": "The visit is short and almost all of it is inside. From the outside Amada is a low shell with a single doorway; the painted rooms behind it are the reason the drive is worth it.",
+      "ar": "الزيارة قصيرة وكلها تقريباً من جوه. من بره أمادا هيكل واطي وباب واحد، والأوض المرسومة اللي وراه هي سبب إن المشوار يستاهل.",
+      "sources": [
+        "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+        "https://en.wikipedia.org/wiki/Temple_of_Amada",
+        "https://whc.unesco.org/en/list/88/"
+      ],
+      "source_urls": [
+        "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+        "https://en.wikipedia.org/wiki/Temple_of_Amada",
+        "https://whc.unesco.org/en/list/88/"
+      ],
+      "items": [
         {
           "text": {
-            "en": "For outdoor visits, bring sun protection and comfortable shoes. Cover arms and legs when required at religious sites.",
-            "ar": "للزيارات الخارجية خد معاك حماية من الشمس وجزمة مريحة، وغطّي الذراعين والرجلين لما المكان الديني يطلب كده."
+            "en": "The interior is the visit. From outside Amada looks like a mudbrick storehouse with a gate, and nothing prepares you for the colour two rooms in: the innermost reliefs of Thutmose III and Amenhotep II are the finest cut and the best preserved of any temple on Lake Nasser.",
+            "ar": "الجوّه هو الزيارة. من بره أمادا شبه مخزن طوب لبن وباب، ومفيش حاجة بتجهزك للألوان اللي على بعد أوضتين: النقوش اللي في أعمق جزء، لتحتمس التالت وأمنحتب التاني، أنضف نقش وأحسن حفظاً من أي معبد على بحيرة ناصر."
           },
           "source_urls": [
-            "https://www.experienceegypt.eg/en/usefulinfo"
+            "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+            "https://en.wikipedia.org/wiki/Temple_of_Amada"
           ]
-        }
-      ],
-      "weather": {
-        "en": "Choose the cooler months for temple visits. The station normals here describe the region around Aswan, which is the same climate band as New Kalabsha.",
-        "ar": "اختار الشهور الأبرد لزيارة المعابد. متوسطات المحطة هنا بتوصف المنطقة حوالين أسوان، وهي نفس النطاق المناخي بتاع كلابشة الجديدة.",
-        "station_note": {
-          "ar": "متوسطات محطة Asswan للمنطقة، مش قياس في المكان أو توقعات اليوم.",
-          "en": "Regional Asswan station normals, not on-site measurements or today’s forecast."
         },
-        "period": "1991-2020",
-        "months": [
-          {
-            "month": 1,
-            "precipitation_mm": 0.1,
-            "high_c": 23.24,
-            "low_c": 9.98,
-            "mean_c": 16.32
-          },
-          {
-            "month": 2,
-            "precipitation_mm": 0.02,
-            "high_c": 25.86,
-            "low_c": 11.7,
-            "mean_c": 18.61
-          },
-          {
-            "month": 3,
-            "precipitation_mm": 0.59,
-            "high_c": 30.26,
-            "low_c": 15.47,
-            "mean_c": 22.87
-          },
-          {
-            "month": 4,
-            "precipitation_mm": 0.32,
-            "high_c": 35.49,
-            "low_c": 20.09,
-            "mean_c": 27.95
-          },
-          {
-            "month": 5,
-            "precipitation_mm": 0.1,
-            "high_c": 39.46,
-            "low_c": 24.57,
-            "mean_c": 32.24
-          },
-          {
-            "month": 6,
-            "precipitation_mm": 0,
-            "high_c": 41.61,
-            "low_c": 26.73,
-            "mean_c": 34.39
-          },
-          {
-            "month": 7,
-            "precipitation_mm": 0,
-            "high_c": 41.91,
-            "low_c": 27.76,
-            "mean_c": 35.07
-          },
-          {
-            "month": 8,
-            "precipitation_mm": 0,
-            "high_c": 41.92,
-            "low_c": 27.93,
-            "mean_c": 34.98
-          },
-          {
-            "month": 9,
-            "precipitation_mm": 0.13,
-            "high_c": 39.97,
-            "low_c": 25.49,
-            "mean_c": 32.69
-          },
-          {
-            "month": 10,
-            "precipitation_mm": 0.72,
-            "high_c": 36.39,
-            "low_c": 22.31,
-            "mean_c": 29.16
-          },
-          {
-            "month": 11,
-            "precipitation_mm": 0,
-            "high_c": 29.77,
-            "low_c": 16.2,
-            "mean_c": 22.7
-          },
-          {
-            "month": 12,
-            "precipitation_mm": 0.05,
-            "high_c": 24.47,
-            "low_c": 11.35,
-            "mean_c": 17.55
-          }
-        ]
-      },
-      "eat": [
         {
-          "name": {
-            "en": "Hibiscus tea",
-            "ar": "كركديه"
+          "text": {
+            "en": "The doorway is a document. Merenptah's stela is cut into the left thickness of the entrance at eye level, and it reads as a report rather than as decoration: a Libyan invasion, his fourth year, and how it ended.",
+            "ar": "الباب وثيقة. لوحة مرنبتاح محفورة في سمك المدخل الشمال على مستوى العين، وبتتقرا تقرير مش زينة: غزوة ليبية، في سنته الرابعة، وإزاي انتهت."
           },
           "source_urls": [
-            "https://www.experienceegypt.eg/en/home/culture",
-            "https://www.experienceegypt.eg/en/usefulinfo"
+            "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+            "https://en.wikipedia.org/wiki/Temple_of_Amada"
+          ]
+        },
+        {
+          "text": {
+            "en": "The sanctuary wall carries Amenhotep II's own account of the Levant campaign, and it is the same wall the church plastered, so the text survives in patches rather than in one run.",
+            "ar": "حيطة قدس الأقداس شايلة رواية أمنحتب التاني لحملته في الشام، وهي نفس الحيطة اللي الكنيسة طيّنتها، فالنص لسه موجود على قطع مش على بعضه."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+            "https://en.wikipedia.org/wiki/Temple_of_Amada"
+          ]
+        },
+        {
+          "text": {
+            "en": "The ceiling Thutmose IV added is the reason the paint is there at all, and the columns under it still carry his offering scenes on the left and his father's and grandfather's on the right.",
+            "ar": "السقف اللي تحتمس الرابع حطه هو سبب وجود الألوان أصلاً، والأعمدة اللي تحته لسه شايلة مشاهد قرابينه على الشمال، ومشاهد أبوه وجده على اليمين."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+            "https://en.wikipedia.org/wiki/Temple_of_Amada"
           ]
         }
-      ],
-      "eat_note": {
-        "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate.",
-        "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة."
-      },
-      "sources_verified": true,
-      "reviewedAt": "2026-12-27",
-      "map": {
-        "lat": 22.7932,
-        "lon": 32.5453,
-        "source": "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua"
-      },
-      "sourceLabels": {
-        "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/": "Ministry of Tourism and Antiquities, Temples of Wadi al Sebua",
-        "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua": "Temples of Wadi es-Sebua, English Wikipedia",
-        "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf": "Martina Ullmann, The Wall Paintings from the Temple of Amenhotep III at Wadi es-Sebua",
-        "https://whc.unesco.org/en/list/88/": "UNESCO World Heritage Centre, Nubian Monuments from Abu Simbel to Philae",
-        "https://www.experienceegypt.eg/en/home/culture": "Experience Egypt, culture",
-        "https://www.experienceegypt.eg/en/usefulinfo": "Experience Egypt, useful information"
+      ]
+    },
+    "nearby": {
+      "scope": "regional",
+      "items": [
+        {
+          "text": {
+            "en": "Amada stands alone in the desert at New Amada, a short way from the site it was built on. The other monuments of the same rescue campaign are the next stops on the Lake Nasser run, Wadi es-Sebua with Dakka and Maharraqa, and Kalabsha by the High Dam, and Aswan is the base for all of them.",
+            "ar": "أمادا واقفة لوحدها في الصحرا في أمادا الجديدة، على بعد مشوار قصير من الموقع اللي اتبنت فيه. وباقي آثار نفس حملة الإنقاذ هي الوقفات اللي بعدها في خط بحيرة ناصر، وادي السبوع ومعاها الدكة والمحرقة، وكلابشة جنب السد العالي، وأسوان هي القاعدة لكل ده."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+            "https://en.wikipedia.org/wiki/Temple_of_Amada",
+            "https://whc.unesco.org/en/list/88/"
+          ]
+        }
+      ]
+    },
+    "wear": [
+      {
+        "text": {
+          "en": "For outdoor visits, bring sun protection and comfortable shoes. Cover arms and legs when required at religious sites.",
+          "ar": "للزيارات الخارجية خد معاك حماية من الشمس وجزمة مريحة، وغطّي الذراعين والرجلين لما المكان الديني يطلب كده."
+        },
+        "source_urls": [
+          "https://www.experienceegypt.eg/en/usefulinfo"
+        ]
       }
+    ],
+    "weather": {
+      "en": "Choose the cooler months for temple visits. The station normals here describe the region around Aswan, which is the same climate band as New Kalabsha.",
+      "ar": "اختار الشهور الأبرد لزيارة المعابد. متوسطات المحطة هنا بتوصف المنطقة حوالين أسوان، وهي نفس النطاق المناخي بتاع كلابشة الجديدة.",
+      "station_note": {
+        "ar": "متوسطات محطة Asswan للمنطقة، مش قياس في المكان أو توقعات اليوم.",
+        "en": "Regional Asswan station normals, not on-site measurements or today’s forecast."
+      },
+      "period": "1991-2020",
+      "months": [
+        {
+          "month": 1,
+          "precipitation_mm": 0.1,
+          "high_c": 23.24,
+          "low_c": 9.98,
+          "mean_c": 16.32
+        },
+        {
+          "month": 2,
+          "precipitation_mm": 0.02,
+          "high_c": 25.86,
+          "low_c": 11.7,
+          "mean_c": 18.61
+        },
+        {
+          "month": 3,
+          "precipitation_mm": 0.59,
+          "high_c": 30.26,
+          "low_c": 15.47,
+          "mean_c": 22.87
+        },
+        {
+          "month": 4,
+          "precipitation_mm": 0.32,
+          "high_c": 35.49,
+          "low_c": 20.09,
+          "mean_c": 27.95
+        },
+        {
+          "month": 5,
+          "precipitation_mm": 0.1,
+          "high_c": 39.46,
+          "low_c": 24.57,
+          "mean_c": 32.24
+        },
+        {
+          "month": 6,
+          "precipitation_mm": 0,
+          "high_c": 41.61,
+          "low_c": 26.73,
+          "mean_c": 34.39
+        },
+        {
+          "month": 7,
+          "precipitation_mm": 0,
+          "high_c": 41.91,
+          "low_c": 27.76,
+          "mean_c": 35.07
+        },
+        {
+          "month": 8,
+          "precipitation_mm": 0,
+          "high_c": 41.92,
+          "low_c": 27.93,
+          "mean_c": 34.98
+        },
+        {
+          "month": 9,
+          "precipitation_mm": 0.13,
+          "high_c": 39.97,
+          "low_c": 25.49,
+          "mean_c": 32.69
+        },
+        {
+          "month": 10,
+          "precipitation_mm": 0.72,
+          "high_c": 36.39,
+          "low_c": 22.31,
+          "mean_c": 29.16
+        },
+        {
+          "month": 11,
+          "precipitation_mm": 0,
+          "high_c": 29.77,
+          "low_c": 16.2,
+          "mean_c": 22.7
+        },
+        {
+          "month": 12,
+          "precipitation_mm": 0.05,
+          "high_c": 24.47,
+          "low_c": 11.35,
+          "mean_c": 17.55
+        }
+      ]
+    },
+    "eat": [
+      {
+        "name": {
+          "en": "Hibiscus tea",
+          "ar": "كركديه"
+        },
+        "source_urls": [
+          "https://www.experienceegypt.eg/en/home/culture",
+          "https://www.experienceegypt.eg/en/usefulinfo"
+        ]
+      }
+    ],
+    "eat_note": {
+      "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate.",
+      "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة."
+    },
+    "sources_verified": true,
+    "reviewedAt": "2026-12-27",
+    "map": {
+      "lat": 22.73115,
+      "lon": 32.26261,
+      "source": "https://en.wikipedia.org/wiki/Temple_of_Amada"
+    },
+    "sourceLabels": {
+      "https://egymonuments.gov.eg/en/monuments/amada-temple/": "Ministry of Tourism and Antiquities, Amada Temple",
+      "https://en.wikipedia.org/wiki/Temple_of_Amada": "Temple of Amada, English Wikipedia",
+      "https://whc.unesco.org/en/list/88/": "UNESCO World Heritage Centre, Nubian Monuments from Abu Simbel to Philae",
+      "https://www.experienceegypt.eg/en/home/culture": "Experience Egypt, culture",
+      "https://www.experienceegypt.eg/en/usefulinfo": "Experience Egypt, useful information"
     }
+  },
+  "wadi-es-sebua": {
+    "history": {
+      "en": "Wadi es-Sebua means the Valley of the Lions, and the name is a description of the site: sphinxes lined the way up to the temple courts, and the people who came after named the place for them. Two temples stood here, the rock-cut temple Ramesses II cut for Amun and the older mud-brick temple of Amenhotep III about 200 m to its south, and both were taken down and rebuilt about 4 km from the original ground when the dam filled. The patch of desert you reach now holds the two of them plus Dakka and Maharraqa, the Graeco-Roman temple of Thoth and the small Roman one for Isis and Serapis, so one stop covers the Eighteenth Dynasty, the Ramesside period and the Roman one, and the sphinxes are still the thread between the three.",
+      "ar": "وادي السبوع اسمه معناه وادي السباع، والاسم ده وصف للمكان: أبو الهول كانت مصفوفة على الطريق لقاعات المعبد، والناس اللي جم بعد كده سمّوا المكان عليهم. كان هنا معبدين، معبد رمسيس التاني المنحوت في الصخر لأمون، ومعبد أمنحتب التالت الأقدم المبني بالطوب اللبن على بعد حوالي 200 متر جنوبه، والاتنين اتفكّوا واتبنوا تاني على بعد حوالي 4 كيلومتر من الأرض الأصلية لما السد اتملا. الحتة اللي بتوصلها دلوقتي فيها الاتنين ومعاهم دكة والمحرقة، فالمشوار الواحد بيغطي الأسرة الثامنة عشر والعصر الرمسيسي والعصر الروماني، وأبو الهول لسه الخيط اللي رابط التلاتة.",
+      "sources": [
+        "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
+        "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
+        "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
+        "https://whc.unesco.org/en/list/88/"
+      ],
+      "source_urls": [
+        "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
+        "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
+        "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
+        "https://whc.unesco.org/en/list/88/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The name came after the temples, not before them. Wadi es-Sebua is Arabic for the Valley of the Lions, and it was given by the people living there because of the sphinxes that lined the approach to the forecourts. The ancient name of the Ramesses II temple was longer and official: Ramesses, beloved of Amun, in the domain of Amun.",
+            "ar": "الاسم جه بعد المعابد مش قبلها. وادي السبوع معناه وادي السباع، والناس اللي عايشة هناك ادته للمكان بسبب أبو الهول اللي كانت مصفوفة على طريق الصحون. أما الاسم القديم لمعبد رمسيس التاني فكان أطول ورسمي: رمسيس محبوب آمون في مجال آمون."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
+            "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The older temple is Amenhotep III's, and it was mostly mud brick against the cliff. Behind two courtyards an elongated hall about 4 to 8 m across sat under mud-brick vaulting, with a small room on each side, and at the back a sanctuary cut in the rock about 2.5 to 3 m wide and 1.5 m high. The walls were mud-plastered, lime-washed and painted in strong colour, and seven panels of that decoration were cut out in 1964 and taken to the Egyptian Museum in Cairo, which is why the paintings outlived the building.",
+            "ar": "المعبد الأقدم بتاع أمنحتب التالت، وكان أغلبه طوب لبن على وش الجبل. ورا صحنين كانت فيه قاعة طويلة بين 4 و8 متر تحت قبو من الطوب اللبن، ومعاها أوضة صغيرة على كل جنب، وفي الآخر قدس أقداس محفور في الصخر بين 2.5 و3 متر عرض و1.5 متر ارتفاع. وحيطانه كانت مطيّنة ومطليّة جير ومرسومة بألوان قوية، وسبع لوحات من الزينة دي اتفكّت سنة 1964 واتنقلت للمتحف المصري في القاهرة، وده سبب إن اللوحات عاشت أكتر من المبنى."
+          },
+          "source_urls": [
+            "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
+            "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua"
+          ]
+        },
+        {
+          "text": {
+            "en": "Ramesses II built his own temple about 150 m northeast of it and gave the work to Setau, the viceroy of Kush, who ran it somewhere between the thirty-fifth and fiftieth years of the reign. The plan was the Nubian one he used elsewhere: two open courts lined with sphinxes, a court of Osiride pillars, and the rock-cut rooms at the back, part free-standing and part cut into the cliff.",
+            "ar": "رمسيس التاني بنى معبده على بعد حوالي 150 متر شمال شرق الأول، وسلّم الشغل لستاو والي كوش، اللي شغّله في حدود السنة الخمسة وتلاتين والخمسين من حكم الملك. والتخطيط هو النوبي اللي استخدمه في مكان تاني: صحنين مكشوفين مصفوفة عليهم أبو الهول، وصحن بأعمدة عثمانية، والأوض المنحوتة في الصخر في الآخر، جزء قايم لوحده وجزء محفور في الجبل."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
+            "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The place was chosen for the river, not the view. It sat about 150 km south of Aswan on the west bank, at the outlet of the desert roads, it was the residence of the viceroy of Kush, and the Nile there was hard to row against, so the temple doubled as a resting place for boats coming downstream. The sculpture of the court is judged poorer than the king's other Nubian temples, which the same scholarship puts down to an untrained workforce and cheap stone.",
+            "ar": "المكان اتختار عشان النهر مش عشان المنظر. كان على بعد حوالي 150 كيلومتر جنوب أسوان على الضفة الغربية، عند مخرج دروب الصحرا، وكان مقر والي كوش، والنيل هناك صعب يتجدّف ضده، فالمعبد كان كمان مكان راحة للمراكب اللي جاية من فوق. ونحت الصحن بيتقيّم إنه أضعف من معابد الملك التانية في النوبة، والبحث نفسه بيرجع ده لعمالة مش متدربة وحجر رخيص."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
+            "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf"
+          ]
+        },
+        {
+          "text": {
+            "en": "The move was a dismantling, not a lift. The temples were taken down in 1964 with American support and rebuilt on the new site, and the ministry puts that site about 4 km northwest of the original ground. What stands there now is a group: the Ramessid temple for Amun-Ra and Ra-Horakhty, the Graeco-Roman temple of Dakka for Thoth, and the small Roman temple of Maharraqa for Isis and Serapis, all inside the UNESCO listing of 1979.",
+            "ar": "النقلة كانت تفكيك مش رفع. المعابد اتفكّت سنة 1964 بدعم أمريكي واتبنيت تاني في الموقع الجديد، والوزارة بتحط الموقع على بعد حوالي 4 كيلومتر شمال غرب الأرض الأصلية. واللي واقف هناك دلوقتي مجموعة: معبد رمسيس لأمون رع ورع حوراختي، ومعبد دكة اليوناني الروماني لتحوت، ومعبد المحرقة الروماني الصغير لإيزيس وسيرابيس، وكلهم جوه تسجيل اليونسكو سنة 1979."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
+            "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
+            "https://whc.unesco.org/en/list/88/"
+          ]
+        }
+      ]
+    },
+    "see": {
+      "en": "The visit is one loop on foot. Three temples stand within a few hundred metres of each other, the sphinxes are the thread between them, and the ground between the buildings is open desert.",
+      "ar": "الزيارة لفة واحدة على رجلك. تلات معابد على بعد كام مية متر من بعض، وأبو الهول هي الخيط بينهم، والأرض بين المباني صحرا مفتوحة.",
+      "sources": [
+        "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
+        "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
+        "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
+        "https://whc.unesco.org/en/list/88/"
+      ],
+      "source_urls": [
+        "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
+        "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
+        "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
+        "https://whc.unesco.org/en/list/88/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The forecourt is the photograph. Sphinxes and statue bases stand in rows in front of the pylon, some still on their plinths, and the line of them is what gave the site its Arabic name.",
+            "ar": "الصحن المكشوف هو الصورة. أبو الهول وقواعد التماثيل واقفة في صفوف قدام الصرح، بعضها لسه على قواعده، والصف ده هو اللي إدى المكان اسمه العربي."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
+            "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/"
+          ]
+        },
+        {
+          "text": {
+            "en": "Ramesses II's temple reads in three steps: the open courts, then the court of Osiride pillars where the king stands wrapped as Osiris, then the rooms cut into the rock at the back. The mix is the point, because half the building is masonry and half is the cliff.",
+            "ar": "معبد رمسيس التاني بيتقرا على تلات خطوات: الصحون المكشوفة، وبعدها صحن الأعمدة العثمانية اللي الملك واقف فيه ملفوف زي أوزيريس، وبعدها الأوض المنحوتة في الصخر في الآخر. والخلطة هي الحكاية، لأن نص المبنى بناء ونصه الجبل."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
+            "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Amenhotep III temple is the quiet one, and most of it is gone: mud brick, two courtyards, and a rock-cut sanctuary whose painted panels are in Cairo rather than here. It is the only substantial remains of a cult building from that king's reign in northern Nubia.",
+            "ar": "معبد أمنحتب التالت هو الهادي، وأغلبه راح: طوب لبن وصحنين وقدس أقداس محفور في الصخر لوحاته المرسومة في القاهرة مش هنا. وهو أهم بقايا مبنى عبادة من عهد الملك ده في شمال النوبة."
+          },
+          "source_urls": [
+            "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
+            "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua"
+          ]
+        },
+        {
+          "text": {
+            "en": "Dakka and Maharraqa are the bonus of the same stop: a Graeco-Roman temple built for Thoth and a small Roman one for Isis and Serapis, standing on the same ground, so the walk covers three periods of Egyptian building in one place.",
+            "ar": "دكة والمحرقة هما الزيادة في نفس الوقفة: معبد يوناني روماني اتبنى لتحوت ومعبد روماني صغير لإيزيس وسيرابيس، واقفين على نفس الأرض، فالمشية بتغطي تلات عصور من البنا المصري في مكان واحد."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
+            "https://whc.unesco.org/en/list/88/"
+          ]
+        }
+      ]
+    },
+    "nearby": {
+      "scope": "regional",
+      "items": [
+        {
+          "text": {
+            "en": "Wadi es-Sebua is on the Lake Nasser run south of Aswan, the same route as Amada and Kalabsha, and the three together are the reason to give the lake a day. The temples here were moved as a group, so Dakka and Maharraqa sit on the same ground rather than on separate stops.",
+            "ar": "وادي السبوع على خط بحيرة ناصر جنوب أسوان، نفس خط أمادا وكلابشة، والتلاتة مع بعض هما سبب إنك تدّي البحيرة يوم. والمعابد هنا اتنقلت كمجموعة، فدكة والمحرقة على نفس الأرض مش وقفات لوحدها."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
+            "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
+            "https://whc.unesco.org/en/list/88/"
+          ]
+        }
+      ]
+    },
+    "wear": [
+      {
+        "text": {
+          "en": "For outdoor visits, bring sun protection and comfortable shoes. Cover arms and legs when required at religious sites.",
+          "ar": "للزيارات الخارجية خد معاك حماية من الشمس وجزمة مريحة، وغطّي الذراعين والرجلين لما المكان الديني يطلب كده."
+        },
+        "source_urls": [
+          "https://www.experienceegypt.eg/en/usefulinfo"
+        ]
+      }
+    ],
+    "weather": {
+      "en": "Choose the cooler months for temple visits. The station normals here describe the region around Aswan, which is the same climate band as New Kalabsha.",
+      "ar": "اختار الشهور الأبرد لزيارة المعابد. متوسطات المحطة هنا بتوصف المنطقة حوالين أسوان، وهي نفس النطاق المناخي بتاع كلابشة الجديدة.",
+      "station_note": {
+        "ar": "متوسطات محطة Asswan للمنطقة، مش قياس في المكان أو توقعات اليوم.",
+        "en": "Regional Asswan station normals, not on-site measurements or today’s forecast."
+      },
+      "period": "1991-2020",
+      "months": [
+        {
+          "month": 1,
+          "precipitation_mm": 0.1,
+          "high_c": 23.24,
+          "low_c": 9.98,
+          "mean_c": 16.32
+        },
+        {
+          "month": 2,
+          "precipitation_mm": 0.02,
+          "high_c": 25.86,
+          "low_c": 11.7,
+          "mean_c": 18.61
+        },
+        {
+          "month": 3,
+          "precipitation_mm": 0.59,
+          "high_c": 30.26,
+          "low_c": 15.47,
+          "mean_c": 22.87
+        },
+        {
+          "month": 4,
+          "precipitation_mm": 0.32,
+          "high_c": 35.49,
+          "low_c": 20.09,
+          "mean_c": 27.95
+        },
+        {
+          "month": 5,
+          "precipitation_mm": 0.1,
+          "high_c": 39.46,
+          "low_c": 24.57,
+          "mean_c": 32.24
+        },
+        {
+          "month": 6,
+          "precipitation_mm": 0,
+          "high_c": 41.61,
+          "low_c": 26.73,
+          "mean_c": 34.39
+        },
+        {
+          "month": 7,
+          "precipitation_mm": 0,
+          "high_c": 41.91,
+          "low_c": 27.76,
+          "mean_c": 35.07
+        },
+        {
+          "month": 8,
+          "precipitation_mm": 0,
+          "high_c": 41.92,
+          "low_c": 27.93,
+          "mean_c": 34.98
+        },
+        {
+          "month": 9,
+          "precipitation_mm": 0.13,
+          "high_c": 39.97,
+          "low_c": 25.49,
+          "mean_c": 32.69
+        },
+        {
+          "month": 10,
+          "precipitation_mm": 0.72,
+          "high_c": 36.39,
+          "low_c": 22.31,
+          "mean_c": 29.16
+        },
+        {
+          "month": 11,
+          "precipitation_mm": 0,
+          "high_c": 29.77,
+          "low_c": 16.2,
+          "mean_c": 22.7
+        },
+        {
+          "month": 12,
+          "precipitation_mm": 0.05,
+          "high_c": 24.47,
+          "low_c": 11.35,
+          "mean_c": 17.55
+        }
+      ]
+    },
+    "eat": [
+      {
+        "name": {
+          "en": "Hibiscus tea",
+          "ar": "كركديه"
+        },
+        "source_urls": [
+          "https://www.experienceegypt.eg/en/home/culture",
+          "https://www.experienceegypt.eg/en/usefulinfo"
+        ]
+      }
+    ],
+    "eat_note": {
+      "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate.",
+      "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة."
+    },
+    "sources_verified": true,
+    "reviewedAt": "2026-12-27",
+    "map": {
+      "lat": 22.7932,
+      "lon": 32.5453,
+      "source": "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua"
+    },
+    "sourceLabels": {
+      "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/": "Ministry of Tourism and Antiquities, Temples of Wadi al Sebua",
+      "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua": "Temples of Wadi es-Sebua, English Wikipedia",
+      "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf": "Martina Ullmann, The Wall Paintings from the Temple of Amenhotep III at Wadi es-Sebua",
+      "https://whc.unesco.org/en/list/88/": "UNESCO World Heritage Centre, Nubian Monuments from Abu Simbel to Philae",
+      "https://www.experienceegypt.eg/en/home/culture": "Experience Egypt, culture",
+      "https://www.experienceegypt.eg/en/usefulinfo": "Experience Egypt, useful information"
+    }
+  },
+  "qubbet-el-hawa": {
+    "history": {
+      "en": "Qubbet el-Hawa is the hill on the west bank at Aswan where the officials of the First Upper Egyptian nome were buried for about two thousand years, from the Fourth Dynasty to the Roman period, in tombs cut into the rock on terraces above the river. The Arabic name means the Dome of the Wind, and it comes from the small domed tomb of a sheikh on the summit, standing above the pharaonic tombs it gave its name to. What survives is not a temple but an archive: the inscriptions of the men who ran the desert roads, the caravans south and the southern frontier, which is why the site is read for the history of exploration as much as for its art.",
+      "ar": "قبة الهوا هي التل اللي على الضفة الغربية في أسوان، اللي اتدفن فيه موظفو المقاطعة الأولى في الصعيد الأعلى حوالي ألفين سنة، من الأسرة الرابعة لحد العصر الروماني، في مقابر محفورة في الصخر على مصاطب فوق النهر. والاسم العربي معناه قبة الهوا، وجاي من مقبرة صغيرة بقبة لشيخ على قمة التل، واقفة فوق المقابر الفرعونية اللي ادت اسمها للمكان. واللي فاضل مش معبد، ده أرشيف: نقوش الرجالة اللي كانوا ماسكين دروب الصحرا والقوافل اللي بتروح جنوب والحدود الجنوبية، وعشان كده المكان بيتقرا لتاريخ الاستكشاف زي ما بيتقرا لفنه.",
+      "sources": [
+        "https://egymonuments.gov.eg/en/archaeological-sites/qubbat-al-hawa-cemetery-1/",
+        "https://en.wikipedia.org/wiki/Qubbet_el-Hawa",
+        "https://web.ujaen.es/investiga/qubbetelhawa/",
+        "https://whc.unesco.org/en/list/88/"
+      ],
+      "source_urls": [
+        "https://egymonuments.gov.eg/en/archaeological-sites/qubbat-al-hawa-cemetery-1/",
+        "https://en.wikipedia.org/wiki/Qubbet_el-Hawa",
+        "https://web.ujaen.es/investiga/qubbetelhawa/",
+        "https://whc.unesco.org/en/list/88/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The site is a cliff face, not a building. The tombs are cut in rows on terraces in the slope across the river from the northern tip of Elephantine Island, and the ground stayed in use as a cemetery from the Old Kingdom through the Middle Kingdom and later into the Roman period, which is what makes it a record of a whole town's officials rather than of one reign.",
+            "ar": "الموقع وش جبل مش مبنى. المقابر محفورة في صفوف على مصاطب في المنحدر اللي قصاد الطرف الشمالي لجزيرة إلفنتين، والأرض فضلت مستخدمة كمقبرة من الدولة القديمة للمتوسطة وبعدها للعصر الروماني، وده اللي بيخليها سجل لموظفين بلد كاملة مش لحكم ملك واحد."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/archaeological-sites/qubbat-al-hawa-cemetery-1/",
+            "https://en.wikipedia.org/wiki/Qubbet_el-Hawa"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Old Kingdom tombs are the ones with the stories in them. Mekhu and his son Sabni, both of the Sixth Dynasty, left texts describing Mekhu's expedition south and his death at the hands of Nubians on the way back, and Sabni's campaign to recover his father's body. Harkhuf, whose tomb is the best known here, wrote up his journeys into the far south, and the Jaén project dates his inscription to about 2200 BC.",
+            "ar": "مقابر الدولة القديمة هي اللي فيها الحكايات. مِكو وابنه سابني، الاتنين من الأسرة السادسة، سابوا نصوص بتحكي رحلة مِكو جنوب ومقتله على إيد نوبيين وهو راجع، وحملة سابني إنه يرجع جثة أبوه. وحورخوف، اللي مقبرته أشهر واحدة هنا، كتب رحلاته لجنوب بعيد، ومشروع جامعة خاين بيأرّخ نقشه بحوالي 2200 قبل الميلاد."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Qubbet_el-Hawa",
+            "https://web.ujaen.es/investiga/qubbetelhawa/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The Middle Kingdom added the tombs of the men who governed the south in peacetime: Sarenput I in QH 36, Heqaib son of Penidebu in QH 28, Sarenput II in QH 31, and Heqaib son of Sithathor in QH 30, each dated by the king they served. Sarenput II's tomb is the one with the painted chamber that most photographs of the site come from.",
+            "ar": "الدولة الوسطى زوّدت مقابر الرجالة اللي حكموا الجنوب في وقت السلم: سارنبوت الأول في المقبرة رقم 36، وحقعايب ابن بنيديبو في رقم 28، وسارنبوت التاني في رقم 31، وحقعايب ابن ساتحتحور في رقم 30، وكل واحد متأرّخ بالملك اللي خدمه. ومقبرة سارنبوت التاني هي اللي فيها الأوضة المرسومة اللي معظم صور المكان جاية منها."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Qubbet_el-Hawa",
+            "https://web.ujaen.es/investiga/qubbetelhawa/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The counts of the tombs do not agree, and both are worth knowing. The English reference says about 100 had been found by 2022, while the Jaén project, which has been digging there since 2008, describes about 60 rock-cut tombs, some of which had never been studied before it started. The difference is a difference in what each counts, not a contradiction about the site.",
+            "ar": "أعداد المقابر مش متفق عليها، والاتنين يستاهلوا تعرفهم. المرجع الإنجليزي بيقول إن حوالي 100 مقبرة اتلقت لحد 2022، أما مشروع جامعة خاين اللي بيحفر هناك من 2008 فبيتكلم عن حوالي 60 مقبرة محفورة في الصخر، بعضها ما اتدرسش قبل كده. والفرق ده فرق في اللي كل واحد بيعدّه، مش تناقض في المكان."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Qubbet_el-Hawa",
+            "https://web.ujaen.es/investiga/qubbetelhawa/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The hill has been dug by outsiders for a century and a half. Grenfell worked here in 1885, Schiaparelli in 1892, de Morgan in the early 1890s, and Lady William Cecil with Howard Carter in the early 1900s; Habachi dug between 1946 and 1952, and Edel from 1959 into the early 1980s. The Jaén project resumed in 2008, and a joint British team worked the lower necropolis in 2015, which is why the record of the site is spread across half a dozen archives in Europe.",
+            "ar": "التل اتحفر بإيدين أجانب لمدة قرن ونص. جرينفل شتغل هنا سنة 1885، وسكياباريللي سنة 1892، ودي مورجان في أول التسعينات، والليدي ويليام سيسيل مع هوارد كارتر في أول القرن العشرين؛ وحبشي حفر بين 1946 و1952، وإيدل من 1959 لأول التمانينات. ومشروع خاين رجع سنة 2008، وفريق بريطاني مشترك شتغل على المقبرة السفلية سنة 2015، وعشان كده سجل المكان متوزع على نص دستة أرشيفات في أوروبا."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Qubbet_el-Hawa",
+            "https://web.ujaen.es/investiga/qubbetelhawa/"
+          ]
+        }
+      ]
+    },
+    "see": {
+      "en": "The visit is a climb and a set of dark rooms. There is no temple here and no decoration to walk past in the open; the point is the inscriptions inside the tombs and the view back over the river between them.",
+      "ar": "الزيارة طلعة وأوض مظلمة. مفيش معبد هنا ولا زينة تمشي جنبها في الهوا الطلق؛ الحكاية في النقوش اللي جوه المقابر والمنظر اللي بيرجع على النهر بينهم.",
+      "sources": [
+        "https://egymonuments.gov.eg/en/archaeological-sites/qubbat-al-hawa-cemetery-1/",
+        "https://en.wikipedia.org/wiki/Qubbet_el-Hawa",
+        "https://web.ujaen.es/investiga/qubbetelhawa/"
+      ],
+      "source_urls": [
+        "https://egymonuments.gov.eg/en/archaeological-sites/qubbat-al-hawa-cemetery-1/",
+        "https://en.wikipedia.org/wiki/Qubbet_el-Hawa",
+        "https://web.ujaen.es/investiga/qubbetelhawa/"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The view is half the reason to come. The tombs sit high enough that the whole of Aswan, the river and Elephantine are laid out in front of them, and the ministry's own description of the site leads with that panorama rather than with any single tomb.",
+            "ar": "المنظر نص سبب المجية. المقابر عالية بما يكفي إن أسوان كلها والنهر وإلفنتين بيبقوا قدامك، ووصف الوزارة للمكان نفسه بيبدأ بالبانوراما دي مش بمقبرة معينة."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/archaeological-sites/qubbat-al-hawa-cemetery-1/",
+            "https://en.wikipedia.org/wiki/Qubbet_el-Hawa"
+          ]
+        },
+        {
+          "text": {
+            "en": "Harkhuf's tomb is the one to read. His text is the record of a man sent south for the king, and it is one of the earliest accounts of travel into Africa beyond the first cataract, which is why it is quoted in histories that have nothing to do with art.",
+            "ar": "مقبرة حورخوف هي اللي تتقرا. نصه سجل لواحد اتبعت جنوب للملك، وهو واحد من أقدم الحكايات عن السفر في أفريقيا بعد الشلال الأول، وعشان كده بيتنقل في كتب تاريخ ملهاش علاقة بالفن."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Qubbet_el-Hawa",
+            "https://web.ujaen.es/investiga/qubbetelhawa/"
+          ]
+        },
+        {
+          "text": {
+            "en": "Sarenput II's painted chamber is the exception to the bare rock: it is the room most photographs of Qubbet el-Hawa come from, and the colour is why the site is treated as more than a set of quarry holes.",
+            "ar": "أوضة سارنبوت التاني المرسومة هي الاستثناء في وسط الصخر العريان: هي الأوضة اللي معظم صور قبة الهوا جاية منها، واللون هو سبب إن المكان بيتعامل كأكتر من شوية حفر في محجر."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Qubbet_el-Hawa",
+            "https://web.ujaen.es/investiga/qubbetelhawa/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The dome on the summit is a small Islamic tomb, and it is the reason for the name the site carries now. The pharaonic tombs are below it, on the terraces, so the walk up passes two different ways of burying the dead on the same hill.",
+            "ar": "القبة اللي على القمة مقبرة إسلامية صغيرة، وهي سبب الاسم اللي المكان شايله دلوقتي. والمقابر الفرعونية تحتها على المصاطب، فالطلعة بتعدي على طريقتين مختلفتين لدفن الموتى على نفس التل."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/archaeological-sites/qubbat-al-hawa-cemetery-1/",
+            "https://en.wikipedia.org/wiki/Qubbet_el-Hawa"
+          ]
+        }
+      ]
+    },
+    "nearby": {
+      "scope": "regional",
+      "items": [
+        {
+          "text": {
+            "en": "Qubbet el-Hawa faces Aswan across the river, a short boat ride from the town side and from Elephantine, and the Nubian Museum on the east bank holds the wider context of what was moved and what was lost. The west bank also has the monastery of St Simeon further along, so the two can be taken on the same crossing.",
+            "ar": "قبة الهوا قصاد أسوان على الناحية التانية من النهر، مشوار مركب قصير من ناحية البلد ومن إلفنتين، ومتحف النوبة على الضفة الشرقية شايل السياق الأوسع لللي اتنقل واللي راح. والضفة الغربية فيها كمان دير الأنبا سمعان على بعد شوية، فالاتنين يتاخدوا في نفس العدية."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/archaeological-sites/qubbat-al-hawa-cemetery-1/",
+            "https://en.wikipedia.org/wiki/Qubbet_el-Hawa"
+          ]
+        }
+      ]
+    },
+    "wear": [
+      {
+        "text": {
+          "en": "For outdoor visits, bring sun protection and comfortable shoes. Cover arms and legs when required at religious sites.",
+          "ar": "للزيارات الخارجية خد معاك حماية من الشمس وجزمة مريحة، وغطّي الذراعين والرجلين لما المكان الديني يطلب كده."
+        },
+        "source_urls": [
+          "https://www.experienceegypt.eg/en/usefulinfo"
+        ]
+      }
+    ],
+    "weather": {
+      "en": "Choose the cooler months for temple visits. The station normals here describe the region around Aswan, which is the same climate band as New Kalabsha.",
+      "ar": "اختار الشهور الأبرد لزيارة المعابد. متوسطات المحطة هنا بتوصف المنطقة حوالين أسوان، وهي نفس النطاق المناخي بتاع كلابشة الجديدة.",
+      "station_note": {
+        "ar": "متوسطات محطة Asswan للمنطقة، مش قياس في المكان أو توقعات اليوم.",
+        "en": "Regional Asswan station normals, not on-site measurements or today’s forecast."
+      },
+      "period": "1991-2020",
+      "months": [
+        {
+          "month": 1,
+          "precipitation_mm": 0.1,
+          "high_c": 23.24,
+          "low_c": 9.98,
+          "mean_c": 16.32
+        },
+        {
+          "month": 2,
+          "precipitation_mm": 0.02,
+          "high_c": 25.86,
+          "low_c": 11.7,
+          "mean_c": 18.61
+        },
+        {
+          "month": 3,
+          "precipitation_mm": 0.59,
+          "high_c": 30.26,
+          "low_c": 15.47,
+          "mean_c": 22.87
+        },
+        {
+          "month": 4,
+          "precipitation_mm": 0.32,
+          "high_c": 35.49,
+          "low_c": 20.09,
+          "mean_c": 27.95
+        },
+        {
+          "month": 5,
+          "precipitation_mm": 0.1,
+          "high_c": 39.46,
+          "low_c": 24.57,
+          "mean_c": 32.24
+        },
+        {
+          "month": 6,
+          "precipitation_mm": 0,
+          "high_c": 41.61,
+          "low_c": 26.73,
+          "mean_c": 34.39
+        },
+        {
+          "month": 7,
+          "precipitation_mm": 0,
+          "high_c": 41.91,
+          "low_c": 27.76,
+          "mean_c": 35.07
+        },
+        {
+          "month": 8,
+          "precipitation_mm": 0,
+          "high_c": 41.92,
+          "low_c": 27.93,
+          "mean_c": 34.98
+        },
+        {
+          "month": 9,
+          "precipitation_mm": 0.13,
+          "high_c": 39.97,
+          "low_c": 25.49,
+          "mean_c": 32.69
+        },
+        {
+          "month": 10,
+          "precipitation_mm": 0.72,
+          "high_c": 36.39,
+          "low_c": 22.31,
+          "mean_c": 29.16
+        },
+        {
+          "month": 11,
+          "precipitation_mm": 0,
+          "high_c": 29.77,
+          "low_c": 16.2,
+          "mean_c": 22.7
+        },
+        {
+          "month": 12,
+          "precipitation_mm": 0.05,
+          "high_c": 24.47,
+          "low_c": 11.35,
+          "mean_c": 17.55
+        }
+      ]
+    },
+    "eat": [
+      {
+        "name": {
+          "en": "Hibiscus tea",
+          "ar": "كركديه"
+        },
+        "source_urls": [
+          "https://www.experienceegypt.eg/en/home/culture",
+          "https://www.experienceegypt.eg/en/usefulinfo"
+        ]
+      }
+    ],
+    "eat_note": {
+      "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate.",
+      "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة."
+    },
+    "sources_verified": true,
+    "reviewedAt": "2026-12-27",
+    "map": {
+      "lat": 24.1017694,
+      "lon": 32.8891583,
+      "source": "https://en.wikipedia.org/wiki/Qubbet_el-Hawa"
+    },
+    "sourceLabels": {
+      "https://egymonuments.gov.eg/en/archaeological-sites/qubbat-al-hawa-cemetery-1/": "Ministry of Tourism and Antiquities, Qubbat Al-Hawa Cemetery",
+      "https://en.wikipedia.org/wiki/Qubbet_el-Hawa": "Qubbet el-Hawa, English Wikipedia",
+      "https://web.ujaen.es/investiga/qubbetelhawa/": "University of Jaen, Qubbet el-Hawa Project",
+      "https://whc.unesco.org/en/list/88/": "UNESCO World Heritage Centre, Nubian Monuments from Abu Simbel to Philae",
+      "https://www.experienceegypt.eg/en/home/culture": "Experience Egypt, culture",
+      "https://www.experienceegypt.eg/en/usefulinfo": "Experience Egypt, useful information"
+    }
+  }
 }

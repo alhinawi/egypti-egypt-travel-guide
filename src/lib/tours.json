@@ -2517,5 +2517,21 @@
     "url": "https://commons.wikimedia.org/wiki/File:Tempel_Wadi_es_Sebua_55.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Tempel_Wadi_es_Sebua_55.jpg",
     "checkedAt": "2026-12-27"
+  },
+  {
+    "placeId": "qubbet-el-hawa",
+    "provider": "Wikimedia Commons",
+    "kind": "archive",
+    "title": {
+      "ar": "أرشيف: فناء مقبرة محفورة",
+      "en": "Archive: a tomb courtyard"
+    },
+    "scope": {
+      "ar": "صورة أرشيفية واحدة لفناء مقبرة من جوه، فيها نيشة قبطية مرسومة. مش جولة مصورة للموقع ومش بديل عن الزيارة.",
+      "en": "A single archival photograph of a tomb courtyard inside the rock, with a painted Coptic niche. It is not a walkthrough of the site and not a substitute for the visit."
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Qubbet_el-Hawa_Felsengr%C3%A4ber_04.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Qubbet_el-Hawa_Felsengr%C3%A4ber_04.JPG",
+    "checkedAt": "2026-12-27"
   }
 ]
