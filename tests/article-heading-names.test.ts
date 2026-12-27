@@ -83,7 +83,6 @@ const PENDING=new Set([
   // red sea sinai
   'dahab-mountains',
   'eel-garden',
-  'hurghada-desert',
   'hurghada-marina',
   'mount-sinai',
 ]);
