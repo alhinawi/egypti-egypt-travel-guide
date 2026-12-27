@@ -1910,6 +1910,20 @@
    "https://escholarship.org/uc/item/6k78t4w9"
   ]
  },
+ "amada": {
+     "governorate": "aswan",
+     "vibes": [
+      "historic"
+     ],
+     "eras": [
+      "ancient-egypt"
+     ],
+     "classification": "editorial",
+     "source_basis": [
+      "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+      "https://en.wikipedia.org/wiki/Temple_of_Amada"
+     ]
+    },
  "kalabsha": {
   "governorate": "aswan",
   "vibes": [

@@ -1916,5 +1916,17 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "changes": "resized, converted to WebP; cropped to the pylon, keeping the sky and cutting the pavement and the site boards at the bottom edge"
-  }
+  },
+    "amada": {
+      "file": "amada-temple",
+      "alt": {
+        "en": "The facade of the temple of Amada, a low stone front with one doorway, alone in the desert at New Amada.",
+        "ar": "واجهة معبد أمادا، وش قدامي واطي وفيه باب واحد، لوحده في الصحرا في أمادا الجديدة."
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:AmadaTemple.jpg",
+      "author": "Roland Unger",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "resized, converted to WebP; cropped to the facade and the hills, cutting the sky above and the lamps in the foreground"
+    }
 }

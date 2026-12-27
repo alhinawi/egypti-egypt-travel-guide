@@ -52439,5 +52439,281 @@
       "https://www.experienceegypt.eg/en/home/culture": "Experience Egypt, culture",
       "https://www.experienceegypt.eg/en/usefulinfo": "Experience Egypt, useful information"
     }
-  }
+  },
+    "amada": {
+      "history": {
+        "en": "Amada is the oldest Egyptian temple still standing in Nubia, and the reason it can still be read is a piece of luck: a church plastered over the walls and kept the paint underneath out of the light for a thousand years. Three kings of the Eighteenth Dynasty built it in the fifteenth century BC, and it has been moved once, whole, which is a different story from the temples around it that came apart block by block. The temple was built for Amun-Ra and Ra-Horakhty, and its decoration keeps the king walking in to meet one or the other of them, which is the ritual the rooms were shaped around. What the trouble buys is small and complete: a facade that gives nothing away, and behind it the finest painted reliefs of any temple on Lake Nasser, with two royal inscriptions that historians still quote.",
+        "ar": "أمادا أقدم معبد مصري لسه واقف في النوبة، والسبب إنه لسه بيتقرا حظ: كنيسة طيّنت على الحيطة وحفظت الألوان اللي تحتها من الضوء ألف سنة. تلات ملوك من الأسرة الثامنة عشر بنوه في القرن الخامس عشر قبل الميلاد، واتنقل مرة واحدة وبكله على بعضه، ودي حكاية مختلفة عن المعابد اللي حواليه اللي اتفكّت بلوك بلوك. اللي بتاخده مقابل المشوار صغير وكامل: واجهة مش بتديك حاجة، ووراها أنضف نقوش مرسومة في أي معبد على بحيرة ناصر، ومعاها نقشين ملكيين المؤرخين لسه بينقلوا منهم. والمعبد نفسه مش كبير، والحكاية كلها في الحيطة اللي جوه، والكنيسة اللي طيّنتها هي اللي خلّتها توصلنا.",
+        "sources": [
+          "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+          "https://en.wikipedia.org/wiki/Temple_of_Amada",
+          "https://whc.unesco.org/en/list/88/"
+        ],
+        "source_urls": [
+          "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+          "https://en.wikipedia.org/wiki/Temple_of_Amada",
+          "https://whc.unesco.org/en/list/88/"
+        ],
+        "items": [
+          {
+            "text": {
+              "en": "The building is one of the oldest Egyptian temples left in Nubia, and three generations put it up: Thutmose III and his son Amenhotep II made the core in the fifteenth century BC, and Thutmose IV added the columned hall in front. UNESCO lists it as constructed by Tuthmosis III and Amenophis II, in the same entry as the other Nubian monuments.",
+              "ar": "المبنى واحد من أقدم المعابد المصرية اللي لسه في النوبة، وتلات أجيال بنوه: تحتمس التالت وابنه أمنحتب التاني عملوا القلب في القرن الخامس عشر قبل الميلاد، وتحتمس الرابع زوّد قاعة الأعمدة اللي قدام. واليونسكو بتسجله كمبنى شيده تحتمس التالت وأمنحتب التاني، في نفس القيد مع باقي آثار النوبة."
+            },
+            "source_urls": [
+              "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+              "https://whc.unesco.org/en/list/88/"
+            ]
+          },
+          {
+            "text": {
+              "en": "The plan is the textbook one and the roof is what changed it. The original design ran pylon, forecourt, portico and sanctuary; Thutmose IV put a roof over the open forecourt and turned it into a hall, with his own offering scenes on the left and Thutmose III and Amenhotep II on the right.",
+              "ar": "التخطيط هو المعتاد، والسقف هو اللي غيّره. التصميم الأصلي كان صرح وصحن مكشوف وبوابة وقدس أقداس، وتحتمس الرابع حط سقف على الصحن المكشوف وحوّله قاعة، وحط مشاهد القرابين بتاعته على الشمال وتحتمس التالت وأمنحتب التاني على اليمين."
+            },
+            "source_urls": [
+              "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+              "https://en.wikipedia.org/wiki/Temple_of_Amada"
+            ]
+          },
+          {
+            "text": {
+              "en": "Two texts on the walls are why historians stop here. On the rear wall of the sanctuary Amenhotep II recorded his campaign in the Levant in his third year, down to the seven chiefs he killed and hung from the prow of his boat; on the left thickness of the doorway Merenptah recorded a Libyan invasion beaten back in his fourth year.",
+              "ar": "نصين على الحيطة هما سبب وقوف المؤرخين هنا. على حيطة قدس الأقداس الخلفية أمنحتب التاني سجّل حملته في بلاد الشام في سنته التالتة، لحد السبعة رؤسا اللي قتلهم وعلّقهم على مقدمة مركبه؛ وعلى سمك الباب الشمال مرنبتاح سجّل غزوة ليبية اتردّت في سنته الرابعة."
+            },
+            "source_urls": [
+              "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+              "https://en.wikipedia.org/wiki/Temple_of_Amada"
+            ]
+          },
+          {
+            "text": {
+              "en": "Amada survived because it stopped being a temple. It was turned into a church, probably in the sixth century, and the Christians plastered the hieroglyphs and painted their own figures over them, which is why the reliefs underneath came out of the plaster as bright as they are. Travellers drew the paintings in the eighteenth and nineteenth centuries, and they were destroyed soon after 1830, once the Egyptian art underneath was judged the more valuable of the two.",
+              "ar": "أمادا عاشت لأنها بطّلت تكون معبد. اتحوّلت كنيسة، على الأرجح في القرن السادس، والمسيحيين طيّنوا الهيروغليفية ورسموا شخصياتهم فوقها، وده سبب إن النقوش اللي تحتها طلعت من الطينة بنفس زهوة ألوانها. الرحّالة رسموا اللوحات في القرنين الثامن عشر والتاسع عشر، واتدمّرت بعد 1830 بشوية، لما الفن المصري اللي تحتها اتشاف إنه أغلى منهم."
+            },
+            "source_urls": [
+              "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+              "https://en.wikipedia.org/wiki/Temple_of_Amada"
+            ]
+          },
+          {
+            "text": {
+              "en": "The other Nubian temples came apart block by block; Amada did not, because its plastered reliefs would not survive it. Engineers moved the whole building on rails to higher ground about 2.5 km away between 1964 and 1965. The ministry gives the distance, and the English reference gives the argument: taking it to pieces was judged too damaging to the painted walls in its seven halls.",
+              "ar": "معابد النوبة التانية اتفكّت بلوك بلوك، أما أمادا فمش، لأن نقوشها المطيّنة كانت مش هتستحمل. المهندسين نقلوا المبنى كله على قضبان لأرض أعلى على بعد حوالي 2.5 كيلومتر بين 1964 و1965. الوزارة بتدي المسافة، والمرجع الإنجليزي بيدي الحجة: التفكيك اتشاف إنه هيبوّظ الحيطة المرسومة في سبع قاعات."
+            },
+            "source_urls": [
+              "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+              "https://en.wikipedia.org/wiki/Temple_of_Amada"
+            ]
+          }
+        ]
+      },
+      "see": {
+        "en": "The visit is short and almost all of it is inside. From the outside Amada is a low shell with a single doorway; the painted rooms behind it are the reason the drive is worth it.",
+        "ar": "الزيارة قصيرة وكلها تقريباً من جوه. من بره أمادا هيكل واطي وباب واحد، والأوض المرسومة اللي وراه هي سبب إن المشوار يستاهل.",
+        "sources": [
+          "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+          "https://en.wikipedia.org/wiki/Temple_of_Amada",
+          "https://whc.unesco.org/en/list/88/"
+        ],
+        "source_urls": [
+          "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+          "https://en.wikipedia.org/wiki/Temple_of_Amada",
+          "https://whc.unesco.org/en/list/88/"
+        ],
+        "items": [
+          {
+            "text": {
+              "en": "The interior is the visit. From outside Amada looks like a mudbrick storehouse with a gate, and nothing prepares you for the colour two rooms in: the innermost reliefs of Thutmose III and Amenhotep II are the finest cut and the best preserved of any temple on Lake Nasser.",
+              "ar": "الجوّه هو الزيارة. من بره أمادا شبه مخزن طوب لبن وباب، ومفيش حاجة بتجهزك للألوان اللي على بعد أوضتين: النقوش اللي في أعمق جزء، لتحتمس التالت وأمنحتب التاني، أنضف نقش وأحسن حفظاً من أي معبد على بحيرة ناصر."
+            },
+            "source_urls": [
+              "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+              "https://en.wikipedia.org/wiki/Temple_of_Amada"
+            ]
+          },
+          {
+            "text": {
+              "en": "The doorway is a document. Merenptah's stela is cut into the left thickness of the entrance at eye level, and it reads as a report rather than as decoration: a Libyan invasion, his fourth year, and how it ended.",
+              "ar": "الباب وثيقة. لوحة مرنبتاح محفورة في سمك المدخل الشمال على مستوى العين، وبتتقرا تقرير مش زينة: غزوة ليبية، في سنته الرابعة، وإزاي انتهت."
+            },
+            "source_urls": [
+              "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+              "https://en.wikipedia.org/wiki/Temple_of_Amada"
+            ]
+          },
+          {
+            "text": {
+              "en": "The sanctuary wall carries Amenhotep II's own account of the Levant campaign, and it is the same wall the church plastered, so the text survives in patches rather than in one run.",
+              "ar": "حيطة قدس الأقداس شايلة رواية أمنحتب التاني لحملته في الشام، وهي نفس الحيطة اللي الكنيسة طيّنتها، فالنص لسه موجود على قطع مش على بعضه."
+            },
+            "source_urls": [
+              "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+              "https://en.wikipedia.org/wiki/Temple_of_Amada"
+            ]
+          },
+          {
+            "text": {
+              "en": "The ceiling Thutmose IV added is the reason the paint is there at all, and the columns under it still carry his offering scenes on the left and his father's and grandfather's on the right.",
+              "ar": "السقف اللي تحتمس الرابع حطه هو سبب وجود الألوان أصلاً، والأعمدة اللي تحته لسه شايلة مشاهد قرابينه على الشمال، ومشاهد أبوه وجده على اليمين."
+            },
+            "source_urls": [
+              "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+              "https://en.wikipedia.org/wiki/Temple_of_Amada"
+            ]
+          }
+        ]
+      },
+      "nearby": {
+        "scope": "regional",
+        "items": [
+          {
+            "text": {
+              "en": "Amada stands alone in the desert at New Amada, a short way from the site it was built on. The other monuments of the same rescue campaign are the next stops on the Lake Nasser run, Wadi es-Sebua with Dakka and Maharraqa, and Kalabsha by the High Dam, and Aswan is the base for all of them.",
+              "ar": "أمادا واقفة لوحدها في الصحرا في أمادا الجديدة، على بعد مشوار قصير من الموقع اللي اتبنت فيه. وباقي آثار نفس حملة الإنقاذ هي الوقفات اللي بعدها في خط بحيرة ناصر، وادي السبوع ومعاها الدكة والمحرقة، وكلابشة جنب السد العالي، وأسوان هي القاعدة لكل ده."
+            },
+            "source_urls": [
+              "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+              "https://en.wikipedia.org/wiki/Temple_of_Amada",
+              "https://whc.unesco.org/en/list/88/"
+            ]
+          }
+        ]
+      },
+      "wear": [
+        {
+          "text": {
+            "en": "For outdoor visits, bring sun protection and comfortable shoes. Cover arms and legs when required at religious sites.",
+            "ar": "للزيارات الخارجية خد معاك حماية من الشمس وجزمة مريحة، وغطّي الذراعين والرجلين لما المكان الديني يطلب كده."
+          },
+          "source_urls": [
+            "https://www.experienceegypt.eg/en/usefulinfo"
+          ]
+        }
+      ],
+      "weather": {
+        "en": "Choose the cooler months for temple visits. The station normals here describe the region around Aswan, which is the same climate band as New Kalabsha.",
+        "ar": "اختار الشهور الأبرد لزيارة المعابد. متوسطات المحطة هنا بتوصف المنطقة حوالين أسوان، وهي نفس النطاق المناخي بتاع كلابشة الجديدة.",
+        "station_note": {
+          "ar": "متوسطات محطة Asswan للمنطقة، مش قياس في المكان أو توقعات اليوم.",
+          "en": "Regional Asswan station normals, not on-site measurements or today’s forecast."
+        },
+        "period": "1991-2020",
+        "months": [
+          {
+            "month": 1,
+            "precipitation_mm": 0.1,
+            "high_c": 23.24,
+            "low_c": 9.98,
+            "mean_c": 16.32
+          },
+          {
+            "month": 2,
+            "precipitation_mm": 0.02,
+            "high_c": 25.86,
+            "low_c": 11.7,
+            "mean_c": 18.61
+          },
+          {
+            "month": 3,
+            "precipitation_mm": 0.59,
+            "high_c": 30.26,
+            "low_c": 15.47,
+            "mean_c": 22.87
+          },
+          {
+            "month": 4,
+            "precipitation_mm": 0.32,
+            "high_c": 35.49,
+            "low_c": 20.09,
+            "mean_c": 27.95
+          },
+          {
+            "month": 5,
+            "precipitation_mm": 0.1,
+            "high_c": 39.46,
+            "low_c": 24.57,
+            "mean_c": 32.24
+          },
+          {
+            "month": 6,
+            "precipitation_mm": 0,
+            "high_c": 41.61,
+            "low_c": 26.73,
+            "mean_c": 34.39
+          },
+          {
+            "month": 7,
+            "precipitation_mm": 0,
+            "high_c": 41.91,
+            "low_c": 27.76,
+            "mean_c": 35.07
+          },
+          {
+            "month": 8,
+            "precipitation_mm": 0,
+            "high_c": 41.92,
+            "low_c": 27.93,
+            "mean_c": 34.98
+          },
+          {
+            "month": 9,
+            "precipitation_mm": 0.13,
+            "high_c": 39.97,
+            "low_c": 25.49,
+            "mean_c": 32.69
+          },
+          {
+            "month": 10,
+            "precipitation_mm": 0.72,
+            "high_c": 36.39,
+            "low_c": 22.31,
+            "mean_c": 29.16
+          },
+          {
+            "month": 11,
+            "precipitation_mm": 0,
+            "high_c": 29.77,
+            "low_c": 16.2,
+            "mean_c": 22.7
+          },
+          {
+            "month": 12,
+            "precipitation_mm": 0.05,
+            "high_c": 24.47,
+            "low_c": 11.35,
+            "mean_c": 17.55
+          }
+        ]
+      },
+      "eat": [
+        {
+          "name": {
+            "en": "Hibiscus tea",
+            "ar": "كركديه"
+          },
+          "source_urls": [
+            "https://www.experienceegypt.eg/en/home/culture",
+            "https://www.experienceegypt.eg/en/usefulinfo"
+          ]
+        }
+      ],
+      "eat_note": {
+        "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate.",
+        "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة."
+      },
+      "sources_verified": true,
+      "reviewedAt": "2026-12-27",
+      "map": {
+        "lat": 22.73115,
+        "lon": 32.26261,
+        "source": "https://en.wikipedia.org/wiki/Temple_of_Amada"
+      },
+      "sourceLabels": {
+        "https://egymonuments.gov.eg/en/monuments/amada-temple/": "Ministry of Tourism and Antiquities, Amada Temple",
+        "https://en.wikipedia.org/wiki/Temple_of_Amada": "Temple of Amada, English Wikipedia",
+        "https://whc.unesco.org/en/list/88/": "UNESCO World Heritage Centre, Nubian Monuments from Abu Simbel to Philae",
+        "https://www.experienceegypt.eg/en/home/culture": "Experience Egypt, culture",
+        "https://www.experienceegypt.eg/en/usefulinfo": "Experience Egypt, useful information"
+      }
+    }
 }
