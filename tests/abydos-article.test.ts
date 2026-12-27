@@ -8,10 +8,17 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('Abydos history layers run from the first dynasty to the 2021 brewery',()=>{
   assert.equal(a.history.items.length,5);
   const t=itemTexts('history');
-  for(const s of['Narmer','Umm el-Qa','Merneith','118','Shunet','Khasekhemwy','Seti I','1818','Osireion','Ramesses II'])assert.ok(t.includes(s),'history items miss '+s);
+  for(const s of['Narmer','Umm el-Qa','Merneith','Shunet','Khasekhemwy','Seti I','1818','Osireion','Ramesses II'])assert.ok(t.includes(s),'history items miss '+s);
   const lead=a.history.en;
   for(const s of['3100','Naqada III','Khentiamentiu','Wah-Sut','Senebkay','February 2021'])assert.ok(lead.includes(s),'history lead miss '+s);
   assert.ok(a.history.ar.length>600,'Arabic history lead is thin');
+});
+
+test('the tomb and enclosure measurements that only one publisher carried are gone',()=>{
+  const all=[...a.history.items,...a.see.items].map((i:any)=>i.text.en).join(' ');
+  for(const n of['118','3 by 6','137','76 metres','9 metres'])assert.ok(!all.includes(n),'single-publisher measurement still present: '+n);
+  assert.match(all,/ringed by the burials of her servants/);
+  assert.match(all,/brick-lined pits/);
 });
 
 test('every Abydos history and see item carries a publisher outside Wikipedia',()=>{
