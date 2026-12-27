@@ -80,7 +80,6 @@ const PENDING=new Set([
   'zagazig',
   // red sea sinai
   'dahab-mountains',
-  'eel-garden',
   'mount-sinai',
 ]);
 const names:any[]=[];
