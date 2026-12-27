@@ -1917,28 +1917,40 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "changes": "resized, converted to WebP; cropped to the pylon, keeping the sky and cutting the pavement and the site boards at the bottom edge"
   },
-    "amada": {
-      "file": "amada-temple",
-      "alt": {
-        "en": "The facade of the temple of Amada, a low stone front with one doorway, alone in the desert at New Amada.",
-        "ar": "واجهة معبد أمادا، وش قدامي واطي وفيه باب واحد، لوحده في الصحرا في أمادا الجديدة."
-      },
-      "source": "https://commons.wikimedia.org/wiki/File:AmadaTemple.jpg",
-      "author": "Roland Unger",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "changes": "resized, converted to WebP; cropped to the facade and the hills, cutting the sky above and the lamps in the foreground"
+  "amada": {
+    "file": "amada-temple",
+    "alt": {
+      "en": "The facade of the temple of Amada, a low stone front with one doorway, alone in the desert at New Amada.",
+      "ar": "واجهة معبد أمادا، وش قدامي واطي وفيه باب واحد، لوحده في الصحرا في أمادا الجديدة."
     },
-    "wadi-es-sebua": {
-      "file": "wadi-es-sebua",
-      "alt": {
-        "en": "The pylon of the temple of Wadi es-Sebua with the sphinxes and statue bases of its forecourt in front.",
-        "ar": "صرح معبد وادي السبوع وأبو الهول وقواعد التماثيل اللي في صحنه المكشوف قدامه."
-      },
-      "source": "https://commons.wikimedia.org/wiki/File:The_Wadi_es-Sebua_Temple_by_Dennis_G._Jarvis.jpg",
-      "author": "Dennis G. Jarvis",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "changes": "resized, converted to WebP; cropped to the pylon and the forecourt, cutting the sky above and the sand in the foreground"
-    }
+    "source": "https://commons.wikimedia.org/wiki/File:AmadaTemple.jpg",
+    "author": "Roland Unger",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "resized, converted to WebP; cropped to the facade and the hills, cutting the sky above and the lamps in the foreground"
+  },
+  "wadi-es-sebua": {
+    "file": "wadi-es-sebua",
+    "alt": {
+      "en": "The pylon of the temple of Wadi es-Sebua with the sphinxes and statue bases of its forecourt in front.",
+      "ar": "صرح معبد وادي السبوع وأبو الهول وقواعد التماثيل اللي في صحنه المكشوف قدامه."
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:The_Wadi_es-Sebua_Temple_by_Dennis_G._Jarvis.jpg",
+    "author": "Dennis G. Jarvis",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "resized, converted to WebP; cropped to the pylon and the forecourt, cutting the sky above and the sand in the foreground"
+  },
+  "qubbet-el-hawa": {
+    "file": "qubbet-el-hawa",
+    "alt": {
+      "en": "The terraces of rock-cut tomb facades at Qubbet el-Hawa, with three dark doorways and the steps worn into the slope in front of them.",
+      "ar": "مصاطب واجهات المقابر المحفورة في الصخر في قبة الهوا، وفيها تلات أبواب غامقة وسلالم متأكلة في المنحدر قدامها."
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Qubbet_el-Hawa_Felsengr%C3%A4ber_02.JPG",
+    "author": "Olaf Tausch",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "changes": "resized, converted to WebP; cropped to the terrace of tomb facades and the steps below them, cutting the sand at the bottom of the frame"
+  }
 }

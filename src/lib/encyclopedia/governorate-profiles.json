@@ -2525,6 +2525,27 @@
         }
       },
       {
+        "place_id": "qubbet-el-hawa",
+        "name": {
+          "en": "Qubbet el-Hawa",
+          "ar": "قبة الهوا"
+        },
+        "coordinates": {
+          "lat": 24.1017694,
+          "lon": 32.8891583,
+          "source_url": "https://en.wikipedia.org/wiki/Qubbet_el-Hawa",
+          "precision_note": "Encyclopedia map point, not necessarily an entrance or routing destination."
+        },
+        "summary": {
+          "en": "The cliff cemetery on the west bank at Aswan, where the governors and officials of the south were buried from the Old Kingdom to the Roman period.",
+          "ar": "مقابر الجبل على الضفة الغربية في أسوان، اللي اتدفن فيها حكام وموظفو الجنوب من الدولة القديمة للعصر الروماني.",
+          "sources": [
+            "https://egymonuments.gov.eg/en/archaeological-sites/qubbat-al-hawa-cemetery-1/",
+            "https://en.wikipedia.org/wiki/Qubbet_el-Hawa"
+          ]
+        }
+      },
+      {
         "place_id": "amada",
         "name": {
           "en": "Temple of Amada",
@@ -2566,27 +2587,27 @@
           ]
         }
       },
-  {
-    "place_id": "edfu",
-    "name": {
-      "en": "Temple of Edfu",
-      "ar": "معبد إدفو"
-    },
-    "coordinates": {
-      "lat": 24.97777778,
-      "lon": 32.87333333,
-      "source_url": "https://en.wikipedia.org/wiki/Edfu",
-      "precision_note": "Encyclopedia map point, not necessarily an entrance or routing destination."
-    },
-    "summary": {
-      "en": "The most completely preserved temple of the Ptolemaic period, built for Horus of Behdet over nearly two centuries.",
-      "ar": "أكمل معبد بطلمي محفوظ، اتبنى لحورس البهتيتي على مدى قرنين تقريباً.",
-      "sources": [
-        "https://egymonuments.gov.eg/en/monuments/temple-of-edfu",
-        "https://www.britannica.com/place/Idfu"
-      ]
-    }
-  },
+      {
+        "place_id": "edfu",
+        "name": {
+          "en": "Temple of Edfu",
+          "ar": "معبد إدفو"
+        },
+        "coordinates": {
+          "lat": 24.97777778,
+          "lon": 32.87333333,
+          "source_url": "https://en.wikipedia.org/wiki/Edfu",
+          "precision_note": "Encyclopedia map point, not necessarily an entrance or routing destination."
+        },
+        "summary": {
+          "en": "The most completely preserved temple of the Ptolemaic period, built for Horus of Behdet over nearly two centuries.",
+          "ar": "أكمل معبد بطلمي محفوظ، اتبنى لحورس البهتيتي على مدى قرنين تقريباً.",
+          "sources": [
+            "https://egymonuments.gov.eg/en/monuments/temple-of-edfu",
+            "https://www.britannica.com/place/Idfu"
+          ]
+        }
+      },
       {
         "place_id": "philae",
         "name": {
