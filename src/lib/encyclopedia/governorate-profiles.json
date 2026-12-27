@@ -2037,6 +2037,27 @@
         }
       },
       {
+        "place_id": "valley-of-the-queens",
+        "name": {
+          "en": "Valley of the Queens",
+          "ar": "وادي الملكات"
+        },
+        "coordinates": {
+          "lat": 25.7275,
+          "lon": 32.593056,
+          "source_url": "https://en.wikipedia.org/wiki/Valley_of_the_Queens",
+          "precision_note": "Encyclopedia map point, not necessarily an entrance or routing destination."
+        },
+        "summary": {
+          "en": "The wadi on the west bank at Luxor where the queens, princes and princesses of the New Kingdom were buried, including Nefertari's painted tomb.",
+          "ar": "الوادي اللي في البر الغربي في الأقصر، اللي اتدفن فيه ملكات وأمراء وأميرات الدولة الحديثة، وفيه مقبرة نفرتاري المرسومة.",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Valley_of_the_Queens",
+            "https://www.getty.edu/projects/valley-of-queens/"
+          ]
+        }
+      },
+      {
         "place_id": "mortuary-temple-of-hatshepsut",
         "name": {
           "en": "Mortuary temple of Hatshepsut",

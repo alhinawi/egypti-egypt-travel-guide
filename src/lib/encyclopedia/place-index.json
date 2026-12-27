@@ -1964,6 +1964,20 @@
       "https://www.archnet.org/sites/3558"
     ]
   },
+  "valley-of-the-queens": {
+    "governorate": "luxor",
+    "vibes": [
+      "historic"
+    ],
+    "eras": [
+      "ancient-egypt"
+    ],
+    "classification": "editorial",
+    "source_basis": [
+      "https://en.wikipedia.org/wiki/Valley_of_the_Queens",
+      "https://www.getty.edu/projects/valley-of-queens/"
+    ]
+  },
   "amada": {
     "governorate": "aswan",
     "vibes": [
