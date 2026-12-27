@@ -2533,5 +2533,21 @@
     "url": "https://commons.wikimedia.org/wiki/File:Qubbet_el-Hawa_Felsengr%C3%A4ber_04.JPG",
     "source": "https://commons.wikimedia.org/wiki/File:Qubbet_el-Hawa_Felsengr%C3%A4ber_04.JPG",
     "checkedAt": "2026-12-27"
+  },
+  {
+    "placeId": "st-simeon",
+    "provider": "Wikimedia Commons",
+    "kind": "archive",
+    "title": {
+      "ar": "أرشيف: السور والباب",
+      "en": "Archive: the enclosure wall and the gate"
+    },
+    "scope": {
+      "ar": "صورة أرشيفية واحدة للسور والباب من بره، فيها جمل واقف على الممشى. مش جولة مصورة للدير ومش بديل عن الزيارة.",
+      "en": "A single archival photograph of the enclosure wall and the gate from outside, with a camel standing on the track. It is not a walkthrough of the monastery and not a substitute for the visit."
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Assuan_Simeonskloster_04.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Assuan_Simeonskloster_04.jpg",
+    "checkedAt": "2026-12-27"
   }
 ]

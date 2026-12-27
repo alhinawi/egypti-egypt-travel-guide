@@ -2546,6 +2546,27 @@
         }
       },
       {
+        "place_id": "st-simeon",
+        "name": {
+          "en": "Monastery of Saint Simeon",
+          "ar": "دير الأنبا سمعان"
+        },
+        "coordinates": {
+          "lat": 24.094444,
+          "lon": 32.87625,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Assuan_Simeonskloster_04.jpg",
+          "precision_note": "Encyclopedia map point, not necessarily an entrance or routing destination."
+        },
+        "summary": {
+          "en": "A walled Coptic monastery of stone and mud brick on a ridge on the west bank at Aswan, named for Anba Hadra, bishop of Aswan in the later fourth century.",
+          "ar": "دير قبطي مسوّر من الحجر والطوب اللبن على حرف صخري في الضفة الغربية في أسوان، متسمّى على الأنبا هدرا أسقف أسوان في آخر القرن الرابع.",
+          "sources": [
+            "https://egymonuments.gov.eg/en/monuments/monastery-of-st-simeon",
+            "https://doi.org/10.34780/t951-25bf"
+          ]
+        }
+      },
+      {
         "place_id": "amada",
         "name": {
           "en": "Temple of Amada",
