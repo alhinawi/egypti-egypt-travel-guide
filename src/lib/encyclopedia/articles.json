@@ -54128,5 +54128,283 @@
       "https://whc.unesco.org/en/list/87/": "UNESCO World Heritage Centre, Ancient Thebes with its Necropolis",
       "https://thebanmappingproject.com/index.php/valley-queens-and-western-wadis": "Theban Mapping Project, Valley of the Queens and Western Wadis"
     }
+  },
+  "medinet-habu": {
+    "history": {
+      "en": "Medinet Habu is the walled precinct at the foot of the Theban hills on the west bank at Luxor, and the building inside it that people come for is the mortuary temple of Ramesses III: the largest and best preserved of the West Bank temples, dedicated at once to the king's funeral cult and to the worship of Amun, and covered in reliefs of his wars against the Libyans and the Sea Peoples. The enclosure was lived in as well as built in. A settlement stood on the site from pharaonic times until the ninth century AD, and in late antiquity it was the Coptic town of Jeme, which grew up inside and around the temple walls.",
+      "ar": "مدينة هابو حوش مسوّر على سفح جبال طيبة في البر الغربي في الأقصر، والمبنى اللي جواه واللي الناس بتيجي عشانه هو المعبد الجنائزي لرمسيس التالت: أكبر معابد البر الغربي وأحسنها حفظًا، مكرّس في نفس الوقت لطقوس دفن الملك ولعبادة آمون، ومغطّى بنقوش حروبه ضد الليبيين وشعوب البحر. والحوش ده اتعاش فيه زي ما اتبنى فيه. كان فيه بلدة على الموقع من العصر الفرعوني لحد القرن التاسع الميلادي، وفي العصور المتأخرة كانت بلدة أقباط اسمها جيمى، اللي كبرت جوه حيطان المعبد وحواليه.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Medinet_Habu",
+        "https://egymonuments.gov.eg/en/monuments/the-temple-of-medinet-habu/",
+        "https://scholarworks.lib.csusb.edu/history-in-the-making/vol11/iss1/16"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Medinet_Habu",
+        "https://egymonuments.gov.eg/en/monuments/the-temple-of-medinet-habu/",
+        "https://scholarworks.lib.csusb.edu/history-in-the-making/vol11/iss1/16"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "Ramesses III built it, and the two publishers date his reign slightly differently: the Ministry gives about 1184 to 1153 BC and Wikipedia about 1186 to 1155 BC. He fought the Libyans and the Sea Peoples, and the temple is best known for the inscribed reliefs of that conflict, including the battle in the Delta, alongside hunting trips, exploratory journeys, religious scenes and festivals. The Ministry calls him the best known king of the Twentieth Dynasty and describes his years as prosperous, ended by a conspiracy in the royal harem.",
+            "ar": "رمسيس التالت هو اللي بناه، والناشرين بيحطوا سنين حكمه بفرق بسيط: الوزارة بتقول من حوالي 1184 لحد 1153 قبل الميلاد، وويكيبيديا من حوالي 1186 لحد 1155. حارب الليبيين وشعوب البحر، والمعبد أشهر حاجة فيه النقوش المكتوبة عن الصراع ده، ومنها معركة الدلتا، ومعاها مناظر رحلات صيد ورحلات استكشاف ومشاهد دينية واحتفالات. والوزارة بتسميه أشهر ملوك الأسرة العشرين وبتوصف سنينه بالرخاء، وخلّصتها مؤامرة في الحريم الملكي."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/the-temple-of-medinet-habu/",
+            "https://en.wikipedia.org/wiki/Medinet_Habu"
+          ]
+        },
+        {
+          "text": {
+            "en": "The temple follows the usual plan of its era and is largely inspired by the Ramesseum, Ramesses II's temple a short way to the north, and it was built for the king's funeral rituals and for the worship of Amun at the same time. Some of its stone came from earlier monuments, including the destroyed mortuary temple of Queen Tausret, the last ruler of the Nineteenth Dynasty.",
+            "ar": "المعبد ماشي على الخطة المعتادة في عصره ومستلهم بشكل كبير من الرامسيوم، معبد رمسيس التاني على بعد شوية ناحية الشمال، واتبنى للطقوس الجنائزية للملك ولعبادة آمون في نفس الوقت. وبعض حجارته جاية من آثار أقدم، ومنها المعبد الجنائزي المهدوم للملكة تاوسرت، آخر حكام الأسرة التسعتاشر."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/the-temple-of-medinet-habu/",
+            "https://en.wikipedia.org/wiki/Medinet_Habu"
+          ]
+        },
+        {
+          "text": {
+            "en": "The precinct sits inside a huge wall of mud brick, and the way in is the High Gate on the east: a great gate between two towers with terraces and the guard rooms beside it, known as the gate of Ramesses III. A matching gate stood on the west side and was demolished. The Ministry reads the wall as defence in a nervous reign, because the people of the neighbourhood used the enclosure to shelter from Libyan raids from the west, and a radiocarbon sample from the wall gave a date between 1050 and 1020 BC, give or take fifty years.",
+            "ar": "الحوش كله جوه سور ضخم من الطوب اللبن، والمدخل هو البوابة العالية في الناحية الشرقية: بوابة كبيرة بين برجين بطوابق ومعاها أوض الحراسة، ومعروفة ببوابة رمسيس التالت. وكانت فيه بوابة زيها في الناحية الغربية واتهدت. والوزارة بتقرا السور كدفاع في وقت متوتر، لأن أهل المنطقة استخدموا الحوش يحتموا فيه من هجمات الليبيين من الغرب، وعيّنة كربون مشع من السور طلعت بتاريخ بين 1050 و1020 قبل الميلاد، بزيادة أو نقص خمسين سنة."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/the-temple-of-medinet-habu/",
+            "https://en.wikipedia.org/wiki/Medinet_Habu"
+          ]
+        },
+        {
+          "text": {
+            "en": "The route inside starts at the first pylon and runs into an open court with colossal statues of the king as Osiris along one side and uncarved columns on the other, then the second pylon into a peristyle hall, then a ramp through a columned portico into the hypostyle hall, which has lost its roof, and on through chapels to the sanctuary. The temple holds about 7,000 square metres of decorated wall reliefs and 48 rooms, eight of which make up the king's mortuary suite.",
+            "ar": "الطريق من جوه بيبدأ من البوابة الأولى على فناء مفتوح فيه تماثيل ضخمة للملك بشكل أوزيريس على ناحية، وأعمدة لسه من غير نقش على الناحية التانية، وبعدين البوابة التانية على قاعة بأعمدة، وبعدها منحدر يعدّي من روشن بأعمدة على قاعة الأعمدة الكبرى اللي سقفها اتشال، وبعدها الأوض الصغيرة لحد قدس الأقداس. والمعبد فيه حوالي 7000 متر مربع من النقوش على الحيطة و48 أوضة، منهم تمن أوض بيعملوا جناح الدفن بتاع الملك."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Medinet_Habu",
+            "https://egymonuments.gov.eg/en/monuments/the-temple-of-medinet-habu/"
+          ]
+        },
+        {
+          "text": {
+            "en": "The temple did not stay a temple. The town of Jeme filled the enclosure in late antiquity, a church was built inside the temple itself and later removed, and Christian carvings were cut into some of the pharaonic walls. The last remains of the town were cleared in the excavations at the end of the nineteenth century, and what the diggers found there, including the Coptic documents of the town's own archive, is what most of the written record of Jeme comes from.",
+            "ar": "المعبد ما فضلش معبد. بلدة جيمى ملات الحوش في العصور المتأخرة، واتبنيت كنيسة جوه المعبد نفسه واتشالت بعدين، ونقوش مسيحية اتحفرت في بعض حيطان المعبد الفرعونية. وآخر بقايا البلدة اتشالت في حفاير آخر القرن التسعتاشر، واللي لقاه الحفارين هناك، ومنه وثائق البلدة القبطية، هو أغلبه اللي وصلنا مكتوب عن جيمى."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Medinet_Habu",
+            "https://scholarworks.lib.csusb.edu/history-in-the-making/vol11/iss1/16"
+          ]
+        }
+      ]
+    },
+    "see": {
+      "en": "The visit is a loop inside one wall: a gate, two courts, three columned halls, and a smaller temple beside them. What is open and what is closed changes, so the list below is what to look for rather than a fixed route.",
+      "ar": "الزيارة لفة جوه سور واحد: بوابة وفناءين وتلات قاعات بأعمدة ومعبد أصغر جنبهم. واللي مفتوح واللي مقفول بيتغير، فالقايمة اللي تحت دي حاجات تدوّر عليها مش خط سير ثابت.",
+      "sources": [
+        "https://egymonuments.gov.eg/en/monuments/the-temple-of-medinet-habu/",
+        "https://en.wikipedia.org/wiki/Medinet_Habu",
+        "https://isac.uchicago.edu/research-projects/epigraphic-survey"
+      ],
+      "source_urls": [
+        "https://egymonuments.gov.eg/en/monuments/the-temple-of-medinet-habu/",
+        "https://en.wikipedia.org/wiki/Medinet_Habu",
+        "https://isac.uchicago.edu/research-projects/epigraphic-survey"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The High Gate is the first thing the day gives you, and it is a building rather than a doorway: two towers with terraces, the guard rooms beside the passage, and the reliefs on its face. The wall it interrupts runs right round the precinct, and the fields and the Theban hills sit outside it on either side.",
+            "ar": "البوابة العالية هي أول حاجة اليوم بيقدمها، وهي مبنى مش مجرد مدخل: برجين بطوابق وأوض الحراسة جنب الممر والنقوش على وشها. والسور اللي بتقطعه بيلف الحوش كله، والزرع وجبال طيبة بره السور على الناحيتين."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/the-temple-of-medinet-habu/",
+            "https://en.wikipedia.org/wiki/Medinet_Habu"
+          ]
+        },
+        {
+          "text": {
+            "en": "The first court is where the temple shows its two hands at once: colossal statues of Ramesses III as Osiris down one side, uncarved columns down the other, and in the halls beyond them round columns with papyrus-shaped capitals. The second court and the halls behind it are where most of the standing decoration is, and the columns themselves are part of the visit rather than the background to it.",
+            "ar": "الفناء الأول هو اللي المعبد بيوري فيه إيديه الاتنين مع بعض: تماثيل ضخمة لرمسيس التالت بشكل أوزيريس على ناحية، وأعمدة من غير نقش على الناحية التانية، وفي القاعات اللي بعدهم أعمدة مستديرة بتيجان على شكل ورق البردي. والفناء التاني والقاعات اللي وراه هما مكان أغلب النقوش القايمة، والأعمدة نفسها جزء من الزيارة مش خلفية ليها."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/the-temple-of-medinet-habu/",
+            "https://en.wikipedia.org/wiki/Medinet_Habu"
+          ]
+        },
+        {
+          "text": {
+            "en": "The reliefs to look for are the war scenes: the Libyan campaigns and the battles against the Sea Peoples, the latter the reason the temple is known outside Egypt. Around them are hunting scenes, journeys of exploration, the king before the gods, and festival processions, and the whole south wall carries a liturgical calendar of the temple's own feasts.",
+            "ar": "النقوش اللي تدوّر عليها هي مشاهد الحرب: حملات الليبيين والمعارك ضد شعوب البحر، والتانية هي السبب إن المعبد معروف بره مصر. وحواليهم مناظر صيد ورحلات استكشاف والملك واقف قدام الآلهة ومواكب الأعياد، والحيطة الجنوبية كلها عليها تقويم طقسي بأعياد المعبد نفسه."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/the-temple-of-medinet-habu/",
+            "https://en.wikipedia.org/wiki/Medinet_Habu"
+          ]
+        },
+        {
+          "text": {
+            "en": "The wall holds more than the temple. Beside the courts are the remains of a royal palace, storehouses, the buildings of the temple administration and the royal stables, and next to the entrance stands the small temple of Amun, first dedicated to the Ogdoad, restored by Hatshepsut and finished by Thutmose III, who cut her name out of it. The Epigraphic Survey of the University of Chicago has published that small temple in two volumes and its stone team restored the Gate of Taharqa in the same precinct.",
+            "ar": "السور شايل أكتر من المعبد. جنب الأفنية بقايا قصر ملكي ومخازن ومباني إدارة المعبد وإسطبلات ملكية، وجنب المدخل فيه معبد آمون الصغير، المكرّس الأول لثمود الآلهة التمانية، ورمّمته حتشبسوت وكمّله تحتمس التالت اللي شال اسمها منه. ومشروع النقوش في جامعة شيكاغو نشر المعبد الصغير ده في مجلدين، وفريق الحجر عنده رمّم بوابة طهارقا في نفس الحوش."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/the-temple-of-medinet-habu/",
+            "https://en.wikipedia.org/wiki/Medinet_Habu",
+            "https://isac.uchicago.edu/research-projects/epigraphic-survey"
+          ]
+        }
+      ]
+    },
+    "nearby": {
+      "scope": "regional",
+      "items": [
+        {
+          "text": {
+            "en": "The temple is on the west bank with the rest of the Theban monuments: the Ramesseum it copies is up the same side of the river, the Valley of the Kings and Deir al-Bahari are the other stops of a west-bank day, and the ferry or the road round from Luxor is how you reach them all.",
+            "ar": "المعبد في البر الغربي مع باقي آثار طيبة: الرامسيوم اللي اتبنى على شبهه فوق على نفس ناحية النهر، ووادي الملوك والدير البحري هما الوقفتين التانيين في يوم البر الغربي، والعدية أو الطريق حوالين الأقصر هي اللي توصلك لكلهم."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Medinet_Habu",
+            "https://egymonuments.gov.eg/en/monuments/the-temple-of-medinet-habu/"
+          ]
+        }
+      ]
+    },
+    "wear": [
+      {
+        "text": {
+          "ar": "للزيارات الخارجية خد معاك حماية من الشمس وجزمة مريحة، وغطّي الذراعين والرجلين لما المكان الديني يطلب كده.",
+          "en": "For outdoor visits, bring sun protection and comfortable shoes. Cover arms and legs when required at religious sites."
+        },
+        "source_urls": [
+          "https://www.experienceegypt.eg/en/usefulinfo"
+        ]
+      }
+    ],
+    "weather": {
+      "ar": "الشتا أحسن وقت للزيارات الطويلة بين الآثار. حر الصيف شديد، فابدأ بدري وابعد عن المشي الطويل وقت الضهر.",
+      "en": "Winter is best for sustained sightseeing. Summer daytime heat is severe; start exposed visits early and avoid long midday walks.",
+      "station_note": {
+        "ar": "متوسطات محطة Luxor للمنطقة، مش قياس في المكان أو توقعات اليوم.",
+        "en": "Regional Luxor station normals, not on-site measurements or today’s forecast."
+      },
+      "period": "1991-2020",
+      "months": [
+        {
+          "month": 1,
+          "precipitation_mm": 2.78,
+          "high_c": 22.77,
+          "low_c": 7.13,
+          "mean_c": 14.74
+        },
+        {
+          "month": 2,
+          "precipitation_mm": 0.44,
+          "high_c": 25.3,
+          "low_c": 8.93,
+          "mean_c": 17.06
+        },
+        {
+          "month": 3,
+          "precipitation_mm": 1.74,
+          "high_c": 29.67,
+          "low_c": 12.8,
+          "mean_c": 21.32
+        },
+        {
+          "month": 4,
+          "precipitation_mm": 0.3,
+          "high_c": 34.99,
+          "low_c": 17.53,
+          "mean_c": 26.49
+        },
+        {
+          "month": 5,
+          "precipitation_mm": 0.75,
+          "high_c": 39.08,
+          "low_c": 22.14,
+          "mean_c": 30.99
+        },
+        {
+          "month": 6,
+          "precipitation_mm": 0.04,
+          "high_c": 41.22,
+          "low_c": 24.59,
+          "mean_c": 33.28
+        },
+        {
+          "month": 7,
+          "precipitation_mm": 0.0,
+          "high_c": 41.43,
+          "low_c": 25.72,
+          "mean_c": 33.85
+        },
+        {
+          "month": 8,
+          "precipitation_mm": 0.07,
+          "high_c": 41.22,
+          "low_c": 25.59,
+          "mean_c": 33.55
+        },
+        {
+          "month": 9,
+          "precipitation_mm": 0.45,
+          "high_c": 39.34,
+          "low_c": 23.26,
+          "mean_c": 31.27
+        },
+        {
+          "month": 10,
+          "precipitation_mm": 1.14,
+          "high_c": 35.46,
+          "low_c": 19.55,
+          "mean_c": 27.38
+        },
+        {
+          "month": 11,
+          "precipitation_mm": 0.54,
+          "high_c": 29.06,
+          "low_c": 13.43,
+          "mean_c": 21.04
+        },
+        {
+          "month": 12,
+          "precipitation_mm": 0.0,
+          "high_c": 24.18,
+          "low_c": 8.57,
+          "mean_c": 16.08
+        }
+      ],
+      "source_urls": [
+        "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/Luxor_62405.csv"
+      ]
+    },
+    "eat": [
+      {
+        "name": {
+          "en": "Roasted peanuts",
+          "ar": "فول سوداني محمص"
+        },
+        "source_urls": [
+          "https://www.experienceegypt.eg/en/home/culture",
+          "https://www.experienceegypt.eg/en/city/22/luxor"
+        ]
+      }
+    ],
+    "eat_note": {
+      "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
+      "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
+    },
+    "sources_verified": true,
+    "reviewedAt": "2026-12-27",
+    "map": {
+      "lat": 25.71972222,
+      "lon": 32.60083333,
+      "source": "https://en.wikipedia.org/wiki/Medinet_Habu"
+    },
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Medinet_Habu": "Medinet Habu, English Wikipedia",
+      "https://egymonuments.gov.eg/en/monuments/the-temple-of-medinet-habu/": "Ministry of Tourism and Antiquities, The Temple of Medinet Habu",
+      "https://scholarworks.lib.csusb.edu/history-in-the-making/vol11/iss1/16": "Marmar Zakher, From Female Moneylenders to Church Shares: The Coptic Village of Jeme, History in the Making 11 (2018)",
+      "https://isac.uchicago.edu/research-projects/epigraphic-survey": "University of Chicago ISAC, Epigraphic Survey"
+    }
   }
 }

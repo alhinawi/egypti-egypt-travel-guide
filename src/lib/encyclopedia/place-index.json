@@ -2005,5 +2005,19 @@
       "https://egymonuments.gov.eg/en/monuments/kalabsha-temple/",
       "https://en.wikipedia.org/wiki/Temple_of_Kalabsha"
     ]
+  },
+  "medinet-habu": {
+    "governorate": "luxor",
+    "vibes": [
+      "historic"
+    ],
+    "eras": [
+      "ancient-egypt"
+    ],
+    "classification": "editorial",
+    "source_basis": [
+      "https://en.wikipedia.org/wiki/Medinet_Habu",
+      "https://egymonuments.gov.eg/en/monuments/the-temple-of-medinet-habu/"
+    ]
   }
 }
