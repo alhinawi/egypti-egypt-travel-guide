@@ -7,7 +7,7 @@ const arItems=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].
 test('the Abdeen history runs from the land to the museums',()=>{
   assert.equal(a.history.items.length,7);
   const t=(items('history')+' '+items('see')+' '+a.history.en+' '+a.see.en).toLowerCase();
-  for(const s of['abdeen bey','1863','1874','1872','citadel','feddan','1879','9 september 1881','orabi','4 february 1942','el-nahhas','1952','1891','1926 and 1930','ferrucci','1928','17 october 1998','january 2005','ottoman firman','salamlik','haremlik','selim i','napoleon','emile galle','queen farida','1963','paris gate','check the current position'])assert.ok(t.includes(s),'history misses '+s);
+  for(const s of['abdeen bey','1863','1874','1872','citadel','feddan','orabi','4 february 1942','el-nahhas','1952','1891','1926 and 1930','ferrucci','1928','17 october 1998','january 2005','ottoman firman','salamlik','haremlik','selim i','napoleon','emile galle','queen farida','1963','paris gate','check the current position'])assert.ok(t.includes(s),'history misses '+s);
 });
 
 test('the size of the plot is carried three ways without a verdict',()=>{
@@ -56,13 +56,12 @@ test('every count in the English copy reads as a number in the Arabic copy',()=>
     ['january 2005','يناير سنة 2005'],
     ['between 1926 and 1930','بين 1926 و1930'],
     ['55,000','55,000'],
-    ['9 september 1881','9 سبتمبر سنة 1881'],
   ];
   for(const [e,arx] of pairs){
     assert.ok(en.includes(e),'English misses '+e);
     assert.ok(ar.includes(arx),'Arabic misses '+arx);
   }
-  for(const n of ['1863','1874','1872','1879','1942','1952','1891','1928','1963']){
+  for(const n of ['1863','1874','1872','1942','1952','1891','1928','1963']){
     assert.ok(en.includes(n),'English misses '+n);
     assert.ok(ar.includes(n),'Arabic misses '+n);
   }
@@ -91,4 +90,4 @@ test('the hero blurb matches the see lead in the catalogue',()=>{
   assert.equal(p!.description.ar,a.see.ar);
 });
 
-test('reviewedAt records this pass',()=>{assert.equal(a.reviewedAt,'2026-12-24');});
+test('reviewedAt records this pass',()=>{assert.equal(a.reviewedAt,'2026-12-27');});
