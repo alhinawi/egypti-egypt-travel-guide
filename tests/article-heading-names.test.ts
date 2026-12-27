@@ -7,7 +7,6 @@ const verbs=new Set('distinguish read look notice walk start check compare plan 
 const PENDING=new Set([
   // upper egypt
   // cairo delta oases
-  'abdeen-palace',
   'abu-serga-church',
   'ain-sokhna',
   'al-azhar-mosque',

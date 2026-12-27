@@ -40786,7 +40786,9 @@
       "ar": "عابدين هو القصر اللي نقل مقر الحكم من القلعة على نص البلد الجديدة. الخديوي إسماعيل أمر ببنائه سنة 1863 على أرض اشتراها من أرملة عابدين بك، والبناء خد 10 سنين لحد افتتاحه سنة 1874. فضل مقر إقامة رسمي للعيلة الملكية لحد ثورة 1952، ومن بعدها بقى قصر رئاسي. متاحفه في الأدوار التحتانية، والحجرات اللي فوق مقفولة.",
       "source_urls": [
         "https://en.wikipedia.org/wiki/Abdeen_Palace",
-        "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86"
+        "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86",
+        "https://www.cairo.gov.eg/en/culture/cultural-destinations/cairo-palaces/abdeen-palace/",
+        "https://www.cairo.gov.eg/en/culture/cultural-destinations/cairo-museums/abdeen-palace-museum/"
       ],
       "items": [
         {
@@ -40835,12 +40837,13 @@
         },
         {
           "text": {
-            "en": "The door of the palace became a political stage. The presidency accounts record the firman removing Ismail from rule in 1879, the stand of Ahmed Orabi in front of the palace on 9 September 1881 to put the demands of the army and the country to Khedive Muhammad Tawfik, the wedding of Princess Fawzia to the crown prince of Iran in 1939, the British armour that surrounded the palace on 4 February 1942 to force the king to appoint Mustafa El-Nahhas, and the army units of the free officers closing on the palace in the first hours of the July 1952 revolution. Read the square outside with that list in mind: it is the place where the country's politics was done in public.",
-            "ar": "باب القصر بقى مسرح للسياسة. حساب الرئاسة بيسجل فرمان عزل إسماعيل عن الحكم سنة 1879، ووقفة أحمد عرابي قدام القصر في 9 سبتمبر سنة 1881 لعرض مطالب الجيش والأمة على الخديوي محمد توفيق، وفرح الأميرة فوزية بولي عهد إيران سنة 1939، والمدرعات البريطانية اللي طوقت القصر في 4 فبراير سنة 1942 عشان تفرض على الملك تعيين مصطفى النحاس، ووحدات الجيش من الضباط الأحرار وهي بتطوق القصر في أول ساعات ثورة يوليو 1952. اقرا الميدان اللي بره والقائمة دي في دماغك: ده المكان اللي سياسة البلد كانت بتتعمل فيه على الملأ."
+            "en": "The door of the palace became a political stage. The presidency accounts record the firman removing Ismail from rule, the stand of Ahmed Orabi in front of the palace to put the demands of the army and the country to Khedive Muhammad Tawfik, the wedding of Princess Fawzia to the crown prince of Iran, the British armour that surrounded the palace on 4 February 1942 to force the king to appoint Mustafa El-Nahhas, which Britannica records as the 4 February Incident, and the army units of the free officers closing on the palace in the first hours of the revolution that ended the monarchy. Read the square outside with that list in mind: it is the place where the country's politics was done in public.",
+            "ar": "باب القصر بقى مسرح للسياسة. حساب الرئاسة بيسجل فرمان عزل إسماعيل عن الحكم، ووقفة أحمد عرابي قدام القصر لعرض مطالب الجيش والأمة على الخديوي محمد توفيق، وفرح الأميرة فوزية بولي عهد إيران، والمدرعات البريطانية اللي طوقت القصر في 4 فبراير سنة 1942 عشان تفرض على الملك تعيين مصطفى النحاس، واللي بريتانيكا بتسجله باسم حادثة 4 فبراير، ووحدات الجيش من الضباط الأحرار وهي بتطوق القصر في أول ساعات الثورة اللي أنهت الملكية. اقرا الميدان اللي بره والقائمة دي في دماغك: ده المكان اللي سياسة البلد كانت بتتعمل فيه على الملأ."
           },
           "source_urls": [
             "https://www.presidency.eg/ar/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86/",
-            "https://www.presidency.eg/en/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86/"
+            "https://www.presidency.eg/en/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86/",
+            "https://www.britannica.com/place/Egypt/World-War-II-and-its-aftermath"
           ]
         },
         {
@@ -40880,8 +40883,8 @@
             "ar": "البوابة والميدان"
           },
           "text": {
-            "en": "Start outside, at the main facade. The presidency page records an iron gate in the French fer forgé manner carrying the first letter of Ismail's name and plated with gold, and it places the main entrances on the northern facade with the rest on the southern one, where the Paris door, the Ragab Agha door and a door facing the car park stand. The first floor holds two salons, one of them leading to the Suez Canal Salon and its balcony over Abdeen Square. Stand in the square and read the palace as the head of a street plan, because the Arabic page records that the palace and the square were the centre the new streets radiated from.",
-            "ar": "ابدأ من بره، عند الواجهة الرئيسية. صفحة الرئاسة بتسجل بوابة حديد على الطريقة الفرنسية فير فورجيه، شايلة أول حرف من اسم إسماعيل ومطعم بالدهب، وبتحدد المداخل الرئيسية في الواجهة الشمالية والباقي في الجنوبية، وفيها باب باريس وباب رجب أغا وباب بيقابل جراج العربيات. الدور الأول فيه صالونين، واحد منهم بيوصل لصالون قناة السويس وبلكونه اللي بيطل على ميدان عابدين. قف في الميدان واقرا القصر كراس تخطيط شوارع، لأن الصفحة العربية بتسجل إن القصر والميدان كانوا المركز اللي الشوارع الجديدة بتشع منه."
+            "en": "The main facade is where the visit starts. The presidency page records an iron gate in the French fer forgé manner carrying the first letter of Ismail's name and plated with gold, and it places the main entrances on the northern facade with the rest on the southern one, where the Paris door, the Ragab Agha door and a door facing the car park stand. The first floor holds two salons, one of them leading to the Suez Canal Salon and its balcony over Abdeen Square. Stand in the square and read the palace as the head of a street plan, because the Arabic page records that the palace and the square were the centre the new streets radiated from.",
+            "ar": "الواجهة الرئيسية هي بداية الزيارة. صفحة الرئاسة بتسجل بوابة حديد على الطريقة الفرنسية فير فورجيه، شايلة أول حرف من اسم إسماعيل ومطعم بالدهب، وبتحدد المداخل الرئيسية في الواجهة الشمالية والباقي في الجنوبية، وفيها باب باريس وباب رجب أغا وباب بيقابل جراج العربيات. الدور الأول فيه صالونين، واحد منهم بيوصل لصالون قناة السويس وبلكونه اللي بيطل على ميدان عابدين. قف في الميدان واقرا القصر كراس تخطيط شوارع، لأن الصفحة العربية بتسجل إن القصر والميدان كانوا المركز اللي الشوارع الجديدة بتشع منه."
           },
           "source_urls": [
             "https://www.presidency.eg/en/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86/",
@@ -41285,7 +41288,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-12-24",
+    "reviewedAt": "2026-12-27",
     "photos": {
       "cairo-food-koshary": {
         "file": "cairo-food-koshary",
@@ -41322,7 +41325,8 @@
           "https://www.presidency.eg/en/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86/"
         ]
       }
-    }
+    },
+    "sources_verified": true
   },
   "cairo-tower": {
     "history": {
