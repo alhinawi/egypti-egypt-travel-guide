@@ -2567,6 +2567,27 @@
         }
       },
       {
+        "place_id": "aswan-cemetery",
+        "name": {
+          "en": "Fatimid Cemetery",
+          "ar": "المقابر الفاطمية"
+        },
+        "coordinates": {
+          "lat": 24.088222,
+          "lon": 32.878837,
+          "source_url": "https://www.archnet.org/sites/3558",
+          "precision_note": "Encyclopedia map point, not necessarily an entrance or routing destination."
+        },
+        "summary": {
+          "en": "The Fatimid cemetery on the east side of Aswan, the first place in Egypt where a dome was built over a mausoleum.",
+          "ar": "المقابر الفاطمية على الناحية الشرقية من أسوان، أول مكان في مصر اتبنت فيه قبة على ضريح.",
+          "sources": [
+            "https://egymonuments.gov.eg/en/monuments/aswan-cemetery/",
+            "https://www.archnet.org/sites/3558"
+          ]
+        }
+      },
+      {
         "place_id": "amada",
         "name": {
           "en": "Temple of Amada",

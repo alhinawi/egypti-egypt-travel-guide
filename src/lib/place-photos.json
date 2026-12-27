@@ -1964,5 +1964,17 @@
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
     "changes": "resized, converted to WebP; cropped to the walls and the ridge, cutting the sky above and the rubble in the foreground"
+  },
+  "aswan-cemetery": {
+    "file": "aswan-cemetery",
+    "alt": {
+      "en": "Domed mud-brick mausoleums of the Fatimid cemetery at Aswan standing above a field of graves, with the city behind them.",
+      "ar": "مشاهد الطوب اللبني اللي عليها قباب في المقابر الفاطمية بأسوان، واقفة فوق أرض مقابر والمدينة وراها."
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Assuan_Fatimidischer_Friedhof_01.JPG",
+    "author": "Olaf Tausch",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "changes": "resized, converted to WebP; cropped to the domes and the graves below them, cutting the empty sky above"
   }
 }

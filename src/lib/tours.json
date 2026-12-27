@@ -2549,5 +2549,21 @@
     "url": "https://commons.wikimedia.org/wiki/File:Assuan_Simeonskloster_04.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Assuan_Simeonskloster_04.jpg",
     "checkedAt": "2026-12-27"
+  },
+  {
+    "placeId": "aswan-cemetery",
+    "provider": "Wikimedia Commons",
+    "kind": "archive",
+    "title": {
+      "ar": "أرشيف: قبة واحدة من قريب",
+      "en": "Archive: a single dome up close"
+    },
+    "scope": {
+      "ar": "صورة أرشيفية واحدة لمشهد بقبة من قرب، فيها القبة والعقد اللي تحتها. مش جولة مصورة للجبانة ومش بديل عن الزيارة.",
+      "en": "A single archival photograph of one domed mausoleum close up, with the dome and the arch below it. It is not a walkthrough of the cemetery and not a substitute for the visit."
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Assuan_Fatimidischer_Friedhof_04.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Assuan_Fatimidischer_Friedhof_04.JPG",
+    "checkedAt": "2026-12-27"
   }
 ]
