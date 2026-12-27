@@ -52715,5 +52715,287 @@
         "https://www.experienceegypt.eg/en/home/culture": "Experience Egypt, culture",
         "https://www.experienceegypt.eg/en/usefulinfo": "Experience Egypt, useful information"
       }
+    },
+    "wadi-es-sebua": {
+      "history": {
+        "en": "Wadi es-Sebua means the Valley of the Lions, and the name is a description of the site: sphinxes lined the way up to the temple courts, and the people who came after named the place for them. Two temples stood here, the rock-cut temple Ramesses II cut for Amun and the older mud-brick temple of Amenhotep III about 200 m to its south, and both were taken down and rebuilt about 4 km from the original ground when the dam filled. The patch of desert you reach now holds the two of them plus Dakka and Maharraqa, the Graeco-Roman temple of Thoth and the small Roman one for Isis and Serapis, so one stop covers the Eighteenth Dynasty, the Ramesside period and the Roman one, and the sphinxes are still the thread between the three.",
+        "ar": "وادي السبوع اسمه معناه وادي السباع، والاسم ده وصف للمكان: أبو الهول كانت مصفوفة على الطريق لقاعات المعبد، والناس اللي جم بعد كده سمّوا المكان عليهم. كان هنا معبدين، معبد رمسيس التاني المنحوت في الصخر لأمون، ومعبد أمنحتب التالت الأقدم المبني بالطوب اللبن على بعد حوالي 200 متر جنوبه، والاتنين اتفكّوا واتبنوا تاني على بعد حوالي 4 كيلومتر من الأرض الأصلية لما السد اتملا. الحتة اللي بتوصلها دلوقتي فيها الاتنين ومعاهم دكة والمحرقة، فالمشوار الواحد بيغطي الأسرة الثامنة عشر والعصر الرمسيسي والعصر الروماني، وأبو الهول لسه الخيط اللي رابط التلاتة.",
+        "sources": [
+          "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
+          "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
+          "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
+          "https://whc.unesco.org/en/list/88/"
+        ],
+        "source_urls": [
+          "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
+          "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
+          "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
+          "https://whc.unesco.org/en/list/88/"
+        ],
+        "items": [
+          {
+            "text": {
+              "en": "The name came after the temples, not before them. Wadi es-Sebua is Arabic for the Valley of the Lions, and it was given by the people living there because of the sphinxes that lined the approach to the forecourts. The ancient name of the Ramesses II temple was longer and official: Ramesses, beloved of Amun, in the domain of Amun.",
+              "ar": "الاسم جه بعد المعابد مش قبلها. وادي السبوع معناه وادي السباع، والناس اللي عايشة هناك ادته للمكان بسبب أبو الهول اللي كانت مصفوفة على طريق الصحون. أما الاسم القديم لمعبد رمسيس التاني فكان أطول ورسمي: رمسيس محبوب آمون في مجال آمون."
+            },
+            "source_urls": [
+              "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
+              "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/"
+            ]
+          },
+          {
+            "text": {
+              "en": "The older temple is Amenhotep III's, and it was mostly mud brick against the cliff. Behind two courtyards an elongated hall about 4 to 8 m across sat under mud-brick vaulting, with a small room on each side, and at the back a sanctuary cut in the rock about 2.5 to 3 m wide and 1.5 m high. The walls were mud-plastered, lime-washed and painted in strong colour, and seven panels of that decoration were cut out in 1964 and taken to the Egyptian Museum in Cairo, which is why the paintings outlived the building.",
+              "ar": "المعبد الأقدم بتاع أمنحتب التالت، وكان أغلبه طوب لبن على وش الجبل. ورا صحنين كانت فيه قاعة طويلة بين 4 و8 متر تحت قبو من الطوب اللبن، ومعاها أوضة صغيرة على كل جنب، وفي الآخر قدس أقداس محفور في الصخر بين 2.5 و3 متر عرض و1.5 متر ارتفاع. وحيطانه كانت مطيّنة ومطليّة جير ومرسومة بألوان قوية، وسبع لوحات من الزينة دي اتفكّت سنة 1964 واتنقلت للمتحف المصري في القاهرة، وده سبب إن اللوحات عاشت أكتر من المبنى."
+            },
+            "source_urls": [
+              "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
+              "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua"
+            ]
+          },
+          {
+            "text": {
+              "en": "Ramesses II built his own temple about 150 m northeast of it and gave the work to Setau, the viceroy of Kush, who ran it somewhere between the thirty-fifth and fiftieth years of the reign. The plan was the Nubian one he used elsewhere: two open courts lined with sphinxes, a court of Osiride pillars, and the rock-cut rooms at the back, part free-standing and part cut into the cliff.",
+              "ar": "رمسيس التاني بنى معبده على بعد حوالي 150 متر شمال شرق الأول، وسلّم الشغل لستاو والي كوش، اللي شغّله في حدود السنة الخمسة وتلاتين والخمسين من حكم الملك. والتخطيط هو النوبي اللي استخدمه في مكان تاني: صحنين مكشوفين مصفوفة عليهم أبو الهول، وصحن بأعمدة عثمانية، والأوض المنحوتة في الصخر في الآخر، جزء قايم لوحده وجزء محفور في الجبل."
+            },
+            "source_urls": [
+              "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
+              "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/"
+            ]
+          },
+          {
+            "text": {
+              "en": "The place was chosen for the river, not the view. It sat about 150 km south of Aswan on the west bank, at the outlet of the desert roads, it was the residence of the viceroy of Kush, and the Nile there was hard to row against, so the temple doubled as a resting place for boats coming downstream. The sculpture of the court is judged poorer than the king's other Nubian temples, which the same scholarship puts down to an untrained workforce and cheap stone.",
+              "ar": "المكان اتختار عشان النهر مش عشان المنظر. كان على بعد حوالي 150 كيلومتر جنوب أسوان على الضفة الغربية، عند مخرج دروب الصحرا، وكان مقر والي كوش، والنيل هناك صعب يتجدّف ضده، فالمعبد كان كمان مكان راحة للمراكب اللي جاية من فوق. ونحت الصحن بيتقيّم إنه أضعف من معابد الملك التانية في النوبة، والبحث نفسه بيرجع ده لعمالة مش متدربة وحجر رخيص."
+            },
+            "source_urls": [
+              "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
+              "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf"
+            ]
+          },
+          {
+            "text": {
+              "en": "The move was a dismantling, not a lift. The temples were taken down in 1964 with American support and rebuilt on the new site, and the ministry puts that site about 4 km northwest of the original ground. What stands there now is a group: the Ramessid temple for Amun-Ra and Ra-Horakhty, the Graeco-Roman temple of Dakka for Thoth, and the small Roman temple of Maharraqa for Isis and Serapis, all inside the UNESCO listing of 1979.",
+              "ar": "النقلة كانت تفكيك مش رفع. المعابد اتفكّت سنة 1964 بدعم أمريكي واتبنيت تاني في الموقع الجديد، والوزارة بتحط الموقع على بعد حوالي 4 كيلومتر شمال غرب الأرض الأصلية. واللي واقف هناك دلوقتي مجموعة: معبد رمسيس لأمون رع ورع حوراختي، ومعبد دكة اليوناني الروماني لتحوت، ومعبد المحرقة الروماني الصغير لإيزيس وسيرابيس، وكلهم جوه تسجيل اليونسكو سنة 1979."
+            },
+            "source_urls": [
+              "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
+              "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
+              "https://whc.unesco.org/en/list/88/"
+            ]
+          }
+        ]
+      },
+      "see": {
+        "en": "The visit is one loop on foot. Three temples stand within a few hundred metres of each other, the sphinxes are the thread between them, and the ground between the buildings is open desert.",
+        "ar": "الزيارة لفة واحدة على رجلك. تلات معابد على بعد كام مية متر من بعض، وأبو الهول هي الخيط بينهم، والأرض بين المباني صحرا مفتوحة.",
+        "sources": [
+          "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
+          "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
+          "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
+          "https://whc.unesco.org/en/list/88/"
+        ],
+        "source_urls": [
+          "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
+          "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
+          "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
+          "https://whc.unesco.org/en/list/88/"
+        ],
+        "items": [
+          {
+            "text": {
+              "en": "The forecourt is the photograph. Sphinxes and statue bases stand in rows in front of the pylon, some still on their plinths, and the line of them is what gave the site its Arabic name.",
+              "ar": "الصحن المكشوف هو الصورة. أبو الهول وقواعد التماثيل واقفة في صفوف قدام الصرح، بعضها لسه على قواعده، والصف ده هو اللي إدى المكان اسمه العربي."
+            },
+            "source_urls": [
+              "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
+              "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/"
+            ]
+          },
+          {
+            "text": {
+              "en": "Ramesses II's temple reads in three steps: the open courts, then the court of Osiride pillars where the king stands wrapped as Osiris, then the rooms cut into the rock at the back. The mix is the point, because half the building is masonry and half is the cliff.",
+              "ar": "معبد رمسيس التاني بيتقرا على تلات خطوات: الصحون المكشوفة، وبعدها صحن الأعمدة العثمانية اللي الملك واقف فيه ملفوف زي أوزيريس، وبعدها الأوض المنحوتة في الصخر في الآخر. والخلطة هي الحكاية، لأن نص المبنى بناء ونصه الجبل."
+            },
+            "source_urls": [
+              "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
+              "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/"
+            ]
+          },
+          {
+            "text": {
+              "en": "The Amenhotep III temple is the quiet one, and most of it is gone: mud brick, two courtyards, and a rock-cut sanctuary whose painted panels are in Cairo rather than here. It is the only substantial remains of a cult building from that king's reign in northern Nubia.",
+              "ar": "معبد أمنحتب التالت هو الهادي، وأغلبه راح: طوب لبن وصحنين وقدس أقداس محفور في الصخر لوحاته المرسومة في القاهرة مش هنا. وهو أهم بقايا مبنى عبادة من عهد الملك ده في شمال النوبة."
+            },
+            "source_urls": [
+              "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
+              "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua"
+            ]
+          },
+          {
+            "text": {
+              "en": "Dakka and Maharraqa are the bonus of the same stop: a Graeco-Roman temple built for Thoth and a small Roman one for Isis and Serapis, standing on the same ground, so the walk covers three periods of Egyptian building in one place.",
+              "ar": "دكة والمحرقة هما الزيادة في نفس الوقفة: معبد يوناني روماني اتبنى لتحوت ومعبد روماني صغير لإيزيس وسيرابيس، واقفين على نفس الأرض، فالمشية بتغطي تلات عصور من البنا المصري في مكان واحد."
+            },
+            "source_urls": [
+              "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
+              "https://whc.unesco.org/en/list/88/"
+            ]
+          }
+        ]
+      },
+      "nearby": {
+        "scope": "regional",
+        "items": [
+          {
+            "text": {
+              "en": "Wadi es-Sebua is on the Lake Nasser run south of Aswan, the same route as Amada and Kalabsha, and the three together are the reason to give the lake a day. The temples here were moved as a group, so Dakka and Maharraqa sit on the same ground rather than on separate stops.",
+              "ar": "وادي السبوع على خط بحيرة ناصر جنوب أسوان، نفس خط أمادا وكلابشة، والتلاتة مع بعض هما سبب إنك تدّي البحيرة يوم. والمعابد هنا اتنقلت كمجموعة، فدكة والمحرقة على نفس الأرض مش وقفات لوحدها."
+            },
+            "source_urls": [
+              "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
+              "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
+              "https://whc.unesco.org/en/list/88/"
+            ]
+          }
+        ]
+      },
+      "wear": [
+        {
+          "text": {
+            "en": "For outdoor visits, bring sun protection and comfortable shoes. Cover arms and legs when required at religious sites.",
+            "ar": "للزيارات الخارجية خد معاك حماية من الشمس وجزمة مريحة، وغطّي الذراعين والرجلين لما المكان الديني يطلب كده."
+          },
+          "source_urls": [
+            "https://www.experienceegypt.eg/en/usefulinfo"
+          ]
+        }
+      ],
+      "weather": {
+        "en": "Choose the cooler months for temple visits. The station normals here describe the region around Aswan, which is the same climate band as New Kalabsha.",
+        "ar": "اختار الشهور الأبرد لزيارة المعابد. متوسطات المحطة هنا بتوصف المنطقة حوالين أسوان، وهي نفس النطاق المناخي بتاع كلابشة الجديدة.",
+        "station_note": {
+          "ar": "متوسطات محطة Asswan للمنطقة، مش قياس في المكان أو توقعات اليوم.",
+          "en": "Regional Asswan station normals, not on-site measurements or today’s forecast."
+        },
+        "period": "1991-2020",
+        "months": [
+          {
+            "month": 1,
+            "precipitation_mm": 0.1,
+            "high_c": 23.24,
+            "low_c": 9.98,
+            "mean_c": 16.32
+          },
+          {
+            "month": 2,
+            "precipitation_mm": 0.02,
+            "high_c": 25.86,
+            "low_c": 11.7,
+            "mean_c": 18.61
+          },
+          {
+            "month": 3,
+            "precipitation_mm": 0.59,
+            "high_c": 30.26,
+            "low_c": 15.47,
+            "mean_c": 22.87
+          },
+          {
+            "month": 4,
+            "precipitation_mm": 0.32,
+            "high_c": 35.49,
+            "low_c": 20.09,
+            "mean_c": 27.95
+          },
+          {
+            "month": 5,
+            "precipitation_mm": 0.1,
+            "high_c": 39.46,
+            "low_c": 24.57,
+            "mean_c": 32.24
+          },
+          {
+            "month": 6,
+            "precipitation_mm": 0,
+            "high_c": 41.61,
+            "low_c": 26.73,
+            "mean_c": 34.39
+          },
+          {
+            "month": 7,
+            "precipitation_mm": 0,
+            "high_c": 41.91,
+            "low_c": 27.76,
+            "mean_c": 35.07
+          },
+          {
+            "month": 8,
+            "precipitation_mm": 0,
+            "high_c": 41.92,
+            "low_c": 27.93,
+            "mean_c": 34.98
+          },
+          {
+            "month": 9,
+            "precipitation_mm": 0.13,
+            "high_c": 39.97,
+            "low_c": 25.49,
+            "mean_c": 32.69
+          },
+          {
+            "month": 10,
+            "precipitation_mm": 0.72,
+            "high_c": 36.39,
+            "low_c": 22.31,
+            "mean_c": 29.16
+          },
+          {
+            "month": 11,
+            "precipitation_mm": 0,
+            "high_c": 29.77,
+            "low_c": 16.2,
+            "mean_c": 22.7
+          },
+          {
+            "month": 12,
+            "precipitation_mm": 0.05,
+            "high_c": 24.47,
+            "low_c": 11.35,
+            "mean_c": 17.55
+          }
+        ]
+      },
+      "eat": [
+        {
+          "name": {
+            "en": "Hibiscus tea",
+            "ar": "كركديه"
+          },
+          "source_urls": [
+            "https://www.experienceegypt.eg/en/home/culture",
+            "https://www.experienceegypt.eg/en/usefulinfo"
+          ]
+        }
+      ],
+      "eat_note": {
+        "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate.",
+        "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة."
+      },
+      "sources_verified": true,
+      "reviewedAt": "2026-12-27",
+      "map": {
+        "lat": 22.7932,
+        "lon": 32.5453,
+        "source": "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua"
+      },
+      "sourceLabels": {
+        "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/": "Ministry of Tourism and Antiquities, Temples of Wadi al Sebua",
+        "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua": "Temples of Wadi es-Sebua, English Wikipedia",
+        "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf": "Martina Ullmann, The Wall Paintings from the Temple of Amenhotep III at Wadi es-Sebua",
+        "https://whc.unesco.org/en/list/88/": "UNESCO World Heritage Centre, Nubian Monuments from Abu Simbel to Philae",
+        "https://www.experienceegypt.eg/en/home/culture": "Experience Egypt, culture",
+        "https://www.experienceegypt.eg/en/usefulinfo": "Experience Egypt, useful information"
+      }
     }
 }

@@ -2501,5 +2501,21 @@
     "url": "https://commons.wikimedia.org/wiki/File:Tempel_Amada_105.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Tempel_Amada_105.jpg",
     "checkedAt": "2026-12-27"
+  },
+  {
+    "placeId": "wadi-es-sebua",
+    "provider": "Wikimedia Commons",
+    "kind": "archive",
+    "title": {
+      "ar": "أرشيف: قدس الأقداس",
+      "en": "Archive: the sanctuary"
+    },
+    "scope": {
+      "ar": "صورة أرشيفية واحدة للقدس من جوه، مش جولة مصورة للمعبد ومش بديل عن زيارة الموقع.",
+      "en": "A single archival photograph of the sanctuary inside. It is not a walkthrough of the temple and not a substitute for the visit."
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Tempel_Wadi_es_Sebua_55.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tempel_Wadi_es_Sebua_55.jpg",
+    "checkedAt": "2026-12-27"
   }
 ]

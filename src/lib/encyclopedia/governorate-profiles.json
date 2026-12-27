@@ -2504,6 +2504,27 @@
     "vibes_note": "Editorial discovery tags, not measured facts.",
     "key_places": [
       {
+        "place_id": "wadi-es-sebua",
+        "name": {
+          "en": "Temples of Wadi es-Sebua",
+          "ar": "معابد وادي السبوع"
+        },
+        "coordinates": {
+          "lat": 22.7932,
+          "lon": 32.5453,
+          "source_url": "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
+          "precision_note": "Encyclopedia map point, not necessarily an entrance or routing destination."
+        },
+        "summary": {
+          "en": "Ramesses II's rock-cut temple and Amenhotep III's older temple, moved with Dakka and Maharraqa to one site on Lake Nasser.",
+          "ar": "معبد رمسيس التاني المنحوت في الصخر ومعبد أمنحتب التالت الأقدم، اتنقلوا مع دكة والمحرقة لموقع واحد على بحيرة ناصر.",
+          "sources": [
+            "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
+            "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua"
+          ]
+        }
+      },
+      {
         "place_id": "amada",
         "name": {
           "en": "Temple of Amada",
