@@ -67,15 +67,15 @@
   "menna-tt69": {
     "file": "menna-tt69",
     "alt": {
-      "ar": "المدخل الخارجي لمقبرة مننا TT69 في صخور جبانة طيبة",
-      "en": "Exterior entrance to the Tomb of Menna (TT69) in the Theban necropolis"
+      "ar": "جدران مقبرة مننا الملوّنة: المناظر والكتابة الهيروغليفية والسقف المزوّق",
+      "en": "The painted walls of the Tomb of Menna: scenes, hieroglyphs and the decorated ceiling"
     },
-    "source": "https://commons.wikimedia.org/wiki/File:By_ovedc_-_Tomb_of_Menna_-_01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:By_ovedc_-_Tomb_of_Menna_-_10.jpg",
     "author": "Ovedc",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "resized, WebP; card crop",
-    "captured": "10 October 2017"
+    "changes": "cropped to the painted wall, resized, WebP; card crop",
+    "captured": "2017"
   },
   "grand-egyptian-museum": {
     "file": "grand-egyptian-museum",
