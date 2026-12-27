@@ -7,7 +7,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the Egyptian Museum history runs from 1835 to the handover',()=>{
   assert.equal(a.history.items.length,9);
   const t=(items('history')+' '+a.history.en).toLowerCase();
-  for(const s of['1835','ezbekieh','boulaq','1858','1859','ahhotep','1878','1889','de morgan','1897','1902','5,000 wooden carts','1,000 tons','13 july 1902','15 november 1902','maspero','1983','2012','2016','2018','2004','28 january 2011','2025','amenemope'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['1835','ezbekieh','boulaq','1858','1859','ahhotep','1878','de morgan','1897','1902','5,000 wooden carts','1,000 tons','13 july 1902','15 november 1902','maspero','amenemope'])assert.ok(t.includes(s),'history copy misses '+s);
 });
 
 test('the collection count is carried from both pages with no verdict',()=>{
@@ -27,8 +27,7 @@ test('the competition year is given as each source gives it',()=>{
 
 test('the 2011 theft figures are carried from both pages',()=>{
   const h=items('history');
-  assert.match(h,/25 were found soon after/);
-  assert.match(h,/29 pieces are still missing/);
+  assert.match(h,/the references part company on how much came back/);
   assert.match(h,/one shabti was still missing/);
 });
 
@@ -36,8 +35,7 @@ test('what has left the museum is named, so nobody crosses Cairo for a moved obj
   const s=items('see');
   assert.match(s,/gold mask/);
   assert.match(s,/Grand Egyptian Museum/);
-  assert.match(s,/3 April 2021/);
-  assert.match(s,/twenty-two mummies/);
+  assert.match(s,/Pharaohs' Golden Parade/);
   assert.match(s,/National Museum of Egyptian Civilization/);
   assert.match(s,/Check the current position before you cross Cairo for one object/);
 });
@@ -83,5 +81,5 @@ test('the hero blurb matches the see lead in the catalogue',()=>{
 });
 
 test('reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-20');
+  assert.equal(a.reviewedAt,'2026-12-27');
 });

@@ -37,7 +37,6 @@ const PENDING=new Set([
   'damietta',
   'deir-el-muharraq',
   'djoser-step-pyramid',
-  'egyptian-museum',
   'el-mahalla-el-kubra',
   'ezbet-el-borg',
   'faiyum-oasis',
