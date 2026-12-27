@@ -65,7 +65,6 @@ const PENDING=new Set([
   'port-fuad',
   'port-said-lighthouse',
   'qaitbay',
-  'qalawun-complex',
   'ras-el-barr',
   'samannud',
   'sannur-cave',
