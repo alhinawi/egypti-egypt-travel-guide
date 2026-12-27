@@ -8003,13 +8003,14 @@
       "items": [
         {
           "text": {
-            "en": "The geography comes before the archaeology. The island sits in the Nile at Aswan, with the corniche on the east bank and the Old Cataract Hotel facing its southern tip; the ministry describes it as the archaeological island that was the gateway for traders from Nubia. The size is given as each reference has it: about 1.6 kilometres long and 450 metres wide at its widest in the English reference, against roughly 1,500 metres by 500 in the Arabic one.",
-            "ar": "الجغرافيا بتيجي قبل الآثار. الجزيرة في نص النيل عند أسوان، والكورنيش على البر الشرقي وفندق كاتاركت القديم قصاد طرفها الجنوبي؛ والوزارة بتوصفها كالجزيرة الأثرية اللي كانت بوابة التجار الجايين من النوبة. والمساحة مكتوبة زي ما كل مرجع بيديها: حوالي 1.6 كيلومتر طول و450 متر عرض عند أوسع نقطة في المرجع الإنجليزي، مقابل حوالي 1,500 متر في 500 في العربي."
+            "en": "The geography comes before the archaeology. The island sits in the Nile at Aswan, with the corniche on the east bank and the Old Cataract Hotel facing its southern tip, and the ministry describes it as the archaeological island that was the gateway for traders coming from Nubia. Its shape is a long strip in the river rather than a round island, which is why the ruins sit at one end and the villages in the middle.",
+            "ar": "الجغرافيا قبل الأركيولوجيا. الجزيرة في النيل عند أسوان، والكورنيش على البر الشرقي وفندق كتاراكت القديم قدام طرفها الجنوبي، والوزارة بتوصفها إنها الجزيرة الأثرية اللي كانت بوابة التجار الجايين من النوبة. وشكلها شريط طويل في النهر مش جزيرة مدورة، وعشان كده الآثار في طرف من أطرافها والقرى في نصها."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/archaeological-sites/elephantine-1",
             "https://en.wikipedia.org/wiki/Elephantine",
-            "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86"
+            "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86",
+            "https://www.britannica.com/place/Elephantine"
           ]
         },
         {
@@ -8063,7 +8064,13 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Elephantine",
             "https://whc.unesco.org/en/list/88/"
-          ]
+          ],
+          "numberSources": {
+            "1979": [
+              "https://whc.unesco.org/en/list/88/",
+              "https://en.wikipedia.org/wiki/Elephantine"
+            ]
+          }
         }
       ]
     },
@@ -8228,7 +8235,7 @@
         },
         {
           "text": {
-            "en": "The position is the whole story. The English reference puts the island just downstream of the First Cataract, at the southern border of Upper Egypt with Lower Nubia, which made it a natural transfer point for river trade and the place where ivory came through; it records a fort built there around 3000 BC in the First Dynasty, on ground occupied earlier, and notes that the island was also a quarry, supplying granite for monuments across Egypt. The ministry's page sums the same thing up in one line: the gateway into Egypt for every trader coming from Nubia.",
+            "en": "The position is the whole story. The English reference puts the island just downstream of the First Cataract, at the southern border of Upper Egypt with Lower Nubia, which made it a natural transfer point for river trade and the place where ivory came through; it records a fort built there in the First Dynasty, on ground occupied earlier, and notes that the island was also a quarry, supplying granite for monuments across Egypt. The ministry's page sums the same thing up in one line: the gateway into Egypt for every trader coming from Nubia.",
             "ar": "الموقع هو الحكاية كلها. المرجع الإنجليزي بيحط الجزيرة على طول تحت الشلال الأول، على الحد الجنوبي للصعيد مع النوبة السفلى، وده خلاها نقطة تحويل طبيعية لتجارة النهر والمكان اللي كان العاج بيعدي منه؛ وبيسجل حصن اتبنى هناك حوالي سنة 3000 قبل الميلاد في الأسرة الأولى على أرض كانت مسكونة قبل كده، وبيذكر إن الجزيرة كانت محجر كمان، بتوفر الجرانيت لمباين في مصر كلها. وصفحة الوزارة بتلخص نفس الحاجة في سطر: بوابة الدخول لمصر لكل تاجر جاي من النوبة."
           },
           "source_urls": [
@@ -8238,8 +8245,8 @@
         },
         {
           "text": {
-            "en": "Two temples carry the island's religious history and both were rebuilt many times. The English reference gives the temple of Satet as founded around 3000 BC and enlarged and renovated over the next three thousand years, and records a temple to Khnum from as early as the Third Dynasty, completely rebuilt in the Thirtieth Dynasty just before the Greek period; the Arabic reference gives the sequence of Satet's temples as four, the first in the First and Second Dynasties around 2800 BC, the second at the start of the Sixth around 2250, the third under Senusret I around 1950 and the fourth under Hatshepsut around 1480. It also records that the Khnum temple's stone was looted later and that only the two columns of its main entrance remain, with a ram cemetery beside it.",
-            "ar": "معبدين شايلين تاريخ الجزيرة الديني والاتنين اتعاد بناؤهم مرات كتير. المرجع الإنجليزي بيدي معبد ساتت إنه اتأسس حوالي سنة 3000 قبل الميلاد واتوسع واتجدد على مدى التلات آلاف سنة اللي بعدها، وبيسجل معبد لخنوم من بداية الأسرة التالتة، واتعاد بناؤه بالكامل في الأسرة الثلاثين قبل العصر اليوناني بشوية؛ والمرجع العربي بيدي تسلسل معابد ساتت أربعة، الأول في الأسرتين الأولى والتانية حوالي 2800 قبل الميلاد، والتاني في بداية السادسة حوالي 2250، والتالت في عهد سنوسرت الأول حوالي 1950، والرابع في عهد حتشبسوت حوالي 1480. وبيسجل كمان إن حجر معبد خنوم اتنهب بعد كده وإن اللي فضل عمودين المدخل الرئيسي، ومعاهم مقبرة كباش جنبه."
+            "en": "Two temples carry the island's religious history and both were rebuilt many times. The temple of Satet was founded in the earliest dynasties and enlarged and renovated over the following three thousand years, and the Arabic reference counts four successive buildings on the site, running from the First and Second Dynasties through the Sixth and the reign of Senusret I to the reign of Hatshepsut. A temple to Khnum stood here from as early as the Third Dynasty and was completely rebuilt in the Thirtieth, just before the Greek period; its stone was looted later and only the two columns of its main entrance remain, with a ram cemetery beside it. Britannica records the same two temples as the island's religious core, with the Old and Middle Kingdom shrine to their north.",
+            "ar": "معبدين شايلين تاريخ الجزيرة الديني والاتنين اتعاد بناؤهم مرات كتير. معبد ساتت اتأسس في أوائل الأسر واتوسع واتجدد على مدى تلات تلاف سنة بعده، والمرجع العربي بيعد أربع مباني ورا بعض على الموقع، من الأسرة الأولى والتانية وعدّي على السادسة وعهد سنوسرت الأول لحد عهد حتشبسوت. ومعبد خنوم كان هنا من الأسرة التالتة واتبنى من الأول في الأسرة التلاتين قبل العصر اليوناني بشوية؛ وحجره اتسرق بعد كده ومافضلش غير عمودين المدخل الرئيسي، ومعاهم جبانة كباش. وبريتانيكا بتسجل نفس المعبدين كقلب الجزيرة الديني، ومعاهم مقصورة الدولة القديمة والوسطى على شمالهم."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Elephantine",
@@ -8261,8 +8268,8 @@
         },
         {
           "text": {
-            "en": "The island's most surprising archive is a Jewish one. The English reference records Aramaic papyri and ostraca found on Elephantine in the years around 1900, documenting a mercenary community with its own temple to Yahweh that coexisted and conflicted with local Egyptian religion and was later destroyed, and notes that the finds are split between Berlin, Brooklyn, Cairo, London, Munich and Paris, with the largest collection in Berlin. The ministry's page points visitors to the museum on the island, where the finds of the German mission working there are displayed.",
-            "ar": "أغرب أرشيف على الجزيرة أرشيف يهودي. المرجع الإنجليزي بيسجل برديات وشقفات آرامية اتلقت على إلفنتين في السنين اللي حوالين 1900، وبتوثق مجتمع مرتزقة عنده معبد لربه يهوه عاش جنب الديانة المصرية المحلية واتخانق معاها واتدمر بعد كده، وبيذكر إن المكتشفات متقسمة بين برلين وبروكلين والقاهرة ولندن وميونخ وباريس، وأكبر مجموعة في برلين. وصفحة الوزارة بتوجه الزائر للمتحف اللي على الجزيرة، حيث معروض نتايج البعثة الألمانية اللي بتشتغل هناك."
+            "en": "The island's most surprising archive is a Jewish one. The English reference records Aramaic papyri and ostraca found on Elephantine in the German excavations there, documenting a mercenary community with its own temple to Yahweh that coexisted and conflicted with local Egyptian religion and was later destroyed, and notes that the finds are split between Berlin, Brooklyn, Cairo, London, Munich and Paris, with the largest collection in Berlin. The ministry's page points visitors to the museum on the island, where the finds of the German mission working there are displayed.",
+            "ar": "أغرب أرشيف على الجزيرة أرشيف يهودي. المرجع الإنجليزي بيسجل برديات وشقفات آرامية اتلقت على إلفنتين في الحفاير الألمانية هناك، وبتوثق مجتمع مرتزقة عنده معبد لربه يهوه عاش جنب الديانة المصرية المحلية واتخانق معاها واتدمر بعد كده، وبيذكر إن المكتشفات متقسمة بين برلين وبروكلين والقاهرة ولندن وميونخ وباريس، وأكبر مجموعة في برلين. وصفحة الوزارة بتوجه الزائر للمتحف اللي على الجزيرة، حيث معروض نتايج البعثة الألمانية اللي بتشتغل هناك."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Elephantine",
@@ -8289,7 +8296,25 @@
             "https://www.dainst.org/en/research/projects/noslug/2816",
             "https://www.swissinst.ch/html/elephantine.html",
             "https://en.wikipedia.org/wiki/Elephantine"
-          ]
+          ],
+          "numberSources": {
+            "twenty metres": [
+              "https://www.dainst.org/en/research/projects/noslug/2816",
+              "https://en.wikipedia.org/wiki/Elephantine"
+            ],
+            "3300 BC": [
+              "https://www.dainst.org/en/research/projects/noslug/2816",
+              "https://en.wikipedia.org/wiki/Elephantine"
+            ],
+            "1969": [
+              "https://www.dainst.org/en/research/projects/noslug/2816",
+              "https://www.swissinst.ch/html/elephantine.html"
+            ],
+            "1998": [
+              "https://www.swissinst.ch/html/elephantine.html",
+              "https://en.wikipedia.org/wiki/Elephantine"
+            ]
+          }
         }
       ]
     },
