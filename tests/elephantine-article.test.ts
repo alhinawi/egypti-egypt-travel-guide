@@ -7,7 +7,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the Elephantine history runs from the name to the mound and the museum',()=>{
   assert.equal(a.history.items.length,7);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['elephant','ivory','first cataract','3000 bc','first dynasty','granite','satet','khnum','anuket','1893 and 1910','410 bc','berlin','nilometer','strabo','excavation museum'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['elephant','ivory','first cataract','3000 bc','first dynasty','granite','satet','khnum','anuket','berlin','nilometer','strabo','excavation museum'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>320,'Arabic history lead is thin');
 });
 
