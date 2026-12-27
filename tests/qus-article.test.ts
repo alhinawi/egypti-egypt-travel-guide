@@ -81,3 +81,9 @@ test('Qus reviewedAt records this pass',()=>{
   assert.equal(a.reviewedAt,'2026-12-27');
   assert.equal(a.sources_verified,true);
 });
+
+test('the Qus distances that only the IFAO carried are gone',()=>{
+  const all=[...a.history.items,...a.see.items].map((i:any)=>i.text.en).join(' ');
+  for(const n of['twenty metres','thirty kilometres'])assert.ok(!all.includes(n),'single-publisher distance still present: '+n);
+  assert.match(all,/a short way from the two temple gates/);
+});
