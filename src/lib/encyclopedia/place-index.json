@@ -2019,5 +2019,19 @@
       "https://en.wikipedia.org/wiki/Medinet_Habu",
       "https://egymonuments.gov.eg/en/monuments/the-temple-of-medinet-habu/"
     ]
+  },
+  "ramesseum": {
+    "governorate": "luxor",
+    "vibes": [
+      "historic"
+    ],
+    "eras": [
+      "ancient-egypt"
+    ],
+    "classification": "editorial",
+    "source_basis": [
+      "https://en.wikipedia.org/wiki/Ramesseum",
+      "https://egymonuments.gov.eg/en/monuments/the-ramesseum-the-temple-of-ramses-ii"
+    ]
   }
 }
