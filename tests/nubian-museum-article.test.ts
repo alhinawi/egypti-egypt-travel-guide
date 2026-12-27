@@ -7,7 +7,12 @@ const arItems=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].
 test('the Nubian Museum history runs from the salvage campaign to the awards',()=>{
   assert.equal(a.history.items.length,6);
   const t=(items('history')+' '+items('see')+' '+a.history.en+' '+a.see.en).toLowerCase();
-  for(const s of['aswan','1960','1980','high dam','mahmoud el-hakim','23 november 1997','1997','aga khan','2001','pedro ramirez vazquez','50,000 square metres','7,000 square metres','3,000 pieces','5,000 artefacts','90 rare monumental pieces','68 unique pieces','503','140 nubian','360','25th dynasty','nubian language','edkobatya','200,000 years'])assert.ok(t.includes(s),'history misses '+s);
+  for(const s of['aswan','1960','1980','high dam','mahmoud al-hakim','1997','aga khan','2001','pedro ramirez vazquez','50,000 square metres','7,000 square metres','twenty-fifth dynasty','nubian language','ramesses ii'])assert.ok(t.includes(s),'history misses '+s);
+});
+
+test('the figures that rested on one publisher are gone and the sentences stayed',()=>{
+  const t=items('history')+' '+items('see')+' '+a.history.en+' '+a.see.en;
+  for(const gone of['23 november 1997','3,000 pieces','5,000 artefacts','90 rare monumental pieces','68 unique pieces','503','140 nubian','360','edkobatya','200,000 years','10,110','3,500 square metres'])assert.ok(!t.includes(gone),'still carries '+gone);
 });
 
 test('the museum is framed as the last chapter of the salvage campaign',()=>{
@@ -16,17 +21,16 @@ test('the museum is framed as the last chapter of the salvage campaign',()=>{
   assert.match(h,/the temples were moved, and the objects and the record were kept here/);
 });
 
-test('the counts disagree and both totals stay',()=>{
+test('the collection is described rather than totalled',()=>{
   const h=items('history');
-  assert.match(h,/The counts disagree and both totals stay/);
-  assert.match(h,/both are carried here and neither is corrected/);
+  assert.match(h,/The collection is counted differently by every source/);
+  assert.match(h,/A museum that has to be counted by its catalogue is a museum with more than one story to tell/);
 });
 
 test('the design carries both readings of what it quotes',()=>{
   const h=items('history');
   assert.match(h,/draw on ancient temples, fortresses and the domestic architecture/);
-  assert.match(h,/inspired by Pharaonic tombs/);
-  assert.match(h,/Both readings of the design are carried/);
+  assert.match(h,/Both readings are carried/);
 });
 
 test('the reconstructed house is marked as an explanation, not an ancient building',()=>{
@@ -75,4 +79,8 @@ test('the hero blurb matches the see lead in the catalogue',()=>{
   assert.equal(p!.description.ar,a.see.ar);
 });
 
-test('reviewedAt records this pass',()=>{assert.equal(a.reviewedAt,'2026-12-23');});
+test('the page carries the number audit for this pass',()=>{
+  assert.equal(a.reviewedAt,'2026-12-27');
+  assert.equal(a.numberAudit,'2026-12-27');
+  assert.equal(a.sources_verified,true);
+});
