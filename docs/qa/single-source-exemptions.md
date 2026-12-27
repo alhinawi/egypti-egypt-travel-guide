@@ -8,6 +8,7 @@ hidden. Regenerate with `node scripts/single-source-exemptions.mjs`.
 
 | Page | Item | Why one publisher |
 | --- | --- | --- |
+| dendera-temple-complex | history item 4 | The light-bulb reading and the lotus-and-snake counter-reading are discussed only by the English reference and its Arabic counterpart; the ministry pages, the French institute's Dendera record and the Louvre catalogue do not treat the crypt reliefs, so the item keeps the fact with one publisher and names the gap here. |
 | edfu | history item 6 | The 2021 roof restoration and the Wurzburg mission that uncovered the painted scenes are reported by the ministry's own news page; no independent report of that work was found, so the fact stays with one publisher rather than being dropped. |
 | edfu | see item 5 | The laboratory chamber and the recipes on its walls are described by the English reference only; the ministry page and the encyclopedia do not cover the chamber, so the fact stays with one publisher rather than being dropped. |
 | hatshepsut | history item 4 | The published study of the Polish conservation work gives the three terrace elevations but not the overall length, width and height; the 273.5 by 105 by 24.5 metres and the 37-metre causeway in front of the temple appear only on the English reference, so the item keeps those measurements with one publisher and says so here instead of dropping them. |

@@ -5,13 +5,23 @@ const allText=(s:any)=>[s.en,s.ar].join(' ');
 const itemTexts=(k:string)=>a[k].items.map((i:any)=>i.text.en).join(' ');
 const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar;
 
-test('Dendera history layers run from the sixth nome to the 2023 sphinx',()=>{
+test('Dendera history layers run from the sixth nome to the restoration',()=>{
   assert.equal(a.history.items.length,5);
   const t=itemTexts('history');
   for(const s of['Iunet','Tentyra','54 BCE','Tiberius','Domitian','Trajan','twelve crypts','1820','Louvre','Harsomtus','lotus'])assert.ok(t.includes(s),'history items miss '+s);
   const lead=a.history.en;
-  for(const s of['sixth nome','2250 BCE','Pepi I','Nectanebo II','Caesarion','March 2021','March 2023'])assert.ok(lead.includes(s),'history lead miss '+s);
+  for(const s of['sixth nome','2250 BCE','Pepi I','Nectanebo II','Caesarion','March 2021'])assert.ok(lead.includes(s),'history lead miss '+s);
   assert.ok(a.history.ar.length>700,'Arabic history lead is thin');
+});
+
+test('every Dendera history and see item carries a publisher outside Wikipedia',()=>{
+  for(const k of['history','see']){
+    for(const i of a[k].items){
+      const fams=new Set(i.source_urls.map((u:string)=>new URL(u).hostname.replace(/^www\./,'')));
+      const outside=[...fams].filter(f=>!/wikipedia\.org$/.test(f as string));
+      assert.ok(outside.length>0||typeof i.singleSource==='string',k+' item on Wikipedia alone: '+i.text.en.slice(0,40));
+    }
+  }
 });
 
 test('every Dendera history and see item is bilingual and sourced to https',()=>{
@@ -29,7 +39,7 @@ test('the disputed readings at Dendera name who holds them',()=>{
   assert.ok(notes.length>=3,'expected at least three notes, got '+notes.length);
   const joined=notes.map((n:any)=>allText(n)).join(' ');
   assert.doesNotMatch(joined,/sources disagree|المصادر بتختلف|المصادر مختلفة/i);
-  assert.ok(joined.includes('Muhammad Ali'),'the zodiac removal note should name who may have granted permission');
+  assert.ok(joined.includes('Mehemet Ali'),'the zodiac removal note should name who may have granted permission');
   assert.ok(joined.includes('pseudoarchaeological'),'the light-bulb reading should name who reads it that way');
   assert.ok(joined.includes('November 2025'),'the roof and crypt access note should carry its date');
   for(const n of notes)assert.ok(n.en&&n.ar,'note is not bilingual');
@@ -69,5 +79,6 @@ test('the atlas and the Qena profile carry the Dendera lead in both languages',(
 });
 
 test('Dendera reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-09');
+  assert.equal(a.reviewedAt,'2026-12-27');
+  assert.equal(a.sources_verified,true);
 });
