@@ -1896,13 +1896,13 @@
   "esna": {
     "file": "esna-temple",
     "alt": {
-      "en": "The hypostyle hall of the temple of Esna, with its columns and ceiling.",
-      "ar": "قاعة الأعمدة في معبد إسنا، بأعمدتها وسقفها."
+      "en": "The hypostyle hall of the temple of Esna, with its columns and carved walls.",
+      "ar": "قاعة الأعمدة في معبد إسنا، بأعمدتها وحيطانها المنقوشة."
     },
     "source": "https://commons.wikimedia.org/wiki/File:Esna_Temple_2004_by_John_Campana.jpg",
     "author": "tutincommon (John Campana)",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "changes": "resized, converted to WebP"
+    "changes": "resized, converted to WebP; cropped to remove the modern buildings at the left edge"
   }
 }
