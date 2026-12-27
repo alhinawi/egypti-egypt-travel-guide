@@ -1950,6 +1950,20 @@
       "https://doi.org/10.34780/t951-25bf"
     ]
   },
+  "aswan-cemetery": {
+    "governorate": "aswan",
+    "vibes": [
+      "historic"
+    ],
+    "eras": [
+      "islamic"
+    ],
+    "classification": "editorial",
+    "source_basis": [
+      "https://egymonuments.gov.eg/en/monuments/aswan-cemetery/",
+      "https://www.archnet.org/sites/3558"
+    ]
+  },
   "amada": {
     "governorate": "aswan",
     "vibes": [
