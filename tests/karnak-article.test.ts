@@ -7,7 +7,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the Karnak history runs from Senusret I to the Coptic reuse',()=>{
   assert.equal(a.history.items.length,9);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['senusret i','1971 to 1926 bce','305 to 30 bce','ipet-isut','1979','87','el-karnak','2.5 kilometres','second most visited','134 columns','16 rows','21 metres','70 tons','gebel silsila','161 kilometres','328 tons','29 metres','hatshepsut','unfinished obelisk','nectanebo i','113 metres','356','coptic inscriptions','1589','1668','1704','johns hopkins','betsey bryan'.replace('betsey','betsy'),'six hundred black granite statues'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['senusret i','305 to 30 bc','ipet-isut','1979','87','el-karnak','134 columns','15 metres','21 metres','gebel silsila','almost 30 metres','300 tons','hatshepsut','unfinished obelisk','nectanebo i','113 metres','coptic inscriptions','1589','1668','1704','johns hopkins','betsey bryan'.replace('betsey','betsy'),'six hundred black granite statues'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>300,'Arabic history lead is thin');
 });
 
@@ -29,8 +29,8 @@ test('every history and see item is bilingual and sourced to https',()=>{
 
 test('the scale is given as numbers rather than adjectives',()=>{
   const h=itemTexts('history');
-  assert.match(h,/5,000 square metres with 134 columns in 16 rows/);
-  assert.match(h,/122 of them 10 metres tall, and 12 at 21 metres with a diameter of more than 3 metres/);
+  assert.match(h,/134 columns at 15 metres/);
+  assert.match(h,/twelve down the central aisle standing 21 metres/);
 });
 
 test('only one precinct is open and the copy says so',()=>{
@@ -67,6 +67,7 @@ test('the hero blurb matches the see lead in the profile and the catalogue',()=>
   assert.equal(p!.description.ar,a.see.ar);
 });
 
-test('reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-20');
+test('reviewedAt records this pass and the number audit is on',()=>{
+  assert.equal(a.reviewedAt,'2026-12-27');
+  assert.equal(a.numberAudit,'2026-12-27');
 });
