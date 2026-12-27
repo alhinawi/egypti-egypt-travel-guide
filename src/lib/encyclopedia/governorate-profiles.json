@@ -2503,6 +2503,27 @@
     ],
     "vibes_note": "Editorial discovery tags, not measured facts.",
     "key_places": [
+      {
+        "place_id": "kalabsha",
+        "name": {
+          "en": "Temple of Kalabsha",
+          "ar": "معبد كلابشة"
+        },
+        "coordinates": {
+          "lat": 23.96083333,
+          "lon": 32.86722222,
+          "source_url": "https://en.wikipedia.org/wiki/New_Kalabsha",
+          "precision_note": "Encyclopedia map point, not necessarily an entrance or routing destination."
+        },
+        "summary": {
+          "en": "The largest free-standing temple in Lower Nubia, begun by Augustus for the Nubian god Mandulis.",
+          "ar": "أكبر معبد قائم بذاته في النوبة السفلى، بدأه أوجستوس للمعبود النوبي مندوليس.",
+          "sources": [
+            "https://egymonuments.gov.eg/en/monuments/kalabsha-temple/",
+            "https://en.wikipedia.org/wiki/Temple_of_Kalabsha"
+          ]
+        }
+      },
   {
     "place_id": "edfu",
     "name": {

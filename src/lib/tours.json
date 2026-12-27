@@ -2469,5 +2469,21 @@
     "url": "https://commons.wikimedia.org/wiki/File:Esna_Temple_2004_by_John_Campana.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Esna_Temple_2004_by_John_Campana.jpg",
     "checkedAt": "2026-12-27"
+  },
+  {
+    "placeId": "kalabsha",
+    "provider": "Wikimedia Commons",
+    "kind": "archive",
+    "title": {
+      "ar": "أرشيف: صرح المعبد",
+      "en": "Archive: the temple pylon"
+    },
+    "scope": {
+      "ar": "صورة أرشيفية واحدة للصرح، مش جولة مصورة للمعبد ومش بديل عن زيارة الموقع.",
+      "en": "A single archival photograph of the pylon. It is not a walkthrough of the temple and not a substitute for the visit."
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:DSC07643_Kalabsha_-_main_pilons.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:DSC07643_Kalabsha_-_main_pilons.jpg",
+    "checkedAt": "2026-12-27"
   }
 ]

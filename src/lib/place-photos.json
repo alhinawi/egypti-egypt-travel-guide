@@ -1904,5 +1904,17 @@
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "changes": "resized, converted to WebP; cropped to remove the modern buildings at the left edge"
+  },
+  "kalabsha": {
+    "file": "kalabsha-temple",
+    "alt": {
+      "en": "The pylon of the temple of Kalabsha, its two towers and the doorway between them.",
+      "ar": "صرح معبد كلابشة، برجيه والمدخل بينهم."
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:DSC07643_Kalabsha_-_main_pilons.jpg",
+    "author": "Leon petrosyan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "resized, converted to WebP; cropped to the pylon, keeping the sky and cutting the pavement and the site boards at the bottom edge"
   }
 }
