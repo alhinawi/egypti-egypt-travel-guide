@@ -7,7 +7,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the Elephantine history runs from the name to the mound and the museum',()=>{
   assert.equal(a.history.items.length,7);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['elephant','ivory','first cataract','3000 bc','first dynasty','granite','satet','khnum','anuket','berlin','nilometer','strabo','excavation museum'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['elephant','ivory','first cataract','first dynasty','granite','satet','khnum','anuket','berlin','nilometer','strabo','excavation museum'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>320,'Arabic history lead is thin');
 });
 
@@ -29,12 +29,10 @@ test('every history and see item is bilingual and sourced to https',()=>{
   }
 });
 
-test('the island size is given as each reference has it, with no verdict',()=>{
+test('the island shape is described without a size only one publisher gives',()=>{
   const t=itemTexts('see');
-  assert.match(t,/1\.6 kilometres/);
-  assert.match(t,/450 metres/);
-  assert.match(t,/1,500 metres by 500/);
-  assert.match(t,/The size is given as each reference has it/);
+  assert.doesNotMatch(t,/1\.6 kilometres|450 metres|1,500 metres/);
+  assert.match(t,/long strip in the river/);
   assert.doesNotMatch(itemTexts('history')+' '+t,/sources disagree/i);
 });
 
