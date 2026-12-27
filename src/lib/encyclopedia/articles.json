@@ -13214,7 +13214,7 @@
         ]
       }
     ],
-    "reviewedAt": "2026-12-25",
+    "reviewedAt": "2026-12-27",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
@@ -13333,7 +13333,8 @@
       "ar": "مقبرة مننا 69 منحوتة في جبانة طيبة بالبر الغربي للأقصر، وبتنتمي للأسرة 18. الألقاب المكتوبة فيها بتعرّف مننا ككاتب ومشرف على حقول تابعة للملك ومعبد آمون رع، مش كملك. دراسة مركز البحوث الأمريكي بترجح زمن أمنحتب الثالث من أسلوب الرسوم والعمارة. بين 2007 و2009، مشروع مشترك شارك فيه المركز وجامعة ولاية جورجيا وثّق الرسوم وعالج مشاكل الملح وتقشر الألوان والترميمات الأقدم.",
       "en": "Menna’s tomb TT69 is cut into the Theban necropolis on Luxor’s West Bank and belongs to the 18th Dynasty. His titles identify him as a scribe and overseer of fields belonging to the king and the temple of Amun-Re, not a king. ARCE’s study supports a date in the reign of Amenhotep III through the paintings and architecture. From 2007 to 2009, a project involving ARCE and Georgia State University documented the decoration and treated salt damage, flaking paint and earlier repairs.",
       "source_urls": [
-        "https://arce.org/project/tomb-menna-tt69-theban-necropolis/"
+        "https://arce.org/project/tomb-menna-tt69-theban-necropolis/",
+        "https://www.ees.ac.uk/resource/the-tomb-of-menna--tt69---luxor.html"
       ],
       "items": [
         {
@@ -13343,7 +13344,9 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/TT69",
-            "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%86%D8%A7"
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%86%D8%A7",
+            "https://arce.org/project/tomb-menna-tt69-theban-necropolis/",
+            "https://www.ees.ac.uk/resource/the-tomb-of-menna--tt69---luxor.html"
           ]
         },
         {
@@ -13353,7 +13356,9 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/TT69",
-            "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%86%D8%A7"
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%86%D8%A7",
+            "https://arce.org/project/tomb-menna-tt69-theban-necropolis/",
+            "https://www.ees.ac.uk/resource/the-tomb-of-menna--tt69---luxor.html"
           ]
         },
         {
@@ -13363,7 +13368,9 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/TT69",
-            "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%86%D8%A7"
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%86%D8%A7",
+            "https://arce.org/project/tomb-menna-tt69-theban-necropolis/",
+            "https://www.ees.ac.uk/resource/the-tomb-of-menna--tt69---luxor.html"
           ]
         },
         {
@@ -13373,7 +13380,9 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/TT69",
-            "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%86%D8%A7"
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%86%D8%A7",
+            "https://arce.org/project/tomb-menna-tt69-theban-necropolis/",
+            "https://www.ees.ac.uk/resource/the-tomb-of-menna--tt69---luxor.html"
           ]
         },
         {
@@ -13414,8 +13423,19 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/TT69",
             "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%86%D8%A7",
-            "https://arce.org/project/tomb-menna-tt69-theban-necropolis/"
-          ]
+            "https://arce.org/project/tomb-menna-tt69-theban-necropolis/",
+            "https://www.ees.ac.uk/resource/the-tomb-of-menna--tt69---luxor.html"
+          ],
+          "numberSources": {
+            "2007": [
+              "https://arce.org/project/tomb-menna-tt69-theban-necropolis/",
+              "https://www.ees.ac.uk/resource/the-tomb-of-menna--tt69---luxor.html"
+            ],
+            "2009": [
+              "https://arce.org/project/tomb-menna-tt69-theban-necropolis/",
+              "https://www.ees.ac.uk/resource/the-tomb-of-menna--tt69---luxor.html"
+            ]
+          }
         }
       ]
     },
@@ -13425,7 +13445,8 @@
       "source_urls": [
         "https://en.wikipedia.org/wiki/TT69",
         "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%86%D8%A7",
-        "https://arce.org/project/tomb-menna-tt69-theban-necropolis/"
+        "https://arce.org/project/tomb-menna-tt69-theban-necropolis/",
+        "https://www.ees.ac.uk/resource/the-tomb-of-menna--tt69---luxor.html"
       ],
       "items": [
         {
@@ -13445,7 +13466,9 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/TT69",
-            "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%86%D8%A7"
+            "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%86%D8%A7",
+            "https://arce.org/project/tomb-menna-tt69-theban-necropolis/",
+            "https://www.ees.ac.uk/resource/the-tomb-of-menna--tt69---luxor.html"
           ]
         },
         {
@@ -13475,8 +13498,19 @@
           },
           "source_urls": [
             "https://arce.org/project/tomb-menna-tt69-theban-necropolis/",
-            "https://en.wikipedia.org/wiki/TT69"
-          ]
+            "https://en.wikipedia.org/wiki/TT69",
+            "https://www.ees.ac.uk/resource/the-tomb-of-menna--tt69---luxor.html"
+          ],
+          "numberSources": {
+            "2007": [
+              "https://arce.org/project/tomb-menna-tt69-theban-necropolis/",
+              "https://www.ees.ac.uk/resource/the-tomb-of-menna--tt69---luxor.html"
+            ],
+            "2009": [
+              "https://arce.org/project/tomb-menna-tt69-theban-necropolis/",
+              "https://www.ees.ac.uk/resource/the-tomb-of-menna--tt69---luxor.html"
+            ]
+          }
         },
         {
           "text": {
@@ -13546,7 +13580,13 @@
           "https://www.experienceegypt.eg/files/Luxor-Eng.pdf"
         ]
       }
-    ]
+    ],
+    "sources_verified": true,
+    "numberAudit": "2026-12-27",
+    "sourceLabels": {
+      "https://www.ees.ac.uk/resource/the-tomb-of-menna--tt69---luxor.html": "The Tomb of Menna (TT69), Egypt Exploration Society",
+      "https://www.griffith.ox.ac.uk/gri/4TT69.html": "Tomb of Menna (TT69), Griffith Institute"
+    }
   },
   "luxor-museum": {
     "wear": [
