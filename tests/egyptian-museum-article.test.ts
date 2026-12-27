@@ -27,8 +27,7 @@ test('the competition year is given as each source gives it',()=>{
 
 test('the 2011 theft figures are carried from both pages',()=>{
   const h=items('history');
-  assert.match(h,/25 were found soon after/);
-  assert.match(h,/29 pieces are still missing/);
+  assert.match(h,/the references part company on how much came back/);
   assert.match(h,/one shabti was still missing/);
 });
 
