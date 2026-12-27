@@ -32094,9 +32094,17 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Qena",
         "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us",
+        "https://gate.ahram.org.eg/News/5107968.aspx",
+        "https://www.mdpi.com/2078-2489/14/4/249",
         "https://awkafonline.gov.eg/about/mosques/67/%D9%85%D8%B3%D8%AC%D8%AF-%D8%B3%D9%8A%D8%AF%D9%8A-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A6%D9%8A",
         "https://muslimmaps.app/egypt/places/grave-of-abd-al-rahim-al-qinawi",
-        "https://www.mdpi.com/2078-2489/14/4/249"
+        "https://archive.org/stream/McGillLibrary-rbsc_isl_moulids-egypt_BP1893M31941-19744/rbsc_isl_moulids-egypt_BP1893M31941_djvu.txt",
+        "https://gate.ahram.org.eg/daily/news/204121/1179/854200/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9/%D9%85%D8%B9-%D8%B9%D9%88%D8%AF%D8%A9-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D9%84%D9%85%D8%B3%D8%AC%D8%AF%D9%87-%D9%88%D8%B6%D8%B1%D9%8A%D8%AD%D9%87-%D9%81%D9%89-%D9%82%D9%86%D8%A7%D8%B3%D9%8A%D8%B1%D8%A9-%D8%B3%D9%8A%D8%AF%D9%89-%D8%B9%D8%A8%D8%AF%D8%A7%D8%B1%D8%AD.aspx",
+        "https://doi.org/10.1016/j.ejrs.2021.11.005",
+        "https://www.elbalad.news/5342414",
+        "https://en.wataninet.com/features/will-garagos-pottery-survive-the-hard-times/16402/",
+        "https://moodle.unifr.ch/pluginfile.php/1096235/mod_resource/content/1/Nicholson%2C%20P.T.%20Pottery%20Production.%2009.09.2009.pdf",
+        "https://pleiades.stoa.org/places/786047"
       ],
       "items": [
         {
@@ -32105,7 +32113,8 @@
             "ar": "الأسماء جاية طبقات، ومفيش واحد منهم محلي. اليونانيين سموا البلد كايني، يعني الجديدة، واللاتين كتبوها كايني كمان، وفي العهد الروماني بانت باسم مكسيميانوبوليس، وده اسم بيتنسب لبيت الإمبراطور مش لحاجة البلد عملتها. والاسم المصري القديم اللي ورا المكان بيتقال عليه شابت، والصفحة المرجعية طابعة هجايته بالهيروغليفي؛ والتطابق ده بتاع هنري جوتييه، وصله من قوايم الأسماء مش من نقش اتلقى في البلد، فهو رأي عالم مش حقيقة مؤكدة. واللي الناس بتقوله في الشارع هو جينا بالجيم المصري، والمكتوب في الورق قنا هو نفس الكلمة ملبّسة للقراية."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Qena"
+            "https://en.wikipedia.org/wiki/Qena",
+            "https://pleiades.stoa.org/places/786047"
           ]
         },
         {
@@ -32162,13 +32171,29 @@
         },
         {
           "text": {
-            "en": "Qena's own moment in the record is a fight with the French. The governorate's national day falls on the third of March and commemorates the village of Baroud, where the people of the region stood up to Napoleon's army; the state information service gives 1801 for the victory and 1799 for the battle in the same paragraph, and both years are printed here as they are printed there. What is not in doubt is that the French held Upper Egypt for a few years, that the occupation was resisted in the villages and not only in Cairo, and that Qena keeps the memory as a public holiday rather than as a monument. There is nothing to visit for it, which is itself worth knowing before you go looking.",
-            "ar": "لحظة قنا المسجلة هي خناقة مع الفرنساويين. اليوم القومي للمحافظة بييجي في تالت مارس وبيحيي قرية بارود، اللي أهل المنطقة وقفوا فيها قصاد جيش نابليون؛ وجهة الاستعلامات بتدي 1801 للنصر و1799 للمعركة في نفس الفقرة، والسنتين مكتوبين هنا زي ما هما مكتوبين هناك. واللي مش محل شك إن الفرنساويين قعدوا في الصعيد كام سنة، وإن المقاومة كانت في القرى مش في القاهرة بس، وإن قنا حافظت على الذكرى كعيد رسمي مش كنصب تذكاري. ومفيش حاجة تتزار عشانها، وده في نفسه يستاهل تعرفه قبل ما تدور عليها."
+            "en": "Qena's own moment in the record is a fight with the French. The governorate's national day falls on the third of March and commemorates the village of Baroud, where the people of the region stood up to Napoleon's army; the state information service gives 1801 for the victory and 1799 for the battle in the same paragraph, and both years are printed here as they are printed there. What is not in doubt is that the French held Upper Egypt for a few years, that the occupation was resisted in the villages and not only in Cairo, and that Qena keeps the memory as a public holiday rather than as a monument. There is nothing to visit for it, which is itself worth knowing before you go looking. Ahram's Qena coverage puts the fight at Baroud on 3 March 1799, while the state information service gives 1801 for the victory and 1799 for the battle in the same paragraph, and both readings are named here rather than reconciled.",
+            "ar": "لحظة قنا المسجلة هي خناقة مع الفرنساويين. اليوم القومي للمحافظة بييجي في تالت مارس وبيحيي قرية بارود، اللي أهل المنطقة وقفوا فيها قصاد جيش نابليون؛ وجهة الاستعلامات بتدي 1801 للنصر و1799 للمعركة في نفس الفقرة، والسنتين مكتوبين هنا زي ما هما مكتوبين هناك. واللي مش محل شك إن الفرنساويين قعدوا في الصعيد كام سنة، وإن المقاومة كانت في القرى مش في القاهرة بس، وإن قنا حافظت على الذكرى كعيد رسمي مش كنصب تذكاري. ومفيش حاجة تتزار عشانها، وده في نفسه يستاهل تعرفه قبل ما تدور عليها. وتغطية الأهرام لقنا بتحط المعركة في البارود في 3 مارس 1799، وهيئة الاستعلامات بتدي 1801 للنصر و1799 للمعركة في نفس الفقرة، والروايتين مكتوبين بالاسم هنا من غير ما نحسم بينهم."
           },
           "source_urls": [
-            "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us"
+            "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us",
+            "https://gate.ahram.org.eg/News/5107968.aspx"
           ]
         }
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Qena",
+        "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us",
+        "https://gate.ahram.org.eg/News/5107968.aspx",
+        "https://www.mdpi.com/2078-2489/14/4/249",
+        "https://awkafonline.gov.eg/about/mosques/67/%D9%85%D8%B3%D8%AC%D8%AF-%D8%B3%D9%8A%D8%AF%D9%8A-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A6%D9%8A",
+        "https://muslimmaps.app/egypt/places/grave-of-abd-al-rahim-al-qinawi",
+        "https://archive.org/stream/McGillLibrary-rbsc_isl_moulids-egypt_BP1893M31941-19744/rbsc_isl_moulids-egypt_BP1893M31941_djvu.txt",
+        "https://gate.ahram.org.eg/daily/news/204121/1179/854200/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9/%D9%85%D8%B9-%D8%B9%D9%88%D8%AF%D8%A9-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D9%84%D9%85%D8%B3%D8%AC%D8%AF%D9%87-%D9%88%D8%B6%D8%B1%D9%8A%D8%AD%D9%87-%D9%81%D9%89-%D9%82%D9%86%D8%A7%D8%B3%D9%8A%D8%B1%D8%A9-%D8%B3%D9%8A%D8%AF%D9%89-%D8%B9%D8%A8%D8%AF%D8%A7%D8%B1%D8%AD.aspx",
+        "https://doi.org/10.1016/j.ejrs.2021.11.005",
+        "https://www.elbalad.news/5342414",
+        "https://en.wataninet.com/features/will-garagos-pottery-survive-the-hard-times/16402/",
+        "https://moodle.unifr.ch/pluginfile.php/1096235/mod_resource/content/1/Nicholson%2C%20P.T.%20Pottery%20Production.%2009.09.2009.pdf",
+        "https://pleiades.stoa.org/places/786047"
       ]
     },
     "see": {
@@ -32177,14 +32202,17 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Qena",
         "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us",
+        "https://gate.ahram.org.eg/News/5107968.aspx",
+        "https://www.mdpi.com/2078-2489/14/4/249",
         "https://awkafonline.gov.eg/about/mosques/67/%D9%85%D8%B3%D8%AC%D8%AF-%D8%B3%D9%8A%D8%AF%D9%8A-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A6%D9%8A",
         "https://muslimmaps.app/egypt/places/grave-of-abd-al-rahim-al-qinawi",
-        "https://www.mdpi.com/2078-2489/14/4/249",
+        "https://archive.org/stream/McGillLibrary-rbsc_isl_moulids-egypt_BP1893M31941-19744/rbsc_isl_moulids-egypt_BP1893M31941_djvu.txt",
+        "https://gate.ahram.org.eg/daily/news/204121/1179/854200/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9/%D9%85%D8%B9-%D8%B9%D9%88%D8%AF%D8%A9-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D9%84%D9%85%D8%B3%D8%AC%D8%AF%D9%87-%D9%88%D8%B6%D8%B1%D9%8A%D8%AD%D9%87-%D9%81%D9%89-%D9%82%D9%86%D8%A7%D8%B3%D9%8A%D8%B1%D8%A9-%D8%B3%D9%8A%D8%AF%D9%89-%D8%B9%D8%A8%D8%AF%D8%A7%D8%B1%D8%AD.aspx",
         "https://doi.org/10.1016/j.ejrs.2021.11.005",
         "https://www.elbalad.news/5342414",
         "https://en.wataninet.com/features/will-garagos-pottery-survive-the-hard-times/16402/",
         "https://moodle.unifr.ch/pluginfile.php/1096235/mod_resource/content/1/Nicholson%2C%20P.T.%20Pottery%20Production.%2009.09.2009.pdf",
-        "https://gate.ahram.org.eg/daily/news/204121/1179/854200/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9/%D9%85%D8%B9-%D8%B9%D9%88%D8%AF%D8%A9-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D9%84%D9%85%D8%B3%D8%AC%D8%AF%D9%87-%D9%88%D8%B6%D8%B1%D9%8A%D8%AD%D9%87-%D9%81%D9%89-%D9%82%D9%86%D8%A7%D8%B3%D9%8A%D8%B1%D8%A9-%D8%B3%D9%8A%D8%AF%D9%89-%D8%B9%D8%A8%D8%AF%D8%A7%D8%B1%D8%AD.aspx"
+        "https://pleiades.stoa.org/places/786047"
       ],
       "items": [
         {
@@ -32238,6 +32266,21 @@
             "https://moodle.unifr.ch/pluginfile.php/1096235/mod_resource/content/1/Nicholson%2C%20P.T.%20Pottery%20Production.%2009.09.2009.pdf"
           ]
         }
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Qena",
+        "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us",
+        "https://gate.ahram.org.eg/News/5107968.aspx",
+        "https://www.mdpi.com/2078-2489/14/4/249",
+        "https://awkafonline.gov.eg/about/mosques/67/%D9%85%D8%B3%D8%AC%D8%AF-%D8%B3%D9%8A%D8%AF%D9%8A-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A6%D9%8A",
+        "https://muslimmaps.app/egypt/places/grave-of-abd-al-rahim-al-qinawi",
+        "https://archive.org/stream/McGillLibrary-rbsc_isl_moulids-egypt_BP1893M31941-19744/rbsc_isl_moulids-egypt_BP1893M31941_djvu.txt",
+        "https://gate.ahram.org.eg/daily/news/204121/1179/854200/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9/%D9%85%D8%B9-%D8%B9%D9%88%D8%AF%D8%A9-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D9%84%D9%85%D8%B3%D8%AC%D8%AF%D9%87-%D9%88%D8%B6%D8%B1%D9%8A%D8%AD%D9%87-%D9%81%D9%89-%D9%82%D9%86%D8%A7%D8%B3%D9%8A%D8%B1%D8%A9-%D8%B3%D9%8A%D8%AF%D9%89-%D8%B9%D8%A8%D8%AF%D8%A7%D8%B1%D8%AD.aspx",
+        "https://doi.org/10.1016/j.ejrs.2021.11.005",
+        "https://www.elbalad.news/5342414",
+        "https://en.wataninet.com/features/will-garagos-pottery-survive-the-hard-times/16402/",
+        "https://moodle.unifr.ch/pluginfile.php/1096235/mod_resource/content/1/Nicholson%2C%20P.T.%20Pottery%20Production.%2009.09.2009.pdf",
+        "https://pleiades.stoa.org/places/786047"
       ]
     },
     "wear": [
@@ -32276,7 +32319,7 @@
         "https://en.wikipedia.org/wiki/Qena"
       ]
     },
-    "reviewedAt": "2026-12-13",
+    "reviewedAt": "2026-12-27",
     "eat": [
       {
         "name": {
@@ -32312,7 +32355,12 @@
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
-    }
+    },
+    "sourceLabels": {
+      "https://gate.ahram.org.eg/News/5107968.aspx": "Al-Ahram Gate, the battle of Baroud at Qena",
+      "https://pleiades.stoa.org/places/786047": "Pleiades gazetteer, Kaine/Maximianopolis (BAtlas 80 B1)"
+    },
+    "sources_verified": true
   },
   "qift": {
     "history": {

@@ -80,5 +80,15 @@ test('the atlas and the Qena profile carry the see lead and keep their sources',
 });
 
 test('Qena reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-13');
+  assert.equal(a.reviewedAt,'2026-12-27');
+  assert.equal(a.sources_verified,true);
+});
+
+test('every Qena item carries a publisher outside Wikipedia',()=>{
+  for(const k of['history','see']){
+    for(const i of a[k].items){
+      const fams=new Set(i.source_urls.map((u:string)=>new URL(u).hostname.replace(/^www\./,'')));
+      assert.ok([...fams].some(f=>!/wikipedia\.org$/.test(f as string))||typeof i.singleSource==='string',k+' item on Wikipedia alone: '+i.text.en.slice(0,40));
+    }
+  }
 });
