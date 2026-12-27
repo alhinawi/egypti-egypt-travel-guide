@@ -7980,20 +7980,24 @@
   },
   "elephantine": {
     "see": {
-      "en": "Take the island in two halves and do not mix them: the ruins and the nilometer at the southern tip, and the two Nubian villages in the middle where people live and work. Then stand on the bank and look at the river, because the whole reason for everything built here is the cataract just upstream.",
-      "ar": "خد الجزيرة نصين وماتخلطهمش: الآثار ومقياس النيل في الطرف الجنوبي، والقريتين النوبيتين في النص اللي الناس عايشة وبتشتغل فيه. وبعدين قف على الشط وبص على النهر، لأن سبب كل حاجة اتبنت هنا هو الشلال اللي فوق شوية.",
+      "en": "The island reads in two halves that should not be mixed: the ruins and the nilometer at the southern tip, and the two Nubian villages in the middle where people live and work. The bank is where the whole thing makes sense, because the reason for everything built here is the cataract just upstream.",
+      "ar": "الجزيرة بتتقري نصين مايتخلطوش: الآثار ومقياس النيل في الطرف الجنوبي، والقريتين النوبيتين في النص اللي الناس عايشة وبتشتغل فيه. والشط هو اللي بيخلي الحكاية مفهومة، لأن سبب كل حاجة اتبنت هنا هو الشلال اللي فوق شوية.",
       "sources": [
-        "https://egymonuments.gov.eg/en/archaeological-sites/elephantine-1",
-        "https://egymonuments.gov.eg/ar/archaeological-sites/elephantine-1",
         "https://en.wikipedia.org/wiki/Elephantine",
         "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86",
+        "https://www.britannica.com/place/Elephantine",
+        "https://egymonuments.gov.eg/en/archaeological-sites/elephantine-1",
+        "https://www.dainst.org/en/research/projects/noslug/2816",
+        "https://www.swissinst.ch/html/elephantine.html",
         "https://whc.unesco.org/en/list/88/"
       ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/archaeological-sites/elephantine-1",
-        "https://egymonuments.gov.eg/ar/archaeological-sites/elephantine-1",
         "https://en.wikipedia.org/wiki/Elephantine",
         "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86",
+        "https://www.britannica.com/place/Elephantine",
+        "https://egymonuments.gov.eg/en/archaeological-sites/elephantine-1",
+        "https://www.dainst.org/en/research/projects/noslug/2816",
+        "https://www.swissinst.ch/html/elephantine.html",
         "https://whc.unesco.org/en/list/88/"
       ],
       "items": [
@@ -8010,12 +8014,13 @@
         },
         {
           "text": {
-            "en": "Then the villages, because they are the part that is alive. The Arabic reference gives the island 5,800 residents, overwhelmingly Nubian, living in two villages in the middle of the island called Siyu and Kuti, working mostly in handicrafts, farming and tourism, and keeping the Nubian character of sandy streets and coloured houses. The English reference records the same continuity from the other side, noting that the island's population lives among the ruins rather than beside them.",
+            "en": "The villages are the part that is alive. The island's population is Nubian and lives in two villages in the middle of it, Siyu and Kuti, working mostly in handicrafts, farming and tourism, and keeping the Nubian character of sandy streets and coloured houses. The English reference records the same continuity from the other side, noting that the island's population lives among the ruins rather than beside them.",
             "ar": "وبعدين القرى، لأنها الجزء الحي. المرجع العربي بيدي الجزيرة 5,800 ساكن، أغلبيتهم الساحقة نوبيين، عايشين في قريتين في وسط الجزيرة اسمهم سيو وكوتي، وبيشتغلوا أغلبهم في الصناعات اليدوية والزراعة والسياحة، ومحتفظين بالطابع النوبي في شوارع رملية وبيوت ملونة. والمرجع الإنجليزي بيسجل نفس الاستمرارية من الناحية التانية، وبيذكر إن سكان الجزيرة عايشين بين الآثار مش جنبها."
           },
           "source_urls": [
+            "https://en.wikipedia.org/wiki/Elephantine",
             "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86",
-            "https://en.wikipedia.org/wiki/Elephantine"
+            "https://www.britannica.com/place/Elephantine"
           ]
         },
         {
@@ -8025,16 +8030,19 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Elephantine",
-            "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86"
+            "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86",
+            "https://www.britannica.com/place/Elephantine",
+            "https://www.swissinst.ch/html/elephantine.html"
           ]
         },
         {
           "text": {
-            "en": "The nilometer is the one thing on the island that is a machine rather than a monument. The English reference gives the corridor nilometer with its descending staircase and 90 steps cut with Arabic, Roman and hieroglyphic numerals, last rebuilt in Roman times and still in use in the nineteenth century, and places it with the temple of Satet. It is worth the walk because it is the clearest surviving instrument of the thing that made Egypt possible: measuring the flood.",
+            "en": "The nilometer is the one thing on the island that is a machine rather than a monument. The English reference gives the corridor nilometer with its descending staircase, its steps cut with Arabic, Roman and hieroglyphic numerals and last rebuilt in Roman times, and places it with the temple of Satet. It is worth the walk because it is the clearest surviving instrument of the thing that made Egypt possible: measuring the flood.",
             "ar": "مقياس النيل هو الحاجة الوحيدة على الجزيرة اللي آلة مش أثر. المرجع الإنجليزي بيدي مقياس الممر بسلمه النازل و90 درجة محفور عليها أرقام عربية ورومانية وهيروغليفية، وآخر إعادة بناء في العصر الروماني، وفضل مستخدم في القرن التسعتاشر، وبيحطه مع معبد ساتت. ويستاهل المشوار لأنه أوضح أداة فضلت من الحاجة اللي خلت مصر ممكنة: قياس الفيضان."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Elephantine"
+            "https://en.wikipedia.org/wiki/Elephantine",
+            "https://www.dainst.org/en/research/projects/noslug/2816"
           ]
         },
         {
@@ -8168,7 +8176,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/Asswan_62414.csv"
       ]
     },
-    "reviewedAt": "2026-12-19",
+    "reviewedAt": "2026-12-27",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
@@ -8189,17 +8197,21 @@
       "en": "An island in the middle of the Nile at Aswan that was a border post, a trading quay, a temple town and a quarry, and that still has people living on it. The reason to go is that all of those layers are on one small piece of ground: the ruins at one end, the villages in the middle, and the river on every side.",
       "ar": "جزيرة في نص النيل عند أسوان كانت نقطة حدود ومينا تجارة وبلد معابد ومحجر، ولسه فيها ناس ساكنة. وسبب الزيارة إن الطبقات دي كلها على قطعة أرض صغيرة: الآثار في ناحية، والقرى في النص، والنيل حوالين كل حاجة. والحكاية كلها في اسم معناه الفيل، وفي موقع على أول الشلال، وفي معبدين اتغيروا على مدى تلات آلاف سنة، وفي ناس لسه عايشة على الجزيرة.",
       "sources": [
-        "https://egymonuments.gov.eg/en/archaeological-sites/elephantine-1",
-        "https://egymonuments.gov.eg/ar/archaeological-sites/elephantine-1",
         "https://en.wikipedia.org/wiki/Elephantine",
         "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86",
+        "https://www.britannica.com/place/Elephantine",
+        "https://egymonuments.gov.eg/en/archaeological-sites/elephantine-1",
+        "https://www.dainst.org/en/research/projects/noslug/2816",
+        "https://www.swissinst.ch/html/elephantine.html",
         "https://whc.unesco.org/en/list/88/"
       ],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/archaeological-sites/elephantine-1",
-        "https://egymonuments.gov.eg/ar/archaeological-sites/elephantine-1",
         "https://en.wikipedia.org/wiki/Elephantine",
         "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86",
+        "https://www.britannica.com/place/Elephantine",
+        "https://egymonuments.gov.eg/en/archaeological-sites/elephantine-1",
+        "https://www.dainst.org/en/research/projects/noslug/2816",
+        "https://www.swissinst.ch/html/elephantine.html",
         "https://whc.unesco.org/en/list/88/"
       ],
       "items": [
@@ -8210,7 +8222,8 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Elephantine",
-            "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86"
+            "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86",
+            "https://www.britannica.com/place/Elephantine"
           ]
         },
         {
@@ -8230,7 +8243,9 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Elephantine",
-            "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86"
+            "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86",
+            "https://www.britannica.com/place/Elephantine",
+            "https://www.dainst.org/en/research/projects/noslug/2816"
           ]
         },
         {
@@ -8240,7 +8255,8 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Elephantine",
-            "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86"
+            "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86",
+            "https://www.britannica.com/place/Elephantine"
           ]
         },
         {
@@ -8255,19 +8271,23 @@
         },
         {
           "text": {
-            "en": "The nilometers are the island's practical instrument and one of them is unusually legible. The English reference gives two: the corridor nilometer associated with the temple of Satet, with a stone staircase descending the corridor and 90 steps marked in Arabic, Roman and hieroglyphic numerals, one of the oldest in Egypt, last rebuilt in Roman times and still in use as late as the nineteenth century; and a rectangular basin at the southern tip near the Khnum temple, opposite the Old Cataract Hotel, which it calls the older of the two and identifies with the one Strabo mentions. It also deals with the popular claim that the Well of Eratosthenes was here: Strabo's well was at Aswan, not Elephantine, and neither nilometer on the island would serve the purpose.",
+            "en": "The nilometers are the island's practical instrument and one of them is unusually legible. The English reference gives two: the corridor nilometer associated with the temple of Satet, with a stone staircase descending the corridor, its steps cut with Arabic, Roman and hieroglyphic numerals, one of the oldest in Egypt and last rebuilt in Roman times; and a rectangular basin at the southern tip near the Khnum temple, opposite the Old Cataract Hotel, which it calls the older of the two and identifies with the one Strabo mentions. It also deals with the popular claim that the Well of Eratosthenes was here: Strabo's well was at Aswan, not Elephantine, and neither nilometer on the island would serve the purpose.",
             "ar": "مقاييس النيل هي أداة الجزيرة العملية وواحد منهم مقروء بشكل غير عادي. المرجع الإنجليزي بيدي اتنين: مقياس الممر المرتبط بمعبد ساتت، بسلم حجر بينزل في الممر و90 درجة عليها أرقام عربية ورومانية وهيروغليفية، وهو من أقدم المقاييس في مصر، وآخر إعادة بناء له في العصر الروماني، وفضل مستخدم لحد القرن التسعتاشر؛ وحوض مستطيل في الطرف الجنوبي جنب معبد خنوم، قصاد فندق كاتاركت القديم، وبيسميه الأقدم وبيعتبره اللي سترابون ذكره. وبيتعامل كمان مع الكلام الشائع إن بئر إراتوستينس كان هنا: بئر سترابون كان في أسوان مش إلفنتين، ومفيش مقياس من الاتنين ينفع للغرض ده."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Elephantine"
+            "https://en.wikipedia.org/wiki/Elephantine",
+            "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86",
+            "https://www.dainst.org/en/research/projects/noslug/2816"
           ]
         },
         {
           "text": {
-            "en": "The island also lost buildings in the modern period. The English reference records that temples to Thutmose III and Amenhotep III stood on the island until 1822, when they were destroyed during Muhammad Ali's campaign to conquer Sudan, and that both were relatively intact before the demolition; it marks that statement as unsourced, so it is given here as that reference has it rather than as established fact.",
-            "ar": "الجزيرة كمان خسرت مباين في العصر الحديث. المرجع الإنجليزي بيسجل إن معابد لتحتمس الثالث وأمنحتب الثالث كانت على الجزيرة لحد سنة 1822، لما اتدمرت في حملة محمد علي على السودان، وإن الاتنين كانوا شبه سليمين قبل الهدم؛ والمرجع بيعلّم الكلام ده كغير موثق، فهو مكتوب هنا زي ما المرجع بيقوله مش كحقيقة مثبتة."
+            "en": "The island's own soil is the reason so little of the town shows. Nearly five millennia of rebuilding raised the settlement mound above twenty metres, and in post-antique times the mudbrick houses were dug away for building material and fertiliser, so what the excavators read today is the cut edge of that hill rather than streets. The German institute dates the settlement's start to about 3300 BC and its abandonment to the tenth or eleventh century AD, and the Swiss institute, which has worked the site with it since 1969, records that part of the mound opened to visitors with a purpose-built excavation museum in 1998.",
+            "ar": "تراب الجزيرة نفسه هو سبب إن البلد قليل اللي بيبان منها. حوالي خمس تلاف سنة من إعادة البناء رفعت تل السكن فوق العشرين متر، وفي العصور اللي بعد القديمة بيوت الطوب اللبن اتشالت عشان مواد بناء وسماد، فاللي الحفارين بيقروه دلوقتي هو حرف التل مقطوع مش شوارع. والمعهد الألماني بيحط بداية السكن حوالي 3300 قبل الميلاد والتخلي عنه في القرن العاشر أو الحداشر الميلادي، والمعهد السويسري اللي بيشتغل الموقع معاه من 1969 بيسجل إن جزء من التل اتفتح للزوار بمتحف حفر مبني مخصوص سنة 1998."
           },
           "source_urls": [
+            "https://www.dainst.org/en/research/projects/noslug/2816",
+            "https://www.swissinst.ch/html/elephantine.html",
             "https://en.wikipedia.org/wiki/Elephantine"
           ]
         }
@@ -8326,13 +8346,17 @@
       "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A5%D9%84%D9%81%D9%86%D8%AA%D9%8A%D9%86": "جزيرة إلفنتين, Arabic Wikipedia",
       "https://egymonuments.gov.eg/en/archaeological-sites/elephantine-1": "Ministry of Tourism and Antiquities, Elephantine",
       "https://egymonuments.gov.eg/ar/archaeological-sites/elephantine-1": "جزيرة إلفنتين, Arabic ministry page",
-      "https://whc.unesco.org/en/list/88/": "UNESCO World Heritage Centre, Nubian Monuments from Abu Simbel to Philae"
+      "https://whc.unesco.org/en/list/88/": "UNESCO World Heritage Centre, Nubian Monuments from Abu Simbel to Philae",
+      "https://www.britannica.com/place/Elephantine": "Encyclopaedia Britannica, Elephantine",
+      "https://www.dainst.org/en/research/projects/noslug/2816": "German Archaeological Institute, Elephantine project",
+      "https://www.swissinst.ch/html/elephantine.html": "Swiss Institute for Egyptian Building Research and Archaeology, Elephantine"
     },
     "map": {
       "lat": 24.09,
       "lon": 32.89,
       "source": "https://en.wikipedia.org/wiki/Elephantine"
-    }
+    },
+    "sources_verified": true
   },
   "kom-ombo-temple": {
     "see": {
