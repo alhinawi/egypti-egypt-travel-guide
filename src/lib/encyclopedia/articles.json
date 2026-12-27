@@ -53273,5 +53273,283 @@
       "https://www.experienceegypt.eg/en/home/culture": "Experience Egypt, culture",
       "https://www.experienceegypt.eg/en/usefulinfo": "Experience Egypt, useful information"
     }
+  },
+  "st-simeon": {
+    "history": {
+      "en": "Deir Anba Hadra, which visitors know as the Monastery of Saint Simeon, is a walled Coptic monastery of stone and mud brick on a sandstone ridge on the west bank at Aswan, south of Elephantine. It carries the name of Anba Hadra, a hermit saint who became bishop of Aswan in the later fourth century, and the monks kept building and rebuilding it until the place was finally left empty in the medieval period. It survives better than almost any other monastery of its kind in Egypt: the enclosure wall, the cells, the refectory and the church still stand, with the wall paintings and the graffiti of visitors still on the walls.",
+      "ar": "دير الأنبا هدرا، اللي الزوار عارفينه بدير الأنبا سمعان، دير قبطي مسوّر من الحجر والطوب اللبن على حرف صخري في الضفة الغربية في أسوان، جنوب إلفنتين، وعلى بعد حوالي كيلومتر من النهر جوه البر. الدير شايل اسم الأنبا هدرا، راهب متوحد من آخر القرن الرابع بقى أسقف أسوان، وبيقولوا إن خلوته كانت على الحرف ده، والرهبان فضلوا يبنوا فيه ويجدّدوا لحد ما المكان اتفضى خالص في العصور الوسطى. وهو محفوظ أحسن من أي دير تاني من نوعه في مصر: السور والخلاوي وقاعة الطعام والكنيسة لسه واقفين، والرسومات على الحيطة والنقوش اللي سابها الزوار لسه مكانها، عشان كده بيتقرا كصورة كاملة لدير جماعي في صعيد مصر في العصور الوسطى.",
+      "sources": [
+        "https://egymonuments.gov.eg/en/monuments/monastery-of-st-simeon",
+        "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7_%D8%B3%D9%85%D8%B9%D8%A7%D9%86_%D8%A8%D8%A3%D8%B3%D9%88%D8%A7%D9%86",
+        "https://doi.org/10.34780/t951-25bf",
+        "http://ejars.sohag-univ.edu.eg/docs/28/Top%20Final/22.pdf"
+      ],
+      "source_urls": [
+        "https://egymonuments.gov.eg/en/monuments/monastery-of-st-simeon",
+        "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7_%D8%B3%D9%85%D8%B9%D8%A7%D9%86_%D8%A8%D8%A3%D8%B3%D9%88%D8%A7%D9%86",
+        "https://doi.org/10.34780/t951-25bf",
+        "http://ejars.sohag-univ.edu.eg/docs/28/Top%20Final/22.pdf"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The name on the gate is not the name of the saint. The monastery is dedicated to Anba Hadra, Apa Hatre in Coptic, a hermit of the later fourth century who became bishop of Aswan and whose hermitage is said to have stood on this ridge, and the German-Egyptian project working there ties the foundation to those local traditions. The Ministry is explicit that although the place is known as the Monastery of Saint Simeon, the identity of that Simeon and his link to the monastery remain unknown.",
+            "ar": "الاسم اللي على الباب مش اسم القديس. الدير مكرّس للأنبا هدرا، أو أبا هاتري بالقبطي، واحد متوحد من آخر القرن الرابع بقى أسقف أسوان وبيقولوا إن خلوته كانت على الحرف ده، والمشروع الألماني المصري اللي بيشتغل هناك بيربط تأسيس الدير بالحكايات المحلية دي. والوزارة بتقول صريح إن المكان، مع إنه معروف بدير الأنبا سمعان، هوية القديس سمعان وصلته بالدير لسه مش معروفة."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/monastery-of-st-simeon",
+            "https://doi.org/10.34780/t951-25bf"
+          ]
+        },
+        {
+          "text": {
+            "en": "The monastery sits inland from the river rather than on it, on top of a sandstone ridge looking over a wadi, and it is walled all the way round with two gates in the enclosure. Inside, the ground falls into two terraces split by a rocky escarpment, which is the shape the whole visit takes.",
+            "ar": "الدير جوه البر مش على النهر، على قمة حرف صخري بيطل على وادي، ومسوّر من كل ناحية وبابين في السور. ومن جوه الأرض بتنزل على مصطبتين بيفصلهم منحدر صخري، وده شكل الزيارة كلها."
+          },
+          "source_urls": [
+            "https://doi.org/10.34780/t951-25bf",
+            "https://egymonuments.gov.eg/en/monuments/monastery-of-st-simeon"
+          ]
+        },
+        {
+          "text": {
+            "en": "The lower terrace holds the church and the caves that were later folded into the monastery, the most important of them the grotto attributed to Anba Hadra. The church is a basilica in plan and partly ruined, and the Ministry singles out the paintings that still cover parts of the walls and ceilings of both the church and the grotto.",
+            "ar": "المصطبة السفلية فيها الكنيسة والكهوف اللي اتضافت للدير بعدين، وأهمها الخلوة المنسوبة للأنبا هدرا. والكنيسة على مخطط بازيليكا وهي متهددة جزئيًا، والوزارة بتشاور على الرسومات اللي لسه مغطية أجزاء من حيطان وسقوف الكنيسة والخلوة الاتنين."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/monastery-of-st-simeon",
+            "http://ejars.sohag-univ.edu.eg/docs/28/Top%20Final/22.pdf"
+          ]
+        },
+        {
+          "text": {
+            "en": "The upper terrace is the working half: a two-storey residential block with communal cells, a refectory, rooms for storing food, oil presses, ovens and a large workshop area that let the monks live without leaving the walls. The German project's building study concentrates on the church and this workshop complex, which is where the monastery's economy shows.",
+            "ar": "المصطبة العلوية هي النص الشغال: مبنى سكني من دورين بخلاوي جماعية، وقاعة طعام، وأوض تخزين، ومعاصر زيت، وأفران، وورشة كبيرة خلّت الرهبان يعيشوا من غير ما يخرجوا بره السور. ودراسة المبنى عند المشروع الألماني مركّزة على الكنيسة ومجمع الورشة ده، وهو المكان اللي بيبان فيه اقتصاد الدير."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/monastery-of-st-simeon",
+            "https://doi.org/10.34780/t951-25bf"
+          ]
+        },
+        {
+          "text": {
+            "en": "The dates are published differently and both are worth carrying. The Ministry records religious activity here from the sixth century to the beginning of the fourteenth, while the project working on the building and the inscriptions puts the complex's beginnings in the seventh to eighth century and follows Coptic, Arabic and Muslim visitors' inscriptions down to the Mamluk period. The Egyptian journal study has monks living here in the twelfth century and the monastery abandoned in the thirteenth.",
+            "ar": "التواريخ منشورة بشكل مختلف، والاتنين يستاهلوا يتقالوا. الوزارة بتسجّل نشاط ديني هنا من القرن السادس لأول القرن الرابع عشر، أما المشروع اللي بيشتغل على المبنى والنقوش فبيحط بداية المجمع في القرن السابع للتامن وبيتابع نقوش الزوار الأقباط والعرب والمسلمين لحد العصر المملوكي. ودراسة المجلة المصرية بتحط رهبان عايشين هنا في القرن الاتناشر والدير متساب في القرن التلاتاشر."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/monastery-of-st-simeon",
+            "https://doi.org/10.34780/t951-25bf",
+            "http://ejars.sohag-univ.edu.eg/docs/28/Top%20Final/22.pdf"
+          ]
+        }
+      ]
+    },
+    "see": {
+      "en": "The visit is a walk up a ridge and then two terraces of rooms, most of them roofless. There is no decoration to see from a path: the paintings are inside the church and the grotto, so the trip is about standing in the rooms the monks used.",
+      "ar": "الزيارة مشوار طلوع على حرف صخري وبعده مصطبتين أوض، معظمها من غير سقف. مفيش زينة تتشاف من الممشى: الرسومات جوه الكنيسة والخلوة، فالمشوار كله عن الوقوف في الأوض اللي استخدمها الرهبان.",
+      "sources": [
+        "https://egymonuments.gov.eg/en/monuments/monastery-of-st-simeon",
+        "http://ejars.sohag-univ.edu.eg/docs/28/Top%20Final/22.pdf",
+        "https://doi.org/10.34780/t951-25bf"
+      ],
+      "source_urls": [
+        "https://egymonuments.gov.eg/en/monuments/monastery-of-st-simeon",
+        "http://ejars.sohag-univ.edu.eg/docs/28/Top%20Final/22.pdf",
+        "https://doi.org/10.34780/t951-25bf"
+      ],
+      "items": [
+        {
+          "text": {
+            "en": "The approach is part of the visit. The monastery is about a kilometre inland from the river, up on the ridge, so it is reached on foot or by a short ride and the last stretch is a climb to the gate in the enclosure wall.",
+            "ar": "الوصول جزء من الزيارة. الدير على بعد حوالي كيلومتر جوه البر من النهر، فوق الحرف، فبيتوصل له مشي أو بمشوار قصير، وآخر حتة طلوع لحد الباب في السور."
+          },
+          "source_urls": [
+            "https://doi.org/10.34780/t951-25bf",
+            "https://egymonuments.gov.eg/en/monuments/monastery-of-st-simeon"
+          ]
+        },
+        {
+          "text": {
+            "en": "The church is the room to give time to. It is a basilica, partly ruined, with paintings still on parts of the walls and ceiling, and the Egyptian journal study treats it as the main element of the whole complex.",
+            "ar": "الكنيسة هي الأوضة اللي تاخد وقتك فيها. هي بازيليكا ومتهدمة جزئيًا، وفيها رسومات لسه على أجزاء من الحيطة والسقف، ودراسة المجلة المصرية بتعتبرها العنصر الرئيسي في المجمع كله."
+          },
+          "source_urls": [
+            "http://ejars.sohag-univ.edu.eg/docs/28/Top%20Final/22.pdf",
+            "https://egymonuments.gov.eg/en/monuments/monastery-of-st-simeon"
+          ]
+        },
+        {
+          "text": {
+            "en": "The upper terrace is where the monastery explains itself: the cells, the refectory, the presses and the ovens are all in one place, and the Ministry reads them as the proof that the community could keep itself alive inside the walls.",
+            "ar": "المصطبة العلوية هي اللي بتشرح الدير: الخلاوي وقاعة الطعام والمعاصر والأفران كلهم في مكان واحد، والوزارة بتقراها دليل على إن الجماعة كانت تقدر تعيش جوه السور."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/monastery-of-st-simeon",
+            "https://doi.org/10.34780/t951-25bf"
+          ]
+        },
+        {
+          "text": {
+            "en": "One day a year the site fills again. A festival is held on 21 December, the twelfth of Kiahk in the Coptic calendar, on the anniversary of Anba Hadra's death, and the Egyptian journal study lists the celebration as part of the monastery's living heritage rather than as a thing of the past.",
+            "ar": "يوم واحد في السنة المكان بيتملي تاني. في احتفال يوم 21 ديسمبر، 12 كياهك في التقويم القبطي، في ذكرى وفاة الأنبا هدرا، ودراسة المجلة المصرية بتحط الاحتفال ده ضمن التراث الحي بتاع الدير مش حاجة من الماضي."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/monastery-of-st-simeon",
+            "http://ejars.sohag-univ.edu.eg/docs/28/Top%20Final/22.pdf"
+          ]
+        }
+      ]
+    },
+    "nearby": {
+      "scope": "regional",
+      "items": [
+        {
+          "text": {
+            "en": "The monastery shares the west bank with the tombs of Qubbet el-Hawa and the Tombs of the Nobles, and the crossing from Aswan or from Elephantine is the same one, so the three are usually taken together. The Nubian Museum on the east bank is the place to put the Christian and Nubian centuries in order afterwards.",
+            "ar": "الدير بيشارك الضفة الغربية مع مقابر قبة الهوا ومقابر النبلاء، والعدية من أسوان أو من إلفنتين هي نفسها، فالتلاتة بيتاخدوا مع بعض عادة. ومتحف النوبة على الضفة الشرقية هو المكان اللي ترتب فيه القرون المسيحية والنوبية بعد كده."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/monastery-of-st-simeon",
+            "https://doi.org/10.34780/t951-25bf"
+          ]
+        }
+      ]
+    },
+    "wear": [
+      {
+        "text": {
+          "en": "For outdoor visits, bring sun protection and comfortable shoes. Cover arms and legs when required at religious sites.",
+          "ar": "للزيارات الخارجية خد معاك حماية من الشمس وجزمة مريحة، وغطّي الذراعين والرجلين لما المكان الديني يطلب كده."
+        },
+        "source_urls": [
+          "https://www.experienceegypt.eg/en/usefulinfo"
+        ]
+      }
+    ],
+    "weather": {
+      "en": "Choose the cooler months for temple visits. The station normals here describe the region around Aswan, which is the same climate band as New Kalabsha.",
+      "ar": "اختار الشهور الأبرد لزيارة المعابد. متوسطات المحطة هنا بتوصف المنطقة حوالين أسوان، وهي نفس النطاق المناخي بتاع كلابشة الجديدة.",
+      "station_note": {
+        "ar": "متوسطات محطة Asswan للمنطقة، مش قياس في المكان أو توقعات اليوم.",
+        "en": "Regional Asswan station normals, not on-site measurements or today’s forecast."
+      },
+      "period": "1991-2020",
+      "months": [
+        {
+          "month": 1,
+          "precipitation_mm": 0.1,
+          "high_c": 23.24,
+          "low_c": 9.98,
+          "mean_c": 16.32
+        },
+        {
+          "month": 2,
+          "precipitation_mm": 0.02,
+          "high_c": 25.86,
+          "low_c": 11.7,
+          "mean_c": 18.61
+        },
+        {
+          "month": 3,
+          "precipitation_mm": 0.59,
+          "high_c": 30.26,
+          "low_c": 15.47,
+          "mean_c": 22.87
+        },
+        {
+          "month": 4,
+          "precipitation_mm": 0.32,
+          "high_c": 35.49,
+          "low_c": 20.09,
+          "mean_c": 27.95
+        },
+        {
+          "month": 5,
+          "precipitation_mm": 0.1,
+          "high_c": 39.46,
+          "low_c": 24.57,
+          "mean_c": 32.24
+        },
+        {
+          "month": 6,
+          "precipitation_mm": 0,
+          "high_c": 41.61,
+          "low_c": 26.73,
+          "mean_c": 34.39
+        },
+        {
+          "month": 7,
+          "precipitation_mm": 0,
+          "high_c": 41.91,
+          "low_c": 27.76,
+          "mean_c": 35.07
+        },
+        {
+          "month": 8,
+          "precipitation_mm": 0,
+          "high_c": 41.92,
+          "low_c": 27.93,
+          "mean_c": 34.98
+        },
+        {
+          "month": 9,
+          "precipitation_mm": 0.13,
+          "high_c": 39.97,
+          "low_c": 25.49,
+          "mean_c": 32.69
+        },
+        {
+          "month": 10,
+          "precipitation_mm": 0.72,
+          "high_c": 36.39,
+          "low_c": 22.31,
+          "mean_c": 29.16
+        },
+        {
+          "month": 11,
+          "precipitation_mm": 0,
+          "high_c": 29.77,
+          "low_c": 16.2,
+          "mean_c": 22.7
+        },
+        {
+          "month": 12,
+          "precipitation_mm": 0.05,
+          "high_c": 24.47,
+          "low_c": 11.35,
+          "mean_c": 17.55
+        }
+      ]
+    },
+    "eat": [
+      {
+        "name": {
+          "en": "Hibiscus tea",
+          "ar": "كركديه"
+        },
+        "source_urls": [
+          "https://www.experienceegypt.eg/en/home/culture",
+          "https://www.experienceegypt.eg/en/usefulinfo"
+        ]
+      }
+    ],
+    "eat_note": {
+      "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate.",
+      "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة."
+    },
+    "sources_verified": true,
+    "reviewedAt": "2026-12-27",
+    "map": {
+      "lat": 24.094444,
+      "lon": 32.87625,
+      "source": "https://commons.wikimedia.org/wiki/File:Assuan_Simeonskloster_04.jpg"
+    },
+    "sourceLabels": {
+      "https://egymonuments.gov.eg/en/monuments/monastery-of-st-simeon": "Ministry of Tourism and Antiquities, The Monastery of Anba Simeon in Aswan",
+      "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7_%D8%B3%D9%85%D8%B9%D8%A7%D9%86_%D8%A8%D8%A3%D8%B3%D9%88%D8%A7%D9%86": "دير الأنبا سمعان بأسوان، ويكيبيديا العربية",
+      "https://doi.org/10.34780/t951-25bf": "Ralph Bodenstein, Deir Anba Hadra building and epigraphy project, e-Forschungsberichte des DAI 2019",
+      "http://ejars.sohag-univ.edu.eg/docs/28/Top%20Final/22.pdf": "Tadros, Abdallah and Missak, The Monastery of St. Hedra in Aswan, EJARS 14 (2024)",
+      "https://commons.wikimedia.org/wiki/File:Assuan_Simeonskloster_04.jpg": "Wikimedia Commons, Assuan Simeonskloster 04 (site coordinates)"
+    }
   }
 }

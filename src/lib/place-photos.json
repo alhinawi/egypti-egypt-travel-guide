@@ -1952,5 +1952,17 @@
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "changes": "resized, converted to WebP; cropped to the terrace of tomb facades and the steps below them, cutting the sand at the bottom of the frame"
+  },
+  "st-simeon": {
+    "file": "st-simeon",
+    "alt": {
+      "en": "The walls, dome and upper buildings of the Monastery of Saint Simeon at Aswan, with the desert ridge behind them.",
+      "ar": "سور دير الأنبا سمعان في أسوان وقبته ومبانيه العلوية، وحرف الصحرا وراهم."
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:The_Monastery_of_St._Simeon,_Aswan,_Egypt.jpg",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "resized, converted to WebP; cropped to the walls and the ridge, cutting the sky above and the rubble in the foreground"
   }
 }

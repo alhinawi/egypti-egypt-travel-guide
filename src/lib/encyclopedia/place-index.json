@@ -1938,6 +1938,18 @@
       "https://en.wikipedia.org/wiki/Qubbet_el-Hawa"
     ]
   },
+  "st-simeon": {
+    "governorate": "aswan",
+    "vibes": [
+      "historic"
+    ],
+    "eras": [],
+    "classification": "editorial",
+    "source_basis": [
+      "https://egymonuments.gov.eg/en/monuments/monastery-of-st-simeon",
+      "https://doi.org/10.34780/t951-25bf"
+    ]
+  },
   "amada": {
     "governorate": "aswan",
     "vibes": [
