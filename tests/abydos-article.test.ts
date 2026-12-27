@@ -14,6 +14,16 @@ test('Abydos history layers run from the first dynasty to the 2021 brewery',()=>
   assert.ok(a.history.ar.length>600,'Arabic history lead is thin');
 });
 
+test('every Abydos history and see item carries a publisher outside Wikipedia',()=>{
+  for(const k of['history','see']){
+    for(const i of a[k].items){
+      const fams=new Set(i.source_urls.map((u:string)=>new URL(u).hostname.replace(/^www\./,'')));
+      const outside=[...fams].filter(f=>!/wikipedia\.org$/.test(f as string));
+      assert.ok(outside.length>0||typeof i.singleSource==='string',k+' item on Wikipedia alone: '+i.text.en.slice(0,40));
+    }
+  }
+});
+
 test('every Abydos history and see item is bilingual and sourced to https',()=>{
   for(const k of['history','see']){
     for(const i of a[k].items){
@@ -74,5 +84,6 @@ test('the atlas and the Sohag profile carry the Abydos lead in both languages',(
 });
 
 test('Abydos reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-09');
+  assert.equal(a.reviewedAt,'2026-12-27');
+  assert.equal(a.sources_verified,true);
 });
