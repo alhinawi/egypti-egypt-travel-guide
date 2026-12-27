@@ -2453,5 +2453,21 @@
     "url": "https://commons.wikimedia.org/wiki/File:Temple_Edfou_Egypte.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Temple_Edfou_Egypte.jpg",
     "checkedAt": "2026-12-26"
+  },
+  {
+    "placeId": "esna",
+    "provider": "Wikimedia Commons",
+    "kind": "archive",
+    "title": {
+      "ar": "أرشيف: قاعة الأعمدة",
+      "en": "Archive: the hypostyle hall"
+    },
+    "scope": {
+      "ar": "صورة أرشيفية واحدة لقاعة الأعمدة، مش جولة مصورة للمعبد ومش بديل عن زيارة الموقع.",
+      "en": "A single archival photograph of the hypostyle hall. It is not a walkthrough of the temple and not a substitute for the visit."
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Esna_31.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Esna_31.jpg",
+    "checkedAt": "2026-12-27"
   }
 ]
