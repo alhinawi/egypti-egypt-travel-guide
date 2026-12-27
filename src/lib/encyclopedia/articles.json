@@ -8261,8 +8261,8 @@
         },
         {
           "text": {
-            "en": "The island's most surprising archive is a Jewish one. The English reference records Aramaic papyri and ostraca found on Elephantine between 1893 and 1910, documenting a mercenary community with its own temple to Yahweh that coexisted and conflicted with local Egyptian religion and was destroyed in 410 BC, and notes that the finds are split between Berlin, Brooklyn, Cairo, London, Munich and Paris, with the largest collection in Berlin. The ministry's page points visitors to the museum on the island, where the finds of the German mission working there are displayed.",
-            "ar": "أغرب أرشيف على الجزيرة أرشيف يهودي. المرجع الإنجليزي بيسجل برديات وشقفات آرامية اتلقت على إلفنتين بين 1893 و1910، وبتوثق مجتمع مرتزقة عنده معبد لربه يهوه عاش جنب الديانة المصرية المحلية واتخانق معاها واتدمر سنة 410 قبل الميلاد، وبيذكر إن المكتشفات متقسمة بين برلين وبروكلين والقاهرة ولندن وميونخ وباريس، وأكبر مجموعة في برلين. وصفحة الوزارة بتوجه الزائر للمتحف اللي على الجزيرة، حيث معروض نتايج البعثة الألمانية اللي بتشتغل هناك."
+            "en": "The island's most surprising archive is a Jewish one. The English reference records Aramaic papyri and ostraca found on Elephantine in the years around 1900, documenting a mercenary community with its own temple to Yahweh that coexisted and conflicted with local Egyptian religion and was later destroyed, and notes that the finds are split between Berlin, Brooklyn, Cairo, London, Munich and Paris, with the largest collection in Berlin. The ministry's page points visitors to the museum on the island, where the finds of the German mission working there are displayed.",
+            "ar": "أغرب أرشيف على الجزيرة أرشيف يهودي. المرجع الإنجليزي بيسجل برديات وشقفات آرامية اتلقت على إلفنتين في السنين اللي حوالين 1900، وبتوثق مجتمع مرتزقة عنده معبد لربه يهوه عاش جنب الديانة المصرية المحلية واتخانق معاها واتدمر بعد كده، وبيذكر إن المكتشفات متقسمة بين برلين وبروكلين والقاهرة ولندن وميونخ وباريس، وأكبر مجموعة في برلين. وصفحة الوزارة بتوجه الزائر للمتحف اللي على الجزيرة، حيث معروض نتايج البعثة الألمانية اللي بتشتغل هناك."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Elephantine",
@@ -8356,7 +8356,8 @@
       "lon": 32.89,
       "source": "https://en.wikipedia.org/wiki/Elephantine"
     },
-    "sources_verified": true
+    "sources_verified": true,
+    "numberAudit": "2026-12-27"
   },
   "kom-ombo-temple": {
     "see": {
