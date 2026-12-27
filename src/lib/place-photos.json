@@ -1976,5 +1976,17 @@
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "changes": "resized, converted to WebP; cropped to the domes and the graves below them, cutting the empty sky above"
+  },
+  "valley-of-the-queens": {
+    "file": "valley-of-the-queens",
+    "alt": {
+      "en": "The mouth of the Valley of the Queens at Luxor, with the limestone cliffs above and the path into the wadi below.",
+      "ar": "فم وادي الملكات في الأقصر، والجروف الجيرية فوقه والممشى اللي داخل الوادي تحت."
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Tal_der_K%C3%B6niginnen_01.JPG",
+    "author": "Olaf Tausch",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "changes": "resized, converted to WebP; cropped to the mouth of the wadi and the cliffs, cutting the sky above and the visitors at the bottom edge"
   }
 }

@@ -851,6 +851,22 @@
     "checkedAt": "2026-11-18"
   },
   {
+    "placeId": "valley-of-the-queens",
+    "provider": "Wikimedia Commons",
+    "kind": "archive",
+    "title": {
+      "ar": "أرشيف: فم الوادي",
+      "en": "Archive: the mouth of the wadi"
+    },
+    "scope": {
+      "ar": "صورة أرشيفية واحدة لفم الوادي والجرفين حواليه. مش جولة مصورة للمقابر ومش بديل عن الزيارة.",
+      "en": "A single archival photograph of the mouth of the wadi and the cliffs on either side. It is not a walkthrough of the tombs and not a substitute for the visit."
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Tal_der_K%C3%B6niginnen_2016-03-22a.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tal_der_K%C3%B6niginnen_2016-03-22a.jpg",
+    "checkedAt": "2026-12-27"
+  },
+  {
     "placeId": "hatshepsut",
     "provider": "Mused · Spacery",
     "kind": "panorama",
