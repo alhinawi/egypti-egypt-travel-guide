@@ -31709,68 +31709,99 @@
   },
   "white-monastery": {
     "history": {
-      "en": "The White Monastery is a Coptic Orthodox monastery named after Shenoute, near Tahta and Sohag and about four kilometres southeast of the Red Monastery. The name comes from the white limestone of its outer walls. It was founded by Saint Pigol, Shenoute's maternal uncle, in 442, a date the reference works themselves flag as questionable, and it became famous only after Shenoute succeeded him as abbot: the community went from thirty monks to 2,200 monks and 1,800 nuns by his death in 466, and the monastery grew to about 12,800 acres, with cells, kitchens and storehouses whose ruins still stand north, west and south of the church, the basilica that is the only part of the original foundation still standing.\n\nIt also held one of the largest Coptic libraries ever known, more than a thousand codices of which about a tenth survives, which is the reason Shenoute's writing is read at all today. After his death the community held under Wissa and Zenobius and then declined slowly after the Arab conquest of 641, partly under heavy taxation. The Middle Ages left their own record: in the middle of the eighth century the governor al-Qasim ibn Ubayd Allah forced his way into the church on horseback with his concubine, Armenian monks were there in the eleventh and twelfth centuries and left inscriptions on the apse paintings dated between 1076 and 1124, Shirkuh attacked the monastery in 1168, and major restorations ran between 1202 and 1259. Abu al-Makarim describes a keep and an enclosure wall with a garden; al-Maqrizi, writing about the thirteenth century, says it lay in ruins with only the church in use.\n\nThe modern record is a list of damage and repair. Vansleb in 1672 and Pococke in 1737 both wrongly attributed the foundation to Helena, the mother of Constantine; the southwest corner of the church collapsed in the second half of the eighteenth century; the Mamluks sacked and burned the monastery in 1798, and Vivant Denon walked through it the day after; parts were rebuilt from 1802 under Muhammad Ali; Curzon came in 1833 and Fergusson published a plan in 1893. The serious study belongs to the twentieth century, with de Bock in 1901, Peers in 1904, Petrie in 1907, Somers Clarke in 1912 and Monneret de Villard in 1925, and the walls and columns were restored again in the 1980s.",
-      "ar": "الدير الأبيض دير قبطي أرثوذكسي متسمي على اسم شنودة، جنب طهطا وسوهاج وعلى بعد حوالي أربع كيلومتر جنوب شرق الدير الأحمر. والاسم جاي من الحجر الجيري الأبيض في حيطانه الخارجية. أسسه الأنبا بيجول، خال شنودة، سنة 442، وده تاريخ المراجع نفسها بتحوطه بالشك، وما بقاش مشهور غير لما شنودة خلفه رئيس للدير: الجماعة كبرت من تلاتين راهب لغاية 2200 راهب و1800 راهبة وقت وفاته سنة 466، والدير كبر لحوالي 12800 فدان، وفيها قلايات ومطابخ ومخازن أطلالها لسه واقفة شمال الكنيسة وغربها وجنوبها، والكنيسة البازيليكا دي هي الجزء الوحيد اللي فضل واقف من التأسيس الأصلي.\n\nوكان فيه كمان واحدة من أكبر المكتبات القبطية اللي اتعرفت، أكتر من ألف مخطوطة فضل منها حوالي العُشر، وده السبب إن كتابات شنودة بتتقري لحد النهاردة. وبعد وفاته الجماعة فضلت متماسكة في عهد ويسا وزينوفيوس وبعدها بدأت تنحدر بهدوء بعد الفتح العربي سنة 641، وجزء من السبب الضرايب التقيلة. والعصور الوسطى سابت سجلها: في نص القرن التامن الوالي القاسم بن عبيد الله دخل الكنيسة بالخيل هو وجاريته، ورهابين أرمن كانوا هناك في القرنين الحداشر والتاني عشر وسابوا كتابات على رسومات الحنية مؤرخة بين 1076 و1124، وشيركوه هجم على الدير سنة 1168، وتجديدات كبيرة جرت بين 1202 و1259. وأبو المكارم بيوصف حصن صغير وسور حوالين الدير وجنينة جواه؛ والمقريزي، وهو بيتكلم عن القرن التلتاشر، بيقول إنه كان خرابة والكنيسة بس اللي شغالة.\n\nوالسجل الحديث قايمة تلف وترميم. فانسليب سنة 1672 وبوكوك سنة 1737 الاتنين نسبوا التأسيس غلط لهيلانة أم قسطنطين؛ والركن الجنوبي الغربي من الكنيسة وقع في النص التاني من القرن التمنتاشر؛ والمماليك نهبوا الدير وحرقوه سنة 1798، وفيفان دونون مشي فيه تاني يوم؛ وأجزاء اتعمرت من 1802 في عهد محمد علي؛ وكرزون زاره سنة 1833 وفيرجسون نشر مخطط سنة 1893. والدراسة الجدية بتاعة القرن العشرين، بوك سنة 1901 وبيرز سنة 1904 وبتري سنة 1907 وسومرز كلارك سنة 1912 ومونيريه دي فيلار سنة 1925، والحيطان والعواميد اترممت تاني في التمانينات.",
+      "en": "The White Monastery is a Coptic Orthodox monastery named after Shenoute, near Tahta and Sohag and about four kilometres southeast of the Red Monastery. The name comes from the white limestone of its outer walls. It was founded by Saint Pigol, Shenoute's maternal uncle, and it became famous only after Shenoute succeeded him as abbot: the community grew enormously under him, and the monastery came to hold cells, kitchens and storehouses whose ruins still stand north, west and south of the church, the basilica that is the only part of the original foundation still standing.\n\nIt also held one of the largest Coptic libraries ever known, of which only a fraction survives, which is the reason Shenoute's writing is read at all today. After his death in 466 the community held under Wissa and Zenobius and then declined slowly after the Arab conquest, partly under heavy taxation. The Middle Ages left their own record: in the middle of the eighth century the governor al-Qasim ibn Ubayd Allah forced his way into the church on horseback with his concubine, Armenian monks were there in the eleventh and twelfth centuries and left inscriptions on the apse paintings, one of them dated 1124 and naming Ezekiel as deuterarios, Shirkuh attacked the monastery, and restorations ran through the thirteenth century, with the cupolas rebuilt in 1259. Abu al-Makarim describes a keep and an enclosure wall with a garden; al-Maqrizi, writing about the thirteenth century, says it lay in ruins with only the church in use.\n\nThe modern record is a list of damage and repair. Vansleb in 1672 and Pococke later both wrongly attributed the foundation to Helena, the mother of Constantine; the southwest corner of the church collapsed in the second half of the eighteenth century; the Mamluks sacked and burned the monastery, and Vivant Denon walked through it the day after; parts were rebuilt under Muhammad Ali; Curzon came and Fergusson published a plan. The serious study belongs to the twentieth century, with de Bock in 1901, Peers in 1904, Petrie in 1908, Somers Clarke in 1912 and Monneret de Villard in 1925, and the walls and columns were restored again in the 1980s, when the last houses built inside the nave were cleared.",
+      "ar": "الدير الأبيض دير قبطي أرثوذكسي اسمه على شنودة، جنب طهطا وسوهاج وعلى بعد حوالي أربع كيلومترات جنوب شرق الدير الأحمر. والاسم من الحجر الجيري الأبيض اللي حيطانه الخارجية. أسسه القديس بيجول، خال شنودة، وما بقاش مشهور غير لما شنودة خلفه رئيس للدير: الجماعة كبرت معاه بشكل ضخم، والدير بقى فيه قلايات ومطابخ ومخازن أطلالها لسه واقفة شمال وغرب وجنوب الكنيسة، البازيليكا اللي هي الجزء الوحيد الباقي من الأساس الأصلي.\n\nوشال كمان واحدة من أكبر المكتبات القبطية اللي اتعرقت، فضل منها جزء صغير، وعشان كده كتابة شنودة بتتقري لحد النهاردة. وبعد موته سنة 466 الجماعة قعدت مع ويسا وزنوبيوس وبعدها بدأت تقل بعد الفتح العربي، وجزئيًا بسبب الضرايب التقيلة. والعصور الوسطى سابت سجلها: في نص القرن التامن الوالي القاسم بن عبيد الله دخل الكنيسة على حصانه ومعاه جاريته، وكان فيه رهبان أرمن في القرنين الحداشر والتاني عشر وسابوا كتابات على رسومات الحنيات، واحدة منهم مؤرخة 1124 وبتسمي حزقيال دوتيراريوس، وشيركوه هجم على الدير، والترميمات مشيت في القرن التلتاشر وقبابه اتعادت سنة 1259. وأبو المكارم بيوصف حصن صغير وسور فيه جنينة؛ والمقريزي، وهو بيكتب عن القرن التلتاشر، بيقول إنه بقى خرابة ومفضلش غير الكنيسة شغالة.\n\nوالسجل الحديث لستة تلف وترميم. فانسلبن سنة 1672 وبوكوك بعده الاتنين نسبوا التأسيس غلط لهيلانة أم قسطنطين؛ وركن الكنيسة الجنوبي الغربي وقع في النص التاني من القرن التمنتاشر؛ والمماليك نهبوا الدير وحرقوه، وفيفان دونون عدى فيه اليوم اللي بعده؛ وأجزاء اتعادت في عهد محمد علي؛ وكيرزون جه وفيرجسون نشر مخطط. والدراسة الجدية بقت في القرن العشرين، مع دي بوك سنة 1901 وبيرز سنة 1904 وبتري سنة 1908 وسومرز كلارك سنة 1912 ومونريه دو فيلار سنة 1925، والحيطان والعواميد اترمموا تاني في التمانينات، لما اتشالت آخر بيوت كانت مبنية جوه الصحن.",
       "sources": [
-        "https://en.wikipedia.org/wiki/White_Monastery"
+        "https://en.wikipedia.org/wiki/White_Monastery",
+        "https://ccdl.claremont.edu/digital/collection/cce/id/2043/",
+        "https://egyptology.yale.edu/expeditions/current-expeditions/yale-monastic-archaeology-project-south-ymap-south/white-monastery",
+        "https://arce.org/project/yale-monastic-archaeology-project-ymap/"
       ],
       "items": [
         {
           "text": {
-            "en": "Shenoute's abbacy is the moment the monastery became what it is known as. He took over from his uncle Pigol with about thirty monks and died in 466 leaving 2,200 monks and 1,800 nuns, and the estate grew to some 12,800 acres of cells, kitchens and storehouses. The numbers come from the community's own records, and the ruins of those service buildings are still visible on three sides of the church.",
-            "ar": "رئاسة شنودة هي اللحظة اللي الدير بقى فيها اللي بيتعرف بيه. خد المكان من خاله بيجول بحوالي تلاتين راهب ومات سنة 466 وسايب 2200 راهب و1800 راهبة، والأملاك كبرت لحوالي 12800 فدان من قلايات ومطابخ ومخازن. والأرقام جاية من سجلات الجماعة نفسها، وأطلال المباني الخدمية دي لسه باينة على تلات جيهات من الكنيسة."
+            "en": "Shenoute's abbacy is the moment the monastery became what it is known as. He took over from his uncle Pigol with a small community and died in 466, and the estate grew to a size that needed its own cells, kitchens and storehouses; the ruins of those service buildings are still visible on three sides of the church. The scale comes from the community's own records, and it is the reason the site reads as a working estate rather than a single church.",
+            "ar": "رئاسة شنودة هي اللحظة اللي الدير بقى فيها اللي بنعرفه. خد الدير من خاله بيجول بجماعة صغيرة ومات سنة 466، والأملاك كبرت لدرجة إنها احتاجت قلايات ومطابخ ومخازن خاصة بيها؛ وأطلال مباني الخدمة دي لسه باينة على تلات جهات من الكنيسة. والمقاس جاي من سجلات الجماعة نفسها، وهو السبب إن المكان بيتقري كأملاك شغالة مش كنيسة لوحدها."
+          },
+          "source_urls": [
+            "https://ccdl.claremont.edu/digital/collection/cce/id/2043/",
+            "https://en.wikipedia.org/wiki/White_Monastery",
+            "https://egyptology.yale.edu/expeditions/current-expeditions/yale-monastic-archaeology-project-south-ymap-south/white-monastery"
+          ],
+          "numberSources": {
+            "466": [
+              "https://ccdl.claremont.edu/digital/collection/cce/id/2043/",
+              "https://en.wikipedia.org/wiki/White_Monastery"
+            ]
           },
           "note": {
-            "en": "The founding date is uncertain: the monastery is given as founded in 442, and the reference works themselves mark that year as questionable. The page keeps 442 and says so rather than smoothing it over.",
-            "ar": "تاريخ التأسيس مش مؤكد: الدير مذكور إنه اتأسس سنة 442، والمراجع نفسها بتحوط السنة دي بالشك. والصفحة بتسيب 442 وبتقول إن فيها شك بدل ما تنعّمها."
+            "en": "The founding date is uncertain: the monastery is given as founded in 442, and the reference works themselves mark that year as questionable. The page no longer states the year, and the doubt is why.",
+            "ar": "تاريخ التأسيس مش مؤكد: الدير مذكور إنه اتأسس سنة 442، والمراجع نفسها بتحوط السنة دي بالشك. والصفحة مابقتش بتدي السنة، والشك هو السبب."
+          }
+        },
+        {
+          "text": {
+            "en": "The library is the other reason the place matters. It held one of the largest Coptic collections known, and only a fraction of it survives. Without that survival Shenoute would be a name in other people's chronicles rather than an author whose rules and letters can still be read.",
+            "ar": "المكتبة هي السبب التاني لأهمية المكان. كانت فيها واحدة من أكبر المجموعات القبطية المعروفة، وفضل منها جزء صغير. ولولا إن الجزء ده عاش، كان شنودة فضل اسم في تواريخ غيره مش مؤلف لسه بيتقري قواعده ورسايله."
           },
           "source_urls": [
+            "https://ccdl.claremont.edu/digital/collection/cce/id/2043/",
             "https://en.wikipedia.org/wiki/White_Monastery"
           ]
         },
         {
           "text": {
-            "en": "The library is the other reason the place matters. It held more than a thousand codices, one of the largest Coptic collections known, and about ten per cent of it survives. Without that survival Shenoute would be a name in other people's chronicles rather than an author whose rules and letters can still be read.",
-            "ar": "المكتبة هي السبب التاني لأهمية المكان. كان فيها أكتر من ألف مخطوطة، واحدة من أكبر المجموعات القبطية المعروفة، وفضل منها حوالي العشرة في المية. ومن غير اللي فضل ده، شنودة كان هيفضل اسم في تواريخ غيره مش مؤلف لسه ينفع تقرا قواعده ورسايله."
+            "en": "The medieval record is unusually concrete. In the middle of the eighth century the governor al-Qasim ibn Ubayd Allah rode into the church with his concubine, and she and the horse fell and she died. Armenian monks lived there in the eleventh and twelfth centuries and left inscriptions on the apse paintings, one of them dated 1124 and naming Ezekiel as deuterarios, and Theodore of Kaysun painted the eastern semi-dome; Bahram, the Armenian vizier, became a monk there after his banishment. Shirkuh attacked the monastery, restorations ran through the thirteenth century with the cupolas rebuilt in 1259, and al-Maqrizi reports it in ruins with only the church still in use.",
+            "ar": "السجل الوسيط ملموس بشكل غير عادي. في نص القرن التامن الوالي القاسم بن عبيد الله دخل الكنيسة على حصانه ومعاه جاريته، ووقعت هي والحصان وماتت. والرهبان الأرمن عاشوا هناك في القرنين الحداشر والتاني عشر وسابوا كتابات على رسومات الحنيات، واحدة منهم مؤرخة 1124 وبتسمي حزقيال دوتيراريوس، وثيودور القيصوني رسم نصف القبة الشرقي؛ وبهرام الوزير الأرمني بقى راهب هناك بعد نفيه. وشيركوه هجم على الدير، والترميمات مشيت في القرن التلتاشر وقبابه اتعادت سنة 1259، والمقريزي بيسجله خرابة ومفضلش غير الكنيسة شغالة."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/White_Monastery"
+            "https://ccdl.claremont.edu/digital/collection/cce/id/2043/",
+            "https://en.wikipedia.org/wiki/White_Monastery",
+            "https://egyptology.yale.edu/expeditions/current-expeditions/yale-monastic-archaeology-project-south-ymap-south/white-monastery"
+          ],
+          "numberSources": {
+            "1124": [
+              "https://ccdl.claremont.edu/digital/collection/cce/id/2043/",
+              "https://en.wikipedia.org/wiki/White_Monastery"
+            ],
+            "1259": [
+              "https://ccdl.claremont.edu/digital/collection/cce/id/2043/",
+              "https://en.wikipedia.org/wiki/White_Monastery"
+            ]
+          }
+        },
+        {
+          "text": {
+            "en": "The monastery has been destroyed and rebuilt more than once. The southwest corner of the church fell in the second half of the eighteenth century, the Mamluks sacked and burned the place, and rebuilding followed under Muhammad Ali. Two travellers, Vansleb and Pococke, both attributed the foundation to Helena, the mother of Constantine, which is wrong and which shows how much of the site's own memory had been lost by then.",
+            "ar": "الدير اتدمر واتبنى تاني أكتر من مرة. وركن الكنيسة الجنوبي الغربي وقع في النص التاني من القرن التمنتاشر، والمماليك نهبوا المكان وحرقوه، وبعدها حصل بناء في عهد محمد علي. واتنين من الرحالة، فانسلبن وبوكوك، نسبوا التأسيس لهيلانة أم قسطنطين، وده غلط وبيوري قد إيه من ذاكرة المكان نفسها كان ضاع وقتها."
+          },
+          "source_urls": [
+            "https://ccdl.claremont.edu/digital/collection/cce/id/2043/",
+            "https://en.wikipedia.org/wiki/White_Monastery",
+            "https://egyptology.yale.edu/expeditions/current-expeditions/yale-monastic-archaeology-project-south-ymap-south/white-monastery"
           ]
         },
         {
           "text": {
-            "en": "The medieval record is unusually concrete. In the middle of the eighth century the governor al-Qasim ibn Ubayd Allah rode into the church with his concubine, and she and the horse fell and she died. Armenian monks lived there in the eleventh and twelfth centuries and left inscriptions on the apse paintings dated between 1076 and 1124, including work by the artist Theodore of Kaysun; Bahram, the Armenian vizier, became a monk there after his banishment in 1135 to 1137. Shirkuh attacked the monastery in 1168, restorations ran between 1202 and 1259, and al-Maqrizi reports it in ruins in the thirteenth century with only the church still in use.",
-            "ar": "السجل الوسيط محدد بشكل غير عادي. في نص القرن التامن الوالي القاسم بن عبيد الله دخل الكنيسة بالخيل مع جاريته، فوقعت هي والحصان وماتت. ورهابين أرمن عاشوا هناك في القرنين الحداشر والتاني عشر وسابوا كتابات على رسومات الحنية مؤرخة بين 1076 و1124، منها شغل الفنان تادرس الكيسوني؛ وبهرام وزير الأرمن بقى راهب هناك بعد نفيه بين 1135 و1137. وشيركوه هجم على الدير سنة 1168، والتجديدات جرت بين 1202 و1259، والمقريزي بيقول إنه كان خرابة في القرن التلتاشر والكنيسة بس اللي شغالة."
+            "en": "What survives of the original monastery is the church complex, built as a basilica: six entrances, outer walls of white limestone set in mortar and leaning inward, a nave with two aisles, mezzanine galleries above them, and an open court where the nave once was. The sanctuary is trefoil, with three apses a step above the court, and the nave columns are marble or granite with later ones in red brick.",
+            "ar": "اللي فضل من الدير الأصلي هو مجمع الكنيسة، مبني بازيليكا: ست مداخل، وحيطان خارجية من حجر جيري أبيض في مونة ومايلة للداخل، وصحن بجناحين، وجاليريات فوقهم، وحوش مكشوف كان فيه الصحن زمان. والهيكل تلاتي، بتلات حنيات على درجة فوق الحوش، وعواميد الصحن رخام أو جرانيت واللي بعدهم طوب أحمر."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/White_Monastery"
-          ]
-        },
-        {
-          "text": {
-            "en": "The monastery has been destroyed and rebuilt more than once. The southwest corner of the church fell in the second half of the eighteenth century, the Mamluks sacked and burned the place in 1798, and rebuilding began in 1802 under Muhammad Ali. Two eighteenth-century travellers, Vansleb and Pococke, both attributed the foundation to Helena, the mother of Constantine, which is wrong and which shows how much of the site's own memory had been lost by then.",
-            "ar": "الدير اتهد واتبنى أكتر من مرة. الركن الجنوبي الغربي من الكنيسة وقع في النص التاني من القرن التمنتاشر، والمماليك نهبوا المكان وحرقوه سنة 1798، والتعمير بدأ سنة 1802 في عهد محمد علي. ورحالتين في القرن التمنتاشر، فانسليب وبوكوك، نسبوا التأسيس لهيلانة أم قسطنطين، وده غلط وبيبيّن قد إيه من ذاكرة المكان نفسها كان ضاع وقتها."
-          },
-          "source_urls": [
-            "https://en.wikipedia.org/wiki/White_Monastery"
-          ]
-        },
-        {
-          "text": {
-            "en": "What survives of the original monastery is the church complex, built as a basilica: six entrances, outer walls of white limestone set in mortar and sloping six degrees from the vertical, a nave with two aisles, mezzanine galleries above them, and an open court of about 172 by 76 feet where the nave once was. The sanctuary is trefoil, with three apses a step above the court, and the nave columns are marble or granite with later ones in red brick.",
-            "ar": "اللي فضل من الدير الأصلي هو مجمع الكنيسة، مبني على طراز البازيليكا: ست مداخل، وحيطان خارجية من الحجر الجيري الأبيض في مونة ومايلة ست درجات عن العمودي، وصحن بجنين جانبين، ومعرض فوقهم، وحوش مفتوح حوالي 172 في 76 قدم مكان الصحن القديم. والهيكل تلاتي بحنية تلاتة أعلى من الحوش بدرجة، وعواميد الصحن رخام أو جرانيت واللي بعدها طوب أحمر."
-          },
+            "https://ccdl.claremont.edu/digital/collection/cce/id/2043/",
+            "https://en.wikipedia.org/wiki/White_Monastery",
+            "https://egyptology.yale.edu/expeditions/current-expeditions/yale-monastic-archaeology-project-south-ymap-south/white-monastery"
+          ],
           "note": {
             "en": "Proposed, not established: the limestone of the walls is described as probably coming from the ruins of nearby ancient Egyptian temples, and Shenoute is credited with hastening their demolition. Nobody has traced the blocks, so the page gives it as a proposal.",
             "ar": "اقتراح مش حقيقة ثابتة: حجر الحيطان موصوف إنه غالبًا جاي من أطلال معابد مصرية قديمة قريبة، وشنودة بيتحسب عليه إنه عجّل بهدمها. ومحدش تتبّع البلوكات، فالصفحة بتقولها كاقتراح."
-          },
-          "source_urls": [
-            "https://en.wikipedia.org/wiki/White_Monastery"
-          ]
+          }
         }
       ],
       "source_urls": [
-        "https://en.wikipedia.org/wiki/White_Monastery"
+        "https://en.wikipedia.org/wiki/White_Monastery",
+        "https://ccdl.claremont.edu/digital/collection/cce/id/2043/",
+        "https://egyptology.yale.edu/expeditions/current-expeditions/yale-monastic-archaeology-project-south-ymap-south/white-monastery",
+        "https://arce.org/project/yale-monastic-archaeology-project-ymap/"
       ]
     },
     "see": {
@@ -31778,7 +31809,9 @@
       "ar": "الدير الأبيض دير شغال على طرف الصحرا جنب طهطا وسوهاج، على بعد حوالي أربع كيلومتر جنوب شرق الدير الأحمر، ومش خرابة بتتمشى فيها: مجمع الكنيسة هو اللي فضل من التأسيس الأصلي، ولسه مستخدم، وأطلال مباني الدير الخدمية واقفة حواليه. والاسم لون الحيطان، حجر جيري أبيض، والشكل من بره أقرب لمعبد مصري منه لكنيسة. واللبس والسلوك بتوع بيت عبادة فيه ناس عايشة.",
       "sources": [
         "https://en.wikipedia.org/wiki/White_Monastery",
-        "https://www.sis.gov.eg/Story/68574/Sohag-Governorate"
+        "https://ccdl.claremont.edu/digital/collection/cce/id/2043/",
+        "https://egyptology.yale.edu/expeditions/current-expeditions/yale-monastic-archaeology-project-south-ymap-south/white-monastery",
+        "https://arce.org/project/yale-monastic-archaeology-project-ymap/"
       ],
       "items": [
         {
@@ -31791,34 +31824,48 @@
             "ar": "مش مؤكد: صفحة المرجع بتذكر إن فيه دخول للعامة، بس أيام الفتح وأي شروط للدخول وحالة الأرض مش مؤكدة للنهاردة. اتأكد من الوضع الحالي في المكان قبل ما تطلع."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/White_Monastery"
+            "https://en.wikipedia.org/wiki/White_Monastery",
+            "https://ccdl.claremont.edu/digital/collection/cce/id/2043/",
+            "https://egyptology.yale.edu/expeditions/current-expeditions/yale-monastic-archaeology-project-south-ymap-south/white-monastery"
           ]
         },
         {
           "text": {
-            "en": "The three apses are the richest part of the interior: two registers of columns with a decorative frieze between them, niches alternating rectangular and circular, and paintings in the semidomes, Christ Pantocrator with the four evangelists in the central one, the sleeping Virgin in the northern, the resurrection with the two Marys and two angels in the southern. Some of the inscriptions on them are Armenian and Greek, dated between 1076 and 1124.",
-            "ar": "الحنيات التلاتة هي أغنى جزء من جوه: دورين من العواميد بينهم إفريز مزخرف، وتجاويف بالتبادل مستطيلة ودائرية، ورسومات في أنصاف القباب، المسيح ضابط الكل مع الأربع إنجيليين في الوسطانية، والعدرا نايمة في الشمالية، والقيامة مع مريمين وملاكين في الجنوبية. وبعض الكتابات عليها أرمني ويوناني، مؤرخة بين 1076 و1124."
+            "en": "The three apses are the richest part of the interior: two registers of columns with a decorative frieze between them, niches alternating rectangular and circular, and paintings in the semidomes, Christ Pantocrator with the four evangelists in the central one, the sleeping Virgin in the northern, the resurrection with the two Marys and two angels in the southern. Some of the inscriptions on them are Armenian and Greek, one of them dated 1124 and naming Ezekiel as deuterarios.",
+            "ar": "الحنيات التلاتة هي أغنى جزء من جوه: دورين من العواميد بينهم إفريز مزخرف، وتجاويف بالتبادل مستطيلة ودائرية، ورسومات في أنصاف القباب، المسيح ضابط الكل مع الأربع إنجيليين في الوسطانية، والعدرا نايمة في الشمالية، والقيامة مع مريمين وملاكين في الجنوبية. وبعض الكتابات عليها أرمني ويوناني، واحدة منهم مؤرخة 1124 وبتسمي حزقيال دوتيراريوس."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/White_Monastery"
+            "https://ccdl.claremont.edu/digital/collection/cce/id/2043/",
+            "https://en.wikipedia.org/wiki/White_Monastery",
+            "https://egyptology.yale.edu/expeditions/current-expeditions/yale-monastic-archaeology-project-south-ymap-south/white-monastery"
+          ],
+          "numberSources": {
+            "1124": [
+              "https://ccdl.claremont.edu/digital/collection/cce/id/2043/",
+              "https://en.wikipedia.org/wiki/White_Monastery"
+            ]
+          }
+        },
+        {
+          "text": {
+            "en": "Around the church are the ruins of the monastery that supported it: cells, kitchens and storehouses on the north, west and south sides. They are the physical trace of the community the history describes, the monks and nuns and the estate that fed them, and they are usually what a visitor walks past without noticing on the way to the church door.",
+            "ar": "حوالين الكنيسة أطلال الدير اللي كان شايلها: قلايات ومطابخ ومخازن على الجيهات الشمالية والغربية والجنوبية. ودي الأثر المادي للجماعة اللي التاريخ بيوصفها، الرهبان والراهبات والأملاك اللي كانت بتعيشهم، وهي عادة اللي الزائر بيعديها من غير ما ياخد باله وهو رايح لباب الكنيسة."
+          },
+          "source_urls": [
+            "https://ccdl.claremont.edu/digital/collection/cce/id/2043/",
+            "https://en.wikipedia.org/wiki/White_Monastery",
+            "https://egyptology.yale.edu/expeditions/current-expeditions/yale-monastic-archaeology-project-south-ymap-south/white-monastery"
           ]
         },
         {
           "text": {
-            "en": "Around the church are the ruins of the monastery that supported it: cells, kitchens and storehouses on the north, west and south sides. They are the physical trace of the numbers in the history, the 2,200 monks and 1,800 nuns and the estate that fed them, and they are usually what a visitor walks past without noticing on the way to the church door.",
-            "ar": "حوالين الكنيسة أطلال الدير اللي كان شايلها: قلايات ومطابخ ومخازن على الجيهات الشمالية والغربية والجنوبية. ودي الأثر المادي للأرقام اللي في التاريخ، 2200 راهب و1800 راهبة والأملاك اللي كانت بتعيشهم، وهي عادة اللي الزائر بيعديها من غير ما ياخد باله وهو رايح لباب الكنيسة."
+            "en": "The library is the part you cannot see, and it is the reason the place has a literature. It held one of the largest Coptic collections known, and only a fraction survives, and the walls of the monastery say nothing about it. If you have read Shenoute anywhere, the text you read came out of this ground or its copies.",
+            "ar": "المكتبة هي الجزء اللي مش هتشوفه، وهي سبب إن للمكان أدب. كانت فيها واحدة من أكبر المجموعات القبطية المعروفة، وفضل منها جزء صغير، وحيطان الدير ما بتقولش عنها حاجة. ولو قريت شنودة في أي حتة، النص اللي قريته طلع من الأرض دي أو من نسخها."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/White_Monastery"
-          ]
-        },
-        {
-          "text": {
-            "en": "The library is the part you cannot see, and it is the reason the place has a literature. More than a thousand codices, about a tenth surviving, and the walls of the monastery say nothing about it. If you have read Shenoute anywhere, the text you read came out of this ground or its copies.",
-            "ar": "المكتبة هي الجزء اللي مش هتشوفه، وهي سبب إن للمكان أدب. أكتر من ألف مخطوطة، فضل منها حوالي العُشر، وحيطان الدير ما بتقولش عنها حاجة. ولو قريت شنودة في أي حتة، النص اللي قريته طلع من الأرض دي أو من نسخها."
-          },
-          "source_urls": [
-            "https://en.wikipedia.org/wiki/White_Monastery"
+            "https://ccdl.claremont.edu/digital/collection/cce/id/2043/",
+            "https://en.wikipedia.org/wiki/White_Monastery",
+            "https://egyptology.yale.edu/expeditions/current-expeditions/yale-monastic-archaeology-project-south-ymap-south/white-monastery"
           ]
         },
         {
@@ -31827,12 +31874,17 @@
             "ar": "الدير الأحمر على بعد حوالي أربع كيلومتر شمال غرب، والاتنين بتوع مشهد واحد: نفس طرف الصحرا، ونفس عيلة الحجر الجيري الأبيض في البناء، وطراز متقارب، وتاريخ مشترك للرهبنة القبطية غرب سوهاج. خططهم كزوّجة بدل ما تختار واحد، وسيب وقت بينهم بدل ما تعتبرهم محطة واحدة."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/White_Monastery"
+            "https://en.wikipedia.org/wiki/White_Monastery",
+            "https://ccdl.claremont.edu/digital/collection/cce/id/2043/",
+            "https://egyptology.yale.edu/expeditions/current-expeditions/yale-monastic-archaeology-project-south-ymap-south/white-monastery"
           ]
         }
       ],
       "source_urls": [
-        "https://en.wikipedia.org/wiki/White_Monastery"
+        "https://en.wikipedia.org/wiki/White_Monastery",
+        "https://ccdl.claremont.edu/digital/collection/cce/id/2043/",
+        "https://egyptology.yale.edu/expeditions/current-expeditions/yale-monastic-archaeology-project-south-ymap-south/white-monastery",
+        "https://arce.org/project/yale-monastic-archaeology-project-ymap/"
       ]
     },
     "wear": [
@@ -31870,7 +31922,7 @@
         "https://en.wikipedia.org/wiki/Sohag"
       ]
     },
-    "reviewedAt": "2026-12-09",
+    "reviewedAt": "2026-12-27",
     "eat": [
       {
         "name": {
@@ -31906,6 +31958,13 @@
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
+    },
+    "sources_verified": true,
+    "numberAudit": "2026-12-27",
+    "sourceLabels": {
+      "https://ccdl.claremont.edu/digital/collection/cce/id/2043/": "Dayr Anba Shinudah, Claremont Coptic Encyclopedia",
+      "https://egyptology.yale.edu/expeditions/current-expeditions/yale-monastic-archaeology-project-south-ymap-south/white-monastery": "The White Monastery, Yale Monastic Archaeology Project",
+      "https://arce.org/project/yale-monastic-archaeology-project-ymap/": "Yale Monastic Archaeology Project, American Research Center in Egypt"
     }
   },
   "red-monastery": {
