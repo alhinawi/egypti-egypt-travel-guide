@@ -223,15 +223,15 @@
   "nubian-museum": {
     "file": "nubian-museum",
     "alt": {
-      "ar": "قطع أثرية معروضة داخل متحف النوبة",
-      "en": "Objects displayed inside the Nubian Museum"
+      "ar": "تماثيل ضخمة في القاعة الرئيسية بمتحف النوبة",
+      "en": "Colossal statues in the main hall of the Nubian Museum"
     },
-    "source": "https://commons.wikimedia.org/wiki/File:Nubian_Museum,_Aswan,_Egypt,_Horses,_Argenberg.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nubian_Museum,_Aswan,_Egypt,_Egyptian_antiquities_2.jpg",
     "author": "Vyacheslav Argenberg",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "resized, WebP; card crop",
-    "captured": "Date 23 May 2007, 19:30:45"
+    "changes": "cropped to the hall, resized, WebP; card crop",
+    "captured": "23 May 2007"
   },
   "eel-garden": {
     "file": "eel-garden",
