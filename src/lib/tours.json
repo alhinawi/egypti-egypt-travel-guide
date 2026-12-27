@@ -2597,5 +2597,21 @@
     "url": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Erster_Pylon_01.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Erster_Pylon_01.jpg",
     "checkedAt": "2026-12-27"
+  },
+  {
+    "placeId": "ramesseum",
+    "provider": "Wikimedia Commons",
+    "kind": "archive",
+    "title": {
+      "ar": "أرشيف: الأعمدة والتمثال الواقع",
+      "en": "Archive: the pillars and the fallen colossus"
+    },
+    "scope": {
+      "ar": "صورة أرشيفية واحدة للأعمدة الأوزيرية والتمثال الواقع. مش جولة مصورة للمعبد ومش بديل عن الزيارة.",
+      "en": "A single archival photograph of the Osiride pillars and the fallen colossus. It is not a walkthrough of the temple and not a substitute for the visit."
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Luxor_Ramesseum_R09.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Luxor_Ramesseum_R09.jpg",
+    "checkedAt": "2026-12-27"
   }
 ]

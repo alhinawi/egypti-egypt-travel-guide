@@ -2000,5 +2000,17 @@
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "changes": "resized, converted to WebP; cropped to the first pylon and the gate between its towers, cutting the sky above"
+  },
+  "ramesseum": {
+    "file": "ramesseum",
+    "alt": {
+      "en": "The Osiride pillars of the Ramesseum at Luxor with the fallen colossus of Ramesses II lying beside them.",
+      "ar": "الأعمدة الأوزيرية في الرامسيوم بالأقصر والتمثال الواقع لرمسيس التاني مرمي جنبها."
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Luxor_Ramesseum_R08.jpg",
+    "author": "Marc Ryckaert",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "changes": "resized, converted to WebP; cropped to the Osiride portico and the fallen colossus, keeping the visitors whole at the lower edge and cutting the empty sky above"
   }
 }

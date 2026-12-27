@@ -2098,6 +2098,27 @@
             "https://egymonuments.gov.eg/en/monuments/the-temple-of-medinet-habu/"
           ]
         }
+      },
+      {
+        "place_id": "ramesseum",
+        "name": {
+          "en": "Ramesseum",
+          "ar": "الرامسيوم"
+        },
+        "coordinates": {
+          "lat": 25.72777778,
+          "lon": 32.61055556,
+          "source_url": "https://en.wikipedia.org/wiki/Ramesseum",
+          "precision_note": "Encyclopedia map point, not necessarily an entrance or routing destination."
+        },
+        "summary": {
+          "en": "The memorial temple of Ramesses II on the west bank at Luxor, the second largest temple in Egypt, with its fallen colossus and most of its hall of columns still standing.",
+          "ar": "المعبد الجنائزي لرمسيس التاني في البر الغربي في الأقصر، تاني أكبر معبد في مصر، وفيه التمثال الواقع ومعظم قاعة الأعمدة لسه قايمة.",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ramesseum",
+            "https://egymonuments.gov.eg/en/monuments/the-ramesseum-the-temple-of-ramses-ii"
+          ]
+        }
       }
     ],
     "photos": [
