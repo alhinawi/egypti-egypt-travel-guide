@@ -6796,99 +6796,115 @@
   },
   "hatshepsut": {
     "see": {
-      "en": "A mortuary temple cut into the cliffs of Deir el-Bahari on the west bank at Luxor, built for Hatshepsut in the Eighteenth Dynasty: three terraces rising out of the desert behind colonnades, joined by ramps on one axis, with the Punt expedition and the divine birth reliefs on the middle terrace and 26 Osiride statues of the queen above. It is read from the bottom up and the climb is the point; parts are under restoration, so check the current position before you plan the day.",
-      "ar": "معبد جنائزي محفور في جبل الدير البحري على البر الغربي في الأقصر، اتبنى لحتشبسوت في الأسرة التمنتاشر: تلات مصاطب طالعة من الصحرا ورا أروقة أعمدة، بينهم منحدرات على محور واحد، ونقوش رحلة بونت والميلاد الإلهي على المصطبة الوسطى و26 تمثال أوزيري للملكة فوق. بيتقري من تحت لفوق والطلعة هي الحكاية؛ وأجزاء منه تحت الترميم، فراجع الوضع الحالي قبل ما ترتب اليوم.",
+      "en": "The visit is a climb through three terraces cut into the cliff, and the temple is read from the bottom up: colonnades at the level of the desert, the Punt expedition and the reliefs that make Amon-Re her father on the middle terrace, and the Osiride statues and the sanctuary above. Parts of the upper terrace are under restoration, so check the current position before you plan the day.",
+      "ar": "الزيارة طلعة في تلات مصاطب محفورة في الجرف، والمعبد بيتقري من تحت لفوق: أروقة أعمدة على مستوى الصحرا، ورحلة بونت والنقوش اللي بتخلي آمون رع أبوها على المصطبة الوسطى، وتماثيل أوزيريس وقدس الأقداس فوق. وأجزاء من المصطبة العليا تحت الترميم، فراجع الوضع الحالي قبل ما ترتب اليوم.",
       "sources": [
         "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
-        "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA"
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA",
+        "https://www.britannica.com/place/Dayr-al-Bahri",
+        "https://egymonuments.gov.eg/en/archaeological-sites/deir-al-bahari/",
+        "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-el-bahari-egypt-research-and-conservation-work/"
       ],
       "source_urls": [
         "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
-        "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA"
+        "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA",
+        "https://www.britannica.com/place/Dayr-al-Bahri",
+        "https://egymonuments.gov.eg/en/archaeological-sites/deir-al-bahari/",
+        "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-el-bahari-egypt-research-and-conservation-work/"
       ],
       "items": [
         {
           "name": {
-            "en": "The lowest terrace and the causeway",
-            "ar": "المصطبة الأولى والطريق الطالع"
+            "en": "The lowest terrace",
+            "ar": "المصطبة السفلى"
           },
           "text": {
-            "en": "The first terrace is 120 metres deep and 75 wide, walled with a single 2-metre gate in the middle of its east side, and it held two persea trees and two T-shaped basins for papyrus and flowers. Its porticoes carry 22 columns each in two rows. The south portico shows two obelisks being brought from Elephantine to Karnak, and the north one shows the queen as a sphinx crushing her enemies, with fishing and hunting scenes beside it. Seven Osiride statues 7.8 metres tall stood at the outer ends of the colonnades.",
-            "ar": "المصطبة الأولى عمقها 120 متر وعرضها 75، حواليها سور فيه بوابة واحدة عرضها 2 متر في نص ناحيتها الشرقية، وكان فيها شجرتين برسيا وحوضين على شكل حرف تي للبوص والورد. ورواقاتها فيها 22 عمود في كل واحدة على صفين. الرواق الجنوبي بيحكي نقل مسلتين من إلفنتين للكرنك، والشمالي بيصور الملكة كأبو الهول بتدوس أعداءها، وجنبه مناظر صيد سمك وصيد طيور. وسبع تماثيل أوزيرية طولها 7.8 متر كانت واقفة على الأطراف الخارجية للأروقة."
+            "en": "The lowest terrace is a court closed by porticoes on its west side, with the ramp up to the middle terrace in the middle of it. The southern portico carries the transport of the obelisks from Elephantine to Karnak and the northern one shows the queen as a sphinx over her enemies, with fishing and hunting beside it. The chapel of Hathor stands to the south at this level and the chapel of Anubis to the north, and the published study of the temple's conservation describes both.",
+            "ar": "المصطبة السفلى فناء مقفول بأروقة أعمدة على ناحيته الغربية، والمنحدر اللي طالع للمصطبة الوسطى في نصه. الرواق الجنوبي شايل نقل المسلتين من إلفنتين للكرنك، والشمالي بيوري الملكة كأبو الهول فوق أعدائها ومعاه مناظر صيد وسمك. ومقصورة حتحور على الجنوب في المستوى ده ومقصورة أنوبيس على الشمال، والدراسة المنشورة عن ترميم المعبد بتوصف الاتنين."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA"
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA",
+            "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-el-bahari-egypt-research-and-conservation-work/"
           ]
         },
         {
           "name": {
-            "en": "The middle terrace: Punt and the birth",
-            "ar": "المصطبة الوسطى: بونت والميلاد"
+            "en": "The Punt portico",
+            "ar": "رواق بونت"
           },
           "text": {
-            "en": "This is the terrace people remember. The southwest portico carries the Punt expedition and the northwest one the divine birth, and both are read at eye level from the walkway in front of them. The Hathor shrine in the southwest corner keeps its Hathor-headed columns; the Anubis shrine is in the northwest corner. The north portico between them was never finished and its four or five chapels were left blank, which is worth noticing: the temple was a building site for most of its life.",
-            "ar": "دي المصطبة اللي الناس بتفتكرها. الرواق الجنوبي الغربي شايل رحلة بونت والشمالي الغربي الميلاد الإلهي، والاتنين بيتقروا على مستوى العين من الممشى اللي قدامهم. ومقصورة حتحور في الركن الجنوبي الغربي لسه فيها أعمدتها برؤوس حتحور؛ ومقصورة أنوبيس في الركن الشمالي الغربي. والرواق الشمالي اللي بينهم عمره ما خلص، ومقاصيره الأربع أو الخمس اتسابت فاضية، وده حاجة تستاهل تلاحظها: المعبد كان ورشة بناء معظم عمره."
+            "en": "The middle terrace is where the two arguments of the temple are carved: the southern portico is the Punt portico, with the myrrh trees and the goods coming back to Thebes, and the northern one carries the reliefs that make Amon-Re her father and Ahmose her mother. The Hathor shrine in the southwest corner keeps its Hathor-headed columns, the Anubis shrine is in the northwest corner, and the north portico between them was never finished.",
+            "ar": "المصطبة الوسطى هي اللي اتحفرت فيها حجتين المعبد: الرواق الجنوبي هو رواق بونت، وفيه أشجار المر والحمولات وهي رجعة لطيبة، والشمالي شايل النقوش اللي بتخلي آمون رع أبوها وأحمس أمها. ومقصورة حتحور في الركن الجنوبي الغربي لسه فيها أعمدتها برؤوس حتحور، ومقصورة أنوبيس في الركن الشمالي الغربي، والرواق الشمالي اللي بينهم عمره ما خلص."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA"
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA",
+            "https://www.britannica.com/place/Dayr-al-Bahri",
+            "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-el-bahari-egypt-research-and-conservation-work/"
           ]
         },
         {
           "name": {
-            "en": "The upper terrace and the look back",
-            "ar": "المصطبة العليا والنظرة لورا"
+            "en": "The Osiride colonnade",
+            "ar": "رواق أوزيريس"
           },
           "text": {
-            "en": "Twenty-six Osiride statues 5.2 metres tall front the colonnade here, split in the middle by a granite gate into the festival courtyard, and the walls around the courtyard carry the Beautiful Festival of the Valley on the north, the Festival of Opet on the east and the coronation rituals on the south. Three cult sites branch off it: the sanctuary of Amun on the main axis, the solar court to the north, and the chapel of the mortuary cult to the south. From the top terrace the whole Theban plain is below you and Karnak sits straight across the river, which is the point the builders were making.",
-            "ar": "26 تمثال أوزيري طولهم 5.2 متر قدام الأروقة هنا، وبيفصل بينهم في النص بوابة جرانيت بتوصل لفناء الاحتفالات، وحيطان الفناء حواليها شايلة عيد الوادي الجميل في الشمال، وعيد الأوبت في الشرق، وطقوس التتويج في الجنوب. وتلات مواقع عبادة بتتفرع منه: قدس آمون على المحور الأوسط، وفناء الشمس في الشمال، ومقصورة عبادة الميت في الجنوب. ومن المصطبة العليا سهل طيبة كله تحتك والكرنك قصادك على الناحية التانية من النيل، ودي الحكاية اللي البناة كانوا عايزين يقولها."
+            "en": "The colonnade at the top is fronted by Osiride statues of the queen, the southern ones in the white crown of Upper Egypt and the northern ones in the double crown, split in the middle by a granite gate. The walls around the courtyard carry the Beautiful Festival of the Valley on the north, the Festival of Opet on the east and the coronation rituals on the south, and from the top the axis runs back down through the terraces to the river.",
+            "ar": "الرواق اللي فوق قدامه تماثيل أوزيرية للملكة، اللي في الجنوب لابسين التاج الأبيض بتاع الوجه القبلي واللي في الشمال التاج المزدوج، وبوابة جرانيت بتقسمهم في النص. والحيطان حوالين الفناء عليها عيد الوادي الجميل في الشمال وعيد أوبت في الشرق وطقوس التتويج في الجنوب، ومن فوق المحور بيرجع نازل في المصاطب لحد النهر."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA"
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA",
+            "https://www.britannica.com/place/Dayr-al-Bahri",
+            "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-el-bahari-egypt-research-and-conservation-work/"
           ]
         },
         {
           "name": {
-            "en": "The valley temple and the causeway",
-            "ar": "معبد الوادي والطريق الطالع"
+            "en": "The processional road",
+            "ar": "طريق الموكب"
           },
           "text": {
-            "en": "The valley temple and the causeway are the part everyone forgets, because almost nothing of them is left. The temple you see is the top of a processional route that started at the edge of the fields, a kilometre east, at a valley temple that has not survived; between them ran a causeway a kilometre long and 37 metres wide with a barque station at its midpoint, where the barque of Amun rested on the way up. Walking in today you cover that ground by road without noticing it. The English reference gives the measurements, and the point of them is scale: this was built to be approached, not just visited.",
-            "ar": "معبد الوادي والطريق الطالع هما الحتة اللي كل الناس بتنساها، لأن اللي فاضل منهم تقريباً مفيش. المعبد اللي بتشوفه هو آخر طريق مواكب بدأ عند آخر الزراعة، على بعد كيلومتر شرق، عند معبد في الوادي ما فضلش؛ وبينهم كان طريق طوله كيلومتر وعرضه 37 متر وفيه محطة مركب في نصه، كان مركب آمون بيستريح فيها وهو طالع. وانت داخل النهارده بتقطع الأرض دي بالعربية من غير ما تحس. المرجع الإنجليزي بيدي المقاسات، والمعنى منها هو الحجم: ده اتبنى عشان يتقرب منه، مش عشان يتزار وخلاص."
+            "en": "The temple is the top of a processional route, not a single building: a road ran in from the edge of the fields with a station on it where the barque of Amun rested, and the valley temple at the bottom of it has not survived. Walking in today you cover that ground by road without noticing it.",
+            "ar": "المعبد هو آخر طريق موكب مش مبنى لوحده: كان فيه طريق جاي من حرف الزرع وفيه محطة بيرتاح فيها مركب آمون، ومعبد الوادي في آخر الطريق مش موجود دلوقتي. وانت داخل النهارده بتعدي الأرض دي بالعربية من غير ما تحس."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA"
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA",
+            "https://www.britannica.com/place/Dayr-al-Bahri",
+            "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-el-bahari-egypt-research-and-conservation-work/"
           ]
         },
         {
           "name": {
-            "en": "The Coptic layer and the graffiti",
-            "ar": "الطبقة القبطية والكتابات"
+            "en": "The monastery layer",
+            "ar": "طبقة الدير"
           },
           "text": {
-            "en": "The Coptic layer is still visible if you look for it. The monastery of Saint Phoibammon stood inside the temple for centuries, and the monks painted Christ and crosses over pharaonic reliefs, which is why some walls carry two religions in the same frame; the Arabic reference keeps the monastery alive into the eleventh century and the English one into the eighth. Look for the graffiti as well: the latest one recorded is dated around 1223, and travellers' names are part of the surface of the building as much as the carving is.",
-            "ar": "الطبقة القبطية لسه باينة لو دورت عليها. دير الأنبا فويبامون قام جوه المعبد قرون، والرهبان رسموا المسيح والصلبان فوق نقوش فرعونية، وعشان كده بعض الحيطان شايلة دينين في نفس الإطار؛ والمرجع العربي بيمد عمر الدير للقرن الحداشر والإنجليزي للقرن التامن. ودور كمان على الكتابات: آخر واحدة مسجلة تاريخها حوالي 1223، وأسماء المسافرين جزء من سطح المبنى قد ما النحت جزء منه."
+            "en": "The name of the place is the monastery's. A monastery stood here from the seventh century, and the Arabic reference keeps it alive into the eleventh while the English one ends it in the eighth; inside the temple the monks painted Christ and crosses over pharaonic relief, and in the Ptolemaic period the sanctuary of Amun was refurbished and rededicated to the deified Imhotep and Amenhotep son of Hapu.",
+            "ar": "اسم المكان بتاع الدير. كان فيه دير هنا من القرن السابع، والمرجع العربي بيوصل عمره للقرن الحداشر والمرجع الإنجليزي بيوقفه عند التامن؛ وجوه المعبد الرهبان رسموا المسيح والصليب فوق النقش الفرعوني، وفي العهد البطلمي قدس آمون اتجدد واتكرّس من تاني لإيمحتب وأمنحتب بن حابو بعد ما اتألهوا."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA"
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA",
+            "https://www.britannica.com/place/Dayr-al-Bahri"
           ]
         },
         {
           "name": {
-            "en": "Planning the climb",
-            "ar": "ترتيب الطلعة"
+            "en": "The climb",
+            "ar": "الطلعة"
           },
           "text": {
-            "en": "The visit is planned around the climb, and the current position needs checking. The terraces are reached by ramps and stairs in the open, the site is on the west bank with the Valley of the Kings behind the same mountain, so it belongs in a west-bank day and not in a town day; some halls and shrines close for restoration after the long consolidation work, so what is open is the institution's decision and not a fixed list. Go early if you want the terraces without a crowd, and take the look back from the top terrace before you leave, because the axis to the river is the part of the design that photographs cannot carry.",
-            "ar": "الزيارة بتترتب على الطلعة، والموقف الحالي محتاج مراجعة. المصاطب بتتوصل بمنحدرات وسلالم في الهوا، والموقع على البر الغربي ووادي الملوك ورا نفس الجبل، فمكانه في يوم البر الغربي مش في يوم البلد؛ وبعض القاعات والمقاصير بتتقفل للترميم بعد شغل تدعيم طويل، فاللي مفتوح قرار المؤسسة مش قايمة ثابتة. وروح بدري لو عايز المصاطب من غير زحمة، وخد النظرة من المصطبة العليا قبل ما تمشي، لأن المحور الناحية النيل هو الجزء اللي الصور مش بتحمله."
+            "en": "The terraces are climbed in the open and the site belongs in a west-bank day, with the Valley of the Kings behind the same mountain. Parts of the upper terrace and its chapels have been under restoration for years, so what is open is the institution's decision and not a fixed list; early is better for the climb, and the look back from the top is the part of the design photographs cannot carry.",
+            "ar": "المصاطب بتتطلع في الهوا الطلق والموقع بيخص يوم البر الغربي، ووادي الملوك ورا نفس الجبل. وأجزاء من المصطبة العليا ومقاصيرها تحت الترميم من سنين، فاللي مفتوح قرار الجهة مش قايمة ثابتة؛ والبدري أحسن للطلعة، والنظرة لورا من فوق هي الجزء اللي الصور ما بتوصلهوش."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA"
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA",
+            "https://egymonuments.gov.eg/en/archaeological-sites/deir-al-bahari/",
+            "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-el-bahari-egypt-research-and-conservation-work/"
           ]
         }
       ]
@@ -7028,7 +7044,7 @@
         "https://www.britannica.com/place/Dayr-al-Bahri",
         "https://www.britannica.com/biography/Hatshepsut",
         "https://egymonuments.gov.eg/en/archaeological-sites/deir-al-bahari/",
-        "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/"
+        "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-el-bahari-egypt-research-and-conservation-work/"
       ],
       "source_urls": [
         "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
@@ -7036,7 +7052,7 @@
         "https://www.britannica.com/place/Dayr-al-Bahri",
         "https://www.britannica.com/biography/Hatshepsut",
         "https://egymonuments.gov.eg/en/archaeological-sites/deir-al-bahari/",
-        "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/"
+        "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-el-bahari-egypt-research-and-conservation-work/"
       ],
       "items": [
         {
@@ -7077,23 +7093,24 @@
         },
         {
           "text": {
-            "en": "Who designed it is not settled on the English page and is settled on the Arabic one. The English reference says the architect's identity is unclear and names two candidates, Senenmut the overseer of works and Hapuseneb the high priest of Amun, and adds that Hatshepsut herself probably had input. The Arabic reference states it plainly: Senenmut, the royal steward and her engineer, designed and executed it. Both are carried here because the disagreement is real; what the two pages agree on is that the plan was revised repeatedly between her seventh and twentieth years, and the Hathor shrine is the clearest example, since it was expanded from one hypostyle hall to two.",
-            "ar": "اللي صممه مش محسوم في الصفحة الإنجليزية ومحسوم في العربية. المرجع الإنجليزي بيقول إن هوية المهندس مش واضحة وبيسمي احتمالين، سننموت المشرف على الأعمال وحبوسنب كبير كهنة آمون، وبيضيف إن حتشبسوت نفسها على الأغلب كان ليها رأي. والمرجع العربي بيقولها صريح: سننموت، وكيلها الملكي ومهندسها، هو اللي صمم ونفذ. والاتنين مكتوبين هنا لأن الخلاف حقيقي؛ واللي الصفحتين متفقين عليه إن المخطط اتعاد تعديله أكتر من مرة بين سنتها السابعة والعشرين، ومقصورة حتحور أوضح مثال، لأنها اتوسعت من قاعة أعمدة واحدة لاتنين."
-          },
-          "source_urls": [
-            "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA"
-          ]
-        },
-        {
-          "text": {
-            "en": "The measurements are close but the height is not, and both figures are given. The English reference measures the temple at 273.5 metres long and 105 metres wide, gives the height as 24.5 metres, and puts a causeway a kilometre long and 37 metres wide in front of it, with a barque station at its midpoint. The Arabic reference gives the height as 97 feet, about 30 metres. The materials are agreed: nearly all limestone, with some red granite and sandstone, and one architrave of violet sandstone that is said to have come from Mentuhotep's temple next door. The two references also agree on the three terraces, the ramps that split each colonnade, and the tombs of the pharaoh and her family inside the same massif. A published study of the Polish conservation work measures the building from the other end and gives the three terraces' elevations: the lower at 102.13 metres, the middle at 111.75 and the upper at 119.9.",
-            "ar": "المقاسات قريبة إلا الارتفاع، والرقمين مكتوبين. المرجع الإنجليزي بيقيس المعبد بطول 273.5 متر وعرض 105 متر، وبيعطي الارتفاع 24.5 متر، وبيحط قدامه طريق طوله كيلومتر وعرضه 37 متر وفيه محطة مركب في نصه. والمرجع العربي بيدي الارتفاع 97 قدم، يعني حوالي 30 متر. والمواد متفق عليها: الحجر الجيري تقريباً كله، مع شوية جرانيت أحمر وحجر رملي، وعتب واحد من حجر رملي بنفسجي بيتقال إنه جاي من معبد منتوحتب اللي جنبه. والمرجعين كمان متفقين على التلات مصاطب، والمنحدرات اللي بتقسم كل رواق، وإن مقابر الفرعون وعيلتها جوه نفس الجبل. ودراسة منشورة عن شغل الترميم البولندي بتقيس المبنى من الناحية التانية وبتدي مناسيب المصاطب التلاتة: السفلى على 102.13 متر، والوسطى على 111.75، والعليا على 119.9."
+            "en": "Who designed it is not settled on the English page and is settled on the Arabic one. The English reference says the architect's identity is unclear and names two candidates, Senenmut the overseer of works and Hapuseneb the high priest of Amun, and adds that Hatshepsut herself probably had input. The Arabic reference states it plainly: Senenmut, the royal steward and her engineer, designed and executed it. Both are carried here because the disagreement is real; Britannica names Senenmut as overseer of all royal works and tutor to Neferure, which is the office and not a signed design. What the two pages agree on is that the plan was revised repeatedly between her seventh and twentieth years, and the Hathor shrine is the clearest example, since it was expanded from one hypostyle hall to two.",
+            "ar": "اللي صممه مش محسوم في الصفحة الإنجليزية ومحسوم في العربية. المرجع الإنجليزي بيقول إن هوية المهندس مش واضحة وبيسمي احتمالين، سننموت المشرف على الأعمال وحبوسنب كبير كهنة آمون، وبيضيف إن حتشبسوت نفسها على الأغلب كان ليها رأي. والمرجع العربي بيقولها صريح: سننموت، وكيلها الملكي ومهندسها، هو اللي صمم ونفذ. والاتنين مكتوبين هنا لأن الخلاف حقيقي؛ وبريتانيكا بتسمي سننموت مشرف على كل الأعمال الملكية ومربّي نفرورع، وده المنصب مش توقيع على تصميم. واللي الصفحتين متفقين عليه إن المخطط اتعاد تعديله أكتر من مرة بين سنتها السابعة والعشرين، ومقصورة حتحور أوضح مثال، لأنها اتوسعت من قاعة أعمدة واحدة لاتنين."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
             "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA",
-            "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/"
+            "https://www.britannica.com/biography/Hatshepsut"
+          ]
+        },
+        {
+          "text": {
+            "en": "The measurements are close but the height is not, and both figures are given. The English reference measures the temple at 273.5 metres long and 105 metres wide, gives the height as 24.5 metres, and puts a causeway a kilometre long and 37 metres wide in front of it, with a barque station at its midpoint. The Arabic reference gives the height as 97 feet, about 30 metres. The materials are agreed: nearly all limestone, with some red granite and sandstone, and one architrave of violet sandstone that is said to have come from Mentuhotep's temple next door. The two references also agree on the three terraces, the ramps that split each colonnade, and the tombs of the pharaoh and her family inside the same massif. A published study of the Polish conservation work measures the building from the other end and gives the three terraces' elevations: the lower at 102.13 metres, the middle at 111.75 and the upper at 119.9, with the reconstructed platform at the top at 133.87.",
+            "ar": "المقاسات قريبة إلا الارتفاع، والرقمين مكتوبين. المرجع الإنجليزي بيقيس المعبد بطول 273.5 متر وعرض 105 متر، وبيعطي الارتفاع 24.5 متر، وبيحط قدامه طريق طوله كيلومتر وعرضه 37 متر وفيه محطة مركب في نصه. والمرجع العربي بيدي الارتفاع 97 قدم، يعني حوالي 30 متر. والمواد متفق عليها: الحجر الجيري تقريباً كله، مع شوية جرانيت أحمر وحجر رملي، وعتب واحد من حجر رملي بنفسجي بيتقال إنه جاي من معبد منتوحتب اللي جنبه. والمرجعين كمان متفقين على التلات مصاطب، والمنحدرات اللي بتقسم كل رواق، وإن مقابر الفرعون وعيلتها جوه نفس الجبل. ودراسة منشورة عن شغل الترميم البولندي بتقيس المبنى من الناحية التانية وبتدي مناسيب المصاطب التلاتة: السفلى على 102.13 متر، والوسطى على 111.75، والعليا على 119.9، والمنصة المعاد بناؤها فوق على 133.87."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA",
+            "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-el-bahari-egypt-research-and-conservation-work/"
           ]
         },
         {
@@ -7109,22 +7126,25 @@
         },
         {
           "text": {
-            "en": "The upper terrace is where the temple becomes a stage. It opens with 26 columns, each fronted by an Osiride statue of the queen 5.2 metres tall, the southern ones in the white crown of Upper Egypt and the northern ones in the double crown, and a granite gate splits the colonnade in the middle. The walls around the courtyard carry the Beautiful Festival of the Valley on the north, the Festival of Opet on the east and the coronation rituals on the south. Five cult sites branch off the temple in all: the sanctuary of Amun on the main axis, the solar court to the north, the mortuary cult to the south, and the Hathor and Anubis shrines out on the middle terrace. Look back from the top before you go up: the whole design is a line from the sanctuary through the terraces to the river and the Eighth Pylon at Karnak, which is where the procession started.",
-            "ar": "المصطبة العليا هي اللي بيبقى المعبد فيها مسرح. بتفتح ب26 عمود، قدام كل واحد تمثال أوزيري للملكة طوله 5.2 متر، اللي في الجنوب لابسين التاج الأبيض بتاع الوجه القبلي واللي في الشمال التاج المزدوج، وبوابة جرانيت بتقسم الرواق في النص. وحيطان الساحة حواليها شايلة عيد الوادي الجميل في الشمال وعيد الأوبت في الشرق وتقاليد التتويج في الجنوب. وخمس مواقع عبادة بتتفرع من المعبد في المجموع: قدس آمون على المحور الأوسط، والساحة الشمسية ناحية الشمال، وعبادة الميت ناحية الجنوب، ومقصورتي حتحور وأنوبيس على المصطبة الوسطى. وبص لورا من فوق قبل ما تطلع: التصميم كله خط من القدس عبر المصاطب للنيل والبوابة التامنة في الكرنك، وهي اللي كانت الموكب بيبدأ منها."
+            "en": "The upper terrace is where the temple becomes a stage. It opens with a colonnade fronted by Osiride statues of the queen, the southern ones in the white crown of Upper Egypt and the northern ones in the double crown, and a granite gate splits the colonnade in the middle. The walls around the courtyard carry the Beautiful Festival of the Valley on the north, the Festival of Opet on the east and the coronation rituals on the south. Five cult sites branch off the temple in all: the sanctuary of Amun on the main axis, the solar court to the north, the mortuary cult to the south, and the Hathor and Anubis shrines out on the middle terrace. Look back from the top before you go up: the whole design is a line from the sanctuary through the terraces to the river and the Eighth Pylon at Karnak, which is where the procession started.",
+            "ar": "المصطبة العليا هي اللي بيبقى المعبد فيها مسرح. بتفتح برواق قدامه تماثيل أوزيرية للملكة، اللي في الجنوب لابسين التاج الأبيض بتاع الوجه القبلي واللي في الشمال التاج المزدوج، وبوابة جرانيت بتقسم الرواق في النص. وحيطان الساحة حواليها شايلة عيد الوادي الجميل في الشمال وعيد الأوبت في الشرق وتقاليد التتويج في الجنوب. وخمس مواقع عبادة بتتفرع من المعبد في المجموع: قدس آمون على المحور الأوسط، والساحة الشمسية ناحية الشمال، وعبادة الميت ناحية الجنوب، ومقصورتي حتحور وأنوبيس على المصطبة الوسطى. وبص لورا من فوق قبل ما تطلع: التصميم كله خط من القدس عبر المصاطب للنيل والبوابة التامنة في الكرنك، وهي اللي كانت الموكب بيبدأ منها."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA"
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA",
+            "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-el-bahari-egypt-research-and-conservation-work/",
+            "https://www.britannica.com/place/Dayr-al-Bahri"
           ]
         },
         {
           "text": {
-            "en": "Two decades after she died, her name was chiselled out and the temple took its share. The campaign ran under Thutmose III, was intense and brief, and stopped after about two years when Amenhotep II came to the throne; the reason is still argued and a personal grudge is the least likely one, since Thutmose waited twenty years to act. The English reference offers two better candidates: that a female king was unacceptable to the society, or that a dynastic dispute between the Ahmosid and Thutmosid lines needed settling. The Arabic reference records the plain result, that her statues were destroyed in the condemnation. After that the damage came in layers: Akhenaten's people defaced the images of Amun in the Amarna period, that damage was repaired under Tutankhamun, Horemheb and Ramesses II, and an earthquake in the Third Intermediate Period did more.",
-            "ar": "بعد ما ماتت بعشرين سنة، اسمها اتشال بالإزميل والمعبد خد نصيبه. الحملة كانت في عهد تحتمس التالت، شديدة وقصيرة، ووقفت بعد حوالي سنتين لما أمنحتب التاني قعد على العرش؛ والسبب لسه بيتناقش والانتقام الشخصي أقل الاحتمالات لأن تحتمس استنى عشرين سنة قبل ما يتحرك. والمرجع الإنجليزي بيقدم احتمالين أقوى: إن ملكة على العرش كانت حاجة مرفوضة في المجتمع، أو إن نزاع سلالة بين الخط الأحمسي والخط التحتمسي كان محتاج حسم. والمرجع العربي بيسجل النتيجة المجردة، إن تماثيلها اتدمرت في الإدانة. وبعد كده الضرر جه طبقات: ناس أخناتون شوهت صور آمون في فترة العمارنة، والضرر ده اتصلح في عهد توت عنخ آمون وحورمحب ورمسيس التاني، وزلزال في عصر الانتقال التالت عمل أكتر."
+            "en": "Two decades after she died, her name was chiselled out and the temple took its share. The campaign ran under Thutmose III, was intense and brief, and stopped after about two years when Amenhotep II came to the throne; the reason is still argued and a personal grudge is the least likely one, since Thutmose waited twenty years to act. The English reference offers two better candidates: that a female king was unacceptable to the society, or that a dynastic dispute between the Ahmosid and Thutmosid lines needed settling. The Arabic reference records the plain result, that her statues were destroyed in the condemnation. After that the damage came in layers: Akhenaten's people defaced the images of Amun in the Amarna period, that damage was repaired under Tutankhamun, Horemheb and Ramesses II, and an earthquake in the Third Intermediate Period did more. The published study of the temple's construction reads the same layering on the stone: Amarna-related erasures, post-Amarna restorations and Ramesside re-carvings.",
+            "ar": "بعد ما ماتت بعشرين سنة، اسمها اتشال بالإزميل والمعبد خد نصيبه. الحملة كانت في عهد تحتمس التالت، شديدة وقصيرة، ووقفت بعد حوالي سنتين لما أمنحتب التاني قعد على العرش؛ والسبب لسه بيتناقش والانتقام الشخصي أقل الاحتمالات لأن تحتمس استنى عشرين سنة قبل ما يتحرك. والمرجع الإنجليزي بيقدم احتمالين أقوى: إن ملكة على العرش كانت حاجة مرفوضة في المجتمع، أو إن نزاع سلالة بين الخط الأحمسي والخط التحتمسي كان محتاج حسم. والمرجع العربي بيسجل النتيجة المجردة، إن تماثيلها اتدمرت في الإدانة. وبعد كده الضرر جه طبقات: ناس أخناتون شوهت صور آمون في فترة العمارنة، والضرر ده اتصلح في عهد توت عنخ آمون وحورمحب ورمسيس التاني، وزلزال في عصر الانتقال التالت عمل أكتر. والدراسة المنشورة لبناء المعبد بتقري نفس الطبقات على الحجر: محو في عهد العمارنة، وترميم بعد العمارنة، ونقش تاني في العهد الرعامسي."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA"
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA",
+            "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-el-bahari-egypt-research-and-conservation-work/"
           ]
         },
         {
@@ -7207,13 +7227,15 @@
       "https://www.britannica.com/place/Dayr-al-Bahri": "Encyclopaedia Britannica, Dayr al-Bahri",
       "https://www.britannica.com/biography/Hatshepsut": "Encyclopaedia Britannica, Hatshepsut",
       "https://egymonuments.gov.eg/en/archaeological-sites/deir-al-bahari/": "Ministry of Tourism and Antiquities, Deir al-Bahari",
-      "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/": "Teresa Dziedzic, Hatshepsut Temple in Deir el-Bahari, Architectus 24 (2024)"
+      "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/": "Teresa Dziedzic, Hatshepsut Temple in Deir el-Bahari, Architectus 24 (2024)",
+      "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-el-bahari-egypt-research-and-conservation-work/": "Teresa Dziedzic, Hatshepsut Temple in Deir el-Bahari, Architectus 24 (2024)"
     },
     "map": {
       "lat": 25.738278,
       "lon": 32.606583,
       "source": "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
-    }
+    },
+    "sources_verified": true
   },
   "philae": {
     "see": {

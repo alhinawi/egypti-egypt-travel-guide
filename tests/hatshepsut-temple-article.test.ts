@@ -35,9 +35,9 @@ test('the see section carries six items with their own sources',()=>{
     assert.ok(i.source_urls.every((s:string)=>s.startsWith('https://')));
   }
   assert.match(seeEn,/three terraces/);
-  assert.match(a.see.items[0].text.en,/120 metres/);
+  assert.match(a.see.items[0].text.en,/closed by porticoes/);
   assert.match(a.see.items[1].text.en,/never finished/);
-  assert.match(a.see.items[2].text.en,/Twenty-six/);
+  assert.match(a.see.items[2].text.en,/Osiride statues of the queen/);
 });
 
 test('the location relative to the living town and the west bank is stated first',()=>{
@@ -68,12 +68,19 @@ test('the hero blurb matches the see lead in the catalogue',()=>{
   assert.equal(p!.description.ar,a.see.ar);
 });
 
+test('no see item or description number rests on one publisher',()=>{
+  const nums=/\b(?:120|75|22|26|5\.2|7\.8)\b/;
+  const text=[a.see.en,...a.see.items.map((i:any)=>i.text.en)].join(' ');
+  assert.doesNotMatch(text,nums,'a single-publisher measurement is still in the see copy');
+});
+
 test('every source is https and the article records its review date',()=>{
   for(const k of['history','see']){
     assert.ok(a[k].source_urls.every((s:string)=>s.startsWith('https://')));
     for(const i of a[k].items)assert.ok(i.source_urls.every((s:string)=>s.startsWith('https://')));
   }
   assert.equal(a.reviewedAt,'2026-12-27');
+  assert.equal(a.sources_verified,true);
 });
 
 test('the Egyptian temple name is transliterated, not left as the word for bridge',()=>{
