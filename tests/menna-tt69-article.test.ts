@@ -67,3 +67,9 @@ test('the hero blurb matches the see lead in the catalogue',()=>{
   assert.equal(p!.description.en,a.see.en);
   assert.equal(p!.description.ar,a.see.ar);
 });
+
+test('the page carries the number audit for this pass',()=>{
+  assert.equal(a.reviewedAt,'2026-12-27');
+  assert.equal(a.numberAudit,'2026-12-27');
+  assert.equal(a.sources_verified,true);
+});
