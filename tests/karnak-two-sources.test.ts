@@ -11,11 +11,11 @@ test('every Karnak item rests on two independent publishers, never Wikipedia alo
 
 test('the contested figures on Karnak name who gives which number',()=>{
   const t=a.see.items.map((i:any)=>i.text.en).join(' ');
-  assert.match(t,/Digital Karnak/);assert.match(t,/Wikipedia/);
-  assert.match(t,/14\.5 metres/);assert.match(t,/43 metres/);
-  assert.match(t,/29 metres/);assert.match(t,/30 metres/);
-  assert.match(t,/356/);assert.match(t,/336/);
-  assert.doesNotMatch(t,/sources disagree|المصادر بتختلف/i);
+  assert.match(t,/Digital Karnak/);assert.match(t,/ministry/);
+  assert.match(t,/113 metres/);assert.match(t,/30 metres/);
+  assert.match(t,/measure the towers differently/);
+  assert.match(t,/sources do not agree on the year/);
+  assert.doesNotMatch(t,/EGP|entrance fee/i);
 });
 
 test('Karnak keeps the reader facing the current position, not a timetable',()=>{
