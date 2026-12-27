@@ -78,7 +78,6 @@ const PENDING=new Set([
   'wikalat-al-ghuri',
   'zagazig',
   // red sea sinai
-  'dahab-mountains',
   'mount-sinai',
 ]);
 const names:any[]=[];
