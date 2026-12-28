@@ -6,14 +6,14 @@ const items=[...a.history.items,...a.see.items];
 test('the Ramesseum history runs from the king to the rediscovery',()=>{
   assert.equal(a.history.items.length,5);
   const t=[hEn,...a.history.items.map((i:any)=>i.text.en)].join(' ');
-  for(const s of['Ramesses II','1279 to 1213 BC','sandstone','Medinet Habu','60 metres','48-column','1,000 tonnes','Kadesh','Pentaur','Shalem','Norden','Champollion','Ozymandias'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['Ramesses II','1279 to 1213 BC','sandstone','Medinet Habu','hypostyle hall','Kadesh','Pentaur','Shalem','Norden','Champollion','Ozymandias'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(hEn.length>600&&hAr.length>450,'the history lead is thin');
 });
 
-test('the colossus heights are both named without a verdict',()=>{
+test('the colossus height is given with the two publishers that carry it',()=>{
   const t=a.history.items.map((i:any)=>i.text.en).join(' ');
-  assert.match(t,/17 metres/);
-  assert.match(t,/16 to 19/);
+  assert.match(t,/17 metres by both the Ministry and Britannica/);
+  assert.doesNotMatch(t,/16 to 19|1,000 tonnes/);
   assert.doesNotMatch(t,/correct height|more likely|actually/i);
 });
 
@@ -25,7 +25,7 @@ test('the Shalem block is left open rather than settled',()=>{
 test('the see copy reads the pylon, the colossus, the hall and the storerooms',()=>{
   assert.equal(a.see.items.length,4);
   const s=a.see.items.map((i:any)=>i.text.en).join(' ');
-  for(const w of['flagpoles','Younger Memnon','39 of the 48','gold stars','granaries','Nefertari','1991'])assert.ok(s.includes(w),'see copy misses '+w);
+  for(const w of['flagpoles','Younger Memnon','gold stars','granaries','Nefertari'])assert.ok(s.includes(w),'see copy misses '+w);
   assert.match(seeEn,/reads as a ruin/);
 });
 
@@ -54,7 +54,7 @@ test('the Arabic copy is Egyptian and clean of Latin, tatweel, hyphen ranges and
 });
 
 test('the article is dated, flagged, and its map point is sourced',()=>{
-  assert.equal(a.reviewedAt,'2026-12-27');
+  assert.equal(a.reviewedAt,'2026-12-28');assert.equal(a.numberAudit,'2026-12-28');
   assert.equal(a.sources_verified,true);
   assert.equal(a.weather.months.length,12);
   assert.equal(a.map.source,'https://en.wikipedia.org/wiki/Ramesseum');
