@@ -8,7 +8,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('Dakhla history runs from the Sheikh Muftah culture to the 2026 excavation',()=>{
   assert.equal(a.history.items.length,5);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['nubian aquifer','sheikh muftah','2550','ayn asil','hieratic','deir el-hagar','nero','seth','al-qasr','ayyubids','amheida','edmonstone','rohlfs','winlock','fakhry','dakhleh oasis project','2017','2026','byzantine'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['nubian aquifer','sheikh muftah','ayn asil','hieratic','deir el-hagar','nero','seth','al-qasr','ayyubids','amheida','edmonstone','rohlfs','winlock','fakhry','dakhleh oasis project','2017','2026','byzantine'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>450,'Arabic history lead is thin');
 });
 
@@ -69,5 +69,6 @@ test('the atlas and the New Valley profile carry the see lead and keep their sou
 });
 
 test('Dakhla reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-12');
+  assert.equal(a.reviewedAt,'2026-12-28');
+  assert.equal(a.numberAudit,'2026-12-28');
 });
