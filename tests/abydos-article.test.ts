@@ -10,7 +10,7 @@ test('Abydos history layers run from the first dynasty to the 2021 brewery',()=>
   const t=itemTexts('history');
   for(const s of['Narmer','Umm el-Qa','Merneith','Shunet','Khasekhemwy','Seti I','1818','Osireion','Ramesses II'])assert.ok(t.includes(s),'history items miss '+s);
   const lead=a.history.en;
-  for(const s of['3100','Naqada III','Khentiamentiu','Wah-Sut','Senebkay','February 2021'])assert.ok(lead.includes(s),'history lead miss '+s);
+  for(const s of['3000','Naqada III','Khentiamentiu','Wah-Sut','Senebkay','February 2021'])assert.ok(lead.includes(s),'history lead miss '+s);
   assert.ok(a.history.ar.length>600,'Arabic history lead is thin');
 });
 
@@ -91,6 +91,7 @@ test('the atlas and the Sohag profile carry the Abydos lead in both languages',(
 });
 
 test('Abydos reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-27');
+  assert.equal(a.reviewedAt,'2026-12-28');
+  assert.equal(a.numberAudit,'2026-12-28');
   assert.equal(a.sources_verified,true);
 });
