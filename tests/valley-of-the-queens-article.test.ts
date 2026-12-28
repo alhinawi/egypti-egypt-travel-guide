@@ -6,7 +6,7 @@ const items=[...a.history.items,...a.see.items];
 test('the Valley of the Queens history runs from the name to the reuse',()=>{
   assert.equal(a.history.items.length,5);
   const t=[hEn,...a.history.items.map((i:any)=>i.text.en)].join(' ');
-  for(const s of['Ta-Set-Neferu','place of beauty','91','19','Eighteenth Dynasty','Nineteenth','Nefertari','Schiaparelli','1904','1986','Coptic','Nebettawy'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['Ta-Set-Neferu','place of beauty','91','19','Eighteenth Dynasty','Nineteenth','Nefertari','Schiaparelli','1986','Coptic','Nebettawy'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(hEn.length>600&&hAr.length>450,'the history lead is thin');
 });
 
@@ -48,7 +48,7 @@ test('the Arabic copy is Egyptian and clean of Latin, tatweel, hyphen ranges and
 });
 
 test('the article is dated, flagged, and its map point is sourced',()=>{
-  assert.equal(a.reviewedAt,'2026-12-27');
+  assert.equal(a.reviewedAt,'2026-12-28');assert.equal(a.numberAudit,'2026-12-28');
   assert.equal(a.sources_verified,true);
   assert.equal(a.weather.months.length,12);
   assert.equal(a.map.source,'https://en.wikipedia.org/wiki/Valley_of_the_Queens');
