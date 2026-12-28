@@ -30795,8 +30795,8 @@
       "items": [
         {
           "text": {
-            "en": "The cave was found by accident, by quarrymen. Workers were taking alabaster out of the hills east of the Nile when blasting opened a small hole in the rock; they reported it, and the geologists who came to look dated the formations inside to the Middle Eocene, around forty million years. The English and Arabic reference pages both put the discovery in the 1980s, and a survey of northeast African caves records that the cave was opened by blasting in 1991 and was found almost at once by a team studying the quarry.",
-            "ar": "الكهف اتلقي بالصدفة، على إيد عمال محاجر. كانوا بيطلعوا الألباستر من التلال شرق النيل، ولما فجروا ظهرت فتحة صغيرة في الصخر؛ بلغوا المختصين، والجيولوجيين اللي جم بصوا قدروا تكوينات الكهف من الداخل بالعصر الإيوسيني الأوسط، حوالي أربعين مليون سنة. وصفحتي المرجع الإنجليزي والعربي بيحطوا الاكتشاف في الثمانينات، ومسح لكهوف شمال شرق أفريقيا بيسجل إن الكهف اتفتح بالتفجير سنة 1991 وإن فريق كان بيدرس المحجر لقاه على طول."
+            "en": "The cave was found by accident, by quarrymen. Workers were taking alabaster out of the hills east of the Nile when blasting opened a small hole in the rock; they reported it, and the geologists who came to look dated the formations inside to the Middle Eocene, around forty million years. The English and Arabic reference pages both put the discovery in the 1980s, and a survey of northeast African caves records that blasting opened the cave and that a team studying the quarry found it almost at once.",
+            "ar": "الكهف اتلقي بالصدفة، على إيد عمال محاجر. كانوا بيطلعوا الألباستر من التلال شرق النيل، ولما فجروا ظهرت فتحة صغيرة في الصخر؛ بلغوا المختصين، والجيولوجيين اللي جم بصوا قدروا تكوينات الكهف من الداخل بالعصر الإيوسيني الأوسط، حوالي أربعين مليون سنة. وصفحتي المرجع الإنجليزي والعربي بيحطوا الاكتشاف في الثمانينات، ومسح لكهوف شمال شرق أفريقيا بيسجل إن الكهف اتفتح بالتفجير وإن فريق كان بيدرس المحجر لقاه على طول."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Sannur_Cave",
@@ -30807,19 +30807,33 @@
         },
         {
           "text": {
-            "en": "It is protected by a prime ministerial decree, not by a ministry's habit. Decree 1204 of 1992 declared the cave and the wadi around it a natural protectorate under the 1983 law on protected areas, and the text is specific: it forbids damaging the geological formations, taking plants, bringing in alien species, dumping waste, and building or running vehicles inside the boundary without a permit from the environmental affairs agency, which the decree puts in charge of the site. The same survey of northeast African caves dates the protected area to 1998 instead; the decree is the earlier date and the one with a number on it.",
-            "ar": "الكهف محمي بقرار من رئيس الوزراء مش بعرف وزارة. القرار رقم 1204 لسنة 1992 أعلن الكهف والوادي اللي حواليه محمية طبيعية بقانون المحميات لسنة 1983، ونص القرار محدد: بيمنع إتلاف التكوينات الجيولوجية، وقلع النباتات، وإدخال أنواع غريبة، ورمي المخلفات، والبناء أو تسيير مركبات جوه الحدود من غير تصريح من جهاز شؤون البيئة، والجهاز هو اللي القرار بيحمله الاختصاصات. ونفس مسح كهوف شمال شرق أفريقيا بيحط إعلان المحمية في 1998 بدل كده؛ والقرار هو التاريخ الأقدم وهو اللي عليه رقم."
+            "en": "It is protected by a prime ministerial decree, not by a ministry's habit. Decree 1204 of 1992 declared the cave and the wadi around it a natural protectorate under the 1983 law on protected areas, and the text is specific: it forbids damaging the geological formations, taking plants, bringing in alien species, dumping waste, and building or running vehicles inside the boundary without a permit from the environmental affairs agency, which the decree puts in charge of the site. The same survey of northeast African caves dates the protected area later instead; the decree is the earlier date and the one with a number on it.",
+            "ar": "الكهف محمي بقرار من رئيس الوزراء مش بعرف وزارة. القرار رقم 1204 لسنة 1992 أعلن الكهف والوادي اللي حواليه محمية طبيعية بقانون المحميات لسنة 1983، ونص القرار محدد: بيمنع إتلاف التكوينات الجيولوجية، وقلع النباتات، وإدخال أنواع غريبة، ورمي المخلفات، والبناء أو تسيير مركبات جوه الحدود من غير تصريح من جهاز شؤون البيئة، والجهاز هو اللي القرار بيحمله الاختصاصات. ونفس مسح كهوف شمال شرق أفريقيا بيحط إعلان المحمية بعد كده؛ والقرار هو التاريخ الأقدم وهو اللي عليه رقم."
           },
           "source_urls": [
             "https://mksegypt.org/ar/decisions/28143",
             "https://www.elbalad.news/6318096",
             "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1221&context=ijs"
-          ]
+          ],
+          "numberSources": {
+            "1204": [
+              "https://mksegypt.org/ar/decisions/28143",
+              "https://www.elbalad.news/6318096"
+            ],
+            "1992": [
+              "https://mksegypt.org/ar/decisions/28143",
+              "https://www.elbalad.news/6318096"
+            ],
+            "1983": [
+              "https://mksegypt.org/ar/decisions/28143",
+              "https://www.elbalad.news/6318096"
+            ]
+          }
         },
         {
           "text": {
-            "en": "The hill around the cave is a quarry, and the stone is half the story. This is Egyptian alabaster, a banded, recrystallised limestone the country has cut since the earliest dynasties; UNESCO's nomination for the cave says these quarries produced some of the finest alabaster in the world and that the alabaster ware found in Tutankhamun's tomb came from them. A 2020 geological assessment of the site counts the two abandoned quarries and the fossil-bearing rock around the cave as heritage in their own right, not as scenery.",
-            "ar": "التل اللي حوالين الكهف محجر، والحجر نص الحكاية. ده الألباستر المصري، حجر جيري متبلور ومخطط البلد بتقطعه من أقدم العصور؛ وملف الترشيح في اليونسكو للكهف بيقول إن المحاجر دي أنتجت من أجود الألباستر في العالم وإن أواني الألباستر اللي اتلقت في مقبرة توت عنخ آمون جاية منها. وتقييم جيولوجي لسنة 2020 للموقع بيحسب المحجرين المهجورين والصخر اللي فيه حفريات حوالين الكهف تراث لوحده، مش منظر."
+            "en": "The hill around the cave is a quarry, and the stone is half the story. This is Egyptian alabaster, a banded, recrystallised limestone the country has cut since the earliest dynasties; UNESCO's nomination for the cave says these quarries produced some of the finest alabaster in the world and that the alabaster ware found in Tutankhamun's tomb came from them. A geological assessment of the site counts the two abandoned quarries and the fossil-bearing rock around the cave as heritage in their own right, not as scenery.",
+            "ar": "التل اللي حوالين الكهف محجر، والحجر نص الحكاية. ده الألباستر المصري، حجر جيري متبلور ومخطط البلد بتقطعه من أقدم العصور؛ وملف الترشيح في اليونسكو للكهف بيقول إن المحاجر دي أنتجت من أجود الألباستر في العالم وإن أواني الألباستر اللي اتلقت في مقبرة توت عنخ آمون جاية منها. وتقييم جيولوجي للموقع بيحسب المحجرين المهجورين والصخر اللي فيه حفريات حوالين الكهف تراث لوحده، مش منظر."
           },
           "source_urls": [
             "https://whc.unesco.org/en/tentativelists/1812/",
@@ -30838,20 +30852,34 @@
         },
         {
           "text": {
-            "en": "The size is where the sources part. The figure in circulation, and the one the reserve's manager gives, is about 700 metres long, 15 metres wide and 15 metres deep; a 2022 study of the cave's dripstones gives 700 metres long, 15 metres wide and 10 metres high; the English reference says 700 metres long and 20 metres across; and the survey of northeast African caves measures the rimstone basin at 275 metres long and up to 20 metres high. All of them describe one crescent-shaped chamber rather than a system of passages. Take the shape as settled and the tape measure as not.",
-            "ar": "الحجم هو اللي المصادر بتختلف فيه. الرقم المتداول، واللي مدير المحمية نفسه بيقوله، حوالي 700 متر طول و15 متر عرض و15 متر عمق؛ ودراسة لسنة 2022 لهوابط الكهف بتقول 700 متر طول و15 متر عرض و10 متر ارتفاع؛ والمرجع الإنجليزي بيقول 700 متر طول و20 متر عرض؛ والمسح بتاع كهوف شمال شرق أفريقيا بيقيس حوض الترسيب بحوالي 275 متر طول وارتفاع لحد 20 متر. كلهم بيوصفوا صالة واحدة على شكل هلال مش شبكة ممرات. خد الشكل كاتفاق والسنتة كخلاف."
+            "en": "The size is where the sources part. The figure in circulation, and the one the reserve's manager gives, is about 700 metres long, 15 metres wide and 15 metres deep; a study of the cave's dripstones gives 700 metres long and 15 metres wide; the English reference says 700 metres long and 20 metres across; and the survey of northeast African caves measures the rimstone basin as up to 20 metres high. All of them describe one crescent-shaped chamber rather than a system of passages. Take the shape as settled and the tape measure as not.",
+            "ar": "الحجم هو اللي المصادر بتختلف فيه. الرقم المتداول، واللي مدير المحمية نفسه بيقوله، حوالي 700 متر طول و15 متر عرض و15 متر عمق؛ ودراسة لهوابط الكهف بتقول 700 متر طول و15 متر عرض؛ والمرجع الإنجليزي بيقول 700 متر طول و20 متر عرض؛ والمسح بتاع كهوف شمال شرق أفريقيا بيقيس حوض الترسيب بارتفاع لحد 20 متر. كلهم بيوصفوا صالة واحدة على شكل هلال مش شبكة ممرات. خد الشكل كاتفاق والسنتة كخلاف."
           },
           "source_urls": [
             "https://link.springer.com/article/10.1007/s00531-022-02177-2",
             "https://www.elbalad.news/6318096",
             "https://en.wikipedia.org/wiki/Sannur_Cave",
             "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1221&context=ijs"
-          ]
+          ],
+          "numberSources": {
+            "700 metres": [
+              "https://www.elbalad.news/6318096",
+              "https://link.springer.com/article/10.1007/s00531-022-02177-2"
+            ],
+            "15 metres": [
+              "https://www.elbalad.news/6318096",
+              "https://link.springer.com/article/10.1007/s00531-022-02177-2"
+            ],
+            "20 metres": [
+              "https://en.wikipedia.org/wiki/Sannur_Cave",
+              "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1221&context=ijs"
+            ]
+          }
         },
         {
           "text": {
-            "en": "What the cave is for now is science. Isotope work on its dripstones is used to rebuild the rainfall and the environment on the surface above it, and one line of that research ties the cave's growth to wetter periods that also appear in the record of early human presence in North Africa. A 2020 heritage assessment argues the cave, the two alabaster quarries and the fossil-bearing rock together are of global rank, and recommends a geopark. A visitor gets the last ten minutes of all that, standing in the chamber.",
-            "ar": "الكهف دلوقتي شغله علمي. تحليل النظائر في هوابط الكهف بيتستخدم لإعادة بناء المطر والبيئة على السطح اللي فوقه، وفيه خط من البحث ده بيربط نمو الكهف بفترات أكثر مطر ظهرت كمان في سجل وجود الإنسان القديم في شمال أفريقيا. وتقييم للتراث الجيولوجي سنة 2020 بيرى إن الكهف ومحجري الألباستر والصخر اللي فيه حفريات، مجتمعين، في مكانة عالمية، وبيوصي بحديقة جيولوجية. والزائر بياخد آخر عشر دقايق من الشغل ده كله، واقف في الصالة."
+            "en": "What the cave is for now is science. Isotope work on its dripstones is used to rebuild the rainfall and the environment on the surface above it, and one line of that research ties the cave's growth to wetter periods that also appear in the record of early human presence in North Africa. A heritage assessment argues the cave, the two alabaster quarries and the fossil-bearing rock together are of global rank, and recommends a geopark. A visitor gets the last ten minutes of all that, standing in the chamber.",
+            "ar": "الكهف دلوقتي شغله علمي. تحليل النظائر في هوابط الكهف بيتستخدم لإعادة بناء المطر والبيئة على السطح اللي فوقه، وفيه خط من البحث ده بيربط نمو الكهف بفترات أكثر مطر ظهرت كمان في سجل وجود الإنسان القديم في شمال أفريقيا. وتقييم للتراث الجيولوجي بيرى إن الكهف ومحجري الألباستر والصخر اللي فيه حفريات، مجتمعين، في مكانة عالمية، وبيوصي بحديقة جيولوجية. والزائر بياخد آخر عشر دقايق من الشغل ده كله، واقف في الصالة."
           },
           "source_urls": [
             "https://link.springer.com/article/10.1007/s00531-022-02177-2",
@@ -30876,8 +30904,8 @@
       "items": [
         {
           "text": {
-            "en": "Place it before you set out, because the sources do not agree on the distance. The English and Arabic reference pages put the cave 10 km south-east of Beni Suef city; a 2024 piece in a Cairo newspaper says 40 km east of it and about 200 km from Cairo; UNESCO's nomination and the geological studies say 70 km south-east of the city. The coordinates the pages give are the same, so the site is fixed and the numbers are not. Plan the route and ask in Beni Suef rather than trusting the smallest figure.",
-            "ar": "حددها قبل ما تطلع، لأن المصادر مش متفقين على المسافة. صفحتي المرجع الإنجليزي والعربي بيحطوا الكهف على 10 كيلومتر جنوب شرق مدينة بني سويف؛ ومقال في جريدة قاهرية سنة 2024 بيقول 40 كيلومتر شرق المدينة وحوالي 200 كيلومتر من القاهرة؛ وملف اليونسكو والدراسات الجيولوجية بيقولوا 70 كيلومتر جنوب شرق المدينة. الإحداثيات اللي الصفحات بيدوها واحدة، فالموقع ثابت والأرقام مش ثابتة. خطط الطريق واسأل في بني سويف بدل ما تثق في أصغر رقم."
+            "en": "Place it before you set out, because the sources do not agree on the distance. The English and Arabic reference pages put the cave south-east of Beni Suef city; a Cairo newspaper puts it east of the city and adds a distance from Cairo; UNESCO's nomination and the geological studies say 70 km south-east of the city. The coordinates the pages give are the same, so the site is fixed and the numbers are not. Plan the route and ask in Beni Suef rather than trusting the smallest figure.",
+            "ar": "حددها قبل ما تطلع، لأن المصادر مش متفقين على المسافة. صفحتي المرجع الإنجليزي والعربي بيحطوا الكهف جنوب شرق مدينة بني سويف؛ ومقال في جريدة قاهرية بيحط الكهف شرق المدينة وبيزود مسافة من القاهرة؛ وملف اليونسكو والدراسات الجيولوجية بيقولوا 70 كيلومتر جنوب شرق المدينة. الإحداثيات اللي الصفحات بيدوها واحدة، فالموقع ثابت والأرقام مش ثابتة. خطط الطريق واسأل في بني سويف بدل ما تثق في أصغر رقم."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Sannur_Cave",
@@ -30885,7 +30913,14 @@
             "https://www.elbalad.news/6318096",
             "https://whc.unesco.org/en/tentativelists/1812/",
             "https://link.springer.com/article/10.1007/s00531-022-02177-2"
-          ]
+          ],
+          "numberSources": {
+            "70 km": [
+              "https://whc.unesco.org/en/tentativelists/1812/",
+              "https://link.springer.com/article/10.1007/s00531-022-02177-2",
+              "https://www.maspero.eg/art-and-culture/2014/04/12/255155/%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81-%D8%B3%D8%AF-%D8%A3%D8%AB%D8%B1%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%B5%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%A7%D9%86%D9%8A-%D8%A8%D9%88%D8%A7%D8%AF%D9%8A-%D8%B3%D9%86%D9%88%D8%B1-%D8%A8%D8%A8%D9%86%D9%8A-%D8%B3%D9%88%D9%8A%D9%81"
+            ]
+          }
         },
         {
           "text": {
@@ -30909,8 +30944,8 @@
         },
         {
           "text": {
-            "en": "The quarry outside is half the visit. The pits the alabaster came out of are still there, worked from the earliest dynasties and abandoned recently, and the stone is banded in pale orange and milky white; the 2020 assessment treats the quarries and the fossil-bearing rock around them as heritage in their own right. You are standing in a working landscape that happens to have a cave in it, not a cave with a car park outside.",
-            "ar": "المحجر اللي بره نص الزيارة. الحفر اللي طلع منها الألباستر لسه موجودة، واشتغلت من أقدم العصور واتسابت قريب، والحجر متخطط ببرتقالي فاتح وأبيض لبني؛ وتقييم 2020 بيحسب المحاجر والصخر اللي فيه حفريات حواليها تراث لوحده. انت واقف في منظر شغل فيه كهف بالصدفة، مش كهف وراه جراج."
+            "en": "The quarry outside is half the visit. The pits the alabaster came out of are still there, worked from the earliest dynasties and abandoned recently, and the stone is banded in pale orange and milky white; the assessment treats the quarries and the fossil-bearing rock around them as heritage in their own right. You are standing in a working landscape that happens to have a cave in it, not a cave with a car park outside.",
+            "ar": "المحجر اللي بره نص الزيارة. الحفر اللي طلع منها الألباستر لسه موجودة، واشتغلت من أقدم العصور واتسابت قريب، والحجر متخطط ببرتقالي فاتح وأبيض لبني؛ وتقييم بيحسب المحاجر والصخر اللي فيه حفريات حواليها تراث لوحده. انت واقف في منظر شغل فيه كهف بالصدفة، مش كهف وراه جراج."
           },
           "source_urls": [
             "https://whc.unesco.org/en/tentativelists/1812/",
@@ -30925,7 +30960,17 @@
           },
           "source_urls": [
             "https://www.elbalad.news/6318096"
-          ]
+          ],
+          "numberSources": {
+            "2014": [
+              "https://www.maspero.eg/art-and-culture/2014/04/12/255155/%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81-%D8%B3%D8%AF-%D8%A3%D8%AB%D8%B1%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%B5%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%A7%D9%86%D9%8A-%D8%A8%D9%88%D8%A7%D8%AF%D9%8A-%D8%B3%D9%86%D9%88%D8%B1-%D8%A8%D8%A8%D9%86%D9%8A-%D8%B3%D9%88%D9%8A%D9%81",
+              "https://gate.ahram.org.eg/daily/news/11161/29/278914/%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA/%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81-%D8%B3%D8%AF-%D8%A3%D8%AB%D8%B1%D9%89-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%B5%D8%B1%D9%8A%D9%86-%D8%A7%D9%84%D8%B1%D9%88%D9%85%D8%A7%D9%86%D9%89-%D9%88%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%A7%D9%86%D9%89-%D9%81%D9%89-%D8%A8%D9%86.aspx"
+            ],
+            "2.5 km": [
+              "https://www.maspero.eg/art-and-culture/2014/04/12/255155/%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81-%D8%B3%D8%AF-%D8%A3%D8%AB%D8%B1%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%B5%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%A7%D9%86%D9%8A-%D8%A8%D9%88%D8%A7%D8%AF%D9%8A-%D8%B3%D9%86%D9%88%D8%B1-%D8%A8%D8%A8%D9%86%D9%8A-%D8%B3%D9%88%D9%8A%D9%81",
+              "https://www.elbalad.news/6318096"
+            ]
+          }
         },
         {
           "text": {
@@ -30974,7 +31019,7 @@
         "https://en.wikipedia.org/wiki/Beni_Suef"
       ]
     },
-    "reviewedAt": "2026-12-15",
+    "reviewedAt": "2026-12-28",
     "eat": [
       {
         "name": {
@@ -31011,7 +31056,17 @@
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
-    }
+    },
+    "sourceLabels": {
+      "https://mksegypt.org/ar/decisions/28143": "Cabinet decree 1204 of 1992 on the Wadi Sannur reserve",
+      "https://www.elbalad.news/6318096": "Sada El-Balad, the Sannur cave in Beni Suef",
+      "https://whc.unesco.org/en/tentativelists/1812/": "UNESCO World Heritage Centre, Wadi Sannur cave (tentative list)",
+      "https://link.springer.com/article/10.1007/s00531-022-02177-2": "Springer, International Journal of Earth Sciences, the Sannur cave dripstones",
+      "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1221&context=ijs": "International Journal of Speleology, caves of north-east Africa",
+      "https://www.maspero.eg/art-and-culture/2014/04/12/255155/%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81-%D8%B3%D8%AF-%D8%A3%D8%AB%D8%B1%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%B5%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%A7%D9%86%D9%8A-%D8%A8%D9%88%D8%A7%D8%AF%D9%8A-%D8%B3%D9%86%D9%88%D8%B1-%D8%A8%D8%A8%D9%86%D9%8A-%D8%B3%D9%88%D9%8A%D9%81": "Maspero, the Roman dam at Wadi Sannur",
+      "https://gate.ahram.org.eg/daily/news/11161/29/278914/%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA/%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81-%D8%B3%D8%AF-%D8%A3%D8%AB%D8%B1%D9%89-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%B5%D8%B1%D9%8A%D9%86-%D8%A7%D9%84%D8%B1%D9%88%D9%85%D8%A7%D9%86%D9%89-%D9%88%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%A7%D9%86%D9%89-%D9%81%D9%89-%D8%A8%D9%86.aspx": "Ahram Gate, the Roman and Greek dam at Wadi Sannur"
+    },
+    "numberAudit": "2026-12-28"
   },
   "beni-hasan": {
     "history": {
