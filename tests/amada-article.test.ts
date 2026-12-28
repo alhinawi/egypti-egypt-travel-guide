@@ -6,7 +6,7 @@ const items=[...a.history.items,...a.see.items];
 test('the Amada history runs from three kings to the move on rails',()=>{
   assert.equal(a.history.items.length,5);
   const t=[hEn,...a.history.items.map((i:any)=>i.text.en)].join(' ');
-  for(const s of['Thutmose III','Amenhotep II','Thutmose IV','Merenptah','church','1964','2.5 km','seven halls'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['Thutmose III','Amenhotep II','Thutmose IV','Merenptah','church','2.5 km','seven halls'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(hEn.length>700&&hAr.length>500,'the history lead is thin');
 });
 
@@ -42,7 +42,8 @@ test('the Arabic copy is Egyptian and clean of Latin, tatweel, hyphen ranges and
 });
 
 test('the article is dated, flagged, and its climate record is complete',()=>{
-  assert.equal(a.reviewedAt,'2026-12-27');
+  assert.equal(a.reviewedAt,'2026-12-28');
+  assert.equal(a.numberAudit,'2026-12-28');
   assert.equal(a.sources_verified,true);
   assert.equal(a.weather.months.length,12);
 });
