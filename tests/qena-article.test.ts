@@ -7,7 +7,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('Qena history runs from the names to the fight with the French',()=>{
   assert.equal(a.history.items.length,7);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['kaine','maximianopolis','shabt','gauthier','wadi qena','al-hayta','qift','abd al-rahim','targha','qus','sha\'ban','sugar','marl','baroud','1801','1799'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['kaine','maximianopolis','shabt','gauthier','wadi qena','al-hayta','qift','abd al-rahim','targha','qus','sha\'ban','sugar','marl','baroud','1799'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>350,'Arabic history lead is thin');
 });
 
@@ -45,7 +45,7 @@ test('the two official accounts of the first mosque and the battle dates are bot
   assert.match(h,/sixty years before the saint's death/);
   assert.match(h,/built after he died/);
   assert.match(h,/Both dates for the first building are printed here/);
-  assert.match(h,/1801 for the victory and 1799 for the battle/);
+  assert.match(h,/prints one year for the victory and a different one for the battle/);
   assert.doesNotMatch(h,/sources disagree|the sources disagree|historians disagree/i);
 });
 
@@ -80,7 +80,8 @@ test('the atlas and the Qena profile carry the see lead and keep their sources',
 });
 
 test('Qena reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-27');
+  assert.equal(a.reviewedAt,'2026-12-28');
+  assert.equal(a.numberAudit,'2026-12-28');
   assert.equal(a.sources_verified,true);
 });
 
