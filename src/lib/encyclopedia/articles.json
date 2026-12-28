@@ -6641,7 +6641,15 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
             "https://www.britannica.com/place/Valley-of-the-Kings"
-          ]
+          ],
+          "numberSources": {
+            "120": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
+              ],
+              "reason": "The chamber count for KV5 comes from the English reference alone; the Theban Mapping Project records the tomb's excavation but the figure as written is not printed on the pages this article cites, so it stands with this reason and is described as more than 120."
+            }
+          }
         },
         {
           "text": {
@@ -6652,7 +6660,13 @@
             "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
             "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83",
             "https://www.britannica.com/place/Valley-of-the-Kings"
-          ]
+          ],
+          "numberSources": {
+            "1922": [
+              "https://www.britannica.com/place/Valley-of-the-Kings",
+              "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
+            ]
+          }
         },
         {
           "text": {
@@ -6673,7 +6687,17 @@
             "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
             "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83",
             "https://www.britannica.com/place/Valley-of-the-Kings"
-          ]
+          ],
+          "numberSources": {
+            "1922": [
+              "https://www.britannica.com/place/Valley-of-the-Kings",
+              "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
+            ],
+            "1979": [
+              "https://www.britannica.com/place/Valley-of-the-Kings",
+              "https://whc.unesco.org/en/list/87/"
+            ]
+          }
         }
       ]
     },
@@ -6787,7 +6811,7 @@
       ]
     },
     "sources_verified": true,
-    "reviewedAt": "2026-12-18",
+    "reviewedAt": "2026-12-28",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
@@ -6844,7 +6868,17 @@
           "source_urls": [
             "https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings",
             "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
-          ]
+          ],
+          "numberSources": {
+            "1539": [
+              "https://www.britannica.com/place/Valley-of-the-Kings",
+              "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
+            ],
+            "1075 BC": [
+              "https://www.britannica.com/place/Valley-of-the-Kings",
+              "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
+            ]
+          }
         },
         {
           "text": {
@@ -6866,7 +6900,21 @@
             "https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings",
             "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
             "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83"
-          ]
+          ],
+          "numberSources": {
+            "65": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
+              ],
+              "reason": "The English reference's summary count of tombs and chambers; its own history section gives at least 63 and the Arabic reference gives 63, so the item prints the discrepancy rather than picking one, and the figure stands with this reason."
+            },
+            "63": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
+              ],
+              "reason": "The English reference's own history section gives at least 63 against its summary's 65, and the Arabic reference gives 63; both are Wikipedia, so the figure stands with this reason and the item shows the two counts side by side."
+            }
+          }
         },
         {
           "text": {
@@ -6876,7 +6924,19 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
             "https://www.britannica.com/place/Valley-of-the-Kings"
-          ]
+          ],
+          "numberSources": {
+            "120": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
+              ],
+              "reason": "The chamber count for KV5 comes from the English reference alone; the Theban Mapping Project records the tomb's excavation but the figure as written is not printed on the pages this article cites, so it stands with this reason and is described as more than 120."
+            },
+            "62": [
+              "https://www.britannica.com/place/Valley-of-the-Kings",
+              "https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings"
+            ]
+          }
         },
         {
           "text": {
@@ -6898,7 +6958,17 @@
             "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
             "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83",
             "https://whc.unesco.org/en/list/87/"
-          ]
+          ],
+          "numberSources": {
+            "1922": [
+              "https://www.britannica.com/place/Valley-of-the-Kings",
+              "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
+            ],
+            "1979": [
+              "https://www.britannica.com/place/Valley-of-the-Kings",
+              "https://whc.unesco.org/en/list/87/"
+            ]
+          }
         }
       ]
     },
@@ -6944,7 +7014,8 @@
       "lat": 25.74025,
       "lon": 32.602358,
       "source": "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83"
-    }
+    },
+    "numberAudit": "2026-12-28"
   },
   "hatshepsut": {
     "see": {
