@@ -55041,7 +55041,19 @@
             "https://egymonuments.gov.eg/en/monuments/aswan-cemetery/",
             "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D8%A7%D9%84%D9%81%D8%A7%D8%B7%D9%85%D9%8A%D8%A9_%D8%A8%D8%A3%D8%B3%D9%88%D8%A7%D9%86",
             "https://www.archnet.org/sites/3558"
-          ]
+          ],
+          "numberSources": {
+            "909": [
+              "https://www.archnet.org/sites/3558",
+              "https://www.britannica.com/topic/Fatimid-dynasty",
+              "https://www.metmuseum.org/toah/hd/fati/hd_fati.htm"
+            ],
+            "1171": [
+              "https://www.archnet.org/sites/3558",
+              "https://www.britannica.com/topic/Fatimid-dynasty",
+              "https://www.metmuseum.org/toah/hd/fati/hd_fati.htm"
+            ]
+          }
         },
         {
           "text": {
@@ -55261,7 +55273,7 @@
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة."
     },
     "sources_verified": true,
-    "reviewedAt": "2026-12-27",
+    "reviewedAt": "2026-12-28",
     "map": {
       "lat": 24.088222,
       "lon": 32.878837,
@@ -55272,7 +55284,8 @@
       "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D8%A7%D9%84%D9%81%D8%A7%D8%B7%D9%85%D9%8A%D8%A9_%D8%A8%D8%A3%D8%B3%D9%88%D8%A7%D9%86": "المقابر الفاطمية بأسوان، ويكيبيديا العربية",
       "https://ar.wikipedia.org/wiki/%D9%85%D8%B4%D9%87%D8%AF_%D8%A7%D9%84%D8%B3%D8%A8%D8%B9%D8%A9_%D9%88%D8%A7%D9%84%D8%B3%D8%A8%D8%B9%D9%8A%D9%86": "مشهد السبع وسبعين، ويكيبيديا العربية",
       "https://www.archnet.org/sites/3558": "Archnet, Aswan Necropolis (Fatimid Cemetery)"
-    }
+    },
+    "numberAudit": "2026-12-28"
   },
   "valley-of-the-queens": {
     "history": {
