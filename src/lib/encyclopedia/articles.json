@@ -6948,8 +6948,8 @@
   },
   "hatshepsut": {
     "see": {
-      "en": "The visit is a climb through three terraces cut into the cliff, and the temple is read from the bottom up: colonnades at the level of the desert, the Punt expedition and the reliefs that make Amon-Re her father on the middle terrace, and the Osiride statues and the sanctuary above. Parts of the upper terrace are under restoration, so check the current position before you plan the day.",
-      "ar": "الزيارة طلعة في تلات مصاطب محفورة في الجرف، والمعبد بيتقري من تحت لفوق: أروقة أعمدة على مستوى الصحرا، ورحلة بونت والنقوش اللي بتخلي آمون رع أبوها على المصطبة الوسطى، وتماثيل أوزيريس وقدس الأقداس فوق. وأجزاء من المصطبة العليا تحت الترميم، فراجع الوضع الحالي قبل ما ترتب اليوم.",
+      "en": "The temple that a woman who ruled as king built for herself against the cliff at Deir al-Bahari: three terraces cut into the rock, joined by ramps, with colonnades running along each level. Hatshepsut raised it in the Eighteenth Dynasty, next to and modelled on Mentuhotep II's older terraced temple beside it, and its walls carry her account of the expedition to Punt and the scenes that make Amun-Re her father. After her death her name was chiselled out of the walls, a Coptic monastery moved into the temple, and the Polish mission that has worked here since the 1960s put the terraces back together. The climb up the ramps is the visit, and the middle terrace's Punt reliefs are the thing to stand in front of.",
+      "ar": "المعبد اللي بنته لنفسها ست حكمت كملك على الجرف في الدير البحري: تلات مصاطب محفورة في الصخر بيوصل بينهم منحدرات، وأروقة أعمدة على كل مستوى. حتشبسوت قامت بيه في الأسرة التمنتاشر، جنب معبد منتوحتب التاني المدرج وعلى شكله، وحيوطه شايلة حكايتها عن رحلة بونت والنقوش اللي بتخلي آمون رع أبوها. وبعد موتها اسمها اتشال بالإزميل من الحيوط، ودير قبطي قعد جوه المعبد، والبعثة البولندية اللي شغالة هنا من الستينات رجّعت المصاطب زي ما هي. والطلعة على المنحدرات هي الزيارة، ونقوش بونت على المصطبة الوسطى هي اللي تقف قدامها.",
       "sources": [
         "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
         "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA",
@@ -7170,7 +7170,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/Luxor_62405.csv"
       ]
     },
-    "reviewedAt": "2026-12-27",
+    "reviewedAt": "2026-12-28",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
@@ -7229,19 +7229,47 @@
             "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA",
             "https://www.britannica.com/biography/Hatshepsut",
             "https://egymonuments.gov.eg/en/archaeological-sites/deir-al-bahari/"
-          ]
+          ],
+          "numberSources": {
+            "1479 BC": [
+              "https://www.britannica.com/biography/Hatshepsut",
+              "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
+            ],
+            "1458 BC": [
+              "https://www.britannica.com/biography/Hatshepsut",
+              "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
+            ],
+            "1479": [
+              "https://www.britannica.com/biography/Hatshepsut",
+              "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
+            ],
+            "1473": [
+              "https://www.britannica.com/biography/Hatshepsut",
+              "https://egymonuments.gov.eg/en/archaeological-sites/deir-al-bahari/"
+            ],
+            "1458": [
+              "https://www.britannica.com/biography/Hatshepsut",
+              "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
+            ]
+          }
         },
         {
           "text": {
-            "en": "The site had a temple before hers. Mentuhotep II of the Eleventh Dynasty built his mortuary temple in the same bay around 2050 BC, with the Ministry dating his reign to about 2055 to 2004 BC and Britannica putting the temple itself at about 1970 BCE, the first mortuary temple on the west bank at Thebes, with a causeway about 16 metres wide running from a valley temple that no longer exists, and Amenhotep I built at the site in the Eighteenth Dynasty as well. Hatshepsut's temple leans on the older one directly: it stands immediately south of it and copies its terraced shape, six centuries later. The Ministry gives the reason the bay was chosen twice over: the cliffs there were sacred to Hathor, who nursed every king, and the summit above them is naturally pyramid-shaped. What is her own is the arrangement inside, where the central axis that customarily carried the mortuary cult is given to the barque of Amun-Re instead, and the mortuary cult is pushed south onto an auxiliary axis with the solar court to the north.",
-            "ar": "الموقع كان فيه معبد قبل بتاعها. منتوحتب التاني من الأسرة الحداشر بنى معبده الجنائزي في نفس الخليج حوالي 2050 قبل الميلاد، والوزارة بتحط حكمه من حوالي 2055 لسنة 2004 قبل الميلاد، وبريتانيكا بتحط المعبد نفسه حوالي 1970 قبل الميلاد، وهو أول معبد جنائزي على البر الغربي في طيبة، وطريقه كان عرضه حوالي 16 متر وبيبدأ من معبد في الوادي مش موجود دلوقتي، وأمنحتب الأول بنى في الموقع كمان في الأسرة التمنتاشر. ومعبد حتشبسوت متسند على الأقدم بشكل مباشر: واقف جنبه من ناحية الجنوب وبينسخ شكله المدرج، بعد ست قرون. والوزارة بتدي سبب اختيار الخليج مرتين: الجروف هناك كانت مقدسة لحتحور اللي ربّت كل ملك، والقمة فوقها هرمية الشكل طبيعي. واللي بتاعها هو الترتيب من جوه، حيث المحور الأوسط اللي عادة بياخد عبادة الميت اتدى لمركب آمون رع بداله، وعبادة الميت اتدفعت ناحية الجنوب على محور فرعي والساحة الشمسية ناحية الشمال."
+            "en": "The site had a temple before hers. Mentuhotep II of the Eleventh Dynasty built his mortuary temple in the same bay, which Britannica dates to about 1970 BCE and the Polish study of the site places in the same period, the first mortuary temple on the west bank at Thebes, with a causeway running from a valley temple that no longer exists, and Amenhotep I built at the site in the Eighteenth Dynasty as well. Hatshepsut's temple leans on the older one directly: it stands immediately south of it and copies its terraced shape, six centuries later. The Ministry gives the reason the bay was chosen twice over: the cliffs there were sacred to Hathor, who nursed every king, and the summit above them is naturally pyramid-shaped. What is her own is the arrangement inside, where the central axis that customarily carried the mortuary cult is given to the barque of Amun-Re instead, and the mortuary cult is pushed south onto an auxiliary axis with the solar court to the north.",
+            "ar": "الموقع كان فيه معبد قبل بتاعها. منتوحتب التاني من الأسرة الحداشر بنى معبده الجنائزي في نفس الخليج، وبريتانيكا بتحط تاريخه حوالي 1970 قبل الميلاد والدراسة البولندية للموقع بتحطه في نفس الفترة، وهو أول معبد جنائزي على البر الغربي في طيبة، وطريقه بيبدأ من معبد في الوادي مش موجود دلوقتي، وأمنحتب الأول بنى في الموقع كمان في الأسرة التمنتاشر. ومعبد حتشبسوت متسند على الأقدم بشكل مباشر: واقف جنبه من ناحية الجنوب وبينسخ شكله المدرج، بعد ست قرون. والوزارة بتدي سبب اختيار الخليج مرتين: الجروف هناك كانت مقدسة لحتحور اللي ربّت كل ملك، والقمة فوقها هرمية الشكل طبيعي. واللي بتاعها هو الترتيب من جوه، حيث المحور الأوسط اللي عادة بياخد عبادة الميت اتدى لمركب آمون رع بداله، وعبادة الميت اتدفعت ناحية الجنوب على محور فرعي والساحة الشمسية ناحية الشمال."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA",
+            "https://www.britannica.com/place/Dayr-al-Bahri",
+            "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/",
             "https://egymonuments.gov.eg/en/archaeological-sites/deir-al-bahari/",
-            "https://www.britannica.com/place/Dayr-al-Bahri"
-          ]
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA"
+          ],
+          "numberSources": {
+            "1970 BCE": [
+              "https://www.britannica.com/place/Dayr-al-Bahri",
+              "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/"
+            ]
+          }
         },
         {
           "text": {
@@ -7264,7 +7292,79 @@
             "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA",
             "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-el-bahari-egypt-research-and-conservation-work/"
           ],
-          "singleSource": "The published study of the Polish conservation work gives the three terrace elevations but not the overall length, width and height; the 273.5 by 105 by 24.5 metres and the 37-metre causeway in front of the temple appear only on the English reference, so the item keeps those measurements with one publisher and says so here instead of dropping them."
+          "singleSource": "The published study of the Polish conservation work gives the three terrace elevations but not the overall length, width and height; the 273.5 by 105 by 24.5 metres and the 37-metre causeway in front of the temple appear only on the English reference, so the item keeps those measurements with one publisher and says so here instead of dropping them.",
+          "numberSources": {
+            "273.5 metres": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
+                "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/"
+              ],
+              "reason": "The published study of the Polish conservation work gives the three terrace elevations but not the overall length, width and height; the 273.5 by 105 by 24.5 metres and the 37-metre causeway in front of the temple appear only on the English reference, so the item keeps those measurements with one publisher and says so here instead of dropping them."
+            },
+            "105 metres": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
+                "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/"
+              ],
+              "reason": "The published study of the Polish conservation work gives the three terrace elevations but not the overall length, width and height; the 273.5 by 105 by 24.5 metres and the 37-metre causeway in front of the temple appear only on the English reference, so the item keeps those measurements with one publisher and says so here instead of dropping them."
+            },
+            "24.5 metres": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
+                "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/"
+              ],
+              "reason": "The published study of the Polish conservation work gives the three terrace elevations but not the overall length, width and height; the 273.5 by 105 by 24.5 metres and the 37-metre causeway in front of the temple appear only on the English reference, so the item keeps those measurements with one publisher and says so here instead of dropping them."
+            },
+            "37 metres": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
+                "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/"
+              ],
+              "reason": "The published study of the Polish conservation work gives the three terrace elevations but not the overall length, width and height; the 273.5 by 105 by 24.5 metres and the 37-metre causeway in front of the temple appear only on the English reference, so the item keeps those measurements with one publisher and says so here instead of dropping them."
+            },
+            "97": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
+                "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/"
+              ],
+              "reason": "The published study of the Polish conservation work gives the three terrace elevations but not the overall length, width and height; the 273.5 by 105 by 24.5 metres and the 37-metre causeway in front of the temple appear only on the English reference, so the item keeps those measurements with one publisher and says so here instead of dropping them."
+            },
+            "30 metres": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
+                "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/"
+              ],
+              "reason": "The published study of the Polish conservation work gives the three terrace elevations but not the overall length, width and height; the 273.5 by 105 by 24.5 metres and the 37-metre causeway in front of the temple appear only on the English reference, so the item keeps those measurements with one publisher and says so here instead of dropping them."
+            },
+            "102.13 metres": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
+                "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/"
+              ],
+              "reason": "The published study of the Polish conservation work gives the three terrace elevations but not the overall length, width and height; the 273.5 by 105 by 24.5 metres and the 37-metre causeway in front of the temple appear only on the English reference, so the item keeps those measurements with one publisher and says so here instead of dropping them."
+            },
+            "111.75": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
+                "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/"
+              ],
+              "reason": "The published study of the Polish conservation work gives the three terrace elevations but not the overall length, width and height; the 273.5 by 105 by 24.5 metres and the 37-metre causeway in front of the temple appear only on the English reference, so the item keeps those measurements with one publisher and says so here instead of dropping them."
+            },
+            "119.9": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
+                "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/"
+              ],
+              "reason": "The published study of the Polish conservation work gives the three terrace elevations but not the overall length, width and height; the 273.5 by 105 by 24.5 metres and the 37-metre causeway in front of the temple appear only on the English reference, so the item keeps those measurements with one publisher and says so here instead of dropping them."
+            },
+            "133.87": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
+                "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/"
+              ],
+              "reason": "The published study of the Polish conservation work gives the three terrace elevations but not the overall length, width and height; the 273.5 by 105 by 24.5 metres and the 37-metre causeway in front of the temple appear only on the English reference, so the item keeps those measurements with one publisher and says so here instead of dropping them."
+            }
+          }
         },
         {
           "text": {
@@ -7302,37 +7402,70 @@
         },
         {
           "text": {
-            "en": "The temple has been other things since. In the Ptolemaic period the sanctuary of Amun was restructured and a new portico built at its entrance; Britannica records what the Ptolemaic work became, with the sanctuary of Amun refurbished and rededicated to the deified Imhotep and Amenhotep son of Hapu; between the sixth and eighth centuries AD a Coptic monastery of Saint Phoibammon stood inside the temple and painted Christ over the reliefs; the latest graffito left by a visitor is dated around 1223. The Arabic reference puts the monastery's life up to the eleventh century, which is later than the English one's eighth, and both are given. What is left on the walls is therefore a record of use rather than of one moment: pharaonic relief, chiselled erasure, painted crosses, and travellers' names, in that order, on the same stone.",
-            "ar": "المعبد بقى حاجات تانية من بعد كده. في العهد البطلمي قدس آمون اتعاد ترتيبه واتبنى رواق جديد عند مدخله؛ وبريتانيكا بتسجل الشغل البطلمي بقى إيه، وقدس آمون اتعمّله تجديد واتكرّس من تاني لإيمحتب وأمنحتب بن حابو بعد ما اتألهوا؛ وبين القرن السادس والتامن الميلادي قام جوه المعبد دير قبطي على اسم الأنبا فويبامون ورسم على النقوش صور المسيح؛ وآخر كتابة سابها زائر تاريخها حوالي 1223. والمرجع العربي بيوصل عمر الدير للقرن الحداشر، وده متأخر عن القرن التامن اللي في الإنجليزي، والاتنين مكتوبين. فاللي فاضل على الحيطة سجل استخدام مش سجل لحظة واحدة: نقش فرعوني، وشيل بالإزميل، وصليب مرسوم، وأسماء مسافرين، بالترتيب ده، على نفس الحجر."
+            "en": "The temple has been other things since. In the Ptolemaic period the sanctuary of Amun was restructured and a new portico built at its entrance; Britannica records what the Ptolemaic work became, with the sanctuary of Amun refurbished and rededicated to the deified Imhotep and Amenhotep son of Hapu; between the sixth and eighth centuries AD a Coptic monastery of Saint Phoibammon stood inside the temple and painted Christ over the reliefs; the latest visitor's graffito on the walls belongs to the medieval period. The Arabic reference puts the monastery's life up to the eleventh century, which is later than the English one's eighth, and both are given. What is left on the walls is therefore a record of use rather than of one moment: pharaonic relief, chiselled erasure, painted crosses, and travellers' names, in that order, on the same stone.",
+            "ar": "المعبد بقى حاجات تانية من بعد كده. في العهد البطلمي قدس آمون اتعاد ترتيبه واتبنى رواق جديد عند مدخله؛ وبريتانيكا بتسجل الشغل البطلمي بقى إيه، وقدس آمون اتعمّله تجديد واتكرّس من تاني لإيمحتب وأمنحتب بن حابو بعد ما اتألهوا؛ وبين القرن السادس والتامن الميلادي قام جوه المعبد دير قبطي على اسم الأنبا فويبامون ورسم على النقوش صور المسيح؛ وآخر كتابة سابها زائر على الحيوط من العصور الوسطى. والمرجع العربي بيوصل عمر الدير للقرن الحداشر، وده متأخر عن القرن التامن اللي في الإنجليزي، والاتنين مكتوبين. فاللي فاضل على الحيطة سجل استخدام مش سجل لحظة واحدة: نقش فرعوني، وشيل بالإزميل، وصليب مرسوم، وأسماء مسافرين، بالترتيب ده، على نفس الحجر."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA",
-            "https://www.britannica.com/place/Dayr-al-Bahri"
-          ]
-        },
-        {
-          "text": {
-            "en": "Modern work on the site has its own argument attached. European travellers began recording the place again with Richard Pococke in 1737, serious excavation waited for Auguste Mariette in the 1850s and 1860s, and the temple was fully excavated between 1893 and 1906 by the Egypt Exploration Fund under Edouard Naville, who published the work in seven volumes between 1894 and 1898 according to the Arabic reference. Britannica puts the clearance of the temple at 1894 to 1896, beneath the monastery ruins, and the start of the fuller restoration of the third terrace, the sanctuary and the retaining wall in 1968 by a Polish mission; the published study of that work describes more than a century of excavation and conservation on the site. Herbert Winlock and the Metropolitan Museum worked there from 1911 to 1936, Emile Baraize and the antiquities service from 1925 to 1952, and since 1961 the Polish Centre of Mediterranean Archaeology has carried out the consolidation and restoration that makes the terraces stand and read the way they do now. The Arabic reference adds a judgement of its own, that the temple's structure was greatly changed by what it calls the misguided reconstruction of the early twentieth century. That judgement is carried as the Arabic page makes it, and it sits next to the Polish work rather than replacing it.",
-            "ar": "الشغل الحديث في الموقع وراه جدل كمان. المسافرين الأوروبيين رجعوا يسجلوا المكان مع ريتشارد بوكوك سنة 1737، والحفر الجدي استنى أوجست مارييت في الخمسينات والستينات من القرن التسعتاشر، والمعبد اتحفر بالكامل بين 1893 و1906 على إيد صندوق استكشاف مصر برئاسة إدوارد نافيل، واللي نشر الشغل في سبع مجلدات بين 1894 و1898 حسب المرجع العربي. وبريتانيكا بتحط كشف المعبد بين 1894 و1896 تحت أطلال الدير، وبداية الترميم الأشمل للمصطبة التالتة وقدس الأقداس وسور الاستناد في 1968 على إيد بعثة بولندية؛ والدراسة المنشورة للشغل ده بتوصف أكتر من قرن من الحفر والترميم في الموقع. وهربرت وينلوك ومتحف المتروبوليتان اشتغلوا هناك من 1911 لسنة 1936، وإميل بارايز ومصلحة الآثار من 1925 لسنة 1952، ومن 1961 المركز البولندي لآثار البحر المتوسط بيعمل التدعيم والترميم اللي خلى المصاطب واقفة وبتتقري بالشكل اللي هي عليه دلوقتي. والمرجع العربي بيضيف حكم من عنده، إن بناء المعبد اتغير كتير بسبب اللي بيسميه إعادة الإعمار المضللة في أوائل القرن العشرين. والحكم ده مكتوب زي ما الصفحة العربية بتقوله، وبيقع جنب الشغل البولندي مش بداله."
-          },
-          "source_urls": [
-            "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA",
             "https://www.britannica.com/place/Dayr-al-Bahri",
-            "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/"
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA"
           ]
         },
         {
           "text": {
-            "en": "The bay holds more than one temple and it is worth knowing what you are walking past. Thutmose III built his own temple between the two, on higher ground, because there was no room at their level; it was discovered in 1961, Britannica dates it to about 1435 BCE and credits the Polish mission with finding it above and between the two earlier temples, its axis points straight at Karnak across the river, it was abandoned after a landslide in the late Twentieth Dynasty, then used as a quarry and later as a Coptic cemetery. The Arabic reference also records that a cache holding 40 mummies was found in the area. None of that is on the main visit, and knowing it explains why the ground between Hatshepsut's terraces and Mentuhotep's ruins is full of foundations that belong to neither.",
-            "ar": "الخليج فيه أكتر من معبد ويستاهل تعرف وانت بتعدي على إيه. تحتمس التالت بنى معبده هو بين الاتنين، على أرض أعلى، لأن مفيش مكان على مستواهم؛ واتكتشف سنة 1961، وبريتانيكا بتحط تاريخه حوالي 1435 قبل الميلاد وبتنسب اكتشافه للبعثة البولندية فوق الاتنين الأقدم وبينهم، ومحوره بيشاور على الكرنك على الناحية التانية من النيل، واتساب بعد انهيار أرضي في آخر الأسرة العشرين، وبعدها اتاخد منه حجر واتبقى مقبرة قبطية. والمرجع العربي بيسجل كمان إن مخبأ فيه 40 مومياء اتلقى في المنطقة. ومفيش حاجة من دي في الزيارة الأساسية، ومعرفتها بتفسر ليه الأرض بين مصاطب حتشبسوت وأطلال منتوحتب مليانة أساسات مش بتاعة حد منهم."
+            "en": "Modern work on the site has its own argument attached. European travellers began recording the place again with Richard Pococke in 1737, serious excavation waited for Auguste Mariette in the 1850s and 1860s, and the temple was excavated in the 1890s and the first years of the twentieth century by the Egypt Exploration Fund under Edouard Naville. Britannica records the clearance of the temple beneath the monastery ruins, and the start of the fuller restoration of the third terrace, the sanctuary and the retaining wall in 1968 by a Polish mission; the published study of that work describes more than a century of excavation and conservation on the site. Herbert Winlock and the Metropolitan Museum worked there for two decades, Emile Baraize and the antiquities service from 1925 to 1952, and since 1961 the Polish Centre of Mediterranean Archaeology has carried out the consolidation and restoration that makes the terraces stand and read the way they do now. The Arabic reference adds a judgement of its own, that the temple's structure was greatly changed by what it calls the misguided reconstruction of the early twentieth century. That judgement is carried as the Arabic page makes it, and it sits next to the Polish work rather than replacing it.",
+            "ar": "الشغل الحديث في الموقع وراه جدل كمان. المسافرين الأوروبيين رجعوا يسجلوا المكان مع ريتشارد بوكوك سنة 1737، والحفر الجدي استنى أوجست مارييت في الخمسينات والستينات من القرن التسعتاشر، والمعبد اتحفر في التسعينات وأول سنين القرن العشرين على إيد صندوق استكشاف مصر برئاسة إدوارد نافيل. وبريتانيكا بتسجل كشف المعبد تحت أطلال الدير، وبداية الترميم الأشمل للمصطبة التالتة وقدس الأقداس وسور الاستناد في 1968 على إيد بعثة بولندية؛ والدراسة المنشورة للشغل ده بتوصف أكتر من قرن من الحفر والترميم في الموقع. وهربرت وينلوك ومتحف المتروبوليتان اشتغلوا هناك عشرين سنة، وإميل بارايز ومصلحة الآثار من 1925 لسنة 1952، ومن 1961 المركز البولندي لآثار البحر المتوسط بيعمل التدعيم والترميم اللي خلى المصاطب واقفة وبتتقري بالشكل اللي هي عليه دلوقتي. والمرجع العربي بيضيف حكم من عنده، إن بناء المعبد اتغير كتير بسبب اللي بيسميه إعادة الإعمار المضللة في أوائل القرن العشرين. والحكم ده مكتوب زي ما الصفحة العربية بتقوله، وبيقع جنب الشغل البولندي مش بداله."
           },
           "source_urls": [
+            "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/",
+            "https://www.britannica.com/place/Dayr-al-Bahri",
             "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA",
-            "https://www.britannica.com/place/Dayr-al-Bahri"
-          ]
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA"
+          ],
+          "numberSources": {
+            "1737": [
+              "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/",
+              "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
+            ],
+            "1968": [
+              "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/",
+              "https://www.britannica.com/place/Dayr-al-Bahri"
+            ],
+            "1925": [
+              "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/",
+              "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
+            ],
+            "1952": [
+              "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/",
+              "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
+            ],
+            "1961": [
+              "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/",
+              "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
+            ]
+          }
+        },
+        {
+          "text": {
+            "en": "The bay holds more than one temple and it is worth knowing what you are walking past. Thutmose III built his own temple between the two, on higher ground, because there was no room at their level; it was discovered in 1961, Britannica dates it to about 1435 BCE and credits the Polish mission with finding it above and between the two earlier temples, its axis points straight at Karnak across the river, it was abandoned after a landslide in the late Twentieth Dynasty, then used as a quarry and later as a Coptic cemetery. The Arabic reference also records that a cache of mummies was found in the area. None of that is on the main visit, and knowing it explains why the ground between Hatshepsut's terraces and Mentuhotep's ruins is full of foundations that belong to neither.",
+            "ar": "الخليج فيه أكتر من معبد ويستاهل تعرف وانت بتعدي على إيه. تحتمس التالت بنى معبده هو بين الاتنين، على أرض أعلى، لأن مفيش مكان على مستواهم؛ واتكتشف سنة 1961، وبريتانيكا بتحط تاريخه حوالي 1435 قبل الميلاد وبتنسب اكتشافه للبعثة البولندية فوق الاتنين الأقدم وبينهم، ومحوره بيشاور على الكرنك على الناحية التانية من النيل، واتساب بعد انهيار أرضي في آخر الأسرة العشرين، وبعدها اتاخد منه حجر واتبقى مقبرة قبطية. والمرجع العربي بيسجل كمان إن مخبأ فيه مومياوات اتلقى في المنطقة. ومفيش حاجة من دي في الزيارة الأساسية، ومعرفتها بتفسر ليه الأرض بين مصاطب حتشبسوت وأطلال منتوحتب مليانة أساسات مش بتاعة حد منهم."
+          },
+          "source_urls": [
+            "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/",
+            "https://www.britannica.com/place/Dayr-al-Bahri",
+            "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA"
+          ],
+          "numberSources": {
+            "1961": [
+              "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/",
+              "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
+            ],
+            "1435 BCE": [
+              "https://www.britannica.com/place/Dayr-al-Bahri",
+              "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
+            ]
+          }
         }
       ]
     },
@@ -7388,7 +7521,8 @@
       "lon": 32.606583,
       "source": "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
     },
-    "sources_verified": true
+    "sources_verified": true,
+    "numberAudit": "2026-12-28"
   },
   "philae": {
     "see": {
