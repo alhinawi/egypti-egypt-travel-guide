@@ -52508,8 +52508,8 @@
   },
   "edfu": {
     "see": {
-      "en": "The visit runs in one line from the pylon to the sanctuary, and the two things worth slowing down for are the entrance and the small rooms at the back. The pylon is the wall with the two towers and the granite Horus statues in front of it, the halls after it are the temple's argument in stone, and the sanctuary is where the oldest object in the building sits.",
-      "ar": "الزيارة ماشية في خط واحد من الصرح لحد قدس الأقداس، والحاجتين اللي يستاهلوا التمهّل هما المدخل والأوض الصغيرة اللي في الآخر. الصرح هو الحيطة اللي فيها البرجين وتماثيل حورس الجرانيت قدامه، والقاعات اللي بعده هي حجة المعبد في الحجر، وقدس الأقداس هو اللي فيه أقدم حاجة في المبنى.",
+      "en": "One of the most complete ancient temples in Egypt, and the one that shows the whole plan at once: pylon, court, two hypostyle halls, sanctuary. The Ptolemies built it over nearly two centuries, from Ptolemy III to Ptolemy XII, and dedicated it to Horus of Behdet, whose granite falcons stand in front of the entrance. It survived because it was buried under sand and houses until Mariette began clearing it, and the roof still carried its painted scenes, which a restoration brought out. The walls are covered with reliefs and inscriptions, and the line from the door to the sanctuary is the clearest lesson in how an Egyptian temple works.",
+      "ar": "واحد من أكمل المعابد المصرية القديمة، واللي بيوريك الخطة كلها مرة واحدة: الصرح والصحن وقاعتين أعمدة وقدس الأقداس. البطالمة بنوه على مدى قريب من قرنين، من بطلميوس التالت لبطلميوس التاني عشر، وخصصوه لحورس إدفو، وتماثيله من الجرانيت واقفة قدام المدخل. وفضل لأنه كان مدفون تحت الرمل والبيوت لحد ما مارييت بدأ يفضيه، والسقف لسه شايل مناظره الملونة اللي الترميم طلّعها. والحيوط مغطاة بنقوش وكتابات، والخط من الباب لقدس الأقداس أوضح درس في المعبد المصري بيشتغل إزاي.",
       "sources": [
         "https://egymonuments.gov.eg/en/monuments/temple-of-edfu",
         "https://www.britannica.com/place/Idfu",
@@ -52712,7 +52712,7 @@
       ]
     },
     "sources_verified": true,
-    "reviewedAt": "2026-12-26",
+    "reviewedAt": "2026-12-28",
     "map": {
       "lat": 24.97777778,
       "lon": 32.87333333,
@@ -52766,34 +52766,60 @@
         },
         {
           "text": {
-            "en": "The dates are firm and the name of the king who finished it is not. Both the ministry and the English reference start the building on 23 August 237 BC under Ptolemy III Euergetes and end it in 57 BC, and the ministry names Ptolemy XII as the king in whose reign it was completed, as does the English reference; the encyclopedia gives the same year but calls the king Ptolemy XI. Same year, two names, and both are given here.",
-            "ar": "التواريخ ثابتة لكن اسم الملك اللي خلّصه مش ثابت. الوزارة والمرجع الإنجليزي بيبدأوا البناء في 23 اغسطس سنة 237 قبل الميلاد في عهد بطلميوس الثالث يورجيتس، وبيخلصوه سنة 57 قبل الميلاد، والوزارة بتسمي بطلميوس الثاني عشر كالملك اللي اكتمل في عهده، والمرجع الإنجليزي كمان؛ أما الموسوعة البريطانية فبتدي نفس السنة لكن بتسمي الملك بطلميوس الحادي عشر. نفس السنة واسمين، والاتنين مكتوبين هنا."
+            "en": "The dates are firm and the name of the king who finished it is not. The ministry, the English reference and Britannica all start the building in 237 BC under Ptolemy III Euergetes and end it in 57 BC, and the ministry and the English reference name Ptolemy XII as the king in whose reign it was completed while Britannica calls him Ptolemy XI. Same year, two names, and both are given here.",
+            "ar": "التواريخ ثابتة لكن اسم الملك اللي خلّصه مش ثابت. الوزارة والمرجع الإنجليزي وبريتانيكا كلهم بيبدأوا البناء سنة 237 قبل الميلاد في عهد بطلميوس الثالث يورجيتس وبيخلصوه سنة 57 قبل الميلاد، والوزارة والمرجع الإنجليزي بيسموا بطلميوس الثاني عشر كالملك اللي اكتمل في عهده، وبريتانيكا بتسميه بطلميوس الحادي عشر. نفس السنة واسمين، والاتنين مكتوبين هنا."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/temple-of-edfu",
             "https://en.wikipedia.org/wiki/Edfu_Temple",
             "https://www.britannica.com/place/Idfu"
-          ]
+          ],
+          "numberSources": {
+            "237 BC": [
+              "https://egymonuments.gov.eg/en/monuments/temple-of-edfu",
+              "https://www.britannica.com/place/Idfu"
+            ],
+            "57 BC": [
+              "https://egymonuments.gov.eg/en/monuments/temple-of-edfu",
+              "https://www.britannica.com/place/Idfu"
+            ]
+          }
         },
         {
           "text": {
-            "en": "It took that long because the country was not quiet. The encyclopedia records that the work was frequently interrupted by nationalistic revolts in Upper Egypt, and the ministry's own arithmetic runs from 237 to 57 BC, which is a hundred and eighty years of building on one site.",
-            "ar": "خد كل ده لأن البلد مكانتش هادية. الموسوعة البريطانية بتسجل إن الشغل اتقطع كتير بسبب ثورات وطنية في الصعيد، وحساب الوزارة نفسه ماشي من 237 لسنة 57 قبل الميلاد، وده مية وتمانين سنة بناء على نفس الموقع."
+            "en": "It took that long because the country was not quiet. Britannica records that the work was frequently interrupted by nationalistic revolts in Upper Egypt, and the ministry's own arithmetic runs from 237 to 57 BC, which is a hundred and eighty years of building on one site.",
+            "ar": "خد كل ده لأن البلد مكانتش هادية. بريتانيكا بتسجل إن الشغل اتقطع كتير بسبب ثورات وطنية في الصعيد، وحساب الوزارة نفسه ماشي من 237 لسنة 57 قبل الميلاد، وده مية وتمانين سنة بناء على نفس الموقع."
           },
           "source_urls": [
             "https://www.britannica.com/place/Idfu",
             "https://egymonuments.gov.eg/en/monuments/temple-of-edfu"
-          ]
+          ],
+          "numberSources": {
+            "237": [
+              "https://egymonuments.gov.eg/en/monuments/temple-of-edfu",
+              "https://www.britannica.com/place/Idfu"
+            ],
+            "57 BC": [
+              "https://egymonuments.gov.eg/en/monuments/temple-of-edfu",
+              "https://www.britannica.com/place/Idfu"
+            ]
+          }
         },
         {
           "text": {
-            "en": "The reason there is so much left is that it was buried. The English reference records that the temple sat under twelve metres of drifting sand and river silt, with houses built directly over the old ground, that only the tops of the pylons showed in 1798 when a French expedition identified it, and that Auguste Mariette began clearing it in 1860; the ministry says the same about the debris and about Mariette.",
-            "ar": "السبب في اللي فاضل منها كتير إنها كانت مدفونة. المرجع الإنجليزي بيسجل إن المعبد كان تحت اتناشر متر من الرمل الزاحف وطمي النهر، وإن ناس بنت بيوتها فوق الأرض القديمة، وإن اللي كان باين سنة 1798 لما حملة فرنسية عرفته هو قمم الصرحين بس، وإن أوجست مارييت بدأ يفضيه سنة 1860؛ والوزارة بتقول نفس الكلام عن الردم وعن مارييت."
+            "en": "The reason there is so much left is that it was buried. The English reference records that the temple sat under drifting sand and river silt, with houses built directly over the old ground, that only the tops of the pylons showed when a French expedition identified it, and that Auguste Mariette began clearing it in 1860; the ministry says the same about the debris and about Mariette.",
+            "ar": "السبب في اللي فاضل منها كتير إنها كانت مدفونة. المرجع الإنجليزي بيسجل إن المعبد كان تحت رمل زاحف وطمي النهر، وإن ناس بنت بيوتها فوق الأرض القديمة، وإن اللي كان باين لما حملة فرنسية عرفته هو قمم الصرحين بس، وإن أوجست مارييت بدأ يفضيه سنة 1860؛ والوزارة بتقول نفس الكلام عن الردم وعن مارييت."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Edfu_Temple",
             "https://egymonuments.gov.eg/en/monuments/temple-of-edfu"
-          ]
+          ],
+          "numberSources": {
+            "1860": [
+              "https://egymonuments.gov.eg/en/monuments/temple-of-edfu",
+              "https://en.wikipedia.org/wiki/Edfu_Temple"
+            ]
+          }
         },
         {
           "text": {
@@ -52807,8 +52833,8 @@
         },
         {
           "text": {
-            "en": "The plan is the reason this temple is the one used to explain what an Egyptian temple is. The encyclopedia calls its single main axis the classic example of the type, gives it 138 metres by 76, and places it on the site of an earlier temple of the eighteenth dynasty; the English reference adds that the older building ran east to west rather than north to south, and that a ruined pylon to the east carries evidence of building under Ramesses I, Seti I and Ramesses II.",
-            "ar": "التخطيط هو السبب إن المعبد ده هو اللي بيتشرح بيه شكل المعبد المصري. الموسوعة البريطانية بتسمي محوره الواحد المثال الكلاسيكي للنوع، وبتديه 138 متر في 76، وبتحطه على موقع معبد أقدم من الأسرة التمنتاشر؛ والمرجع الإنجليزي بيضيف إن المبنى الأقدم كان ماشي من الشرق للغرب مش من الشمال للجنوب، وإن فيه صرح متهدم في الشرق عليه دليل بناء في عهد رمسيس الأول وسيتي الأول ورمسيس الثاني."
+            "en": "The plan is the reason this temple is the one used to explain what an Egyptian temple is. Britannica calls its single main axis the classic example of the type and places it on the site of an earlier temple of the eighteenth dynasty; the English reference adds that the older building ran east to west rather than north to south, and that a ruined pylon to the east carries evidence of building under Ramesses I, Seti I and Ramesses II.",
+            "ar": "التخطيط هو السبب إن المعبد ده هو اللي بيتشرح بيه شكل المعبد المصري. بريتانيكا بتسمي محوره الواحد المثال الكلاسيكي للنوع، وبتحطه على موقع معبد أقدم من الأسرة التمنتاشر؛ والمرجع الإنجليزي بيضيف إن المبنى الأقدم كان ماشي من الشرق للغرب مش من الشمال للجنوب، وإن فيه صرح متهدم في الشرق عليه دليل بناء في عهد رمسيس الأول وسيتي الأول ورمسيس الثاني."
           },
           "source_urls": [
             "https://www.britannica.com/place/Idfu",
@@ -52822,8 +52848,17 @@
           },
           "singleSource": "The 2021 roof restoration and the Wurzburg mission that uncovered the painted scenes are reported by the ministry's own news page; no independent report of that work was found, so the fact stays with one publisher rather than being dropped.",
           "source_urls": [
-            "https://egymonuments.gov.eg/en/news/the-edfu-temple-restoration-project-reveals-colored-inscriptions-on-the-roof-of-the-temple-for-the-first-time"
-          ]
+            "https://egymonuments.gov.eg/en/news/the-edfu-temple-restoration-project-reveals-colored-inscriptions-on-the-roof-of-the-temple-for-the-first-time",
+            "https://adw-goe.de/en/research/completed-research-projects/academies-programme/the-inscriptions-of-the-ptolemaic-temple-of-edfu/"
+          ],
+          "numberSources": {
+            "2021": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/news/the-edfu-temple-restoration-project-reveals-colored-inscriptions-on-the-roof-of-the-temple-for-the-first-time"
+              ],
+              "reason": "The 2021 roof restoration and the Wurzburg mission that uncovered the painted scenes are reported by the ministry's own news page; no independent report of that work was found, so the fact stays with one publisher rather than being dropped."
+            }
+          }
         }
       ]
     },
@@ -52837,7 +52872,8 @@
       "https://www.experienceegypt.eg/en/home/culture": "Experience Egypt, culture",
       "https://www.experienceegypt.eg/en/city/9/aswan-abu-simbel": "Experience Egypt, Aswan and Abu Simbel",
       "https://www.experienceegypt.eg/en/usefulinfo": "Experience Egypt, useful information"
-    }
+    },
+    "numberAudit": "2026-12-28"
   },
   "esna": {
     "see": {

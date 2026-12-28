@@ -5,7 +5,7 @@ const hEn:string=a.history.en,hAr:string=a.history.ar,seeEn:string=a.see.en,seeA
 test('the Edfu history runs from the god to the roof',()=>{
   assert.equal(a.history.items.length,7);
   const t=a.history.items.map((i:any)=>i.text.en).join(' ');
-  for(const s of['Horus of the Winged Disk','Hathor of Dendera','23 August 237 BC','57 BC','Mariette','1860','Gottingen','138 metres','2021'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['Horus of the Winged Disk','Hathor of Dendera','237 BC','57 BC','Mariette','1860','Gottingen','2021'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(hEn.length>700&&hAr.length>600,'the history lead is thin');
 });
 
@@ -23,7 +23,7 @@ test('the see copy reads the pylon, the halls and the sanctuary',()=>{
   assert.equal(a.see.items.length,6);
   const s=a.see.items.map((i:any)=>i.text.en).join(' ');
   for(const w of['granite statues of Horus','peristyle court','foundation','sacred bark','Nectanebo II','nine chapels','laboratory'])assert.ok(s.includes(w),'see copy misses '+w);
-  assert.match(seeEn,/from the pylon to the sanctuary/);
+  assert.match(seeEn,/from the door to the sanctuary/);
 });
 
 test('every item is bilingual, sourced to https, and the two single-publisher items say why',()=>{
@@ -52,7 +52,8 @@ test('the Arabic copy is Egyptian and clean of Latin, tatweel, hyphen ranges and
 });
 
 test('the article records its review date and the flag',()=>{
-  assert.equal(a.reviewedAt,'2026-12-26');
+  assert.equal(a.reviewedAt,'2026-12-28');
+  assert.equal(a.numberAudit,'2026-12-28');
   assert.equal(a.sources_verified,true);
   assert.ok(a.history.source_urls.length>=2&&a.see.source_urls.length>=2);
 });
