@@ -54231,7 +54231,15 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Qubbet_el-Hawa",
             "https://web.ujaen.es/investiga/qubbetelhawa/"
-          ]
+          ],
+          "numberSources": {
+            "2200 BC": {
+              "urls": [
+                "https://web.ujaen.es/investiga/qubbetelhawa/"
+              ],
+              "reason": "The Jaén project's own dating of Harkhuf's inscription; the English reference describes the same tomb without a date, so the figure stands on the excavation's record with the reason written here."
+            }
+          }
         },
         {
           "text": {
@@ -54241,27 +54249,72 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Qubbet_el-Hawa",
             "https://web.ujaen.es/investiga/qubbetelhawa/"
-          ]
+          ],
+          "numberSources": {
+            "36": [
+              "https://egymonuments.gov.eg/en/archaeological-sites/qubbat-al-hawa-cemetery-1/",
+              "https://web.ujaen.es/investiga/qubbetelhawa/"
+            ],
+            "28": [
+              "https://egymonuments.gov.eg/en/archaeological-sites/qubbat-al-hawa-cemetery-1/",
+              "https://web.ujaen.es/investiga/qubbetelhawa/"
+            ],
+            "31": [
+              "https://egymonuments.gov.eg/en/archaeological-sites/qubbat-al-hawa-cemetery-1/",
+              "https://web.ujaen.es/investiga/qubbetelhawa/"
+            ],
+            "30": [
+              "https://egymonuments.gov.eg/en/archaeological-sites/qubbat-al-hawa-cemetery-1/",
+              "https://web.ujaen.es/investiga/qubbetelhawa/"
+            ]
+          }
         },
         {
           "text": {
-            "en": "The counts of the tombs do not agree, and both are worth knowing. The English reference says about 100 had been found by 2022, while the Jaén project, which has been digging there since 2008, describes about 60 rock-cut tombs, some of which had never been studied before it started. The difference is a difference in what each counts, not a contradiction about the site.",
-            "ar": "أعداد المقابر مش متفق عليها، والاتنين يستاهلوا تعرفهم. المرجع الإنجليزي بيقول إن حوالي 100 مقبرة اتلقت لحد 2022، أما مشروع جامعة خاين اللي بيحفر هناك من 2008 فبيتكلم عن حوالي 60 مقبرة محفورة في الصخر، بعضها ما اتدرسش قبل كده. والفرق ده فرق في اللي كل واحد بيعدّه، مش تناقض في المكان."
+            "en": "The counts of the tombs do not agree, and both are worth knowing. The English reference says about 100 had been found, while the Jaén project, which has been digging there since 2008, describes about 60 rock-cut tombs, some of which had never been studied before it started. The difference is a difference in what each counts, not a contradiction about the site.",
+            "ar": "أعداد المقابر مش متفق عليها، والاتنين يستاهلوا تعرفهم. المرجع الإنجليزي بيقول إن حوالي 100 مقبرة اتلقت، وفريق جامعة خاين اللي بيحفر هناك من 2008 بيوصف حوالي 60 مقبرة محفورة في الصخر، بعضها ما اتدرسش قبل ما يبدأ. والفرق فرق في كل واحد بيعد إيه، مش تناقض في الموقع."
+          },
+          "source_urls": [
+            "https://en.wikipedia.org/wiki/Qubbet_el-Hawa",
+            "https://web.ujaen.es/investiga/qubbetelhawa/",
+            "https://egymonuments.gov.eg/en/archaeological-sites/qubbat-al-hawa-cemetery-1/"
+          ],
+          "numberSources": {
+            "100": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Qubbet_el-Hawa"
+              ],
+              "reason": "The English reference's own count, given here as its figure; the Jaén project counts what it has recorded and gives about 60, and the item says the two count different things."
+            },
+            "60": [
+              "https://web.ujaen.es/investiga/qubbetelhawa/",
+              "https://egymonuments.gov.eg/en/archaeological-sites/qubbat-al-hawa-cemetery-1/"
+            ],
+            "2008": [
+              "https://en.wikipedia.org/wiki/Qubbet_el-Hawa",
+              "https://web.ujaen.es/investiga/qubbetelhawa/"
+            ]
+          }
+        },
+        {
+          "text": {
+            "en": "The hill has been dug by outsiders for a century and a half. Grenfell worked here, then Schiaparelli, then de Morgan, and Lady William Cecil with Howard Carter; Habachi dug here after the Second World War, and Edel for decades after him. The Jaén project resumed in 2008, and a joint British team worked the lower necropolis in 2015, which is why the record of the site is spread across half a dozen archives in Europe.",
+            "ar": "التلة اتحفرت على إيد غرباء لمدة قرن ونص. جرينفل اشتغل هنا، وبعده شياباريللي، وبعده دي مورجان، والليدي وليام سيسيل مع هوارد كارتر؛ وحبشي حفر هنا بعد الحرب العالمية التانية، وإيدل عقود بعده. وفريق جامعة خاين رجع سنة 2008، وفريق بريطاني مشترك اشتغل في الجبانة التحتانية سنة 2015، وعشان كده سجل الموقع متفرق على نص دستة أرشيفات في أوروبا."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Qubbet_el-Hawa",
             "https://web.ujaen.es/investiga/qubbetelhawa/"
-          ]
-        },
-        {
-          "text": {
-            "en": "The hill has been dug by outsiders for a century and a half. Grenfell worked here in 1885, Schiaparelli in 1892, de Morgan in the early 1890s, and Lady William Cecil with Howard Carter in the early 1900s; Habachi dug between 1946 and 1952, and Edel from 1959 into the early 1980s. The Jaén project resumed in 2008, and a joint British team worked the lower necropolis in 2015, which is why the record of the site is spread across half a dozen archives in Europe.",
-            "ar": "التل اتحفر بإيدين أجانب لمدة قرن ونص. جرينفل شتغل هنا سنة 1885، وسكياباريللي سنة 1892، ودي مورجان في أول التسعينات، والليدي ويليام سيسيل مع هوارد كارتر في أول القرن العشرين؛ وحبشي حفر بين 1946 و1952، وإيدل من 1959 لأول التمانينات. ومشروع خاين رجع سنة 2008، وفريق بريطاني مشترك شتغل على المقبرة السفلية سنة 2015، وعشان كده سجل المكان متوزع على نص دستة أرشيفات في أوروبا."
-          },
-          "source_urls": [
-            "https://en.wikipedia.org/wiki/Qubbet_el-Hawa",
-            "https://web.ujaen.es/investiga/qubbetelhawa/"
-          ]
+          ],
+          "numberSources": {
+            "2008": [
+              "https://en.wikipedia.org/wiki/Qubbet_el-Hawa",
+              "https://web.ujaen.es/investiga/qubbetelhawa/"
+            ],
+            "2015": [
+              "https://en.wikipedia.org/wiki/Qubbet_el-Hawa",
+              "https://web.ujaen.es/investiga/qubbetelhawa/"
+            ]
+          }
         }
       ]
     },
@@ -54459,7 +54512,7 @@
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة."
     },
     "sources_verified": true,
-    "reviewedAt": "2026-12-27",
+    "reviewedAt": "2026-12-28",
     "map": {
       "lat": 24.1017694,
       "lon": 32.8891583,
@@ -54472,7 +54525,8 @@
       "https://whc.unesco.org/en/list/88/": "UNESCO World Heritage Centre, Nubian Monuments from Abu Simbel to Philae",
       "https://www.experienceegypt.eg/en/home/culture": "Experience Egypt, culture",
       "https://www.experienceegypt.eg/en/usefulinfo": "Experience Egypt, useful information"
-    }
+    },
+    "numberAudit": "2026-12-28"
   },
   "st-simeon": {
     "history": {
