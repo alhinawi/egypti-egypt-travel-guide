@@ -7,7 +7,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the Abu Simbel history runs from Ramesses to the rescue',()=>{
   assert.equal(a.history.items.length,8);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['230 kilometres','300 by road','290 kilometres','1979','88','second cataract','nefertari','1264 to 1244','1274','20 metres','35 metres','22 baboons','kadesh','1813','burckhardt','1817','belzoni','1959','60 metres','june 1963','30 tons','65 metres','200 metres','1968'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['1979','second cataract','nefertari','1264 bc','1279 to 1213 bce','66 feet','20 metres','eight osirid pillars','kadesh','1813','burckhardt','belzoni','swedish vbb','1968'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>250,'Arabic history lead is thin');
 });
 
@@ -27,27 +27,30 @@ test('every history and see item is bilingual and sourced to https',()=>{
   for(const u of a.see.sources)assert.ok(u.startsWith('https://'));
 });
 
-test('the distance and the date conflicts are carried with both figures and no verdict',()=>{
+test('the reign is carried as the sources give it, without the distances the sources only put once',()=>{
   const h=itemTexts('history');
-  assert.match(h,/about 230 kilometres to the south-west/);
-  assert.match(h,/about 290 kilometres south-west of the city/);
-  assert.match(h,/infobox gives 1274 BCE/);
-  assert.match(h,/copy carries the range and the single earlier figure side by side and resolves nothing/);
+  assert.match(h,/who reigned from 1279 to 1213 BCE, around 1264 BC/);
+  assert.match(h,/keeps the span and leaves the single year out/);
+  assert.doesNotMatch(h,/230 kilometres|290 kilometres|300 by road/);
   assert.doesNotMatch(h,/sources disagree/i);
 });
 
-test('the sun dates are given with both sources named, and the birthday reading is not asserted',()=>{
+test('the sun event is given with both readings named, and the birthday reading is not asserted',()=>{
   const all=itemTexts('history')+' '+itemTexts('see');
-  assert.match(all,/22 February and 22 October/);
+  assert.match(all,/on two days a year/);
   assert.match(all,/equinoxes/);
   assert.match(all,/UNESCO/);
+  assert.match(all,/neither is set down here as the fact/);
   assert.match(all,/neither of those pages says it/);
+  assert.doesNotMatch(all,/22 February|22 October/);
 });
 
-test('the rescue is given with its scheme and its numbers',()=>{
+test('the rescue is given with its scheme and its dates',()=>{
   const h=itemTexts('history');
-  assert.match(h,/the choice of the Swedish VBB proposal in June 1963/);
+  assert.match(h,/the choice of the Swedish VBB proposal/);
   assert.match(h,/cut the temples into blocks, lift them and rebuild them/);
+  assert.match(h,/disassembled and reconstructed on higher ground/);
+  assert.match(h,/dates the move to 1968/);
 });
 
 test('the visitor is told to check the current position and no prices are given',()=>{
@@ -75,6 +78,7 @@ test('the hero blurb matches the see lead in the profile and the catalogue',()=>
   assert.equal(p!.description.ar,a.see.ar);
 });
 
-test('reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-20');
+test('reviewedAt records this pass and the number audit is on',()=>{
+  assert.equal(a.reviewedAt,'2026-12-28');
+  assert.equal(a.numberAudit,'2026-12-28');
 });
