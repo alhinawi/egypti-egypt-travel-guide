@@ -53,7 +53,7 @@ test('the Arabic copy is Egyptian and clean of Latin, tatweel, hyphen ranges and
 });
 
 test('the article is dated, flagged, and its map point is sourced',()=>{
-  assert.equal(a.reviewedAt,'2026-12-27');
+  assert.equal(a.reviewedAt,'2026-12-28');assert.equal(a.numberAudit,'2026-12-28');
   assert.equal(a.sources_verified,true);
   assert.equal(a.weather.months.length,12);
   assert.ok(a.map.source.startsWith('https://commons.wikimedia.org/'));
