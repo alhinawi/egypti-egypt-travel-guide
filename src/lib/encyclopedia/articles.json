@@ -55120,7 +55120,33 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Valley_of_the_Queens",
             "https://www.getty.edu/projects/valley-of-queens/"
-          ]
+          ],
+          "numberSources": {
+            "1560": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Valley_of_the_Queens"
+              ],
+              "reason": "The English reference's own opening date for the site; the Getty project gives a different span and the item prints both, so each stands as its publisher's figure."
+            },
+            "1130 BC": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Valley_of_the_Queens"
+              ],
+              "reason": "The English reference's own closing date for the site; the Getty project gives a different span and the item prints both, so each stands as its publisher's figure."
+            },
+            "1550": {
+              "urls": [
+                "https://www.getty.edu/projects/valley-of-queens/"
+              ],
+              "reason": "The Getty Conservation Institute's opening date for the same span, printed beside the English reference's figure because the two publishers date the use of the valley differently."
+            },
+            "1080 BCE": {
+              "urls": [
+                "https://www.getty.edu/projects/valley-of-queens/"
+              ],
+              "reason": "The Getty Conservation Institute's closing date for the same span, printed beside the English reference's figure because the two publishers date the use of the valley differently."
+            }
+          }
         },
         {
           "text": {
@@ -55130,7 +55156,19 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Valley_of_the_Queens",
             "https://www.getty.edu/projects/valley-of-queens/"
-          ]
+          ],
+          "numberSources": {
+            "91": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Valley_of_the_Queens"
+              ],
+              "reason": "The count of tombs in the main wadi is the English reference's; the Getty's site plans also work on the same figure but its page does not print it, so the number stands with this reason."
+            },
+            "19": [
+              "https://en.wikipedia.org/wiki/Valley_of_the_Queens",
+              "https://www.getty.edu/projects/valley-of-queens/"
+            ]
+          }
         },
         {
           "text": {
@@ -55144,13 +55182,27 @@
         },
         {
           "text": {
-            "en": "The tomb everyone comes for is Nefertari's. Ernesto Schiaparelli excavated it in 1904, and the Getty worked with Egyptian colleagues on its wall paintings between 1986 and 1992, in a tomb the institute calls among the most beautiful to have survived from Egyptian antiquity. The objects taken from it long before include fragments of a pink granite sarcophagus, sandals, pottery, shabtis and preserved leg bones, and a 2016 study of those bones could not confirm they were hers.",
-            "ar": "المقبرة اللي الكل بيجي عشانها هي مقبرة نفرتاري. إرنستو سكياباريللي حفرها سنة 1904، ومعهد جيتي اشتغل مع زمايل مصريين على رسوماتها بين 1986 و1992، في مقبرة المعهد نفسه بيسميها من أحلى اللي وصل من العصور المصرية القديمة. والحاجات اللي اتاخدت منها قبل كده بزمن فيها أجزاء من تابوت جرانيت وردي وصنادل وفخار وأوشابتي وعضم رجل محفوظ، ودراسة سنة 2016 على العضم ده ما قدرتش تأكد إنه بتاعها."
+            "en": "The tomb everyone comes for is Nefertari's. Ernesto Schiaparelli excavated it in the early twentieth century, and the Getty worked with Egyptian colleagues on its wall paintings between 1986 and 1992, in a tomb the institute calls among the most beautiful to have survived from Egyptian antiquity. The objects taken from it long before include fragments of a pink granite sarcophagus, sandals, pottery, shabtis and preserved leg bones, and a 2016 study of those bones could not confirm they were hers.",
+            "ar": "المقبرة اللي كل الناس بتيجي عشانها هي بتاعة نفرتاري. إرنستو شياباريللي حفرها في أول القرن العشرين، والجيتي اشتغل مع زمايل مصريين على رسومها من 1986 لسنة 1992، في مقبرة المعهد بيسميها من أجمل اللي فضل من العصور المصرية القديمة. والحاجات اللي اتاخدت منها قبل كده بفترة طويلة فيها شقف من تابوت جرانيت وردي وصنادل وفخار وشوابتي وعظام ساق محفوظة، ودراسة سنة 2016 للعظام دي ما قدرتش تأكد إنها بتاعتها."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Valley_of_the_Queens",
             "https://www.getty.edu/projects/valley-of-queens/"
-          ]
+          ],
+          "numberSources": {
+            "1986": [
+              "https://www.getty.edu/projects/valley-of-queens/",
+              "https://en.wikipedia.org/wiki/Valley_of_the_Queens"
+            ],
+            "1992": [
+              "https://www.getty.edu/projects/valley-of-queens/",
+              "https://en.wikipedia.org/wiki/Valley_of_the_Queens"
+            ],
+            "2016": [
+              "https://www.getty.edu/projects/valley-of-queens/",
+              "https://en.wikipedia.org/wiki/Valley_of_the_Queens"
+            ]
+          }
         },
         {
           "text": {
@@ -55216,9 +55268,28 @@
             "ar": "الوادي جزء من تسجيل طيبة في قايمة التراث العالمي من 1979، وبين 2006 و2011 معهد جيتي والجهات المصرية عملوا خطة حفاظ وإدارة للموقع، والرسومات في أغلب المقابر المرسومة اترممت سنة 2012 بعد ما تنفيذ الخطة اتوقف."
           },
           "source_urls": [
+            "https://en.wikipedia.org/wiki/Valley_of_the_Queens",
             "https://whc.unesco.org/en/list/87/",
             "https://www.getty.edu/projects/valley-of-queens/"
-          ]
+          ],
+          "numberSources": {
+            "1979": [
+              "https://whc.unesco.org/en/list/87/",
+              "https://en.wikipedia.org/wiki/Valley_of_the_Queens"
+            ],
+            "2006": [
+              "https://www.getty.edu/projects/valley-of-queens/",
+              "https://en.wikipedia.org/wiki/Valley_of_the_Queens"
+            ],
+            "2011": [
+              "https://www.getty.edu/projects/valley-of-queens/",
+              "https://en.wikipedia.org/wiki/Valley_of_the_Queens"
+            ],
+            "2012": [
+              "https://www.getty.edu/projects/valley-of-queens/",
+              "https://en.wikipedia.org/wiki/Valley_of_the_Queens"
+            ]
+          }
         }
       ]
     },
@@ -55363,7 +55434,7 @@
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
     },
     "sources_verified": true,
-    "reviewedAt": "2026-12-27",
+    "reviewedAt": "2026-12-28",
     "map": {
       "lat": 25.7275,
       "lon": 32.593056,
@@ -55374,7 +55445,8 @@
       "https://www.getty.edu/projects/valley-of-queens/": "Getty Conservation Institute, Valley of the Queens project",
       "https://whc.unesco.org/en/list/87/": "UNESCO World Heritage Centre, Ancient Thebes with its Necropolis",
       "https://thebanmappingproject.com/index.php/valley-queens-and-western-wadis": "Theban Mapping Project, Valley of the Queens and Western Wadis"
-    }
+    },
+    "numberAudit": "2026-12-28"
   },
   "medinet-habu": {
     "history": {
