@@ -53791,8 +53791,8 @@
         },
         {
           "text": {
-            "en": "Amada survived because it stopped being a temple. It was turned into a church, probably in the sixth century, and the Christians plastered the hieroglyphs and painted their own figures over them, which is why the reliefs underneath came out of the plaster as bright as they are. Travellers drew the paintings in the eighteenth and nineteenth centuries, and they were destroyed soon after 1830, once the Egyptian art underneath was judged the more valuable of the two.",
-            "ar": "أمادا عاشت لأنها بطّلت تكون معبد. اتحوّلت كنيسة، على الأرجح في القرن السادس، والمسيحيين طيّنوا الهيروغليفية ورسموا شخصياتهم فوقها، وده سبب إن النقوش اللي تحتها طلعت من الطينة بنفس زهوة ألوانها. الرحّالة رسموا اللوحات في القرنين الثامن عشر والتاسع عشر، واتدمّرت بعد 1830 بشوية، لما الفن المصري اللي تحتها اتشاف إنه أغلى منهم."
+            "en": "Amada survived because it stopped being a temple. It was turned into a church, probably in the sixth century, and the Christians plastered the hieroglyphs and painted their own figures over them, which is why the reliefs underneath came out of the plaster as bright as they are. Travellers drew the paintings in the eighteenth and nineteenth centuries, and they were destroyed soon after, once the Egyptian art underneath was judged the more valuable of the two.",
+            "ar": "أمادا عاشت لأنها بطّلت تكون معبد. اتحوّلت كنيسة، على الأرجح في القرن السادس، والمسيحيين طيّنوا الهيروغليفية ورسموا شخصياتهم فوقها، وده سبب إن النقوش اللي تحتها طلعت من الطينة بنفس زهوة ألوانها. الرحّالة رسموا اللوحات في القرنين الثامن عشر والتاسع عشر، واتدمّرت بعد كده بشوية، لما الفن المصري اللي تحتها اتشاف إنه أغلى منهم."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/amada-temple/",
@@ -53801,13 +53801,19 @@
         },
         {
           "text": {
-            "en": "The other Nubian temples came apart block by block; Amada did not, because its plastered reliefs would not survive it. Engineers moved the whole building on rails to higher ground about 2.5 km away between 1964 and 1965. The ministry gives the distance, and the English reference gives the argument: taking it to pieces was judged too damaging to the painted walls in its seven halls.",
-            "ar": "معابد النوبة التانية اتفكّت بلوك بلوك، أما أمادا فمش، لأن نقوشها المطيّنة كانت مش هتستحمل. المهندسين نقلوا المبنى كله على قضبان لأرض أعلى على بعد حوالي 2.5 كيلومتر بين 1964 و1965. الوزارة بتدي المسافة، والمرجع الإنجليزي بيدي الحجة: التفكيك اتشاف إنه هيبوّظ الحيطة المرسومة في سبع قاعات."
+            "en": "The other Nubian temples came apart block by block; Amada did not, because its plastered reliefs would not survive it. Engineers moved the whole building on rails to higher ground about 2.5 km away. The ministry gives the distance, and the English reference gives the argument: taking it to pieces was judged too damaging to the painted walls in its seven halls.",
+            "ar": "معابد النوبة التانية اتفكّت بلوك بلوك، أما أمادا فمش، لأن نقوشها المطيّنة كانت مش هتستحمل. المهندسين نقلوا المبنى كله على قضبان لأرض أعلى على بعد حوالي 2.5 كيلومتر. الوزارة بتدي المسافة، والمرجع الإنجليزي بيدي الحجة: التفكيك اتشاف إنه هيبوّظ الحيطة المرسومة في سبع قاعات."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/amada-temple/",
             "https://en.wikipedia.org/wiki/Temple_of_Amada"
-          ]
+          ],
+          "numberSources": {
+            "2.5 km": [
+              "https://egymonuments.gov.eg/en/monuments/amada-temple/",
+              "https://en.wikipedia.org/wiki/Temple_of_Amada"
+            ]
+          }
         }
       ]
     },
@@ -54006,7 +54012,7 @@
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة."
     },
     "sources_verified": true,
-    "reviewedAt": "2026-12-27",
+    "reviewedAt": "2026-12-28",
     "map": {
       "lat": 22.73115,
       "lon": 32.26261,
@@ -54018,7 +54024,8 @@
       "https://whc.unesco.org/en/list/88/": "UNESCO World Heritage Centre, Nubian Monuments from Abu Simbel to Philae",
       "https://www.experienceegypt.eg/en/home/culture": "Experience Egypt, culture",
       "https://www.experienceegypt.eg/en/usefulinfo": "Experience Egypt, useful information"
-    }
+    },
+    "numberAudit": "2026-12-28"
   },
   "wadi-es-sebua": {
     "history": {
