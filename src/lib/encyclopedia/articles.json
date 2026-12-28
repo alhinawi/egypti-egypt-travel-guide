@@ -30317,12 +30317,29 @@
       "items": [
         {
           "text": {
-            "en": "It was built in three phases, which Borchardt labelled E1, E2 and E3. E1 was a step pyramid of the Djoser kind; E2 wrapped it in a ring about five metres wide and took it from five steps to seven; E3 filled the steps and cased the whole thing in limestone to make a true pyramid. In its intended form it was 144 metres across the base and 91.65 metres high, at 51 degrees 50 minutes, the same proportions as the Great Pyramid.",
-            "ar": "اتبنى على تلات مراحل، وسمّاها بورشارت إي1 وإي2 وإي3. إي1 كان هرم مدرج زي هرم زوسر؛ وإي2 لفّه بحلقة عرضها حوالي خمسة متر ورفع الدرجات من خمسة لسبعة؛ وإي3 ملا الدرجات وكسّى الهرم كله بحجر جيري عشان يبقى هرم كامل. وفي شكله المفروض كان 144 متر في القاعدة و91.65 متر ارتفاع، بميل 51 درجة و50 دقيقة، نفس نسب الهرم الأكبر."
+            "en": "It was built in three phases, which Borchardt labelled E1, E2 and E3. E1 was a step pyramid of the Djoser kind; E2 wrapped it in a ring about five metres wide and took it from five steps to seven; E3 filled the steps and cased the whole thing in limestone to make a true pyramid. In its intended form it was 144 metres across the base, rising at 51 degrees 50 minutes, the same proportions as the Great Pyramid.",
+            "ar": "اتبنى على تلات مراحل، وسمّاها بورشارت إي1 وإي2 وإي3. إي1 كان هرم مدرج زي هرم زوسر؛ وإي2 لفّه بحلقة عرضها حوالي خمسة متر ورفع الدرجات من خمسة لسبعة؛ وإي3 ملا الدرجات وكسّى الهرم كله بحجر جيري عشان يبقى هرم كامل. وفي شكله المفروض كان 144 متر في القاعدة، بميل 51 درجة و50 دقيقة، نفس نسب الهرم الأكبر."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Meidum"
-          ]
+          ],
+          "numberSources": {
+            "144 metres": [
+              "https://egymonuments.gov.eg/en/monuments/the-pyramid-of-meidum",
+              "https://www.ucl.ac.uk/museums-static/digitalegypt/meydum/pyramid/information.html",
+              "https://en.wikipedia.org/wiki/Meidum"
+            ],
+            "51 degrees": [
+              "https://www.ucl.ac.uk/museums-static/digitalegypt/meydum/pyramid/information.html",
+              "https://www.giftofgeology.co.uk/files/2016-Reader-JARCE-Meidum.pdf",
+              "https://en.wikipedia.org/wiki/Meidum"
+            ],
+            "50": [
+              "https://www.ucl.ac.uk/museums-static/digitalegypt/meydum/pyramid/information.html",
+              "https://www.giftofgeology.co.uk/files/2016-Reader-JARCE-Meidum.pdf",
+              "https://en.wikipedia.org/wiki/Meidum"
+            ]
+          }
         },
         {
           "text": {
@@ -30331,7 +30348,18 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Meidum"
-          ]
+          ],
+          "numberSources": {
+            "54 degrees": [
+              "https://www.ucl.ac.uk/museums-static/digitalegypt/meydum/pyramid/information.html",
+              "https://www.giftofgeology.co.uk/files/2016-Reader-JARCE-Meidum.pdf",
+              "https://en.wikipedia.org/wiki/Meidum"
+            ],
+            "43 degrees": [
+              "https://www.giftofgeology.co.uk/files/2016-Reader-JARCE-Meidum.pdf",
+              "https://en.wikipedia.org/wiki/Meidum"
+            ]
+          }
         },
         {
           "text": {
@@ -30357,12 +30385,27 @@
         },
         {
           "text": {
-            "en": "The site has been dug at for nearly two centuries: Perring in 1837, Lepsius in 1843, then Petrie, who found the mortuary temple on the east side; Borchardt in 1920, who worked out the three phases; Rowe in 1928; and Ali el-Kholi in the 1970s. Petrie was the one who established the original dimensions. Stones from the casing were carried off only after the excavations had exposed them.",
-            "ar": "الموقع بيتحفر فيه من قرنين تقريبًا: بيرينج في 1837، وليبسيوس في 1843، وبعدهم بيتري اللي لقى المعبد الجنزي في الناحية الشرقية؛ وبورشارت في 1920 اللي طلّع المراحل التلاتة؛ وراو في 1928؛ وعلي الخولي في السبعينات. وبيتري هو اللي حدد الأبعاد الأصلية. وحجارة الكسوة اتشالت بس بعد ما الحفر كشفها."
+            "en": "The site has been dug at for nearly two centuries: Perring in 1837, Lepsius in 1843, then Petrie, who found the mortuary temple on the east side; Borchardt, who worked out the three phases; Rowe in 1928; and Ali el-Kholi in the 1970s. Petrie was the one who established the original dimensions. Stones from the casing were carried off only after the excavations had exposed them.",
+            "ar": "الموقع بيتحفر فيه من قرنين تقريبًا: بيرينج في 1837، وليبسيوس في 1843، وبعدهم بيتري اللي لقى المعبد الجنزي في الناحية الشرقية؛ وبورشارت اللي طلّع المراحل التلاتة؛ وراو في 1928؛ وعلي الخولي في السبعينات. وبيتري هو اللي حدد الأبعاد الأصلية. وحجارة الكسوة اتشالت بس بعد ما الحفر كشفها."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Meidum"
-          ]
+          ],
+          "numberSources": {
+            "1837": [
+              "https://www.ucl.ac.uk/museums-static/digitalegypt/meydum/pyramid/information.html",
+              "https://en.wikipedia.org/wiki/Meidum"
+            ],
+            "1843": [
+              "https://www.ucl.ac.uk/museums-static/digitalegypt/meydum/pyramid/information.html",
+              "https://en.wikipedia.org/wiki/Meidum"
+            ],
+            "1928": [
+              "https://www.ucl.ac.uk/museums-static/digitalegypt/meydum/pyramid/information.html",
+              "https://www.giftofgeology.co.uk/files/2016-Reader-JARCE-Meidum.pdf",
+              "https://en.wikipedia.org/wiki/Meidum"
+            ]
+          }
         }
       ]
     },
@@ -30455,7 +30498,7 @@
         "https://en.wikipedia.org/wiki/Beni_Suef"
       ]
     },
-    "reviewedAt": "2026-12-10",
+    "reviewedAt": "2026-12-28",
     "eat": [
       {
         "name": {
@@ -30492,7 +30535,13 @@
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
-    }
+    },
+    "sourceLabels": {
+      "https://egymonuments.gov.eg/en/monuments/the-pyramid-of-meidum": "Ministry of Tourism and Antiquities, the pyramid of Meidum",
+      "https://www.ucl.ac.uk/museums-static/digitalegypt/meydum/pyramid/information.html": "University College London, Digital Egypt for Universities, the Meydum pyramid",
+      "https://www.giftofgeology.co.uk/files/2016-Reader-JARCE-Meidum.pdf": "Journal of the American Research Center in Egypt, The Meidum Pyramid"
+    },
+    "numberAudit": "2026-12-28"
   },
   "beni-suef": {
     "see": {
