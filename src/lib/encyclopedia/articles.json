@@ -54014,32 +54014,50 @@
         },
         {
           "text": {
-            "en": "The older temple is Amenhotep III's, and it was mostly mud brick against the cliff. Behind two courtyards an elongated hall about 4 to 8 m across sat under mud-brick vaulting, with a small room on each side, and at the back a sanctuary cut in the rock about 2.5 to 3 m wide and 1.5 m high. The walls were mud-plastered, lime-washed and painted in strong colour, and seven panels of that decoration were cut out in 1964 and taken to the Egyptian Museum in Cairo, which is why the paintings outlived the building.",
-            "ar": "المعبد الأقدم بتاع أمنحتب التالت، وكان أغلبه طوب لبن على وش الجبل. ورا صحنين كانت فيه قاعة طويلة بين 4 و8 متر تحت قبو من الطوب اللبن، ومعاها أوضة صغيرة على كل جنب، وفي الآخر قدس أقداس محفور في الصخر بين 2.5 و3 متر عرض و1.5 متر ارتفاع. وحيطانه كانت مطيّنة ومطليّة جير ومرسومة بألوان قوية، وسبع لوحات من الزينة دي اتفكّت سنة 1964 واتنقلت للمتحف المصري في القاهرة، وده سبب إن اللوحات عاشت أكتر من المبنى."
+            "en": "The older temple is Amenhotep III's, and it was mostly mud brick against the cliff. Behind two courtyards an elongated hall sat under mud-brick vaulting, with a small room on each side, and at the back a sanctuary cut in the rock about 2.5 metres wide and 1.5 metres high. The walls were mud-plastered, lime-washed and painted in strong colour, and seven panels of that decoration were cut out in 1964 and taken to the Egyptian Museum in Cairo, which is why the paintings outlived the building.",
+            "ar": "المعبد الأقدم بتاع أمنحتب التالت، وكان أغلبه طوب لبني على الجرف. ورا فناءين كانت فيه قاعة طويلة تحت أقبية طوب لبني، وفيها أوضة صغيرة على كل ناحية، وفي الآخر قدس أقداس محفور في الصخر عرضه حوالي 2.5 متر وارتفاعه 1.5 متر. والحيوط كانت ملبنة بالطين ومطليّة بالجير وملوّنة بألوان قوية، وسبع لوحات من الزخرفة دي اتقصّت سنة 1964 واتاخدت للمتحف المصري في القاهرة، وعشان كده الرسوم عاشت أكتر من المبنى."
           },
           "source_urls": [
             "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
+            "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
+            "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua"
+          ],
+          "numberSources": {
+            "2.5 metres": [
+              "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
+              "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
+              "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua"
+            ],
+            "1.5 metres": [
+              "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
+              "https://whc.unesco.org/en/list/88/",
+              "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua"
+            ],
+            "1964": [
+              "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
+              "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua"
+            ]
+          }
+        },
+        {
+          "text": {
+            "en": "Ramesses II built his own temple northeast of it and gave the work to Setau, the viceroy of Kush, who ran it somewhere between the thirty-fifth and fiftieth years of the reign. The plan was the Nubian one he used elsewhere: two open courts lined with sphinxes, a court of Osiride pillars, and the rock-cut rooms at the back, part free-standing and part cut into the cliff.",
+            "ar": "رمسيس التاني بنى معبده هو على الشمال الشرقي منه، وإدا الشغل لستاو نائب الملك في كوش، اللي شغّله في وقت بين السنة الخمسة وتلاتين والخمسين من الحكم. والخطة هي النوبية اللي استخدمها في أماكن تانية: فناءين مفتوحين مصفوفين بتماثيل أبو الهول، وفناء بأعمدة أوزيرية، والأوض المحفورة في الصخر في الآخر، جزء منها واقف لوحده وجزء محفور في الجرف."
+          },
+          "source_urls": [
+            "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
+            "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
             "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua"
           ]
         },
         {
           "text": {
-            "en": "Ramesses II built his own temple about 150 m northeast of it and gave the work to Setau, the viceroy of Kush, who ran it somewhere between the thirty-fifth and fiftieth years of the reign. The plan was the Nubian one he used elsewhere: two open courts lined with sphinxes, a court of Osiride pillars, and the rock-cut rooms at the back, part free-standing and part cut into the cliff.",
-            "ar": "رمسيس التاني بنى معبده على بعد حوالي 150 متر شمال شرق الأول، وسلّم الشغل لستاو والي كوش، اللي شغّله في حدود السنة الخمسة وتلاتين والخمسين من حكم الملك. والتخطيط هو النوبي اللي استخدمه في مكان تاني: صحنين مكشوفين مصفوفة عليهم أبو الهول، وصحن بأعمدة عثمانية، والأوض المنحوتة في الصخر في الآخر، جزء قايم لوحده وجزء محفور في الجبل."
+            "en": "The place was chosen for the river, not the view. It sat south of Aswan on the west bank, at the outlet of the desert roads, it was the residence of the viceroy of Kush, and the Nile there was hard to row against, so the temple doubled as a resting place for boats coming downstream. The sculpture of the court is judged poorer than the king's other Nubian temples, which the same scholarship puts down to an untrained workforce and cheap stone.",
+            "ar": "المكان اتختار عشان النهر مش عشان المنظر. كان جنوب أسوان على الضفة الغربية، عند مخرج طرق الصحرا، وكان مقر نائب الملك في كوش، والنيل هناك كان صعب يتجدّف ضده، فالمعبد كان كمان مكان راحة للمراكب اللي جاية من فوق. ونحت الفناء بيتقيّم أضعف من معابد الملك التانية في النوبة، والدراسة نفسها بترجع ده لقوة شغل مش مدربة وحجر رخيص."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
-            "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/"
-          ]
-        },
-        {
-          "text": {
-            "en": "The place was chosen for the river, not the view. It sat about 150 km south of Aswan on the west bank, at the outlet of the desert roads, it was the residence of the viceroy of Kush, and the Nile there was hard to row against, so the temple doubled as a resting place for boats coming downstream. The sculpture of the court is judged poorer than the king's other Nubian temples, which the same scholarship puts down to an untrained workforce and cheap stone.",
-            "ar": "المكان اتختار عشان النهر مش عشان المنظر. كان على بعد حوالي 150 كيلومتر جنوب أسوان على الضفة الغربية، عند مخرج دروب الصحرا، وكان مقر والي كوش، والنيل هناك صعب يتجدّف ضده، فالمعبد كان كمان مكان راحة للمراكب اللي جاية من فوق. ونحت الصحن بيتقيّم إنه أضعف من معابد الملك التانية في النوبة، والبحث نفسه بيرجع ده لعمالة مش متدربة وحجر رخيص."
-          },
-          "source_urls": [
-            "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
-            "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf"
+            "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
+            "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua"
           ]
         },
         {
@@ -54051,7 +54069,21 @@
             "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
             "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua",
             "https://whc.unesco.org/en/list/88/"
-          ]
+          ],
+          "numberSources": {
+            "1964": [
+              "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
+              "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua"
+            ],
+            "4 km": [
+              "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
+              "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua"
+            ],
+            "1979": [
+              "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
+              "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua"
+            ]
+          }
         }
       ]
     },
@@ -54252,7 +54284,7 @@
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة."
     },
     "sources_verified": true,
-    "reviewedAt": "2026-12-27",
+    "reviewedAt": "2026-12-28",
     "map": {
       "lat": 22.7932,
       "lon": 32.5453,
@@ -54265,7 +54297,8 @@
       "https://whc.unesco.org/en/list/88/": "UNESCO World Heritage Centre, Nubian Monuments from Abu Simbel to Philae",
       "https://www.experienceegypt.eg/en/home/culture": "Experience Egypt, culture",
       "https://www.experienceegypt.eg/en/usefulinfo": "Experience Egypt, useful information"
-    }
+    },
+    "numberAudit": "2026-12-28"
   },
   "qubbet-el-hawa": {
     "history": {
