@@ -8,7 +8,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the White Desert history explains the chalk, the wind and the rules',()=>{
   assert.equal(a.history.items.length,5);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['khoman','campanian','maastrichtian','calcite','2002','1120','300 square kilometres','353 metres','32 metres','300 square kilometres','wadi henn','slender-horned','red fox','12','fossils'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['khoman','campanian','maastrichtian','calcite','2002','1220','3,133.5 square kilometres','353 metres','32 metres','3,133.5 square kilometres','wadi henn','slender-horned','red fox','12','fossils'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>700,'Arabic history lead is thin');
 });
 
@@ -70,5 +70,6 @@ test('the atlas and the New Valley profile carry the White Desert lead and keep 
 });
 
 test('the White Desert reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-10');
+  assert.equal(a.reviewedAt,'2026-12-28');
+  assert.equal(a.numberAudit,'2026-12-28');
 });
