@@ -52922,7 +52922,13 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Farafra%2C_Egypt",
             "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/"
-          ]
+          ],
+          "numberSources": {
+            "980": [
+              "https://en.wikipedia.org/wiki/Farafra%2C_Egypt",
+              "https://link.springer.com/article/10.1007/s12371-022-00727-3"
+            ]
+          }
         },
         {
           "text": {
@@ -52932,12 +52938,26 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Farafra%2C_Egypt",
             "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/"
-          ]
+          ],
+          "numberSources": {
+            "45": [
+              "https://en.wikipedia.org/wiki/Farafra%2C_Egypt",
+              "https://link.springer.com/article/10.1007/s12371-022-00727-3"
+            ],
+            "38": [
+              "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/",
+              "http://newvalley.gov.eg/tourism/Pages/tourismDetails.aspx?tourismsCode=34"
+            ],
+            "25": [
+              "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/",
+              "http://newvalley.gov.eg/tourism/Pages/tourismDetails.aspx?tourismsCode=34"
+            ]
+          }
         },
         {
           "text": {
-            "en": "The springs are the oasis's other attraction and its whole water supply. Bir Sitta, the sixth well, Bir Sab'a and Well 22 are the ones people swim in, warm and slightly sulphurous, and Abu Nus, a lake about 15 kilometres north of the edge of town, is the other stop. These are irrigation wells first: the same water grows the dates and the groves, so treat a well as a farm facility that happens to have a swimming hole, and ask before you use one.",
-            "ar": "العيون هي متعة الواحة التانية ومصدر مايتها كله. بير ستة وبير سبعة وبير 22 هي اللي الناس بتعوم فيها، دافية وفيها نسبة كبريت خفيفة، وأبو نص، بحيرة على حوالي 15 كيلومتر شمال أطراف البلد، هي المحطة التانية. ودي عيون ري في الأصل: نفس الماية بتطلّع البلح والنخل، فاتعامل مع العين كحاجة زراعية شغالة فيها حتة سباحة، واسأل قبل ما تستخدمها."
+            "en": "The springs are the oasis's other attraction and its whole water supply. Bir Sitta, the sixth well, and Bir Sab'a are the ones people swim in, warm and slightly sulphurous, and Abu Nus, a lake north of the edge of town, is the other stop. These are irrigation wells first: the same water grows the dates and the groves, so treat a well as a farm facility that happens to have a swimming hole, and ask before you use one.",
+            "ar": "العيون هي متعة الواحة التانية ومصدر مايتها كله. بير ستة وبير سبعة هما اللي الناس بتعوم فيهم، دافيين وفيهم نسبة كبريت خفيفة، وأبو نص، بحيرة شمال أطراف البلد، هي المحطة التانية. ودي عيون ري في الأصل: نفس الماية بتطلّع البلح والنخل، فاتعامل مع العين كحاجة زراعية شغالة فيها حتة سباحة، واسأل قبل ما تستخدمها."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Farafra%2C_Egypt"
@@ -53030,7 +53050,13 @@
         ]
       }
     ],
-    "reviewedAt": "2026-12-14"
+    "reviewedAt": "2026-12-28",
+    "sourceLabels": {
+      "https://link.springer.com/article/10.1007/s12371-022-00727-3": "Springer, Geoheritage, karst heritage in the White Desert National Park",
+      "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/": "State Information Service, New Valley governorate",
+      "http://newvalley.gov.eg/tourism/Pages/tourismDetails.aspx?tourismsCode=34": "New Valley governorate, the White Desert reserve"
+    },
+    "numberAudit": "2026-12-28"
   },
   "edfu": {
     "see": {
