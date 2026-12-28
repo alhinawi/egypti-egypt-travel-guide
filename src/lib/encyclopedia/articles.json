@@ -8628,8 +8628,8 @@
   },
   "kom-ombo-temple": {
     "see": {
-      "en": "Kom Ombo is read in one line, from the ground to the back, and the doubling is what you look for: two doorways, two sets of halls, two shrines at the far end. The reliefs worth the time are the calendar, the surgical instruments, and the offering scenes where the two gods stand together.",
-      "ar": "كوم أمبو بيتقري في خط واحد، من بره لورا، والازدواج هو اللي تدور عليه: مدخلين، ومجموعتين قاعات، وحرمين في الآخر. والنقوش اللي تستاهل الوقت هي التقويم، والأدوات الجراحية، ومشاهد القرابين اللي الإلهين واقفين فيها مع بعض.",
+      "en": "The one temple in Egypt built for two gods at once: Sobek the crocodile and Haroeris the falcon, each with his own sanctuary at the back and shared halls in front of them, so the plan doubles only at the end. The Ptolemies built it, from Ptolemy VI to Ptolemy XIII, and the Roman emperors finished the decoration. Its walls carry a calendar of festivals and a scene usually read as surgical instruments, the Nilometer beside it explains why a temple stands on this bank at all, and the small museum next door holds the crocodiles that were buried here.",
+      "ar": "المعبد الوحيد في مصر اللي اتبنى لإلهين مع بعض: سوبك التمساح وحورس الكبير، لكل واحد حرم في الآخر وقاعات مشتركة قدامهم، فالتخطيط بيتضاعف عند الآخر بس. البطالمة بنوه، من بطلميوس السادس لبطلميوس التالت عشر، والأباطرة الرومان خلصوا النقش. وحيوطه شايلة تقويم أعياد ومشهد بيتقري عادة كأدوات جراحية، ومقياس النيل جنبه بيشرح ليه معبد واقف على البر ده أصلًا، والمتحف الصغير اللي جنبه فيه التماسيح اللي كانت مدفونة هنا.",
       "source_urls": [
         "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo",
         "https://whc.unesco.org/en/tentativelists/1824/"
@@ -8677,14 +8677,20 @@
         },
         {
           "text": {
-            "en": "The small museum beside the temple holds some of the crocodile mummies found in the ground here. It is the part of Sobek's cult that survives as objects rather than as carving, and it is worth the twenty minutes it takes. The ministry's page on the Crocodile Museum gives it a date and a scale: opened in 2012 beside the temple, with mummified Nile crocodiles in the main hall, the longest 4.30 metres and the smallest 2, and Ahram Online records the opening as Egypt's first museum devoted to crocodiles.",
-            "ar": "المتحف الصغير جنب المعبد فيه شوية من التماسيح المحنطة اللي اتلقت في الأرض هنا. ده الجزء اللي فضل من عبادة سوبك على شكل حاجات مش نقش، ويستاهل العشرين دقيقة اللي بتاخدها. وصفحة الوزارة عن متحف التمساح بتديه تاريخ ومقاس: اتفتح سنة 2012 جنب المعبد، وفي القاعة الرئيسية تماسيح النيل المحنطة، أطولها 4.30 متر وأصغرها 2 متر، والأهرام أونلاين بيسجل الافتتاح كأول متحف في مصر مخصص للتماسيح."
+            "en": "The small museum beside the temple holds some of the crocodile mummies found in the ground here. It is the part of Sobek's cult that survives as objects rather than as carving, and it is worth the twenty minutes it takes. The ministry's page on the Crocodile Museum gives it a date: opened in 2012 beside the temple, with mummified Nile crocodiles of very different sizes in the main hall, and Ahram Online records the opening as Egypt's first museum devoted to crocodiles.",
+            "ar": "المتحف الصغير جنب المعبد فيه شوية من التماسيح المحنطة اللي اتلقت في الأرض هنا. ده الجزء اللي فضل من عبادة سوبك على شكل حاجات مش نقش، ويستاهل العشرين دقيقة اللي بتاخدها. وصفحة الوزارة عن متحف التمساح بتدي تاريخه: اتفتح سنة 2012 جنب المعبد، وفي القاعة الرئيسية تماسيح النيل المحنطة بمقاسات مختلفة جداً، والأهرام أونلاين بيسجل الافتتاح كأول متحف في مصر مخصص للتماسيح."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Kom_Ombo",
+            "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo",
             "https://egymonuments.gov.eg/en/museums/crocodile-museum/",
             "https://english.ahram.org.eg/NewsContent/9/44/33460/Heritage/Museums/Crocodile-Museum-opens-in-Aswan.aspx"
-          ]
+          ],
+          "numberSources": {
+            "2012": [
+              "https://egymonuments.gov.eg/en/museums/crocodile-museum/",
+              "https://english.ahram.org.eg/NewsContent/9/44/33460/Heritage/Museums/Crocodile-Museum-opens-in-Aswan.aspx"
+            ]
+          }
         }
       ]
     },
@@ -8814,7 +8820,7 @@
       ]
     },
     "sources_verified": true,
-    "reviewedAt": "2026-12-08",
+    "reviewedAt": "2026-12-28",
     "map": {
       "lat": 24.45194444,
       "lon": 32.92805556,
@@ -8852,17 +8858,36 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo",
             "https://whc.unesco.org/en/tentativelists/1824/"
-          ]
+          ],
+          "numberSources": {
+            "2003": {
+              "urls": [
+                "https://whc.unesco.org/en/tentativelists/1824/"
+              ],
+              "reason": "The year is the date of the UNESCO nomination file itself, printed on the document, not a claim about the temple that another publisher could carry."
+            }
+          }
         },
         {
           "text": {
-            "en": "The first Hellenistic ruler named inside the temple is Ptolemy VI Philometor, who began the work; the last is Ptolemy XIII Neos Dionysos, who built the inner and outer hypostyle halls. On that basis the temple is usually dated 180 to 47 BC, with decoration and additions continuing into the Roman period. The rear halls begun under Ptolemy VIII were left unfinished, so in places the carving stops in the middle of a figure, which is one of the few chances to see how the work was actually done.",
-            "ar": "أول حاكم بطلمي اسمه مكتوب جوه المعبد هو بطلميوس السادس فيلوميتور، اللي بدأ الشغل؛ وآخر واحد هو بطلميوس التالت عشر نيو ديونيسوس، اللي بنى قاعة الأعمدة الداخلية والخارجية. وعلى كده المعبد بيتأرخ بين 180 و47 قبل الميلاد، والنقش والإضافات كملوا بعد كده في العصر الروماني. القاعات الخلفية اللي اتبنت في عهد بطلميوس التامن فضلت مش مكملة، فالنحت في أماكن بيقف في نص الشكل، ودي واحدة من الفرص القليلة اللي تشوف فيها الشغل كان بيتعمل إزاي."
+            "en": "The first Hellenistic ruler named inside the temple is Ptolemy VI Philometor, whose reign the ministry gives as 180 to 145 BC, and the last is Ptolemy XIII Neos Dionysos, who built the inner and outer hypostyle halls, as the UNESCO file records. On that basis the temple is usually dated from Ptolemy VI's reign to the middle of the first century BC, with decoration and additions continuing into the Roman period. The rear halls begun under Ptolemy VIII were left unfinished, so in places the carving stops in the middle of a figure, which is one of the few chances to see how the work was actually done.",
+            "ar": "أول حاكم بطلمي اسمه مكتوب جوه المعبد هو بطلميوس السادس فيلوميتور، والوزارة بتدي حكمه من 180 لحد 145 قبل الميلاد، وآخر واحد هو بطلميوس التالت عشر نيو ديونيسوس، اللي بنى قاعة الأعمدة الداخلية والخارجية، زي ما ملف اليونسكو بيسجل. وعلى كده المعبد بيتأرخ من عهد بطلميوس السادس لحد النص الأول من القرن الأول قبل الميلاد، والنقش والإضافات كملوا بعد كده في العصر الروماني. القاعات الخلفية اللي اتبنت في عهد بطلميوس التامن فضلت مش مكملة، فالنحت في أماكن بيقف في نص الشكل، ودي واحدة من الفرص القليلة اللي تشوف فيها الشغل كان بيتعمل إزاي."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo",
-            "https://whc.unesco.org/en/tentativelists/1824/"
-          ]
+            "https://whc.unesco.org/en/tentativelists/1824/",
+            "https://egymonuments.gov.eg/en/monuments/kom-ombo-temple"
+          ],
+          "numberSources": {
+            "180": [
+              "https://egymonuments.gov.eg/en/monuments/kom-ombo-temple",
+              "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo"
+            ],
+            "145 BC": [
+              "https://egymonuments.gov.eg/en/monuments/kom-ombo-temple",
+              "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo"
+            ]
+          }
         },
         {
           "text": {
@@ -8870,9 +8895,20 @@
             "ar": "اللي كان واقف قدام المعبد هو الجزء الغايب. البوابة والصحن اتبنوا في القرن الأول الميلادي وما بقوش؛ اللي فاضل هو الأساسات وصف أعمدة من الأروقة اللي اتبنت في عهد تيبيريوس، بين 14 و37 ميلادي، وبعضها لسه محتفظ بلونه. والبناء الصغير اللي كان لولادة الإله من القرن التاني قبل الميلاد قدام البوابة ما فضلش منه غير قواعد حوائطه. وارتفاع واجهة المعبد دي لازم تتخيله من القواعد دي. والموسوعة البريطانية بتسجل نفس الفقد من الناحية التانية: أجزاء من صرح المعبد وصحنه اتاكلت بفعل النهر."
           },
           "source_urls": [
-            "https://whc.unesco.org/en/list/88/",
-            "https://www.britannica.com/place/Kawm-Umbu"
-          ]
+            "https://whc.unesco.org/en/tentativelists/1824/",
+            "https://www.britannica.com/place/Kawm-Umbu",
+            "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo"
+          ],
+          "numberSources": {
+            "14": [
+              "https://whc.unesco.org/en/tentativelists/1824/",
+              "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo"
+            ],
+            "37 AD": [
+              "https://whc.unesco.org/en/tentativelists/1824/",
+              "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo"
+            ]
+          }
         },
         {
           "text": {
@@ -8886,16 +8922,31 @@
         },
         {
           "text": {
-            "en": "About three hundred crocodile mummies were found in the ground around the temple, and a few of them are in the Crocodile Museum beside it. In April 2018 the antiquities ministry announced the head of a bust of Marcus Aurelius found during work to protect the site from groundwater, and in September of the same year a sandstone sphinx about 28 cm wide and 38 cm high, probably Ptolemaic. The BBC's report on the find gives the same measurements and the same date: a sandstone sphinx about 28 cm wide and 38 cm tall, found while water was being drained from the temple, and probably Ptolemaic.",
-            "ar": "حوالي تلت مية تمساح محنط اتلقوا في الأرض حوالين المعبد، وشوية منهم في متحف التمساح جنبه. وفي أبريل 2018 وزارة الآثار أعلنت عن رأس تمثال نصفي لماركوس أوريليوس اتلقى وهم بيشتغلوا على حماية الموقع من المية الجوفية، وفي سبتمبر من نفس السنة أبو الهول من الحجر الرملي عرضه حوالي 28 سم وطوله 38 سم، وأغلب الظن إنه بطلمي. وتقرير البي بي سي عن الاكتشاف بيدي نفس المقاسات ونفس التاريخ: أبو الهول من الحجر الرملي حوالي 28 سم عرض و38 سم ارتفاع، اتلقى وقت تصريف المية من المعبد، والأرجح إنه بطلمي."
+            "en": "The crocodile mummies found in the ground around the temple are what the small museum beside it holds. In April 2018 the antiquities ministry announced the head of a bust of Marcus Aurelius found during work to protect the site from groundwater, and in September of the same year a sandstone sphinx about 28 cm wide and 38 cm high, probably Ptolemaic. The BBC's report on the find gives the same measurements and the same date: a sandstone sphinx about 28 cm wide and 38 cm tall, found while water was being drained from the temple, and probably Ptolemaic.",
+            "ar": "التماسيح المحنطة اللي اتلقت في الأرض حوالين المعبد هي اللي في المتحف الصغير جنبه. وفي أبريل 2018 وزارة الآثار أعلنت عن رأس تمثال نصفي لماركوس أوريليوس اتلقى وهم بيشتغلوا على حماية الموقع من المية الجوفية، وفي سبتمبر من نفس السنة أبو الهول من الحجر الرملي عرضه حوالي 28 سم وطوله 38 سم، وأغلب الظن إنه بطلمي. وتقرير البي بي سي عن الاكتشاف بيدي نفس المقاسات ونفس التاريخ: أبو الهول من الحجر الرملي حوالي 28 سم عرض و38 سم ارتفاع، اتلقى وقت تصريف المية من المعبد، والأرجح إنه بطلمي."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Kom_Ombo",
+            "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo",
             "https://www.bbc.com/news/world-middle-east-45546415"
-          ]
+          ],
+          "numberSources": {
+            "2018": [
+              "https://www.bbc.com/news/world-middle-east-45546415",
+              "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo"
+            ],
+            "28 cm": [
+              "https://www.bbc.com/news/world-middle-east-45546415",
+              "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo"
+            ],
+            "38 cm": [
+              "https://www.bbc.com/news/world-middle-east-45546415",
+              "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo"
+            ]
+          }
         }
       ]
-    }
+    },
+    "numberAudit": "2026-12-28"
   },
   "hurghada": {
     "see": {
