@@ -51249,12 +51249,24 @@
         },
         {
           "text": {
-            "en": "The site has a modern paper trail as well as an ancient one. The standard study of the Petosiris necropolis is K. Lembke's, published in 2010, and the paint on Petosiris's reliefs was analysed and published by Shaaban Abdelaal in 2018, which is where the pigment list comes from. Excavation has not stopped: the 2019 and 2020 finds came from Egyptian missions working the same ground.",
-            "ar": "الموقع ليه أثر ورقي حديث زي ما ليه أثر قديم. الدراسة المرجعية عن جبانة بيتوزيريس هي دراسة ك. ليمبكه اللي اتنشرت سنة 2010، والألوان اللي على نقوش بيتوزيريس اتحللت واتنشرت على إيد شعبان عبدالعال سنة 2018، ومنها جت قايمة الأصباغ. والحفر ما وقفش: اكتشافات 2019 و2020 جت من بعثات مصرية شغالة على نفس الأرض."
+            "en": "The site has a modern paper trail as well as an ancient one. The standard study of the Petosiris necropolis is K. Lembke's, and the paint on Petosiris's reliefs was analysed and published by Shaaban Abdelaal, which is where the pigment list comes from. Excavation has not stopped: the 2019 and 2020 finds came from Egyptian missions working the same ground.",
+            "ar": "الموقع ليه أثر ورقي حديث زي ما ليه أثر قديم. الدراسة المرجعية عن جبانة بيتوزيريس هي دراسة ك. ليمبكه ، والألوان اللي على نقوش بيتوزيريس اتحللت واتنشرت على إيد شعبان عبدالعال، ومنها جت قايمة الأصباغ. والحفر ما وقفش: اكتشافات 2019 و2020 جت من بعثات مصرية شغالة على نفس الأرض."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
-          ]
+          ],
+          "numberSources": {
+            "2019": [
+              "https://egymonuments.gov.eg/news/the-first-archaeological-discovery-for-2019-in-the-area-of-tuna-al-jabal-in-minya-governorate/",
+              "https://www.bbc.co.uk/news/world-africa-47103114",
+              "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
+            ],
+            "2020": [
+              "https://english.ahram.org.eg/NewsContent/9/40/362609/Antiquities/Ancient-Egypt/In-photos-Communal-tombs-for-high-priests-uncovere.aspx",
+              "https://www.voanews.com/a/arts-culture_egyptian-archaeologists-unveil-ancient-tombs-artifacts/6183459.html",
+              "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
+            ]
+          }
         }
       ]
     },
@@ -51309,7 +51321,19 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
-          ]
+          ],
+          "numberSources": {
+            "2019": [
+              "https://egymonuments.gov.eg/news/the-first-archaeological-discovery-for-2019-in-the-area-of-tuna-al-jabal-in-minya-governorate/",
+              "https://www.bbc.co.uk/news/world-africa-47103114",
+              "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
+            ],
+            "2020": [
+              "https://english.ahram.org.eg/NewsContent/9/40/362609/Antiquities/Ancient-Egypt/In-photos-Communal-tombs-for-high-priests-uncovere.aspx",
+              "https://www.voanews.com/a/arts-culture_egyptian-archaeologists-unveil-ancient-tombs-artifacts/6183459.html",
+              "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
+            ]
+          }
         }
       ],
       "source_urls": [
@@ -51352,7 +51376,7 @@
         ]
       }
     ],
-    "reviewedAt": "2026-12-08",
+    "reviewedAt": "2026-12-28",
     "eat": [
       {
         "name": {
@@ -51388,7 +51412,14 @@
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
-    }
+    },
+    "sourceLabels": {
+      "https://egymonuments.gov.eg/news/the-first-archaeological-discovery-for-2019-in-the-area-of-tuna-al-jabal-in-minya-governorate/": "Ministry of Tourism and Antiquities, the first discovery of 2019 at Tuna el-Gebel",
+      "https://www.bbc.co.uk/news/world-africa-47103114": "BBC News, fifty mummies found at Tuna el-Gebel",
+      "https://english.ahram.org.eg/NewsContent/9/40/362609/Antiquities/Ancient-Egypt/In-photos-Communal-tombs-for-high-priests-uncovere.aspx": "Ahram Online, communal tombs for high priests at Tuna el-Gebel",
+      "https://www.voanews.com/a/arts-culture_egyptian-archaeologists-unveil-ancient-tombs-artifacts/6183459.html": "Voice of America, tombs unveiled at Tuna el-Gebel"
+    },
+    "numberAudit": "2026-12-28"
   },
   "talkha": {
     "see": {
