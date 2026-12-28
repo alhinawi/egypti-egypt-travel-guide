@@ -8,7 +8,7 @@ const arItems=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ');
 test('the Hatshepsut history is an item list that builds the story',()=>{
   assert.equal(a.history.items.length,11);
   const t=(items('history')+' '+items('see')+' '+hEn).toLowerCase();
-  for(const s of['djeser-djeseru','senenmut','hapuseneb','mentuhotep ii','37 metres','eighth pylon','punt','divine birth','amenhotep ii','naville','polish centre','po cocke'.replace('po cocke','pococke'),'2050 bc','1479','1458','24.5 metres','97 feet','273.5 metres'])assert.ok(t.includes(s),'history misses '+s);
+  for(const s of['djeser-djeseru','senenmut','hapuseneb','mentuhotep ii','37 metres','eighth pylon','punt','divine birth','amenhotep ii','naville','polish centre','po cocke'.replace('po cocke','pococke'),'1970 bce','1479','1458','24.5 metres','97 feet','273.5 metres'])assert.ok(t.includes(s),'history misses '+s);
 });
 
 test('the history keeps its unknowns as unknowns',()=>{
@@ -79,7 +79,7 @@ test('every source is https and the article records its review date',()=>{
     assert.ok(a[k].source_urls.every((s:string)=>s.startsWith('https://')));
     for(const i of a[k].items)assert.ok(i.source_urls.every((s:string)=>s.startsWith('https://')));
   }
-  assert.equal(a.reviewedAt,'2026-12-27');
+  assert.equal(a.reviewedAt,'2026-12-28');assert.equal(a.numberAudit,'2026-12-28');
   assert.equal(a.sources_verified,true);
 });
 
