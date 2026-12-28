@@ -55615,28 +55615,49 @@
             "https://egymonuments.gov.eg/en/monuments/the-ramesseum-the-temple-of-ramses-ii",
             "https://www.britannica.com/topic/Ramesseum",
             "https://en.wikipedia.org/wiki/Ramesseum"
-          ]
+          ],
+          "numberSources": {
+            "1279": [
+              "https://egymonuments.gov.eg/en/monuments/the-ramesseum-the-temple-of-ramses-ii",
+              "https://www.britannica.com/topic/Ramesseum"
+            ],
+            "1213 BC": [
+              "https://egymonuments.gov.eg/en/monuments/the-ramesseum-the-temple-of-ramses-ii",
+              "https://www.britannica.com/topic/Ramesseum"
+            ]
+          }
         },
         {
           "text": {
-            "en": "The plan is the standard New Kingdom one: two stone pylons about 60 metres wide, one after the other, each opening into a courtyard, with a 48-column hypostyle hall around the sanctuary at the centre, and the whole thing set on a northwest to southeast axis. The Ministry's reading of what is left is a first pylon that faced four flagpoles and carries the battle of Kadesh on its inner face, a first court now demolished with two rows of columns on its south side and a row of Osirian columns on its north, a second court standing higher than the first and also demolished, and then the hall of columns in six rows.",
-            "ar": "الخطة هي خطة الدولة الحديثة المعروفة: بوابتين حجريتين بعرض حوالي 60 متر، واحدة ورا التانية، كل واحدة بتفتح على فناء، وقاعة أعمدة فيها 48 عمود حوالين قدس الأقداس في النص، والمجموعة كلها على محور من الشمال الغربي للجنوب الشرقي. وقراية الوزارة لللي فاضل: بوابة أولى كانت قدامها أربع سواري وعليها معركة قادش من جوه، وفناء أول مهدوم فيه صفين أعمدة على ناحيته الجنوبية وصف أعمدة أوزيرية على الشمالية، وفناء تاني أعلى من الأول ومهدوم هو كمان، وبعده قاعة الأعمدة في ست صفوف."
+            "en": "The plan is the standard New Kingdom one: two stone pylons one after the other, each opening into a courtyard, with a hypostyle hall around the sanctuary at the centre, and the whole thing set on a northwest to southeast axis. The Ministry's reading of what is left is a first pylon that faced four flagpoles and carries the battle of Kadesh on its inner face, a first court now demolished with two rows of columns on its south side and a row of Osirian columns on its north, a second court standing higher than the first and also demolished, and then the hall of columns in six rows.",
+            "ar": "الخطة هي خطة الدولة الحديثة المعروفة: بوابتين حجريتين واحدة ورا التانية، كل واحدة بتفتح على فناء، وقاعة أعمدة حوالين قدس الأقداس في النص، والمجموعة كلها على محور من الشمال الغربي للجنوب الشرقي. وقراية الوزارة لللي فاضل: بوابة أولى كانت قدامها أربع سواري وعليها معركة قادش من جوه، وفناء أول مهدوم فيه صفين أعمدة على ناحيته الجنوبية وصف أعمدة أوزيرية على الشمالية، وفناء تاني أعلى من الأول ومهدوم هو كمان، وبعده قاعة الأعمدة في ست صفوف."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Ramesseum",
-            "https://egymonuments.gov.eg/en/monuments/the-ramesseum-the-temple-of-ramses-ii"
-          ]
-        },
-        {
-          "text": {
-            "en": "Two colossal statues of the king stood at the back of the first court, the larger called Sun of the princes and the smaller one his mother Tuya. The syenite colossus is estimated at about 1,000 tonnes, the Ministry and Britannica put it at 17 metres and Wikipedia gives a range of 16 to 19, and only fragments of its base and torso are left. The stone came about 220 kilometres from the quarry, and four even larger granite colossi of the same king were later found at Tanis in the delta.",
-            "ar": "كان فيه تمثالين ضخمين للملك في آخر الفناء الأول، الكبير اسمه شمس الأمراء والصغير بتاع أمه توي. التمثال من حجر السيانيت وزنه بيتقدّر بحوالي 1000 طن، والوزارة وبريتانيكا بيحطوه على 17 متر وويكيبيديا بتدي مدى من 16 لحد 19، واللي فاضل منه أجزاء من قاعدته وجسمه. الحجر جاي من محجر على بعد حوالي 220 كيلومتر، وبعدين اتلاقى في تانيس في الدلتا أربع تماثيل جرانيت أكبر منه لنفس الملك."
-          },
-          "source_urls": [
-            "https://en.wikipedia.org/wiki/Ramesseum",
             "https://egymonuments.gov.eg/en/monuments/the-ramesseum-the-temple-of-ramses-ii",
-            "https://www.britannica.com/topic/Ramesseum"
+            "https://www.britannica.com/topic/Ramesseum",
+            "https://en.wikipedia.org/wiki/Ramesseum"
           ]
+        },
+        {
+          "text": {
+            "en": "Two colossal statues of the king stood at the back of the first court, the larger called Sun of the princes and the smaller one his mother Tuya. The syenite colossus is put at 17 metres by both the Ministry and Britannica, and only fragments of its base and torso are left. The stone came about 220 kilometres from the quarry, and four even larger granite colossi of the same king were later found at Tanis in the delta.",
+            "ar": "كان فيه تمثالين ضخمين للملك في آخر الفناء الأول، الكبير اسمه شمس الأمراء والصغير بتاع أمه توي. التمثال من حجر السيانيت والوزارة وبريتانيكا بيحطوه على 17 متر، واللي فاضل منه أجزاء من قاعدته وجسمه. الحجر جاي من محجر على بعد حوالي 220 كيلومتر، وبعدين اتلاقى في تانيس في الدلتا أربع تماثيل جرانيت أكبر منه لنفس الملك."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/the-ramesseum-the-temple-of-ramses-ii",
+            "https://www.britannica.com/topic/Ramesseum",
+            "https://en.wikipedia.org/wiki/Ramesseum"
+          ],
+          "numberSources": {
+            "17 metres": [
+              "https://egymonuments.gov.eg/en/monuments/the-ramesseum-the-temple-of-ramses-ii",
+              "https://www.britannica.com/topic/Ramesseum"
+            ],
+            "220": [
+              "https://egymonuments.gov.eg/en/monuments/the-ramesseum-the-temple-of-ramses-ii",
+              "https://en.wikipedia.org/wiki/Ramesseum"
+            ]
+          }
         },
         {
           "text": {
@@ -55651,14 +55672,23 @@
         },
         {
           "text": {
-            "en": "Europeans read the ruin before they dug it. Frederick Ludwig Norden described it in the eighteenth century, the scientists who went with Napoleon's army documented it between 1798 and 1801, and two of them identified it with the Tomb of Ozymandias that Diodorus of Sicily had described in the first century BC. Giovanni Belzoni took the head of one of its colossi to London in 1818 as the Younger Memnon, now in the British Museum, and Jean-Francois Champollion visited in 1829, read the royal names on the walls and gave the site the name it still carries. Shelley's Ozymandias was written against that background, and the shattered visage in the poem is the fallen colossus in these courts.",
-            "ar": "الأوروبيين قرَوا الخرابة قبل ما يحفروها. فريدريك لودفيج نوردن وصفها في القرن التمنتاشر، والعلماء اللي راحوا مع جيش نابليون وثّقوها بين 1798 و1801، واتنين منهم عرّفوها على إنها مقبرة أوزيماندياس اللي وصفها ديودوروس الصقلي في القرن الأول قبل الميلاد. جيوفاني بلزوني خد راس واحد من تماثيلها للندن سنة 1818 باسم ممنون الأصغر، وهو دلوقتي في المتحف البريطاني، وجان فرانسوا شامبليون زارها سنة 1829 وقرا الأسماء الملكية على الحيطة واداها الاسم اللي لسه معاها. وقصيدة أوزيماندياس لشيلي اتكتبت على الخلفية دي، والوش المهدود في القصيدة هو التمثال الواقع في الأفنية دي."
+            "en": "Europeans read the ruin before they dug it. Frederick Ludwig Norden described it in the eighteenth century, the scientists who went with Napoleon's army documented it in 1798, and two of them identified it with the Tomb of Ozymandias that Diodorus of Sicily had described in the first century BC. Giovanni Belzoni took the head of one of its colossi to London as the Younger Memnon, now in the British Museum, and Jean-Francois Champollion visited in 1829, read the royal names on the walls and gave the site the name it still carries. Shelley's Ozymandias was written against that background, and the shattered visage in the poem is the fallen colossus in these courts.",
+            "ar": "الأوروبيين قرَوا الخرابة قبل ما يحفروها. فريدريك لودفيج نوردن وصفها في القرن التمنتاشر، والعلماء اللي راحوا مع جيش نابليون وثّقوها سنة 1798، واتنين منهم عرّفوها على إنها مقبرة أوزيماندياس اللي وصفها ديودوروس الصقلي في القرن الأول قبل الميلاد. جيوفاني بلزوني خد راس واحد من تماثيلها للندن باسم ممنون الأصغر، وهو دلوقتي في المتحف البريطاني، وجان فرانسوا شامبليون زارها سنة 1829 وقرا الأسماء الملكية على الحيطة واداها الاسم اللي لسه معاها. وقصيدة أوزيماندياس لشيلي اتكتبت على الخلفية دي، والوش المهدود في القصيدة هو التمثال الواقع في الأفنية دي."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/the-ramesseum-the-temple-of-ramses-ii",
-            "https://en.wikipedia.org/wiki/Ramesseum",
-            "https://www.britannica.com/topic/Ramesseum"
-          ]
+            "https://en.wikipedia.org/wiki/Ramesseum"
+          ],
+          "numberSources": {
+            "1798": [
+              "https://egymonuments.gov.eg/en/monuments/the-ramesseum-the-temple-of-ramses-ii",
+              "https://en.wikipedia.org/wiki/Ramesseum"
+            ],
+            "1829": [
+              "https://egymonuments.gov.eg/en/monuments/the-ramesseum-the-temple-of-ramses-ii",
+              "https://en.wikipedia.org/wiki/Ramesseum"
+            ]
+          }
         }
       ]
     },
@@ -55698,22 +55728,22 @@
         },
         {
           "text": {
-            "en": "The hall of columns still holds most of its columns in the central rows, 39 of the 48 in a room about 41 by 31 metres, and they carry the usual scenes of the king before the gods. Part of the ceiling with gold stars on a blue ground survives, and the procession on the walls that are left still shows the sons and daughters of Ramesses.",
-            "ar": "قاعة الأعمدة لسه شايلة معظم أعمدتها في الصفوف الوسطانية، 39 من 48 في أوضة حوالي 41 في 31 متر، وعليها المناظر المعتادة للملك قدام الآلهة. وجزء من السقف بنجوم دهبية على أرضية زرقا لسه موجود، والموكب على الحيطة الفاضلة لسه بيوري ولاد وبنات رمسيس."
+            "en": "The hall of columns still holds most of its columns in the central rows, and they carry the usual scenes of the king before the gods. Part of the ceiling with gold stars on a blue ground survives, and the procession on the walls that are left still shows the sons and daughters of Ramesses.",
+            "ar": "قاعة الأعمدة لسه شايلة معظم أعمدتها في الصفوف الوسطانية، وعليها المناظر المعتادة للملك قدام الآلهة. وجزء من السقف بنجوم دهبية على أرضية زرقا لسه موجود، والموكب على الحيطة الفاضلة لسه بيوري ولاد وبنات رمسيس."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Ramesseum",
-            "https://egymonuments.gov.eg/en/monuments/the-ramesseum-the-temple-of-ramses-ii"
+            "https://egymonuments.gov.eg/en/monuments/the-ramesseum-the-temple-of-ramses-ii",
+            "https://en.wikipedia.org/wiki/Ramesseum"
           ]
         },
         {
           "text": {
-            "en": "Around the temple is the working half of the site: storerooms and granaries on three sides, bakeries and kitchens, workshops and supply rooms, some of them built as late as Roman times, and a smaller temple on the north side of the hall dedicated to Ramesses' mother Tuya and his chief wife Nefertari. A French-Egyptian team has been working on the temple and its surroundings since 1991.",
-            "ar": "حوالين المعبد النص الشغّال من الموقع: مخازن وصوامع على تلات نواحي، وأفران ومطابخ وورش وأوض مؤن، بعضها اتبنى متأخر لحد العصر الروماني، ومعبد أصغر على الناحية الشمالية من القاعة مكرّس لأم رمسيس توي ومراته الأولى نفرتاري. وفريق فرنساوي مصري شغال على المعبد ومحيطه من سنة 1991."
+            "en": "Around the temple is the working half of the site: storerooms and granaries on three sides, bakeries and kitchens, workshops and supply rooms, some of them built as late as Roman times, and a smaller temple on the north side of the hall dedicated to Ramesses' mother Tuya and his chief wife Nefertari. A French-Egyptian team has been working on the temple and its surroundings for decades.",
+            "ar": "حوالين المعبد النص الشغّال من الموقع: مخازن وصوامع على تلات نواحي، وأفران ومطابخ وورش وأوض مؤن، بعضها اتبنى متأخر لحد العصر الروماني، ومعبد أصغر على الناحية الشمالية من القاعة مكرّس لأم رمسيس توي ومراته الأولى نفرتاري. وفريق فرنساوي مصري شغال على المعبد ومحيطه من عشرات السنين."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Ramesseum",
-            "https://egymonuments.gov.eg/en/monuments/the-ramesseum-the-temple-of-ramses-ii"
+            "https://egymonuments.gov.eg/en/monuments/the-ramesseum-the-temple-of-ramses-ii",
+            "https://en.wikipedia.org/wiki/Ramesseum"
           ]
         }
       ]
@@ -55859,7 +55889,7 @@
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
     },
     "sources_verified": true,
-    "reviewedAt": "2026-12-27",
+    "reviewedAt": "2026-12-28",
     "map": {
       "lat": 25.72777778,
       "lon": 32.61055556,
@@ -55869,6 +55899,7 @@
       "https://en.wikipedia.org/wiki/Ramesseum": "Ramesseum, English Wikipedia",
       "https://egymonuments.gov.eg/en/monuments/the-ramesseum-the-temple-of-ramses-ii": "Ministry of Tourism and Antiquities, The Ramesseum; The Temple of Ramses II",
       "https://www.britannica.com/topic/Ramesseum": "Encyclopaedia Britannica, Ramesseum"
-    }
+    },
+    "numberAudit": "2026-12-28"
   }
 }
