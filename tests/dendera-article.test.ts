@@ -79,6 +79,7 @@ test('the atlas and the Qena profile carry the Dendera lead in both languages',(
 });
 
 test('Dendera reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-27');
+  assert.equal(a.reviewedAt,'2026-12-28');
+  assert.equal(a.numberAudit,'2026-12-28');
   assert.equal(a.sources_verified,true);
 });
