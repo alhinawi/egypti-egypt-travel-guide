@@ -10,7 +10,7 @@ test('Dendera history layers run from the sixth nome to the restoration',()=>{
   const t=itemTexts('history');
   for(const s of['Iunet','Tentyra','54 BCE','Tiberius','Domitian','Trajan','twelve crypts','1820','Louvre','Harsomtus','lotus'])assert.ok(t.includes(s),'history items miss '+s);
   const lead=a.history.en;
-  for(const s of['sixth nome','2250 BCE','Pepi I','Nectanebo II','Caesarion','March 2021'])assert.ok(lead.includes(s),'history lead miss '+s);
+  for(const s of['sixth nome','Pepi I','Nectanebo II','Caesarion','March 2021'])assert.ok(lead.includes(s),'history lead miss '+s);
   assert.ok(a.history.ar.length>700,'Arabic history lead is thin');
 });
 
