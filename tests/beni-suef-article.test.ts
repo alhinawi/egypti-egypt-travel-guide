@@ -78,5 +78,6 @@ test('the atlas and the Beni Suef profile carry the see lead and keep their sour
 });
 
 test('Beni Suef reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-14');
+  assert.equal(a.reviewedAt,'2026-12-28');
+  assert.equal(a.numberAudit,'2026-12-28');
 });

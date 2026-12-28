@@ -30563,7 +30563,13 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Beni_Suef"
-          ]
+          ],
+          "numberSources": {
+            "110": [
+              "https://kids.britannica.com/scholars/article/Ban%C4%AB-Suwayf/13173",
+              "https://en.wikipedia.org/wiki/Beni_Suef"
+            ]
+          }
         },
         {
           "text": {
@@ -30577,8 +30583,8 @@
         },
         {
           "text": {
-            "en": "Meidum is the other trip, and it is the one people photograph: a pyramid that has lost its outer casing and stands as a stepped tower with a skirt of rubble around it, with a funerary temple beside it. The state information service gives the name's derivation from a hieroglyphic word it translates as beloved of the sun god at his setting, and records that a limestone statue of Prince Nefermat and his wife Ant came out of the mastaba numbered 17 there and went to the Egyptian Museum in Cairo. The site is out on the desert edge, so take water and go early.",
-            "ar": "ميدوم هو المشوار التاني، وهو اللي الناس بتصوّره: هرم فقد كسوته الخارجية وواقف زي برج مدرج وحواليه ركام، وجنبه معبد جنائزي. وخدمة المعلومات بتاعة الدولة بتدي اشتقاق الاسم من كلمة هيروغليفية بتترجمها حبيب إله الشمس عند غروبه، وبتسجل إن تمثال حجر جيري للأمير نفرمات ومراته عنت خرج من المقبرة رقم 17 هناك وراح المتحف المصري في القاهرة. والموقع على حافة الصحراء، فخد ماية وروح بدري."
+            "en": "Meidum is the other trip, and it is the one people photograph: a pyramid that has lost its outer casing and stands as a stepped tower with a skirt of rubble around it, with a funerary temple beside it. The state information service gives the name's derivation from a hieroglyphic word it translates as beloved of the sun god at his setting, and records that a limestone statue of Prince Nefermat and his wife Ant came out of one of the mastabas there and went to the Egyptian Museum in Cairo. The site is out on the desert edge, so take water and go early.",
+            "ar": "ميدوم هو المشوار التاني، وهو اللي الناس بتصوّره: هرم فقد كسوته الخارجية وواقف زي برج مدرج وحواليه ركام، وجنبه معبد جنائزي. وخدمة المعلومات بتاعة الدولة بتدي اشتقاق الاسم من كلمة هيروغليفية بتترجمها حبيب إله الشمس عند غروبه، وبتسجل إن تمثال حجر جيري للأمير نفرمات ومراته عنت خرج من واحدة من المقابر هناك وراح المتحف المصري في القاهرة. والموقع على حافة الصحراء، فخد ماية وروح بدري."
           },
           "source_urls": [
             "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/beni-suef/"
@@ -30650,7 +30656,7 @@
         "https://en.wikipedia.org/wiki/Beni_Suef"
       ]
     },
-    "reviewedAt": "2026-12-14",
+    "reviewedAt": "2026-12-28",
     "history": {
       "en": "Beni Suef is the capital of the governorate of the same name in northern Upper Egypt, a working Nile city rather than a sight: an agricultural market town, a weaving town whose linen and carpets have been its trade for generations, and the crossing where the road and the railway between Cairo and the south pass the river. The monuments are not in the streets but out in the fields around it, so the city works as a base as much as a stop, and a day here is a look at an Egyptian provincial capital going about its business with the ancient world close by.",
       "ar": "بني سويف عاصمة المحافظة اللي بنفس الاسم في شمال الصعيد، ومدينة شغالة على النيل مش منظر: سوق زراعي كبير، وبلد نسيج الكتان والسجاد بقاله أجيال شغلته، ومعبر الطريق والسكة الحديد بين القاهرة والصعيد على النيل. والآثار مش في شوارعها لكن في الأراضي اللي حواليها، فالمدينة قاعدة تنطلق منها زي ما هي محطة، واليوم فيها نظرة على عاصمة محافظة مصرية بتشتغل شغلها والعالم القديم قريب منها.",
@@ -30697,7 +30703,17 @@
           },
           "source_urls": [
             "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/beni-suef/"
-          ]
+          ],
+          "numberSources": {
+            "15": [
+              "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/beni-suef/",
+              "https://en.wikipedia.org/wiki/Beni_Suef"
+            ],
+            "1919": [
+              "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/beni-suef/",
+              "https://en.wikipedia.org/wiki/Beni_Suef"
+            ]
+          }
         },
         {
           "text": {
@@ -30756,7 +30772,11 @@
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
-    }
+    },
+    "sourceLabels": {
+      "https://kids.britannica.com/scholars/article/Ban%C4%AB-Suwayf/13173": "Encyclopaedia Britannica, Bani Suwayf"
+    },
+    "numberAudit": "2026-12-28"
   },
   "sannur-cave": {
     "history": {
