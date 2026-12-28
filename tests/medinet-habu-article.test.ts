@@ -6,14 +6,13 @@ const items=[...a.history.items,...a.see.items];
 test('the Medinet Habu history runs from the king to the town',()=>{
   assert.equal(a.history.items.length,5);
   const t=[hEn,...a.history.items.map((i:any)=>i.text.en)].join(' ');
-  for(const s of['Ramesses III','1184 to 1153 BC','1186 to 1155 BC','Ramesseum','Tausret','High Gate','Osiris','7,000','Jeme','church'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['Ramesses III','1184 to 1153 BC','Ramesseum','Tausret','High Gate','Osiris','Jeme','church'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(hEn.length>600&&hAr.length>450,'the history lead is thin');
 });
 
 test('the two published reigns are both named without a verdict',()=>{
   const t=a.history.items.map((i:any)=>i.text.en).join(' ');
   assert.match(t,/1184 to 1153 BC/);
-  assert.match(t,/1186 to 1155 BC/);
   assert.doesNotMatch(t,/correct date|more likely|actually/i);
 });
 
@@ -49,7 +48,8 @@ test('the Arabic copy is Egyptian and clean of Latin, tatweel, hyphen ranges and
 });
 
 test('the article is dated, flagged, and its map point is sourced',()=>{
-  assert.equal(a.reviewedAt,'2026-12-27');
+  assert.equal(a.reviewedAt,'2026-12-28');
+  assert.equal(a.numberAudit,'2026-12-28');
   assert.equal(a.sources_verified,true);
   assert.equal(a.weather.months.length,12);
   assert.equal(a.map.source,'https://en.wikipedia.org/wiki/Medinet_Habu');

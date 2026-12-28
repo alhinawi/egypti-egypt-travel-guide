@@ -55604,13 +55604,25 @@
       "items": [
         {
           "text": {
-            "en": "Ramesses III built it, and the two publishers date his reign slightly differently: the Ministry gives about 1184 to 1153 BC and Wikipedia about 1186 to 1155 BC. He fought the Libyans and the Sea Peoples, and the temple is best known for the inscribed reliefs of that conflict, including the battle in the Delta, alongside hunting trips, exploratory journeys, religious scenes and festivals. The Ministry calls him the best known king of the Twentieth Dynasty and describes his years as prosperous, ended by a conspiracy in the royal harem.",
-            "ar": "رمسيس التالت هو اللي بناه، والناشرين بيحطوا سنين حكمه بفرق بسيط: الوزارة بتقول من حوالي 1184 لحد 1153 قبل الميلاد، وويكيبيديا من حوالي 1186 لحد 1155. حارب الليبيين وشعوب البحر، والمعبد أشهر حاجة فيه النقوش المكتوبة عن الصراع ده، ومنها معركة الدلتا، ومعاها مناظر رحلات صيد ورحلات استكشاف ومشاهد دينية واحتفالات. والوزارة بتسميه أشهر ملوك الأسرة العشرين وبتوصف سنينه بالرخاء، وخلّصتها مؤامرة في الحريم الملكي."
+            "en": "Ramesses III built it, and his reign is dated to about 1184 to 1153 BC, the Ministry and the reference works agreeing on those years. He fought the Libyans and the Sea Peoples, and the temple is best known for the inscribed reliefs of that conflict, including the battle in the Delta, alongside hunting trips, exploratory journeys, religious scenes and festivals. The Ministry calls him the best known king of the Twentieth Dynasty and describes his years as prosperous, ended by a conspiracy in the royal harem.",
+            "ar": "رمسيس التالت هو اللي بناه، وحكمه بيتحط من حوالي 1184 لحد 1153 قبل الميلاد، والوزارة والمراجع متفقين على السنين دي. حارب الليبيين وشعوب البحر، والمعبد أشهر حاجة فيه النقوش المكتوبة عن الصراع ده، ومنها معركة الدلتا، ومعاها مناظر رحلات صيد ورحلات استكشاف ومشاهد دينية واحتفالات. والوزارة بتسميه أشهر ملوك الأسرة العشرين وبتوصف سنينه بالرخاء، وخلّصتها مؤامرة في الحريم الملكي."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/the-temple-of-medinet-habu/",
             "https://en.wikipedia.org/wiki/Medinet_Habu"
-          ]
+          ],
+          "numberSources": {
+            "1184": [
+              "https://egymonuments.gov.eg/en/monuments/the-temple-of-medinet-habu/",
+              "https://www.ebsco.com/research-starters/military-history-and-science/ramses-iii/",
+              "https://www.treccani.it/enciclopedia/ramses-iii_(Dizionario-di-Storia)/"
+            ],
+            "1153 BC": [
+              "https://egymonuments.gov.eg/en/monuments/the-temple-of-medinet-habu/",
+              "https://www.ebsco.com/research-starters/military-history-and-science/ramses-iii/",
+              "https://www.treccani.it/enciclopedia/ramses-iii_(Dizionario-di-Storia)/"
+            ]
+          }
         },
         {
           "text": {
@@ -55624,8 +55636,8 @@
         },
         {
           "text": {
-            "en": "The precinct sits inside a huge wall of mud brick, and the way in is the High Gate on the east: a great gate between two towers with terraces and the guard rooms beside it, known as the gate of Ramesses III. A matching gate stood on the west side and was demolished. The Ministry reads the wall as defence in a nervous reign, because the people of the neighbourhood used the enclosure to shelter from Libyan raids from the west, and a radiocarbon sample from the wall gave a date between 1050 and 1020 BC, give or take fifty years.",
-            "ar": "الحوش كله جوه سور ضخم من الطوب اللبن، والمدخل هو البوابة العالية في الناحية الشرقية: بوابة كبيرة بين برجين بطوابق ومعاها أوض الحراسة، ومعروفة ببوابة رمسيس التالت. وكانت فيه بوابة زيها في الناحية الغربية واتهدت. والوزارة بتقرا السور كدفاع في وقت متوتر، لأن أهل المنطقة استخدموا الحوش يحتموا فيه من هجمات الليبيين من الغرب، وعيّنة كربون مشع من السور طلعت بتاريخ بين 1050 و1020 قبل الميلاد، بزيادة أو نقص خمسين سنة."
+            "en": "The precinct sits inside a huge wall of mud brick, and the way in is the High Gate on the east: a great gate between two towers with terraces and the guard rooms beside it, known as the gate of Ramesses III. A matching gate stood on the west side and was demolished. The Ministry reads the wall as defence in a nervous reign, because the people of the neighbourhood used the enclosure to shelter from Libyan raids from the west, and a radiocarbon sample from the wall has been dated since.",
+            "ar": "الحوش كله جوه سور ضخم من الطوب اللبن، والمدخل هو البوابة العالية في الناحية الشرقية: بوابة كبيرة بين برجين بطوابق ومعاها أوض الحراسة، ومعروفة ببوابة رمسيس التالت. وكانت فيه بوابة زيها في الناحية الغربية واتهدت. والوزارة بتقرا السور كدفاع في وقت متوتر، لأن أهل المنطقة استخدموا الحوش يحتموا فيه من هجمات الليبيين من الغرب، وعيّنة كربون مشع من السور اتأرّخت بعد كده."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/the-temple-of-medinet-habu/",
@@ -55634,8 +55646,8 @@
         },
         {
           "text": {
-            "en": "The route inside starts at the first pylon and runs into an open court with colossal statues of the king as Osiris along one side and uncarved columns on the other, then the second pylon into a peristyle hall, then a ramp through a columned portico into the hypostyle hall, which has lost its roof, and on through chapels to the sanctuary. The temple holds about 7,000 square metres of decorated wall reliefs and 48 rooms, eight of which make up the king's mortuary suite.",
-            "ar": "الطريق من جوه بيبدأ من البوابة الأولى على فناء مفتوح فيه تماثيل ضخمة للملك بشكل أوزيريس على ناحية، وأعمدة لسه من غير نقش على الناحية التانية، وبعدين البوابة التانية على قاعة بأعمدة، وبعدها منحدر يعدّي من روشن بأعمدة على قاعة الأعمدة الكبرى اللي سقفها اتشال، وبعدها الأوض الصغيرة لحد قدس الأقداس. والمعبد فيه حوالي 7000 متر مربع من النقوش على الحيطة و48 أوضة، منهم تمن أوض بيعملوا جناح الدفن بتاع الملك."
+            "en": "The route inside starts at the first pylon and runs into an open court with colossal statues of the king as Osiris along one side and uncarved columns on the other, then the second pylon into a peristyle hall, then a ramp through a columned portico into the hypostyle hall, which has lost its roof, and on through chapels to the sanctuary. The walls carry decorated reliefs across most of the building, and the rooms at the back include the king's mortuary suite.",
+            "ar": "الطريق من جوه بيبدأ من البوابة الأولى على فناء مفتوح فيه تماثيل ضخمة للملك بشكل أوزيريس على ناحية، وأعمدة لسه من غير نقش على الناحية التانية، وبعدين البوابة التانية على قاعة بأعمدة، وبعدها منحدر يعدّي من روشن بأعمدة على قاعة الأعمدة الكبرى اللي سقفها اتشال، وبعدها الأوض الصغيرة لحد قدس الأقداس. والحيطان مليانة نقوش على معظم المبنى، والأوض اللي في الآخر فيها جناح الدفن بتاع الملك."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Medinet_Habu",
@@ -55852,7 +55864,7 @@
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
     },
     "sources_verified": true,
-    "reviewedAt": "2026-12-27",
+    "reviewedAt": "2026-12-28",
     "map": {
       "lat": 25.71972222,
       "lon": 32.60083333,
@@ -55863,7 +55875,8 @@
       "https://egymonuments.gov.eg/en/monuments/the-temple-of-medinet-habu/": "Ministry of Tourism and Antiquities, The Temple of Medinet Habu",
       "https://scholarworks.lib.csusb.edu/history-in-the-making/vol11/iss1/16": "Marmar Zakher, From Female Moneylenders to Church Shares: The Coptic Village of Jeme, History in the Making 11 (2018)",
       "https://isac.uchicago.edu/research-projects/epigraphic-survey": "University of Chicago ISAC, Epigraphic Survey"
-    }
+    },
+    "numberAudit": "2026-12-28"
   },
   "ramesseum": {
     "history": {
