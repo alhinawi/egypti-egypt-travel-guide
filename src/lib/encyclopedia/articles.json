@@ -54596,7 +54596,15 @@
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/monastery-of-st-simeon",
             "http://ejars.sohag-univ.edu.eg/docs/28/Top%20Final/22.pdf"
-          ]
+          ],
+          "numberSources": {
+            "21 December": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/monuments/monastery-of-st-simeon"
+              ],
+              "reason": "The ministry's page gives the date and its Coptic equivalent; the Egyptian journal study records the festival as living heritage but does not print the Gregorian date, so the figure stands on one publisher with the reason written here."
+            }
+          }
         }
       ]
     },
@@ -54738,7 +54746,7 @@
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة."
     },
     "sources_verified": true,
-    "reviewedAt": "2026-12-27",
+    "reviewedAt": "2026-12-28",
     "map": {
       "lat": 24.094444,
       "lon": 32.87625,
@@ -54750,7 +54758,8 @@
       "https://doi.org/10.34780/t951-25bf": "Ralph Bodenstein, Deir Anba Hadra building and epigraphy project, e-Forschungsberichte des DAI 2019",
       "http://ejars.sohag-univ.edu.eg/docs/28/Top%20Final/22.pdf": "Tadros, Abdallah and Missak, The Monastery of St. Hedra in Aswan, EJARS 14 (2024)",
       "https://commons.wikimedia.org/wiki/File:Assuan_Simeonskloster_04.jpg": "Wikimedia Commons, Assuan Simeonskloster 04 (site coordinates)"
-    }
+    },
+    "numberAudit": "2026-12-28"
   },
   "aswan-cemetery": {
     "history": {
@@ -55693,8 +55702,8 @@
       ]
     },
     "see": {
-      "en": "The visit reads as a ruin rather than a standing temple: a pylon, two courts, the hall of columns, and the colossus lying where it fell. What is left is about half of the building, so the day is spent reading fragments rather than walking rooms.",
-      "ar": "الزيارة بتتقري كخرابة مش كمعبد قايم: بوابة وفناءين وقاعة أعمدة والتمثال واقع مكان ما وقع. اللي فاضل حوالي نص المبنى، فاليوم بيتصرف في قراية أجزاء مش في المشي بين أوض.",
+      "en": "The mortuary temple Ramesses II built for himself on the west bank at Thebes, on a scale to match his reign: a walled precinct with two pylons, two courts, a hypostyle hall and the sanctuary, ringed by the storerooms, granaries and workshops that kept a temple running. Its courts held two colossi of the king, the larger one the fallen Ozymandias that travellers read before anyone dug here, and the walls carry the battle of Kadesh and the procession of his sons and daughters. Half of it is gone and the rest is fragments, which is exactly why it reads clearly: the plan of an Egyptian temple laid out in front of you, with the colossus lying where it fell.",
+      "ar": "المعبد الجنائزي اللي بناه رمسيس التاني لنفسه على البر الغربي في طيبة، على مقاس حكمه: سور كبير جواه صاريين وفناءين وقاعة أعمدة وقدس أقداس، وحواليه مخازن وصوامع وورش هي اللي كانت بتخلي المعبد شغال. وفي أفنيته كان فيه تمثالين ضخمين للملك، الكبير منهم هو أوزيماندياس الواقع اللي المسافرين قرَوه قبل ما حد يحفر هنا، والحيوط شايلة معركة قادش وموكب ولاده وبناته. نصه رايح والباقي شقف، وده بالظبط اللي بيخليه يتقري: خطة المعبد المصري مفرودة قدامك، والتمثال راقد في مكانه اللي وقع فيه.",
       "sources": [
         "https://en.wikipedia.org/wiki/Ramesseum",
         "https://egymonuments.gov.eg/en/monuments/the-ramesseum-the-temple-of-ramses-ii",
