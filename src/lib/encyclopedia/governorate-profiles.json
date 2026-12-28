@@ -2242,16 +2242,16 @@
       ]
     },
     "overview": {
-      "en": "Aswan pairs Nile islands and Nubian cultural life with temples extending south to Abu Simbel. Make time for boats, village visits and quiet river views rather than treating it only as a cruise departure point.",
-      "ar": "أسوان فيها جزر النيل والثقافة النوبية ومعابد بتوصل لحد أبو سمبل. ادّي نفسك فرصة لركوبة مركب وزيارة قرية وقعدة على النيل، مش مجرد محطة تركب منها كروز وتمشي.",
+      "en": "Aswan is where Egypt narrows to a granite cataract and the country stops being the Nile valley and becomes Nubia. The town stands on the First Cataract, the frontier of the old kingdom, with Elephantine island in the middle of the river, the quarries that gave the temples their granite, and the unfinished obelisk still lying in its bed. South of it the monuments thin out into a river landscape: Philae on its own island, Kom Ombo and Edfu downstream, and Abu Simbel far up Lake Nasser. The dams remade the place twice, first the British dam and then the High Dam, and the rescue campaign that saved the Nubian monuments is why half of what you see stands where engineers put it. The river itself is the thing to see: feluccas, Nubian villages on the west bank, and a shoreline that changes with the water.",
+      "ar": "أسوان هي المكان اللي مصر بتضيق فيه عند شلال جرانيت، والبلد بيبطّل وادي نيل ويبقى نوبة. المدينة واقفة على الشلال الأول، حدود المملكة القديمة، وجزيرة إلفنتين في نص النهر، والمحاجر اللي إدت المعابد الجرانيت، والمسلة الناقصة لسه راقدة في محجرها. وجنوبها الآثار بتقل والنهر بياخد المكان: فيلة على جزيرتها، وكوم أمبو وإدفو تحت، وأبو سمبل بعيد فوق بحيرة ناصر. والسدود غيّرت المكان مرتين، السد الإنجليزي وبعده السد العالي، وحملة الإنقاذ اللي نجّت آثار النوبة هي السبب إن نص اللي بتشوفه واقف في مكان حطّه المهندسين. والنهر نفسه هو الحكاية: فلوكات وبيوت نوبية على البر الغربي وشط بيتغير مع المية.",
       "sources": [
         "https://www.experienceegypt.eg/en/city/9/aswan-abu-simbel",
         "https://en.wikipedia.org/wiki/Aswan_Governorate"
       ]
     },
     "history": {
-      "en": "Aswan is ancient Swenett at the First Cataract, the frontier of Egypt facing Nubia, the town the High Dam and the UNESCO rescue campaign remade, and today a governorate of 62,726 square kilometres.",
-      "ar": "أسوان هي سوينيت القديمة عند الشلال الأول، حدود مصر في وش النوبة، والبلد اللي السد العالي وحملة اليونسكو غيّروه، ومحافظة مساحتها 62726 كيلومتر مربع.",
+      "en": "Aswan is ancient Swenett at the First Cataract, the frontier of Egypt facing Nubia, the town the High Dam and the UNESCO rescue campaign remade, and today a governorate that runs from the cataract to the Sudanese border.",
+      "ar": "أسوان هي سوينيت القديمة عند الشلال الأول، حدود مصر في وش النوبة، والبلد اللي السد العالي وحملة اليونسكو غيّروه، ومحافظة ماشية من الشلال لحد الحدود السودانية.",
       "sources": [
         "https://whc.unesco.org/en/list/88/",
         "https://en.wikipedia.org/wiki/Aswan",
@@ -2366,14 +2366,14 @@
     "area": {
       "km2": 62726,
       "source_url": "https://www.citypopulation.de/en/egypt/cities/",
-      "note": "Area reported by City Population; administrative-area figures differ between sources. Not independently boundary-audited."
+      "note": "Area from City Population. Britannica's figure for Aswan covers a different boundary (the city and its immediate district, 679 square kilometres), so the two cannot be matched and the governorate figure stands on one publisher, with the boundary difference written here rather than smoothed over."
     },
     "population": {
       "value": 1656218,
       "as_of": "2023-07-01",
       "type": "estimate",
       "source_url": "https://www.citypopulation.de/en/egypt/cities/",
-      "attribution": "City Population, citing CAPMAS; historical estimate, not current population."
+      "attribution": "City Population, citing CAPMAS, for the 2023 estimate; Britannica's 2006 census gives 1,184,432 for the governorate, and no independent figure for the same date was found."
     },
     "best_time": {
       "months": [
