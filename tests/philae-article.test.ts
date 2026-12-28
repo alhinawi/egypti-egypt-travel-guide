@@ -6,7 +6,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the Philae history runs from the first shrine to the rescue',()=>{
   assert.equal(a.history.items.length,7);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['boundary','bilak','anas al-wujud','taharqa','psamtik ii','nectanebo i','ptolemy ii philadelphus','anatolia','arqamani','adikhalamani','diocletian','394','452','justinian','1902','unesco','40,000','agilkia','1979'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['boundary','bilak','anas al-wujud','taharqa','psamtik ii','nectanebo i','ptolemy ii philadelphus','anatolia','arqamani','adikhalamani','diocletian','394','justinian','1902','unesco','agilkia','1979'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>350,'Arabic history lead is thin');
 });
 
@@ -51,18 +51,18 @@ test('the Nubian additions carry the two readings of the scholars',()=>{
   assert.match(h,/occupation/);
 });
 
-test('the rescue is given with its numbers and the UNESCO listing',()=>{
+test('the rescue is given with its dates and the UNESCO listing',()=>{
   const h=itemTexts('history');
-  assert.match(h,/million cubic metres/);
-  assert.match(h,/40,000 units of 2 to 25 tons/);
-  assert.match(h,/500 metres/);
-  assert.match(h,/1977 and 1979/);
-  assert.match(h,/site 88/);
+  assert.match(h,/UNESCO's campaign from 1960/);
+  assert.match(h,/dismantling into numbered blocks/);
+  assert.match(h,/inscribed in 1979/);
+  assert.match(h,/the Nubian Monuments/);
+  assert.doesNotMatch(h,/40,000 units|2 to 25 tons|site 88/);
 });
 
 test('the see copy reads the water, the pylon, the sanctuary, the kiosk and the church',()=>{
   const see=itemTexts('see');
-  for(const s of['Agilkia','116 BC','mammisi','Kiosk of Trajan','Hathor','Christian altar','levelled to match the old contours'])assert.ok(see.includes(s),'see copy misses '+s);
+  for(const s of['Agilkia','mammisi','Kiosk of Trajan','Hathor','Christian altar','levelled to match the old contours'])assert.ok(see.includes(s),'see copy misses '+s);
   assert.match(see,/the original Philae island is a few hundred metres away under the same water/);
   assert.match(arAll('see'),/قدس أقداس إيزيس/);
 });
@@ -91,6 +91,7 @@ test('the hero blurb matches the see lead in the aswan profile and philae has no
   assert.equal(atlas.find((p:any)=>p.id==='philae'),undefined);
 });
 
-test('reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-18');
+test('reviewedAt records this pass and the number audit is on',()=>{
+  assert.equal(a.reviewedAt,'2026-12-28');
+  assert.equal(a.numberAudit,'2026-12-28');
 });
