@@ -33548,7 +33548,14 @@
           "source_urls": [
             "https://awkafonline.gov.eg/about/mosques/55/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D9%8A-%D8%A8%D9%82%D9%88%D8%B5-%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D9%82%D9%86%D8%A7",
             "https://www.regions-in-flux.org/el-amri-mosque-qus/"
-          ]
+          ],
+          "numberSources": {
+            "550": [
+              "https://www.elbalad.news/4791064",
+              "https://gate.ahram.org.eg/News/2152625.aspx",
+              "https://www.youm7.com/story/2021/5/15/%D9%85%D8%B3%D8%A7%D8%AC%D8%AF-%D9%84%D9%87%D8%A7-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D9%89-%D8%A3%D9%82%D8%AF%D9%85-%D9%85%D8%B3%D8%A7%D8%AC%D8%AF-%D9%82%D9%88%D8%B5-%D9%8A%D8%B6%D9%85-%D8%A3%D9%82%D8%AF%D9%85-%D9%85%D9%86%D8%A7%D8%A8%D8%B1/5319176"
+            ]
+          }
         },
         {
           "text": {
@@ -33637,7 +33644,7 @@
         "https://en.wikipedia.org/wiki/Qena"
       ]
     },
-    "reviewedAt": "2026-12-27",
+    "reviewedAt": "2026-12-28",
     "history": {
       "en": "Qus is a river town that was, for a stretch of the Middle Ages, the second city of Egypt, and is now a market town that travellers pass on the road south. Its fortune was never its own: it lived off the shortest desert crossing from the Nile to the Red Sea, and it lost the traffic when the caravans were sent another way. What it kept is a dense old centre with one of the finest old mosques in the country, two ruined temple pylons standing among houses, and a trading story that explains the shape of the whole town.",
       "ar": "قوص بلد على النيل كانت في فترة من العصور الوسطى تاني أهم مدينة في مصر، ودلوقتي هي بلد سوق الناس بتعدي عليها وهي رايحة جنوب. حظها عمره ما كان منها: عاشت على أقصر عدية صحراوية من النيل للبحر الأحمر، وخسرت الحركة دي لما القوايل اتوجهت لمكان تاني. واللي فضل ليها نص بلد قديم متزحم، فيه واحد من أحسن الجوامع القديمة في البلد، وبرجين معبد خربانين واقفين بين البيوت، وحكاية تجارة بتفسر شكل البلد كله.",
@@ -33753,9 +33760,13 @@
       "https://www.ifao.egnet.net/recherche/archeologie/qous/": "Institut français d'archéologie orientale, Qous",
       "https://www.regions-in-flux.org/el-amri-mosque-qus/": "Regions in Flux, the Amri mosque at Qus",
       "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us": "Egypt State Information Service, Qena governorate",
-      "https://awkafonline.gov.eg/about/mosques/55/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D9%8A-%D8%A8%D9%82%D9%88%D8%B5-%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D9%82%D9%86%D8%A7": "Ministry of Awqaf, the Amri mosque at Qus"
+      "https://awkafonline.gov.eg/about/mosques/55/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D9%8A-%D8%A8%D9%82%D9%88%D8%B5-%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D9%82%D9%86%D8%A7": "Ministry of Awqaf, the Amri mosque at Qus",
+      "https://www.elbalad.news/4791064": "Sada El-Balad, the Amri mosque in Qus",
+      "https://gate.ahram.org.eg/News/2152625.aspx": "Ahram Gate, the Amri mosque in Qus",
+      "https://www.youm7.com/story/2021/5/15/%D9%85%D8%B3%D8%A7%D8%AC%D8%AF-%D9%84%D9%87%D8%A7-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D9%89-%D8%A3%D9%82%D8%AF%D9%85-%D9%85%D8%B3%D8%A7%D8%AC%D8%AF-%D9%82%D9%88%D8%B5-%D9%8A%D8%B6%D9%85-%D8%A3%D9%82%D8%AF%D9%85-%D9%85%D9%86%D8%A7%D8%A8%D8%B1/5319176": "Youm7, the oldest minbars of Qus"
     },
-    "sources_verified": true
+    "sources_verified": true,
+    "numberAudit": "2026-12-28"
   },
   "kharga-oasis": {
     "history": {
