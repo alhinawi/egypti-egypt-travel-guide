@@ -8,7 +8,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('Meidum history covers the three phases, the failure and the open question',()=>{
   assert.equal(a.history.items.length,5);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['meidum','72 kilometres','65 metres','91.65','144 metres','51 degrees','borchardt','sneferu','dahshur','mendelssohn','monnier','maqrizi','petrie','mortuary temple','valley temple','mastabas'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['meidum','72 kilometres','65 metres','144 metres','51 degrees','borchardt','sneferu','dahshur','mendelssohn','monnier','maqrizi','petrie','mortuary temple','valley temple','mastabas'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>400,'Arabic history lead is thin');
 });
 
@@ -69,5 +69,6 @@ test('the atlas and the Beni Suef profile carry the Meidum lead and keep their s
 });
 
 test('Meidum reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-10');
+  assert.equal(a.reviewedAt,'2026-12-28');
+  assert.equal(a.numberAudit,'2026-12-28');
 });
