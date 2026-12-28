@@ -26,7 +26,8 @@ test('the see copy reads the pylon, the colossus, the hall and the storerooms',(
   assert.equal(a.see.items.length,4);
   const s=a.see.items.map((i:any)=>i.text.en).join(' ');
   for(const w of['flagpoles','Younger Memnon','gold stars','granaries','Nefertari'])assert.ok(s.includes(w),'see copy misses '+w);
-  assert.match(seeEn,/reads as a ruin/);
+  assert.match(seeEn,/the colossus lying where it fell/);
+  assert.doesNotMatch(seeEn,/hectares/);
 });
 
 test('every item is bilingual and carries two publisher families',()=>{
