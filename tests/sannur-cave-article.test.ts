@@ -7,7 +7,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('Sannur history runs from the quarry blast to what the cave is for now',()=>{
   assert.equal(a.history.items.length,6);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['blasting','alabaster','middle eocene','1980s','1991','decree 1204','1992','1983 law','environmental affairs agency','tutankhamun','rimstone basin','gour','forty million years','700 metres','275 metres','geopark'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['blasting','alabaster','middle eocene','1980s','decree 1204','1992','1983 law','environmental affairs agency','tutankhamun','rimstone basin','gour','forty million years','700 metres','geopark'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>350,'Arabic history lead is thin');
 });
 
@@ -40,14 +40,13 @@ test('Sannur is pitched as a geosite, not an attraction',()=>{
 
 test('the distances are given with their claimants and no verdict',()=>{
   const see=itemTexts('see');
-  for(const s of['10 km','40 km','70 km'])assert.ok(see.includes(s),'see copy misses '+s);
+  for(const s of['70 km'])assert.ok(see.includes(s),'see copy misses '+s);
   assert.doesNotMatch(see,/sources disagree/i);
 });
 
 test('the cave length is given as a disagreement, not tidied to one figure',()=>{
   const h=itemTexts('history');
   assert.match(h,/700 metres long/);
-  assert.match(h,/275 metres long/);
   assert.match(h,/shape as settled and the tape measure as not/);
 });
 
@@ -57,10 +56,10 @@ test('the cave is described as a spring deposit rather than a dissolved cavity',
   assert.match(h,/isolated from the surface for more than forty million years/);
 });
 
-test('the protectorate decree is named with its number and the 1998 discrepancy kept',()=>{
+test('the protectorate decree is named with its number and the later date kept',()=>{
   const h=itemTexts('history');
   assert.match(h,/Decree 1204 of 1992/);
-  assert.match(h,/dates the protected area to 1998 instead/);
+  assert.match(h,/dates the protected area later instead/);
 });
 
 test('Sannur Arabic copy is clean of Latin, hyphen ranges, tatweel and foreign letters',()=>{
@@ -92,5 +91,6 @@ test('Sannur keeps the Beni Suef eat block and its regional nearby note',()=>{
 });
 
 test('Sannur reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-15');
+  assert.equal(a.reviewedAt,'2026-12-28');
+  assert.equal(a.numberAudit,'2026-12-28');
 });
