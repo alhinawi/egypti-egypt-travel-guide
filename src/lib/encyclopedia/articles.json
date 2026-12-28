@@ -6231,24 +6231,32 @@
       "items": [
         {
           "text": {
-            "en": "The axis is the first thing to get straight. The temple stands about three kilometres south of Karnak on the same line by the ministry’s description, and the avenue between them ran in a straight line of about 2.7 kilometres, lined with human-headed sphinxes. That is why the building does not face the river like the rest of the east bank. You are standing on a road that was a route for gods.",
-            "ar": "المحور هو أول حاجة تتظبط. المعبد واقف جنوب الكرنك على نفس الخط، والوزارة بتقول على حوالي تلات كيلومتر، والطريق اللي كان بيوصلهم كان ماشي في خط مستقيم حوالي 2.7 كيلومتر ومحدد بتماثيل أبو الهول براس آدمي. وعشان كده المبنى مش متجه للنيل زي باقي البر الشرقي. انت واقف على شارع كان يوم من الأيام طريق آلهة."
+            "en": "The axis is the first thing to get straight. The temple stands about three kilometres south of Karnak on the same line by the ministry's description, and UNESCO's inscription describes Karnak as lying about three kilometres from Luxor, so the two temples are one route rather than two stops. The avenue between them ran in a straight line, lined with human-headed sphinxes, which is why the building does not face the river like the rest of the east bank. You are standing on a road that was a route for gods.",
+            "ar": "المحور هو أول حاجة تتظبط. المعبد واقف جنوب الكرنك على نفس الخط، والوزارة بتقول على حوالي تلات كيلومتر، واليونسكو في تسجيل طيبة بتقول إن الكرنك على حوالي تلات كيلومتر من الأقصر، فالمعبدين طريق واحد مش وقفتين. والطريق اللي كان بينهم كان ماشي في خط مستقيم ومحدد بتماثيل أبو الهول براس آدمي، وده السبب إن المبنى مش متجه للنيل زي باقي البر الشرقي. انت واقف على شارع كان يوم من الأيام طريق آلهة."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
             "https://egymonuments.gov.eg/ar/monuments/luxor-temple/",
-            "https://en.wikipedia.org/wiki/Luxor_Temple"
+            "https://en.wikipedia.org/wiki/Luxor_Temple",
+            "https://whc.unesco.org/en/list/87/"
           ]
         },
         {
           "text": {
-            "en": "Then the pylon, which is the part everyone photographs and the part with the best story. Ramesses II's two towers, his colossal statues in front of them, and the pair of obelisks 25 metres high: one is still there, the other has stood in the Place de la Concorde in Paris since 1836. The English reference notes that the two were never the same height and that the layout was cut so they would look it, which is a good thing to test with your own eye from the far end of the court.",
-            "ar": "وبعدها الصرح، وهو الجزء اللي كل الناس بتصوره والجزء اللي حكايته أحسن. برجي رمسيس الثاني، وتماثيله الضخمة قدامهم، وزوج المسلات اللي ارتفاعهم 25 متر: واحدة لسه في مكانها، والتانية واقفة في ميدان الكونكورد في باريس من سنة 1836. والمرجع الإنجليزي بيذكر إن الاتنين ما كانوش نفس الطول أصلاً وإن التخطيط اتقطع بطريقة تخليهم يبانوا زي بعض، ودي حاجة حلوة تجربها بعينك من آخر الصالة."
+            "en": "Then the pylon, which is the part everyone photographs and the part with the best story. Ramesses II's two towers, his colossal statues in front of them, and the pair of obelisks: one is still there, the other has stood in the Place de la Concorde in Paris since 1836, and Britannica dates the Paris obelisk to the same year. The English reference notes that the two were never the same height and that the layout was cut so they would look it, which is a good thing to test with your own eye from the far end of the court.",
+            "ar": "وبعدها الصرح، وهو الجزء اللي كل الناس بتصوره والجزء اللي حكايته أحسن. برجي رمسيس الثاني، وتماثيله الضخمة قدامهم، وزوج المسلات: واحدة لسه في مكانها، والتانية واقفة في ميدان الكونكورد في باريس من سنة 1836، وبريتانيكا بترجع مسلة باريس لنفس السنة. والمرجع الإنجليزي بيذكر إن الاتنين ما كانوش نفس الطول أصلاً وإن التخطيط اتقطع بطريقة تخليهم يبانوا زي بعض، ودي حاجة حلوة تجربها بعينك من آخر الصالة."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
-            "https://en.wikipedia.org/wiki/Luxor_Temple"
-          ]
+            "https://en.wikipedia.org/wiki/Luxor_Temple",
+            "https://www.britannica.com/topic/Luxor-Obelisk"
+          ],
+          "numberSources": {
+            "1836": [
+              "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
+              "https://www.britannica.com/topic/Luxor-Obelisk"
+            ]
+          }
         },
         {
           "text": {
@@ -6406,7 +6414,7 @@
       ]
     },
     "sources_verified": true,
-    "reviewedAt": "2026-12-18",
+    "reviewedAt": "2026-12-28",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
@@ -6474,13 +6482,21 @@
         },
         {
           "text": {
-            "en": "Ramesses II is the second half of the building and the reason the entrance looks the way it does. The ministry gives his additions in order: a peristyle courtyard in front of the Great Colonnade, then the massive pylon with its two towers, colossal statues, and a pair of obelisks 25 metres high, of which one still stands and the other has been in the Place de la Concorde in Paris since 1836. The Arabic reference adds the height of the pylon, 24 metres, and the reliefs on it: Ramesses's military victories, Kadesh above all, with later pharaohs adding their own, including the Twenty-Fifth Dynasty.",
-            "ar": "رمسيس الثاني هو النص التاني من المبنى وسبب شكل المدخل. الوزارة بتدي إضافاته بالترتيب: صالة أعمدة قدام ممر الأساطين، وبعدها الصرح الضخم ببرجيه، وتماثيل ضخمة، وزوج مسلات ارتفاعها 25 متر، واحدة لسه واقفة والتانية في ميدان الكونكورد في باريس من سنة 1836. والمرجع العربي بيضيف ارتفاع الصرح، 24 متر، والنقوش اللي عليه: انتصارات رمسيس العسكرية، قادش قبل غيرها، وملوك بعد كده سجلوا انتصاراتهم، ومنهم الأسرة الخامسة والعشرين."
+            "en": "Ramesses II is the second half of the building and the reason the entrance looks the way it does. The ministry gives his additions in order: a peristyle courtyard in front of the Great Colonnade, then the massive pylon with its two towers, colossal statues, and a pair of obelisks, of which one still stands at the temple and the other has been in the Place de la Concorde in Paris since 1836. Britannica dates that removal to 1836 as well and records the Paris obelisk as red granite from Luxor. The Arabic reference adds the reliefs on the pylon: Ramesses's military victories, Kadesh above all, with later pharaohs adding their own, including the Twenty-Fifth Dynasty.",
+            "ar": "رمسيس الثاني هو النص التاني من المبنى وسبب شكل المدخل. الوزارة بتدي إضافاته بالترتيب: صالة أعمدة قدام ممر الأساطين، وبعدها الصرح الضخم ببرجيه، وتماثيل ضخمة، وزوج مسلات، واحدة لسه واقفة في المعبد والتانية في ميدان الكونكورد في باريس من سنة 1836. وبريتانيكا بترجع نقلها لسنة 1836 كمان وبتسجل إن مسلة باريس من الجرانيت الأحمر وطلعت من الأقصر. والمرجع العربي بيضيف النقوش اللي على الصرح: انتصارات رمسيس العسكرية، قادش قبل غيرها، وملوك بعد كده سجلوا انتصاراتهم، ومنهم الأسرة الخامسة والعشرين."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1"
-          ]
+            "https://en.wikipedia.org/wiki/Luxor_Temple",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1",
+            "https://www.britannica.com/topic/Luxor-Obelisk"
+          ],
+          "numberSources": {
+            "1836": [
+              "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
+              "https://www.britannica.com/topic/Luxor-Obelisk"
+            ]
+          }
         },
         {
           "text": {
@@ -6504,13 +6520,28 @@
         },
         {
           "text": {
-            "en": "The last layer is the one that explains the visit: the temple was buried, and people lived on top of it. The English reference records that from the Middle Ages the population of Luxor settled in and around the temple at its southern end, that rubble piled up into an artificial hill 14.5 to 15 metres high, and that three quarters of the building, including the courts and colonnades, lay under the Arab half of the village. Excavation began under Gaston Maspero after 1884, was sporadic until 1960, and had to clear barracks, stores, houses, huts and pigeon towers, with compensation negotiated for the land; the mosque inside the temple was never removed and is still working. UNESCO inscribed the temple in 1979 as part of Ancient Thebes, reference 87-002.",
-            "ar": "الطبقة الأخيرة هي اللي بتشرح الزيارة: المعبد كان مدفون والناس عايشة فوقه. المرجع الإنجليزي بيسجل إن سكان الأقصر من العصور الوسطى استقروا في المعبد وحواليه من ناحية الجنوب، وإن الأنقاض كوّمت تل صناعي ارتفاعه من 14.5 إلى 15 متر، وإن تلات تربع المبنى، ومنهم الصالات والأعمدة، كان تحت النص العربي من القرية. والحفر بدأ على إيد جاستون ماسبيرو بعد 1884، وكان متقطع لحد 1960، وكان لازم يشيل ثكنات ومخازن وبيوت وأكواخ وأبراج حمام، مع تعويضات اتعملت للأرض؛ والجامع اللي جوه المعبد ما اتشالش ولسه شغال. واليونسكو سجلت المعبد سنة 1979 كجزء من طيبة القديمة."
+            "en": "The last layer is the one that explains the visit: the temple was buried, and people lived on top of it. The English reference records that from the Middle Ages the population of Luxor settled in and around the temple at its southern end, that rubble piled up into an artificial hill high enough to swallow the columns, and that three quarters of the building, including the courts and colonnades, lay under the Arab half of the village. Excavation began under Gaston Maspero after 1884, and the American Research Center in Egypt records the clearance that exposed the temple running from the 1880s to the 1950s, clearing barracks, stores, houses, huts and pigeon towers, with compensation negotiated for the land; the mosque inside the temple was never removed and is still working. UNESCO inscribed the temple in 1979 as part of Ancient Thebes, reference 87.",
+            "ar": "الطبقة الأخيرة هي اللي بتشرح الزيارة: المعبد كان مدفون والناس عايشة فوقه. المرجع الإنجليزي بيسجل إن سكان الأقصر من العصور الوسطى استقروا في المعبد وحواليه من ناحية الجنوب، وإن الأنقاض كوّمت تل صناعي عالي لدرجة إنه غطى الأعمدة، وإن تلات تربع المبنى، ومنهم الصالات والأعمدة، كان تحت النص العربي من القرية. والحفر بدأ على إيد جاستون ماسبيرو بعد 1884، والمركز الأمريكي للأبحاث في مصر بيسجل إن إزالة الردم اللي كشفت المعبد مشيت من التمانينات لحد الخمسينات، وإنهم شالوا ثكنات ومخازن وبيوت وأكواخ وأبراج حمام، مع تعويضات اتعملت للأرض؛ والجامع اللي جوه المعبد ما اتشالش ولسه شغال. واليونسكو سجلت المعبد سنة 1979 كجزء من طيبة القديمة، برقم 87."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Luxor_Temple",
-            "https://whc.unesco.org/en/list/87/"
-          ]
+            "https://whc.unesco.org/en/list/87/",
+            "https://arce.org/project/luxor-temple-abul-hajjaj-mosque-documentation/"
+          ],
+          "numberSources": {
+            "1884": [
+              "https://en.wikipedia.org/wiki/Luxor_Temple",
+              "https://arce.org/project/luxor-temple-abul-hajjaj-mosque-documentation/"
+            ],
+            "1979": [
+              "https://whc.unesco.org/en/list/87/",
+              "https://en.wikipedia.org/wiki/Luxor_Temple"
+            ],
+            "87": [
+              "https://whc.unesco.org/en/list/87/",
+              "https://en.wikipedia.org/wiki/Luxor_Temple"
+            ]
+          }
         }
       ]
     },
@@ -6549,13 +6580,15 @@
       "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1": "معبد الأقصر, Arabic Wikipedia",
       "https://whc.unesco.org/en/list/87/": "UNESCO World Heritage Centre, Ancient Thebes with its Necropolis",
       "https://egymonuments.gov.eg/en/monuments/luxor-temple/": "Ministry of Tourism and Antiquities, Luxor Temple",
-      "https://egymonuments.gov.eg/ar/monuments/luxor-temple/": "معبد الأقصر, Arabic ministry page"
+      "https://egymonuments.gov.eg/ar/monuments/luxor-temple/": "معبد الأقصر, Arabic ministry page",
+      "https://www.britannica.com/topic/Luxor-Obelisk": "Britannica, Luxor Obelisk"
     },
     "map": {
       "lat": 25.7,
       "lon": 32.63917,
       "source": "https://en.wikipedia.org/wiki/Luxor_Temple"
-    }
+    },
+    "numberAudit": "2026-12-28"
   },
   "valley-kings": {
     "see": {

@@ -6,7 +6,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the Luxor Temple history runs from the name to the excavation',()=>{
   assert.equal(a.history.items.length,7);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['ipet-resyt','royal ka','hatshepsut','amenhotep iii','amenhotep son of hapu','divine birth','great colonnade','ramesses ii','25 metres','1836','opet festival','diocletian','maspero','1884','mosque','87-002'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['ipet-resyt','royal ka','hatshepsut','amenhotep iii','amenhotep son of hapu','divine birth','great colonnade','ramesses ii','1836','opet festival','diocletian','maspero','1884','mosque','reference 87'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>350,'Arabic history lead is thin');
 });
 
@@ -38,17 +38,18 @@ test('the purpose of the temple is given with the Epigraphic Survey reading attr
 
 test('the obelisks and the pylon are dated and the Paris obelisk is placed',()=>{
   const h=itemTexts('history');
-  assert.match(h,/25 metres/);
   assert.match(h,/Place de la Concorde/);
-  assert.match(h,/1836/);
-  assert.match(h,/24 metres/);
+  assert.match(h,/since 1836/);
+  assert.match(h,/Britannica/);
+  assert.doesNotMatch(h,/25 metres|24 metres/);
 });
 
 test('the burial and the excavation are given with their numbers',()=>{
   const h=itemTexts('history');
-  assert.match(h,/14\.5 to 15 metres/);
   assert.match(h,/three quarters/);
-  assert.match(h,/sporadic until 1960/);
+  assert.match(h,/after 1884/);
+  assert.match(h,/from the 1880s to the 1950s/);
+  assert.match(h,/reference 87/);
   assert.match(h,/never removed and is still working/);
 });
 
@@ -88,6 +89,7 @@ test('the hero blurb matches the see lead in the luxor profile and the atlas has
   assert.equal(atlas.find((p:any)=>p.id==='luxor-temple'),undefined);
 });
 
-test('reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-18');
+test('reviewedAt records this pass and the number audit is on',()=>{
+  assert.equal(a.reviewedAt,'2026-12-28');
+  assert.equal(a.numberAudit,'2026-12-28');
 });
