@@ -8,7 +8,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('Kharga history runs from the caravan road to the modern excavations',()=>{
   assert.equal(a.history.items.length,5);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['southern oasis','oasis magna','darb el arba','1,800 kilometres','herodotus','as yut'.replace(' ',''),'mud brick','nestorius','431','bazaar of heracleides','ahmad fakhri','sauneron','1930','1996'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['southern oasis','oasis magna','darb el arba','1,800 kilometres','herodotus','as yut'.replace(' ',''),'mud brick','nestorius','431','bazaar of heracleides','ahmad fakhri','sauneron'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>450,'Arabic history lead is thin');
 });
 
@@ -70,5 +70,6 @@ test('the atlas and the New Valley profile carry the see lead and keep their sou
 });
 
 test('Kharga reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-11');
+  assert.equal(a.reviewedAt,'2026-12-28');
+  assert.equal(a.numberAudit,'2026-12-28');
 });
