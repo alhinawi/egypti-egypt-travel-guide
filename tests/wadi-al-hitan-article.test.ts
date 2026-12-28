@@ -8,7 +8,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('Wadi al-Hitan history layers run from the 1902 find to the World Heritage listing',()=>{
   assert.equal(a.history.items.length,5);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['wadi el rayan','unesco','2005','birket qarun','basilosaurus','dorudon','1902','four-wheel','1,500','pelican','belgian','2007','150 kilometres','21 metres','eighty years','40 million'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['wadi el rayan','unesco','2005','birket qarun','basilosaurus','dorudon','1902','four-wheel','a thousand','pelican','belgian','2007','150 kilometres','eighty years'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>700,'Arabic history lead is thin');
 });
 
@@ -29,7 +29,7 @@ test('the disputed claims at Wadi al-Hitan name who holds them',()=>{
   assert.doesNotMatch(joined,/sources disagree|المصادر بتختلف|المصادر مختلفة/i);
   assert.ok(joined.includes('Gee'),'the burrow reinterpretation should name its authors');
   assert.ok(joined.includes('Belgian')&&joined.includes('Egyptian government'),'the 2007 incident should name both sides');
-  assert.ok(joined.includes('thousand'),'the visitor figure note should qualify the number');
+  assert.ok(joined.includes('guided tours'),'the visitor note should say what the copy does instead of a figure');
   for(const n of notes)assert.ok(n.en&&n.ar,'note is not bilingual');
 });
 
@@ -76,5 +76,5 @@ test('the atlas and the Fayoum profile carry the Wadi al-Hitan lead and keep the
 });
 
 test('Wadi al-Hitan reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-10');
+  assert.equal(a.reviewedAt,'2026-12-28');assert.equal(a.numberAudit,'2026-12-28');
 });

@@ -29997,8 +29997,8 @@
   },
   "wadi-al-hitan": {
     "history": {
-      "en": "Wadi al-Hitan, the Wadi of the Whales, is a desert valley in Fayoum governorate about 150 kilometres south-west of Cairo, inside the Wadi El Rayan protected area. It covers some 200 square kilometres of Eocene rock, and it was inscribed as a UNESCO World Heritage Site in July 2005 for its hundreds of fossils of archaeocetes, the early whales. The reason it is on that list is narrow and specific: this is the place that shows, in skeleton after skeleton, how a land animal became an ocean-going mammal.\n\nThe rocks are Middle to Late Eocene, around 40 million years old, and the whales come out of the Birket Qarun Formation, the yellowish sandstones that form most of the cliffs and buttes; the flatter ground to the east is Gehannam Formation mudstone, and the tops of the highest cliffs are lagoonal Qasr el Sagha beds. The common whales are Basilosaurus and the much smaller Dorudon. What makes them matter is what they kept: hind legs, feet and toes, which no one had seen in an archaeocete before, alongside a powerful skull with teeth like a carnivorous land mammal, and stomach contents still inside some of the rib cages.",
-      "ar": "وادي الحيتان وادي في الصحرا في محافظة الفيوم، على بعد حوالي 150 كيلومتر جنوب غرب القاهرة، جوه محمية وادي الريان. مساحته حوالي 200 كيلومتر مربع من صخور الإيوسين، واتسجل موقع تراث عالمي لليونسكو في يوليو 2005 عشان فيه مئات الحفريات من الحيتان القديمة. وسبب وجوده على القايمة محدد: ده المكان اللي بيوري، هيكل ورا هيكل، إزاي حيوان بري بقى كائن بحري.\n\nالصخور من الإيوسين الأوسط والمتأخر، حوالي 40 مليون سنة، والحيتان طالعة من تكوين بحيرة قارون، الحجر الرملي المصفار اللي بيعمل أغلب الجروف والهضاب الصغيرة؛ والأرض الأفش شرق منه طين تكوين الجهنمية، وقمم أعلى الجروف طبقات قصر الصاغة البحرية الضحلة. والحيتان المشهورة هنا الباسيلوصورس والدورودون الأصغر بكتير. واللي بيخليهم مهمين هو اللي حافظوا عليه: أرجل خلفية وقدمان وصوابع، محدش شافها في حوت قديم قبل كده، ومعاها جمجمة قوية بأسنان زي حيوان بري لاحم، وبعض الهياكل جواها محتوى المعدة لسه موجود.",
+      "en": "Wadi al-Hitan, the Wadi of the Whales, is a desert valley in Fayoum governorate about 150 kilometres south-west of Cairo, inside the Wadi El Rayan protected area. It covers some 200 square kilometres of Eocene rock, and it was inscribed as a UNESCO World Heritage Site in July 2005 for its hundreds of fossils of archaeocetes, the early whales. The reason it is on that list is narrow and specific: this is the place that shows, in skeleton after skeleton, how a land animal became an ocean-going mammal.\n\nThe rocks are Middle to Late Eocene in age, and the whales come out of the Birket Qarun Formation, the yellowish sandstones that form most of the cliffs and buttes; the flatter ground to the east is Gehannam Formation mudstone, and the tops of the highest cliffs are lagoonal Qasr el Sagha beds. The common whales are Basilosaurus and the much smaller Dorudon. What makes them matter is what they kept: hind legs, feet and toes, which no one had seen in an archaeocete before, alongside a powerful skull with teeth like a carnivorous land mammal, and stomach contents still inside some of the rib cages.",
+      "ar": "وادي الحيتان وادي في الصحرا في محافظة الفيوم، على بعد حوالي 150 كيلومتر جنوب غرب القاهرة، جوه محمية وادي الريان. مساحته حوالي 200 كيلومتر مربع من صخور الإيوسين، واتسجل موقع تراث عالمي لليونسكو في يوليو 2005 عشان فيه مئات الحفريات من الحيتان القديمة. وسبب وجوده على القايمة محدد: ده المكان اللي بيوري، هيكل ورا هيكل، إزاي حيوان بري بقى كائن بحري.\n\nالصخور من الإيوسين الأوسط والمتأخر، والحيتان طالعة من تكوين بحيرة قارون، الحجر الرملي المصفار اللي بيعمل أغلب الجروف والهضاب الصغيرة؛ والأرض الأفش شرق منه طين تكوين الجهنمية، وقمم أعلى الجروف طبقات قصر الصاغة البحرية الضحلة. والحيتان المشهورة هنا الباسيلوصورس والدورودون الأصغر بكتير. واللي بيخليهم مهمين هو اللي حافظوا عليه: أرجل خلفية وقدمان وصوابع، محدش شافها في حوت قديم قبل كده، ومعاها جمجمة قوية بأسنان زي حيوان بري لاحم، وبعض الهياكل جواها محتوى المعدة لسه موجود.",
       "sources": [
         "https://en.wikipedia.org/wiki/Wadi_El_Hitan",
         "https://whc.unesco.org/en/list/1186/"
@@ -30010,8 +30010,19 @@
             "ar": "أول الهياكل اتلاقت في شتا 1902 و1903، وبعدها محصلش حاجة تقريبًا تمانين سنة. الوادي كان ببساطة صعب الوصول له، والحفريات اللي شهرته دلوقتي كانت حاجة علمية محدش يقدر يوصلها."
           },
           "source_urls": [
+            "https://whc.unesco.org/document/168874",
             "https://en.wikipedia.org/wiki/Wadi_El_Hitan"
-          ]
+          ],
+          "numberSources": {
+            "1902": [
+              "https://whc.unesco.org/document/168874",
+              "https://en.wikipedia.org/wiki/Wadi_El_Hitan"
+            ],
+            "1903": [
+              "https://whc.unesco.org/document/168874",
+              "https://en.wikipedia.org/wiki/Wadi_El_Hitan"
+            ]
+          }
         },
         {
           "text": {
@@ -30019,17 +30030,28 @@
             "ar": "الدفع الرباعي رجّع الناس في التنمينات، والزوار ماكانوش كلهم علماء. جامعين الحفريات شالوا عضم من الوادي، وده اللي حوّل موقع علمي لمشكلة حماية وأدى للمحمية وتسجيل اليونسكو."
           },
           "source_urls": [
+            "https://whc.unesco.org/document/168874",
             "https://en.wikipedia.org/wiki/Wadi_El_Hitan"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
-            "en": "Basilosaurus reached 21 metres and Dorudon three to five metres, and at least two rarer species are known from the valley; over 1,500 marine vertebrate skeletons have been documented here. They lie among sea cows, the primitive elephant Moeritherium, sawfish with rostra up to 1.8 metres, sharks, crocodiles, sea turtles and sea snakes, and in 2021 the oldest fossil pelican then known was identified at the site.",
-            "ar": "الباسيلوصورس وصل 21 متر والدورودون من 3 إلى 5 متر، وفيه على الأقل نوعين أندر معروفين في الوادي؛ واتسجل هنا أكتر من 1500 هيكل فقاري بحري. وهم مرميين بين بقر البحر، والفيل البدائي ميريثيريوم، وسمكة المنشار اللي خرطومها يوصل 1.8 متر، وقرش وتماسيح وسلاحف بحرية وتعابين بحرية، وفي 2021 اتحدد هنا أقدم حفرية بجع معروفة."
+            "en": "Basilosaurus was the large one and Dorudon the much smaller, and at least two rarer species are known from the valley; more than a thousand marine vertebrate skeletons have been documented here. They lie among sea cows, the primitive elephant Moeritherium, sawfish with their long toothed rostra, sharks, crocodiles, sea turtles and sea snakes, and in 2021 the oldest fossil pelican then known was identified at the site.",
+            "ar": "الباسيلوصورس هو الكبير والدورودون أصغر بكتير، وفيه على الأقل نوعين أندر معروفين في الوادي؛ واتسجل هنا أكتر من ألف هيكل فقاري بحري. وهم مرميين بين بقر البحر، والفيل البدائي ميريثيريوم، وسمك المنشار بخرطومه المسنن الطويل، وقرش وتماسيح وسلاحف بحرية وتعابين بحرية، وفي 2021 اتحدد هنا أقدم حفرية بجع معروفة وقتها."
           },
           "source_urls": [
+            "https://strata.geology.wisc.edu/reprints/Peters_etal2009.pdf",
+            "https://whc.unesco.org/document/168874",
+            "https://www.tandfonline.com/doi/full/10.1080/02724634.2021.1903910",
             "https://en.wikipedia.org/wiki/Wadi_El_Hitan"
-          ]
+          ],
+          "numberSources": {
+            "2021": [
+              "https://www.tandfonline.com/doi/full/10.1080/02724634.2021.1903910",
+              "https://en.wikipedia.org/wiki/Wadi_El_Hitan"
+            ]
+          }
         },
         {
           "text": {
@@ -30041,8 +30063,11 @@
             "ar": "إعادة القراءة بحث منشور مش سطر ثابت في كتاب: جي وساندر وبيترز والحناوي وعنتر وزلموط وجينجيريتش قالوا في 2018 إن الطبقة تجمع جحور متحجرة مش جذور مانجروف، وأبحاث بعدهم على نفس التركيبات لسه بتشتغل عليها. والصفحة بتقدم قراءة الجحور على إنها القراءة الحالية."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Wadi_El_Hitan"
-          ]
+            "https://whc.unesco.org/document/168874",
+            "https://en.wikipedia.org/wiki/Wadi_El_Hitan",
+            "https://www.lyellcollection.org/doi/abs/10.1144/SP543-2022-203"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -30054,9 +30079,23 @@
             "ar": "الادعاءين مسجلين ومحدش حكم فيهم: رقم الحكومة المصرية عشرة مليون دولار والحكومة البلجيكية بتنكر، والاتنين واقفين جنب بعض، والصفحة بتقول إن الموضوع لسه محلول. ومفيش هنا حاجة تتقري على إنها حكم على أي طرف."
           },
           "source_urls": [
+            "https://www.abc.net.au/news/2007-08-27/blundering-diplomats-destroy-us10m-whale-fossil/651104",
+            "https://www.nbcnews.com/id/wbna20463070",
             "https://en.wikipedia.org/wiki/Wadi_El_Hitan"
-          ]
+          ],
+          "numberSources": {
+            "2007": [
+              "https://www.abc.net.au/news/2007-08-27/blundering-diplomats-destroy-us10m-whale-fossil/651104",
+              "https://www.nbcnews.com/id/wbna20463070"
+            ]
+          }
         }
+      ],
+      "source_urls": [
+        "https://whc.unesco.org/en/list/1186/",
+        "https://whc.unesco.org/document/168874",
+        "https://strata.geology.wisc.edu/reprints/Peters_etal2009.pdf",
+        "https://www.sis.gov.eg/Story/118905/Wadi-El-Hitan-(Valley-of-the-Whales)?lang=en"
       ]
     },
     "see": {
@@ -30069,25 +30108,29 @@
       "items": [
         {
           "text": {
-            "en": "The public part of the park is a short trail between the main skeletons, with walkways and small shelters. A partial Basilosaurus is the set piece, and a sawfish rostrum 1.8 metres long is laid out as well. Stay on the walkways: the bones are in soft sandstone and feet do more damage than weather does.",
-            "ar": "الجزء المفتوح من المنتزه مسار قصير بين أهم الهياكل، بممشى ومظلات صغيرة. والباسيلوصورس الناقص هو القطعة الكبيرة، وفيه كمان خرطوم سمكة منشار طوله 1.8 متر. الزم الممشى: العضم في حجر رملي طري، والرجل بتوذي أكتر من الجو."
+            "en": "The public part of the park is a short trail between the main skeletons, with walkways and small shelters. A partial Basilosaurus is the set piece, and a sawfish rostrum is laid out as well. Stay on the walkways: the bones are in soft sandstone and feet do more damage than weather does.",
+            "ar": "الجزء المفتوح من المنتزه مسار قصير بين أهم الهياكل، بممشى ومظلات صغيرة. والباسيلوصورس الناقص هو القطعة الكبيرة، وفيه كمان خرطوم سمكة منشار معروض. الزم الممشى: العضم في حجر رملي طري، والرجل بتوذي أكتر من الجو."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Wadi_El_Hitan"
-          ]
+            "https://en.wikipedia.org/wiki/Wadi_El_Hitan",
+            "https://whc.unesco.org/document/168874"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
-            "en": "Getting there is the hard part: the track is unpaved and crosses unmarked sand, which is why the protected-area plan keeps visitors to prearranged guided tours along a prescribed trail and why the site sees roughly a thousand visitors a year. Go with a guide who knows the track, in a vehicle that can take it, and arrange it before you leave Fayoum.",
-            "ar": "الوصول هو الجزء الصعب: الطريق ترابي وبيقطع رمل من غير علامات، وعشان كده خطة المحمية بتحصر الزوار في جولات مرشدة بترتيب مسبق على مسار محدد، وعشان كده الموقع بيشوف حوالي ألف زائر في السنة. روح مع مرشد عارف الطريق، بعربية تقدر عليه، وظبّطها قبل ما تسيب الفيوم."
+            "en": "Getting there is the hard part: the track is unpaved and crosses unmarked sand, which is why the protected-area plan keeps visitors to prearranged guided tours along a prescribed trail, and why almost everyone who reaches the valley comes in a four-wheel drive with someone who knows the way. Go with a guide, in a vehicle that can take it, and arrange it before you leave Fayoum.",
+            "ar": "الوصول هو الجزء الصعب: الطريق ترابي وبيقطع رمل من غير علامات، وعشان كده خطة المحمية بتحصر الزوار في جولات مرشدة بترتيب مسبق على مسار محدد، وعشان كده تقريبًا كل اللي بيوصل الوادي بيجي بعربية دفع رباعي ومعاه حد عارف الطريق. روح مع مرشد، بعربية تقدر عليه، وظبّطها قبل ما تسيب الفيوم."
           },
           "note": {
-            "en": "The visitor figure of about a thousand a year is the number the reference page records, from the protected-area literature; it is a description of the site's scale rather than a current count, so treat it as an order of magnitude.",
-            "ar": "رقم الزوار حوالي ألف في السنة هو اللي صفحة المرجع بتسجله من أدبيات المحمية؛ وهو وصف لحجم الموقع مش إحصاء حديث، فخده على إنه تقدير تقريبي."
+            "en": "Visitor estimates for the valley disagree between sources, so the copy says the visit is restricted to prearranged guided tours and gives no figure at all.",
+            "ar": "تقديرات أعداد الزوار للوادي متضاربة بين المصادر، فالنص بيقول إن الزيارة محصورة في جولات مرشدة بترتيب مسبق ومن غير أي رقم."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Wadi_El_Hitan"
-          ]
+            "https://en.wikipedia.org/wiki/Wadi_El_Hitan",
+            "https://whc.unesco.org/document/168874"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -30095,8 +30138,10 @@
             "ar": "بص في الأرض كمان مش في الهياكل بس: أرض الصحرا كتير منها مفروشة بحفريات النقود الحجرية القرصية، وفيه جذع شجرة كبير في المنتزه مليان حفريات ديدان خشب أنبوبية، وده شكل قطعة خشب بعد ما البحر يخلص عليها. وأسنان القرش في كل حتة وأغلبها صغيرة."
           },
           "source_urls": [
+            "https://strata.geology.wisc.edu/reprints/Peters_etal2009.pdf",
             "https://en.wikipedia.org/wiki/Wadi_El_Hitan"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -30105,7 +30150,8 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Wadi_El_Hitan"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -30118,8 +30164,14 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Wadi_El_Hitan"
-          ]
+          ],
+          "numberSources": {}
         }
+      ],
+      "source_urls": [
+        "https://whc.unesco.org/en/list/1186/",
+        "https://www.abc.net.au/news/2007-08-27/blundering-diplomats-destroy-us10m-whale-fossil/651104",
+        "https://en.wikipedia.org/wiki/Wadi_El_Hitan"
       ]
     },
     "wear": [
@@ -30156,7 +30208,7 @@
         "https://en.wikipedia.org/wiki/Faiyum"
       ]
     },
-    "reviewedAt": "2026-12-10",
+    "reviewedAt": "2026-12-28",
     "eat": [
       {
         "name": {
@@ -30207,7 +30259,21 @@
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
-    }
+    },
+    "sourceLabels": {
+      "https://whc.unesco.org/en/list/1186/": "UNESCO World Heritage Centre, Wadi Al-Hitan (Whale Valley)",
+      "https://whc.unesco.org/document/168874": "UNESCO nomination and management document for Wadi Al-Hitan",
+      "https://www.sis.gov.eg/Story/118905/Wadi-El-Hitan-(Valley-of-the-Whales)?lang=en": "Egypt State Information Service, Wadi El Hitan",
+      "https://www.lyellcollection.org/doi/abs/10.1144/SP543-2022-203": "Gingerich, Wadi Al-Hitan, Geological Society of London Special Publication 543",
+      "https://strata.geology.wisc.edu/reprints/Peters_etal2009.pdf": "Peters et al., sequence stratigraphic control at Wadi Al-Hitan",
+      "https://www.science.org/doi/10.1126/science.249.4965.154": "Gingerich, Smith and Simons, hind limbs of Eocene Basilosaurus, Science",
+      "https://lsa.umich.edu/paleontology/resources/beyond-exhibits/basilosaurus-isis.html": "University of Michigan Museum of Paleontology, Basilosaurus isis",
+      "https://www.tandfonline.com/doi/full/10.1080/02724634.2021.1903910": "Journal of Vertebrate Paleontology, the earliest recorded fossil pelican",
+      "https://www.abc.net.au/news/2007-08-27/blundering-diplomats-destroy-us10m-whale-fossil/651104": "ABC News (AFP), diplomats destroy whale fossil",
+      "https://www.nbcnews.com/id/wbna20463070": "NBC News, Egypt says Belgians damaged fossil"
+    },
+    "sources_verified": true,
+    "numberAudit": "2026-12-28"
   },
   "wadi-el-rayan": {
     "see": {
