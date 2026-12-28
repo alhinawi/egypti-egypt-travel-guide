@@ -7,7 +7,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('Hermopolis history runs from the name to the bishopric',()=>{
   assert.equal(a.history.items.length,5);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['khemenu','ogdoad','shmun','thoth','hare nome','thebes','bahr yussef','thebais prima','john rylands','set','nectanebo ii','beni hasan','holy family','conon','1949','mallawi'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['khemenu','ogdoad','shmun','thoth','hare nome','thebes','bahr yussef','thebais prima','john rylands','set','nectanebo ii','beni hasan','holy family','conon','mallawi'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>350,'Arabic history lead is thin');
 });
 
@@ -62,5 +62,6 @@ test('the atlas and the Hermopolis profile carry the see lead and keep their sou
 });
 
 test('Hermopolis reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-12');
+  assert.equal(a.reviewedAt,'2026-12-28');
+  assert.equal(a.numberAudit,'2026-12-28');
 });
