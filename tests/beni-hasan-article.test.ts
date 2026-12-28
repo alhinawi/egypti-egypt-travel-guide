@@ -8,7 +8,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('Beni Hasan history layers cover the Oryx nome, the tombs and the recorders',()=>{
   assert.equal(a.history.items.length,5);
   const t=itemTexts('history');
-  for(const s of['Oryx nome','Aamu','Abisharie','heqa-khasut','220','122','Garstang','888','Newberry','Howard Carter','BH14'])assert.ok(t.includes(s),'history items miss '+s);
+  for(const s of['Oryx nome','Aamu','Abisharie','heqa-khasut','220','122','Garstang','888','Newberry','Howard Carter','Khnumhotep I'])assert.ok(t.includes(s),'history items miss '+s);
   const lead=a.history.en;
   for(const s of['39 rock-cut tombs','Hebenu','Menat Khufu','Sixth Dynasty','Hatshepsut','Pakhet','Speos Artemidos'])assert.ok(lead.includes(s),'history lead miss '+s);
   assert.ok(a.history.ar.length>800,'Arabic history lead is thin');
@@ -31,7 +31,7 @@ test('the disputed and dated claims at Beni Hasan name who holds them',()=>{
   assert.doesNotMatch(joined,/sources disagree|المصادر بتختلف|المصادر مختلفة/i);
   assert.ok(joined.includes('Connor'),'the nomarch decline note should name the caution it cites');
   assert.ok(joined.includes('fifteen')&&joined.includes('thirty-seven'),'the Aamu note should give both counts');
-  assert.ok(joined.includes('BH14'),'the condition note should name the tomb');
+  assert.ok(joined.includes('Khnumhotep I'),'the condition note should name the tomb');
   for(const n of notes)assert.ok(n.en&&n.ar,'note is not bilingual');
 });
 
@@ -71,5 +71,6 @@ test('the atlas and the Minya profile carry the Beni Hasan lead and keep their s
 });
 
 test('Beni Hasan reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-09');
+  assert.equal(a.reviewedAt,'2026-12-28');
+  assert.equal(a.numberAudit,'2026-12-28');
 });
