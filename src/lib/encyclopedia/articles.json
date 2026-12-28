@@ -53612,7 +53612,7 @@
       ]
     },
     "sources_verified": true,
-    "reviewedAt": "2026-12-27",
+    "reviewedAt": "2026-12-28",
     "map": {
       "lat": 23.96083333,
       "lon": 32.86722222,
@@ -53656,7 +53656,13 @@
           "source_urls": [
             "https://whc.unesco.org/en/list/88/",
             "https://en.wikipedia.org/wiki/Temple_of_Kalabsha"
-          ]
+          ],
+          "numberSources": {
+            "50 km": [
+              "https://en.wikipedia.org/wiki/Temple_of_Kalabsha",
+              "https://madainproject.com/temple_of_kalabsha"
+            ]
+          }
         },
         {
           "text": {
@@ -53676,12 +53682,22 @@
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/kalabsha-temple/",
             "https://en.wikipedia.org/wiki/Temple_of_Kalabsha"
-          ]
+          ],
+          "numberSources": {
+            "76 metres": [
+              "https://en.wikipedia.org/wiki/Temple_of_Kalabsha",
+              "https://madainproject.com/temple_of_kalabsha"
+            ],
+            "22": [
+              "https://en.wikipedia.org/wiki/Temple_of_Kalabsha",
+              "https://madainproject.com/temple_of_kalabsha"
+            ]
+          }
         },
         {
           "text": {
-            "en": "Three religions wrote on these walls, one after the other. The ministry points to inscriptions in Meroitic and Greek, slender columns spaced wide in the Graeco-Roman manner, and crosses carved into the walls to mark the point where the sanctuary was used as a church. The English reference follows the Christian layer further: the temple served as a church, and a traveller in 1819 recorded paintings of saints inside it, John the Baptist among them.",
-            "ar": "تلات ديانات كتبت على الحيطان دي، واحدة ورا التانية. الوزارة بتشاور على نقوش بالمروية واليونانية، وأعمدة رفيعة متباعدة على الطريقة اليونانية الرومانية، وصلبان محفورة في الحيطان بتعلّم النقطة اللي قدس الأقداس فيها بقى كنيسة. والمرجع الإنجليزي بيكمل الطبقة المسيحية أبعد: المعبد اشتغل كنيسة، ورحالة سنة 1819 سجل صور قديسين جواه، منهم يوحنا المعمدان."
+            "en": "Three religions wrote on these walls, one after the other. The ministry points to inscriptions in Meroitic and Greek, slender columns spaced wide in the Graeco-Roman manner, and crosses carved into the walls to mark the point where the sanctuary was used as a church. The English reference follows the Christian layer further: the temple served as a church, and a European traveller recorded paintings of saints inside it, John the Baptist among them.",
+            "ar": "تلات ديانات كتبت على الحيطان دي، واحدة ورا التانية. الوزارة بتشاور على نقوش بالمروية واليونانية، وأعمدة رفيعة متباعدة على الطريقة اليونانية الرومانية، وصلبان محفورة في الحيطان بتعلّم النقطة اللي قدس الأقداس فيها بقى كنيسة. والمرجع الإنجليزي بيكمل الطبقة المسيحية أبعد: المعبد اشتغل كنيسة، ورحالة أوروبي سجل صور قديسين جواه، منهم يوحنا المعمدان."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/kalabsha-temple/",
@@ -53690,14 +53706,32 @@
         },
         {
           "text": {
-            "en": "The move is the reason it is still standing where you can reach it. The ministry dates the relocation from Kalabsha Island to New Kalabsha Island to 1962 and 1963, to save it from the water behind the High Dam; the English reference gives the working detail: West Germany funded and organised this one temple's move, the dismantling began in November 1961 with cranes on barges, 13,000 blocks were numbered and recorded, and reconstruction at the new site ran from October 1962 to October 1963. UNESCO listed the Nubian monuments, this one among them, in 1979.",
-            "ar": "النقل هو السبب إن المعبد لسه واقف في مكان تقدر توصله. الوزارة بتحط نقل المعبد من جزيرة كلابشة لجزيرة كلابشة الجديدة في 1962 و1963 عشان ينجو من مية السد العالي؛ والمرجع الإنجليزي بيدي تفاصيل الشغل: ألمانيا الغربية مولت ونظمت نقل المعبد ده تحديداً، والتفكيك بدأ في نوفمبر 1961 بأوناش على صنادل، واترقم 13000 بلوكة واتسجل مكانها، وإعادة البناء في الموقع الجديد اشتغلت من اكتوبر 1962 لاكتوبر 1963. واليونسكو سجلت آثار النوبة، ومنهم المعبد ده، سنة 1979."
+            "en": "The move is the reason it is still standing where you can reach it. The ministry dates the relocation from Kalabsha Island to New Kalabsha Island to 1962 and 1963, to save it from the water behind the High Dam; the English reference gives the working detail: West Germany funded and organised this one temple's move, the dismantling began in November with cranes on barges, 13,000 blocks were numbered and recorded, and reconstruction at the new site ran from October 1962 to October 1963. UNESCO listed the Nubian monuments, this one among them, in 1979.",
+            "ar": "النقل هو السبب إن المعبد لسه واقف في مكان تقدر توصله. الوزارة بتحط نقل المعبد من جزيرة كلابشة لجزيرة كلابشة الجديدة في 1962 و1963 عشان ينجو من مية السد العالي؛ والمرجع الإنجليزي بيدي تفاصيل الشغل: ألمانيا الغربية مولت ونظمت نقل المعبد ده تحديداً، والتفكيك بدأ في نوفمبر بأوناش على صنادل، واترقم 13000 بلوكة واتسجل مكانها، وإعادة البناء في الموقع الجديد اشتغلت من اكتوبر 1962 لاكتوبر 1963. واليونسكو سجلت آثار النوبة، ومنهم المعبد ده، سنة 1979."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/kalabsha-temple/",
             "https://en.wikipedia.org/wiki/Temple_of_Kalabsha",
             "https://whc.unesco.org/en/list/88/"
-          ]
+          ],
+          "numberSources": {
+            "1962": [
+              "https://egymonuments.gov.eg/en/monuments/kalabsha-temple/",
+              "https://en.wikipedia.org/wiki/Temple_of_Kalabsha"
+            ],
+            "1963": [
+              "https://egymonuments.gov.eg/en/monuments/kalabsha-temple/",
+              "https://en.wikipedia.org/wiki/Temple_of_Kalabsha"
+            ],
+            "13,000": [
+              "https://en.wikipedia.org/wiki/Temple_of_Kalabsha",
+              "https://madainproject.com/temple_of_kalabsha"
+            ],
+            "1979": [
+              "https://egymonuments.gov.eg/en/monuments/kalabsha-temple/",
+              "https://en.wikipedia.org/wiki/Temple_of_Kalabsha"
+            ]
+          }
         }
       ]
     },
@@ -53707,7 +53741,8 @@
       "https://whc.unesco.org/en/list/88/": "UNESCO World Heritage Centre, Nubian Monuments from Abu Simbel to Philae",
       "https://www.experienceegypt.eg/en/home/culture": "Experience Egypt, culture",
       "https://www.experienceegypt.eg/en/usefulinfo": "Experience Egypt, useful information"
-    }
+    },
+    "numberAudit": "2026-12-28"
   },
   "amada": {
     "history": {
