@@ -68,6 +68,6 @@ test('the hero blurb matches the see lead in the profile and the catalogue',()=>
 });
 
 test('reviewedAt records this pass and the number audit is on',()=>{
-  assert.equal(a.reviewedAt,'2026-12-27');
+  assert.equal(a.reviewedAt,'2026-12-28');
   assert.equal(a.numberAudit,'2026-12-27');
 });

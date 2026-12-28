@@ -5934,7 +5934,7 @@
       ]
     },
     "sources_verified": true,
-    "reviewedAt": "2026-12-27",
+    "reviewedAt": "2026-12-28",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
@@ -6199,7 +6199,15 @@
     ],
     "sourceLabels": {
       "https://en.wikipedia.org/wiki/Karnak": "Karnak, English Wikipedia",
-      "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D9%86%D9%83": "الكرنك, Arabic Wikipedia"
+      "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D9%86%D9%83": "الكرنك, Arabic Wikipedia",
+      "https://egymonuments.gov.eg/en/archaeological-sites/karnak": "Ministry of Tourism and Antiquities, Karnak",
+      "https://www.britannica.com/topic/Karnak": "Encyclopaedia Britannica, Karnak",
+      "https://whc.unesco.org/en/list/87/": "UNESCO World Heritage Centre, Ancient Thebes with its Necropolis",
+      "https://digitalkarnak.ucsc.edu/hypostyle-hall/": "Digital Karnak, University of California Santa Cruz, Hypostyle Hall",
+      "https://digitalkarnak.ucsc.edu/1st-pylon/": "Digital Karnak, University of California Santa Cruz, First Pylon",
+      "https://www.obelisks.org/en/karnak.htm": "Obelisks.org, Karnak",
+      "https://ccdl.claremont.edu/digital/collection/cce/id/1167/rec/1": "Claremont Coptic Encyclopedia, Karnak",
+      "https://www.worldhistory.org/Karnak/": "World History Encyclopedia, Karnak"
     },
     "map": {
       "lat": 25.7183,
