@@ -32721,7 +32721,13 @@
             "https://en.wikipedia.org/wiki/Dendera_temple_complex",
             "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AF%D9%86%D8%AF%D8%B1%D8%A9",
             "https://egymonuments.gov.eg/en/monuments/temple-of-dendera/"
-          ]
+          ],
+          "numberSources": {
+            "54 BCE": [
+              "https://www.ifao.egnet.net/archeologie/dendara/",
+              "https://en.wikipedia.org/wiki/Dendera_temple_complex"
+            ]
+          }
         },
         {
           "text": {
@@ -32737,8 +32743,8 @@
         },
         {
           "text": {
-            "en": "The circular zodiac is the temple's most travelled stone. The Louvre's own catalogue record has General Desaix and Vivant Denon finding it on 24 January 1799 during Bonaparte's campaign, Saulnier sending Lelorrain to fetch it in October 1820, the block extracted from the roof chapel in April and May 1821 under a firman of Mehemet Ali, and Louis XVIII buying it in April 1822; the museum catalogues it as sandstone, dated to the reign of Cleopatra VII in 50 BCE. Wikipedia puts the removal in 1820 and says a copy hangs in the temple now. Champollion dated the ceiling to the Ptolemaic period when others wanted it far older, and the museum's date agrees with him, which makes it Greek astronomy in an Egyptian temple rather than a record from the pyramid age.",
-            "ar": "الزودياك الدايري هو أكتر حجر في المعبد سافر. فهرس اللوفر نفسه بيقول إن الجنرال ديزيه وفيفان دونون لقوه في 24 يناير 1799 في حملة بونابرت، وسولنييه بعت لولوران يجيبه في أكتوبر 1820، والبلوك اتشال من مقصورة السطح في أبريل ومايو 1821 بفرمان من محمد علي، ولويس التامن عشر اشتراه في أبريل 1822؛ والمتحف بيفهرسه على إنه حجر رملي وتاريخه في عهد كليوباترا السابعة سنة 50 قبل الميلاد. ويكيبيديا بتحط الشيل في 1820 وبتقول إن اللي معلق في المعبد دلوقتي نسخة. وشامبليون حط السقف في العصر البطلمي لما ناس تانية كانوا عايزينه أقدم بكتير، وتاريخ المتحف متفق معاه، وده بيخليه فلك يوناني في معبد مصري مش سجل من عصر الأهرام."
+            "en": "The circular zodiac is the temple's most travelled stone. The Louvre's own catalogue record has General Desaix and Vivant Denon finding it during Bonaparte's campaign, Saulnier sending Lelorrain to fetch it in October 1820, the block extracted from the roof chapel under a firman of Mehemet Ali, and Louis XVIII buying it in April 1822; the museum catalogues it as sandstone, dated to the reign of Cleopatra VII. Wikipedia puts the removal in 1820 and says a copy hangs in the temple now. Champollion dated the ceiling to the Ptolemaic period when others wanted it far older, and the museum's date agrees with him, which makes it Greek astronomy in an Egyptian temple rather than a record from the pyramid age.",
+            "ar": "الزودياك الدايري هو أكتر حجر في المعبد سافر. فهرس اللوفر نفسه بيقول إن الجنرال ديزيه وفيفان دونون لقوه في حملة بونابرت، وسولنييه بعت لولوران يجيبه في أكتوبر 1820، والبلوك اتشال من مقصورة السطح بفرمان من محمد علي، ولويس التامن عشر اشتراه في أبريل 1822؛ والمتحف بيفهرسه على إنه حجر رملي وتاريخه في عهد كليوباترا السابعة. ويكيبيديا بتحط الشيل في 1820 وبتقول إن اللي معلق في المعبد دلوقتي نسخة. وشامبليون حط السقف في العصر البطلمي لما ناس تانية كانوا عايزينه أقدم بكتير، وتاريخ المتحف متفق معاه، وده بيخليه فلك يوناني في معبد مصري مش سجل من عصر الأهرام."
           },
           "note": {
             "en": "How it left is still argued: the Louvre's record cites a firman of Mehemet Ali dated 27 January 1821, while other accounts have the French taking it without permission. The page gives both and settles neither; the object's presence in the Louvre is a fact either way.",
@@ -32748,7 +32754,17 @@
             "https://en.wikipedia.org/wiki/Dendera_temple_complex",
             "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AF%D9%86%D8%AF%D8%B1%D8%A9",
             "https://collections.louvre.fr/en/ark:/53355/cl010288871"
-          ]
+          ],
+          "numberSources": {
+            "1820": [
+              "https://collections.louvre.fr/en/ark:/53355/cl010288871",
+              "https://en.wikipedia.org/wiki/Dendera_temple_complex"
+            ],
+            "1822": [
+              "https://collections.louvre.fr/en/ark:/53355/cl010288871",
+              "https://en.wikipedia.org/wiki/Dendera_temple_complex"
+            ]
+          }
         },
         {
           "text": {
@@ -32797,7 +32813,17 @@
             "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AF%D9%86%D8%AF%D8%B1%D8%A9",
             "https://egymonuments.gov.eg/en/monuments/temple-of-dendera/",
             "https://egymonuments.gov.eg/en/news/the-ministry-of-tourism-and-antiquities-completes-the-second-phase-of-the-restoration-and-developing-project-at-the-dendera-temple-in-qena/"
-          ]
+          ],
+          "numberSources": {
+            "2005": [
+              "https://en.wikipedia.org/wiki/Dendera_temple_complex",
+              "https://egymonuments.gov.eg/en/news/the-ministry-of-tourism-and-antiquities-completes-the-second-phase-of-the-restoration-and-developing-project-at-the-dendera-temple-in-qena/"
+            ],
+            "2021": [
+              "https://en.wikipedia.org/wiki/Dendera_temple_complex",
+              "https://egymonuments.gov.eg/en/news/the-ministry-of-tourism-and-antiquities-completes-the-second-phase-of-the-restoration-and-developing-project-at-the-dendera-temple-in-qena/"
+            ]
+          }
         },
         {
           "text": {
@@ -32835,7 +32861,13 @@
             "https://en.wikipedia.org/wiki/Dendera_temple_complex",
             "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AF%D9%86%D8%AF%D8%B1%D8%A9",
             "https://collections.louvre.fr/en/ark:/53355/cl010288871"
-          ]
+          ],
+          "numberSources": {
+            "1820": [
+              "https://collections.louvre.fr/en/ark:/53355/cl010288871",
+              "https://en.wikipedia.org/wiki/Dendera_temple_complex"
+            ]
+          }
         },
         {
           "text": {
@@ -32894,7 +32926,7 @@
         "https://en.wikipedia.org/wiki/Qena"
       ]
     },
-    "reviewedAt": "2026-12-27",
+    "reviewedAt": "2026-12-28",
     "eat": [
       {
         "name": {
@@ -32939,7 +32971,8 @@
       "https://www.ifao.egnet.net/archeologie/dendara/": "Institut français d'archéologie orientale, Dendara",
       "https://collections.louvre.fr/en/ark:/53355/cl010288871": "Musée du Louvre, Zodiaque de Dendéra (E 13482)"
     },
-    "sources_verified": true
+    "sources_verified": true,
+    "numberAudit": "2026-12-28"
   },
   "qena": {
     "history": {
