@@ -25,7 +25,8 @@ test('each pyramid page states its own facts with a source under every item',()=
   const bp=items('bent-pyramid').toLowerCase();
   for(const s of['104.7','189.4','54 degrees','43 degrees','instability'])assert.ok(bp.includes(s),'bent misses '+s);
   const rp=items('red-pyramid').toLowerCase();
-  for(const s of['105','220','el-heram el-watwaat','43-degree'])assert.ok(rp.includes(s),'red misses '+s);
+  for(const s of['el-heram el-watwaat','one of the largest pyramids at dahshur'])assert.ok(rp.includes(s),'red misses '+s);
+  assert.doesNotMatch(rp,/\b(105|220|43-degree)\b/,'a Red Pyramid measurement with one publisher is back');
 });
 
 test('the pyramid pages state no prices, fees or opening hours',()=>{
