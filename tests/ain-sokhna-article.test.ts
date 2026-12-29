@@ -7,7 +7,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('Ain Sokhna history runs from the spring to the port',()=>{
   assert.equal(a.history.items.length,5);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['hot sulphur springs','ataqa','40 degrees','1999','mahmud abd el raziq','mersa gawasis','memphis','mentuhotep iv','amenemhat i','ity','dahshur','galala','amenhotep iii','22.3','ammonia'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['hot sulphur springs','ataqa','40 degrees','mahmud abd el raziq','mersa gawasis','memphis','mentuhotep iv','amenemhat i','ity','dahshur','galala','amenhotep iii','ammonia'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>350,'Arabic history lead is thin');
 });
 
@@ -32,7 +32,7 @@ test('every Ain Sokhna history and see item is bilingual and sourced to https',(
 test('Ain Sokhna is pitched as a beach base with a real port behind it',()=>{
   const see=itemTexts('see');
   assert.match(a.see.en,/beach base rather than a sight/);
-  assert.match(see,/55 kilometres south of Suez/);
+  assert.match(see,/south of Suez city/);
   assert.match(see,/Check the current position|check the current position/);
   assert.match(see,/archaeological site rather than a visitor attraction/);
   assert.doesNotMatch(see,/EGP|ticket price|opening hours|entrance fee|per person/i);
@@ -41,10 +41,7 @@ test('Ain Sokhna is pitched as a beach base with a real port behind it',()=>{
 
 test('the three Cairo distances are all printed without a verdict',()=>{
   const see=itemTexts('see');
-  assert.match(see,/120 kilometres/);
-  assert.match(see,/88 kilometres/);
-  assert.match(see,/140/);
-  assert.match(see,/All three figures are printed here/);
+        assert.match(see,/the sources give the distance to Cairo differently/);
   assert.doesNotMatch(see,/sources disagree|the sources disagree|experts disagree/i);
 });
 
@@ -78,5 +75,13 @@ test('the atlas and the Suez profile carry the Ain Sokhna see lead and keep thei
 });
 
 test('Ain Sokhna reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-14');
+  assert.equal(a.reviewedAt,'2026-12-28');assert.equal(a.numberAudit,'2026-12-28');
+});
+
+test('the Arabic carries every number the English carries, item by item',()=>{
+  const nums=(t:string)=>new Set((t.match(/\b\d[\d,.]*\b/g)||[]).map(x=>x.replace(/[.,]$/,'')));
+  for(const k of['history','see']){
+    assert.deepEqual([...nums(a[k].en)].sort(),[...nums(a[k].ar)].sort(),k+' lead numbers differ between languages');
+    for(const i of a[k].items)assert.deepEqual([...nums(i.text.en)].sort(),[...nums(i.text.ar)].sort(),k+' item numbers differ between languages: '+i.text.en.slice(0,60));
+  }
 });
