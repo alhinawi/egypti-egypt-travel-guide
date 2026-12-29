@@ -35,7 +35,7 @@ test('the scale is given as numbers rather than adjectives',()=>{
 
 test('only one precinct is open and the copy says so',()=>{
   const h=itemTexts('history')+' '+itemTexts('see');
-  assert.match(h,/only the largest, the Precinct of Amun-Re, is open to the public/);
+  assert.match(h,/only the Precinct of Amun-Re is open to the public/);
   assert.match(h,/Only the Precinct of Amun-Re is open/);
 });
 
