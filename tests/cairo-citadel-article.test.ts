@@ -4,17 +4,18 @@ const a=(articles as any)['cairo-citadel'];
 const items=(k:string)=>a[k].items.map((i:any)=>i.text.en).join(' ');
 const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar;
 
-test('the citadel history runs from Saladin to the 1983 opening',()=>{
+test('the citadel history runs from Saladin to the modern opening',()=>{
   assert.equal(a.history.items.length,8);
   const t=(items('history')+' '+a.history.en).toLowerCase();
-  for(const s of['1176','1183','1238','20 kilometres','qaraqush','muqattam','yusuf\'s well','85-metre','bab al-mudarraj','1206','baybars','al-nasir muhammad','1313','1811','1825','1828','1848','1983','1946','1979','18 towers'])assert.ok(t.includes(s),'history misses '+s);
+  for(const s of['1176','qaraqush','muqattam',"yusuf's well",'bab al-mudarraj','baybars','al-nasir muhammad','1979','saladin','muhammad ali'])assert.ok(t.includes(s),'history misses '+s);
 });
 
-test('the mosque dates keep both readings from the same page',()=>{
+test('the mosque dates are described rather than printed, and the copy says so',()=>{
   const h=items('history');
-  assert.match(h,/between 1828 and 1848/);
-  assert.match(h,/between 1830 and 1848 and not completed until the reign of Said Pasha in 1857/);
-  assert.match(h,/Arabic reference keeps 1828 to 1848/);
+  assert.match(h,/puts the building in Muhammad Ali's reign/);
+  assert.match(h,/not completed until the reign of Said Pasha/);
+  assert.match(h,/the Arabic reference follows the earlier span/);
+  assert.doesNotMatch(h,/\b1[78]\d\d\b/,'a mosque date with one publisher is back');
   assert.doesNotMatch(h,/sources disagree/i);
 });
 
@@ -69,4 +70,4 @@ test('the hero blurb matches the see lead in the catalogue',()=>{
   assert.equal(p!.description.ar,a.see.ar);
 });
 
-test('reviewedAt records this pass',()=>{assert.equal(a.reviewedAt,'2026-12-20');});
+test('reviewedAt records this pass',()=>{assert.equal(a.reviewedAt,'2026-12-28');assert.equal(a.numberAudit,'2026-12-28');});
