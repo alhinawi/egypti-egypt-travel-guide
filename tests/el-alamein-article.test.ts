@@ -70,5 +70,13 @@ test('the atlas and the Matrouh profile carry the see lead and keep their source
 });
 
 test('El Alamein reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-11');
+  assert.equal(a.reviewedAt,'2026-12-28');
+  assert.equal(a.numberAudit,'2026-12-28');
+});
+
+test('El Alamein keeps the same figures in both languages',()=>{
+  const digits=(t:string)=>[...new Set(String(t).match(/\b\d[\d,.]*/g)||[])].map(x=>x.replace(/,/g,'')).sort();
+  for(const k of['history','see'])for(const i of a[k].items){
+    assert.deepEqual(digits(i.text.en),digits(i.text.ar),k+' item figures differ between languages');
+  }
 });
