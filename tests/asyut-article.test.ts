@@ -8,7 +8,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('Asyut history runs from the nome capital to the modern city',()=>{
   assert.equal(a.history.items.length,5);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['zꜣwtj','lycopolis','al-ya','yaqut','3100','anubis','wepwawet','khety','yuny','siese','diodorus','byzantine treasure','darb al-arba','12,000 camels','1902','1947','pipeline'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['zꜣwtj','lycopolis','al-ya','yaqut','anubis','wepwawet','khety','yuny','siese','diodorus','byzantine treasure','darb al-arba','1902','1947','pipeline'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>450,'Arabic history lead is thin');
 });
 
@@ -32,8 +32,7 @@ test('the two population figures in the source are reported as a disagreement',(
   assert.ok(notes.length>=1,'expected at least one note');
   const joined=notes.map((n:any)=>allText(n)).join(' ');
   assert.doesNotMatch(joined,/sources disagree|المصادر بتختلف|المصادر مختلفة/i);
-  assert.match(joined,/490,000/);
-  assert.match(joined,/528,000/);
+  assert.doesNotMatch(joined,/\d{2,3},\d{3}/,'the note should not restate the disputed figures');
   assert.match(joined,/do not agree/,'the note must say the figures do not agree');
   for(const n of notes)assert.ok(n.en&&n.ar,'note is not bilingual');
   assert.doesNotMatch(a.history.en,/half its people Christian/,'the lead must not state the Coptic share as a number');
@@ -45,7 +44,7 @@ test('Asyut sends the reader to a guardian and a real town, not a monument quart
   assert.match(see,/a guardian rather than a ticket office/);
   assert.match(a.see.en,/there is not one/);
   assert.match(see,/silver appliqué-work shawls/);
-  assert.match(see,/51 degrees/);
+  assert.match(see,/among the widest in the country/);
   assert.doesNotMatch(see,/EGP|ticket price|opening hours|entrance fee|per person/i);
   assert.match(arAll('see'),/غفير مش شباك تذاكر/);
 });
@@ -72,5 +71,16 @@ test('the atlas and the Asyut profile carry the see lead and keep their sources'
 });
 
 test('Asyut reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-12');
+  assert.equal(a.reviewedAt,'2026-12-28');assert.equal(a.numberAudit,'2026-12-28');
+});
+
+test('the Arabic carries every number the English carries, item by item',()=>{
+  const nums=(t:string)=>new Set((t.match(/\d[\d,.]*/g)||[]).map(x=>x.replace(/[.,]$/,'')));
+  for(const k of['history','see']){
+    assert.deepEqual([...nums(a[k].en)].sort(),[...nums(a[k].ar)].sort(),k+' lead numbers differ between languages');
+    for(const i of a[k].items){
+      assert.deepEqual([...nums(i.text.en)].sort(),[...nums(i.text.ar)].sort(),k+' item numbers differ between languages: '+i.text.en.slice(0,60));
+      if(i.note)assert.deepEqual([...nums(i.note.en)].sort(),[...nums(i.note.ar)].sort(),k+' note numbers differ between languages');
+    }
+  }
 });
