@@ -16146,7 +16146,7 @@
         ]
       }
     ],
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-28",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
@@ -16277,7 +16277,8 @@
           "source_urls": [
             "https://www.experienceegypt.eg/en/city/33/dahab",
             "https://www.sis.gov.eg/Story/169628/Dahab?lang=en-us"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -16286,7 +16287,8 @@
           },
           "source_urls": [
             "https://www.experienceegypt.eg/en/city/33/dahab"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -16296,7 +16298,8 @@
           "source_urls": [
             "https://www.experienceegypt.eg/en/city/33/dahab",
             "https://www.sis.gov.eg/Story/169628/Dahab?lang=en-us"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -16305,7 +16308,8 @@
           },
           "source_urls": [
             "https://www.experienceegypt.eg/en/city/33/dahab"
-          ]
+          ],
+          "numberSources": {}
         }
       ]
     },
@@ -16355,7 +16359,9 @@
           "https://www.experienceegypt.eg/en/city/33/dahab"
         ]
       }
-    ]
+    ],
+    "sources_verified": true,
+    "numberAudit": "2026-12-28"
   },
   "blue-lagoon": {
     "wear": [
@@ -16580,7 +16586,7 @@
         ]
       }
     ],
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-28",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
@@ -16705,13 +16711,19 @@
       "items": [
         {
           "text": {
-            "en": "The setting comes first. The state information service describes the Sinai mountains dropping straight into the sea in front of Dahab, and puts the town about 90 kilometres from Sharm el-Sheikh and 87 from Nuweiba, so the mountain wall is part of the town rather than a separate trip from another base.",
-            "ar": "المكان نفسه بييجي الأول. هيئة الاستعلامات بتوصف جبال سينا وهي نازلة على البحر على طول قدام دهب، وبتحدد المدينة على حوالي 90 كيلومتر من شرم الشيخ و87 من نويبع، يعني حيطة الجبل جزء من البلد مش رحلة من قاعدة تانية."
+            "en": "The setting comes first. The state information service describes the Sinai mountains dropping straight into the sea in front of Dahab, and puts the town about 90 kilometres from Sharm el-Sheikh, so the mountain wall is part of the town rather than a separate trip from another base.",
+            "ar": "المكان نفسه بييجي الأول. هيئة الاستعلامات بتوصف جبال سينا وهي نازلة على البحر على طول قدام دهب، وبتحدد المدينة على حوالي 90 كيلومتر من شرم الشيخ، يعني حيطة الجبل جزء من البلد مش رحلة من قاعدة تانية."
           },
           "source_urls": [
             "https://www.sis.gov.eg/Story/169628/Dahab?lang=en-us",
             "https://www.experienceegypt.eg/en/city/33/dahab"
-          ]
+          ],
+          "numberSources": {
+            "90": [
+              "https://www.sis.gov.eg/Story/169628/Dahab?lang=en-us",
+              "https://www.experienceegypt.eg/en/city/33/dahab"
+            ]
+          }
         },
         {
           "text": {
@@ -16720,7 +16732,8 @@
           },
           "source_urls": [
             "https://www.experienceegypt.eg/en/city/33/dahab"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -16729,7 +16742,8 @@
           },
           "source_urls": [
             "https://www.experienceegypt.eg/en/city/33/dahab"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -16738,7 +16752,8 @@
           },
           "source_urls": [
             "https://www.sis.gov.eg/Story/169628/Dahab?lang=en-us"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -16748,7 +16763,8 @@
           "source_urls": [
             "https://www.experienceegypt.eg/en/usefulinfo",
             "https://www.experienceegypt.eg/en/city/33/dahab"
-          ]
+          ],
+          "numberSources": {}
         }
       ]
     },
@@ -16765,7 +16781,9 @@
           ]
         }
       ]
-    }
+    },
+    "sources_verified": true,
+    "numberAudit": "2026-12-28"
   },
   "giftun": {
     "wear": [
@@ -21869,14 +21887,20 @@
       "items": [
         {
           "text": {
-            "en": "The gate you see is the second one. Cairo was laid out in 969 with a brick gate on this line, built by Jawhar al-Siqilli for the caliph al-Mu'izz. A century later the vizier Badr al-Jamali, working for Caliph al-Mustansir, enlarged the city, rebuilt its walls in stone and put a new gate further north. He called it Bab al-'Izz, the gate of power; the city kept calling it Bab al-Nasr, the gate of victory, and the old name won. The Arabic reference's opening line gives the stone gate to Jawhar, while the ministry and the English reference both give the present gate to Badr in 1087.",
-            "ar": "البوابة اللي بتشوفها هي التانية. القاهرة اتخططت سنة 969 وبابها هنا كان بالطوب، بناه جوهر الصقلي للخليفة المعز. بعد حوالي قرن الوزير بدر الجمالي، شغال للخليفة المستنصر، كبّر المدينة وبنا سورها بالحجر وحط بوابة جديدة على الشمال. سماها باب العز، والمدينة فضلت تسميها باب النصر، والاسم القديم كسب. المرجع العربي في أول سطر بينسب البوابة الحجرية لجوهر، لكن الوزارة والمرجع الإنجليزي بينسبوا البوابة الحالية لبدر سنة 1087."
+            "en": "The gate you see is the second one. Cairo was laid out with a brick gate on this line, built by Jawhar al-Siqilli for the caliph al-Mu'izz. A century later the vizier Badr al-Jamali, working for Caliph al-Mustansir, enlarged the city, rebuilt its walls in stone and put a new gate further north. He called it Bab al-'Izz, the gate of power; the city kept calling it Bab al-Nasr, the gate of victory, and the old name won. The Arabic reference's opening line gives the stone gate to Jawhar, while the ministry and the English reference both give the present gate to Badr in 1087.",
+            "ar": "البوابة اللي بتشوفها هي التانية. القاهرة اتخططت وبابها هنا كان بالطوب، بناه جوهر الصقلي للخليفة المعز. بعد حوالي قرن الوزير بدر الجمالي، شغال للخليفة المستنصر، كبّر المدينة وبنا سورها بالحجر وحط بوابة جديدة على الشمال. سماها باب العز، والمدينة فضلت تسميها باب النصر، والاسم القديم كسب. المرجع العربي في أول سطر بينسب البوابة الحجرية لجوهر، لكن الوزارة والمرجع الإنجليزي بينسبوا البوابة الحالية لبدر سنة 1087."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)",
             "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%86%D8%B5%D8%B1_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)",
             "https://egymonuments.gov.eg/en/monuments/bab-al-nasr"
-          ]
+          ],
+          "numberSources": {
+            "1087": [
+              "https://egymonuments.gov.eg/en/monuments/bab-al-nasr",
+              "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)"
+            ]
+          }
         },
         {
           "text": {
@@ -21886,7 +21910,17 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)",
             "https://egymonuments.gov.eg/en/monuments/bab-al-nasr"
-          ]
+          ],
+          "numberSources": {
+            "480": [
+              "https://egymonuments.gov.eg/en/monuments/bab-al-nasr",
+              "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)"
+            ],
+            "1087": [
+              "https://egymonuments.gov.eg/en/monuments/bab-al-nasr",
+              "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)"
+            ]
+          }
         },
         {
           "text": {
@@ -21896,7 +21930,8 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)",
             "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%86%D8%B5%D8%B1_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -21905,7 +21940,8 @@
           },
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%86%D8%B5%D8%B1_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -21914,7 +21950,8 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -21924,7 +21961,8 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)",
             "https://egymonuments.gov.eg/en/monuments/bab-al-nasr"
-          ]
+          ],
+          "numberSources": {}
         }
       ]
     },
@@ -21950,7 +21988,8 @@
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/bab-al-nasr",
             "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -21959,7 +21998,8 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -21969,7 +22009,8 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)",
             "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%86%D8%B5%D8%B1_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -21979,7 +22020,8 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)",
             "https://egymonuments.gov.eg/en/monuments/bab-al-nasr"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -21988,7 +22030,8 @@
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/bab-al-nasr"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -21997,7 +22040,8 @@
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/bab-al-nasr"
-          ]
+          ],
+          "numberSources": {}
         }
       ]
     },
@@ -22227,7 +22271,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-12-16",
+    "reviewedAt": "2026-12-28",
     "photos": {
       "khan-photo-3": {
         "file": "khan-photo-3",
@@ -22427,7 +22471,9 @@
       "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)": "Bab al-Nasr, English Wikipedia",
       "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%86%D8%B5%D8%B1_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)": "باب النصر, Arabic Wikipedia",
       "https://egymonuments.gov.eg/en/monuments/bab-al-nasr": "Ministry of Tourism and Antiquities, Bab al-Nasr"
-    }
+    },
+    "sources_verified": true,
+    "numberAudit": "2026-12-28"
   },
   "bab-zuweila": {
     "history": {
@@ -51511,13 +51557,14 @@
       "items": [
         {
           "text": {
-            "en": "The foundation date is given two ways. The ministry follows the tradition that Menes founded the city in 3100 BC and that it was the capital in the Early Dynastic period and the Old Kingdom; Britannica puts the traditional foundation around 2900 BCE by the same Menes. Both are later tradition rather than a dated record.",
-            "ar": "تاريخ التأسيس بيتقال بطريقتين. الوزارة بتمشي على التقليد إن مينا أسس المدينة سنة 3100 قبل الميلاد وإنها كانت العاصمة في العصر العتيق والدولة القديمة؛ وبريتانيكا بتحط التأسيس التقليدي حوالي 2900 قبل الميلاد على إيد نفس مينا. الاتنين تقليد متأخر مش سجل بتاريخ محدد."
+            "en": "The foundation date is given two ways. The ministry follows the tradition that Menes founded the city and that it was the capital in the Early Dynastic period and the Old Kingdom; Britannica puts the traditional foundation in the same early period, by the same Menes, and the two give different years for it. Both are later tradition rather than a dated record.",
+            "ar": "تاريخ التأسيس بيتقال بطريقتين. الوزارة بتمشي على التقليد إن مينا أسس المدينة وإنها كانت العاصمة في العصر العتيق والدولة القديمة؛ وبريتانيكا بتحط التأسيس التقليدي في نفس الفترة المبكرة على إيد نفس مينا، والاتنين بيدوا سنين مختلفة ليه. الاتنين تقليد متأخر مش سجل بتاريخ محدد."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/world-heritage/memphis-and-its-necropolis/",
             "https://www.britannica.com/place/Memphis-ancient-city-Egypt"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -51527,7 +51574,8 @@
           "source_urls": [
             "https://www.britannica.com/place/Memphis-ancient-city-Egypt",
             "https://egymonuments.gov.eg/en/world-heritage/memphis-and-its-necropolis/"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -51537,7 +51585,13 @@
           "source_urls": [
             "https://egymonuments.gov.eg/en/world-heritage/memphis-and-its-necropolis/",
             "https://www.britannica.com/place/Memphis-ancient-city-Egypt"
-          ]
+          ],
+          "numberSources": {
+            "1979": [
+              "https://egymonuments.gov.eg/en/world-heritage/memphis-and-its-necropolis/",
+              "https://www.britannica.com/place/Memphis-ancient-city-Egypt"
+            ]
+          }
         },
         {
           "text": {
@@ -51548,7 +51602,8 @@
             "https://www.britannica.com/place/Memphis-ancient-city-Egypt",
             "https://egymonuments.gov.eg/en/world-heritage/memphis-and-its-necropolis/",
             "https://en.wikipedia.org/wiki/Memphis%2C_Egypt"
-          ]
+          ],
+          "numberSources": {}
         }
       ],
       "source_urls": [
@@ -51895,7 +51950,9 @@
         ]
       }
     },
-    "reviewedAt": "2026-11-15"
+    "reviewedAt": "2026-12-28",
+    "sources_verified": true,
+    "numberAudit": "2026-12-28"
   },
   "shubra-el-kheima": {
     "history": {
@@ -52399,13 +52456,14 @@
             "en": "Shallow water and fishing livelihoods"
           },
           "text": {
-            "ar": "خطة إدارة أشتوم الجميل بتوصف موائل مختلفة من مياه وجزر وسبخات ومناطق نباتات، وبتربط معيشة مجتمعات في المنطقة بالصيد. الصورة الرئيسية للصيادين اتصورت يوم 31 أغسطس 2007؛ مش توثيق لحالة المياه النهارده ولا إعلان عن رحلة مركب متاحة للحجز.",
-            "en": "The Ashtum El Gamil management plan describes a mix of water, islands, saltmarsh and vegetation, with local livelihoods linked to fishing. The cover photograph of fishermen was taken on 31 August 2007. It is not evidence of current water conditions or an offer of a bookable boat trip."
+            "ar": "خطة إدارة أشتوم الجميل بتوصف موائل مختلفة من مياه وجزر وسبخات ومناطق نباتات، وبتربط معيشة مجتمعات في المنطقة بالصيد. الصورة الرئيسية للصيادين اتصورت على البحيرة؛ مش توثيق لحالة المياه النهارده ولا إعلان عن رحلة مركب متاحة للحجز.",
+            "en": "The Ashtum El Gamil management plan describes a mix of water, islands, saltmarsh and vegetation, with local livelihoods linked to fishing. The cover photograph of fishermen was taken on the lake. It is not evidence of current water conditions or an offer of a bookable boat trip."
           },
           "source_urls": [
             "https://www.eeaa.gov.eg/Uploads/Topics/Files/20221213131238146.pdf",
             "https://commons.wikimedia.org/wiki/File:Fishermen_in_Egypt.jpg"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "name": {
@@ -52413,13 +52471,14 @@
             "en": "Waterbirds: important habitat, not guaranteed sightings"
           },
           "text": {
-            "ar": "جمعية حماية الطبيعة في مصر بتضم بحيرة المنزلة ضمن مواقع برنامج رصد الطيور المائية بالتعاون مع جهاز شئون البيئة. وفي سبتمبر 2026 أكد الجهاز أهمية أشتوم الجميل للطيور المهاجرة. ده بيوضح قيمة المكان للحماية والرصد، لكنه مش توقع لعدد الطيور أو أنواعها في يوم زيارتك.",
-            "en": "Nature Conservation Egypt includes Lake Manzala in its waterbird monitoring programme with the Egyptian Environmental Affairs Agency. In September 2026 the agency also emphasized Ashtum El Gamil’s importance for migratory birds. This establishes conservation and monitoring value, not a prediction of the species or numbers you will see on a particular visit."
+            "ar": "جمعية حماية الطبيعة في مصر بتضم بحيرة المنزلة ضمن مواقع برنامج رصد الطيور المائية بالتعاون مع جهاز شئون البيئة. والجهاز أكد كمان أهمية أشتوم الجميل للطيور المهاجرة. ده بيوضح قيمة المكان للحماية والرصد، لكنه مش توقع لعدد الطيور أو أنواعها في يوم زيارتك.",
+            "en": "Nature Conservation Egypt includes Lake Manzala in its waterbird monitoring programme with the Egyptian Environmental Affairs Agency. The agency has also emphasized Ashtum El Gamil’s importance for migratory birds. This establishes conservation and monitoring value, not a prediction of the species or numbers you will see on a particular visit."
           },
           "source_urls": [
             "https://www.natureegypt.org/what-we-do/monitoring/winter-waterbird-count-2",
             "https://www.eeaa.gov.eg/News/24061/Details"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "name": {
@@ -52434,7 +52493,8 @@
             "https://www.eeaa.gov.eg/Topics/85/36/65/Details",
             "https://www.eeaa.gov.eg/Uploads/Topics/Files/20221213131238146.pdf",
             "https://en.wikipedia.org/wiki/Lake_Manzala"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -52444,7 +52504,8 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Lake_Manzala",
             "https://www.eeaa.gov.eg/Uploads/Topics/Files/20221213131238146.pdf"
-          ]
+          ],
+          "numberSources": {}
         }
       ],
       "source_urls": [
@@ -52488,7 +52549,7 @@
         ]
       }
     ],
-    "reviewedAt": "2026-12-26",
+    "reviewedAt": "2026-12-28",
     "history": {
       "ar": "بحيرة المنزلة ليها حكاية مرتبطة بالصيد وتحولات الساحل وشق قناة السويس. بورسعيد اتأسست جنبها في القرن التاسع عشر لخدمة أعمال القناة والملاحة، واتحفر مجرى للسفن في البحيرة الضحلة. عمليات التجفيف والتلوث غيّرت مساحة البحيرة وبيئتها على مدار الزمن.",
       "en": "Lake Manzala’s history links fishing, coastal change and the construction of the Suez Canal. Port Said developed beside it in the nineteenth century to support canal works and navigation, and a shipping channel was dug through the shallow lake. Drainage and pollution have changed the lagoon’s extent and ecology over time.",
@@ -52570,7 +52631,9 @@
       "https://www.natureegypt.org/what-we-do/monitoring/winter-waterbird-count-2": "Nature Conservation Egypt · waterbird monitoring",
       "https://www.eeaa.gov.eg/News/24061/Details": "EEAA · migratory birds, September 2026",
       "https://www.eeaa.gov.eg/ContactUs/6/index": "Environment Ministry · protected-area contacts"
-    }
+    },
+    "sources_verified": true,
+    "numberAudit": "2026-12-28"
   },
   "meir-egypt": {
     "history": {

@@ -6,7 +6,7 @@ const arItems=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ');
 test('Dahab mountains stay a landscape and never become one named summit',()=>{
   assert.match(a.see.en,/rather than one specifically named summit/);
   const t=items('see').toLowerCase();
-  for(const s of['wadi gnai','90 kilometres','87','rock-climbing','stargazing','desert safari','licensed local guide','canyon'])assert.ok(t.includes(s),'see copy misses '+s);
+  for(const s of['wadi gnai','90 kilometres','rock-climbing','stargazing','desert safari','licensed local guide','canyon'])assert.ok(t.includes(s),'see copy misses '+s);
   assert.ok(a.see.items.length>=5);
 });
 
