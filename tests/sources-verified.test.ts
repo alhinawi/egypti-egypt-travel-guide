@@ -126,3 +126,17 @@ test('the single-source exemption list matches the articles',async()=>{
   }
   assert.deepEqual([...listed].sort(),[...actual].sort(),'docs/qa/single-source-exemptions.md is out of date: run node scripts/single-source-exemptions.mjs');
 });
+
+test('no page repeats a sentence of sixty characters or more between its lead and its items',()=>{
+  const sents=(t:string|undefined)=>String(t||'').split(/(?<=[.!?])\s+/).map(x=>x.trim()).filter(x=>x.length>=60);
+  for(const [id,article] of Object.entries(articles as Record<string,any>)){
+    for(const section of ['history','see']){
+      const block=article?.[section];
+      if(!block)continue;
+      for(const lang of ['en','ar']){
+        const items=(block.items||[]).map((i:any)=>i?.text?.[lang]||'').join(' ');
+        for(const sentence of sents(block[lang]))assert.ok(!items.includes(sentence),`${id} ${section} ${lang}: the lead repeats a sentence an item already carries: ${sentence.slice(0,70)}`);
+      }
+    }
+  }
+});
