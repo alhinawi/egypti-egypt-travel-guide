@@ -23891,17 +23891,19 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Zagazig"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
-            "en": "The town exists because of irrigation. The Arabic reference puts the reason plainly: Muhammad Ali wanted canals and drainage for the lands of the Sharqia district, to improve the farmland and widen settlement, and Zagazig grew on Bahr Muweis as the works were built; the reference page dates the foundation to 1830. A city that started as a canal office is a very Delta thing, and it explains the shape of the centre.",
-            "ar": "البلد موجودة بسبب الري. المرجع العربي بيقول السبب صريح: محمد علي كان عايز ترع وصرف لأراضي مديرية الشرقية، عشان يصلح الزرع ويوسع العمران، والزقازيق كبرت على بحر مويس وهو بيتبني؛ والصفحة المرجعية بتحط التأسيس في 1830. مدينة بدأت مكتب ترع حاجة دلتا جدا، وده بيفسر شكل الوسط."
+            "en": "The town exists because of irrigation. The Arabic reference puts the reason plainly: Muhammad Ali wanted canals and drainage for the lands of the Sharqia district, to improve the farmland and widen settlement, and Zagazig grew on Bahr Muweis as the works were built, which is where its name as a town comes from. A city that started as a canal office is a very Delta thing, and it explains the shape of the centre.",
+            "ar": "البلد موجودة بسبب الري. المرجع العربي بيقول السبب صريح: محمد علي كان عايز ترع وصرف لأراضي مديرية الشرقية، عشان يصلح الزرع ويوسع العمران، والزقازيق كبرت على بحر مويس وهو بيتبني، ومن هنا جت البلد كبلد. مدينة بدأت مكتب ترع حاجة دلتا جدا، وده بيفسر شكل الوسط."
           },
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%82%D8%A7%D8%B2%D9%8A%D9%82",
             "https://en.wikipedia.org/wiki/Zagazig"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -23911,7 +23913,8 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Zagazig",
             "https://www.sis.gov.eg/Story/68564?lang=en-us"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -23921,16 +23924,18 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Zagazig",
             "https://en.wikipedia.org/wiki/Bubastis"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
-            "en": "The city holds two collections from that site. The Museum of Tal Basta Antiquities has archaeological exhibits, and the university's archaeological museum shows finds from Bubastis and from Kufur Nigm; the university itself was founded in 1974 and is one of the largest in the country. For a visitor that is the practical way into the ancient material: see it in a gallery in town first, then go and stand in the ruins outside it.",
-            "ar": "المدينة فيها مجموعتين من الموقع ده. متحف آثار تل بسطة فيه معروضات أثرية، ومتحف الجامعة الأثري بيعرض لقى من بوباسطة ومن كفر نجم؛ والجامعة نفسها اتأسست سنة 1974 وهي من أكبر جامعات البلد. وبالنسبة للزائر ده الطريق العملي للمادة القديمة: شوفها في قاعة في البلد الأول، وبعدين روح قف في الأطلال بره."
+            "en": "The city holds two collections from that site. The Museum of Tal Basta Antiquities has archaeological exhibits, and the university's archaeological museum shows finds from Bubastis and from Kufur Nigm; the university itself is one of the largest in the country. For a visitor that is the practical way into the ancient material: see it in a gallery in town first, then go and stand in the ruins outside it.",
+            "ar": "المدينة فيها مجموعتين من الموقع ده. متحف آثار تل بسطة فيه معروضات أثرية، ومتحف الجامعة الأثري بيعرض لقى من بوباسطة ومن كفر نجم؛ والجامعة نفسها من أكبر جامعات البلد. وبالنسبة للزائر ده الطريق العملي للمادة القديمة: شوفها في قاعة في البلد الأول، وبعدين روح قف في الأطلال بره."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Zagazig"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -23939,8 +23944,15 @@
           },
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%82%D8%A7%D8%B2%D9%8A%D9%82"
-          ]
+          ],
+          "numberSources": {}
         }
+      ],
+      "source_urls": [
+        "https://www.sis.gov.eg/Story/68564?lang=en-us",
+        "https://en.wikipedia.org/wiki/Zagazig",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%82%D8%A7%D8%B2%D9%8A%D9%82",
+        "https://en.wikipedia.org/wiki/Bubastis"
       ]
     },
     "see": {
@@ -23955,13 +23967,14 @@
       "items": [
         {
           "text": {
-            "en": "Place it before you arrive. Zagazig sits in the eastern delta on Bahr Muweis, and it is the capital of Sharqia, one of the largest agricultural governorates in the country; the Arabic reference gives the city about 1.5 million people and the governorate about 8 million on a 2010 count. Trains from Cairo are the ordinary way in, and the centre is compact enough to walk once you are there.",
-            "ar": "حددها قبل ما توصل. الزقازيق قعدة في شرق الدلتا على بحر مويس، وهي عاصمة الشرقية، من أكبر محافظات الزراعة في البلد؛ والمرجع العربي بيدي المدينة حوالي 1.5 مليون نفس والمحافظة حوالي 8 مليون بحسب تعداد 2010. القطر من القاهرة هو الطريق العادي، والوسط مضغوط بالشكل اللي يخليك تمشي فيه وانت هناك."
+            "en": "Place it before you arrive. Zagazig sits in the eastern delta on Bahr Muweis, and it is the capital of Sharqia, one of the largest agricultural governorates in the country; and the Arabic reference counts the governorate's people in the millions. Trains from Cairo are the ordinary way in, and the centre is compact enough to walk once you are there.",
+            "ar": "حددها قبل ما توصل. الزقازيق قعدة في شرق الدلتا على بحر مويس، وهي عاصمة الشرقية، من أكبر محافظات الزراعة في البلد؛ والمرجع العربي بيعد سكان المحافظة بالملايين. القطر من القاهرة هو الطريق العادي، والوسط مضغوط بالشكل اللي يخليك تمشي فيه وانت هناك."
           },
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%82%D8%A7%D8%B2%D9%8A%D9%82",
             "https://en.wikipedia.org/wiki/Zagazig"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -23971,7 +23984,8 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Zagazig",
             "https://en.wikipedia.org/wiki/Bubastis"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -23980,7 +23994,8 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Zagazig"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -23990,7 +24005,8 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Zagazig",
             "https://www.sis.gov.eg/Story/68564?lang=en-us"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -23999,7 +24015,8 @@
           },
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%82%D8%A7%D8%B2%D9%8A%D9%82"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -24009,8 +24026,14 @@
           "source_urls": [
             "https://www.sis.gov.eg/Story/68564?lang=en-us",
             "https://en.wikipedia.org/wiki/Zagazig"
-          ]
+          ],
+          "numberSources": {}
         }
+      ],
+      "source_urls": [
+        "https://www.sis.gov.eg/Story/68564?lang=en-us",
+        "https://en.wikipedia.org/wiki/Zagazig",
+        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%82%D8%A7%D8%B2%D9%8A%D9%82"
       ]
     },
     "wear": [
@@ -24048,7 +24071,7 @@
         "https://en.wikipedia.org/wiki/Zagazig"
       ]
     },
-    "reviewedAt": "2026-12-14",
+    "reviewedAt": "2026-12-28",
     "eat": [
       {
         "name": {
@@ -24084,7 +24107,13 @@
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
-    }
+    },
+    "sourceLabels": {
+      "https://www.sis.gov.eg/Story/68564?lang=en-us": "Egypt State Information Service, Sharqia Governorate",
+      "https://en.wikipedia.org/wiki/Bubastis": "English reference, Bubastis"
+    },
+    "sources_verified": true,
+    "numberAudit": "2026-12-28"
   },
   "bubastis": {
     "history": {

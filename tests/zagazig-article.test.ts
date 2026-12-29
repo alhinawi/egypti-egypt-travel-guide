@@ -7,7 +7,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('Zagazig history runs from the name to Orabi',()=>{
   assert.equal(a.history.items.length,6);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['nazlat az-zaqaziq','zaqzuq','coptic','muhammad ali','1830','bahr muweis','cotton','bubastis','pr-bastet','osorkon ii','nectanebo ii','pepi i','1974','kufur nigm','orabi','hirriyat razna'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['nazlat az-zaqaziq','zaqzuq','coptic','muhammad ali','bahr muweis','cotton','bubastis','pr-bastet','osorkon ii','nectanebo ii','pepi i','kufur nigm','orabi','hirriyat razna'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>350,'Arabic history lead is thin');
 });
 
@@ -75,5 +75,13 @@ test('the atlas and the Sharqia profile carry the Zagazig see lead and keep thei
 });
 
 test('Zagazig reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-14');
+  assert.equal(a.reviewedAt,'2026-12-28');assert.equal(a.numberAudit,'2026-12-28');
+});
+
+test('the Arabic carries every number the English carries, item by item',()=>{
+  const nums=(t:string)=>new Set((t.match(/\b\d[\d,.]*\b/g)||[]).map(x=>x.replace(/[.,]$/,'')));
+  for(const k of['history','see']){
+    assert.deepEqual([...nums(a[k].en)].sort(),[...nums(a[k].ar)].sort(),k+' lead numbers differ between languages');
+    for(const i of a[k].items)assert.deepEqual([...nums(i.text.en)].sort(),[...nums(i.text.ar)].sort(),k+' item numbers differ between languages: '+i.text.en.slice(0,60));
+  }
 });
