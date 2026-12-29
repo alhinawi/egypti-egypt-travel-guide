@@ -33,9 +33,10 @@ test('the first khan is gone and both accounts of why are carried',()=>{
   assert.match(h,/the building in the name is gone/);
 });
 
-test('the coffeehouse date disagrees and both years stay',()=>{
+test('the coffeehouse date disagrees, so no year is printed',()=>{
   const s=items('see');
-  assert.match(s,/a few years apart in the eighteenth century/);
+  assert.match(s,/the two references date it differently, a few years apart/);
+  assert.doesNotMatch(s,/\b1[78]\d\d\b/,'a coffeehouse year with one publisher is back');
 });
 
 test('the attacks are recorded without claims about what followed',()=>{
