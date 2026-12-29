@@ -29,7 +29,8 @@ test('the contested figures name who gives which number',()=>{
   assert.match(se,/Britannica/);assert.match(se,/Wikipedia/);
   assert.match(se,/64/);assert.match(se,/at least sixty/);
   const mem=items('memphis-mit-rahina');
-  assert.match(mem,/3100 BC/);assert.match(mem,/2900 BCE/);
+  assert.doesNotMatch(mem,/\b(3100|2900)\b/,'a foundation year with one publisher is back');
+  assert.match(mem,/the two give different years for it/);
   assert.match(mem,/1979/);
   assert.doesNotMatch(se+' '+mem,/sources disagree|المصادر بتختلف|المصادر مختلفة/i);
 });
