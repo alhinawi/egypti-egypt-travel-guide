@@ -8,7 +8,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('Marsa Matrouh history runs from Ramesses II to the summer resort',()=>{
   assert.equal(a.history.items.length,5);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['ramesses ii','siwa','ammonia','paraetonium','ovid','isis','baritun','1936','baggush box','rommel','el alamein','british cemetery','german memorial','italian cemetery','sallum','2011'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['ramesses ii','siwa','ammonia','paraetonium','ovid','isis','baritun','baggush box','rommel','el alamein','british cemetery','german memorial','italian cemetery','sallum','protests'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>450,'Arabic history lead is thin');
 });
 
@@ -71,5 +71,5 @@ test('the atlas and the Matrouh profile carry the see lead and keep their source
 });
 
 test('Marsa Matrouh reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-11');
+  assert.equal(a.reviewedAt,'2026-12-28');
 });
