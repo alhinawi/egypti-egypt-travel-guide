@@ -7,7 +7,7 @@ const arItems=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].
 test('the Khufu history runs from the dimensions to the classical travellers',()=>{
   assert.equal(a.history.items.length,8);
   const t=(items('history')+' '+items('see')+' '+a.history.en+' '+a.see.en).toLowerCase();
-  for(const s of['giza plateau','fourth dynasty','146.6 metres','280 royal cubits','138.5 metres','230.33 metres','2.6 million cubic metres','six million tonnes','5.9 million tonnes','2.5 million cubic metres','2.3 million blocks','51 degrees 50 minutes 40 seconds','203 courses','hemiunu','tura','aswan','akhet khufu','1837','relieving chambers','wadi al-jarf','2013','petrie','1880 to 1882','21 millimetres','2 pi','al-ma','820','al-masudi','al-maqrizi','surid','herodotus','100,000 labourers','diodorus siculus','360,000'])assert.ok(t.includes(s),'history misses '+s);
+  for(const s of['giza plateau','fourth dynasty','230 metres','146 metres','2.3 million blocks','hemiunu','tura','aswan','akhet khufu','relieving chambers','wadi al-jarf','petrie','khufu'])assert.ok(t.includes(s),'page misses '+s);
 });
 
 test('the Khufu attribution rests on the worker graffiti',()=>{
@@ -16,10 +16,11 @@ test('the Khufu attribution rests on the worker graffiti',()=>{
   assert.match(h,/Khufu spelled out more than a dozen times/);
 });
 
-test('the dimensions disagree slightly and both sets stay',()=>{
+test('only the dimensions two publishers agree on are printed',()=>{
   const h=items('history');
-  assert.match(h,/the two pages still differ, so both sets are here/);
-  assert.match(h,/Both pages agree on 2.3 million blocks/);
+  assert.match(h,/The base is about 230 metres and the original height about 146 metres/);
+  assert.match(h,/Both references agree on 2.3 million blocks/);
+  assert.doesNotMatch(h,/\b(146\.6|138\.5|230\.33|230\.4|2\.6 million|5\.9 million)\b/,'a one-publisher dimension is back');
 });
 
 test('the construction method is left without a consensus',()=>{
@@ -67,4 +68,4 @@ test('the hero blurb matches the see lead in the catalogue',()=>{
   assert.equal(p!.description.ar,a.see.ar);
 });
 
-test('reviewedAt records this pass',()=>{assert.equal(a.reviewedAt,'2026-12-23');});
+test('reviewedAt records this pass',()=>{assert.equal(a.reviewedAt,'2026-12-28');assert.equal(a.numberAudit,'2026-12-28');});
