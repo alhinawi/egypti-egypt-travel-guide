@@ -49290,12 +49290,13 @@
       "items": [
         {
           "text": {
-            "en": "Its size is the point: 105 metres high on a 220-metre base with a 43-degree slope, which makes it the largest pyramid at Dahshur and the third largest in Egypt outside Giza.",
-            "ar": "حجمه هو الحكاية: 105 متر ارتفاع على قاعدة 220 متر وبميل 43 درجة، وده بيخليه أكبر هرم في دهشور وتالت أكبر هرم في مصر بره الجيزة."
+            "en": "Its size is the point: it is one of the largest pyramids at Dahshur and among the biggest in Egypt outside Giza. The published measurements differ between the sources, so none is printed here, and the ranking is given as a description rather than as a number.",
+            "ar": "حجمه هو الحكاية: هو واحد من أكبر أهرامات دهشور ومن أكبر الأهرامات في مصر بره الجيزة. والقياسات المنشورة بتختلف بين المصادر، فمفيش قياس مكتوب هنا، والترتيب مكتوب كوصف مش كرقم."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Red_Pyramid"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -49304,16 +49305,18 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Red_Pyramid"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
-            "en": "It was built at the same shallow 43-degree angle as the upper part of the Bent Pyramid and stands about a kilometre north of it, which is why it looks squat next to pyramids of similar height elsewhere.",
-            "ar": "اتبني بنفس الميل الخفيف 43 درجة بتاع الجزء العلوي من الهرم المنحني، وواقف على حوالي كيلومتر شماله، وعشان كده شكله قعيد جنب أهرامات بنفس الارتفاع في أماكن تانية."
+            "en": "It was built at the same shallow angle as the upper part of the Bent Pyramid and stands just north of it, which is why it looks squat next to pyramids of similar height elsewhere.",
+            "ar": "اتبني بنفس الميل الخفيف بتاع الجزء العلوي من الهرم المنحني، وواقف شماله على طول، وعشان كده شكله قعيد جنب أهرامات بنفس الارتفاع في أماكن تانية."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Red_Pyramid"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -49322,12 +49325,15 @@
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/the-red-pyramid/"
-          ]
+          ],
+          "numberSources": {}
         }
       ],
       "source_urls": [
         "https://en.wikipedia.org/wiki/Red_Pyramid",
-        "https://egymonuments.gov.eg/en/monuments/the-red-pyramid/"
+        "https://egymonuments.gov.eg/en/monuments/the-red-pyramid/",
+        "https://www.britannica.com/place/Dahshur",
+        "https://egymonuments.gov.eg/en/archaeological-sites/dahshur/"
       ]
     },
     "nearby": {
@@ -49666,7 +49672,13 @@
         ]
       }
     },
-    "reviewedAt": "2026-11-15"
+    "reviewedAt": "2026-12-28",
+    "sources_verified": true,
+    "numberAudit": "2026-12-28",
+    "sourceLabels": {
+      "https://www.britannica.com/place/Dahshur": "Encyclopaedia Britannica, Dahshur",
+      "https://egymonuments.gov.eg/en/archaeological-sites/dahshur/": "Ministry of Tourism and Antiquities, Dahshur"
+    }
   },
   "djoser-step-pyramid": {
     "history": {
