@@ -22,3 +22,14 @@ test('the Arabic carries every number the English carries, item by item',()=>{
     }
   }
 });
+
+test('the lead introduces and the items detail, with no sentence repeated between them',()=>{
+  const sents=(t:string)=>[t].flatMap(x=>x.split(/(?<=[.!?])\s+/)).map(x=>x.trim()).filter(x=>x.length>=60);
+  for(const k of['history','see']){
+    for(const lang of['en','ar']){
+      const lead=sents(a[k][lang]||'');
+      const items=(a[k].items||[]).map((i:any)=>i.text[lang]).join(' ');
+      for(const s of lead)assert.ok(!items.includes(s),k+' '+lang+' repeats a lead sentence in an item: '+s.slice(0,70));
+    }
+  }
+});
