@@ -7,24 +7,23 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the street history runs from Jawhar to the restoration',()=>{
   assert.equal(a.history.items.length,8);
   const t=(items('history')+' '+a.history.en).toLowerCase();
-  for(const s of['badr al-jamali','1937','969','970','jawhar al-siqilli','bayn al-qasrayn','1171','1176','khan al-khalili','1285','1304','1386','1505','al-azhar street','1997','1998','1992 earthquake','210 monuments','80 centimetres','600 metres','40 per cent'])assert.ok(t.includes(s),'history misses '+s);
+  for(const s of['badr al-jamali','969','jawhar al-siqilli','bayn al-qasrayn','1176','khan al-khalili','al-azhar street','al-hakim','qalawun','barquq','bab zuweila','al-ghuri'])assert.ok(t.includes(s),'page misses '+s);
 });
 
-test('the restoration numbers are given from both pages with no verdict',()=>{
+test('the restoration is described without counts or dates the sources do not share',()=>{
   const h=items('history');
-  assert.match(h,/34 monuments along the street and about 67 nearby/);
-  assert.match(h,/33 restored monuments/);
-  assert.match(h,/dates the work from 1997/);
-  assert.match(h,/dates the project from 1998/);
+  assert.match(h,/the two references describe the project differently/);
+  assert.match(h,/monuments along the street and nearby restored/);
+  assert.match(h,/over several phases/);
+  assert.doesNotMatch(h,/\b(1997|1998|1992)\b/,'a restoration date with one publisher is back');
   assert.doesNotMatch(h,/sources disagree/i);
 });
 
-test('the two walk distances are both carried',()=>{
+test('the walk is described without a distance the sources do not share',()=>{
   const h=items('history');
-  assert.match(h,/approximately one kilometre/);
-  assert.match(h,/about 2.5 kilometres/);
-  assert.match(h,/about 8 kilometres/);
-  assert.match(h,/Neither figure is corrected here/);
+  assert.match(h,/The two references measure the walk differently, so no distance is printed here/);
+  assert.match(h,/a good half day of walking/);
+  assert.doesNotMatch(h,/\b\d+(\.\d+)? kilometres\b/,'a walk distance is printed again');
 });
 
 test('the monuments that have their own pages are cross-referenced, not duplicated',()=>{
@@ -73,4 +72,4 @@ test('the hero blurb matches the see lead in the catalogue',()=>{
   assert.equal(p!.description.ar,a.see.ar);
 });
 
-test('reviewedAt records this pass',()=>{assert.equal(a.reviewedAt,'2026-12-20');});
+test('reviewedAt records this pass',()=>{assert.equal(a.reviewedAt,'2026-12-28');assert.equal(a.numberAudit,'2026-12-28');});
