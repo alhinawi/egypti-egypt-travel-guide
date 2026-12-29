@@ -10,4 +10,12 @@ test('the bull-fight relief is given as the excavators reading, on the page in b
 test('unconfirmed access is labelled as unconfirmed rather than left out',()=>{const n=a.see.items[0].note;assert.ok(n?.en&&n?.ar);assert.match(n.en,/Not confirmed/);assert.match(n.en,/Check the current position/);assert.match(n.ar,/مش مؤكد/)});
 test('no current-visit logistics are claimed',()=>{const all=[hEn,seeEn,...a.history.items.map((i:any)=>i.text.en),...a.see.items.map((i:any)=>i.text.en)].join(' ');assert.doesNotMatch(all,/ticket|opening hours|entrance fee|EGP|guided tour|price|open daily/i)});
 test('the Arabic copy is Egyptian, Latin free, tatweel free and hyphen free',()=>{const all=[hAr,seeAr,...a.history.items.map((i:any)=>i.text.ar+(i.note?i.note.ar:'')),...a.see.items.map((i:any)=>i.text.ar+(i.note?i.note.ar:''))].join(' ');assert.doesNotMatch(all,/[A-Za-z]{2,}/);assert.ok(!all.includes('\u0640'));assert.doesNotMatch(all,/\d-|-\d/);for(const bad of['بغرضه','بوظيفته','في إطار','بشكل متعمد','بصورة'])assert.ok(!all.includes(bad),'calque: '+bad)});
-test('every source is https and the article records its review date',()=>{assert.ok(a.history.source_urls.every((s:string)=>s.startsWith('https://')));assert.ok(a.see.source_urls.every((s:string)=>s.startsWith('https://')));assert.equal(a.reviewedAt,'2026-12-09')});
+test('every source is https and the article records its review date',()=>{assert.ok(a.history.source_urls.every((s:string)=>s.startsWith('https://')));assert.ok(a.see.source_urls.every((s:string)=>s.startsWith('https://')));assert.equal(a.reviewedAt,'2026-12-28');assert.equal(a.numberAudit,'2026-12-28')});
+
+test('the Arabic carries every number the English carries, item by item',()=>{
+  const nums=(t:string)=>new Set((t.match(/\b\d[\d,.]*\b/g)||[]).map(x=>x.replace(/[.,]$/,'')));
+  for(const k of['history','see']){
+    assert.deepEqual([...nums(a[k].en)].sort(),[...nums(a[k].ar)].sort(),k+' lead numbers differ between languages');
+    for(const i of a[k].items)assert.deepEqual([...nums(i.text.en)].sort(),[...nums(i.text.ar)].sort(),k+' item numbers differ between languages: '+i.text.en.slice(0,60));
+  }
+});
