@@ -23238,20 +23238,21 @@
         "https://sis.gov.eg/Story/26537"
       ],
       "source_urls": [
+        "https://sis.gov.eg/Story/26537",
         "https://en.wikipedia.org/wiki/Ras_el-Barr",
-        "https://ar.wikipedia.org/wiki/%D8%B1%D8%A3%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1",
-        "https://sis.gov.eg/Story/26537"
+        "https://ar.wikipedia.org/wiki/%D8%B1%D8%A3%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1"
       ],
       "items": [
         {
           "text": {
-            "en": "Place it. The town is about 250 km north of Cairo, at the mouth of the Damietta branch, and it is reached by road from Cairo through Ismailia, Port Said and Damietta, or through Banha, Mit Ghamr, Mansoura and Shirbin, or from Alexandria on the coastal highway. The Nile it sits on has run about 6,695 km through ten African countries to get here, which is the fact the town itself likes to tell.",
-            "ar": "حددها. البلد على حوالي 250 كيلومتر شمال القاهرة، عند فم فرع دمياط، وبتوصلها بالطريق من القاهرة عن طريق الإسماعيلية وبورسعيد ودمياط، أو عن طريق بنها وميت غمر والمنصورة وشربين، أو من الإسكندرية على الطريق الساحلي. والنيل اللي هي قاعدة عليه قطع حوالي 6695 كيلومتر في عشر بلاد أفريقية عشان يوصل هنا، ودي الحكاية اللي البلد نفسها بتحكيها."
+            "en": "Place it. The town sits at the mouth of the Damietta branch, north of Cairo, and it is reached by road from Cairo through Ismailia, Port Said and Damietta, or through Banha, Mit Ghamr, Mansoura and Shirbin, or from Alexandria on the coastal highway. The Nile it sits on has run through a long list of African countries to get here, which is the fact the town itself likes to tell.",
+            "ar": "حددها. البلد قعدة عند فم فرع دمياط، شمال القاهرة، وبتوصلها بالطريق من القاهرة عن طريق الإسماعيلية وبورسعيد ودمياط، أو عن طريق بنها وميت غمر والمنصورة وشربين، أو من الإسكندرية على الطريق الساحلي. والنيل اللي هي قاعدة عليه قطع بلاد أفريقية كتير عشان يوصل هنا، ودي الحكاية اللي البلد نفسها بتحكيها."
           },
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D8%B1%D8%A3%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1",
             "https://en.wikipedia.org/wiki/Ras_el-Barr"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -23261,7 +23262,8 @@
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D8%B1%D8%A3%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1",
             "https://en.wikipedia.org/wiki/Ras_el-Barr"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -23269,18 +23271,21 @@
             "ar": "الموسم هو الاقتصاد كله. المرجع العربي بيقول إن الصيف هو اللي بيشغل البلد، بشقق بتتأجر للمصطفيين، وتجارة سمك، ومخابز ومحلات حلويات شرقية البلد معروفة بيها، وبيحط الذروة من أول الصيف لسبتمبر. وبره الموسم البلد هادية ورخيصة وكثير من الواجهة البحرية مقفول؛ راجع الوضع الحالي قبل ما تروح وانت مستني حاجة من الاتنين."
           },
           "source_urls": [
-            "https://ar.wikipedia.org/wiki/%D8%B1%D8%A3%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1"
-          ]
+            "https://ar.wikipedia.org/wiki/%D8%B1%D8%A3%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1",
+            "https://en.wikipedia.org/wiki/Ras_el-Barr"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
-            "en": "The population figures need their labels. The Arabic reference gives 8,635 for the 2006 census; the English one gives about 25,000 permanent residents and says the summer population goes over 250,000, which is the same order as its infobox figure. The town is small and the season is enormous, so both numbers can be true of different weeks.",
-            "ar": "أرقام السكان محتاجة توضيح. المرجع العربي بيدي 8635 في تعداد 2006؛ والإنجليزي بيدي حوالي 25 ألف مقيم دائم وبيقول إن سكان الصيف بيعدوا 250 ألف، وده نفس الترتيب بتاع رقم الصندوق عنده. البلد صغيرة والموسم ضخم، فالرقمين ممكن يكونوا صح في أسابيع مختلفة."
+            "en": "The population figures need their labels, and the sources do not agree on them: one counts the census population of the town, the other counts permanent residents and then a summer population many times larger. The town is small and the season is enormous, so the counts can all be true of different weeks, which is why no single figure is printed here.",
+            "ar": "أرقام السكان محتاجة توضيح، والمصادر مش متفقة عليها: واحد بيعد تعداد البلد، والتاني بيعد المقيمين الدائمين وبعدهم سكان الصيف بأضعاف. البلد صغيرة والموسم ضخم، فالأرقام كلها ممكن تكون صح في أسابيع مختلفة، وعشان كده مفيش رقم واحد مطبوع هنا."
           },
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D8%B1%D8%A3%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1",
             "https://en.wikipedia.org/wiki/Ras_el-Barr"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -23288,8 +23293,10 @@
             "ar": "المكانين المسميين هما الفنار والجربي. الفنار اتبنى على شط المتوسط عشان يرشد السفن بالليل، والمنطقة اللي حواليه اتطورت وبقت واحدة من أهم أماكن البلد؛ ومنطقة الجربي هي أرض المولد القديمة اللي البلد كبرت منها. الاتنين عامين وفي الخلا وببلاش، وده أغلب البلد دي."
           },
           "source_urls": [
-            "https://ar.wikipedia.org/wiki/%D8%B1%D8%A3%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1"
-          ]
+            "https://ar.wikipedia.org/wiki/%D8%B1%D8%A3%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1",
+            "https://en.wikipedia.org/wiki/Ras_el-Barr"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -23298,16 +23305,18 @@
           },
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D8%B1%D8%A3%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1",
-            "https://en.wikipedia.org/wiki/Ras_el-Barr"
-          ]
+            "https://en.wikipedia.org/wiki/Ras_el-Barr",
+            "https://sis.gov.eg/Story/26537"
+          ],
+          "numberSources": {}
         }
       ]
     },
     "eat": [
       {
         "text": {
-          "ar": "تقرير أكل إقليمي من سنة 2017 بيذكر محلات تنظيف وطهي السمك في منطقة السوق العمومي برأس البر. اعتبره مدخل تاريخي لمنطقة سوق بس؛ المحلات والمخزون والنظافة والمواعيد محتاجين مراجعة حالية.",
-          "en": "A 2017 regional-food feature identifies fish cleaning and cooking shops in Ras el-Barr's public-market area. Use this as a broad historical market lead only; businesses, stock, hygiene and opening hours need current checks."
+          "ar": "تقرير أكل إقليمي بيذكر محلات تنظيف وطهي السمك في منطقة السوق العمومي برأس البر. اعتبره مدخل تاريخي لمنطقة سوق بس؛ المحلات والمخزون والنظافة والمواعيد محتاجين مراجعة حالية.",
+          "en": "A regional-food feature identifies fish cleaning and cooking shops in Ras el-Barr's public-market area. Use this as a broad historical market lead only; businesses, stock, hygiene and opening hours need current checks."
         },
         "source_urls": [
           "https://www.almasryalyoum.com/news/details/1155917"
@@ -23350,7 +23359,7 @@
         "https://en.wikipedia.org/wiki/Damietta"
       ]
     },
-    "reviewedAt": "2026-12-15",
+    "reviewedAt": "2026-12-28",
     "history": {
       "en": "Ras el-Bar is a summer town on a spit of sand where the Nile meets the sea, and its history is a history of holidays: a place people walked to for a festival, then sailed to for the summer, then built shacks on and rented out, and finally laid out with numbered streets and a lighthouse. It has almost no monuments. What it has is a shape, a shore on two sides, and the habit of emptying in winter.",
       "ar": "رأس البر مصيف على لسان رملة عند التقاء النيل بالبحر، وحكايتها حكاية أجازات: مكان الناس مشيت له في موسم، وبعدين ركبوا له المراكب في الصيف، وبعدين بنوا فيه عشش وأجروها، وأخيرا اتخطمت شوارع مرقمة وفيه فنار. مفيهاش آثار تقريبا. اللي فيها شكل، وشط على ناحيتين، وعادة إنها تفضى في الشتا. والبلد كلها تتقري في يوم واحد مش أكتر. وكل حاجة فيها على مشوار مشي قصير، فمش محتاجة ترتيب كبير.",
@@ -23360,9 +23369,9 @@
         "https://sis.gov.eg/Story/26537"
       ],
       "source_urls": [
+        "https://sis.gov.eg/Story/26537",
         "https://en.wikipedia.org/wiki/Ras_el-Barr",
-        "https://ar.wikipedia.org/wiki/%D8%B1%D8%A3%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1",
-        "https://sis.gov.eg/Story/26537"
+        "https://ar.wikipedia.org/wiki/%D8%B1%D8%A3%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1"
       ],
       "items": [
         {
@@ -23376,12 +23385,14 @@
         },
         {
           "text": {
-            "en": "It started as a walk to a festival. The Arabic reference dates the town's beginning to 1823, when the sheikhs of the Sufi orders in Damietta and their followers used to walk north along the river to celebrate the mawlid of Sheikh al-Garbi in the Garbi area south of where the town now stands; traders came out to meet their ships returning from trade voyages, the settlement grew, and the festival ground became a summer place. The Garbi area is still one of the named spots in town.",
-            "ar": "بدأت مشية لمولد. المرجع العربي بيحط بداية البلد في سنة 1823، لما كان مشايخ الطرق الصوفية في دمياط وأتباعهم بيمشوا شمال مع النيل عشان يحتفلوا بمولد الشيخ الجربي في منطقة الجربي جنوب مكان البلد دلوقتي؛ والتجار كانوا بيطلعوا يستقبلوا مراكبهم الراجعة من رحلات التجارة، والعمران كبر، وأرض المولد بقت مصيف. ومنطقة الجربي لسه واحدة من الأماكن المسمية في البلد."
+            "en": "It started as a walk to a festival. The Arabic reference dates the town's beginning to the early nineteenth century, when the sheikhs of the Sufi orders in Damietta and their followers used to walk north along the river to celebrate the mawlid of Sheikh al-Garbi in the Garbi area south of where the town now stands; traders came out to meet their ships returning from trade voyages, the settlement grew, and the festival ground became a summer place. The Garbi area is still one of the named spots in town.",
+            "ar": "بدأت مشية لمولد. المرجع العربي بيحط بداية البلد في أول القرن التسعتاشر، لما كان مشايخ الطرق الصوفية في دمياط وأتباعهم بيمشوا شمال مع النيل عشان يحتفلوا بمولد الشيخ الجربي في منطقة الجربي جنوب مكان البلد دلوقتي؛ والتجار كانوا بيطلعوا يستقبلوا مراكبهم الراجعة من رحلات التجارة، والعمران كبر، وأرض المولد بقت مصيف. ومنطقة الجربي لسه واحدة من الأماكن المسمية في البلد."
           },
           "source_urls": [
-            "https://ar.wikipedia.org/wiki/%D8%B1%D8%A3%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1"
-          ]
+            "https://ar.wikipedia.org/wiki/%D8%B1%D8%A3%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1",
+            "https://en.wikipedia.org/wiki/Ras_el-Barr"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -23389,38 +23400,52 @@
             "ar": "بيوت المصيف ليها اسم خاص. اسمها العشش، والاسم جاي من اللي كانت عليه: عيلات من مدن الدلتا كانت بتطلع بمراكب شراعية في الصيف، توصل شط النيل، وتقيم أكواخ من البوص تقعد فيها فترة. الأكواخ دي بقت مباني أسمنت وبعدين فيلات، والكلمة فضلت. والمرجع العربي بيقول إنها كانت بتتأجر من أول مايو لسبتمبر لأن البحر كان بيغرقها في الشتا، وإن مصدات إسمنتية بعد كده حلت المشكلة دي."
           },
           "source_urls": [
-            "https://ar.wikipedia.org/wiki/%D8%B1%D8%A3%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1"
-          ]
+            "https://ar.wikipedia.org/wiki/%D8%B1%D8%A3%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1",
+            "https://en.wikipedia.org/wiki/Ras_el-Barr"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
-            "en": "The town was planned early and it shows. The Egyptian authorities drew the first engineering map of it in 1902, with the positions and numbers of the shacks and the markets, and lit the streets with lanterns; the Arabic reference credits that with keeping the town orderly since, without the informal building that surrounds most Egyptian resorts. It is why the streets are numbered and the grid still holds.",
-            "ar": "البلد اتخططت بدري وده باين. السلطات المصرية عملت أول خريطة هندسية ليها سنة 1902، وفيها مواقع العشش وأرقامها والأسواق، ونورت الشوارع بالفوانيس؛ والمرجع العربي بيرجع لده إن البلد فضلت منظمة من ساعتها، من غير العشوائيات اللي حوالين أغلب المصايف المصرية. وده سبب إن الشوارع مرقمة والشبكة لسه ماسكة."
+            "en": "The town was planned early and it shows. The Egyptian authorities drew the first engineering map of it, with the positions and numbers of the shacks and the markets, and lit the streets with lanterns; the Arabic reference credits that with keeping the town orderly since, without the informal building that surrounds most Egyptian resorts. It is why the streets are numbered and the grid still holds.",
+            "ar": "البلد اتخططت بدري وده باين. السلطات المصرية عملت أول خريطة هندسية ليها، وفيها مواقع العشش وأرقامها والأسواق، ونورت الشوارع بالفوانيس؛ والمرجع العربي بيرجع لده إن البلد فضلت منظمة من ساعتها، من غير العشوائيات اللي حوالين أغلب المصايف المصرية. وده سبب إن الشوارع مرقمة والشبكة لسه ماسكة."
           },
           "source_urls": [
-            "https://ar.wikipedia.org/wiki/%D8%B1%D8%A3%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1"
-          ]
+            "https://ar.wikipedia.org/wiki/%D8%B1%D8%A3%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1",
+            "https://en.wikipedia.org/wiki/Ras_el-Barr"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
-            "en": "It was a famous resort before it was an affordable one. The Arabic reference records that the town was a summer place for political and artistic figures in Egypt before and after the 1952 revolution, naming Umm Kulthum and Mohamed Abdel Wahab and a set of ministers, and that it is now known as the middle class's resort because the prices are within reach. The Grand Savoy on Nile Street, a small family hotel kept by a Greek hotelier in the early twentieth century, is the kind of place that history left behind.",
-            "ar": "كانت مصيف مشهور قبل ما تبقى مصيف في متناول الناس. المرجع العربي بيسجل إن البلد كانت مصيف لشخصيات سياسية وفنية في مصر قبل ثورة 1952 وبعدها، وبيسمي أم كلثوم ومحمد عبد الوهاب وعدد من الوزراء، وإنها دلوقتي معروفة كمصيف الطبقة الوسطى لأن أسعار الإقامة فيها في متناول الناس. وجراند سافوي في شارع النيل، فندق عائلي صغير كان بيديره صاحب فنادق يوناني في أول القرن العشرين، من النوع اللي التاريخ سابه وراه."
+            "en": "It was a famous resort before it was an affordable one. The Arabic reference records that the town was a summer place for political and artistic figures in Egypt before and after the revolution, naming Umm Kulthum and Mohamed Abdel Wahab and a set of ministers, and that it is now known as the middle class's resort because the prices are within reach. The Grand Savoy on Nile Street, a small family hotel kept by a Greek hotelier in the early twentieth century, is the kind of place that history left behind.",
+            "ar": "كانت مصيف مشهور قبل ما تبقى مصيف في متناول الناس. المرجع العربي بيسجل إن البلد كانت مصيف لشخصيات سياسية وفنية في مصر قبل الثورة وبعدها، وبيسمي أم كلثوم ومحمد عبد الوهاب وعدد من الوزراء، وإنها دلوقتي معروفة كمصيف الطبقة الوسطى لأن أسعار الإقامة فيها في متناول الناس. وجراند سافوي في شارع النيل، فندق عائلي صغير كان بيديره صاحب فنادق يوناني في أول القرن العشرين، من النوع اللي التاريخ سابه وراه."
           },
           "source_urls": [
-            "https://ar.wikipedia.org/wiki/%D8%B1%D8%A3%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1"
-          ]
+            "https://ar.wikipedia.org/wiki/%D8%B1%D8%A3%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1",
+            "https://en.wikipedia.org/wiki/Ras_el-Barr"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
-            "en": "The tip is man-made as much as natural. The Arabic reference says the Egyptian ports administration built a reinforced concrete pier 250 metres long and 2.5 metres wide to stop the shore eroding, and that this is what is now called the Lessan, the tongue; the Damietta bridge came after it, joining the two banks so cars could reach the town. So the spot where the river meets the sea, the thing everyone photographs, is a defensive structure.",
-            "ar": "الطرف مصنوع مش طبيعي بالكامل. المرجع العربي بيقول إن مصلحة الموانئ المصرية عملت رصيف من الأسمنت المسلح طوله 250 متر وعرضه مترين ونص عشان توقف تآكل الشط، وإن ده اللي بيتسمى دلوقتي اللسان؛ وكوبري دمياط اتعمل بعد كده ووصل الضفتين عشان العربيات توصل البلد. يعني المكان اللي النيل بيقابل فيه البحر، واللي كل الناس بتصوره، هو منشأ دفاعي."
+            "en": "The tip is man-made as much as natural. The Arabic reference says the Egyptian ports administration built a reinforced concrete pier out into the water to stop the shore eroding, and that this is what is now called the Lessan, the tongue; the Damietta bridge came after it, joining the two banks so cars could reach the town. So the spot where the river meets the sea, the thing everyone photographs, is a defensive structure.",
+            "ar": "الطرف مصنوع مش طبيعي بالكامل. المرجع العربي بيقول إن مصلحة الموانئ المصرية عملت رصيف من الأسمنت المسلح جوه المية عشان توقف تآكل الشط، وإن ده اللي بيتسمى دلوقتي اللسان؛ وكوبري دمياط اتعمل بعد كده ووصل الضفتين عشان العربيات توصل البلد. يعني المكان اللي النيل بيقابل فيه البحر، واللي كل الناس بتصوره، هو منشأ دفاعي."
           },
           "source_urls": [
-            "https://ar.wikipedia.org/wiki/%D8%B1%D8%A3%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1"
-          ]
+            "https://ar.wikipedia.org/wiki/%D8%B1%D8%A3%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1",
+            "https://en.wikipedia.org/wiki/Ras_el-Barr"
+          ],
+          "numberSources": {}
         }
       ]
-    }
+    },
+    "sourceLabels": {
+      "https://sis.gov.eg/Story/26537": "Egypt State Information Service, Ras el-Barr",
+      "https://ar.wikipedia.org/wiki/%D8%B1%D8%A3%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1": "Arabic reference, Ras el-Barr"
+    },
+    "sources_verified": true,
+    "numberAudit": "2026-12-28"
   },
   "amr-ibn-al-as-mosque-damietta": {
     "history": {

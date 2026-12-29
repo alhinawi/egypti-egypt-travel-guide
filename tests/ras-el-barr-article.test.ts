@@ -7,7 +7,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('Ras el-Bar history runs from the name to the pier',()=>{
   assert.equal(a.history.items.length,6);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['gizat dimyat','maqrizi','meeting of the two seas','1823','mawlid','sheikh al-garbi','ashash','feluccas','1902','lanterns','umm kulthum','mohamed abdel wahab','grand savoy','250 metres','lessan','damietta bridge'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['gizat dimyat','maqrizi','meeting of the two seas','mawlid','sheikh al-garbi','ashash','feluccas','lanterns','umm kulthum','mohamed abdel wahab','grand savoy','lessan','damietta bridge'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>350,'Arabic history lead is thin');
 });
 
@@ -16,7 +16,7 @@ test('the Ras el-Bar leads carry no years, so the items own the timeline',()=>{
 });
 
 test('the history lead does not retell the item facts',()=>{
-  assert.doesNotMatch(a.history.en,/Maqrizi|Garbi|ashash|Umm Kulthum|Savoy|Lessan|1902/i);
+  assert.doesNotMatch(a.history.en,/Maqrizi|Garbi|ashash|Umm Kulthum|Savoy|Lessan|engineering map/i);
 });
 
 test('every history and see item is bilingual and sourced to https',()=>{
@@ -40,13 +40,14 @@ test('the resort is pitched honestly as a beach town with two shores',()=>{
 
 test('the population figures carry their labels and their seasons',()=>{
   const see=itemTexts('see');
-  for(const s of['8,635','25,000','250,000','2006'])assert.ok(see.includes(s),'see copy misses '+s);
+  assert.match(see,/the sources do not agree on them/);
+  assert.doesNotMatch(see,/\d{2,3},\d{3}/,'the disputed figures should not be printed');
   assert.doesNotMatch(see,/sources disagree/i);
 });
 
 test('the Lessan is described as a built pier rather than a natural tip',()=>{
   const h=itemTexts('history');
-  assert.match(h,/reinforced concrete pier 250 metres long/);
+  assert.match(h,/reinforced concrete pier out into the water/);
   assert.match(h,/is a defensive structure/);
 });
 
@@ -84,5 +85,13 @@ test('Ras el-Bar keeps its regional nearby and its market food lead',()=>{
 });
 
 test('reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-15');
+  assert.equal(a.reviewedAt,'2026-12-28');assert.equal(a.numberAudit,'2026-12-28');
+});
+
+test('the Arabic carries every number the English carries, item by item',()=>{
+  const nums=(t:string)=>new Set((t.match(/\b\d[\d,.]*\b/g)||[]).map(x=>x.replace(/[.,]$/,'')));
+  for(const k of['history','see']){
+    assert.deepEqual([...nums(a[k].en)].sort(),[...nums(a[k].ar)].sort(),k+' lead numbers differ between languages');
+    for(const i of a[k].items)assert.deepEqual([...nums(i.text.en)].sort(),[...nums(i.text.ar)].sort(),k+' item numbers differ between languages: '+i.text.en.slice(0,60));
+  }
 });
