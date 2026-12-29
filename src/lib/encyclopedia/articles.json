@@ -32055,17 +32055,26 @@
             "ar": "الاسم مركّب من لغات. جاي من المصري القديم زاوتي، اللي بقى سيوت في القبطي ومعناه الحارس، على المدخل الشمالي للصعيد، وده بالظبط اللي كانت البلد. واليونانيين سموها ليكوبوليس، مدينة الذيب، وفي لهجة قبطية اسمها عليها، الليكوبوليتانية، وبتتسمى كمان تحت الأخميمية أو الأسيوطية. والعرب حافظوا على الاسم القديم سيوت وبعدين كتبوه أسيوط، وجغرافيي العصور الوسطى بيوصفوا المكان باللي بيصنعه: اليعقوبي بيقول إنها واحدة من أكبر مدن الصعيد وفيها سجاد قرمزي زي الأرمني، وياقوت بينقل قايمة فيها أقمشة أرمنية ومثلثة دبقي وسكر وبساتين سفرجل وأفيون. وعلي باشا مبارك، في القرن التسعتاشر، لقى بلد أغلبها طوب طيني بجوامع متينة وحمامات وست معاصر زيت زيتون وجناين جميز ونخل على النيل."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Asyut"
-          ]
+            "https://en.wikipedia.org/wiki/Asyut",
+            "https://www.britannica.com/place/Asyut-Egypt"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
-            "en": "Ancient Asyut was the capital of the thirteenth nome of Upper Egypt from about 3100 BC, on the west bank, and its two main gods were Anubis and Wepwawet, both funerary, which tells you what kind of town it was: a place that dealt with the dead. In the First Intermediate Period its rulers, Khety I, Tefibi and Khety II, backed the Herakleopolitan kings, whose southern border this nome was. The fight with the southern nomes under the Eleventh Dynasty ended with a Theban victory and Asyut's decline, and the skull of one of those rulers, Khety, is one of the objects that has survived from the period.",
-            "ar": "أسيوط القديمة كانت عاصمة الإقليم التلتاشر في الصعيد من حوالي 3100 قبل الميلاد، على الضفة الغربية، وإلهها الأساسيين أنوبيس ووبواوت، والاتنين آلهة جنائزية، وده بيقولك البلد دي كانت إيه: مكان شغله مع الموتى. وفي عصر الانتقال الأول حكامها، خيتي الأول وتفيبي وخيتي التاني، وقفوا مع ملوك هيراكليوبوليس، اللي كان الإقليم ده حدهم الجنوبي. والصراع مع الأقاليم الجنوبية تحت الأسرة الحداشر خلص بانتصار طيبة وتراجع أسيوط، وجمجمة واحد من الحكام دول، خيتي، واحدة من الحاجات اللي فضلت من الفترة دي."
+            "en": "Ancient Asyut was the capital of the thirteenth nome of Upper Egypt, on the west bank, and its two main gods were Anubis and Wepwawet, both funerary, which tells you what kind of town it was: a place that dealt with the dead. In the First Intermediate Period its rulers, Khety I, Tefibi and Khety II, backed the Herakleopolitan kings, whose southern border this nome was. The fight with the southern nomes under the Eleventh Dynasty ended with a Theban victory and Asyut's decline, and the skull of one of those rulers, Khety, is one of the objects that has survived from the period.",
+            "ar": "أسيوط القديمة كانت عاصمة الإقليم التلتاشر في الصعيد، على الضفة الغربية، وإلهها الأساسيين أنوبيس ووبواوت، والاتنين آلهة جنائزية، وده بيقولك البلد دي كانت إيه: مكان شغله مع الموتى. وفي عصر الانتقال الأول حكامها، خيتي الأول وتفيبي وخيتي التاني، وقفوا مع ملوك هيراكليوبوليس، اللي كان الإقليم ده حدهم الجنوبي. والصراع مع الأقاليم الجنوبية تحت الأسرة الحداشر خلص بانتصار طيبة وتراجع أسيوط، وجمجمة واحد من الحكام دول، خيتي، واحدة من الحاجات اللي فضلت من الفترة دي."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Asyut"
-          ]
+            "https://www.ucl.ac.uk/museums-static/digitalegypt/geo/nomeu13.html",
+            "https://en.wikipedia.org/wiki/Asyut",
+            "https://www.britannica.com/place/Asyut-Egypt"
+          ],
+          "numberSources": {},
+          "note": {
+            "en": "UCL's nome list and the English reference both put Asyut in the thirteenth nome of Upper Egypt; Britannica calls it the seventeenth. The copy follows the nome list and records the difference here rather than picking one silently.",
+            "ar": "قايمة المقاطعات في المرجع الرقمي لجامعة كوليدج لندن والمرجع الإنجليزي بيحطوا أسيوط في المقاطعة التالتة عشر في الصعيد، وبريتانيكا بتسميها السابعة عشر. النص بيمشي على قايمة المقاطعات وبيسجل الفرق هنا بدل ما يختار واحد من غير ما يقول."
+          }
         },
         {
           "text": {
@@ -32073,8 +32082,11 @@
             "ar": "في الدولة الحديثة البلد بتظهر من خلال موظفيها. تمثال كبير كتبة القصر يوني الأسيوطي، ومعاه مراته رننوتت، تاريخه من أول الأسرة التسعتاشر، وجبانة غرب المدينة الحديثة فيها مقابر من الأسرات تسعة وعشرة واتناشر وكمان مقابر رعمسيسية لسيزي وأمنحتب. وده الأثر اللي الزائر بيشوفه فعلًا: حجرات محفورة في الجبل مش معبد. والمقابر كمان سبب إن تاريخ الإقليم معروف أصلاً، لأن النقوش اللي فيها هي السجل المحلي لفترة البلد ماكانتش بلد واحدة."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Asyut"
-          ]
+            "https://www.ucl.ac.uk/museums-static/digitalegypt/mk/assiut.html",
+            "https://en.wikipedia.org/wiki/Asyut",
+            "https://www.britannica.com/place/Asyut-Egypt"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -32082,22 +32094,43 @@
             "ar": "ليكوبوليس، مدينة الذيب، كان اسم وراه حكاية. الرواية الكلاسيكية بتقول إن الحجرات الصخرية جنب البلد كان فيها مومياوات ذئاب، وده اللي فسّر الاسم اليوناني، وديودوروس الصقلي حفظ تقليد إن جيش إثيوبي غزا مصر اترد ورا إلفنتين بأسراب ذئاب. وأوزوريس كان بيتعبد هنا تحت رمز الذيب، وأسطورة بتقول إنه طلع من الظلام في شكل ذيب يساعد إيزيس وحورس ضد تيفون. وفي القرون المسيحية كان في البلد أديرة وكنائس، وأطلال ديرين لسه محفوظة جزئيًا على جبل أسيوط، وكنز بيزنطي كبير اتلقى قريب من المدينة في أول القرن العشرين، ومن أرقى الحلي اللي فضلت من العصور القديمة المتأخرة، وهو دلوقتي متفرق في متاحف في الغرب."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Asyut"
-          ]
+            "https://en.wikipedia.org/wiki/Asyut",
+            "https://www.britannica.com/place/Asyut-Egypt"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
-            "en": "Asyut was the northern end of the forty-day road, Darb al-Arba'in, which ran south through Selima and Kharga to Darfur, and the traffic was enormous: at its peak in the fourteenth century caravans of up to 12,000 camels came up it. The modern city grew on that trade and then on industry. The barrage across the Nile was built in 1902 and a hydroelectric plant was added in the 1980s; there is a university, a textile industry, pottery, inlaid woodwork and rugs, and Asyut is one of the only cities in the world that still makes silver appliqué-work shawls. A Coptic Catholic eparchy was established in 1947 with its see at the cathedral of the Mother of Divine Love, and the city is the terminus of the Ras Shukheir oil pipeline and the Cairo gas pipeline.",
-            "ar": "أسيوط كانت الطرف الشمالي لطريق الأربعين، اللي كان بيمشي جنوب عن طريق سليمة والخارجة لدارفور، والحركة كانت ضخمة: في قمتها في القرن الاربعتاشر كانت القوافل اللي بتطلع منه توصل 12 ألف جمل. والمدينة الحديثة كبرت على التجارة دي وبعدها على الصناعة. والخزان على النيل اتبنى سنة 1902 واتضاف له محطة كهرباء مائية في التمانينات؛ وفيها جامعة وصناعة نسيج وفخار وخشب مطعّم وسجاد، وأسيوط واحدة من المدن القليلة في العالم اللي لسه بتعمل شالات فضة بالتطبيق. وإيبارشية كاثوليكية قبطية اتعملت سنة 1947 كرسيها كاتدرائية أم النعم الإلهي، والمدينة آخر خط لأنبوب بترول راس شقير وخط غاز القاهرة."
+            "en": "Asyut was the northern end of the forty-day road, Darb al-Arba'in, which ran south through Selima and Kharga to Darfur, and the traffic on it was enormous. The modern city grew on that trade and then on industry. The barrage across the Nile was completed in 1902 to take water into the Ibrahimia canal, a hydroelectric plant was added later, and there is a university, a textile industry, pottery, inlaid woodwork and rugs; Asyut is one of the only cities in the world that still makes silver appliqué-work shawls. A Coptic Catholic eparchy was established in 1947 with its see at the cathedral of the Mother of Divine Love, and the city is the terminus of the Ras Shukheir oil pipeline and the Cairo gas pipeline.",
+            "ar": "أسيوط كانت آخر الطريق الشمالي لطريق الأربعين، اللي كان بينزل جنوب عن سلمى والخارجة لحد دارفور، والحركة عليه كانت ضخمة. والمدينة الحديثة كبرت على التجارة دي وبعدها على الصناعة. وقناطر أسيوط اتخلصت سنة 1902 عشان تودي المياه لترعة الإبراهيمية، ومحطة الكهرباء المائية اتضافت بعدين، وفيه جامعة وصناعة غزل ونسيج وفخار وخشب مطعم وسجاد؛ وأسيوط واحدة من المدن القليلة في العالم اللي لسه بتعمل شالات التطريز الفضي. وأبرشية كاثوليكية قبطية اتأسست سنة 1947 كرسيها كاتدرائية أم النور الإلهي، والمدينة آخر خط أنابيب بترول رأس شقير وخط غاز القاهرة."
           },
           "note": {
-            "en": "The reference page gives two different population figures for Asyut, about 490,000 in its infobox for 2024 and about 528,000 in its modern section, and it puts the Coptic share at roughly half the city without a source for that figure. This page therefore gives no number of its own: it says the city is large, that it has one of the highest Coptic concentrations in Egypt, and that the estimates in the source do not agree.",
-            "ar": "صفحة المرجع بتدي رقمين مختلفين لسكان أسيوط، حوالي 490 ألف في الجدول لسنة 2024 وحوالي 528 ألف في جزء المدينة الحديثة، وبتقول إن نصيب الأقباط حوالي نص المدينة من غير مصدر للرقم ده. فالصفحة دي مابتديش رقم من عندها: بتقول إن المدينة كبيرة، وإن فيها واحد من أعلى تركيزات الأقباط في مصر، وإن التقديرات في المصدر مش متطابقة."
+            "en": "The reference page gives two different population figures for Asyut in different places, and it puts the Coptic share at roughly half the city without a source for that figure. This page therefore gives no number of its own: it says the city is large, that it has one of the highest Coptic concentrations in Egypt, and that the estimates do not agree.",
+            "ar": "صفحة المرجع بتدي رقمين مختلفين لسكان أسيوط في مكانين، وبتقول إن نصيب الأقباط حوالي نص المدينة من غير مصدر للرقم ده. فالصفحة دي مابتديش رقم من عندها: بتقول إن المدينة كبيرة، وإن فيها واحد من أعلى تركيزات الأقباط في مصر، وإن التقديرات مش متفقة."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Asyut"
-          ]
+            "https://www.emerald.com/books/edited-volume/11327/chapter-abstract/81151192/Assiut-Barrage-to-rehabilitate-or-to-rebuild",
+            "https://www.catholic-hierarchy.org/diocese/dasst.html",
+            "https://en.wikipedia.org/wiki/Asyut",
+            "https://www.britannica.com/place/Asyut-Egypt"
+          ],
+          "numberSources": {
+            "1902": [
+              "https://www.emerald.com/books/edited-volume/11327/chapter-abstract/81151192/Assiut-Barrage-to-rehabilitate-or-to-rebuild",
+              "https://en.wikipedia.org/wiki/Asyut"
+            ],
+            "1947": [
+              "https://www.catholic-hierarchy.org/diocese/dasst.html",
+              "https://en.wikipedia.org/wiki/Asyut"
+            ]
+          }
         }
+      ],
+      "source_urls": [
+        "https://www.britannica.com/place/Asyut-Egypt",
+        "https://www.ucl.ac.uk/museums-static/digitalegypt/geo/nomeu13.html",
+        "https://press.uni-mainz.de/the-necropolis-of-asyut-as-an-important-element-of-egypts-cultural-memory/",
+        "https://en.wikipedia.org/wiki/Asyut"
       ]
     },
     "see": {
@@ -32113,8 +32146,11 @@
             "ar": "جبانة الضفة الغربية هي الموقع الأثري الأساسي: مقابر محفورة في الصخر من الأسرات تسعة وعشرة واتناشر ومقابر رعمسيسية لسيزي وأمنحتب، في الجبل اللي بيقابل المدينة على الناحية التانية من النهر. دي طلعة ومشوار مش متحف، ومفيش ضل يُذكر، فاطلع بدري وخد مية واتوقع غفير مش شباك تذاكر. واسأل الناس هناك عن حالة الموقع الحالية قبل ما تعدي، لأن المقابر المحفورة في الصخر بالظبط نوع المكان اللي بيتقفل للترميم من غير إعلان."
           },
           "source_urls": [
+            "https://www.ucl.ac.uk/museums-static/digitalegypt/geo/nomeu13.html",
+            "https://www.ucl.ac.uk/museums-static/digitalegypt/mk/assiut.html",
             "https://en.wikipedia.org/wiki/Asyut"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -32122,17 +32158,36 @@
             "ar": "على جبل أسيوط أطلال ديرين محفوظة جزئيًا، والمدينة اللي تحت فيها الكنايس اللي بتمشي مع أكبر تجمع أقباط في أي مدينة مصرية كبيرة، ومنها كاتدرائية أم النعم الإلهي، اللي هي كرسي إيبارشية كاثوليكية قبطية اتعملت سنة 1947. دي مشهد ديني حي مش مشهد تراثي: الناس بتصلي، فالبس اللي يناسب، وما تدخلش قداس بكاميرا، وخد العرف المحلي في الجزمة وتغطية الراس زي ما تلاقيه."
           },
           "source_urls": [
+            "https://www.catholic-hierarchy.org/diocese/dasst.html",
             "https://en.wikipedia.org/wiki/Asyut"
-          ]
+          ],
+          "numberSources": {
+            "1947": [
+              "https://www.catholic-hierarchy.org/diocese/dasst.html",
+              "https://en.wikipedia.org/wiki/Asyut"
+            ]
+          }
         },
         {
           "text": {
-            "en": "The city's modern face is on the river: the barrage built in 1902 with its hydroelectric plant added in the 1980s, the corniche, and the university, one of the largest in Egypt. In town, the Alexan Pasha Palace and the Taggart Library are the two buildings people point at, and the statue known as the Mother of the Champion is the local landmark on the square. None of it is ancient, and all of it is the actual city, which is more interesting than a reconstruction would be.",
-            "ar": "وش المدينة الحديث على النهر: الخزان اللي اتبنى سنة 1902 ومعاه محطة كهرباء مائية اتضافت في التمانينات، والكورنيش، والجامعة اللي واحدة من أكبر جامعات مصر. وفي البلد، قصر ألكسان باشا ومكتبة تاجرت هما المبنيين اللي الناس بتشاور عليهم، والتمثال المعروف بأم البطل هو علامة المكان في الميدان. مفيش حاجة من دي قديمة، وكلها المدينة الفعلية، ودي أمتع من أي إعادة بناء."
+            "en": "The city's modern face is on the river: the barrage completed in 1902, with a hydroelectric plant added later, the corniche, and the university, one of the largest in Egypt. In town, the Alexan Pasha Palace and the Taggart Library are the two buildings people point at, and the statue known as the Mother of the Champion is the local landmark on the square. None of it is ancient, and all of it is the actual city, which is more interesting than a reconstruction would be.",
+            "ar": "وش المدينة الحديث على النهر: الخزان اللي اتخلص سنة 1902 ومحطة الكهرباء المائية اللي اتضافت بعد كده، والكورنيش، والجامعة اللي واحدة من أكبر جامعات مصر. وفي البلد، قصر ألكسان باشا ومكتبة تاجرت هما المبنيين اللي الناس بتشاور عليهم، والتمثال المعروف بأم البطل هو علامة المكان في الميدان. مفيش حاجة من دي قديمة، وكلها المدينة الفعلية، ودي أمتع من أي إعادة بناء."
           },
           "source_urls": [
+            "https://www.emerald.com/books/edited-volume/11327/chapter-abstract/81151192/Assiut-Barrage-to-rehabilitate-or-to-rebuild",
+            "https://www.catholic-hierarchy.org/diocese/dasst.html",
             "https://en.wikipedia.org/wiki/Asyut"
-          ]
+          ],
+          "numberSources": {
+            "1902": [
+              "https://www.emerald.com/books/edited-volume/11327/chapter-abstract/81151192/Assiut-Barrage-to-rehabilitate-or-to-rebuild",
+              "https://en.wikipedia.org/wiki/Asyut"
+            ],
+            "1947": [
+              "https://www.catholic-hierarchy.org/diocese/dasst.html",
+              "https://en.wikipedia.org/wiki/Asyut"
+            ]
+          }
         },
         {
           "text": {
@@ -32141,17 +32196,53 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Asyut"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
-            "en": "The practical thing about Asyut is the climate, not the distance. It is the driest city in Egypt, with no measurable rain in an average month, and it sits between two mountain ranges about 600 metres high, which gives it a continental swing: the record high is 51 degrees and winter nights can drop below freezing with frost. Days and nights differ by around 16 degrees, which is the widest in the country, so a coat for the evening is not a joke in December. It is on the main Cairo to Aswan rail and road line; check current timings rather than trusting an old timetable.",
-            "ar": "الحاجة العملية في أسيوط هي الجو مش المسافة. هي أجف مدينة في مصر، مفيش فيها مطر يُقاس في الشهر المتوسط، وهي واقفة بين سلسلتين جبل بارتفاع حوالي 600 متر، وده بيديها تقلب قاري: أعلى درجة مسجلة 51، وليالي الشتا تنزل تحت الصفر بصقيع. والفرق بين النهار والليل حوالي 16 درجة، وهو الأوسع في البلد، فجاكتة لليل مش هزار في ديسمبر. وهي على خط القاهرة أسوان بالقطر والطريق؛ اتأكد من المواعيد الحالية بدل ما تثق في جدول قديم."
+            "en": "The practical thing about Asyut is the climate, not the distance. Rain almost never falls here, and the city sits between two desert ranges, which gives it a continental swing: hot days, cold winter nights with frost, and a difference between day and night that is among the widest in the country. A coat for the evening is not a joke in December. It is on the main Cairo to Aswan rail and road line; check current timings rather than trusting an old timetable.",
+            "ar": "الحاجة العملية في أسيوط هي الجو مش المسافة. المطر تقريبًا مش بينزل هنا، والمدينة بين سلسلتين صحراويتين، وده اللي بيديها فرق كبير: نهار حر وليل شتا بارد فيه صقيع، والفرق بين النهار والليل من أوسع الفروق في البلد. فمعطف لليل مش هزار في ديسمبر. والمدينة على خط القاهرة أسوان للسكة والطريق؛ راجع المواعيد الحالية مش جدول قديم."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Asyut"
-          ]
+            "https://en.wikipedia.org/wiki/Asyut",
+            "https://www.britannica.com/place/Asyut-Egypt"
+          ],
+          "numberSources": {}
+        },
+        {
+          "text": {
+            "en": "The necropolis is still producing. In 2024 the Egyptian-German mission working in the tomb of Jifai-Hapi, governor of Asyut under Senusret I, found the burial chamber of his daughter Edi: two painted wooden coffins, canopic jars and wooden statues. The preliminary study suggested she died before forty and had a congenital defect in one foot.",
+            "ar": "الجبانة لسه بتطلع. في 2024 البعثة المصرية الألمانية اللي شغالة في مقبرة جيفاي-حابي، حاكم أسيوط في عهد سنوسرت الأول، لقيت حجرة دفن بنته إدي: تابوتين خشب مدهونين وجرار كانوبي وتماثيل خشب. والدراسة الأولية رجّحت إنها ماتت قبل الأربعين وكان عندها عيب خلقي في القدم."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/news/a-joint-egyptian-german-archaeological-mission-has-uncovered-the-burial-chamber-of-a-woman-named-edi-the-daughter-of-jifai-hapi",
+            "https://www.smithsonianmag.com/smart-news/archaeologists-discover-intricately-decorated-coffins-belonging-to-the-only-daughter-of-an-ancient-egyptian-governor-180985217/",
+            "https://press.uni-mainz.de/the-necropolis-of-asyut-as-an-important-element-of-egypts-cultural-memory/"
+          ],
+          "numberSources": {
+            "2024": [
+              "https://egymonuments.gov.eg/en/news/a-joint-egyptian-german-archaeological-mission-has-uncovered-the-burial-chamber-of-a-woman-named-edi-the-daughter-of-jifai-hapi",
+              "https://www.smithsonianmag.com/smart-news/archaeologists-discover-intricately-decorated-coffins-belonging-to-the-only-daughter-of-an-ancient-egyptian-governor-180985217/"
+            ]
+          }
+        },
+        {
+          "text": {
+            "en": "Gebel Asyut al-gharbi, the cliff the tombs are cut into, has been studied by a joint German-Egyptian project since a first survey by Jochem Kahl and Mahmoud El-Khadragy, funded by the German Research Foundation and run with Mainz, the Free University of Berlin and Sohag University. The work catalogued royal tombs, shaft complexes, ceiling paintings and inscriptions, which is why the necropolis now reads as a record of a whole region rather than a set of tombs.",
+            "ar": "جبل أسيوط الغربي، الجبل اللي المقابر محفورة فيه، بيدرسه مشروع ألماني مصري من أول مسح عمله يواكيم كال ومحمود الخضرجي، وبيموله صندوق البحث العلمي الألماني وبيشتغل مع ماينز وجامعة برلين الحرة وجامعة سوهاج. والشغل فهرس مقابر ملكية ومجموعات آبار ونقوش وأسقف مدهونة، وعشان كده الجبانة بقت بتتقري كسجل لإقليم كامل مش كمجموعة مقابر."
+          },
+          "source_urls": [
+            "https://www.geschkult.fu-berlin.de/en/e/theasyutproject/Research/Necropolis/index.html",
+            "https://press.uni-mainz.de/the-necropolis-of-asyut-as-an-important-element-of-egypts-cultural-memory/"
+          ],
+          "numberSources": {}
         }
+      ],
+      "source_urls": [
+        "https://www.britannica.com/place/Asyut-Egypt",
+        "https://www.ucl.ac.uk/museums-static/digitalegypt/geo/nomeu13.html",
+        "https://en.wikipedia.org/wiki/Asyut"
       ]
     },
     "nearby": {
@@ -32188,7 +32279,7 @@
         "https://en.wikipedia.org/wiki/Asyut"
       ]
     },
-    "reviewedAt": "2026-12-12",
+    "reviewedAt": "2026-12-28",
     "eat": [
       {
         "name": {
@@ -32239,7 +32330,20 @@
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
-    }
+    },
+    "sourceLabels": {
+      "https://www.britannica.com/place/Asyut-Egypt": "Encyclopaedia Britannica, Asyut",
+      "https://www.geschkult.fu-berlin.de/en/e/theasyutproject/Research/Necropolis/index.html": "Freie Universitat Berlin, The Asyut Project, the necropolis of Asyut",
+      "https://www.ucl.ac.uk/museums-static/digitalegypt/geo/nomeu13.html": "UCL Digital Egypt for Universities, Upper Egyptian nome 13",
+      "https://www.ucl.ac.uk/museums-static/digitalegypt/mk/assiut.html": "UCL Digital Egypt for Universities, Assiut, tomb of Mesehti",
+      "https://egymonuments.gov.eg/en/news/a-joint-egyptian-german-archaeological-mission-has-uncovered-the-burial-chamber-of-a-woman-named-edi-the-daughter-of-jifai-hapi": "Ministry of Tourism and Antiquities, the burial chamber of Edi",
+      "https://www.smithsonianmag.com/smart-news/archaeologists-discover-intricately-decorated-coffins-belonging-to-the-only-daughter-of-an-ancient-egyptian-governor-180985217/": "Smithsonian Magazine, coffins of the governor's daughter at Asyut",
+      "https://press.uni-mainz.de/the-necropolis-of-asyut-as-an-important-element-of-egypts-cultural-memory/": "Johannes Gutenberg University Mainz, the necropolis of Asyut",
+      "https://www.catholic-hierarchy.org/diocese/dasst.html": "Catholic-Hierarchy, Eparchy of Assiut (Lycopolis)",
+      "https://www.emerald.com/books/edited-volume/11327/chapter-abstract/81151192/Assiut-Barrage-to-rehabilitate-or-to-rebuild": "British Dam Society conference paper, Assiut Barrage"
+    },
+    "sources_verified": true,
+    "numberAudit": "2026-12-28"
   },
   "deir-el-muharraq": {
     "see": {
