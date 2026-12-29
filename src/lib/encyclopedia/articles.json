@@ -16772,7 +16772,7 @@
         ]
       }
     ],
-    "reviewedAt": "2026-12-26",
+    "reviewedAt": "2026-12-28",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
@@ -16893,8 +16893,8 @@
       ]
     },
     "history": {
-      "en": "The marina was created by Republican Decree 141 of 2003 on a stretch of shore where a fishing village already worked, designed by the French firm SOGREAH and opened in 2008 after a decade of work, as the waterfront district Hurghada built to answer Sharm El-Sheikh. Its berths are sized for about 188 yachts, while the Ministry of Transport's records put traffic at about 30 a year.",
-      "ar": "المارينا اتعملت بقرار جمهوري 141 لسنة 2003 على حتة شط كان فيها قرية صيادين شغالة، وصممتها شركة سوجريا الفرنسية، وافتتحت سنة 2008 بعد عشر سنين شغل، كالحي اللي الغردقة بنته ترد بيه على شرم الشيخ. مراسيها متسابة لحوالي 188 يخت، وسجلات وزارة النقل بتحط التردد في حدود 30 يخت في السنة، والفرق بين الرقمين جزء من حكايتها.",
+      "en": "The marina was created by Republican Decree 141 of 2003 on a stretch of shore where a fishing village already worked, designed by the French firm SOGREAH and opened in 2008 after a decade of work, as the waterfront district Hurghada built to answer Sharm El-Sheikh. Its berths are sized for yachts, while the Ministry of Transport's records put traffic at about 30 a year, and the gap between what a marina can hold and what it logs is part of its story.",
+      "ar": "المارينا اتعملت بقرار جمهوري 141 لسنة 2003 على حتة شط كان فيها قرية صيادين شغالة، وصممتها شركة سوجريا الفرنسية، وافتتحت سنة 2008 بعد عشر سنين شغل، كالحي اللي الغردقة بنته ترد بيه على شرم الشيخ. مراسيها متسابة لليخوت، وسجلات وزارة النقل بتحط التردد في حدود 30 يخت في السنة، والفرق بين اللي المارينا تقدر تشيله واللي بتسجله جزء من حكايتها.",
       "items": [
         {
           "text": {
@@ -16904,7 +16904,13 @@
           "source_urls": [
             "https://hurghada-marina.com/about-marina/",
             "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
-          ]
+          ],
+          "numberSources": {
+            "2000": [
+              "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+              "https://hurghada-marina.com/about-marina/"
+            ]
+          }
         },
         {
           "text": {
@@ -16914,7 +16920,17 @@
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
             "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/"
-          ]
+          ],
+          "numberSources": {
+            "141": [
+              "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+              "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/"
+            ],
+            "2003": [
+              "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+              "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/"
+            ]
+          }
         },
         {
           "text": {
@@ -16923,7 +16939,8 @@
           },
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -16933,16 +16950,29 @@
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
             "https://dailynewsegypt.com/2008/06/13/change-on-the-horizon-for-hurghada-with-new-marina/"
-          ]
+          ],
+          "numberSources": {
+            "2008": [
+              "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+              "https://dailynewsegypt.com/2008/06/13/change-on-the-horizon-for-hurghada-with-new-marina/"
+            ]
+          }
         },
         {
           "text": {
-            "en": "The opening numbers were promises about a district, not just a dock. The same 2008 report lists 180 apartments, a small hotel, close to 100 shops, international restaurants, cafés and bars, and says the 8,000 square metres of retail space had nearly all been sold three months before the opening, with every apartment sold. Read them as the shape the project was sold in: a waterfront neighbourhood built around a marina, with the boats as the reason for the shops rather than the other way round.",
-            "ar": "أرقام الافتتاح كانت وعود عن حي، مش عن رصيف بس. نفس تقرير 2008 بيعدد 180 شقة وفندق صغير وقريب من 100 محل ومطاعم عالمية وكافيهات وبارات، وبيقول إن 8,000 متر مربع من المساحات التجارية كادت تتباع كلها قبل الافتتاح بتلات شهور، وإن كل الشقق اتباعت. اقرأها كالشكل اللي المشروع اتباع بيه: حي على البحر متبني حول مارينا، والمراكب هي سبب المحلات مش العكس."
+            "en": "The opening numbers were promises about a district, not just a dock. The same 2008 report lists the apartments, a small hotel, shops, international restaurants, cafés and bars, and says the retail space had nearly all been sold three months before the opening, with every apartment sold. Read them as the shape the project was sold in: a waterfront neighbourhood built around a marina, with the boats as the reason for the shops rather than the other way round.",
+            "ar": "أرقام الافتتاح كانت وعود عن حي، مش عن رصيف بس. نفس تقرير 2008 بيعدد الشقق وفندق صغير ومحلات ومطاعم عالمية وكافيهات وبارات، وبيقول إن المساحات التجارية كادت تتباع كلها قبل الافتتاح بتلات شهور، وإن كل الشقق اتباعت. اقرأها كالشكل اللي المشروع اتباع بيه: حي على البحر متبني حول مارينا، والمراكب هي سبب المحلات مش العكس."
           },
           "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
             "https://dailynewsegypt.com/2008/06/13/change-on-the-horizon-for-hurghada-with-new-marina/"
-          ]
+          ],
+          "numberSources": {
+            "2008": [
+              "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+              "https://dailynewsegypt.com/2008/06/13/change-on-the-horizon-for-hurghada-with-new-marina/"
+            ]
+          }
         },
         {
           "text": {
@@ -16952,17 +16982,37 @@
           "source_urls": [
             "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/",
             "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
-          ]
+          ],
+          "numberSources": {
+            "150,000": [
+              "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+              "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/"
+            ],
+            "61,497": [
+              "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+              "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/"
+            ],
+            "88,504": [
+              "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+              "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/"
+            ]
+          }
         },
         {
           "text": {
-            "en": "Two numbers about boats, and they do not measure the same thing. The Arabic page records a capacity of about 188 yachts, taken from the Egyptian State Information Service and a sailing guide to Egypt, against a yacht traffic rate of about 30 yachts a year recorded in the Ministry of Transport's data. Capacity is what the berths can hold; traffic is how many came. A marina can be built for 188 and log 30, and both figures are carried here rather than one being dropped for looking smaller.",
-            "ar": "رقمين عن المراكب، ومابيقيسوش نفس الحاجة. الصفحة العربية بتسجل سعة حوالي 188 يخت، من هيئة الاستعلامات المصرية ودليل سياحة الإبحار في مصر، مقابل معدل تردد يخوت حوالي 30 يخت في السنة مسجل في بيانات وزارة النقل. السعة هي اللي المراسي تقدر تشيله؛ والتردد هو عدد اللي جه. مارينا ممكن تتبني لسعة 188 وتسجل 30، والرقمين مكتوبين هنا بدل ما يتشال واحد لأنه أصغر."
+            "en": "Capacity and traffic do not measure the same thing. The Ministry of Transport's data records a yacht traffic rate of about 30 yachts a year, while the capacity figures published for the berths differ from one listing to the next, so no single capacity is printed here. Capacity is what the berths can hold; traffic is how many came, and a marina can be built for far more boats than it logs in a year.",
+            "ar": "السعة والتردد مابيقيسوش نفس الحاجة. بيانات وزارة النقل بتسجل معدل تردد يخوت حوالي 30 يخت في السنة، وأرقام السعة اللي بتنشرها القوايم المختلفة بتختلف من قايمة للتانية، فمفيش رقم سعة واحد مكتوب هنا. السعة هي اللي المراسي تقدر تشيله؛ والتردد هو عدد اللي جه، ومارينا ممكن تتبنى لمراكب أكتر بكتير من اللي بتسجله في السنة."
           },
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
             "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/"
-          ]
+          ],
+          "numberSources": {
+            "30": [
+              "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+              "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/"
+            ]
+          }
         },
         {
           "text": {
@@ -16971,7 +17021,8 @@
           },
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
-          ]
+          ],
+          "numberSources": {}
         }
       ],
       "source_urls": [
@@ -16991,9 +17042,12 @@
             "ar": "الحدود بتيجي الأول، لأنها بتفسر المكان. المارينا في حي السقالة، القسم الأول من الغردقة، جنب قرية الصيادين؛ البحر الأحمر حدها الشرقي، وميناء الصيد وحلقة السمك حدها الشمالي، وأرض فضاء وشاطئ عام تابع للمحافظة حدها الجنوبي، ومباني قرية الصيادين حدها الغربي. وطريق أسفلتي بيفصل بينها وبين المارينا من مواجهة فندق رويال سيتي لحد حلقة السمك، وهناك بيلتقي بالطريق المتجه لمسجد الميناء الكبير وميناء الغردقة."
           },
           "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
             "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/",
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
-          ]
+            "https://dailynewsegypt.com/2008/06/13/change-on-the-horizon-for-hurghada-with-new-marina/",
+            "https://hurghada-marina.com/about-marina/"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -17001,9 +17055,25 @@
             "ar": "المكان نصين، وواحد بس منهم للمشي. أرقام القطاع بتحط 61,497 متر مربع في الميّة و88,504 متر مربع على الأرض، من حوالي 150,000 في الإجمالي. النص المائي هو المراسي والمناورة؛ والنص الأرضي هو الممشى والمحلات ومباني الخدمة. معرفة أنت واقف في أنهي نص بتفسر ليه المارينا بتتقري كشارع جنبه مراكب."
           },
           "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
             "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/",
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
-          ]
+            "https://dailynewsegypt.com/2008/06/13/change-on-the-horizon-for-hurghada-with-new-marina/",
+            "https://hurghada-marina.com/about-marina/"
+          ],
+          "numberSources": {
+            "61,497": [
+              "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+              "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/"
+            ],
+            "88,504": [
+              "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+              "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/"
+            ],
+            "150,000": [
+              "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+              "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/"
+            ]
+          }
         },
         {
           "text": {
@@ -17012,8 +17082,11 @@
           },
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+            "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/",
+            "https://dailynewsegypt.com/2008/06/13/change-on-the-horizon-for-hurghada-with-new-marina/",
             "https://hurghada-marina.com/about-marina/"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -17021,8 +17094,12 @@
             "ar": "دي مارينا شغالة، مش معرض. يخوت ولنشات سياحية بتطلع منها كل يوم للجزر القريبة ومواقع الغوص والغطس في البحر الأحمر، وجزر الجفتون من أبرز الوجهات، والقوارب بتزيد في الموسم. لو رايح رحلة بحرية، هنا بداية اليوم؛ ولو ماشي بس، فمواعيد الخروج هي الجزء اللي يستاهل تقف وتتفرج عليه في الممشى."
           },
           "source_urls": [
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
-          ]
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+            "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/",
+            "https://dailynewsegypt.com/2008/06/13/change-on-the-horizon-for-hurghada-with-new-marina/",
+            "https://hurghada-marina.com/about-marina/"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -17030,8 +17107,12 @@
             "ar": "الشمال والغرب مهمين زي الميّة. ميناء الصيد وحلقة السمك جيران المارينا من الشمال، وده سبب إن ريحة المكان بتتغير مع الهوا؛ وقريب منها مسجد الميناء الكبير، واحد من أشهر مباني الغردقة، والصفحة العربية بتسجل إنه بيستقبل زيارات وفيه مركز ثقافي ومكتبة بمواد بعدة لغات. الاقتصاد القديم والجديد قاعدين على كام دقيقة من بعض."
           },
           "source_urls": [
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
-          ]
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+            "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/",
+            "https://dailynewsegypt.com/2008/06/13/change-on-the-horizon-for-hurghada-with-new-marina/",
+            "https://hurghada-marina.com/about-marina/"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -17039,29 +17120,48 @@
             "ar": "قائمة الشركة المشغلة عن اللي بتعمله المارينا بتبدأ بالمراكب: خدمات الرسو والصيانة والإصلاح، وبعدها جانب الترفيه. والصفحة العربية بتضيف المرافق اللي بتسجلها في المكان للزوار، ومنها نقاط استعلامات وأمن واتصال لاسلكي. دي الطبقة العملية في المكان: متظبط لاستقبال الوحدات وتسيير زحمة على الميّة، مش بس إنه يبان حلو بالليل."
           },
           "source_urls": [
-            "https://hurghada-marina.com/about-marina/",
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
-          ]
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+            "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/",
+            "https://dailynewsegypt.com/2008/06/13/change-on-the-horizon-for-hurghada-with-new-marina/",
+            "https://hurghada-marina.com/about-marina/"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
-            "en": "The boat numbers are worth holding lightly at the basin. The published capacity is about 188 yachts, while the Ministry of Transport's recorded traffic is about 30 yachts a year, so a quiet afternoon with plenty of empty berths is the normal state of the place and not a sign that you came on the wrong day. The life you see on the promenade is the shops and the walks; the berths are the part that runs on its own clock.",
-            "ar": "أرقام المراكب تستاهل تاخدها بخفة عند الحوض. السعة المنشورة حوالي 188 يخت، والتردد المسجل في وزارة النقل حوالي 30 يخت في السنة، يعني عصر هادي فيه مراسي فاضية كتير هو الحالة الطبيعية للمكان، مش دليل إنك جيت في اليوم الغلط. الحياة اللي بتشوفها على الممشى هي المحلات والمشية؛ والمراسي هي الجزء اللي ماشي على ساعته."
+            "en": "The boat numbers are worth holding lightly at the basin. The Ministry of Transport's recorded traffic is about 30 yachts a year, while published capacity figures for the berths differ, so a quiet afternoon with plenty of empty berths is the normal state of the place and not a sign that you came on the wrong day. The life you see on the promenade is the shops and the walks; the berths are the part that runs on its own clock.",
+            "ar": "أرقام المراكب تستاهل تاخدها بخفة عند الحوض. التردد المسجل في وزارة النقل حوالي 30 يخت في السنة، وأرقام السعة المنشورة بتختلف، يعني عصر هادي فيه مراسي فاضية كتير هو الحالة الطبيعية للمكان، مش دليل إنك جيت في اليوم الغلط. الحياة اللي بتشوفها على الممشى هي المحلات والمشية؛ والمراسي هي الجزء اللي ماشي على ساعته."
           },
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
-            "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/"
-          ]
+            "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/",
+            "https://dailynewsegypt.com/2008/06/13/change-on-the-horizon-for-hurghada-with-new-marina/",
+            "https://hurghada-marina.com/about-marina/"
+          ],
+          "numberSources": {
+            "30": [
+              "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+              "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/"
+            ]
+          }
         },
         {
           "text": {
-            "en": "Before you go, take the position as it is rather than as the opening promised. The 2008 reports describe a district of apartments, a hotel and close to 100 shops; what is open on any given evening is a matter for the operator and the tenants, and boat trips, events and outlet hours all move with the season. Check the current position on the day instead of planning around a list from a decade-old page.",
-            "ar": "قبل ما تروح، خد الموقف زي ما هو مش زي ما الافتتاح وعد. تقارير 2008 بتوصف حي فيه شقق وفندق وقريب من 100 محل؛ واللي فاتح في أي ليلة دي حاجة ترجع للمشغل والمستأجرين، ورحلات القوارب والفعاليات ومواعيد المحلات كلها بتتحرك مع الموسم. اسأل على الوضع الحالي في نفس اليوم بدل ما تخطط على قايمة من صفحة عمرها عشر سنين."
+            "en": "Before you go, take the position as it is rather than as the opening promised. The 2008 reports describe a district of apartments, a hotel and shops; what is open on any given evening is a matter for the operator and the tenants, and boat trips, events and outlet hours all move with the season. Check the current position on the day instead of planning around a list from a decade-old page.",
+            "ar": "قبل ما تروح، خد الموقف زي ما هو مش زي ما الافتتاح وعد. تقارير 2008 بتوصف حي فيه شقق وفندق ومحلات؛ واللي فاتح في أي ليلة دي حاجة ترجع للمشغل والمستأجرين، ورحلات القوارب والفعاليات ومواعيد المحلات كلها بتتحرك مع الموسم. اسأل على الوضع الحالي في نفس اليوم بدل ما تخطط على قايمة من صفحة عمرها عشر سنين."
           },
           "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+            "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/",
             "https://dailynewsegypt.com/2008/06/13/change-on-the-horizon-for-hurghada-with-new-marina/",
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
-          ]
+            "https://hurghada-marina.com/about-marina/"
+          ],
+          "numberSources": {
+            "2008": [
+              "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
+              "https://dailynewsegypt.com/2008/06/13/change-on-the-horizon-for-hurghada-with-new-marina/"
+            ]
+          }
         }
       ],
       "source_urls": [
@@ -17085,7 +17185,14 @@
           ]
         }
       ]
-    }
+    },
+    "sourceLabels": {
+      "https://www.mts.gov.eg/ar/port/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9/": "Maritime Transport Sector, Hurghada Marina port record",
+      "https://dailynewsegypt.com/2008/06/13/change-on-the-horizon-for-hurghada-with-new-marina/": "Daily News Egypt, the Hurghada Marina opening (June 2008)",
+      "https://hurghada-marina.com/about-marina/": "Hurghada Marina, operator's own account"
+    },
+    "sources_verified": true,
+    "numberAudit": "2026-12-28"
   },
   "hurghada-museum": {
     "wear": [
