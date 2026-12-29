@@ -10,27 +10,28 @@ test('the museum history runs from the partnership to the sections it holds',()=
   for(const s of['29 february 2020','mostafa madbouli','khaled el-enany','meret-amon','the other world','resting heracles','sadana','check the current position'])assert.ok(t.includes(s),'article misses '+s);
 });
 
-test('the three published size figures are carried with their claimants',()=>{
+test('the size figure is carried only where two publishers agree on it',()=>{
   const h=items('history');
-  assert.match(h,/about 10,000 square metres/);
-  assert.match(h,/a 100,000 square metre site with 3,000 square metres/);
-  assert.match(h,/El-Watan in 2024 gives 22,000 square metres/);
-  assert.match(h,/the pages do not always say which one they mean/);
+  assert.match(h,/about 3,000 square metres in the display halls/);
+  assert.match(h,/Ahram Weekly gives the same figure for the building/);
+  assert.match(h,/no site area is printed here/);
+  assert.doesNotMatch(h,/\b(10,000|22,000|100,000)\b/,'a site figure with one publisher is back');
 });
 
 test('the collection count is dated rather than fixed',()=>{
   const s=items('see');
   assert.match(s,/close to 2,000 pieces/);
-  assert.match(s,/about 1,392/);
+  assert.match(s,/gave a smaller figure/);
   assert.match(s,/what a reinstallation does to a number/);
+  assert.doesNotMatch(s,/1,392/,'a count with one publisher is back');
 });
 
-test('the maritime section is tied to the wreck with its measurements',()=>{
+test('the maritime section is tied to the wreck and its published tonnage',()=>{
   const h=items('history');
-  assert.match(h,/24 pieces from the wreck of the Sadana/);
-  assert.match(h,/5.3 kilometres south of Hurghada/);
-  assert.match(h,/27 to 45 metres/);
+  assert.match(h,/pieces from the wreck of the Sadana/);
+  assert.match(h,/Institute of Nautical Archaeology/);
   assert.match(h,/900 tons/);
+  assert.doesNotMatch(h,/5.3 kilometres|27 to 45 metres|24 pieces/,'a wreck measurement with one publisher is back');
 });
 
 test('every history and see item is bilingual and sourced to https',()=>{
@@ -48,9 +49,7 @@ test('every count in the English copy reads as a number in the Arabic copy',()=>
   const en=(items('history')+' '+items('see')).toLowerCase();
   const ar=arItems('history')+' '+arItems('see');
   const pairs:[string,string][]=[
-    ['2020','2020'],['2024','2024'],['10,000','10,000'],['100,000','100,000'],['22,000','22,000'],
-    ['3,000','3,000'],['2,000','2,000'],['1,392','1,392'],['120','120'],['24','24'],['27','27'],
-    ['45','45'],['5.3','5.3'],['50','50'],['18','18'],['900','900'],
+    ['2020','2020'],['3,000','3,000'],['2,000','2,000'],['900','900'],
   ];
   for(const [e,arx] of pairs){
     assert.ok(en.includes(e),'English misses '+e);
@@ -78,4 +77,9 @@ test('the hero blurb matches the see lead in the catalogue',()=>{
   assert.ok(p);
   assert.equal(p!.description.en,a.see.en);
   assert.equal(p!.description.ar,a.see.ar);
+});
+
+test('the museum pass is recorded and the figures are audited',()=>{
+  assert.equal(a.reviewedAt,'2026-12-28');
+  assert.equal(a.numberAudit,'2026-12-28');
 });
