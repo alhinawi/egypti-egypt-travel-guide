@@ -35826,12 +35826,14 @@
       "items": [
         {
           "text": {
-            "en": "The town began as a small fishing settlement that was important enough to carry a temple under Ramesses II, around 1200 BC, and it prospered as the port for the oracle of Amun at Siwa, which was at its height in the eighth century BC. After Alexander's conquest it was known as Ammonia, and under the Ptolemies and the Romans as Paraetonium. In that period it was a major transit port for Egyptian grain going to Rome, and Ovid writes that its patron goddess in his day was Isis. The ruins of the temple of the king are still listed among the town's sights.",
-            "ar": "البلد بدأت قرية صيد صغيرة، لكنها كانت مهمة كفاية إنه يبقى فيها معبد في عهد رمسيس التاني، حوالي 1200 قبل الميلاد، واتزدهرت كمان كمينا لوحي أمون في سيوة، اللي كان في أوجه في القرن التامن قبل الميلاد. وبعد فتح الإسكندر بقى اسمها أمونيا، وأيام البطالمة والرومان بارايتونيوم. وفي الفترة دي كانت مينا عبور أساسية لقحط مصر اللي رايح روما، وأوفيد بيكتب إن إلهتها الحامية في وقته كانت إيزيس. وأطلال معبد الملك لسه مذكورة في معالم البلد."
+            "en": "The town began as a small fishing settlement that was important enough to carry a temple under Ramesses II, and it prospered as the port for the oracle of Amun at Siwa, which was at its height in the eighth century BC. After Alexander's conquest it was known as Ammonia, and under the Ptolemies and the Romans as Paraetonium. In that period it was a major transit port for Egyptian grain going to Rome, and Ovid writes that its patron goddess in his day was Isis. The ruins of the temple of the king are still listed among the town's sights.",
+            "ar": "البلد بدأت قرية صيد صغيرة، لكنها كانت مهمة كفاية إنه يبقى فيها معبد في عهد رمسيس التاني، واتزدهرت كمان كمينا لوحي أمون في سيوة، اللي كان في أوجه في القرن التامن قبل الميلاد. وبعد فتح الإسكندر بقى اسمها أمونيا، وأيام البطالمة والرومان بارايتونيوم. وفي الفترة دي كانت مينا عبور أساسية لقحط مصر اللي رايح روما، وأوفيد بيكتب إن إلهتها الحامية في وقته كانت إيزيس. وأطلال معبد الملك لسه مذكورة في معالم البلد."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Marsa_Matrouh"
-          ]
+            "https://en.wikipedia.org/wiki/Marsa_Matrouh",
+            "https://www.britannica.com/place/Marsa-Matruh"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -35844,12 +35846,14 @@
         },
         {
           "text": {
-            "en": "The railway is what turned the fishing town into a base. An extension from the previous railhead at Fuka was finished in February 1936, which made Mersa Matruh the terminus of a single-track line that ran back through El Alamein, and the British army built its Baggush Box east of the town. In the Second World War the port was a vital British base and a major objective of Rommel's Panzer Army Africa, which took it in the Battle of Mersa Matruh; it was recaptured after the Second Battle of El Alamein. The desert war around the town is why three European countries keep cemeteries here.",
-            "ar": "السكة الحديد هي اللي حوّلت بلد الصيد لقاعدة. امتداد من آخر خط عند فوكا خلص في فبراير 1936، وده خلّى مرسى مطروح آخر محطة في خط فردي بيرجع للعلمين، والجيش البريطاني بنى صندوق بجوش شرق البلد. وفي الحرب العالمية التانية كان المينا قاعدة بريطانية حيوية وهدف أساسي لجيش رومل المدرع في أفريقيا، اللي خده في معركة مرسى مطروح؛ واتسترد بعد معركة العلمين التانية. وحرب الصحرا حوالين البلد هي سبب إن تلات دول أوروبية بتحافظ على مقابر هنا."
+            "en": "The railway is what turned the fishing town into a base. An extension from the previous railhead at Fuka was finished before the war, which made Mersa Matruh the terminus of a single-track line that ran back through El Alamein, and the British army built its Baggush Box east of the town. In the Second World War the port was a vital British base and a major objective of Rommel's Panzer Army Africa, which took it in the Battle of Mersa Matruh; it was recaptured after the Second Battle of El Alamein. The desert war around the town is why three European countries keep cemeteries here.",
+            "ar": "السكة الحديد هي اللي حوّلت بلد الصيد لقاعدة. امتداد من آخر خط عند فوكا خلص قبل الحرب، وده خلّى مرسى مطروح آخر محطة في خط فردي بيرجع للعلمين، والجيش البريطاني بنى صندوق بجوش شرق البلد. وفي الحرب العالمية التانية كان المينا قاعدة بريطانية حيوية وهدف أساسي لجيش رومل المدرع في أفريقيا، اللي خده في معركة مرسى مطروح؛ واتسترد بعد معركة العلمين التانية. وحرب الصحرا حوالين البلد هي سبب إن تلات دول أوروبية بتحافظ على مقابر هنا."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Marsa_Matrouh"
-          ]
+            "https://en.wikipedia.org/wiki/Marsa_Matrouh",
+            "https://www.britannica.com/place/Marsa-Matruh"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -35862,13 +35866,20 @@
         },
         {
           "text": {
-            "en": "The modern town is a summer resort with a permanent population of about 240,000 and a much larger summer one, living off the bay and off the position: it is 240 kilometres west of Alexandria and 222 east of Sallum on the highway from the Delta to Libya, and the roads south from here run to Siwa and Bahariya. It has an archaeology museum, a public library and a corniche, and it saw its share of the 2011 protests. Almost nothing of the old town survives, which is worth knowing before you go looking for it: this is a functional city with a beautiful bay, not a preserved one.",
-            "ar": "البلد الحديثة مصيف بعدد سكان ثابت حوالي 240 ألف وصيف أكبر بكتير، عايشة من الخليج ومن الموقع: هي على 240 كيلومتر غرب إسكندرية و222 شرق السلوم على الطريق من الدلتا لليبيا، والطرق جنوب من هنا بتروح سيوة والواحات البحرية. وفيها متحف آثار ومكتبة عامة وكورنيش، وكان ليها نصيبها من مظاهرات 2011. وأغلب البلد القديمة ما فضلش، وده يستاهل تعرفه قبل ما تدور عليه: دي مدينة شغالة بخليج جميل، مش مدينة محفوظة."
+            "en": "The modern town is a summer resort with a permanent population and a much larger summer one, living off the bay and off the position: it sits west of Alexandria and east of Sallum on the highway from the Delta to Libya, and the roads south from here run to Siwa and Bahariya. It has an archaeology museum, a public library and a corniche, and it saw its share of the protests of that period. Almost nothing of the old town survives, which is worth knowing before you go looking for it: this is a functional city with a beautiful bay, not a preserved one.",
+            "ar": "البلد الحديثة مصيف بعدد سكان ثابت وصيف أكبر بكتير، عايشة من الخليج ومن الموقع: هي غرب إسكندرية وشرق السلوم على الطريق من الدلتا لليبيا، والطرق جنوب من هنا بتروح سيوة والواحات البحرية. وفيها متحف آثار ومكتبة عامة وكورنيش، وكان ليها نصيبها من مظاهرات الفترة دي. وأغلب البلد القديمة ما فضلش، وده يستاهل تعرفه قبل ما تدور عليه: دي مدينة شغالة بخليج جميل، مش مدينة محفوظة."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Marsa_Matrouh"
-          ]
+            "https://en.wikipedia.org/wiki/Marsa_Matrouh",
+            "https://www.britannica.com/place/Marsa-Matruh"
+          ],
+          "numberSources": {}
         }
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marsa_Matrouh",
+        "https://www.britannica.com/place/Marsa-Matruh",
+        "https://sis.gov.eg/en/egypt/system-of-government/executive-authority/marsa-matrouh/"
       ]
     },
     "see": {
@@ -35880,12 +35891,14 @@
       "items": [
         {
           "text": {
-            "en": "The bay is the reason for everything else. Rocks form a natural breakwater with a small opening that lets light vessels in, so the water inside is calm and clear where the open Mediterranean outside is not, and the city beaches sit inside it. West of town the coast gets better and less crowded: Ageebah is about 28 kilometres out and is known for its natural caves, Al-Obayed is about 20 kilometres, and there are named local beaches between them, Rommel Bay and El Gharam among them. All of it is open sea swimming outside the bay, so watch the swell.",
-            "ar": "الخليج هو سبب كل حاجة تانية. الصخور بتعمل حاجز طبيعي فيه فتحة صغيرة بتدخل منها المراكب الخفيفة، فالمية جوه هادية وصافية في حين إن المتوسط بره مش كده، وشواطئ المدينة جوه الحاجز. وغرب البلد الساحل أحلى وأقل زحمة: عجيبة على حوالي 28 كيلومتر ومعروفة بكهوفها الطبيعية، والعبيّد على حوالي 20 كيلومتر، وفي بينهم شواطئ محلية بأسماء، منها خليج رومل والغرام. وكله عوم بحر مفتوح بره الخليج، فخد بالك من الموج."
+            "en": "The bay is the reason for everything else. Rocks form a natural breakwater with a small opening that lets light vessels in, so the water inside is calm and clear where the open Mediterranean outside is not, and the city beaches sit inside it. West of town the coast gets better and less crowded: Ageebah is a drive out and is known for its natural caves, Al-Obayed beyond it, and there are named local beaches between them, Rommel Bay and El Gharam among them. All of it is open sea swimming outside the bay, so watch the swell.",
+            "ar": "الخليج هو سبب كل حاجة تانية. الصخور بتعمل حاجز طبيعي فيه فتحة صغيرة بتدخل منها المراكب الخفيفة، فالمية جوه هادية وصافية في حين إن المتوسط بره مش كده، وشواطئ المدينة جوه الحاجز. وغرب البلد الساحل أحلى وأقل زحمة: عجيبة مشوار غرب ومعروفة بكهوفها الطبيعية، والعبيّد بعدها، وفي بينهم شواطئ محلية بأسماء، منها خليج رومل والغرام. وكله عوم بحر مفتوح بره الخليج، فخد بالك من الموج."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Marsa_Matrouh"
-          ]
+            "https://en.wikipedia.org/wiki/Marsa_Matrouh",
+            "https://www.britannica.com/place/Marsa-Matruh"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -35897,8 +35910,10 @@
             "ar": "أسماء كليوباترا وقيصر دي قايمة معالم في صفحة المرجع، مش نتائج. والصفحة مابتديش تقرير حفريات ولا تأريخ ولا مصدر لقصر كليوباترا الغريق ولا لمدينة قيصر الغريقة، ولا للحوض، فالصفحة دي بتحتفظ بيهم كأسماء محلية وبتقول كده. وأي حد بيكررهم كحقيقة مؤكدة بيروح أبعد من اللي السجل بيقوله."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Marsa_Matrouh"
-          ]
+            "https://en.wikipedia.org/wiki/Marsa_Matrouh",
+            "https://www.britannica.com/place/Marsa-Matruh"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -35906,8 +35921,10 @@
             "ar": "مخبأ رومل كهف محفور في الصخر بيتقال إن القائد الألماني رسم فيه خططه، واتحول لمتحف عسكري. ومع صندوق بجوش شرق البلد وآخر الخط الحديدي وراه، ده أوضح مكان تقف فيه وتشوف حرب الصحرا كمجموعة مواقع مش مجموعة تواريخ. واتأكد من ترتيبات الفتح الحالية قبل ما تبني عليه صباحية."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Marsa_Matrouh"
-          ]
+            "https://en.wikipedia.org/wiki/Marsa_Matrouh",
+            "https://www.britannica.com/place/Marsa-Matruh"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -35915,18 +35932,27 @@
             "ar": "المقابر التلاتة هي المواقع اللي الزائر الأوروبي بييجي عشانها عادةً، وبينهم مشوار قصير بالعربية: الجنينة البريطانية بشواهدها المحفورة في الصخر في صفوف، والنصب الألماني على شكل حصن على ارتفاعه اللي بيطل على البحر، والبرج الإيطالي المكسّى بالرخام على تلتّه. دي مقابر مش مزارات: هدوء، ومفيش طلوع، ومفيش تصوير لقبر بعينه من غير ما تفكر مين ممكن يشوفه."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Marsa_Matrouh"
-          ]
+            "https://en.wikipedia.org/wiki/Marsa_Matrouh",
+            "https://www.britannica.com/place/Marsa-Matruh"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
-            "en": "Getting here is a straight drive west from Alexandria, about 240 kilometres on the coastal highway, or by air to Marsa Matrouh International Airport. The town is 222 kilometres from Sallum and the Libyan border, and roads run south from here to Siwa and Bahariya, which makes it the hinge of the western desert routes. The border is not a casual crossing and the desert roads are long, so check current arrangements and your own government's travel advice before planning either leg.",
-            "ar": "الوصول هنا مشوار مستقيم غرب من إسكندرية، حوالي 240 كيلومتر على الطريق الساحلي، أو بالطيران لمطار مرسى مطروح الدولي. والبلد على 222 كيلومتر من السلوم والحدود الليبية، وطرق جنوب من هنا بتروح سيوة والواحات البحرية، وده بيخليها مفصلة طرق الصحرا الغربية. والحدود مش معبر عادي والطرق الصحراوية طويلة، فاتأكد من الترتيبات الحالية ومن نصيحة السفر بتاعة حكومتك قبل ما تخطط لأي مشوار منهم."
+            "en": "Getting here is a straight drive west from Alexandria, on the coastal highway, or by air to Marsa Matrouh International Airport. The town sits between Alexandria and Sallum on the Libyan border, and roads run south from here to Siwa and Bahariya, which makes it the hinge of the western desert routes. The border is not a casual crossing and the desert roads are long, so check current arrangements and your own government's travel advice before planning either leg.",
+            "ar": "الوصول هنا مشوار مستقيم غرب من إسكندرية، على الطريق الساحلي، أو بالطيران لمطار مرسى مطروح الدولي. والبلد بين إسكندرية والسلوم على الحدود الليبية، وطرق جنوب من هنا بتروح سيوة والواحات البحرية، وده بيخليها مفصلة طرق الصحرا الغربية. والحدود مش معبر عادي والطرق الصحراوية طويلة، فاتأكد من الترتيبات الحالية ومن نصيحة السفر بتاعة حكومتك قبل ما تخطط لأي مشوار منهم."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Marsa_Matrouh"
-          ]
+            "https://en.wikipedia.org/wiki/Marsa_Matrouh",
+            "https://www.britannica.com/place/Marsa-Matruh"
+          ],
+          "numberSources": {}
         }
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marsa_Matrouh",
+        "https://www.britannica.com/place/Marsa-Matruh",
+        "https://sis.gov.eg/en/egypt/system-of-government/executive-authority/marsa-matrouh/"
       ]
     },
     "nearby": {
@@ -35963,7 +35989,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/MersaMatruh_62306.csv"
       ]
     },
-    "reviewedAt": "2026-12-11",
+    "reviewedAt": "2026-12-28",
     "eat": [
       {
         "name": {
@@ -35999,7 +36025,13 @@
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
-    }
+    },
+    "sourceLabels": {
+      "https://www.britannica.com/place/Marsa-Matruh": "Encyclopaedia Britannica, Marsa Matruh",
+      "https://sis.gov.eg/en/egypt/system-of-government/executive-authority/marsa-matrouh/": "Egypt State Information Service, Marsa Matrouh"
+    },
+    "sources_verified": true,
+    "numberAudit": "2026-12-28"
   },
   "coptic-museum": {
     "history": {
