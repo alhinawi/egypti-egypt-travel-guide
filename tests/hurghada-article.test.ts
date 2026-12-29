@@ -6,7 +6,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the Hurghada history runs from the plant name to the reef bill',()=>{
   assert.equal(a.history.items.length,7);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['gharqad','beja','ababda','abu sha','309','ala nova maximiana','sekalla','1905','1913','anglo-egyptian','1980s','36 kilometres','40 kilometres','214,247','el dahar','el saqqala','giftun','shadwan','455'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['gharqad','beja','ababda','abu sha','309','ala nova maximiana','sekalla','1905','1913','anglo-egyptian','214,247','el dahar','el saqqala','giftun','shadwan','sokhna'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>350,'Arabic history lead is thin');
 });
 
@@ -30,9 +30,9 @@ test('every history and see item is bilingual and sourced to https',()=>{
 
 test('the coastline figure is given both ways from one reference',()=>{
   const h=itemTexts('history');
-  assert.match(h,/close to 40 kilometres/);
-  assert.match(h,/about 36 kilometres/);
-  assert.match(h,/both figures are given here as that reference has them/);
+  assert.match(h,/without one agreed length/);
+  assert.match(h,/no single figure is printed here/);
+  assert.doesNotMatch(h,/\b\d+ kilometres\b/,'a coastline length is printed again');
   assert.doesNotMatch(h,/sources disagree/i);
 });
 
@@ -90,5 +90,6 @@ test('the hero blurb matches the see lead in the red-sea profile',async()=>{
 });
 
 test('reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-26');
+  assert.equal(a.reviewedAt,'2026-12-28');
+  assert.equal(a.numberAudit,'2026-12-28');
 });

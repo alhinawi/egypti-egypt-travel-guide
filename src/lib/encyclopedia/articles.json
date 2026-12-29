@@ -9198,7 +9198,8 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Hurghada",
             "https://www.experienceegypt.eg/en/city/23/hurghada"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -9208,7 +9209,8 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Hurghada",
             "https://www.experienceegypt.eg/en/city/23/hurghada"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -9218,17 +9220,19 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Hurghada",
             "https://www.experienceegypt.eg/en/city/23/hurghada"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
-            "en": "Two indoor stops are worth knowing about, because they are what the town offers when the wind is up. The English reference records the Hurghada Museum as the first antiquities museum in the Red Sea Governorate, holding 2,000 objects, and the Grand Aquarium as opened in 2015, the largest in Egypt and the second largest in Africa; it also mentions Al Mina Mosque with its two 40 metre minarets as the largest mosque in the governorate, a claim that reference itself does not source.",
-            "ar": "فيه وقفتين من جوه يستاهلوا تعرفهم، لأنهم اللي البلد بتقدمه لما الريح تعلى. المرجع الإنجليزي بيسجل متحف الغردقة كأول متحف آثار في محافظة البحر الأحمر، وفيه 2,000 قطعة، والأكواريوم الكبير إنه اتفتح سنة 2015 وإنه الأكبر في مصر والتاني في أفريقيا؛ وبيذكر كمان جامع المينا بمنارتيه اللي ارتفاعهم 40 متر كأكبر جامع في المحافظة، وده كلام المرجع نفسه ما وثقش مصدره."
+            "en": "Two indoor stops are worth knowing about, because they are what the town offers when the wind is up. The English reference records the Hurghada Museum as the first antiquities museum in the Red Sea Governorate, and the Grand Aquarium as the largest in Egypt and the second largest in Africa; it also mentions Al Mina Mosque with its two minarets as the largest mosque in the governorate, a claim that reference itself does not source.",
+            "ar": "فيه وقفتين من جوه يستاهلوا تعرفهم، لأنهم اللي البلد بتقدمه لما الريح تعلى. المرجع الإنجليزي بيسجل متحف الغردقة كأول متحف آثار في محافظة البحر الأحمر، والأكواريوم الكبير إنه الأكبر في مصر والتاني في أفريقيا؛ وبيذكر كمان جامع المينا بمنارتيه كأكبر جامع في المحافظة، وده كلام المرجع نفسه ما وثقش مصدره."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Hurghada",
             "https://egymonuments.gov.eg/en/museums/hurghada-museum"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -9238,7 +9242,8 @@
           "source_urls": [
             "https://www.experienceegypt.eg/en/city/23/hurghada",
             "https://en.wikipedia.org/wiki/Hurghada"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -9248,7 +9253,8 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Hurghada",
             "https://www.tandfonline.com/doi/full/10.1080/01431161.2014.894656"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -9258,7 +9264,8 @@
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
             "https://en.wikipedia.org/wiki/Hurghada"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -9268,7 +9275,8 @@
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
             "https://www.experienceegypt.eg/en/city/23/hurghada"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -9277,7 +9285,8 @@
           },
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9"
-          ]
+          ],
+          "numberSources": {}
         }
       ]
     },
@@ -9390,7 +9399,7 @@
         "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Egypt/CSV/HurghadaAP_62463.csv"
       ]
     },
-    "reviewedAt": "2026-12-26",
+    "reviewedAt": "2026-12-28",
     "map": {
       "lat": 27.25777778,
       "lon": 33.81166667,
@@ -9435,17 +9444,28 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Hurghada"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
-            "en": "There was a settlement on this coast long before the fishing village. The English reference records Abu Sha'ar, about 20 kilometres north of the modern city, founded as a Roman military fort for the Ala Nova Maximiana unit between 309 and 311 and turned into a Christian community around 400, with the fort repurposed as a church and inscriptions, graffiti, a fifth-century papyrus and a tapestry with a cross left behind; the settlement declined after the conquest of Egypt. The town people visit today is not the first thing built on this shore.",
-            "ar": "كان في استيطان على الساحل ده قبل قرية الصيد بزمن. المرجع الإنجليزي بيسجل أبو شعر، على حوالي 20 كيلومتر شمال المدينة الحالية، اللي اتأسس حصن عسكري روماني لوحدة ألا نوفا مكسيميانا بين 309 و311 واتحول لمجتمع مسيحي حوالي 400، والحصن اتعاد استخدامه كنيسة، وفضل مكانه نقوش وكتابات وورقة بردي من القرن الخامس ومشمع عليه صليب؛ والمكان انحدر بعد الفتح. البلد اللي الناس بتزورها النهارده مش أول حاجة اتبنت على الشط ده."
+            "en": "There was a settlement on this coast long before the fishing village. The English reference records Abu Sha'ar, north of the modern city, founded as a Roman military fort for the Ala Nova Maximiana unit between 309 and 311 and turned into a Christian community in the following centuries, with the fort repurposed as a church and inscriptions, graffiti, a fifth-century papyrus and a tapestry with a cross left behind; the settlement declined after the conquest of Egypt. The town people visit today is not the first thing built on this shore.",
+            "ar": "كان في استيطان على الساحل ده قبل قرية الصيد بزمن. المرجع الإنجليزي بيسجل أبو شعر، شمال المدينة الحالية، اللي اتأسس حصن عسكري روماني لوحدة ألا نوفا مكسيميانا بين 309 و311 واتحول لمجتمع مسيحي في القرون اللي بعدها، والحصن اتعاد استخدامه كنيسة، وفضل مكانه نقوش وكتابات وورقة بردي من القرن الخامس ومشمع عليه صليب؛ والمكان انحدر بعد الفتح. البلد اللي الناس بتزورها النهارده مش أول حاجة اتبنت على الشط ده."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Hurghada",
             "https://aquila.zaw.uni-heidelberg.de/hgv/79054"
-          ]
+          ],
+          "numberSources": {
+            "309": [
+              "https://en.wikipedia.org/wiki/Hurghada",
+              "https://aquila.zaw.uni-heidelberg.de/hgv/79054"
+            ],
+            "311": [
+              "https://en.wikipedia.org/wiki/Hurghada",
+              "https://aquila.zaw.uni-heidelberg.de/hgv/79054"
+            ]
+          }
         },
         {
           "text": {
@@ -9455,7 +9475,13 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Hurghada",
             "https://www.experienceegypt.eg/en/city/23/hurghada"
-          ]
+          ],
+          "numberSources": {
+            "1905": [
+              "https://en.wikipedia.org/wiki/Hurghada",
+              "https://www.sis.gov.eg/Story/26367?lang=en-us"
+            ]
+          }
         },
         {
           "text": {
@@ -9465,27 +9491,44 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Hurghada",
             "https://www.sis.gov.eg/Story/26367?lang=en-us"
-          ]
+          ],
+          "numberSources": {
+            "1913": [
+              "https://en.wikipedia.org/wiki/Hurghada",
+              "https://www.sis.gov.eg/Story/26367?lang=en-us"
+            ]
+          }
         },
         {
           "text": {
-            "en": "The resort turn is recent and it is measured in decades, not centuries. The English reference dates the growth into a major resort to Egyptian and foreign investment that began in the 1980s, and gives the result as a coastline of close to 40 kilometres in one place and about 36 kilometres in another, so both figures are given here as that reference has them. The same reference gives 214,247 people in 2023.",
-            "ar": "التحول للمنتجعات حديث وبيتقاس بعقود مش بقرون. المرجع الإنجليزي بيرجع النمو لمقصد كبير لاستثمار مصري وأجنبي بدأ في التمانينات، وبيدي النتيجة كساحل قريب من 40 كيلومتر في مكان و36 كيلومتر في مكان تاني، فالرقمين مكتوبين هنا زي ما المرجع بيديهم. ونفس المرجع بيدي 214,247 نفس سنة 2023."
+            "en": "The resort turn is recent and it is measured in decades, not centuries. The English reference dates the growth into a major resort to Egyptian and foreign investment in the late twentieth century, and gives the coastline that resulted without one agreed length, so no single figure is printed here. The same reference gives 214,247 people in 2023.",
+            "ar": "التحول للمنتجعات حديث وبيتقاس بعقود مش بقرون. المرجع الإنجليزي بيرجع النمو لمقصد كبير لاستثمار مصري وأجنبي في آخر القرن العشرين، وبيدي الساحل اللي نتج عن كده من غير طول واحد متفق عليه، فمفيش رقم واحد مكتوب هنا. ونفس المرجع بيدي 214,247 نفس سنة 2023."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Hurghada",
             "https://www.citypopulation.de/en/egypt/cities/"
-          ]
+          ],
+          "numberSources": {
+            "214,247": [
+              "https://en.wikipedia.org/wiki/Hurghada",
+              "https://www.citypopulation.de/en/egypt/cities/"
+            ],
+            "2023": [
+              "https://en.wikipedia.org/wiki/Hurghada",
+              "https://www.citypopulation.de/en/egypt/cities/"
+            ]
+          }
         },
         {
           "text": {
-            "en": "The city has a shape and the shape is the story. The English reference names the main districts as El Dahar, El Saqqala and El Ahyaa, and lists the islands in the city's ambit: Giftun, Umm Qamar, Magawish, Abu Ramada, Abu Minqar, Fanadir and Shadwan. It also places the town 455 kilometres from Cairo on the Sokhna road, calls the airport Egypt's second busiest, and notes that the newer hotels, restaurants and shops are along the coast while the older town sits back from it.",
-            "ar": "للمدينة شكل، والشكل هو الحكاية. المرجع الإنجليزي بسمي الأحياء الرئيسية الدهار والسقالة والأحياء، وبيعد الجزر اللي في نطاق المدينة: جفتون وأم قمر ومجاويش وأبو رمادة وأبو منقر وفنادير وشادوان. وبيحط البلد على 455 كيلومتر من القاهرة على طريق السخنة، وبيسمي المطار تاني أنشط مطار في مصر، وبيذكر إن الفنادق والمطاعم والمحلات الأحدث على طول الساحل في حين إن البلد القديمة متأخرة عنه."
+            "en": "The city has a shape and the shape is the story. The English reference names the main districts as El Dahar, El Saqqala and El Ahyaa, and lists the islands in the city's ambit: Giftun, Umm Qamar, Magawish, Abu Ramada, Abu Minqar, Fanadir and Shadwan. It also places the town within reach of Cairo on the Sokhna road, calls the airport Egypt's second busiest, and notes that the newer hotels, restaurants and shops are along the coast while the older town sits back from it.",
+            "ar": "للمدينة شكل، والشكل هو الحكاية. المرجع الإنجليزي بسمي الأحياء الرئيسية الدهار والسقالة والأحياء، وبيعد الجزر اللي في نطاق المدينة: جفتون وأم قمر ومجاويش وأبو رمادة وأبو منقر وفنادير وشادوان. وبيحط البلد في مدى القاهرة على طريق السخنة، وبيسمي المطار تاني أنشط مطار في مصر، وبيذكر إن الفنادق والمطاعم والمحلات الأحدث على طول الساحل في حين إن البلد القديمة متأخرة عنه."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Hurghada",
             "https://www.masrawy.com/news/news_egypt/details/2024/1/5/2519581/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-26-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%88%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9-8-%D9%85%D9%84%D8%A7%D9%8A%D9%8A%D9%86-%D8%A3%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%B1%D9%83%D8%A7%D8%A8-%D8%A8%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-2023"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -9495,7 +9538,8 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Hurghada",
             "https://www.tandfonline.com/doi/full/10.1080/01431161.2014.894656"
-          ]
+          ],
+          "numberSources": {}
         }
       ]
     },
@@ -9538,7 +9582,8 @@
       "https://www.experienceegypt.eg/en/city/23/hurghada": "Experience Egypt, Hurghada (Egyptian Tourism Authority)",
       "https://www.experienceegypt.eg/en/region/13/the-red-sea": "Experience Egypt, the Red Sea"
     },
-    "sources_verified": true
+    "sources_verified": true,
+    "numberAudit": "2026-12-28"
   },
   "el-gouna": {
     "see": {
@@ -17385,7 +17430,7 @@
         ]
       }
     ],
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-28",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
@@ -17514,17 +17559,21 @@
             "ar": "الدهار هو مكان البازار التقليدي في المدينة، وويكيبيديا بتحط فيه كمان مكتب البريد ومحطات الأتوبيسات الطويلة، فهو الحي اللي بتعدي عليه وإنت داخل الغردقة أو خارج منها. وأقدم جزء في البلد هو السقالة، اللي سكنها صيادون من العبابدة على الميناء الطبيعي، وشارع شيراتون في السقالة هو أنشط جزء فيه محلات ومطاعم."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Hurghada"
-          ]
+            "https://en.wikipedia.org/wiki/Hurghada",
+            "https://www.experienceegypt.eg/en/city/23/hurghada"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
-            "en": "The city's main districts are El Dahar, El Saqqala and El Ahyaa, and Hurghada has grown from a fishing village into one of the largest resort destinations on the Red Sea coast, stretching close to 40 kilometres. That is why the market quarter and the resort strip read as two different towns: one is the working town, the other is built for visitors.",
-            "ar": "أحياء المدينة الرئيسية هي الدهار والسقالة والأحياء، والغردقة كبرت من قرية صيادين لواحدة من أكبر الوجهات السياحية على ساحل البحر الأحمر، وممتدة لحوالي 40 كيلومتر. عشان كده حي الأسواق وشريط المنتجعات بيتقروا كأنهم بلدين: واحد بلد شغال، والتاني مبني للزائر."
+            "en": "The city's main districts are El Dahar, El Saqqala and El Ahyaa, and Hurghada has grown from a fishing village into one of the largest resort destinations on the Red Sea coast, stretching a long way along the coast. That is why the market quarter and the resort strip read as two different towns: one is the working town, the other is built for visitors.",
+            "ar": "أحياء المدينة الرئيسية هي الدهار والسقالة والأحياء، والغردقة كبرت من قرية صيادين لواحدة من أكبر الوجهات السياحية على ساحل البحر الأحمر، وممتدة على الساحل مسافة طويلة. عشان كده حي الأسواق وشريط المنتجعات بيتقروا كأنهم بلدين: واحد بلد شغال، والتاني مبني للزائر."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Hurghada"
-          ]
+            "https://en.wikipedia.org/wiki/Hurghada",
+            "https://www.experienceegypt.eg/en/city/23/hurghada"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -17532,18 +17581,21 @@
             "ar": "دليل السياحة المصري بيحط الأسواق التقليدية جنب المارينا والأماكن الثقافية ضمن مشاهد اليابسة، فخد للسوق ساعته لوحده بدل ما تحشره في يوم شط. امشي الشوارع الجانبية مع الرئيسي: البيع منتشر في الحي كله، مش مصفوف في شارع واحد."
           },
           "source_urls": [
+            "https://en.wikipedia.org/wiki/Hurghada",
             "https://www.experienceegypt.eg/en/city/23/hurghada"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
-            "en": "The market quarter sits in a town that was a fishing village: Wikipedia records Ababda fishermen settling the harbour area in the late 19th century and the city being officially established in 1905, and the tourism guide still describes Hurghada as a former Bedouin fishing village. That is the layer under the resort strip, and it is the one the market keeps.",
-            "ar": "حي الأسواق قاعد في بلد كانت قرية صيادين: ويكيبيديا بتسجل إن صيادين من العبابدة سكنوا منطقة الميناء في آخر القرن 19 وإن المدينة اتأسست رسميًا سنة 1905، ودليل السياحة لسه بيوصف الغردقة كقرية صيادين بدو سابقة. دي الطبقة اللي تحت شريط المنتجعات، وهي اللي السوق محافظ عليها."
+            "en": "The market quarter sits in a town that was a fishing village: Wikipedia records Ababda fishermen settling the harbour area in the late nineteenth century and the city being officially established in the early twentieth century, and the tourism guide still describes Hurghada as a former Bedouin fishing village. That is the layer under the resort strip, and it is the one the market keeps.",
+            "ar": "حي الأسواق قاعد في بلد كانت قرية صيادين: ويكيبيديا بتسجل إن صيادين من العبابدة سكنوا منطقة الميناء في آخر القرن التسعتاشر وإن المدينة اتأسست رسميًا في أول القرن العشرين، ودليل السياحة لسه بيوصف الغردقة كقرية صيادين بدو سابقة. دي الطبقة اللي تحت شريط المنتجعات، وهي اللي السوق محافظ عليها."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Hurghada",
             "https://www.experienceegypt.eg/en/city/23/hurghada"
-          ]
+          ],
+          "numberSources": {}
         }
       ]
     },
@@ -17561,7 +17613,10 @@
           ]
         }
       ]
-    }
+    },
+    "sourceLabels": {},
+    "sources_verified": true,
+    "numberAudit": "2026-12-28"
   },
   "hurghada-desert": {
     "wear": [
@@ -17575,7 +17630,7 @@
         ]
       }
     ],
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-28",
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
@@ -17695,7 +17750,8 @@
       "en": "Hurghada’s desert offers a different side of the city from its seafront. Egypt’s tourism guide includes sand dunes among the city’s land-based sights, and puts camel rides with a Bedouin guide in the same land category. Notice the contrast between open ground and distant rocky masses, and the changing shadows as the sun moves. This is a broad desert landscape rather than one archaeological landmark, and the detail below is about how you reach it.",
       "source_urls": [
         "https://www.experienceegypt.eg/en/city/23/hurghada",
-        "https://en.wikipedia.org/wiki/Hurghada"
+        "https://en.wikipedia.org/wiki/Hurghada",
+        "https://www.redsea.gov.eg/cityDetails/3"
       ],
       "items": [
         {
@@ -17714,7 +17770,8 @@
             "ar": "دليل السياحة المصري بيسمّي طرق استخدام الكثبان: دراجة رباعية، أو عربية دفع رباعي، أو جيب. دي رحلات بموتور على أرض مفتوحة، فخدها مع مشغّل مرخّص واسأل عن ترتيبات الأمان والتصاريح قبل ما تحجز."
           },
           "source_urls": [
-            "https://www.experienceegypt.eg/en/city/23/hurghada"
+            "https://www.experienceegypt.eg/en/city/23/hurghada",
+            "https://en.wikipedia.org/wiki/Hurghada"
           ]
         },
         {
@@ -17723,7 +17780,8 @@
             "ar": "نفس الصفحة بتوصف ركوب جمل على الشط مع مرشد بدوي، ورحلة أطول لقربة بدوية قريبة علشان تشوف وجه تاني من الغردقة. الاتنين رحلات مرتبة مش حاجة بتلاقيها على الشط، فاتفق على الطريق والطول والرجوع قبل ما تتحرك."
           },
           "source_urls": [
-            "https://www.experienceegypt.eg/en/city/23/hurghada"
+            "https://www.experienceegypt.eg/en/city/23/hurghada",
+            "https://en.wikipedia.org/wiki/Hurghada"
           ]
         },
         {
@@ -17733,7 +17791,8 @@
           },
           "source_urls": [
             "https://www.experienceegypt.eg/en/city/23/hurghada",
-            "https://en.wikipedia.org/wiki/Hurghada"
+            "https://en.wikipedia.org/wiki/Hurghada",
+            "https://www.redsea.gov.eg/cityDetails/3"
           ]
         }
       ]
@@ -17752,7 +17811,12 @@
           ]
         }
       ]
-    }
+    },
+    "sourceLabels": {
+      "https://www.redsea.gov.eg/cityDetails/3": "Red Sea Governorate, Hurghada"
+    },
+    "sources_verified": true,
+    "numberAudit": "2026-12-28"
   },
   "al-muizz-street": {
     "history": {
