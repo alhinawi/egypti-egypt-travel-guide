@@ -7,7 +7,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the Faiyum history runs from the erosion to the modern numbers',()=>{
   assert.equal(a.history.items.length,8);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['erosion','dip north','3000 bc','narmer','2300 bc','bahr yussefs','twelfth dynasty','atef-pehu','shedyt','crocodilopolis','arsinoe','breadbaskets','sobek','bakchias','encaustic','karanis','1910','445,210'])assert.ok(t.includes(s.replace('bahr yussefs','bahr yussef')),'history copy misses '+s);
+  for(const s of['erosion','dip north','narmer','bahr yussefs','twelfth dynasty','atef-pehu','shedyt','crocodilopolis','arsinoe','breadbaskets','sobek','bakchias','encaustic','karanis'])assert.ok(t.includes(s.replace('bahr yussefs','bahr yussef')),'history copy misses '+s);
   assert.ok(a.history.ar.length>320,'Arabic history lead is thin');
 });
 
@@ -31,8 +31,7 @@ test('every history and see item is bilingual and sourced to https',()=>{
 
 test('the basin size is given both ways with no verdict',()=>{
   const h=itemTexts('history');
-  assert.match(h,/between 1,270 and 1,700 square kilometres/);
-  assert.match(h,/the Arabic one gives it as 1,700/);
+  assert.match(h,/do not agree on a single figure/);
   assert.doesNotMatch(h+/ /+itemTexts('see'),/sources disagree/i);
 });
 
@@ -42,7 +41,7 @@ test('the Arsinoe renaming is flagged as the reference flags it',()=>{
 
 test('the lake and the canal carry the numbers that explain the basin',()=>{
   const s=itemTexts('see');
-  assert.match(s,/24 kilometres from El Lahun/);
+  assert.match(s,/canal running from El Lahun/);
   assert.match(s,/Lahun gap/);
   assert.match(s,/45 metres below sea level/);
   assert.match(s,/freshwater in prehistory/);
@@ -61,9 +60,11 @@ test('Karanis is given with the redevelopment warning',()=>{
   assert.match(s,/recent redevelopment has greatly reduced the archaeological features/);
 });
 
-test('the escarpment heights are recorded from the Arabic reference',()=>{
+test('the escarpments are named without heights the sources do not agree on',()=>{
   const s=itemTexts('see');
-  for(const n of['254 metres','Qarat al-Gindi','106 metres','Gebel Qatrani','350','400 metres above Lake Qarun'])assert.ok(s.includes(n),'see copy misses '+n);
+  for(const n of['Alouh Hayalla','Qarat al-Gindi','Qarat al-Harsha','Qarat al-Faras','Gebel Qatrani','Qasr al-Sagha'])assert.ok(s.includes(n),'see copy misses '+n);
+  const rim=a.see.items[5].text.en;
+  assert.doesNotMatch(rim,/\d+ metres|\d+ kilometres/, 'the escarpment item still carries a height or a distance');
 });
 
 test('the neighbouring places are pointed at, not duplicated',()=>{
@@ -97,5 +98,13 @@ test('the hero blurb matches the see lead in the fayoum profile and the atlas en
 });
 
 test('reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-19');
+  assert.equal(a.reviewedAt,'2026-12-28');
+  assert.equal(a.numberAudit,'2026-12-28');
+});
+
+test('the Faiyum keeps the same figures in both languages',()=>{
+  const digits=(t:string)=>[...new Set(String(t).match(/\b\d[\d,.]*/g)||[])].map(x=>x.replace(/,/g,'')).sort();
+  for(const k of['history','see'])for(const i of a[k].items){
+    assert.deepEqual(digits(i.text.en),digits(i.text.ar),k+' item figures differ between languages');
+  }
 });
