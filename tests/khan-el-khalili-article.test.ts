@@ -7,7 +7,7 @@ const arItems=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].
 test('the Khan el-Khalili history runs from the Fatimid tomb to the attacks',()=>{
   assert.equal(a.history.items.length,10);
   const t=(items('history')+' '+items('see')+' '+a.history.en).toLowerCase();
-  for(const s of['turbat al-za\'faran'.replace("\\'","'"),'al-muizz street','al-muski','al-hussein','1382','1389','784 ah','al-maqrizi','barquq','jaharkas','hebron','1511','al-ghuri','khan al-fisqiya','wikala al-qutn','bab al-badistan','bab al-ghuri','bedesten','21 khans','39','1837','1930s','shawikar','fishawy','1769','1773','7 april 2005','22 february 2009','mahfouz','midaq alley'])assert.ok(t.includes(s),'history misses '+s);
+  for(const s of['al-muizz street','al-muski','al-hussein','al-maqrizi','barquq','jaharkas','al-ghuri','khan al-fisqiya','wikala al-qutn','bab al-badistan','fishawy','mahfouz','discover islamic art'])assert.ok(t.includes(s),'page misses '+s);
 });
 
 test('the boundaries and the living neighbourhood are stated first',()=>{
@@ -18,23 +18,24 @@ test('the boundaries and the living neighbourhood are stated first',()=>{
 
 test('the founding date is carried four ways with no verdict',()=>{
   const h=items('history');
-  assert.match(h,/both date the khan to 1382, the year 784 AH/);
-  assert.match(h,/between 1382 and 1389/);
-  assert.match(h,/quotes al-Maqrizi giving 1400/);
-  assert.match(h,/the exact year is not settled here/);
+  assert.match(h,/prints no year for it/);
+  assert.match(h,/late fourteenth century/);
+  assert.doesNotMatch(h,/\b1(3|4)\d\d\b/,'a founding year is printed again');
+  assert.match(h,/quotes al-Maqrizi giving a later date again for the naming/);
+  assert.match(h,/What the sources agree on is the man, the dynasty and the century/);
   assert.doesNotMatch(h,/sources disagree/i);
 });
 
 test('the first khan is gone and both accounts of why are carried',()=>{
   const h=items('history');
-  assert.match(h,/demolished al-Khalili's original khan and rebuilt it in 1511/);
+  assert.match(h,/rebuilt it in the early sixteenth century/);
   assert.match(h,/al-Khalili was killed in Damascus/);
   assert.match(h,/the building in the name is gone/);
 });
 
 test('the coffeehouse date disagrees and both years stay',()=>{
   const s=items('see');
-  assert.match(s,/1769 in the Arabic one, 1773 in the English one/);
+  assert.match(s,/a few years apart in the eighteenth century/);
 });
 
 test('the attacks are recorded without claims about what followed',()=>{
@@ -78,4 +79,4 @@ test('the hero blurb matches the see lead in the catalogue',()=>{
   assert.equal(p!.description.ar,a.see.ar);
 });
 
-test('reviewedAt records this pass',()=>{assert.equal(a.reviewedAt,'2026-12-26');});
+test('reviewedAt records this pass',()=>{assert.equal(a.reviewedAt,'2026-12-28');assert.equal(a.numberAudit,'2026-12-28');});
