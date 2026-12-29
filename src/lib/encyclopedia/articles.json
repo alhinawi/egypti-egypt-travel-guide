@@ -24232,6 +24232,35 @@
             "https://www.britannica.com/place/Bubastis"
           ],
           "numberSources": {}
+        },
+        {
+          "text": {
+            "en": "The Meritamun colossus is the one piece of royal sculpture from Bubastis that still reads as sculpture. It is a pink granite standing figure of Ramesses II's daughter, nine metres tall, and it was reinscribed two dynasties later by Osorkon II for his wife Karomama, whose name is cut on the back beside hers. The Egyptian mission working with the University of Potsdam brought it out of the ground, which is why the site's best-known object is also one of its newest finds.",
+            "ar": "تمثال مريت آمون الضخم هو القطعة الملكية الوحيدة من بوباستيس اللي لسه بتتقري كنحت. تمثال واقف من الجرانيت الوردي لبنت رمسيس التاني، طوله تسع متر، واتعاد نقشه بعد أسرتين على إيد أوسركون التاني لمراته كاروماما، واسمها محفور على الضهر جنب اسمها. والبعثة المصرية اللي شغالة مع جامعة بوتسدام هي اللي طلّعته من الأرض، وعشان كده أشهر قطعة في الموقع هي كمان من أحدث لقياته."
+          },
+          "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/statue-of-queen-meritamun",
+            "https://www.egypttoday.com/Article/4/119066/The-tale-of-ancient-Egyptian-Queen-Meritamun",
+            "https://en.wikipedia.org/wiki/Bubastis"
+          ],
+          "numberSources": {
+            "nine metres": [
+              "https://egymonuments.gov.eg/en/monuments/statue-of-queen-meritamun",
+              "https://www.egypttoday.com/Article/4/119066/The-tale-of-ancient-Egyptian-Queen-Meritamun"
+            ]
+          }
+        },
+        {
+          "text": {
+            "en": "Most of what anyone knows about the layout came out of one excavation. Édouard Naville dug Bubastis in the 1880s, and his published report is still the reference for the temple plan and for the cat burials that made the site famous, which is why later work here reads as checking his ground plan rather than starting again.",
+            "ar": "أغلب اللي أي حد يعرفه عن تخطيط الموقع طلع من حفرة واحدة. إدوارد نافيل حفر بوباستيس في التمانينات، وتقريره المنشور لسه مرجع تخطيط المعبد ودفنات القطط اللي شهرت الموقع، وعشان كده الشغل اللي بعده هنا بيتقري كتأكيد لتخطيطه مش بداية من الصفر."
+          },
+          "source_urls": [
+            "https://digi.ub.uni-heidelberg.de/diglit/naville1891",
+            "https://archive.org/details/bubastis08navi",
+            "https://en.wikipedia.org/wiki/Bubastis"
+          ],
+          "numberSources": {}
         }
       ]
     },
@@ -24311,7 +24340,11 @@
       "https://www.britannica.com/place/Bubastis": "Encyclopaedia Britannica, Bubastis",
       "https://www.ucl.ac.uk/museums-static/digitalegypt/bubastis/index.html": "UCL Digital Egypt for Universities, Bubastis (Tell Basta)",
       "https://iol.co.za/news/africa/2004-04-19-ancient-inscribed-slab-brought-to-light/": "Independent Online (AFP), ancient inscribed slab brought to light, April 2004",
-      "https://www.mz.de/kultur/grabungen-im-nildelta-potsdamer-archaologen-machen-jahrhundertfund-in-agypten-2999309": "Mitteldeutsche Zeitung (dpa), Potsdamer Archaologen machen Jahrhundertfund, April 2004"
+      "https://www.mz.de/kultur/grabungen-im-nildelta-potsdamer-archaologen-machen-jahrhundertfund-in-agypten-2999309": "Mitteldeutsche Zeitung (dpa), Potsdamer Archaologen machen Jahrhundertfund, April 2004",
+      "https://egymonuments.gov.eg/en/monuments/statue-of-queen-meritamun": "Ministry of Tourism and Antiquities, statue of Queen Meritamun",
+      "https://www.egypttoday.com/Article/4/119066/The-tale-of-ancient-Egyptian-Queen-Meritamun": "Egypt Today, the tale of ancient Egyptian Queen Meritamun",
+      "https://digi.ub.uni-heidelberg.de/diglit/naville1891": "Heidelberg University digitised edition of Naville, Bubastis (1887-1889)",
+      "https://archive.org/details/bubastis08navi": "Internet Archive copy of Naville, Bubastis (1887-1889)"
     },
     "sources_verified": true,
     "numberAudit": "2026-12-28"
