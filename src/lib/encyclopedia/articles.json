@@ -52066,7 +52066,10 @@
       "en": "Tuna el-Gebel, at the edge of the desert in Minya, was the cemetery of Khmun, the city the Greeks called Hermopolis Magna and whose god was Thoth. It is the largest known Greco-Roman necropolis in Egypt, in use from the New Kingdom into the Roman period, with its heaviest use in the Ptolemaic period.\n\nThe site begins earlier than its fame suggests. There is at least one temple from the reign of Amenhotep III, and a small number of New Kingdom tombs, and in the Late Period the necropolis was mostly an animal cemetery: underground galleries filled with mummified ibises and baboons, the animals of Thoth, along with bird mummies of many kinds. In the late fourth century BC, two brothers who were priests of Thoth, Petosiris and Djed-Thoth-iu-ef-ankh, built the first of the large tombs, and Petosiris put his two hundred metres south of the animal galleries, beside a temple of Thoth.\n\nWhat followed is a record of how a cemetery changes with money. The early Ptolemaic tombs are large blocks with reliefs and smooth faces; later ones use smaller stones and rougher surfaces; mudbrick arrives, then in the Roman period cheaper material and upper storeys to fit more people, and some stone tombs end up as mass graves. The people buried there were mostly Egyptian while the burial style became steadily more Greek, and mummification stayed popular even as mummies moved out of hidden galleries onto the floor and finally into open display.",
       "ar": "تونة الجبل، على حافة الصحراء في المنيا، كانت جبانة خمون، المدينة اللي اليونانيين سموها هيرموبوليس ماجنا وإلهها تحوت. وهي أكبر جبانة يونانية رومانية معروفة في مصر، واستخدمت من الدولة الحديثة لحد العصر الروماني، وأكتر استخدامها كان في العصر البطلمي.\n\nوالموقع أقدم من شهرته. فيه على الأقل معبد من عهد أمنحتب التالت، وعدد صغير من مقابر الدولة الحديثة، وفي العصر المتأخر كانت الجبانة في الأساس جبانة حيوانات: ممرات تحت الأرض مليانة أبو منجل وقردة بابون محنطة، حيوانات تحوت، ومعاهم مومياوات طيور من أنواع كتير. وفي آخر القرن الرابع قبل الميلاد، أخين كانوا كهنة لتحوت، بيتوزيريس وجد-تحوت-إي-إف-عنخ، بنوا أول المقابر الكبيرة، وبيتوزيريس حط مقبرته على بعد ميتين متر جنوب ممرات الحيوانات، جنب معبد تحوت.\n\nواللي بعد كده سجل لطريقة تغيّر الجبانة مع الفلوس. مقابر البطالمة الأولى بلوكات كبيرة بنقوش ووشوش ناعمة؛ واللي بعدها حجر أصغر ووشوش خشنة؛ والطوب اللِبِن دخل، وبعدين في العصر الروماني خامة أرخص وأدوار فوق بعضها عشان تشيل ناس أكتر، وبعض مقابر الحجر بقت مقابر جماعية. والناس اللي اتدفنوا كانوا في الأغلب مصريين، وأسلوب الدفن بقى يوناني أكتر مع الوقت، والتحنيط فضل شائع حتى لما المومياوات طلعت من الممرات المستخبية على الأرض وفي الآخر للعرض المكشوف.",
       "source_urls": [
-        "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
+        "https://en.wikipedia.org/wiki/Tuna_el-Gebel",
+        "https://tuna-el-gebel.com/en/site.html",
+        "https://www.archaeobiocenter.uni-muenchen.de/forschung/tuna/index.html",
+        "https://www.ifao.eg/uploads/publications/sommaires/IF951.pdf"
       ],
       "items": [
         {
@@ -52079,7 +52082,8 @@
             "ar": "غير محسوم: إهداء معبد أمنحتب التالت موصوف بأنه غير مؤكد، والاحتمالات هي الملك، أو تحوت، أو الاتنين مع آلهة محلية. محدش حسمها، فالصفحة بتقول الاحتمالات بدل ما تختار واحد."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
+            "https://en.wikipedia.org/wiki/Tuna_el-Gebel",
+            "https://tuna-el-gebel.com/en/site.html"
           ]
         },
         {
@@ -52088,6 +52092,8 @@
             "ar": "أول المقابر الكبيرة بناها في آخر القرن الرابع قبل الميلاد أخين كانوا كهنة لتحوت، بيتوزيريس وجد-تحوت-إي-إف-عنخ. وبيتوزيريس حط مقبرته على بعد ميتين متر جنوب ممرات الحيوانات، جنب معبد تحوت، ومقبرته هي اللي بقت مشهورة؛ واسم أخوه فضل أكتر عشان مكتوب جنبه."
           },
           "source_urls": [
+            "https://www.ifao.eg/uploads/publications/sommaires/IF951.pdf",
+            "https://tuna-el-gebel.com/en/site.html",
             "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
           ]
         },
@@ -52097,6 +52103,7 @@
             "ar": "المقابر بتتقري كسجل للي الفلوس كانت بتجيبه. مقابر البطالمة الأولى بلوكات كبيرة بنقوش ووشوش ناعمة؛ واللي بعدها حجر أصغر ووشوش خشنة عن قصد؛ والطوب اللِبِن ظهر جنب الحجر وفضل للعصر الروماني. وفيه مقابر على شكل أعمدة، ضيقة أكتر من إنها تشيل جسم، وفيها تجاويف للأواني، والدفن تحتيهم لو موجود. ومقابر الحجر كانت للي معاه فلوس."
           },
           "source_urls": [
+            "https://tuna-el-gebel.com/en/site.html",
             "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
           ]
         },
@@ -52106,6 +52113,7 @@
             "ar": "الناس اللي اتدفنوا في تونة الجبل كانوا في الأغلب مصريين، وأسلوب الدفن بقى يوناني أكتر مع الوقت. الدفنات الأولى كانت تخبي المومياوات في ممرات تحت الأرض، واللي بعدها حطتها على الأرض، وفي الآخر للعرض المكشوف. والتحنيط نفسه فضل شائع طول الوقت، وعشان كده جبانة بشكل يوناني مليانة أجساد مصرية."
           },
           "source_urls": [
+            "https://tuna-el-gebel.com/en/site.html",
             "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
           ]
         },
@@ -52115,7 +52123,11 @@
             "ar": "الموقع ليه أثر ورقي حديث زي ما ليه أثر قديم. الدراسة المرجعية عن جبانة بيتوزيريس هي دراسة ك. ليمبكه ، والألوان اللي على نقوش بيتوزيريس اتحللت واتنشرت على إيد شعبان عبدالعال، ومنها جت قايمة الأصباغ. والحفر ما وقفش: اكتشافات 2019 و2020 جت من بعثات مصرية شغالة على نفس الأرض."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
+            "https://egymonuments.gov.eg/news/the-first-archaeological-discovery-for-2019-in-the-area-of-tuna-al-jabal-in-minya-governorate/",
+            "https://www.bbc.co.uk/news/world-africa-47103114",
+            "https://en.wikipedia.org/wiki/Tuna_el-Gebel",
+            "https://english.ahram.org.eg/NewsContent/9/40/362609/Antiquities/Ancient-Egypt/In-photos-Communal-tombs-for-high-priests-uncovere.aspx",
+            "https://www.voanews.com/a/arts-culture_egyptian-archaeologists-unveil-ancient-tombs-artifacts/6183459.html"
           ],
           "numberSources": {
             "2019": [
@@ -52142,6 +52154,8 @@
             "ar": "مقبرة بيتوزيريس هي أقدم مقبرة كاملة في الجبانة وأفخمها: بلوكات حجر كبيرة، ونقوش على مستوى عالي، وممرات تحت الأرض. وتحليل كيميائي للألوان لقى أحمر وأصفر وأسود وأزرق وأخضر، وساعات مخلوطة عشان تطلع ألوان تانية. وفي القرنين التالت والتاني قبل الميلاد كانت مكان زيارة، والزوار سابوا عليها كتابات باليوناني."
           },
           "source_urls": [
+            "https://www.ifao.eg/uploads/publications/sommaires/IF951.pdf",
+            "https://tuna-el-gebel.com/en/site.html",
             "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
           ]
         },
@@ -52151,6 +52165,8 @@
             "ar": "ممرات الحيوانات هي الجزء اللي يفسر حجم الموقع. أبو منجل والقردة البابون اتحنطوا بالآلاف لتحوت، ومعاهم مومياوات طيور من كل نوع، واتدفنوا في ممرات تحت الأرض مش في مقابر عليها أسماء. والحيوانات غالبًا كانت بتتربى قريب مخصوص عشان كده، وده استنتاج من الكمية مش حاجة الموقع بيقولها."
           },
           "source_urls": [
+            "https://www.archaeobiocenter.uni-muenchen.de/forschung/tuna/index.html",
+            "https://tuna-el-gebel.com/en/site.html",
             "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
           ]
         },
@@ -52164,6 +52180,7 @@
             "ar": "غير محسوم: حكاية إيزادورا معروفة من القصيدة والكتابات اللي في مقبرتها هي، واللي نشرها بول جريندور سنة 1932، ومن مفيش مصدر تاني. الهروب وجندي أنتينوبوليس والأب اللي مش موافق هي رواية الأثر عنها، يعني رواية أبوها. مفيش نسخة مستقلة فضلت، والصفحة بتحكي الحكاية زي ما المقبرة بتحكيها."
           },
           "source_urls": [
+            "https://tuna-el-gebel.com/en/site.html",
             "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
           ]
         },
@@ -52173,6 +52190,7 @@
             "ar": "الجبانة درس في إعادة استخدام المقابر. مقبرة بيتوزيريس نفسها كانت شايلة مومياوات ناس تانية في آخر العصر البطلمي، وأدوار تانية اتبنت فوق مقابر أقدم، وفي العصر الروماني بعض مقابر الحجر استخدمت كمقابر جماعية. استنى دفنات تانية في كل حتة، مش جسم واحد لكل أوضة."
           },
           "source_urls": [
+            "https://tuna-el-gebel.com/en/site.html",
             "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
           ]
         },
@@ -52182,7 +52200,11 @@
             "ar": "الموقع لسه بيتحفر. في فبراير 2019 علماء آثار مصريين لقوا خمسين مجموعة مومياوات في كتان وتوابيت حجر وتوابيت خشب من العصر البطلمي، اتناشر منهم أطفال، في أربع أوض على عمق تسعة متر. وفي يناير 2020 بعثة برياسة مصطفى وزيري قالت إنها لقت مقابر جماعية لكبار الموظفين وكهنة تحوت الكبار، وفيها عشرين تابوت منهم خمسة توابيت حجر جيري منحوتة بشكل آدمي وعليها كتابة هيروغليفية."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
+            "https://egymonuments.gov.eg/news/the-first-archaeological-discovery-for-2019-in-the-area-of-tuna-al-jabal-in-minya-governorate/",
+            "https://www.bbc.co.uk/news/world-africa-47103114",
+            "https://en.wikipedia.org/wiki/Tuna_el-Gebel",
+            "https://english.ahram.org.eg/NewsContent/9/40/362609/Antiquities/Ancient-Egypt/In-photos-Communal-tombs-for-high-priests-uncovere.aspx",
+            "https://www.voanews.com/a/arts-culture_egyptian-archaeologists-unveil-ancient-tombs-artifacts/6183459.html"
           ],
           "numberSources": {
             "2019": [
@@ -52199,7 +52221,10 @@
         }
       ],
       "source_urls": [
-        "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
+        "https://en.wikipedia.org/wiki/Tuna_el-Gebel",
+        "https://tuna-el-gebel.com/en/site.html",
+        "https://www.archaeobiocenter.uni-muenchen.de/forschung/tuna/index.html",
+        "https://www.ifao.eg/uploads/publications/sommaires/IF951.pdf"
       ]
     },
     "weather": {
@@ -52279,9 +52304,13 @@
       "https://egymonuments.gov.eg/news/the-first-archaeological-discovery-for-2019-in-the-area-of-tuna-al-jabal-in-minya-governorate/": "Ministry of Tourism and Antiquities, the first discovery of 2019 at Tuna el-Gebel",
       "https://www.bbc.co.uk/news/world-africa-47103114": "BBC News, fifty mummies found at Tuna el-Gebel",
       "https://english.ahram.org.eg/NewsContent/9/40/362609/Antiquities/Ancient-Egypt/In-photos-Communal-tombs-for-high-priests-uncovere.aspx": "Ahram Online, communal tombs for high priests at Tuna el-Gebel",
-      "https://www.voanews.com/a/arts-culture_egyptian-archaeologists-unveil-ancient-tombs-artifacts/6183459.html": "Voice of America, tombs unveiled at Tuna el-Gebel"
+      "https://www.voanews.com/a/arts-culture_egyptian-archaeologists-unveil-ancient-tombs-artifacts/6183459.html": "Voice of America, tombs unveiled at Tuna el-Gebel",
+      "https://tuna-el-gebel.com/en/site.html": "Tuna el-Gebel, the necropolis site (Cairo University and LMU joint mission)",
+      "https://www.archaeobiocenter.uni-muenchen.de/forschung/tuna/index.html": "Ludwig-Maximilians-Universitat, the Tuna el-Gebel joint mission",
+      "https://www.ifao.eg/uploads/publications/sommaires/IF951.pdf": "Institut francais d'archeologie orientale, le tombeau de Petosiris a Touna el-Gebel"
     },
-    "numberAudit": "2026-12-28"
+    "numberAudit": "2026-12-28",
+    "sources_verified": true
   },
   "talkha": {
     "see": {
