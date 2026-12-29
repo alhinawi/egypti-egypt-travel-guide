@@ -28496,20 +28496,22 @@
   },
   "suez": {
     "history": {
-      "en": "Suez is a working port city at the head of the Gulf of Suez, where the canal meets the Red Sea, and the capital of its own governorate. It is not a canal promenade: the channel is a fenced, patrolled piece of infrastructure, the waterfront faces the gulf rather than the canal, and most of what the city earns comes from ships, refineries and factories. About 690,000 people live here, in a governorate that stretches down the coast to Ain Sokhna.\n\nThe city has been emptied and rebuilt within living memory. It was deserted after 1967 and largely destroyed in the years of fighting that followed, and the districts built after 1973 are still the new part of town. What a visitor meets is a place with two histories running at once: the very old one of a Red Sea port that carried trade to Arabia and India, and the recent one of a front-line city that was rebuilt from nothing.",
-      "ar": "السويس مدينة مينا شغالة على راس خليج السويس، عند التقاء القناة بالبحر الأحمر، وهي عاصمة محافظتها. وهي مش كورنيش للقناة: المجرى منشأة محوّطة ومراقبة، والواجهة البحرية على الخليج مش على القناة، وأغلب اللي المدينة بتكسبه من سفن ومصافي ومصانع. حوالي 690 ألف نفس عايشين هنا، في محافظة بتمتد على الساحل لحد العين السخنة.\n\nالمدينة اتفضّت واتعمرت تاني في ذاكرة ناس لسه عايشة. فضلت خالية بعد 1967 واتدمرت بشكل كبير في سنين القتال اللي بعدها، والأحياء اللي اتبنت بعد 1973 لسه هي الجزء الجديد من البلد. واللي الزائر بيشوفه مكان فيه تاريخين ماشيين مع بعض: التاريخ القديم جدًا لمينا على البحر الأحمر كان شايل تجارة للجزيرة العربية والهند، والتاريخ القريب لمدينة خط قدامي اتعمرت من الصفر.",
+      "en": "Suez is a working port city at the head of the Gulf of Suez, where the canal meets the Red Sea, and the capital of its own governorate. It is not a canal promenade: the channel is a fenced, patrolled piece of infrastructure, the waterfront faces the gulf rather than the canal, and most of what the city earns comes from ships, refineries and factories. The governorate stretches down the coast to Ain Sokhna.\n\nThe city has been emptied and rebuilt within living memory. It was deserted after 1967 and largely destroyed in the years of fighting that followed, and the districts built after 1973 are still the new part of town. What a visitor meets is a place with two histories running at once: the very old one of a Red Sea port that carried trade to Arabia and India, and the recent one of a front-line city that was rebuilt from nothing.",
+      "ar": "السويس مدينة مينا شغالة على راس خليج السويس، عند التقاء القناة بالبحر الأحمر، وهي عاصمة محافظتها. وهي مش كورنيش للقناة: المجرى منشأة محوّطة ومراقبة، والواجهة البحرية على الخليج مش على القناة، وأغلب اللي المدينة بتكسبه من سفن ومصافي ومصانع. والمحافظة بتمتد على الساحل لحد العين السخنة.\n\nالمدينة اتفضّت واتعمرت تاني في ذاكرة ناس لسه عايشة. فضلت خالية بعد 1967 واتدمرت بشكل كبير في سنين القتال اللي بعدها، والأحياء اللي اتبنت بعد 1973 لسه هي الجزء الجديد من البلد. واللي الزائر بيشوفه مكان فيه تاريخين ماشيين مع بعض: التاريخ القديم جدًا لمينا على البحر الأحمر كان شايل تجارة للجزيرة العربية والهند، والتاريخ القريب لمدينة خط قدامي اتعمرت من الصفر.",
       "sources": [
         "https://en.wikipedia.org/wiki/Suez"
       ],
       "items": [
         {
           "text": {
-            "en": "The name comes from sus, the Arabic word for liquorice, in a diminutive form. The city is the successor of Clysma, a Red Sea port and a centre of monasticism, and before it the town of Kolzum stood just to the north as the eastern end of the canal that Amr ibn al-As dug between the Nile and the Red Sea. The second Abbasid caliph, al-Mansur, closed that canal in 770 to cut his rivals in Arabia off from Egyptian supplies; his successor al-Mahdi restored part of it in 780, and by the thirteenth century Kolzum was in ruins while Suez had taken its place.",
-            "ar": "الاسم جاي من سوس، الكلمة العربية للعرقسوس، على وزن فُعَيل. والمدينة هي خليفة كليزما، مينا على البحر الأحمر ومركز للرهبنة، وقبلها كانت بلدة القلزم واقفة شمالها بشوية كآخر نقطة شرقية في القناة اللي حفرها عمرو بن العاص بين النيل والبحر الأحمر. والخليفة العباسي المنصور قفل القناة دي في 770 عشان يقطع عن أعداه في الجزيرة العربية الإمدادات المصرية؛ وخليفته المهدي رجّع جزء منها في 780، ولحد القرن التلتاشر القلزم بقت خرابة والسويس خدت مكانها."
+            "en": "The name comes from sus, the Arabic word for liquorice, in a diminutive form. The city is the successor of Clysma, a Red Sea port and a centre of monasticism, and before it the town of Kolzum stood just to the north as the eastern end of the canal that Amr ibn al-As dug between the Nile and the Red Sea. The second Abbasid caliph, al-Mansur, closed that canal to cut his rivals in Arabia off from Egyptian supplies, his successor al-Mahdi restored part of it, and by the thirteenth century Kolzum was in ruins while Suez had taken its place.",
+            "ar": "الاسم جاي من سوس، الكلمة العربية للعرقسوس، على وزن فُعَيل. والمدينة هي خليفة كليزما، مينا على البحر الأحمر ومركز للرهبنة، وقبلها كانت بلدة القلزم واقفة شمالها بشوية كآخر نقطة شرقية في القناة اللي حفرها عمرو بن العاص بين النيل والبحر الأحمر. والخليفة العباسي المنصور قفل القناة دي عشان يقطع عن أعداه في الجزيرة العربية الإمدادات المصرية، وخليفته المهدي رجّع جزء منها، ولحد القرن التلتاشر القلزم بقت خرابة والسويس خدت مكانها."
           },
           "source_urls": [
+            "https://www.britannica.com/place/Suez-Egypt",
             "https://en.wikipedia.org/wiki/Suez"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -28517,26 +28519,56 @@
             "ar": "وصل البحرين أقدم بكتير من 1869. دارا الأول حفر قناة من النيل للبحيرات المرة في القرن السادس قبل الميلاد وسجّلها على خمسة آثار في وادي الطميلات، بالفارسي القديم والإيلامي والبابلي والمصري: أمر بحفرها من النهر اللي بيجري في مصر للبحر اللي بيبدأ في فارس، والسفن عدّت منها. والنقش ده واحد من أقدم التصريحات بفكرة القناة الحديثة بتنفذها."
           },
           "source_urls": [
+            "https://www.suezcanal.gov.eg/English/About/SuezCanal/Pages/CanalHistory.aspx",
+            "https://www.britannica.com/place/Suez-Egypt",
             "https://en.wikipedia.org/wiki/Suez"
-          ]
+          ],
+          "numberSources": {
+            "1869": [
+              "https://www.suezcanal.gov.eg/English/About/SuezCanal/Pages/CanalHistory.aspx",
+              "https://www.britannica.com/place/Suez-Egypt"
+            ]
+          }
         },
         {
           "text": {
-            "en": "Under the Mamluks and the Ottomans it was a naval base, not a harbour town. In 1507 the last Mamluk sultan, Qansuh al-Ghawri, sent 6,000 men under Selman Reis to defend it against the Portuguese, which cost him troops he needed in the Mediterranean. Ottoman fleets at Suez disputed the Indian Ocean with the Portuguese for two centuries, and the German traveller Carsten Niebuhr counted twenty ships a year sailing from here to Jeddah in the eighteenth century. By the French invasion of 1798 it was an unimportant town again, and fighting in 1800 left most of it in ruins.",
-            "ar": "أيام المماليك والعثمانيين كانت قاعدة بحرية مش بلد مينا. في 1507 آخر سلطان مملوكي، قانصوه الغوري، بعت 6000 راجل بقيادة سلمان رئيس يدافع عنها ضد البرتغال، وده كلّفه جنود كان محتاجهم في البحر المتوسط. والأسطول العثماني في السويس نافس البرتغال في المحيط الهندي قرنين، والرحالة الألماني كارستن نيبور عدّ في القرن التمنتاشر عشرين سفينة في السنة بتسافر من هنا لجدة. ولحد الغزو الفرنساوي في 1798 بقت بلدة مش مهمة تاني، والقتال في 1800 ساب أغلبها خرابة."
+            "en": "Under the Mamluks and the Ottomans it was a naval base, not a harbour town. The last Mamluk sultan sent a force under Selman Reis to defend it against the Portuguese, which cost him troops he needed in the Mediterranean. Ottoman fleets at Suez disputed the Indian Ocean with the Portuguese for two centuries, and the German traveller Carsten Niebuhr counted twenty ships a year sailing from here to Jeddah in the eighteenth century. By the French invasion it was an unimportant town again, and the fighting that followed left most of it in ruins.",
+            "ar": "أيام المماليك والعثمانيين كانت قاعدة بحرية مش بلد مينا. آخر سلطان مملوكي بعت قوة بقيادة سلمان رئيس تدافع عنها ضد البرتغال، وده كلّفه جنود كان محتاجهم في البحر المتوسط. والأسطول العثماني في السويس نافس البرتغال في المحيط الهندي قرنين، والرحالة الألماني كارستن نيبور عدّ في القرن التمنتاشر عشرين سفينة في السنة بتسافر من هنا لجدة. ولحد الغزو الفرنساوي بقت بلدة مش مهمة تاني، والقتال اللي بعده ساب أغلبها خرابة."
           },
           "source_urls": [
+            "https://www.britannica.com/place/Suez-Egypt",
             "https://en.wikipedia.org/wiki/Suez"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
-            "en": "The modern city dates from the canal. It was founded in 1859, the year the digging began, and its importance as a port came with the water in 1869. Then it was emptied: the town was deserted after the Six-Day War in 1967 and virtually destroyed in the fighting of the late 1960s and early 1970s, and an Israeli attempt to take the city failed at the cost of eighty killed, 120 wounded and forty tanks. Reconstruction started once the canal reopened after 1973.",
-            "ar": "المدينة الحديثة تاريخها من القناة. اتأسست في 1859، نفس سنة بداية الحفر، وأهميتها كمينا جت مع المية في 1869. وبعدها اتفضّت: البلدة فضلت خالية بعد حرب 1967 واتدمرت تقريبًا في قتال آخر الستينات وأول السبعينات، ومحاولة إسرائيلية تدخل المدينة فشلت بتكلفة تمانين قتيل و120 جريح وأربعين دبابة. والتعمير بدأ لما القناة رجعت تفتح بعد 1973."
+            "en": "The modern city dates from the canal. It was founded in 1859, the year the digging began, and its importance as a port came with the water in 1869. Then it was emptied: the town was deserted after the Six-Day War in 1967 and virtually destroyed in the fighting of the late 1960s and early 1970s, and an Israeli attempt to take the city failed at heavy cost. Reconstruction started once the canal reopened after 1973.",
+            "ar": "المدينة الحديثة تاريخها من القناة. اتأسست في 1859، نفس سنة بداية الحفر، وأهميتها كمينا جت مع المية في 1869. وبعدها اتفضّت: البلدة فضلت خالية بعد حرب 1967 واتدمرت تقريبًا في قتال آخر الستينات وأول السبعينات، ومحاولة إسرائيلية تدخل المدينة فشلت بتكلفة كبيرة. والتعمير بدأ لما القناة رجعت تفتح بعد 1973."
           },
           "source_urls": [
+            "https://www.suezcanal.gov.eg/English/About/SuezCanal/Pages/CanalHistory.aspx",
+            "https://www.britannica.com/place/Suez-Egypt",
             "https://en.wikipedia.org/wiki/Suez"
-          ]
+          ],
+          "numberSources": {
+            "1859": [
+              "https://www.suezcanal.gov.eg/English/About/SuezCanal/Pages/CanalHistory.aspx",
+              "https://en.wikipedia.org/wiki/Suez"
+            ],
+            "1869": [
+              "https://www.suezcanal.gov.eg/English/About/SuezCanal/Pages/CanalHistory.aspx",
+              "https://www.britannica.com/place/Suez-Egypt"
+            ],
+            "1967": [
+              "https://www.suezcanal.gov.eg/English/About/SuezCanal/Pages/CanalHistory.aspx",
+              "https://www.britannica.com/place/Suez-Egypt"
+            ],
+            "1973": [
+              "https://www.britannica.com/place/Suez-Egypt",
+              "https://en.wikipedia.org/wiki/Suez"
+            ]
+          }
         },
         {
           "text": {
@@ -28548,9 +28580,28 @@
             "ar": "إيفر جيفن كانت واقفة من 23 إلى 29 مارس 2021، ستة أيام، وصفحة المرجع بتقول بس إن ده حصل قريب من السويس. والصفحة بتدي مدة الوقفة وما بتحولش عملية التعويم لحكاية سويسية: السفينة اتعوّمت شمال المدينة."
           },
           "source_urls": [
+            "https://www.reuters.com/world/middle-east/ever-givens-stranding-suez-canal-2021-07-06/",
+            "https://www.aljazeera.com/video/revolution-through-arab-eyes/2012/1/17/suez-cradle-of-revolt",
             "https://en.wikipedia.org/wiki/Suez"
-          ]
+          ],
+          "numberSources": {
+            "2011": [
+              "https://www.aljazeera.com/video/revolution-through-arab-eyes/2012/1/17/suez-cradle-of-revolt",
+              "https://en.wikipedia.org/wiki/Suez"
+            ],
+            "2021": [
+              "https://www.reuters.com/world/middle-east/ever-givens-stranding-suez-canal-2021-07-06/",
+              "https://en.wikipedia.org/wiki/Suez"
+            ]
+          }
         }
+      ],
+      "source_urls": [
+        "https://www.britannica.com/place/Suez-Egypt",
+        "https://www.suezcanal.gov.eg/English/About/SuezCanal/Pages/CanalHistory.aspx",
+        "https://www.reuters.com/world/middle-east/ever-givens-stranding-suez-canal-2021-07-06/",
+        "https://www.aljazeera.com/video/revolution-through-arab-eyes/2012/1/17/suez-cradle-of-revolt",
+        "https://en.wikipedia.org/wiki/Suez"
       ]
     },
     "see": {
@@ -28566,8 +28617,10 @@
             "ar": "القناة هي اللي الناس بتيجي عشانها وهي اللي مش هتمشي جنبها. دي مجرى شغال عليه حراسة، والأماكن اللي تشوف منها السفن محددة: الواجهة في بور توفيق، والكورنيش، وأي قهوة ليها منظر على المية. اسأل الناس هناك فين مسموح تقف، وما تصورش أي حاجة معلّمة إنها ممنوعة."
           },
           "source_urls": [
+            "https://www.britannica.com/place/Suez-Egypt",
             "https://en.wikipedia.org/wiki/Suez"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -28575,8 +28628,10 @@
             "ar": "ناحية الخليج هي الجزء اللي بيحس فيه إنه مدينة: الكورنيش، والصيد، والمعديات، والمنظر على الشط التاني في سينا. أما العوم فالمصريين ما بيعوموش في السويس، بيروحوا حوالي ستين كيلومتر جنوب للعين السخنة، اللي في نفس المحافظة وفيها المنتجعات."
           },
           "source_urls": [
+            "https://www.britannica.com/place/Suez-Egypt",
             "https://en.wikipedia.org/wiki/Suez"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -28584,8 +28639,20 @@
             "ar": "سنين الحرب هنا مش لوحة تذكارية، هي شكل المدينة. الأحياء اللي اتبنت بعد 1973 هي البلد الجديد، والشوارع الأقدم جنب القناة هي اللي فضلت أو اتعمرت الأول. ولو عايز حكاية 1967 إلى 1973، اسأل واحد من البلد بدل ما تدور على مركز زوار؛ اللي على الأرض هو المدينة المعمورة نفسها."
           },
           "source_urls": [
+            "https://www.britannica.com/place/Suez-Egypt",
+            "https://www.suezcanal.gov.eg/English/About/SuezCanal/Pages/CanalHistory.aspx",
             "https://en.wikipedia.org/wiki/Suez"
-          ]
+          ],
+          "numberSources": {
+            "1967": [
+              "https://www.suezcanal.gov.eg/English/About/SuezCanal/Pages/CanalHistory.aspx",
+              "https://www.britannica.com/place/Suez-Egypt"
+            ],
+            "1973": [
+              "https://www.britannica.com/place/Suez-Egypt",
+              "https://en.wikipedia.org/wiki/Suez"
+            ]
+          }
         },
         {
           "text": {
@@ -28593,8 +28660,10 @@
             "ar": "الوصول هو الجزء الساهل: طرق وسكك حديد بتوصل السويس بالقاهرة والإسماعيلية وبورسعيد، وطريق القاهرة هو اللي أغلب الزوار بيستخدموه. والمدينة محافظة صناعية شغالة، فيها مصافي ومصانع أسمدة وأسمنت وتلات مواني، فالدخول مش منظر؛ والخليج بيظهر فجأة وده أحلى لحظة."
           },
           "source_urls": [
+            "https://www.britannica.com/place/Suez-Egypt",
             "https://en.wikipedia.org/wiki/Suez"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -28602,9 +28671,16 @@
             "ar": "السويس بوابة ساحل البحر الأحمر وسينا، ومهم تكون واضح مع نفسك في معنى ده: طريق الساحل جنوب بيروح للعين السخنة وبعدها لهورغادة، والعدية لسينا رحلة لوحدها ليها نقاط تفتيشها. خطط للساحل والعدية على إنهم مشوارين مختلفين، واتأكد من الترتيبات الحالية قبل أي واحد فيهم."
           },
           "source_urls": [
+            "https://www.britannica.com/place/Suez-Egypt",
             "https://en.wikipedia.org/wiki/Suez"
-          ]
+          ],
+          "numberSources": {}
         }
+      ],
+      "source_urls": [
+        "https://www.britannica.com/place/Suez-Egypt",
+        "https://www.suezcanal.gov.eg/English/About/SuezCanal/Pages/CanalHistory.aspx",
+        "https://en.wikipedia.org/wiki/Suez"
       ]
     },
     "wear": [
@@ -28641,7 +28717,7 @@
         "https://en.wikipedia.org/wiki/Suez"
       ]
     },
-    "reviewedAt": "2026-12-10",
+    "reviewedAt": "2026-12-28",
     "eat": [
       {
         "name": {
@@ -28677,7 +28753,15 @@
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
-    }
+    },
+    "sourceLabels": {
+      "https://www.britannica.com/place/Suez-Egypt": "Encyclopaedia Britannica, Suez",
+      "https://www.suezcanal.gov.eg/English/About/SuezCanal/Pages/CanalHistory.aspx": "Suez Canal Authority, canal history",
+      "https://www.reuters.com/world/middle-east/ever-givens-stranding-suez-canal-2021-07-06/": "Reuters, the Ever Given's stranding in the Suez Canal",
+      "https://www.aljazeera.com/video/revolution-through-arab-eyes/2012/1/17/suez-cradle-of-revolt": "Al Jazeera, Suez: cradle of revolt"
+    },
+    "sources_verified": true,
+    "numberAudit": "2026-12-28"
   },
   "ain-sokhna": {
     "see": {

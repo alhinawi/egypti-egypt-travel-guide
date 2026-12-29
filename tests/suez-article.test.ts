@@ -68,5 +68,13 @@ test('the atlas and the Suez profile carry the Suez lead and keep their sources'
 });
 
 test('Suez reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-10');
+  assert.equal(a.reviewedAt,'2026-12-28');assert.equal(a.numberAudit,'2026-12-28');
+});
+
+test('the Arabic carries every number the English carries, item by item',()=>{
+  const nums=(t:string)=>new Set((t.match(/\b\d[\d,.]*\b/g)||[]).map(x=>x.replace(/[.,]$/,'')));
+  for(const k of['history','see']){
+    assert.deepEqual([...nums(a[k].en)].sort(),[...nums(a[k].ar)].sort(),k+' lead numbers differ between languages');
+    for(const i of a[k].items)assert.deepEqual([...nums(i.text.en)].sort(),[...nums(i.text.ar)].sort(),k+' item numbers differ between languages: '+i.text.en.slice(0,60));
+  }
 });
