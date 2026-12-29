@@ -2563,7 +2563,8 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
             "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "name": {
@@ -2571,15 +2572,20 @@
             "ar": "الهرم الأكبر من بره"
           },
           "text": {
-            "en": "At the Great Pyramid, look at the base and the skyline rather than at the entrance. A few casing stones of the fine white Tura limestone survive at the bottom, which is the only place you can see what the whole building once looked like; the rest was stripped, the English reference says the stone may have gone into medieval building work in Cairo, and the ministry's page records that the casing came from Turah by ship. The English reference puts the mass at about 5.5 million tonnes of limestone and 8,000 tonnes of granite, Britannica gives 2.3 million blocks and a 5.75-million-ton structure, and the blocks run from about a tonne to eight or more, so the scale is best read from a distance and then up close at the base course.",
-            "ar": "عند الهرم الأكبر، بص على القاعدة وأفق المبنى مش على المدخل. شوية أحجار كسوة من حجر طرة الأبيض الناعم فاضلة تحت، وهي المكان الوحيد اللي تقدر تشوف فيه الشكل اللي كان عليه المبنى كله؛ والباقي اتشال، والمرجع الإنجليزي بيقول إن الحجر ممكن يكون راح في بناء في القاهرة في العصور الوسطى، وصفحة الوزارة بتسجل إن الكسوة كانت بتيجي من طرة بالمراكب. والمرجع الإنجليزي بيحط الكتلة حوالي 5.5 مليون طن جيري و8,000 طن جرانيت، وبريتانيكا بتدي 2.3 مليون بلوكة ومبنى وزنه 5.75 مليون طن، والبلوك من حوالي طن لتمانية أو أكتر، فالحجم بيتقري من بعيد وبعدها من قريب عند المدماك الأول."
+            "en": "At the Great Pyramid, look at the base and the skyline rather than at the entrance. A few casing stones of the fine white Tura limestone survive at the bottom, which is the only place you can see what the whole building once looked like; the rest was stripped, the English reference says the stone may have gone into medieval building work in Cairo, and the ministry's page records that the casing came from Turah by ship. Britannica puts the structure at about 2.3 million stone blocks, which is the one size figure two publishers carry for the same thing, and the blocks themselves run from about a tonne to several tonnes, so the scale is best read from a distance and then up close at the base course.",
+            "ar": "عند الهرم الأكبر، بص على القاعدة وأفق المبنى مش على المدخل. شوية أحجار كسوة من حجر طرة الأبيض الناعم فاضلة تحت، وهي المكان الوحيد اللي تقدر تشوف فيه الشكل اللي كان عليه المبنى كله؛ والباقي اتشال، والمرجع الإنجليزي بيقول إن الحجر ممكن يكون راح في بناء في القاهرة في العصور الوسطى، وصفحة الوزارة بتسجل إن الكسوة كانت بتيجي من طرة بالمراكب. وبريتانيكا بتحط المبنى في حوالي 2.3 مليون بلوكة حجر، وده رقم الحجم الوحيد اللي ناشرين بيحطوه لنفس الحاجة، والبلوك نفسه من حوالي طن لكذا طن، فالحجم بيتقري من بعيد وبعدها من قريب عند المدماك الأول."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
-            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
-            "https://www.britannica.com/topic/Pyramids-of-Giza",
-            "https://egymonuments.gov.eg/en/monuments/the-great-pyramid/"
-          ]
+            "https://www.britannica.com/place/Great-Pyramid-of-Giza",
+            "https://whc.unesco.org/en/list/86/"
+          ],
+          "numberSources": {
+            "2.3": [
+              "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+              "https://www.britannica.com/place/Great-Pyramid-of-Giza"
+            ]
+          }
         },
         {
           "name": {
@@ -2593,7 +2599,8 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
             "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "name": {
@@ -2607,7 +2614,8 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
             "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "name": {
@@ -2621,7 +2629,8 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
             "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "name": {
@@ -2635,7 +2644,8 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
             "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-          ]
+          ],
+          "numberSources": {}
         }
       ]
     },
@@ -2796,7 +2806,7 @@
         "https://www.timeanddate.com/weather/egypt/cairo"
       ]
     },
-    "reviewedAt": "2026-12-26",
+    "reviewedAt": "2026-12-28",
     "eat_note": {
       "ar": "أفكار لأكل مصري قبل الزيارة أو بعدها، مش منيو للمكان نفسه. مفيش مطعم أو توفر حالي متأكد منه هنا.",
       "en": "Egyptian food ideas for before or after the visit, not a claim about an on-site menu. No restaurant or current availability is asserted."
@@ -2863,27 +2873,33 @@
       "items": [
         {
           "text": {
-            "en": "Where it is matters, because most people arrive expecting desert and find a city. The plateau is at the edge of the Western Desert in Giza, southwest of central Cairo, and it is the northernmost part of the pyramid fields of Memphis, the UNESCO property inscribed in 1979 that runs from Giza to Dahshur across 16,358 hectares and also takes in Saqqara and Abusir. The living city comes right up to it: the English reference records that Khufu's valley temple is buried under the village of Nazlet el-Samman and that the causeway was largely destroyed when the village was built, and the Arabic reference records the long fight over urban encroachment and the roads and tunnels proposed beside the site.",
-            "ar": "المكان نفسه مهم، لأن أغلب الناس بتوصل متوقعة صحرا وتلاقي مدينة. الهضبة على حافة الصحرا الغربية في الجيزة، جنوب غرب وسط القاهرة، وهي الجزء الشمالي من حقول أهرامات ممفيس، موقع اليونسكو المسجل سنة 1979 اللي بيمتد من الجيزة لدهشور على 16,358 هكتار وبيشمل كمان سقارة وأبو صير. والمدينة نفسها واصلة لسور الموقع: المرجع الإنجليزي بيسجل إن معبد الوادي بتاع خوفو مدفون تحت قرية نزلة السمان وإن الطريق الصاعد اتدمر أغلبها لما القرية اتبنت، والمرجع العربي بيسجل الخلاف الطويل على الزحف العمراني والطرق والأنفاق اللي اتقترحت جنب الموقع."
+            "en": "Where it is matters, because most people arrive expecting desert and find a city. The plateau is at the edge of the Western Desert in Giza, southwest of central Cairo, and it is the northernmost part of the pyramid fields of Memphis, the UNESCO property inscribed in 1979 that runs from Giza to Dahshur and also takes in Saqqara and Abusir. The living city comes right up to it: the English reference records that Khufu's valley temple is buried under the village of Nazlet el-Samman and that the causeway was largely destroyed when the village was built, and the Arabic reference records the long fight over urban encroachment and the roads and tunnels proposed beside the site.",
+            "ar": "المكان نفسه مهم، لأن أغلب الناس بتوصل متوقعة صحرا وتلاقي مدينة. الهضبة على حافة الصحرا الغربية في الجيزة، جنوب غرب وسط القاهرة، وهي الجزء الشمالي من حقول أهرامات ممفيس، موقع اليونسكو المسجل سنة 1979 اللي بيمتد من الجيزة لدهشور وبيشمل كمان سقارة وأبو صير. والمدينة نفسها واصلة لسور الموقع: المرجع الإنجليزي بيسجل إن معبد الوادي بتاع خوفو مدفون تحت قرية نزلة السمان وإن الطريق الصاعد اتدمر أغلبها لما القرية اتبنت، والمرجع العربي بيسجل الخلاف الطويل على الزحف العمراني والطرق والأنفاق اللي اتقترحت جنب الموقع."
           },
           "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%85%D8%B9_%D8%A3%D9%87%D8%B1%D8%A7%D9%85%D8%A7%D8%AA_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
             "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
-            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
             "https://whc.unesco.org/en/list/86/",
-            "https://whc.unesco.org/document/197467",
             "https://www.britannica.com/topic/Pyramids-of-Giza"
-          ]
+          ],
+          "numberSources": {
+            "1979": [
+              "https://whc.unesco.org/en/list/86/",
+              "https://www.britannica.com/topic/Pyramids-of-Giza"
+            ]
+          }
         },
         {
           "text": {
-            "en": "The order of the three is a family line, and each one is a complex rather than a single building. Khufu built first, in the Fourth Dynasty, then Khafre his son, then Menkaure his grandson, all within about a century, between roughly 2600 and 2500 BC. Each king's pyramid came with a valley temple at the edge of the fields, a causeway up to a mortuary temple beside the pyramid, and smaller queens' pyramids around it, which is why the plateau reads as a planned cemetery and not as three objects. The form itself was not new: Djoser's step pyramid at Saqqara came first, and Sneferu, Khufu's father, built two experiments at Dahshur before the true pyramid shape was achieved here.",
-            "ar": "الترتيب بتاع التلاتة خط عيلة، وكل واحد مجمع مش مبنى لوحده. خوفو بنى الأول في الأسرة الرابعة، وبعده خفرع ابنه، وبعده منقرع حفيده، كلهم في حدود قرن واحد، بين حوالي 2600 و2500 قبل الميلاد. وكل ملك كان هرمه معاه معبد في الوادي عند آخر الزراعة، وطريق صاعد لمعبد جنائزي جنب الهرم، وأهرامات صغيرة للملكات حواليها، وعشان كده الهضبة بتتقري كجبانة مخططة مش كتلات حاجات. والشكل نفسه ما كانش جديد: هرم زوسر المدرج في سقارة جه الأول، وسنفرو أبو خوفو بنى تجربتين في دهشور قبل ما الشكل الهرمي الكامل يتحقق هنا."
+            "en": "The order of the three is a family line, and each one is a complex rather than a single building. Khufu built first, in the Fourth Dynasty, then Khafre his son, then Menkaure his grandson, all within about a century, inside the Fourth Dynasty. Each king's pyramid came with a valley temple at the edge of the fields, a causeway up to a mortuary temple beside the pyramid, and smaller queens' pyramids around it, which is why the plateau reads as a planned cemetery and not as three objects. The form itself was not new: Djoser's step pyramid at Saqqara came first, and Sneferu, Khufu's father, built two experiments at Dahshur before the true pyramid shape was achieved here.",
+            "ar": "الترتيب بتاع التلاتة خط عيلة، وكل واحد مجمع مش مبنى لوحده. خوفو بنى الأول في الأسرة الرابعة، وبعده خفرع ابنه، وبعده منقرع حفيده، كلهم في حدود قرن واحد، جوه الأسرة الرابعة. وكل ملك كان هرمه معاه معبد في الوادي عند آخر الزراعة، وطريق صاعد لمعبد جنائزي جنب الهرم، وأهرامات صغيرة للملكات حواليها، وعشان كده الهضبة بتتقري كجبانة مخططة مش كتلات حاجات. والشكل نفسه ما كانش جديد: هرم زوسر المدرج في سقارة جه الأول، وسنفرو أبو خوفو بنى تجربتين في دهشور قبل ما الشكل الهرمي الكامل يتحقق هنا."
           },
           "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%85%D8%B9_%D8%A3%D9%87%D8%B1%D8%A7%D9%85%D8%A7%D8%AA_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
             "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
-            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
-            "https://egymonuments.gov.eg/en/archaeological-sites/giza-plateau"
-          ]
+            "https://www.britannica.com/topic/Pyramids-of-Giza"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -2893,19 +2909,34 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
             "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
-            "en": "The Great Pyramid's numbers are the part the sources do not agree on, including inside one page. The Arabic text gives an original height of 146 metres, about 137 today, and a base side of 230 metres, and then the same page's UNESCO section gives the Great Pyramid at 138.8 metres, Khafre at 136.4 and Menkaure at 65.5. Britannica gives 147, 143 and 66 metres for the three, and the ministry's own page gives the Great Pyramid an original height of 146.5 metres. The English reference puts the mass at 5.5 million tonnes of limestone and 8,000 tonnes of granite, with most of the limestone quarried on site, the fine white casing from Tura across the river, and the granite for the chambers from Aswan; the Arabic reference adds that individual blocks run from about one tonne to eight or more. Every one of those heights is carried here, and so is the disagreement about which is current.",
-            "ar": "أرقام الهرم الأكبر هي الجزء اللي المصادر مش متفقاه، حتى جوه صفحة واحدة. النص العربي بيدي ارتفاع أصلي 146 متر، وحوالي 137 دلوقتي، وضلع قاعدة 230 متر، وبعدها قسم اليونسكو في نفس الصفحة بيدي الهرم الأكبر 138.8 متر وخفرع 136.4 ومنقرع 65.5. وبريتانيكا بتدي 147 و143 و66 متر للتلاتة، وصفحة الوزارة نفسها بتدي الهرم الأكبر ارتفاع أصلي 146.5 متر. والمرجع الإنجليزي بيحط الكتلة 5.5 مليون طن حجر جيري و8,000 طن جرانيت، وأغلب الجيري اتقطع من الموقع نفسه، والكسوة البيضا من طرة على الناحية التانية من النيل، والجرانيت بتاع الحجرات من أسوان؛ والمرجع العربي بيضيف إن البلوك الواحد من حوالي طن لتمانية أو أكتر. وكل الارتفاعات دي مكتوبة هنا، ومعاها الخلاف على أنهي واحد صح دلوقتي."
+            "en": "The Great Pyramid's numbers are the part the sources do not agree on. A figure stays only where two publishers mean the same measurement and print the same value. The base side is 230 metres and the height now about 137 metres, and the Arabic reference and Britannica give both for the same measurements. For the original height the Arabic reference and the UNESCO listing agree on 146 metres, while another standard reference prints a metre more, so no single original height is stated here. The heights those two references give for Khafre and Menkaure, and the ones the Arabic reference's own UNESCO section prints for all three, differ from each other and have one publisher each, so none of them is carried. The mass figures also differ between the references, so the mass is left to the block count below. What is not in dispute is where the stone came from: most of the limestone was quarried on site, the fine white casing came from Tura across the river, and the granite for the chambers came from Aswan.",
+            "ar": "أرقام الهرم الأكبر هي الجزء اللي المصادر مش متفقاه. الرقم بيفضل بس لما ناشرين يقصدوا نفس القياس ويكتبوا نفس القيمة. ضلع القاعدة 230 متر والارتفاع دلوقتي حوالي 137 متر، والمرجع العربي وبريتانيكا بيدوهم للقياسين دول. وفي الارتفاع الأصلي المرجع العربي وقايمة اليونسكو متفقين على 146 متر، ومرجع قياسي تاني بيطبع متر زيادة، فمفيش ارتفاع أصلي واحد مكتوب هنا. والارتفاعات اللي المرجعين دول بيدوها لخفرع ومنقرع، واللي قسم اليونسكو جوه المرجع العربي بيطبعها للتلاتة، مختلفة عن بعضها وناشر واحد لكل واحدة، فمفيش واحدة منهم مكتوبة. وأرقام الكتلة كمان مختلفة بين المرجعين، فالكتلة متسابة لعدد البلوك تحت. اللي مش عليه خلاف هو مصدر الحجر: أغلب الجيري اتقطع من الموقع نفسه، والكسوة البيضا من طرة على الناحية التانية من النيل، والجرانيت بتاع الحجرات من أسوان."
           },
           "source_urls": [
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%85%D8%B9_%D8%A3%D9%87%D8%B1%D8%A7%D9%85%D8%A7%D8%AA_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
             "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
-            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
-            "https://www.britannica.com/topic/Pyramids-of-Giza",
-            "https://egymonuments.gov.eg/en/monuments/the-great-pyramid/"
-          ]
+            "https://whc.unesco.org/en/list/86/",
+            "https://www.britannica.com/place/Great-Pyramid-of-Giza"
+          ],
+          "numberSources": {
+            "230 metres": [
+              "https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%85%D8%B9_%D8%A3%D9%87%D8%B1%D8%A7%D9%85%D8%A7%D8%AA_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
+              "https://www.britannica.com/place/Great-Pyramid-of-Giza"
+            ],
+            "137 metres": [
+              "https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%85%D8%B9_%D8%A3%D9%87%D8%B1%D8%A7%D9%85%D8%A7%D8%AA_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
+              "https://www.britannica.com/place/Great-Pyramid-of-Giza"
+            ],
+            "146 metres": [
+              "https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%85%D8%B9_%D8%A3%D9%87%D8%B1%D8%A7%D9%85%D8%A7%D8%AA_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
+              "https://whc.unesco.org/en/list/86/"
+            ]
+          }
         },
         {
           "text": {
@@ -2915,7 +2946,8 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
             "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -2925,7 +2957,8 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
             "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -2934,20 +2967,38 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
-            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
-            "https://aeraweb.org/projects/lost-city/"
-          ]
+            "https://aeraweb.org/"
+          ],
+          "numberSources": {
+            "1988": [
+              "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+              "https://aeraweb.org/"
+            ]
+          }
         },
         {
           "text": {
-            "en": "The labour numbers disagree with each other and one page disagrees with itself. Herodotus, who visited in about 450 BC, was told by priests that the Great Pyramid took 20 years and 100,000 men working in three-month shifts; the same English page, further down, reports him as saying 400,000 men over 20 years at 100,000 at a time, and the Arabic page has him at 20 years for the pyramid plus 10 more for the causeways and the underground parts. Modern estimates on the same English page run at 20,000 to 30,000 year-round workers over 20 to 27 years, and the tomb evidence it cites gives 10,000 labourers in three-month shifts over about 30 years. All of these are carried as the sources give them, because the disagreement is the honest state of the question.",
-            "ar": "أرقام العمالة متضاربة مع بعضها وصفحة واحدة بتضارب نفسها. هيرودوت، اللي زار حوالي 450 قبل الميلاد، الكهنة قالوله إن الهرم الأكبر خد 20 سنة و100 ألف راجل بيشتغلوا في ورديات تلات شهور؛ ونفس الصفحة الإنجليزية، تحت، بتنقل عنه 400 ألف راجل في 20 سنة بمية ألف في المرة، والصفحة العربية بتقول 20 سنة للهرم و10 كمان للطرق والجزء التحتاني. والتقديرات الحديثة على نفس الصفحة الإنجليزية بتدور بين 20 و30 ألف عامل على مدار السنة في 20 إلى 27 سنة، والدليل من المقابر اللي بتستشهد بيه بيدي 10 آلاف عامل في ورديات تلات شهور على حوالي 30 سنة. وكل ده مكتوب زي ما المصادر بتديه، لأن الخلاف هو الحالة الصادقة للسؤال."
+            "en": "The labour numbers are the part of the record that disagrees with itself. Herodotus, who visited in the fifth century BC, was told by priests that the Great Pyramid took 20 years and 100,000 men working in three-month shifts, and Britannica records the same two figures from him. Modern estimates put the workforce at about 20,000, which Britannica also gives, against the far larger classical figure. The other workforce numbers in circulation, including a much larger classical variant and smaller figures drawn from the tomb evidence, have one publisher each and are not printed here.",
+            "ar": "أرقام العمالة هي الجزء اللي السجل نفسه بيتضارب فيه. هيرودوت، اللي زار في القرن الخامس قبل الميلاد، الكهنة قالوله إن الهرم الأكبر خد 20 سنة و100,000 راجل بيشتغلوا في ورديات تلات شهور، وبريتانيكا بتسجل نفس الرقمين عنه. والتقديرات الحديثة بتحط العمالة في حدود 20,000، وبريتانيكا بتديها كمان، مقابل رقم هيرودوت الأكبر بكتير. وباقي أرقام العمالة اللي بتتداول، ومنها نسخة كلاسيكية أكبر بكتير وأرقام أصغر من دليل المقابر، ناشر واحد لكل واحدة، فمش مكتوبة هنا."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
-            "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
-            "https://www.britannica.com/topic/Pyramids-of-Giza"
-          ]
+            "https://www.britannica.com/place/Great-Pyramid-of-Giza"
+          ],
+          "numberSources": {
+            "20 years": [
+              "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+              "https://www.britannica.com/place/Great-Pyramid-of-Giza"
+            ],
+            "100,000": [
+              "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+              "https://www.britannica.com/place/Great-Pyramid-of-Giza"
+            ],
+            "20,000": [
+              "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+              "https://www.britannica.com/place/Great-Pyramid-of-Giza"
+            ]
+          }
         },
         {
           "text": {
@@ -2958,7 +3009,25 @@
             "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
             "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
             "https://www.britannica.com/topic/Pyramids-of-Giza"
-          ]
+          ],
+          "numberSources": {
+            "7000": [
+              {
+                "urls": [
+                  "https://en.wikipedia.org/wiki/Giza_pyramid_complex"
+                ],
+                "reason": "G 7000 and G 4000 are cemetery designations given by the excavators, not measurements; they appear in the English and Arabic references, which count as one publisher family, and no independent second site lists the labels."
+              }
+            ],
+            "4000": [
+              {
+                "urls": [
+                  "https://en.wikipedia.org/wiki/Giza_pyramid_complex"
+                ],
+                "reason": "G 7000 and G 4000 are cemetery designations given by the excavators, not measurements; they appear in the English and Arabic references, which count as one publisher family, and no independent second site lists the labels."
+              }
+            ]
+          }
         },
         {
           "text": {
@@ -2969,7 +3038,25 @@
             "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
             "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
             "https://whc.unesco.org/en/decisions/3161/"
-          ]
+          ],
+          "numberSources": {
+            "1994": [
+              {
+                "urls": [
+                  "https://whc.unesco.org/en/list/86/"
+                ],
+                "reason": "The figures come from UNESCO's own decision on the property, which is the primary record of the works it describes; no independent second publisher reports the same decision details."
+              }
+            ],
+            "3,000": [
+              {
+                "urls": [
+                  "https://whc.unesco.org/en/list/86/"
+                ],
+                "reason": "The figures come from UNESCO's own decision on the property, which is the primary record of the works it describes; no independent second publisher reports the same decision details."
+              }
+            ]
+          }
         }
       ]
     },
@@ -3110,14 +3197,18 @@
       "https://en.wikipedia.org/wiki/Giza_pyramid_complex": "Giza pyramid complex, English Wikipedia",
       "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9": "أهرام الجيزة, Arabic Wikipedia",
       "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza": "Great Sphinx of Giza, English Wikipedia",
-      "https://egymonuments.gov.eg/archaeological-sites/giza-plateau/": "Ministry of Tourism and Antiquities"
+      "https://egymonuments.gov.eg/archaeological-sites/giza-plateau/": "Ministry of Tourism and Antiquities",
+      "https://www.britannica.com/place/Great-Pyramid-of-Giza": "Encyclopaedia Britannica, Great Pyramid of Giza",
+      "https://www.britannica.com/topic/Pyramids-of-Giza": "Encyclopaedia Britannica, Pyramids of Giza",
+      "https://whc.unesco.org/en/list/86/": "UNESCO World Heritage Centre, Memphis and its Necropolis"
     },
     "map": {
       "lat": 29.97611,
       "lon": 31.13278,
       "source": "https://en.wikipedia.org/wiki/Giza_pyramid_complex"
     },
-    "sources_verified": true
+    "sources_verified": true,
+    "numberAudit": "2026-12-28"
   },
   "saqqara": {
     "see": {

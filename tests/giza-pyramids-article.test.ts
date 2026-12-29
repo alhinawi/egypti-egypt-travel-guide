@@ -7,7 +7,7 @@ const arItems=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].
 test('the Giza history runs from the plateau to the present-day fights',()=>{
   assert.equal(a.history.items.length,10);
   const t=(items('history')+' '+items('see')+' '+a.history.en).toLowerCase();
-  for(const s of['nazlet el-samman','2613','2494','khufu','khafre','menkaure','djoser','sneferu','dahshur','akhet khufu','146 metres','137','230 metres','138.8','136.4','65.5','5.5 million tonnes','8,000 tonnes','tura','aswan','hetepheres','hemiunu','seneb','wadi el-jarf','merer','lehner','herodotus','100,000','400,000','20,000 to 30,000','unesco','britannica','146.5'])assert.ok(t.includes(s),'history misses '+s);
+  for(const s of['nazlet el-samman','2613','2494','khufu','khafre','menkaure','djoser','sneferu','dahshur','akhet khufu','146 metres','137','230 metres','tura','aswan','hetepheres','hemiunu','seneb','wadi el-jarf','merer','lehner','herodotus','100,000','20,000','unesco','britannica','tura'])assert.ok(t.includes(s),'history misses '+s);
 });
 
 test('the location and the city around it are stated first',()=>{
@@ -17,18 +17,21 @@ test('the location and the city around it are stated first',()=>{
   assert.match(h,/urban encroachment/);
 });
 
-test('the Great Pyramid height contradicts itself on one page and both figures stay',()=>{
+test('only the height figures two publishers agree on are printed',()=>{
   const h=items('history');
-  assert.match(h,/original height of 146 metres, about 137 today/);
-  assert.match(h,/UNESCO section gives the Great Pyramid at 138.8 metres, Khafre at 136.4 and Menkaure at 65.5/);
+  assert.match(h,/base side is 230 metres and the height now about 137 metres/);
+  assert.match(h,/agree on 146 metres/);
+  assert.match(h,/no single original height is stated here/);
+  assert.doesNotMatch(h,/\b(138\.8|136\.4|65\.5)\b/,'a one-publisher height is back');
   assert.doesNotMatch(h,/sources disagree/i);
 });
 
-test('the labour numbers are carried from Herodotus and from the modern estimates',()=>{
+test('the labour numbers are carried only where two publishers agree',()=>{
   const h=items('history');
   assert.match(h,/100,000 men working in three-month shifts/);
-  assert.match(h,/400,000 men over 20 years at 100,000 at a time/);
-  assert.match(h,/20,000 to 30,000 year-round workers over 20 to 27 years/);
+  assert.match(h,/about 20,000, which Britannica also gives/);
+  assert.match(h,/are not printed here/);
+  assert.doesNotMatch(h,/\b(400,000|30,000|10,000)\b/,'a one-publisher workforce figure is back');
 });
 
 test('the Sphinx attribution is the consensus and nothing more is claimed',()=>{
@@ -76,4 +79,5 @@ test('the hero blurb matches the see lead in the catalogue',()=>{
   assert.equal(p!.description.ar,a.see.ar);
 });
 
-test('reviewedAt records this pass',()=>{assert.equal(a.reviewedAt,'2026-12-26');});
+test('reviewedAt records this pass',()=>{assert.equal(a.reviewedAt,'2026-12-28');
+  assert.equal(a.numberAudit,'2026-12-28');});
