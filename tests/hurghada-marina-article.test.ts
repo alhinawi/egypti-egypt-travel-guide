@@ -7,15 +7,15 @@ const arItems=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].
 test('the marina history runs from the decree to the opening and the district it promised',()=>{
   assert.equal(a.history.items.length,8);
   const t=(items('history')+' '+items('see')+' '+a.history.en+' '+a.see.en).toLowerCase();
-  for(const s of['141 of 2003','sogreah','2008','180 apartments','150,000','188','30 yachts a year','check the current position'])assert.ok(t.includes(s),'article misses '+s);
+  for(const s of['141 of 2003','sogreah','2008','150,000','30 yachts a year','check the current position'])assert.ok(t.includes(s),'article misses '+s);
 });
 
-test('the two boat numbers are carried side by side, not reconciled',()=>{
+test('the traffic figure is carried and the capacity figures are left unprinted',()=>{
   const h=items('history');
-  assert.match(h,/capacity of about 188 yachts/);
   assert.match(h,/about 30 yachts a year/);
+  assert.match(h,/no single capacity is printed here/);
   assert.match(h,/Capacity is what the berths can hold; traffic is how many came/);
-  assert.match(h,/rather than one being dropped for looking smaller/);
+  assert.doesNotMatch(h,/\b188\b/,'a capacity figure the second publisher does not carry is back');
 });
 
 test('the state figures and the opening report are named for what they are',()=>{
@@ -49,7 +49,7 @@ test('every count in the English copy reads as a number in the Arabic copy',()=>
   const ar=arItems('history')+' '+arItems('see');
   const pairs:[string,string][]=[
     ['141','141'],['2003','2003'],['2008','2008'],['2000','2000'],['150,000','150,000'],
-    ['61,497','61,497'],['88,504','88,504'],['188','188'],['30','30'],['180','180'],['8,000','8,000'],['100','100'],
+    ['61,497','61,497'],['88,504','88,504'],['30','30'],
   ];
   for(const [e,arx] of pairs){
     assert.ok(en.includes(e),'English misses '+e);
@@ -77,4 +77,9 @@ test('the hero blurb matches the see lead in the catalogue',()=>{
   assert.ok(p);
   assert.equal(p!.description.en,a.see.en);
   assert.equal(p!.description.ar,a.see.ar);
+});
+
+test('the marina pass is recorded and the figures are audited',()=>{
+  assert.equal(a.reviewedAt,'2026-12-28');
+  assert.equal(a.numberAudit,'2026-12-28');
 });
