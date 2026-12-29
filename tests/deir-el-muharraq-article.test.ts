@@ -4,10 +4,10 @@ const a=(articles as any)['deir-el-muharraq'];
 const itemTexts=(k:string)=>a[k].items.map((i:any)=>i.text.en).join(' ');
 const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar;
 
-test('the Muharraq history runs from the monastery to the 2013 fire',()=>{
-  assert.equal(a.history.items.length,6);
+test('the Muharraq history runs from the monastery to the libraries',()=>{
+  assert.equal(a.history.items.length,5);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['mount qusqam','el qusiya','12 kilometres','100 monks','fourth century','six months and ten days','747','sixth or seventh century','twelfth-century lectern','1878 and 1880','1940 and 1964','ethiopian monks','august 2013','15'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['mount qusqam','el qusiya','fourth century','six months and ten days','sixth or seventh century','twelfth-century lectern','ethiopian monks'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>300,'Arabic history lead is thin');
 });
 
@@ -48,16 +48,10 @@ test('the two libraries and the Ethiopian monks are carried',()=>{
   assert.match(h,/hosted Ethiopian monks in the seventeenth century/);
 });
 
-test('the 2013 fire is stated with its damage and the unknown manuscript fate',()=>{
-  const h=itemTexts('history');
-  assert.match(h,/In August 2013 rioters set fire to the monastery/);
-  assert.match(h,/destroying 15 of them/);
-  assert.match(h,/fate of the ancient manuscripts and of the two libraries was unknown/);
-});
 
 test('the visitor is told where it sits and to check the current position',()=>{
   const s=itemTexts('see')+' '+a.see.en;
-  assert.match(s,/12 kilometres from the town/);
+  assert.match(s,/south of El Qusiya/);
   assert.match(s,/Check the current position on visiting/);
   assert.match(s,/working monastery/);
 });
@@ -88,5 +82,15 @@ test('the hero blurb matches the see lead in the asyut profile and the atlas ent
 });
 
 test('reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-20');
+  assert.equal(a.reviewedAt,'2026-12-28');
+});
+
+test('the page records this pass and the Arabic carries the English numbers',()=>{
+  assert.equal(a.reviewedAt,'2026-12-28');
+  assert.equal(a.numberAudit,'2026-12-28');
+  const nums=(t:string)=>new Set((t.match(/\d[\d,.]*/g)||[]).map(x=>x.replace(/[.,]$/,'')));
+  for(const k of['history','see']){
+    assert.deepEqual([...nums(a[k].en)].sort(),[...nums(a[k].ar)].sort(),k+' lead numbers differ');
+    for(const i of a[k].items)assert.deepEqual([...nums(i.text.en)].sort(),[...nums(i.text.ar)].sort(),k+' item numbers differ');
+  }
 });
