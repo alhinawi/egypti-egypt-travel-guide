@@ -4020,8 +4020,8 @@
       "items": [
         {
           "text": {
-            "en": "Stand where you can see both faces of the Bent Pyramid at once and follow the change: a steep lower face up to about 49 metres, then about 43 degrees to the top. The kink is not a repair scar, it is the plan changing mid-build, and it is the only pyramid in Egypt where you can see that happen.",
-            "ar": "قف مكان تشوف فيه وشين الهرم المنحني مع بعض واتبع التغيير: وش سفلي حاد لحد حوالي 49 متر، وبعدها حوالي 43 درجة لحد القمة. الكسر مش أثر ترميم، ده تخطيط اتغير وهو بيتبنى، وهو الهرم الوحيد في مصر اللي تشوف فيه الحكاية دي بعينك."
+            "en": "Stand where you can see both faces of the Bent Pyramid at once and follow the change: a steep lower face of about 54.5 degrees up to about 49 metres, then about 43 degrees to the top. The kink is not a repair scar, it is the plan changing mid-build, and it is the only pyramid in Egypt where you can see that happen.",
+            "ar": "قف مكان تشوف فيه وشين الهرم المنحني مع بعض واتبع التغيير: وش سفلي حاد بزاوية حوالي 54.5 درجة لحد حوالي 49 متر، وبعدها حوالي 43 درجة لحد القمة. الكسر مش أثر ترميم، ده تخطيط اتغير وهو بيتبنى، وهو الهرم الوحيد في مصر اللي تشوف فيه الحكاية دي بعينك."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Bent_Pyramid"
@@ -4030,7 +4030,14 @@
             "49 metres": {
               "urls": [
                 "https://re.public.polimi.it/bitstream/11311/971814/1/belmagliPP15031.pdf"
-              ]
+              ],
+              "reason": "The break height is the paper's own statement (the slope changes at a height of 49 metres); no second publisher gives the same height at that precision, so it stands on the peer-reviewed paper with the reason written here."
+            },
+            "54.5 degrees": {
+              "urls": [
+                "https://re.public.polimi.it/bitstream/11311/971814/1/belmagliPP15031.pdf"
+              ],
+              "reason": "The lower face is given by the paper as 54 degrees 28 minutes, written here as 54.5; no second publisher states the lower angle, so it stands on the peer-reviewed paper with the reason written here."
             },
             "43 degrees": {
               "urls": [
@@ -4325,8 +4332,8 @@
       }
     ],
     "history": {
-      "en": "Dahshur is where the smooth-sided pyramid was worked out, and the two pyramids of Sneferu that stand there are the record of the working out. They sit on the desert edge about forty kilometres south of Cairo, in the line of pyramid fields that runs north through Saqqara and Abusir to Giza, and UNESCO inscribed the whole line in 1979 as the pyramid fields from Giza to Dahshur.\n\nThe Bent Pyramid is the experiment you can see. It rises at about 54 degrees and then, above roughly 47 metres, continues at 43, which is the kink the name comes from. Its casing of fine limestone survives over most of the surface, more than any other pyramid in Egypt, and the reason is the steepness itself: robbing stone off a face that steep was dangerous work, so most of it was left alone.\n\nThe Red Pyramid, a kilometre to the north, is what the experiment produced: the first pyramid built smooth-sided from the base up and carried through, at the same shallow 43 degrees as the top of the Bent Pyramid. After Sneferu the site stayed royal. Middle Kingdom kings came back to it, and their pyramids are the low, badly eroded mounds around the two big ones.",
-      "ar": "دهشور هي المكان اللي اتحل فيه شكل الهرم كامل الأوجه، وهرمي سنفرو اللي واقفين هناك هما سجل المحاولة. الاتنين على حافة الصحرا على حوالي أربعين كيلومتر جنوب القاهرة، في خط حقول الأهرام اللي بيمشي شمال عن طريق سقارة وأبوصير لحد الجيزة، واليونسكو سجلت الخط كله سنة 1979 باسم حقول الأهرام من الجيزة لدهشور.\n\nالهرم المنحني هو التجربة اللي تشوفها بعينك. بيطلع بزاوية حوالي 54 درجة، وبعد حوالي 47 متر بيكمل بزاوية 43، ومن هنا جاي الكسر اللي الاسم على اسمه. وكسوته من الحجر الجيري الناعم لسه موجودة على أغلب السطح، أكتر من أي هرم تاني في مصر، والسبب هو الانحدار نفسه: قلع الحجر من وش بالانحدار ده كان شغل خطر، فمعظمه اتساب.\n\nوالهرم الأحمر، على بعد كيلومتر شماله، هو اللي طلعت التجربة بيه: أول هرم اتبنى كامل الأوجه من قاعدته واتكمل، بنفس زاوية 43 درجة القليلة اللي فوق في الهرم المنحني. وبعد سنفرو الموقع فضل ملكي، وملوك الدولة الوسطى رجعوا ليه، وأهرامهم هي التلال الواطية المتأكلة اللي حوالين الاتنين الكبار.",
+      "en": "Dahshur is where the smooth-sided pyramid was worked out, and the two pyramids of Sneferu that stand there are the record of the working out. They sit on the desert edge about forty kilometres south of Cairo, in the line of pyramid fields that runs north through Saqqara and Abusir to Giza, and UNESCO inscribed the whole line in 1979 as the pyramid fields from Giza to Dahshur.\n\nThe Bent Pyramid is the experiment you can see. It rises at about 54.5 degrees and then, above roughly 49 metres, continues at about 43, which is the kink the name comes from. Its casing of fine limestone survives over most of the surface, more than any other pyramid in Egypt, and the reason is the steepness itself: robbing stone off a face that steep was dangerous work, so most of it was left alone.\n\nThe Red Pyramid, a kilometre to the north, is what the experiment produced: the first pyramid built smooth-sided from the base up and carried through, at the same shallow 43 degrees as the top of the Bent Pyramid. After Sneferu the site stayed royal. Middle Kingdom kings came back to it, and their pyramids are the low, badly eroded mounds around the two big ones.",
+      "ar": "دهشور هي المكان اللي اتحل فيه شكل الهرم كامل الأوجه، وهرمي سنفرو اللي واقفين هناك هما سجل المحاولة. الاتنين على حافة الصحرا على حوالي أربعين كيلومتر جنوب القاهرة، في خط حقول الأهرام اللي بيمشي شمال عن طريق سقارة وأبوصير لحد الجيزة، واليونسكو سجلت الخط كله سنة 1979 باسم حقول الأهرام من الجيزة لدهشور.\n\nالهرم المنحني هو التجربة اللي تشوفها بعينك. بيطلع بزاوية حوالي 54.5 درجة، وبعد حوالي 49 متر بيكمل بزاوية حوالي 43، ومن هنا جاي الكسر اللي الاسم على اسمه. وكسوته من الحجر الجيري الناعم لسه موجودة على أغلب السطح، أكتر من أي هرم تاني في مصر، والسبب هو الانحدار نفسه: قلع الحجر من وش بالانحدار ده كان شغل خطر، فمعظمه اتساب.\n\nوالهرم الأحمر، على بعد كيلومتر شماله، هو اللي طلعت التجربة بيه: أول هرم اتبنى كامل الأوجه من قاعدته واتكمل، بنفس زاوية 43 درجة القليلة اللي فوق في الهرم المنحني. وبعد سنفرو الموقع فضل ملكي، وملوك الدولة الوسطى رجعوا ليه، وأهرامهم هي التلال الواطية المتأكلة اللي حوالين الاتنين الكبار.",
       "source_urls": [
         "https://en.wikipedia.org/wiki/Dahshur",
         "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%B4%D9%88%D8%B1",

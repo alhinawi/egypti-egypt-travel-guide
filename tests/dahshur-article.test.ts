@@ -1,7 +1,13 @@
 import{test}from'node:test';import assert from'node:assert/strict';import articles from'../src/lib/encyclopedia/articles.json';
 const a=(articles as any).dahshur;
 const hEn:string=a.history.en,hAr:string=a.history.ar,seeEn:string=a.see.en,seeAr:string=a.see.ar;
-test('the Dahshur history is three paragraphs that build the story',()=>{assert.equal(hEn.split('\n\n').length,3);assert.equal(hAr.split('\n\n').length,3);assert.ok(hEn.length>1100);assert.ok(hAr.length>850);for(const w of['Sneferu','Bent Pyramid','Red Pyramid','1979','54 degrees','43'])assert.ok(hEn.includes(w),'missing '+w);assert.ok(hEn.split('\n\n')[2].includes('Middle Kingdom'))});
+test('the Dahshur history is three paragraphs that build the story',()=>{assert.equal(hEn.split('\n\n').length,3);assert.equal(hAr.split('\n\n').length,3);assert.ok(hEn.length>1100);assert.ok(hAr.length>850);for(const w of['Sneferu','Bent Pyramid','Red Pyramid','1979','54.5 degrees','49 metres','43'])assert.ok(hEn.includes(w),'missing '+w);
+  // The two faces of the Bent Pyramid must read the same in the page intro and in the see item,
+  // whatever words carry them. Asserting the fact, not the sentence, so an edit does not break it.
+  const angle=(t:string)=>(t.match(/5\d(?:\.\d)? degrees/)||[''])[0];
+  const seeItem=a.see.items[0].text.en as string;
+  assert.equal(angle(hEn),angle(seeItem),'intro and see item disagree on the lower angle');
+  assert.ok(/49 metres/.test(seeItem),'the see item lost the break height');assert.ok(hEn.split('\n\n')[2].includes('Middle Kingdom'))});
 test('the bend is left unsettled and the competing readings are named',()=>{const it=a.history.items[0].text;assert.match(it.en,/still argued/);assert.match(it.en,/does not settle it/);assert.match(it.en,/Meidum/);assert.match(it.ar,/لسه محل خلاف/);assert.match(it.ar,/مش بيحسم/);assert.doesNotMatch(hEn,/the pyramid was made to bend because/) });
 test('the construction duration keeps both estimates and their evidence',()=>{const d=a.history.items[2].text.en;assert.match(d,/Stadelmann/);assert.match(d,/Krauss/);assert.match(d,/quarry marks/);assert.match(d,/105 metres/);assert.match(d,/220 metres/)});
 test('access is given as a dated report, not as a standing fact',()=>{const s=a.history.items[4].text;assert.match(s.en,/July 2019/);assert.match(s.en,/Check the current position/);assert.match(s.ar,/راجع الوضع الحالي/)});
