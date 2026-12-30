@@ -22,3 +22,7 @@ Numbers removed, sentence kept: 45 km from town and 570 km from Cairo, which onl
 now places the park north of Qasr Farafra without distances.
 
 Audit result: 7 numbers checked, 7 declared, 0 problems (2 on two publishers, 5 with a written reason).
+
+Follow-up (30 Dec, tool branch): the Arabic history item wrote the mammal count as a digit ("12 نوع") where the English
+writes it as a word ("Twelve species"). The Arabic now reads "اتناشر نوع", so the two languages match in form and the
+count stays a counted thing (report-only), not an unregistered figure.

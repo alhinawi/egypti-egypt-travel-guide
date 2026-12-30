@@ -11,3 +11,20 @@ test('every audited page declares its numbers with two publishers',()=>{
   for(const [id,article] of audited)problems.push(...auditPage(id,article).problems);
   assert.deepEqual(problems,[],'number audit failures:\n'+problems.join('\n'));
 });
+
+test('a numberSources entry written as [{urls, reason}] is read as declared', async () => {
+  const { auditPage } = await import('../scripts/number-audit.mjs');
+  const reason = 'The figure comes from the peer-reviewed paper, which is the only publisher that states it at this precision.';
+  const art = {
+    history: {
+      items: [
+        {
+          text: { en: 'The face changes at 49 metres.', ar: 'الوش بيتغير عند 49 متر.' },
+          numberSources: { '49 metres': [{ urls: ['https://en.wikipedia.org/wiki/Bent_Pyramid'], reason }] },
+        },
+      ],
+    },
+  };
+  const r = auditPage('probe', art as any, [] as any);
+  assert.deepEqual(r.problems, []);
+});

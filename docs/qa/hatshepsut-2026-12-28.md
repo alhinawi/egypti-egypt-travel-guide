@@ -27,3 +27,8 @@ The hero lead is now at Karnak's level: the woman who ruled as king, the three t
 temple beside it, the Punt expedition and the divine birth, the erasure of her name, the monastery, and the Polish work.
 
 Audit result: 23 numbers checked, 13 on two publishers, 10 on the written exemption, 0 problems.
+
+Follow-up (30 Dec, tool branch): the Arabic history item wrote the excavation decades as bare digits ("1850 و1860",
+"1890") while the English writes them as decade words ("in the 1850s and 1860s", "the 1890s"). The Arabic now reads
+"خمسينات وستينات القرن التاسع عشر" and "تسعينات القرن التاسع عشر", matching the English form and the century context, so
+no unregistered year digit stands in the Arabic alone.
