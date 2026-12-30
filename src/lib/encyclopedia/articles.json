@@ -4333,7 +4333,8 @@
         "https://re.public.polimi.it/bitstream/11311/971814/1/belmagliPP15031.pdf",
         "https://egymonuments.gov.eg/en/archaeological-sites/dahshur/",
         "https://www.bbc.com/news/world-middle-east-48976265",
-        "https://www.egyptindependent.com/gizas-bent-pyramid-alkaa-pyramid-open-to-public-for-first-time-since-1965/"
+        "https://www.egyptindependent.com/gizas-bent-pyramid-alkaa-pyramid-open-to-public-for-first-time-since-1965/",
+        "https://whc.unesco.org/en/list/86/"
       ],
       "items": [
         {
@@ -4468,7 +4469,34 @@
         "https://egymonuments.gov.eg/en/archaeological-sites/dahshur/",
         "https://www.bbc.com/news/world-middle-east-48976265",
         "https://www.egyptindependent.com/gizas-bent-pyramid-alkaa-pyramid-open-to-public-for-first-time-since-1965/"
-      ]
+      ],
+      "numberSources": {
+        "1979": {
+          "urls": [
+            "https://whc.unesco.org/en/list/86/"
+          ],
+          "reason": "UNESCO's own inscription record for the property gives 1979 as the year the pyramid fields from Giza to Dahshur were inscribed; the ministry page repeats it, so the year stands on the primary record."
+        },
+        "54.5 degrees": {
+          "urls": [
+            "https://re.public.polimi.it/bitstream/11311/971814/1/belmagliPP15031.pdf"
+          ],
+          "reason": "The lower face is given by the peer-reviewed paper as 54 degrees 28 minutes, written here as 54.5; no second publisher states the lower angle, so it stands on the paper with the reason written here."
+        },
+        "49 metres": {
+          "urls": [
+            "https://re.public.polimi.it/bitstream/11311/971814/1/belmagliPP15031.pdf"
+          ],
+          "reason": "The break height is the paper's own statement (the slope changes at a height of 49 metres); no second publisher gives that height at the same precision, so it stands on the paper with the reason written here."
+        },
+        "43 degrees": {
+          "urls": [
+            "https://re.public.polimi.it/bitstream/11311/971814/1/belmagliPP15031.pdf",
+            "https://www.ancient-egypt.org/topography/dashur/red_pyramid.html"
+          ],
+          "reason": "The upper face is given as 43 degrees 40 minutes by the paper and 43 degrees 22 minutes by ancient-egypt.org; the difference is under twenty minutes, so the copy says about 43 degrees and both publishers carry it."
+        }
+      }
     },
     "nearby": {
       "en": "Places to consider for a wider trip. This is an editorial selection, not a nearest-place ranking or a walking route. Check each journey and visitor arrangement separately.",
@@ -34517,7 +34545,7 @@
   },
   "dendera-temple-complex": {
     "history": {
-      "en": "The complex stands south-east of the town of Dendera, on the west bank in Qena governorate, in what was the sixth nome of Upper Egypt, south of Abydos. The Egyptians called the place Iunet, the Greeks Tentyra, which is the spelling Belzoni and the nineteenth-century travellers used, and the name reached Arabic as Dendera. It is one of the best-preserved temple complexes in the country, and the reason is chronology rather than luck: the building that dominates it is not pharaonic but Ptolemaic and Roman, and it was still being decorated when Egypt was a province of Rome.\n\nThe site is far older than the building. There is evidence of a temple here from the time of Pepi I, possibly begun under him and finished under his son Merenre Nemtyemsaf I, and of another in the Eighteenth Dynasty. The necropolis on the western hill was in use from the Early Dynastic period to the First Intermediate Period, so the dead were buried here long before Hathor had a stone temple. The earliest building still standing in the enclosure is the mammisi of Nectanebo II, the last native pharaoh. The Hathor temple itself was begun in 54 BCE under Ptolemy XII Auletes, its hypostyle hall went up under Tiberius, and the decoration runs on to Trajan; the Roman mammisi belongs to Trajan and Marcus Aurelius, and the gateways carry the names of Domitian and Trajan.\n\nInside are two hypostyle halls, a hall of the Ennead, the sanctuary, chapels for Isis, Sokar, Harsomtus, the sistrum and the nome, twelve crypts cut into the substructure, and a processional staircase to the roof. Around the temple sit a sacred lake, a sanatorium, a Coptic basilica and a Roman kiosk, all inside one mudbrick wall. Cleopatra VII and her son Caesarion are carved on the rear exterior wall. The zodiac ceiling was sketched during Napoleon's expedition, taken to France in the 1820s and replaced with a copy, and the original is in the Louvre. Restoration by the Supreme Council of Antiquities began in 2005, stopped in 2011, resumed in 2017, and its second phase was finished by March 2021, cleaning the great hall and bringing back the colour of the painted ceilings.",
+      "en": "The complex stands south-east of the town of Dendera, on the west bank in Qena governorate, in what was the sixth nome of Upper Egypt, south of Abydos. The Egyptians called the place Iunet, the Greeks Tentyra, which is the spelling Belzoni and the nineteenth-century travellers used, and the name reached Arabic as Dendera. It is one of the best-preserved temple complexes in the country, and the reason is chronology rather than luck: the building that dominates it is not pharaonic but Ptolemaic and Roman, and it was still being decorated when Egypt was a province of Rome.\n\nThe site is far older than the building. There is evidence of a temple here from the time of Pepi I, possibly begun under him and finished under his son Merenre Nemtyemsaf I, and of another in the Eighteenth Dynasty. The necropolis on the western hill was in use from the Early Dynastic period to the First Intermediate Period, so the dead were buried here long before Hathor had a stone temple. The earliest building still standing in the enclosure is the mammisi of Nectanebo II, the last native pharaoh. The Hathor temple itself was begun in 54 BCE under Ptolemy XII Auletes, its hypostyle hall went up under Tiberius, and the decoration runs on to Trajan; the Roman mammisi belongs to Trajan and Marcus Aurelius, and the gateways carry the names of Domitian and Trajan.\n\nInside are two hypostyle halls, a hall of the Ennead, the sanctuary, chapels for Isis, Sokar, Harsomtus, the sistrum and the nome, twelve crypts cut into the substructure, and a processional staircase to the roof. Around the temple sit a sacred lake, a sanatorium, a Coptic basilica and a Roman kiosk, all inside one mudbrick wall. Cleopatra VII and her son Caesarion are carved on the rear exterior wall. The zodiac ceiling was sketched during Napoleon's expedition, taken to France in the 1820s and replaced with a copy, and the original is in the Louvre. Restoration by the Supreme Council of Antiquities began in 2005, stopped in 2011, resumed in 2017, and its second phase was finished by March 2021, cleaning the great hall and bringing back the colour of the painted ceilings. In March 2023 the mission working beside the temple found a limestone sphinx, probably carved as the emperor Claudius, and a bilingual royal plaque with it.",
       "ar": "المجمع واقف جنوب شرق بلدة دندرة، على البر الغربي في محافظة قنا، في اللي كان المقاطعة السادسة في الصعيد، جنوب أبيدوس. المصريين القدام سموا المكان إيونت، واليونانيين تينتيرا، ودي الكتابة اللي بيلزوني والمسافرين في القرن التاسع عشر استخدموها، والاسم وصل للعربي دندرة. وهو من أحسن مجمعات المعابد محفوظة في البلد، والسبب تسلسل تاريخي مش حظ: المبنى اللي مسيطر عليه مش فرعوني، هو بطلمي وروماني، وكان لسه بيتزوق ومصر ولاية رومانية.\n\nالمكان أقدم بكتير من المبنى. فيه دليل على معبد هنا من عهد بيبي الأول، ممكن يكون اتبدأ فيه وخلص في عهد ابنه مرن رع التاني، وعلى معبد تاني في الأسرة الثامنة عشرة. والجبانة على التل الغربي كانت مستخدمة من عصر الأسرات الأولى لعصر الانتقال الأول، يعني الناس اتدفنوا هنا قبل ما يبقى لحتحور معبد حجر. وأقدم مبنى لسه واقف في الحوش هو الماميزي بتاع نكتانبو التاني، آخر ملك مصري. ومعبد حتحور نفسه اتبدأ سنة 54 قبل الميلاد في عهد بطليموس الاتناشر أوليتيس، وقاعة الأعمدة اتعملت في عهد تيبيريوس، والزخرفة كملت لتراجان؛ والماميزي الروماني بتاع تراجان وماركوس أوريليوس، والبوابات عليها أسماء دوميتيان وتراجان.\n\nجوه فيه قاعتين أعمدة، وقاعة التاسوع، والقدس الأقدس، وشابيل لإيزيس وسوكار وحورس ماع وخشبة السسترم والمقاطعة، واتناشر مقبرة محفورة في البنية التحتية، وسلّم مواكب طالع على السطح. وحول المعبد بحيرة مقدسة وساناتوريوم وكنيسة قبطية وكشك روماني، كلهم جوه سور واحد من الطوب اللبن. وكليوباترا السابعة وابنها قيصرون محفورين على الحيطة الخارجية من ورا. وسقف البرج اللي فيه الزودياك اترسم في حملة نابليون، واتشال سنة 1820 واتحط مكانه نسخة، والأصل في اللوفر. والترميم بتاع المجلس الأعلى للآثار بدأ سنة 2005 ووقف سنة 2011 ورجع سنة 2017، والمرحلة التانية خلصت في مارس 2021، نضّفت القاعة الكبيرة ورجّعت لون الأسقف المرسومة. وفي مارس 2023 اتلاقى أبو الهول من الحجر الجيري، وغالباً اتعمل على شكل الإمبراطور كلوديوس.",
       "sources": [
         "https://en.wikipedia.org/wiki/Dendera_temple_complex",
@@ -34611,12 +34639,14 @@
         }
       ],
       "source_urls": [
-        "https://en.wikipedia.org/wiki/Dendera_temple_complex",
         "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AF%D9%86%D8%AF%D8%B1%D8%A9",
+        "https://collections.louvre.fr/en/ark:/53355/cl010288871",
         "https://egymonuments.gov.eg/en/monuments/temple-of-dendera/",
         "https://egymonuments.gov.eg/en/news/the-ministry-of-tourism-and-antiquities-completes-the-second-phase-of-the-restoration-and-developing-project-at-the-dendera-temple-in-qena/",
+        "https://en.wikipedia.org/wiki/Dendera_temple_complex",
+        "https://www.asu.edu.eg/5963/news/the-discovery-of-a-smiling-sphinx-a-bilingual-royal-plaque-and-the-remains-of-claudius-cabin-near-the-dendera-temple-in-qena-governorate",
         "https://www.ifao.egnet.net/archeologie/dendara/",
-        "https://collections.louvre.fr/en/ark:/53355/cl010288871"
+        "https://www.smithsonianmag.com/smart-news/archaeologists-egypt-unearth-small-sphinx-statue-180981770/"
       ]
     },
     "see": {
