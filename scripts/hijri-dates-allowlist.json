@@ -1,0 +1,117 @@
+{
+  "note": "Hegira dates that carry no Gregorian year, each with the reason the source does not give one. An entry here is a written reason, not a silent exception: the audit prints every allowed sentence on every run.",
+  "entries": [
+    {
+      "page": "mosque-of-ibn-tulun",
+      "where": "history item 2",
+      "lang": "en",
+      "hijri": 263,
+      "reason": "the Arabic reference gives the order as 263 AH and the English reference gives al-Maqrizi's start as 876 for the same order; the next sentence sets the two side by side, and no publisher states the conversion"
+    },
+    {
+      "page": "mosque-of-ibn-tulun",
+      "where": "history item 2",
+      "lang": "ar",
+      "hijri": 263,
+      "reason": "the Arabic reference gives the order as 263 AH and the English reference gives al-Maqrizi's start as 876 for the same order; the next sentence sets the two side by side, and no publisher states the conversion"
+    },
+    {
+      "page": "qus",
+      "where": "see item 2",
+      "lang": "ar",
+      "hijri": 550,
+      "reason": "the minbar's inscription date; neither the Arabic nor the English reference gives a Gregorian year for it, and converting it here would publish a year no source states"
+    },
+    {
+      "page": "amr-ibn-al-as-mosque-damietta",
+      "where": "history item 1",
+      "lang": "en",
+      "hijri": 21,
+      "reason": "the attribution dates the conquest of the town to 21 AH and neither reference converts it; the sentence is about who is credited with the building, not about a year a reader needs"
+    },
+    {
+      "page": "amr-ibn-al-as-mosque-damietta",
+      "where": "history item 1",
+      "lang": "ar",
+      "hijri": 21,
+      "reason": "the attribution dates the conquest of the town to 21 AH and neither reference converts it; the sentence is about who is credited with the building, not about a year a reader needs"
+    },
+    {
+      "page": "qus",
+      "where": "see item 2",
+      "lang": "en",
+      "hijri": 550,
+      "reason": "the minbar's inscription date; neither the Arabic nor the English reference gives a Gregorian year for it, and converting it here would publish a year no source states"
+    },
+    {
+      "page": "qaitbay",
+      "where": "history item 1",
+      "lang": "en",
+      "hijri": 884,
+      "reason": "qaitbay: the Gregorian year 1479 is added beside 884 AH in the qaitbay-1479 patch; until that merges this sentence is the one case the gate would flag on main"
+    },
+    {
+      "page": "bilbeis",
+      "where": "history item 6",
+      "lang": "en",
+      "hijri": 636,
+      "reason": "the Arabic reference gives the Ibn Kathir episode in Hegira only; no publisher states the Gregorian year, and the sentence is about who camped where, not about a date a reader needs"
+    },
+    {
+      "page": "bilbeis",
+      "where": "history item 6",
+      "lang": "ar",
+      "hijri": 636,
+      "reason": "the Arabic reference gives the Ibn Kathir episode in Hegira only; no publisher states the Gregorian year, and the sentence is about who camped where, not about a date a reader needs"
+    },
+    {
+      "page": "manial-palace",
+      "where": "history item 5",
+      "lang": "en",
+      "hijri": 1348,
+      "reason": "the date is the inscription over the palace entrance, given in Hegira by the Arabic reference; no second publisher converts it, so the Gregorian year would be arithmetic, not a sourced figure"
+    },
+    {
+      "page": "manial-palace",
+      "where": "history item 5",
+      "lang": "ar",
+      "hijri": 1348,
+      "reason": "the date is the inscription over the palace entrance, given in Hegira by the Arabic reference; no second publisher converts it, so the Gregorian year would be arithmetic, not a sourced figure"
+    },
+    {
+      "page": "al-hussein-mosque",
+      "where": "history item 6",
+      "lang": "en",
+      "hijri": 1303,
+      "reason": "the mihrab's inscription date, given in Hegira by the Arabic reference; no publisher converts it, and the item is about the tilework rather than the year"
+    },
+    {
+      "page": "al-hussein-mosque",
+      "where": "history item 6",
+      "lang": "ar",
+      "hijri": 1303,
+      "reason": "the mihrab's inscription date, given in Hegira by the Arabic reference; no publisher converts it, and the item is about the tilework rather than the year"
+    },
+    {
+      "page": "al-hussein-mosque",
+      "where": "see item 4",
+      "lang": "en",
+      "hijri": 1303,
+      "reason": "the mihrab's inscription date, given in Hegira by the Arabic reference; no publisher converts it, and the item is about the tilework rather than the year"
+    },
+    {
+      "page": "al-hussein-mosque",
+      "where": "see item 4",
+      "lang": "ar",
+      "hijri": 1303,
+      "reason": "the mihrab's inscription date, given in Hegira by the Arabic reference; no publisher converts it, and the item is about the tilework rather than the year"
+    },
+    {
+      "page": "talkha",
+      "where": "history item 3",
+      "lang": "ar",
+      "hijri": 1236,
+      "reason": "the Arabic item dates the merge of the two towns in Hegira only; the source gives no Gregorian year"
+    }
+  ]
+}
