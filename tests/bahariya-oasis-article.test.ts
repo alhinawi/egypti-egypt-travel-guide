@@ -49,7 +49,7 @@ test('every count in the English copy reads as a number in the Arabic copy',()=>
   const pairs:[string,string][]=[
     ['370 kilometres','370 كيلومتر'],
     ['ten thousand','عشرة آلاف'],
-    ['25th dynasty','الأسرة الخامسة والعشرين'],
+    ['twenty-fifth dynasty','الأسرة الخامسة والعشرين'],
   ];
   for(const [e,arx] of pairs){
     assert.ok(en.includes(e),'English misses '+e);

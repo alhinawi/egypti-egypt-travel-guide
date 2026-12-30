@@ -6,7 +6,7 @@ const items=[...a.history.items,...a.see.items];
 test('the Qubbet el-Hawa history runs from the cliff to the diggers',()=>{
   assert.equal(a.history.items.length,5);
   const t=[hEn,...a.history.items.map((i:any)=>i.text.en)].join(' ');
-  for(const s of['Elephantine','Fourth Dynasty','Mekhu','Sabni','Harkhuf','Sarenput II','QH 31','Grenfell','Schiaparelli','Carter','Habachi','Edel','2008'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['Elephantine','Fourth Dynasty','Mekhu','Sabni','Harkhuf','Sarenput II','QH31','Grenfell','Schiaparelli','Carter','Habachi','Edel','2008'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(hEn.length>600&&hAr.length>450,'the history lead is thin');
 });
 

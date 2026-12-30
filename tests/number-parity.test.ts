@@ -21,6 +21,27 @@ test('a scale word is a value, not a form', () => {
   assert.deepEqual(parityReport('probe', art as any), []);
 });
 
+// A catalogue label is not a figure: both languages may write the tomb's number, and the label
+// itself is one fixed form (TT69, QH36), so the digits are compared by the label, not as a count.
+test('a tomb label is not a figure', () => {
+  const art = {history: {items: [
+    {text: {en: 'It lies in TT69, cut into the cliff.', ar: 'موجودة في مقبرة طيبة 69، محفورة في الجرف.'}},
+    {text: {en: 'The chapel in QH36 is painted.', ar: 'الشابيل في المقبرة رقم 36 مرسوم.'}},
+    {text: {en: 'Borchardt labelled them E1, E2 and E3.', ar: 'سمّاها بورشارت إي1 وإي2 وإي3.'}},
+  ]}};
+  assert.deepEqual(parityReport('probe', art as any), []);
+});
+
+test('a count next to a tomb word is still a figure', () => {
+  const art = {history: {items: [
+    {text: {en: 'The cemetery holds 39 rock-cut tombs.', ar: 'الجبانة فيها 39 مقبرة محفورة في الصخر.'}},
+    {text: {en: 'It holds 39 rock-cut tombs.', ar: 'فيها مقابر محفورة في الصخر.'}},
+  ]}};
+  const rows = parityReport('probe', art as any);
+  assert.equal(rows.length, 1);
+  assert.deepEqual(rows[0].onlyEn, [39]);
+});
+
 // Ratchet: the report prints its count on every run and may only fall. It becomes a gate at zero.
 test('the parity report does not grow', async () => {
   const fs = await import('node:fs');
