@@ -4333,7 +4333,8 @@
         "https://re.public.polimi.it/bitstream/11311/971814/1/belmagliPP15031.pdf",
         "https://egymonuments.gov.eg/en/archaeological-sites/dahshur/",
         "https://www.bbc.com/news/world-middle-east-48976265",
-        "https://www.egyptindependent.com/gizas-bent-pyramid-alkaa-pyramid-open-to-public-for-first-time-since-1965/"
+        "https://www.egyptindependent.com/gizas-bent-pyramid-alkaa-pyramid-open-to-public-for-first-time-since-1965/",
+        "https://whc.unesco.org/en/list/86/"
       ],
       "items": [
         {
@@ -4468,7 +4469,34 @@
         "https://egymonuments.gov.eg/en/archaeological-sites/dahshur/",
         "https://www.bbc.com/news/world-middle-east-48976265",
         "https://www.egyptindependent.com/gizas-bent-pyramid-alkaa-pyramid-open-to-public-for-first-time-since-1965/"
-      ]
+      ],
+      "numberSources": {
+        "1979": {
+          "urls": [
+            "https://whc.unesco.org/en/list/86/"
+          ],
+          "reason": "UNESCO's own inscription record for the property gives 1979 as the year the pyramid fields from Giza to Dahshur were inscribed; the ministry page repeats it, so the year stands on the primary record."
+        },
+        "54.5 degrees": {
+          "urls": [
+            "https://re.public.polimi.it/bitstream/11311/971814/1/belmagliPP15031.pdf"
+          ],
+          "reason": "The lower face is given by the peer-reviewed paper as 54 degrees 28 minutes, written here as 54.5; no second publisher states the lower angle, so it stands on the paper with the reason written here."
+        },
+        "49 metres": {
+          "urls": [
+            "https://re.public.polimi.it/bitstream/11311/971814/1/belmagliPP15031.pdf"
+          ],
+          "reason": "The break height is the paper's own statement (the slope changes at a height of 49 metres); no second publisher gives that height at the same precision, so it stands on the paper with the reason written here."
+        },
+        "43 degrees": {
+          "urls": [
+            "https://re.public.polimi.it/bitstream/11311/971814/1/belmagliPP15031.pdf",
+            "https://www.ancient-egypt.org/topography/dashur/red_pyramid.html"
+          ],
+          "reason": "The upper face is given as 43 degrees 40 minutes by the paper and 43 degrees 22 minutes by ancient-egypt.org; the difference is under twenty minutes, so the copy says about 43 degrees and both publishers carry it."
+        }
+      }
     },
     "nearby": {
       "en": "Places to consider for a wider trip. This is an editorial selection, not a nearest-place ranking or a walking route. Check each journey and visitor arrangement separately.",

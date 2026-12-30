@@ -33,6 +33,6 @@ test('the parity report does not grow', async () => {
   }
   console.log(`number-parity: ${count} item(s) where the two languages do not carry the same numbers`);
   // Ceiling measured on main on 2026-12-30, after mosque-of-ibn-tulun, dahshur, bahariya and
-  // valley-kings landed. It may only fall; raising it needs a reason written here.
-  assert.ok(count <= 22, `parity went up to ${count} (ceiling 22, measured 2026-12-30): fix it or record why before raising the ceiling`);
+  // valley-kings landed and dendera was fixed. It may only fall; raising it needs a reason here.
+  assert.ok(count <= 20, `parity went up to ${count} (ceiling 20, measured on main 2026-12-30): fix it or record why before raising the ceiling`);
 });
