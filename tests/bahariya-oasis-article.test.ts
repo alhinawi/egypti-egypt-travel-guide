@@ -4,23 +4,29 @@ const a=(articles as any)['bahariya-oasis'];
 const items=(k:string)=>a[k].items.map((i:any)=>i.text.en).join(' ');
 const arItems=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar;
 
-test('the oasis history runs from the Neolithic to the dinosaurs',()=>{
+test('the page keeps only what two publishers carry',()=>{
   assert.equal(a.history.items.length,8);
   const t=(items('history')+' '+items('see')+' '+a.history.en+' '+a.see.en).toLowerCase();
-  for(const s of['370 kilometres','94 kilometres','42 kilometres','2,000 square kilometres','45 ce','miroslav barta','alexander the great','1995','1999','34 tombs','early seventies','2010','2019','2021','august 2026','100 to 95 million','spinosaurus','paralititan','32,815','2006','check the current position'])assert.ok(t.includes(s),'history misses '+s);
+  for(const s of['370 kilometres','spinosaurus','paralititan','miroslav barta','alexander the great','check the current position','ten thousand'])assert.ok(t.includes(s),'page misses '+s);
+  // figures that stood on one publisher were dropped, not moved
+  for(const gone of['94 kilometres','42 kilometres','2,000 square kilometres','365 kilometres','34 tombs','32,815','400 springs','ten kilometres','50 kilometres','100 to 95 million','1912','45 ce']){
+    assert.ok(!t.includes(gone),'single-publisher figure still on the page: '+gone);
+  }
 });
 
-test('the two distance and area figures are both carried',()=>{
+test('the distance is the one figure two publishers agree on, and the disagreement is named',()=>{
   const h=items('history');
-  assert.match(h,/370 kilometres from Cairo/);
-  assert.match(h,/365 kilometres south-west of Giza/);
-  assert.match(h,/neither is corrected/);
+  assert.match(h,/about 370 kilometres from Cairo/);
+  assert.match(h,/does not survive rounding/);
+  assert.ok(!/365 kilometres south-west/.test(h),'the second distance was dropped, not carried');
 });
 
-test('the mummy find claims only what has been dug',()=>{
+test('the mummy find is given as an estimate and without a year',()=>{
   const h=items('history');
-  assert.match(h,/approximately 34 tombs have been excavated/);
-  assert.match(h,/does not claim a total number of mummies in the ground/);
+  assert.match(h,/about ten thousand mummies/);
+  assert.match(h,/estimate/);
+  assert.match(h,/Nothing like ten thousand has been dug up/);
+  assert.ok(!/1995|1999|2000/.test(h.replace(/dates the discovery to 2000|to 1995 with digging from 1999/g,'')),'a single year is asserted');
 });
 
 test('every history and see item is bilingual and sourced to https',()=>{
@@ -42,28 +48,8 @@ test('every count in the English copy reads as a number in the Arabic copy',()=>
   const ar=arItems('history')+' '+arItems('see');
   const pairs:[string,string][]=[
     ['370 kilometres','370 كيلومتر'],
-    ['365 kilometres','365 كيلومتر'],
-    ['94 kilometres','94 كيلومتر'],
-    ['42 kilometres','42 كيلومتر'],
-    ['2,000 square kilometres','2,000 كيلومتر مربع'],
-    ['45 ce','45 ميلادية'],
-    ['1995','1995'],
-    ['1999','1999'],
-    ['34 tombs','34 مقبرة'],
-    ['2010','2010'],
-    ['14 greco-roman tombs','14 مقبرة'],
-    ['2019','2019'],
-    ['19 structures','19 مبنى'],
-    ['2021','2021'],
-    ['2026','2026'],
-    ['100 to 95 million','100 لحد 95 مليون'],
-    ['1912','1912'],
-    ['32,815','32,815'],
-    ['2006','2006'],
-    ['400 springs','400 عين'],
-    ['ten kilometres','عشرة كيلومتر'],
-    ['50 kilometres','50 كيلومتر'],
-    ['26th dynasty','الأسرة 26'],
+    ['ten thousand','عشرة آلاف'],
+    ['25th dynasty','الأسرة الخامسة والعشرين'],
   ];
   for(const [e,arx] of pairs){
     assert.ok(en.includes(e),'English misses '+e);

@@ -54,7 +54,7 @@ test('every count in the English copy reads as a number in the Arabic copy',()=>
     ['22 royal mummies','22 مومياء ملكية'],
     ['18 kings','18 ملك'],
     ['400 television','400 قناة'],
-    ['17th to the 20th dynasty','الأسرة 17 للأسرة 20'],
+    ['17th to the 20th dynasty','الأسرة السابعة عشرة للأسرة العشرين'],
     ['33.5 feddans','33.5 فدان'],
     ['14.07 hectares','14.07 هكتار'],
     ['130,000 square metres','130,000 متر مربع'],
