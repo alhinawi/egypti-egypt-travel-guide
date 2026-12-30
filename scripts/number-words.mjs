@@ -13,15 +13,16 @@ const root = path.dirname(new URL(import.meta.url).pathname)
 export const ALLOWLIST_FILE = path.join(root, 'number-words-allowlist.json')
 
 const EN_NUM = '(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|million|dozen)'
-const EN_NOUN = '(?:tombs?|graves?|statues?|pieces?|visitors?|people|persons?|chambers?|columns?|rooms?|gates?|minarets?|domes?|phases?|stages?|periods?|dynast(?:y|ies)|years?|decades?|centur(?:y|ies)|metres?|meters?|kilometres?|kilometers?|miles?|feet|steps?|tonnes?|tons?|mummies|objects?|manuscripts?|volumes?|books?|items?|sites?|temples?|mosques?|churches?|monasteries|pylons?|obelisks?|soldiers|workers|families|houses|villages?|wells?|courtyards?|halls?|walls?|floors?|storeys?|stories|towers?|baths?|pools?|acres?|hectares?|kilns?|boats?|ships?|camels?|horses?|coins?|lamps?|icons?|frescoes|paintings?|reliefs?|sarcophagi|coffins?|mastabas?|chapels?|altars?|basins?|granaries|granary|officials|priests|kings|queens|sons|daughters)'
+const EN_NOUN = '(?:tombs?|graves?|statues?|pieces?|visitors?|people|persons?|chambers?|columns?|rooms?|gates?|minarets?|domes?|phases?|stages?|periods?|dynast(?:y|ies)|years?|decades?|centur(?:y|ies)|metres?|meters?|kilometres?|kilometers?|miles?|feet|steps?|tonnes?|tons?|mummies|objects?|manuscripts?|volumes?|books?|items?|sites?|temples?|mosques?|churches?|monasteries|pylons?|obelisks?|soldiers|workers|families|houses|villages?|wells?|courtyards?|halls?|walls?|floors?|storeys?|stories|towers?|baths?|pools?|acres?|feddans?|hectares?|kilns?|boats?|ships?|camels?|horses?|coins?|lamps?|icons?|frescoes|paintings?|reliefs?|sarcophagi|coffins?|mastabas?|chapels?|altars?|basins?|granaries|granary|officials|priests|kings|queens|sons|daughters)'
 
 // Strict: the number word, at most two adjective words, then the counted noun.
 const EN_STRICT = new RegExp(`\\b(${EN_NUM}(?:[- ]${EN_NUM})?(?:\\s+${EN_NUM})?)(?:\\s+(?!of\\b)[a-z][a-z-]+){0,2}\\s+(${EN_NOUN})\\b`, 'gi')
 // Loose: any number word, used only for the report.
 const EN_LOOSE = new RegExp(`\\b(${EN_NUM}(?:[- ]${EN_NUM})?)\\b`, 'gi')
 
+const EN_HALF = new RegExp(`\\b((?:${EN_NUM})(?:\\s+[a-z][a-z-]+){0,2}\\s+and\\s+a\\s+half)(?:\\s+(?!of\\b)[a-z][a-z-]+){0,2}\\s+(${EN_NOUN})\\b`, 'gi')
 const AR_NUM = '(?:واحد|واحدة|اتنين|اثنين|تلاتة|ثلاثة|أربعة|اربعة|خمسة|ستة|سبعة|تمانية|ثمانية|تسعة|عشرة|حداشر|اتناشر|عشرين|تلاتين|ثلاثين|أربعين|اربعين|خمسين|ستين|سبعين|تمانين|ثمانين|تسعين|مية|ميتين|تلاتمية|ربعمية|خمسمية|ستمية|سبعمية|تمنمية|تسعمية|ألف|الف|مليون)'
-const AR_NOUN = '(?:مقبرة|مقابر|تمثال|تماثيل|عمود|أعمدة|قاعة|قاعات|بوابة|بوابات|مئذنة|مآذن|قبة|قباب|فترة|فترات|مرحلة|مراحل|أسرة|سنة|سنين|متر|كيلو|خطوة|خطوات|طن|مومياء|مومياوات|قطعة|قطع|مخطوط|مخطوطات|كتاب|كتب|موقع|معبد|معابد|جامع|جوامع|كنيسة|كنائس|دير|أديرة|مسلة|مسلات|جندي|عمال|بيت|منزل|قرية|قرى|بئر|آبار|فناء|صالة|حائط|طابق|مدرسة|مدارس|سبيل|أسبلة|حمام|حمامات|سور|أسوار|برج|أبراج|خزان|خزانات)'
+const AR_NOUN = '(?:مقبرة|مقابر|تمثال|تماثيل|عمود|أعمدة|قاعة|قاعات|بوابة|بوابات|مئذنة|مآذن|قبة|قباب|فترة|فترات|مرحلة|مراحل|أسرة|سنة|سنين|متر|كيلو|خطوة|خطوات|طن|مومياء|مومياوات|قطعة|قطع|مخطوط|مخطوطات|كتاب|كتب|موقع|معبد|معابد|جامع|جوامع|كنيسة|كنائس|دير|أديرة|مسلة|مسلات|جندي|عمال|بيت|منزل|قرية|قرى|بئر|آبار|فناء|صالة|حائط|طابق|مدرسة|مدارس|سبيل|أسبلة|حمام|حمامات|سور|أسوار|برج|أبراج|خزان|خزانات|فدان|أفدنة|فدّان)'
 const AR_STRICT = new RegExp(`(${AR_NUM})(?:\\s+(?!من\\b|في\\b|على\\b)\\S+){0,2}\\s+(${AR_NOUN})\\b`, 'g')
 const AR_LOOSE = new RegExp(AR_NUM, 'g')
 
@@ -41,6 +42,14 @@ export function scanText(text, lang) {
   while ((m = re.exec(text))) {
     strict.push({lang, form: m[0].replace(/\s+/g, ' ').trim(), sentence: sentenceAround(text, m.index, m[0].length)})
     if (re.lastIndex === m.index) re.lastIndex++
+  }
+  if (lang === 'en') {
+    EN_HALF.lastIndex = 0
+    let h
+    while ((h = EN_HALF.exec(text))) {
+      strict.push({lang, form: h[0].replace(/\s+/g, ' ').trim(), sentence: sentenceAround(text, h.index, h[0].length)})
+      if (EN_HALF.lastIndex === h.index) EN_HALF.lastIndex++
+    }
   }
   const re2 = lang === 'en' ? EN_LOOSE : AR_LOOSE
   re2.lastIndex = 0
