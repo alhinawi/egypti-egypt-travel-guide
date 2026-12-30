@@ -83,3 +83,25 @@ test('a figure that appears only in the Arabic text is audited',()=>{
   const r=auditPage('probe',art as any,[]);
   assert.ok(r.problems.some(p=>p.includes('26,318')),'the Arabic-only figure was not audited');
 });
+
+test('a vague quantity is reported, and only money or a big magnitude is gated', async () => {
+  const m = await import('../scripts/number-words.mjs');
+  const check = (text: string, lang: 'en' | 'ar') =>
+    m.checkItem('probe', 'history', 0, { text: lang === 'en' ? { en: text } : { ar: text } }, []);
+  // captured, never blocked: a vague word is not a claim to a figure
+  for (const [text, lang] of [['a few millimetres of rain a year', 'en'], ['millimetres, a few', 'en'], ['كام ملليمتر', 'ar']] as const) {
+    const r = check(text, lang);
+    assert.deepEqual(r.problems, [], `${text} should not fail the gate`);
+    assert.ok(r.report.some((x: any) => x.form), `${text} should be captured in the report`);
+  }
+  // blocked: "a few" carrying money or a magnitude
+  for (const [text, lang] of [['a few million pounds', 'en'], ['several billion dollars', 'en'], ['كام مليون جنيه', 'ar'], ['شوية مليار', 'ar']] as const) {
+    const r = check(text, lang);
+    assert.ok(r.problems.length > 0, `${text} must fail the gate`);
+  }
+  // ordinary words stay out of the capture
+  for (const [text, lang] of [['عدد من المباني', 'ar'], ['كذا مبنى', 'ar']] as const) {
+    const r = check(text, lang);
+    assert.deepEqual(r.report.filter((x: any) => x.form).map((x: any) => x.form), []);
+  }
+});

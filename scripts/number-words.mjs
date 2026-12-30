@@ -30,9 +30,22 @@ const AR_NOUN = '(?:مقبرة|مقابر|تمثال|تماثيل|عمود|أع�
 // The units the gate covers: length, area, weight, money, angle. A strict hit only fails
 // the build when the counted noun is one of these; a counted thing (gates, minarets, years
 // of age) stays in the report and is settled by the page review.
-const UNIT_EN = '(?:metres?|meters?|kilometres?|kilometers?|miles?|feet|foot|tonnes?|tons?|hectares?|feddans?|acres?|pounds?|dinars?|dollars?|euros?|degrees?)'
-const UNIT_AR = '(?:متر|مترين|أمتار|امتار|كيلومتر|كيلومترين|كيلومترات|كيلو|ميل|ميلين|أميال|اميال|قدم|طن|طنين|أطنان|اطنان|فدان|فدّان|فدنين|أفدنة|افدنة|هكتار|هكتارين|هكتارات|جنيه|جنيهين|جنيهات|دينار|دينارين|دنانير|دولار|دولارين|دولارات|يورو|درجة|درجتين|درجات|جرام|لتر|لترات)'
+const UNIT_EN = '(?:millimetres?|millimeters?|centimetres?|centimeters?|metres?|meters?|kilometres?|kilometers?|miles?|feet|foot|tonnes?|tons?|hectares?|feddans?|acres?|pounds?|dinars?|dollars?|euros?|degrees?)'
+const UNIT_AR = '(?:ملليمتر|مليمتر|ملليمترات|سنتيمتر|متر|مترين|أمتار|امتار|كيلومتر|كيلومترين|كيلومترات|كيلو|ميل|ميلين|أميال|اميال|قدم|طن|طنين|أطنان|اطنان|فدان|فدّان|فدنين|أفدنة|افدنة|هكتار|هكتارين|هكتارات|جنيه|جنيهين|جنيهات|دينار|دينارين|دنانير|دولار|دولارين|دولارات|يورو|درجة|درجتين|درجات|جرام|لتر|لترات)'
 const UNIT_NOUN = new RegExp(`(?:${UNIT_EN}|${UNIT_AR})(?![\\p{L}\\p{M}])`, 'iu')
+// Vague quantities: not a figure, so they are reported and never gated — except when the
+// vagueness is attached to money or to a magnitude in the millions, where "a few" is doing
+// the work of a claim. «عدد» and «كذا» are left out on purpose: they are ordinary words
+// ("a number of buildings"), not quantities.
+const EN_VAGUE = '(?:a few|a handful of|several|a couple of)'
+const AR_VAGUE = '(?:كام|شوية|بضع|بضعة)'
+const MONEY_OR_BIG = '(?:pounds?|dinars?|dollars?|euros?|جنيه|جنيهات|دينار|دنانير|دولار|يورو|million|billion|trillion|مليون|مليار|ألف|الف|thousand)'
+const EN_VAGUE_UNIT = new RegExp(`\\b(${EN_VAGUE}(?:\\s+[a-z][a-z-]+){0,2}\\s+(${UNIT_EN}))\\b`, 'gi')
+const EN_UNIT_VAGUE = new RegExp(`\\b((${UNIT_EN})\\s*,\\s*${EN_VAGUE})\\b`, 'gi')
+const AR_VAGUE_UNIT = new RegExp(`(?<![\\p{L}\\p{M}])(${AR_VAGUE}(?:\\s+[\\u0600-\\u06FF]+){0,2}\\s+(${UNIT_AR}))(?![\\p{L}\\p{M}])`, 'gu')
+const VAGUE_BIG = new RegExp(MONEY_OR_BIG, 'iu')
+const EN_VAGUE_MONEY = new RegExp(`\\b(${EN_VAGUE}(?:\\s+[a-z][a-z-]+){0,2}\\s+${MONEY_OR_BIG})\\b`, 'gi')
+const AR_VAGUE_MONEY = new RegExp(`(?<![\\p{L}\\p{M}])(${AR_VAGUE}(?:\\s+[\\u0600-\\u06FF]+){0,2}\\s+${MONEY_OR_BIG})(?![\\p{L}\\p{M}])`, 'gu')
 const AR_FRAC = '(?:نص|نصف|ربع|تلت|تلات\\s+اربع)'
 const AR_STRICT = new RegExp(`(?<![\\p{L}\\p{M}])(و?(?:ال)?${AR_NUM}(?:\\s+و?${AR_NUM})?(?:\\s+${AR_FRAC})?)(?:\\s+(?!من\\s|في\\s|على\\s)(?!و${AR_NUM}(?![\\p{L}\\p{M}]))\\S+){0,2}\\s+(${AR_NOUN})(?![\\p{L}\\p{M}])`, 'gu')
 const AR_FRAC_NOUN = new RegExp(`(?<![\\p{L}\\p{M}])(${AR_FRAC}\\s+(?:ال)?${AR_NOUN})(?![\\p{L}\\p{M}])`, 'gu')
@@ -82,6 +95,16 @@ export function scanText(text, lang) {
     while ((h = EN_HALF.exec(text))) {
       strict.push({lang, form: h[0].replace(/\s+/g, ' ').trim(), sentence: sentenceAround(text, h.index, h[0].length)})
       if (EN_HALF.lastIndex === h.index) EN_HALF.lastIndex++
+    }
+  }
+  const vagueRe = lang === 'en' ? [EN_VAGUE_UNIT, EN_UNIT_VAGUE, EN_VAGUE_MONEY] : [AR_VAGUE_UNIT, AR_VAGUE_MONEY]
+  for (const rx of vagueRe) {
+    rx.lastIndex = 0
+    let v
+    while ((v = rx.exec(text))) {
+      if (covered(v.index, v.index + v[0].length)) continue
+      strict.push({lang, form: v[0].replace(/\s+/g, ' ').trim(), vague: true, sentence: sentenceAround(text, v.index, v[0].length)})
+      spans.push([v.index, v.index + v[0].length])
     }
   }
   const re2 = lang === 'en' ? EN_LOOSE : AR_LOOSE
@@ -138,6 +161,12 @@ export function checkItem(pageId, section, index, item, allow) {
     const {strict, loose} = scanText(text, lang)
     for (const hit of strict) {
       report.push({page: pageId, section, item: index + 1, lang, form: hit.form, sentence: hit.sentence})
+      if (hit.vague) {
+        if (VAGUE_BIG.test(hit.form)) {
+          problems.push(`${pageId} ${section} item ${index + 1} [${lang}]: "${hit.form}" is a vague quantity on money or a large magnitude and needs a figure with sources, or plain wording`)
+        }
+        continue
+      }
       if (!UNIT_NOUN.test(hit.form)) continue
       const inSources = registered.some(k => k.replace(/\s+/g, ' ').trim().toLowerCase().includes(hit.form.toLowerCase()))
       const inAllow = allowSet.has(`${pageId}|${section}|${index + 1}|${lang}|${hit.form}`)
