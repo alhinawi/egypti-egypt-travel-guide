@@ -42,7 +42,7 @@ test('Qena says plainly that the ancient town is under the streets and Dendera i
 
 test('the two official accounts of the first mosque and the battle dates are both printed, with no verdict',()=>{
   const h=itemTexts('history');
-  assert.match(h,/sixty years before the saint's death/);
+  assert.match(h,/well before the saint's death/);
   assert.match(h,/built after he died/);
   assert.match(h,/Both dates for the first building are printed here/);
   assert.match(h,/prints one year for the victory and a different one for the battle/);

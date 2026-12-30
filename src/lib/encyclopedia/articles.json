@@ -1039,8 +1039,8 @@
       "items": [
         {
           "text": {
-            "en": "The building divides the collection for you by floor. The ground floor is the large stone: statues, reliefs and architectural pieces arranged clockwise in date order from the Predynastic to the Greco-Roman period, with the New Kingdom material generally bigger than what came before. The first floor is the small material: papyri, coins in gold, silver and bronze, textiles, and wooden sarcophagi, with the papyri mostly fragments because of what two thousand years did to them, and coins that are not only Egyptian but Greek, Roman and Islamic.",
-            "ar": "المبنى بيقسم المجموعة بدالك بالدور. الدور الأرضي للحجر الكبير: تماثيل ونقوش وعناصر معمارية مرتبة في اتجاه عقارب الساعة بالتاريخ من عصور ما قبل الأسرات للعصر اليوناني الروماني، وحاجات الدولة الحديثة فيه أكبر عموماً من اللي قبلها. والدور الأول للحاجات الصغيرة: برديات وعملات دهب وفضة وبرونز ومنسوجات وتوابيت خشب، والبرديات أغلبها شقف صغيرة بسبب اللي عملته فيها ألفين سنة، والعملات مش مصرية بس لكن يونانية ورومانية وإسلامية."
+            "en": "The building divides the collection for you by floor. The ground floor is the large stone: statues, reliefs and architectural pieces arranged clockwise in date order from the Predynastic to the Greco-Roman period, with the New Kingdom material generally bigger than what came before. The first floor is the small material: papyri, coins in gold, silver and bronze, textiles, and wooden sarcophagi, with the papyri mostly fragments because of what the centuries did to them, and coins that are not only Egyptian but Greek, Roman and Islamic.",
+            "ar": "المبنى بيقسم المجموعة بدالك بالدور. الدور الأرضي للحجر الكبير: تماثيل ونقوش وعناصر معمارية مرتبة في اتجاه عقارب الساعة بالتاريخ من عصور ما قبل الأسرات للعصر اليوناني الروماني، وحاجات الدولة الحديثة فيه أكبر عموماً من اللي قبلها. والدور الأول للحاجات الصغيرة: برديات وعملات دهب وفضة وبرونز ومنسوجات وتوابيت خشب، والبرديات أغلبها شقف صغيرة بسبب اللي عملته فيها القرون، والعملات مش مصرية بس لكن يونانية ورومانية وإسلامية."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Egyptian_Museum",
@@ -1448,7 +1448,16 @@
             "https://en.wikipedia.org/wiki/Egyptian_Museum",
             "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A",
             "https://english.ahram.org.eg/News/473299.aspx"
-          ]
+          ],
+          "numberSources": {
+            "three thousand years": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Egyptian_Museum",
+                "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A"
+              ],
+              "reason": "the age of the bracelet is an estimate: the copy says \"about\", and both references give it that way"
+            }
+          }
         }
       ]
     },
@@ -3123,7 +3132,8 @@
               "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
               "https://aeraweb.org/"
             ]
-          }
+          },
+          "singleSource": "the phrase 'in the last thirty years' says how scholarship has changed, not a measurement or a count; it is a period reference, so no figure is claimed for it"
         },
         {
           "text": {
@@ -29166,8 +29176,8 @@
         },
         {
           "text": {
-            "en": "Under the Mamluks and the Ottomans it was a naval base, not a harbour town. The last Mamluk sultan sent a force under Selman Reis to defend it against the Portuguese, which cost him troops he needed in the Mediterranean. Ottoman fleets at Suez disputed the Indian Ocean with the Portuguese for two centuries, and the German traveller Carsten Niebuhr counted twenty ships a year sailing from here to Jeddah in the eighteenth century. By the French invasion it was an unimportant town again, and the fighting that followed left most of it in ruins.",
-            "ar": "أيام المماليك والعثمانيين كانت قاعدة بحرية مش بلد مينا. آخر سلطان مملوكي بعت قوة بقيادة سلمان رئيس تدافع عنها ضد البرتغال، وده كلّفه جنود كان محتاجهم في البحر المتوسط. والأسطول العثماني في السويس نافس البرتغال في المحيط الهندي قرنين، والرحالة الألماني كارستن نيبور عدّ في القرن التمنتاشر عشرين سفينة في السنة بتسافر من هنا لجدة. ولحد الغزو الفرنساوي بقت بلدة مش مهمة تاني، والقتال اللي بعده ساب أغلبها خرابة."
+            "en": "Under the Mamluks and the Ottomans it was a naval base, not a harbour town. The last Mamluk sultan sent a force under Selman Reis to defend it against the Portuguese, which cost him troops he needed in the Mediterranean. Ottoman fleets at Suez disputed the Indian Ocean with the Portuguese for two centuries, and the German traveller Carsten Niebuhr counted the ships sailing from here to Jeddah in a year in the eighteenth century. By the French invasion it was an unimportant town again, and the fighting that followed left most of it in ruins.",
+            "ar": "أيام المماليك والعثمانيين كانت قاعدة بحرية مش بلد مينا. آخر سلطان مملوكي بعت قوة بقيادة سلمان رئيس تدافع عنها ضد البرتغال، وده كلّفه جنود كان محتاجهم في البحر المتوسط. والأسطول العثماني في السويس نافس البرتغال في المحيط الهندي قرنين، والرحالة الألماني كارستن نيبور عدّ في القرن التمنتاشر السفن اللي بتسافر من هنا لجدة في السنة. ولحد الغزو الفرنساوي بقت بلدة مش مهمة تاني، والقتال اللي بعده ساب أغلبها خرابة."
           },
           "source_urls": [
             "https://www.britannica.com/place/Suez-Egypt",
@@ -34531,8 +34541,8 @@
         },
         {
           "text": {
-            "en": "The mosque over his tomb is the building the town is known for, and the reason crowds arrive. Its first building is dated inconsistently even in official accounts: the Awqaf Ministry puts the first mosque sixty years before the saint's death, which would have made him a child, and the state information service says it was built after he died. The fabric standing now is not in dispute. It was rebuilt in the reign of King Farouk and enlarged since to a prayer hall of about two thousand square metres, with four iwans around a courtyard, a pair of columns in front of each, the qibla iwan on the east, the minaret at the south-east corner and the domed tomb chamber in the north. Both dates for the first building are printed here as the two official pages print them.",
-            "ar": "الجامع اللي على ضريحه هو اللي البلد معروفة بيه، وهو سبب الزحمة. وأول بناء فيه متأرخ بشكل مش متفق عليه حتى في الكلام الرسمي: وزارة الأوقاف بتحط أول جامع ستين سنة قبل وفاة الولي، وده كان هيخليه عيل صغير، وجهة الاستعلامات بتقول إنه اتبنى بعد ما مات. أما المبني الواقف دلوقتي فمفيش عليه خلاف. اتبنى من جديد في عهد الملك فاروق واتوسّع بعد كده لحد ما المصلى بقى حوالي ألفين متر مربع، بأربع إيوانات حوالين صحن، وقصاد كل واحد عمودين، وإيوان القبلة في الشرق، والمئذنة في الركن الجنوبي الشرقي، وغرفة الضريح اللي عليها قبة في الشمال. والتاريخين بتوع أول بناء مكتوبين هنا زي ما الصفحتين الرسميتين كتبوهم."
+            "en": "The mosque over his tomb is the building the town is known for, and the reason crowds arrive. Its first building is dated inconsistently even in official accounts: the Awqaf Ministry puts the first mosque well before the saint's death, which would have made him a child, and the state information service says it was built after he died. The fabric standing now is not in dispute. It was rebuilt in the reign of King Farouk and enlarged since to a prayer hall of about two thousand square metres, with four iwans around a courtyard, a pair of columns in front of each, the qibla iwan on the east, the minaret at the south-east corner and the domed tomb chamber in the north. Both dates for the first building are printed here as the two official pages print them.",
+            "ar": "الجامع اللي على ضريحه هو اللي البلد معروفة بيه، وهو سبب الزحمة. وأول بناء فيه متأرخ بشكل مش متفق عليه حتى في الكلام الرسمي: وزارة الأوقاف بتحط أول جامع قبل وفاة الولي بفترة، وده كان هيخليه عيل صغير، وجهة الاستعلامات بتقول إنه اتبنى بعد ما مات. أما المبني الواقف دلوقتي فمفيش عليه خلاف. اتبنى من جديد في عهد الملك فاروق واتوسّع بعد كده لحد ما المصلى بقى حوالي ألفين متر مربع، بأربع إيوانات حوالين صحن، وقصاد كل واحد عمودين، وإيوان القبلة في الشرق، والمئذنة في الركن الجنوبي الشرقي، وغرفة الضريح اللي عليها قبة في الشمال. والتاريخين بتوع أول بناء مكتوبين هنا زي ما الصفحتين الرسميتين كتبوهم."
           },
           "source_urls": [
             "https://awkafonline.gov.eg/about/mosques/67/%D9%85%D8%B3%D8%AC%D8%AF-%D8%B3%D9%8A%D8%AF%D9%8A-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A6%D9%8A",
@@ -53069,8 +53079,8 @@
         },
         {
           "text": {
-            "en": "The site is still being dug. In February 2019 Egyptian archaeologists found fifty mummy collections in linen, stone coffins and wooden sarcophagi of the Ptolemaic period, twelve of them children, in four chambers nine metres down. In January 2020 a mission headed by Mustafa Waziri reported collective graves of senior officials and high priests of Thoth, with twenty coffins including five carved limestone anthropoid sarcophagi.",
-            "ar": "الموقع لسه بيتحفر. في فبراير 2019 علماء آثار مصريين لقوا خمسين مجموعة مومياوات في كتان وتوابيت حجر وتوابيت خشب من العصر البطلمي، اتناشر منهم أطفال، في أربع أوض على عمق تسعة متر. وفي يناير 2020 بعثة برياسة مصطفى وزيري قالت إنها لقت مقابر جماعية لكبار الموظفين وكهنة تحوت الكبار، وفيها عشرين تابوت منهم خمسة توابيت حجر جيري منحوتة بشكل آدمي وعليها كتابة هيروغليفية."
+            "en": "The site is still being dug. In February 2019 Egyptian archaeologists found fifty mummy collections in linen, stone coffins and wooden sarcophagi of the Ptolemaic period, twelve of them children, in four chambers nine metres down. In January 2020 a mission headed by Mustafa Waziri reported collective graves of senior officials and high priests of Thoth, with a group of coffins including carved limestone anthropoid sarcophagi.",
+            "ar": "الموقع لسه بيتحفر. في فبراير 2019 علماء آثار مصريين لقوا خمسين مجموعة مومياوات في كتان وتوابيت حجر وتوابيت خشب من العصر البطلمي، اتناشر منهم أطفال، في أربع أوض على عمق تسعة متر. وفي يناير 2020 بعثة برياسة مصطفى وزيري قالت إنها لقت مقابر جماعية لكبار الموظفين وكهنة تحوت الكبار، وفيها مجموعة توابيت منها توابيت حجر جيري منحوتة بشكل آدمي وعليها كتابة هيروغليفية."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/news/the-first-archaeological-discovery-for-2019-in-the-area-of-tuna-al-jabal-in-minya-governorate/",
