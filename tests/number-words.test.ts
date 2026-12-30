@@ -95,9 +95,10 @@ test('a vague quantity is reported, and only money or a big magnitude is gated',
     assert.ok(r.report.some((x: any) => x.vague), `${text} should be captured with vague: true`);
   }
   // blocked, and the message must send the writer to wording, not to a source
-  for (const [text, lang] of [['a few million pounds', 'en'], ['several billion dollars', 'en'], ['a few hundred pounds', 'en'], ['كام مليون جنيه', 'ar'], ['شوية مليار جنيه', 'ar']] as const) {
+  for (const [text, lang] of [['a few million pounds', 'en'], ['several billion dollars', 'en'], ['a few hundred pounds', 'en'], ['a few billion', 'en'], ['several trillion', 'en'], ['كام مليون جنيه', 'ar'], ['شوية مليار جنيه', 'ar'], ['شوية مليار', 'ar'], ['كام مليون', 'ar']] as const) {
     const r = check(text, lang);
     assert.ok(r.problems.length > 0, `${text} must fail the gate`);
+    assert.ok(r.report.some((x: any) => x.vague), `${text} must be captured by the vague scan, not by the numeric one`);
     assert.match(r.problems[0], /vague quantity on money or a large magnitude/, `${text}: the message must name the vague money rule, not the source rule`);
     assert.ok(!/numberSources/.test(r.problems[0]), `${text}: a vague phrase must not be answered with "add a source"`);
   }

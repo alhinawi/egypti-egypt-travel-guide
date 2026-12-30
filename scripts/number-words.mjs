@@ -35,11 +35,12 @@ const UNIT_AR = '(?:ملليمتر|مليمتر|ملليمترات|سنتيمت�
 const UNIT_NOUN = new RegExp(`(?:${UNIT_EN}|${UNIT_AR})(?![\\p{L}\\p{M}])`, 'iu')
 // Vague quantities: not a figure, so they are reported and never gated — except when the
 // vagueness is attached to money or to a magnitude in the millions, where "a few" is doing
-// the work of a claim. «عدد» and «كذا» are left out on purpose: they are ordinary words
+// the work of a claim. A vague thousand is not a claim («a few thousand visitors»), so thousand and
+// ألف are deliberately outside the money-or-big list; «عدد» and «كذا» are left out on purpose: they are ordinary words
 // ("a number of buildings"), not quantities.
 const EN_VAGUE = '(?:a few|a handful of|several|a couple of)'
 const AR_VAGUE = '(?:كام|شوية|بضع|بضعة)'
-const MONEY_OR_BIG = '(?:pounds?|dinars?|dollars?|euros?|جنيه|جنيهات|دينار|دنانير|دولار|يورو|million|billion|trillion|مليون|مليار|ألف|الف|thousand)'
+const MONEY_OR_BIG = '(?:pounds?|dinars?|dollars?|euros?|جنيه|جنيهات|دينار|دنانير|دولار|يورو|million|billion|trillion|مليون|مليار)'
 const EN_VAGUE_UNIT = new RegExp(`\\b(${EN_VAGUE}(?:\\s+[a-z][a-z-]+){0,2}\\s+(${UNIT_EN}))\\b`, 'gi')
 const EN_UNIT_VAGUE = new RegExp(`\\b((${UNIT_EN})\\s*,\\s*${EN_VAGUE})\\b`, 'gi')
 const AR_VAGUE_UNIT = new RegExp(`(?<![\\p{L}\\p{M}])(${AR_VAGUE}(?:\\s+[\\u0600-\\u06FF]+){0,2}\\s+(${UNIT_AR}))(?![\\p{L}\\p{M}])`, 'gu')

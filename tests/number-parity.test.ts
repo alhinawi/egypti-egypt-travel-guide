@@ -32,7 +32,9 @@ test('the parity report does not grow', async () => {
     count += parityReport(id, article).length;
   }
   console.log(`number-parity: ${count} item(s) where the two languages do not carry the same numbers`);
-  // Ceiling measured on main on 2026-12-30, after mosque-of-ibn-tulun, dahshur, bahariya and
-  // valley-kings landed and dendera was fixed. It may only fall; raising it needs a reason here.
-  assert.ok(count <= 20, `parity went up to ${count} (ceiling 20, measured on main 2026-12-30): fix it or record why before raising the ceiling`);
+  // The measured number is stored, not guessed: scripts/number-parity-baseline.json carries the
+  // count taken on main on 2026-12-30 and it may only fall. Lower it the moment the count drops.
+  const baseline = JSON.parse(fs.readFileSync('scripts/number-parity-baseline.json', 'utf8'));
+  assert.ok(count <= baseline.max, `parity went up to ${count}, measured ${baseline.max} on ${baseline.measured}: fix it or record why before raising the number`);
+  if (count < baseline.max) console.log(`number-parity: ${baseline.max - count} item(s) fixed — lower scripts/number-parity-baseline.json to ${count}`);
 });
