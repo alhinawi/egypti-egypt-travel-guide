@@ -1,5 +1,5 @@
 {
-  "max": 20,
+  "max": 0,
   "measured": "2026-12-30",
-  "note": "Items where the two languages do not carry the same figure, measured on main on 2026-12-30 (QA). It may only fall: lower max whenever the count drops, and delete this file when it reaches zero."
+  "note": "Items where the two languages do not carry the same figure. Zero as of 2026-12-30: the report is now a gate, and any new item fails the build."
 }

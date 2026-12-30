@@ -27,6 +27,12 @@ function values(text) {
   while ((m = re.exec(text))) {
     // A number glued to a letter is a catalogue label (BH15, KV7), not a figure.
     if (/[A-Za-z]$/.test(text.slice(Math.max(0, m.index - 1), m.index))) continue
+    // The same labels as the Arabic writes them: «إي1» is Borchardt's E1, «مقبرة طيبة 69» is TT69.
+    // A catalogue label is one fixed form; the two languages may spell its number in different
+    // scripts, so the label's digits are compared by the label, not as a figure.
+    const before = text.slice(Math.max(0, m.index - 16), m.index)
+    if (/إي\s*$/.test(before)) continue
+    if (/(?:مقبرة|مقابر)(?:\s+[\u0621-\u064A]+)?\s*$/.test(before)) continue
     let n = Number(m[1].replace(/,/g, '').replace(/\.$/, ''))
     if (!Number.isFinite(n)) continue
     // "1970s" in English is a decade; the Arabic writes «السبعينات». Both are a form, not a figure.
