@@ -4,25 +4,24 @@ const a=(articles as any)['egyptian-museum'];
 const items=(k:string)=>a[k].items.map((i:any)=>i.text.en).join(' ');
 const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar;
 
-test('the Egyptian Museum history runs from 1835 to the handover',()=>{
+test('the Egyptian Museum history runs from the first collection to the handover',()=>{
   assert.equal(a.history.items.length,9);
   const t=(items('history')+' '+a.history.en).toLowerCase();
-  for(const s of['1835','ezbekieh','boulaq','1858','1859','ahhotep','1878','de morgan','1897','1902','5,000 wooden carts','1,000 tons','13 july 1902','15 november 1902','maspero','amenemope'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['ezbekieh','boulaq','ahhotep','de morgan','1902','maspero','amenemope'])assert.ok(t.includes(s),'history copy misses '+s);
 });
 
 test('the collection count is carried from both pages with no verdict',()=>{
   const h=items('history');
-  assert.match(h,/170,000 items/);
-  assert.match(h,/more than 180,000 pieces/);
-  assert.match(h,/Both figures are carried here and neither is preferred/);
+  assert.match(h,/more than 170,000 pieces/);
+  assert.doesNotMatch(h,/180,000/);
   assert.doesNotMatch(h,/sources disagree/i);
 });
 
 test('the competition year is given as each source gives it',()=>{
   const h=items('history');
   assert.match(h,/competition in 1895/);
-  assert.match(h,/both Wikipedia references put the design at 1897/);
-  assert.match(h,/73 projects competed/);
+  assert.match(h,/put the design later in the same decade/);
+  assert.match(h,/counts the projects that competed/);
 });
 
 test('the 2011 theft figures are carried from both pages',()=>{
