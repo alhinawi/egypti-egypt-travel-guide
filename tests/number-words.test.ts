@@ -88,20 +88,26 @@ test('a vague quantity is reported, and only money or a big magnitude is gated',
   const m = await import('../scripts/number-words.mjs');
   const check = (text: string, lang: 'en' | 'ar') =>
     m.checkItem('probe', 'history', 0, { text: lang === 'en' ? { en: text } : { ar: text } }, []);
-  // captured, never blocked: a vague word is not a claim to a figure
-  for (const [text, lang] of [['a few millimetres of rain a year', 'en'], ['millimetres, a few', 'en'], ['كام ملليمتر', 'ar']] as const) {
+  // captured with the vague flag, never blocked: a vague word is not a claim to a figure
+  for (const [text, lang] of [['a few millimetres of rain a year', 'en'], ['millimetres, a few', 'en'], ['several hundred metres', 'en'], ['كام ملليمتر', 'ar']] as const) {
     const r = check(text, lang);
     assert.deepEqual(r.problems, [], `${text} should not fail the gate`);
-    assert.ok(r.report.some((x: any) => x.form), `${text} should be captured in the report`);
+    assert.ok(r.report.some((x: any) => x.vague), `${text} should be captured with vague: true`);
   }
-  // blocked: "a few" carrying money or a magnitude
-  for (const [text, lang] of [['a few million pounds', 'en'], ['several billion dollars', 'en'], ['كام مليون جنيه', 'ar'], ['شوية مليار', 'ar']] as const) {
+  // blocked, and the message must send the writer to wording, not to a source
+  for (const [text, lang] of [['a few million pounds', 'en'], ['several billion dollars', 'en'], ['a few hundred pounds', 'en'], ['كام مليون جنيه', 'ar'], ['شوية مليار جنيه', 'ar']] as const) {
     const r = check(text, lang);
     assert.ok(r.problems.length > 0, `${text} must fail the gate`);
+    assert.match(r.problems[0], /vague quantity on money or a large magnitude/, `${text}: the message must name the vague money rule, not the source rule`);
+    assert.ok(!/numberSources/.test(r.problems[0]), `${text}: a vague phrase must not be answered with "add a source"`);
   }
+  // a plain figure still goes through the ordinary gate
+  const plain = check('ستة متر', 'ar');
+  assert.ok(plain.problems.length > 0);
+  assert.match(plain.problems[0], /numberSources/);
   // ordinary words stay out of the capture
   for (const [text, lang] of [['عدد من المباني', 'ar'], ['كذا مبنى', 'ar']] as const) {
     const r = check(text, lang);
-    assert.deepEqual(r.report.filter((x: any) => x.form).map((x: any) => x.form), []);
+    assert.deepEqual(r.report.filter((x: any) => x.form && x.vague), []);
   }
 });

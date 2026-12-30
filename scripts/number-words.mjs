@@ -67,6 +67,16 @@ export function scanText(text, lang) {
   const loose = []
   const spans = []
   const covered = (a, b) => spans.some(([x, y]) => a < y && x < b)
+  const vagueRe = lang === 'en' ? [EN_VAGUE_UNIT, EN_UNIT_VAGUE, EN_VAGUE_MONEY] : [AR_VAGUE_UNIT, AR_VAGUE_MONEY]
+  for (const rx of vagueRe) {
+    rx.lastIndex = 0
+    let v
+    while ((v = rx.exec(text))) {
+      if (covered(v.index, v.index + v[0].length)) continue
+      strict.push({lang, form: v[0].replace(/\s+/g, ' ').trim(), vague: true, sentence: sentenceAround(text, v.index, v[0].length)})
+      spans.push([v.index, v.index + v[0].length])
+    }
+  }
   const re = lang === 'en' ? EN_STRICT : AR_STRICT
   re.lastIndex = 0
   let m
@@ -95,16 +105,6 @@ export function scanText(text, lang) {
     while ((h = EN_HALF.exec(text))) {
       strict.push({lang, form: h[0].replace(/\s+/g, ' ').trim(), sentence: sentenceAround(text, h.index, h[0].length)})
       if (EN_HALF.lastIndex === h.index) EN_HALF.lastIndex++
-    }
-  }
-  const vagueRe = lang === 'en' ? [EN_VAGUE_UNIT, EN_UNIT_VAGUE, EN_VAGUE_MONEY] : [AR_VAGUE_UNIT, AR_VAGUE_MONEY]
-  for (const rx of vagueRe) {
-    rx.lastIndex = 0
-    let v
-    while ((v = rx.exec(text))) {
-      if (covered(v.index, v.index + v[0].length)) continue
-      strict.push({lang, form: v[0].replace(/\s+/g, ' ').trim(), vague: true, sentence: sentenceAround(text, v.index, v[0].length)})
-      spans.push([v.index, v.index + v[0].length])
     }
   }
   const re2 = lang === 'en' ? EN_LOOSE : AR_LOOSE
@@ -159,11 +159,15 @@ export function checkItem(pageId, section, index, item, allow) {
     const text = item.text?.[lang] || ''
     if (!text) continue
     const {strict, loose} = scanText(text, lang)
+    // The vague scan runs first: when a phrase is vague, the figure inside it is not a figure, and the
+    // message has to send the writer to wording, not to a source.
+    const vagueForms = strict.filter(h => h.vague).map(h => h.form)
     for (const hit of strict) {
-      report.push({page: pageId, section, item: index + 1, lang, form: hit.form, sentence: hit.sentence})
+      if (!hit.vague && vagueForms.some(v => v.includes(hit.form) || hit.form.includes(v))) continue
+      report.push({page: pageId, section, item: index + 1, lang, form: hit.form, vague: !!hit.vague, sentence: hit.sentence})
       if (hit.vague) {
         if (VAGUE_BIG.test(hit.form)) {
-          problems.push(`${pageId} ${section} item ${index + 1} [${lang}]: "${hit.form}" is a vague quantity on money or a large magnitude and needs a figure with sources, or plain wording`)
+          problems.push(`${pageId} ${section} item ${index + 1} [${lang}]: "${hit.form}" is a vague quantity on money or a large magnitude — reword it plainly or give the figure with its sources, not "a few"`)
         }
         continue
       }
