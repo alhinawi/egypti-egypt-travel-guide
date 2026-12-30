@@ -14,6 +14,7 @@ const BAD: [RegExp, string][] = [
   [/الثانى\b/, 'hamza seat: «الثاني عشر», never «الثانى»'],
   [/(?:الثالثه|الرابعه|الخمسه|السادسه|السابعه|الثامنه|التاسعه|العاشره|الحاديه|الثانيه)\b/, 'taa marbuta, not haa, in ordinal counting'],
   [new RegExp(`الأسرة\\s+${DYNASTY_DIALECT}(?![\\u0620-\\u064A])`), 'a dynasty name is MSA and feminine: «الأسرة الثامنة عشرة», «الأسرة الثانية عشرة»'],
+  [/(?:ال|لل)أسرة\s+(?:ال)?[0-9]/, 'a dynasty name is written in words, not Latin digits: «الأسرة الخامسة والعشرين», «الأسرة السادسة والعشرين»'],
 ];
 
 function centuryDialectHits(text: string): string[] {
