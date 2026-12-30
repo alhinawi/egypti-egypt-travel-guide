@@ -240,6 +240,22 @@
    "lang": "en",
    "form": "eighty years",
    "reason": "hedged estimate (\"almost\" in the sentence) — allowed by the estimate rule"
-  }
- ]
+  },
+    {
+      "page": "qaitbay",
+      "section": "history",
+      "item": 2,
+      "lang": "en",
+      "form": "hundred thousand gold dinars",
+      "reason": "written as «more than a hundred thousand», the hedged form the estimate rule allows on one publisher, and the sentence names its source (the English reference)"
+    },
+    {
+      "page": "qaitbay",
+      "section": "history",
+      "item": 2,
+      "lang": "ar",
+      "form": "مية ألف دينار",
+      "reason": "written as «أكتر من مية ألف دينار», the hedged form the estimate rule allows on one publisher, and the sentence names its source (the English reference)"
+    }
+  ]
 }
