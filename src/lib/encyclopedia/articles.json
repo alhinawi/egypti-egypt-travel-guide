@@ -5272,8 +5272,8 @@
       "items": [
         {
           "text": {
-            "en": "The fort replaced a ruin. The lighthouse of Alexandria, one of the seven wonders, lost part of its octagon to an earthquake in the eleventh century and was brought down by the earthquake of 1303; the base survived and served as a watchtower with a small mosque on top. Sultan al-Ashraf Qaitbay visited the site in 882 AH, which is 1477, and ordered a fortress built on the old foundations. The work took about two years and was finished in 884 AH.",
-            "ar": "القلعة اتبنت مكان خرابة. منارة الإسكندرية، اللي كانت واحدة من عجايب الدنيا السبع، اتهد جزء منها بزلزال في القرن الحادي عشر، واللي فضل منها وقع في زلزال 1303. اللي فضل كان القاعدة بس، واتحولت لبرج مراقبة وعليه جامع صغير. السلطان الأشرف قايتباي زار المكان سنة 882 هجري، يعني 1477، وأمر يتبني حصن على الأساس القديم، والشغل خد حوالي سنتين وخلص سنة 884 هجري."
+            "en": "The fort replaced a ruin. The lighthouse of Alexandria, one of the seven wonders, lost part of its octagon to an earthquake in the eleventh century and was brought down by the earthquake of 1303; the base survived and served as a watchtower with a small mosque on top. Sultan al-Ashraf Qaitbay visited the site in 882 AH, which is 1477, and ordered a fortress built on the old foundations. The work took about two years and was finished in 884 AH, which is 1479.",
+            "ar": "القلعة اتبنت مكان خرابة. منارة الإسكندرية، اللي كانت واحدة من عجايب الدنيا السبع، اتهد جزء منها بزلزال في القرن الحادي عشر، واللي فضل منها وقع في زلزال 1303. اللي فضل كان القاعدة بس، واتحولت لبرج مراقبة وعليه جامع صغير. السلطان الأشرف قايتباي زار المكان سنة 882 هجري، يعني 1477، وأمر يتبني حصن على الأساس القديم، والشغل خد حوالي سنتين وخلص سنة 884 هجري، يعني 1479."
           },
           "source_urls": [
             "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben",
@@ -5318,6 +5318,13 @@
                 "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben"
               ],
               "reason": "the ministry dates the completion to 884 AH / 1479 and Discover Islamic Art gives the monument's date as AH 884 / AD 1479."
+            },
+            "1479": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/monuments/qaitbay-fort",
+                "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben"
+              ],
+              "reason": "the ministry dates the completion to 884 AH / 1479 and Discover Islamic Art gives the monument's date as AH 884 / AD 1479, so the Gregorian year is written beside the Hegira one exactly as 882 AH is."
             }
           }
         },

@@ -6,7 +6,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the Qaitbay history runs from the lighthouse to the restorations',()=>{
   assert.equal(a.history.items.length,6);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['882 ah','1477','1303','qagmas al-eshaqy','hundred thousand gold dinars','qansuh al-ghuri','1798','1805','1882','cassas','dozens of buildings','rosetta'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['882 ah','1477','1479','1303','qagmas al-eshaqy','hundred thousand gold dinars','qansuh al-ghuri','1798','1805','1882','cassas','dozens of buildings','rosetta'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>350,'Arabic history lead is thin');
 });
 
@@ -72,3 +72,5 @@ test('reviewedAt records this pass',()=>{
 });
 
 test('figures that lost their second publisher are not on the page',()=>{const all=(itemTexts('history')+' '+itemTexts('see')).toLowerCase();for(const bad of['17,550','30 metre side','4.5 metre','11 july 1882','seventy buildings'])assert.ok(!all.includes(bad),'an unsourced figure came back: '+bad);const ar=(a.history.items.map((i:any)=>i.text.ar).join(' ')+' '+a.see.items.map((i:any)=>i.text.ar).join(' '));assert.ok(!ar.includes('17,550')&&!ar.includes('4.5'),'an unsourced figure came back in Arabic')});
+
+test('the completion year is given in both calendars, like the visit year',()=>{const h=a.history.items[0].text;assert.match(h.en,/884 AH, which is 1479/);assert.match(h.ar,/884 هجري، يعني 1479/);assert.ok(a.history.items[0].numberSources['1479'],'the Gregorian year needs its own declaration')});
