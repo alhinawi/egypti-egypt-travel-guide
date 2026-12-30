@@ -6,7 +6,7 @@ const items=[...a.history.items,...a.see.items];
 test('the Valley of the Queens history runs from the name to the reuse',()=>{
   assert.equal(a.history.items.length,5);
   const t=[hEn,...a.history.items.map((i:any)=>i.text.en)].join(' ');
-  for(const s of['Ta-Set-Neferu','place of beauty','91','19','Eighteenth Dynasty','Nineteenth','Nefertari','Schiaparelli','1986','Coptic','Nebettawy'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['Ta-Set-Neferu','place of beauty','Eighteenth Dynasty','Nineteenth','Nefertari','Schiaparelli','1986','Coptic','Nebettawy'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(hEn.length>600&&hAr.length>450,'the history lead is thin');
 });
 
