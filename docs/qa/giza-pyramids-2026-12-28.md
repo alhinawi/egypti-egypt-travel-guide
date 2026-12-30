@@ -33,3 +33,8 @@ A figure stays only where two independent publishers carry it **with the same me
 
 ## Fields set
 `reviewedAt: 2026-12-28`, `numberAudit: 2026-12-28`, plus `sourceLabels` entries for the Britannica pages and UNESCO.
+
+Follow-up (30 Dec): four numberSources entries on history items 9 and 10 were written as a one-element array holding
+{urls, reason} instead of the object itself. The written reasons were there all along but the audit read the array as a
+list of URLs and reported the entries as invalid. Both entries now use the object shape, and the audit accepts either
+shape so the mistake cannot silently hide a reason again.
