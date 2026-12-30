@@ -1,0 +1,237 @@
+{
+ "note": "Word-form numbers that pass the number audit without a numberSources entry, each with the reason it is not a sourceable claim. Anything not listed here and not registered in numberSources fails `node scripts/number-audit.mjs`.",
+ "entries": [
+  {
+   "page": "abu-simbel",
+   "section": "history",
+   "item": 3,
+   "lang": "en",
+   "form": "twenty years",
+   "reason": "hedged estimate (\"around\" in the sentence) — allowed by the estimate rule"
+  },
+  {
+   "page": "bubastis",
+   "section": "see",
+   "item": 2,
+   "lang": "en",
+   "form": "hundred feet",
+   "reason": "hedged estimate (\"about\" in the sentence) — allowed by the estimate rule"
+  },
+  {
+   "page": "deir-el-muharraq",
+   "section": "history",
+   "item": 4,
+   "lang": "en",
+   "form": "nine hundred years",
+   "reason": "rhetorical span (\"its last nine hundred years\"), not a dated claim"
+  },
+  {
+   "page": "edfu",
+   "section": "history",
+   "item": 3,
+   "lang": "en",
+   "form": "hundred and eighty years",
+   "reason": "arithmetic on the two declared years (237 to 57 BC), not a separate source claim"
+  },
+  {
+   "page": "elephantine",
+   "section": "history",
+   "item": 3,
+   "lang": "en",
+   "form": "three thousand years",
+   "reason": "hedged estimate (\"over\" in the sentence) — allowed by the estimate rule"
+  },
+  {
+   "page": "great-pyramid-khufu",
+   "section": "history",
+   "item": 8,
+   "lang": "en",
+   "form": "two thousand years",
+   "reason": "hedged estimate (\"more than\" in the sentence) — allowed by the estimate rule"
+  },
+  {
+   "page": "great-pyramid-khufu",
+   "section": "history",
+   "item": 8,
+   "lang": "en",
+   "form": "twenty years",
+   "reason": "hedged estimate (\"more than\" in the sentence) — allowed by the estimate rule"
+  },
+  {
+   "page": "great-pyramid-khufu",
+   "section": "see",
+   "item": 4,
+   "lang": "en",
+   "form": "five hundred years",
+   "reason": "hedged estimate (\"over\" in the sentence) — allowed by the estimate rule"
+  },
+  {
+   "page": "great-pyramid-khufu",
+   "section": "see",
+   "item": 6,
+   "lang": "en",
+   "form": "hundred metres",
+   "reason": "hedged estimate (\"few\" in the sentence) — allowed by the estimate rule"
+  },
+  {
+   "page": "hatshepsut",
+   "section": "history",
+   "item": 8,
+   "lang": "en",
+   "form": "twenty years",
+   "reason": "hedged estimate (\"about\" in the sentence) — allowed by the estimate rule"
+  },
+  {
+   "page": "hawara",
+   "section": "see",
+   "item": 3,
+   "lang": "en",
+   "form": "hundred and ten tons",
+   "reason": "hedged estimate (\"estimated\" in the sentence) — allowed by the estimate rule"
+  },
+  {
+   "page": "hawara",
+   "section": "see",
+   "item": 3,
+   "lang": "en",
+   "form": "twenty tons",
+   "reason": "hedged estimate (\"about\" in the sentence) — allowed by the estimate rule"
+  },
+  {
+   "page": "hawara",
+   "section": "see",
+   "item": 5,
+   "lang": "en",
+   "form": "thirty metres",
+   "reason": "hedged estimate (\"about\" in the sentence) — allowed by the estimate rule"
+  },
+  {
+   "page": "khan-el-khalili",
+   "section": "history",
+   "item": 10,
+   "lang": "en",
+   "form": "seventy years",
+   "reason": "hedged estimate (\"about\" in the sentence) — allowed by the estimate rule"
+  },
+  {
+   "page": "meidum",
+   "section": "see",
+   "item": 5,
+   "lang": "en",
+   "form": "hundred metres",
+   "reason": "a walking instruction (\"from the desert a hundred metres away\"), not a claim about the monument"
+  },
+  {
+   "page": "meir-egypt",
+   "section": "history",
+   "item": 1,
+   "lang": "en",
+   "form": "thirty to forty miles",
+   "reason": "hedged estimate (\"about\" in the sentence) — allowed by the estimate rule"
+  },
+  {
+   "page": "philae",
+   "section": "see",
+   "item": 1,
+   "lang": "en",
+   "form": "hundred metres",
+   "reason": "hedged estimate (\"few\" in the sentence) — allowed by the estimate rule"
+  },
+  {
+   "page": "qena",
+   "section": "history",
+   "item": 4,
+   "lang": "en",
+   "form": "two thousand square metres",
+   "reason": "hedged estimate (\"about\" in the sentence) — allowed by the estimate rule"
+  },
+  {
+   "page": "qus",
+   "section": "history",
+   "item": 4,
+   "lang": "en",
+   "form": "dozen churches",
+   "reason": "hedged estimate (\"few\" in the sentence) — allowed by the estimate rule"
+  },
+  {
+   "page": "qus",
+   "section": "see",
+   "item": 1,
+   "lang": "en",
+   "form": "thousand years",
+   "reason": "hedged estimate (\"about\" in the sentence) — allowed by the estimate rule"
+  },
+  {
+   "page": "qus",
+   "section": "see",
+   "item": 5,
+   "lang": "en",
+   "form": "million people",
+   "reason": "hedged estimate (\"half\" in the sentence) — allowed by the estimate rule"
+  },
+  {
+   "page": "red-monastery",
+   "section": "see",
+   "item": 1,
+   "lang": "en",
+   "form": "forty-four metres",
+   "reason": "hedged estimate (\"half\" in the sentence) — allowed by the estimate rule"
+  },
+  {
+   "page": "sannur-cave",
+   "section": "history",
+   "item": 1,
+   "lang": "en",
+   "form": "forty million years",
+   "reason": "hedged estimate (\"around\" in the sentence) — allowed by the estimate rule"
+  },
+  {
+   "page": "sannur-cave",
+   "section": "history",
+   "item": 4,
+   "lang": "en",
+   "form": "forty million years",
+   "reason": "hedged estimate (\"more than\" in the sentence) — allowed by the estimate rule"
+  },
+  {
+   "page": "sannur-cave",
+   "section": "see",
+   "item": 6,
+   "lang": "en",
+   "form": "forty million years",
+   "reason": "same geology as history item 1, where the sentence hedges it with \"around\""
+  },
+  {
+   "page": "suez",
+   "section": "see",
+   "item": 2,
+   "lang": "en",
+   "form": "sixty kilometres",
+   "reason": "hedged estimate (\"about\" in the sentence) — allowed by the estimate rule"
+  },
+  {
+   "page": "tuna-el-gebel",
+   "section": "history",
+   "item": 2,
+   "lang": "en",
+   "form": "two hundred metres",
+   "reason": "relative position of one tomb against the animal galleries, not a measured dimension"
+  },
+  {
+   "page": "valley-kings",
+   "section": "history",
+   "item": 6,
+   "lang": "en",
+   "form": "thousand feet",
+   "reason": "hedged estimate (\"over\" in the sentence) — allowed by the estimate rule"
+  },
+  {
+   "page": "wadi-al-hitan",
+   "section": "history",
+   "item": 1,
+   "lang": "en",
+   "form": "eighty years",
+   "reason": "hedged estimate (\"almost\" in the sentence) — allowed by the estimate rule"
+  }
+ ]
+}
