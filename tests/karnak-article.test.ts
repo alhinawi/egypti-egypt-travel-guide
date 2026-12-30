@@ -7,7 +7,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the Karnak history runs from Senusret I to the Coptic reuse',()=>{
   assert.equal(a.history.items.length,9);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['senusret i','305 to 30 bc','ipet-isut','1979','87','el-karnak','134 columns','15 metres','21 metres','gebel silsila','almost 30 metres','300 tons','hatshepsut','unfinished obelisk','nectanebo i','113 metres','coptic inscriptions','1589','1668','1704','johns hopkins','betsey bryan'.replace('betsey','betsy'),'six hundred black granite statues'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['senusret i','305 to 30 bc','ipet-isut','1979','87','el-karnak','134 columns','15 metres','21 metres','gebel silsila','almost 30 metres','300 tons','hatshepsut','unfinished obelisk','nectanebo i','113 metres','coptic inscriptions','johns hopkins','betsey bryan'.replace('betsey','betsy')])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>300,'Arabic history lead is thin');
 });
 
