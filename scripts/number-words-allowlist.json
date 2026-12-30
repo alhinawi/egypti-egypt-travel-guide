@@ -1,5 +1,5 @@
 {
- "note": "Word-form numbers that pass the number audit without a numberSources entry, each with the reason it is not a sourceable claim. Anything not listed here and not registered in numberSources fails `node scripts/number-audit.mjs`.",
+ "note": "Word-form numbers that pass the number audit without a numberSources entry, each with the reason it is not a sourceable claim. An entry marked \"pending\" is a debt: it still passes the audit, but it is waiting for a content decision (batch 11). Anything not listed here and not registered in numberSources fails `node scripts/number-audit.mjs`.",
  "entries": [
   {
    "page": "abu-simbel",
@@ -34,12 +34,39 @@
    "reason": "arithmetic on the two declared years (237 to 57 BC), not a separate source claim"
   },
   {
+   "page": "egyptian-museum",
+   "section": "history",
+   "item": 9,
+   "lang": "en",
+   "form": "three thousand years",
+   "status": "pending",
+   "reason": "pending batch 11 — needs a second publisher or removal"
+  },
+  {
+   "page": "egyptian-museum",
+   "section": "see",
+   "item": 1,
+   "lang": "en",
+   "form": "two thousand years",
+   "status": "pending",
+   "reason": "pending batch 11 — needs a second publisher or removal"
+  },
+  {
    "page": "elephantine",
    "section": "history",
    "item": 3,
    "lang": "en",
    "form": "three thousand years",
    "reason": "hedged estimate (\"over\" in the sentence) — allowed by the estimate rule"
+  },
+  {
+   "page": "giza-pyramids",
+   "section": "history",
+   "item": 7,
+   "lang": "en",
+   "form": "thirty years",
+   "status": "pending",
+   "reason": "pending batch 11 — needs a second publisher or removal"
   },
   {
    "page": "great-pyramid-khufu",
@@ -146,6 +173,15 @@
    "reason": "hedged estimate (\"about\" in the sentence) — allowed by the estimate rule"
   },
   {
+   "page": "qena",
+   "section": "history",
+   "item": 4,
+   "lang": "en",
+   "form": "sixty years",
+   "status": "pending",
+   "reason": "pending batch 11 — needs a second publisher or removal"
+  },
+  {
    "page": "qus",
    "section": "history",
    "item": 4,
@@ -203,6 +239,15 @@
   },
   {
    "page": "suez",
+   "section": "history",
+   "item": 3,
+   "lang": "en",
+   "form": "twenty ships",
+   "status": "pending",
+   "reason": "pending batch 11 — needs a second publisher or removal"
+  },
+  {
+   "page": "suez",
    "section": "see",
    "item": 2,
    "lang": "en",
@@ -216,6 +261,15 @@
    "lang": "en",
    "form": "two hundred metres",
    "reason": "relative position of one tomb against the animal galleries, not a measured dimension"
+  },
+  {
+   "page": "tuna-el-gebel",
+   "section": "see",
+   "item": 5,
+   "lang": "en",
+   "form": "twenty coffins",
+   "status": "pending",
+   "reason": "pending batch 11 — needs a second publisher or removal"
   },
   {
    "page": "valley-kings",

@@ -12,7 +12,7 @@ export const family=url=>{try{return new URL(url).hostname.replace(/^www\./,'')}
 export const isWiki=f=>String(f).endsWith('wikipedia.org');
 export const NUMBER=/\b\d[\d,.]*(?:\s?(?:BC|BCE|AD|CE|m|metres|meters|km|cm|kg|tonnes|tons|steps|Hijra|degrees))?\b/g;
 
-export function auditPage(id,article,allow=[]){
+export function auditPage(id,article,allow=loadAllowlist()){
   const problems=[];
   const wordReport=[];
   let declared=0,checked=0;
@@ -54,7 +54,12 @@ if(import.meta.url===`file://${process.argv[1]}`){
     const r=auditPage(id,article,allow);
     checked+=r.checked;declared+=r.declared;problems.push(...r.problems);wordReport.push(...r.wordReport);
   }
+  const pending=allow.filter(e=>e.status==='pending');
   console.log(`${pages} audited page(s): ${checked} number(s) checked, ${declared} declared with two publishers, ${problems.length} problem(s)`);
+  if(pending.length){
+    console.log(`${pending.length} pending word-form entr${pending.length===1?'y':'ies'} in number-words-allowlist.json (debt, not accepted):`);
+    for(const e of pending)console.log(`  pending: ${e.page} ${e.section} item ${e.item} [${e.lang}] "${e.form}" — ${e.reason}`);
+  }
   for(const p of problems)console.log('  '+p);
   if(report){
     const strict=wordReport.filter(w=>!w.loose);
