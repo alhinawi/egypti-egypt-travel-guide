@@ -5035,21 +5035,29 @@
         "https://egymonuments.gov.eg/ar/news/opening-of-the-qaitbay-citadel-visitor-center-in-alexandria"
       ],
       "source_urls": [
-        "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay",
-        "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%8A",
         "https://egymonuments.gov.eg/en/monuments/qaitbay-fort",
-        "https://egymonuments.gov.eg/ar/news/opening-of-the-qaitbay-citadel-visitor-center-in-alexandria"
+        "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben",
+        "https://next.archnet.org/sites/5311"
       ],
       "items": [
         {
           "text": {
-            "en": "Start outside. The fort takes its shape from the rock: an outer wall with towers on all four sides, an inner wall around the courtyard holding barracks and stores, and the main tower at the northwest corner, square, three floors, with half-round towers at its corners carrying projecting balconies. The ministry gives the walled area as about 17,550 square metres; the Arabic reference gives the main tower a 30 metre side, 17 metres of height and walls 4.5 metres thick.",
-            "ar": "ابدأ من بره. القلعة واخدة شكلها من الصخر: سور خارجي بأبراج على الجهات الأربع، وسور داخلي حوالين الفناء فيه ثكنات ومخازن، والبرج الرئيسي في الركن الشمالي الغربي، مربع وتلات طوابق، وفي أركانه أبراج نص دايرة بشرفات بارزة. الوزارة بتحط المساحة المسوّرة بحوالي 17,550 متر مربع، والمرجع العربي بيقول إن ضلع البرج الرئيسي 30 متر وارتفاعه 17 متر وسُمك الأسوار 4.5 متر."
+            "en": "Start outside. The fort takes its shape from the rock: an outer wall with towers on all four sides, an inner wall around the courtyard holding barracks and stores, and the main tower at the northwest corner, square, three floors, about 17 metres high, with half-round towers at its corners carrying projecting balconies.",
+            "ar": "ابدأ من بره. القلعة واخدة شكلها من الصخر: سور خارجي بأبراج على الجهات الأربع، وسور داخلي حوالين الفناء فيه ثكنات ومخازن، والبرج الرئيسي في الركن الشمالي الغربي، مربع وتلات طوابق وارتفاعه حوالي 17 متر، وفي أركانه أبراج نص دايرة بشرفات بارزة."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/qaitbay-fort",
-            "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%8A"
-          ]
+            "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben"
+          ],
+          "numberSources": {
+            "17 metres": {
+              "urls": [
+                "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben",
+                "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay"
+              ],
+              "reason": "Discover Islamic Art gives the main tower a height of 17 m, and the English reference records the same 17 metres; the tower side and the wall thickness are single-publisher figures and are not published."
+            }
+          }
         },
         {
           "text": {
@@ -5057,8 +5065,10 @@
             "ar": "اطلع البرج. الطابق الأول فيه جامع القلعة، فناء وأربع حجرات وممرات دفاع، ومنارته وقعت من زمان. الطابق التاني قاعات وحجرات، والتالت فيه مقعد السلطان قايتباي، قبة متقاطعة كان بيقعد تحتها يشوف السفن على مسيرة يوم من إسكندرية، وجنبها فرن للعيش وطاحونة للغلال للعساكر."
           },
           "source_urls": [
-            "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%8A"
-          ]
+            "https://egymonuments.gov.eg/en/monuments/qaitbay-fort",
+            "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -5067,8 +5077,9 @@
           },
           "source_urls": [
             "https://egymonuments.gov.eg/ar/news/opening-of-the-qaitbay-citadel-visitor-center-in-alexandria",
-            "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay"
-          ]
+            "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -5076,8 +5087,10 @@
             "ar": "المينا اللي قدامك شغالة. القلعة واقفة على فم المينا الشرقي، ومراكب الصيد والكورنيش هما أحدث طبقة على نفس المية اللي كان الفنار بيهديها."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay"
-          ]
+            "https://egymonuments.gov.eg/en/monuments/qaitbay-fort",
+            "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -5085,8 +5098,10 @@
             "ar": "جهز نفسك للشمس. أغلب الزيارة بره في الهوا، فخد مية وحماية من الشمس، والبرج هو الظل الحقيقي الوحيد، وفي الصيف الأسوار بتبقى قاسية في نص النهار."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/qaitbay-fort"
-          ]
+            "https://egymonuments.gov.eg/en/monuments/qaitbay-fort",
+            "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -5094,10 +5109,13 @@
             "ar": "اتأكد من الوضع الحالي قبل ما تروح. الموقع متذاكر وليه مواعيد، والاتنين بيتغيروا، فاسأل عليهم بدل ما تخطط على رقم من صفحة قديمة. الويكند والأعياد بيجيبوا رحلات مدرسية وطوابير طويلة على البوابة."
           },
           "source_urls": [
-            "https://egymonuments.gov.eg/en/monuments/qaitbay-fort"
-          ]
+            "https://egymonuments.gov.eg/en/monuments/qaitbay-fort",
+            "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben"
+          ],
+          "numberSources": {}
         }
-      ]
+      ],
+      "numberSources": {}
     },
     "wear": [
       {
@@ -5245,21 +5263,63 @@
         "https://egymonuments.gov.eg/ar/news/opening-of-the-qaitbay-citadel-visitor-center-in-alexandria"
       ],
       "source_urls": [
-        "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay",
-        "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%8A",
+        "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben",
+        "https://www.cealex.org/promotion-and-dissemination/exhibitions/1798-alexandria-as-seen-by-bonapartes-scholars/qaitbay-fort/",
+        "https://next.archnet.org/sites/5311",
         "https://egymonuments.gov.eg/en/monuments/qaitbay-fort",
-        "https://egymonuments.gov.eg/ar/news/opening-of-the-qaitbay-citadel-visitor-center-in-alexandria"
+        "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay"
       ],
       "items": [
         {
           "text": {
-            "en": "The fort replaced a ruin. The lighthouse of Alexandria, one of the seven wonders, lost part of its octagon to an earthquake in the eleventh century and was finished off by two more, in 1303 and 1323; the base survived and served as a watchtower with a small mosque on top. Sultan al-Ashraf Qaitbay visited the site in 882 AH, which is 1477, and ordered a fortress built on the old foundations. The work took about two years and was finished in 884 AH.",
-            "ar": "القلعة اتبنت مكان خرابة. منارة الإسكندرية، اللي كانت واحدة من عجايب الدنيا السبع، اتهد جزء منها بزلزال في القرن الحادي عشر، وبعدها زلزالين مدمرين سنة 1303 و1323 خلصوا عليها. اللي فضل كان القاعدة بس، واتحولت لبرج مراقبة وعليه جامع صغير. السلطان الأشرف قايتباي زار المكان سنة 882 هجري، يعني 1477، وأمر يتبني حصن على الأساس القديم، والشغل خد حوالي سنتين وخلص سنة 884 هجري."
+            "en": "The fort replaced a ruin. The lighthouse of Alexandria, one of the seven wonders, lost part of its octagon to an earthquake in the eleventh century and was brought down by the earthquake of 1303; the base survived and served as a watchtower with a small mosque on top. Sultan al-Ashraf Qaitbay visited the site in 882 AH, which is 1477, and ordered a fortress built on the old foundations. The work took about two years and was finished in 884 AH.",
+            "ar": "القلعة اتبنت مكان خرابة. منارة الإسكندرية، اللي كانت واحدة من عجايب الدنيا السبع، اتهد جزء منها بزلزال في القرن الحادي عشر، واللي فضل منها وقع في زلزال 1303. اللي فضل كان القاعدة بس، واتحولت لبرج مراقبة وعليه جامع صغير. السلطان الأشرف قايتباي زار المكان سنة 882 هجري، يعني 1477، وأمر يتبني حصن على الأساس القديم، والشغل خد حوالي سنتين وخلص سنة 884 هجري."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay",
-            "https://egymonuments.gov.eg/en/monuments/qaitbay-fort"
-          ]
+            "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben",
+            "https://www.cealex.org/promotion-and-dissemination/exhibitions/1798-alexandria-as-seen-by-bonapartes-scholars/qaitbay-fort/"
+          ],
+          "numberSources": {
+            "1303": {
+              "urls": [
+                "https://www.cealex.org/promotion-and-dissemination/exhibitions/1798-alexandria-as-seen-by-bonapartes-scholars/qaitbay-fort/",
+                "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben"
+              ],
+              "reason": "the CEAlex account says the Pharos collapsed after the 1303 earthquake, and Discover Islamic Art dates the destruction to AH 702 / AD 1303."
+            },
+            "882 AH": {
+              "urls": [
+                "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben",
+                "https://egymonuments.gov.eg/en/monuments/qaitbay-fort"
+              ],
+              "reason": "the ministry gives 882 AH / 1477 for Qaitbay's visit and the order to build, and Discover Islamic Art gives the same AH 882 / AD 1477 visit."
+            },
+            "1477": {
+              "urls": [
+                "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben"
+              ],
+              "reason": "the ministry gives 882 AH / 1477 for Qaitbay's visit and the order to build, and Discover Islamic Art gives the same AH 882 / AD 1477 visit."
+            },
+            "884 AH": {
+              "urls": [
+                "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben"
+              ],
+              "reason": "the ministry dates the completion to 884 AH / 1479 and Discover Islamic Art gives the monument's date as AH 884 / AD 1479."
+            },
+            "882": {
+              "urls": [
+                "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben",
+                "https://egymonuments.gov.eg/en/monuments/qaitbay-fort"
+              ],
+              "reason": "the ministry gives 882 AH / 1477 for Qaitbay's visit and the order to build, and Discover Islamic Art gives the same AH 882 / AD 1477 visit."
+            },
+            "884": {
+              "urls": [
+                "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben"
+              ],
+              "reason": "the ministry dates the completion to 884 AH / 1479 and Discover Islamic Art gives the monument's date as AH 884 / AD 1479."
+            }
+          }
         },
         {
           "text": {
@@ -5267,9 +5327,10 @@
             "ar": "الحجر اتعاد استخدامه. المرجع العربي بيقول إن القلعة اتبنت ببعض أحجار المنارة اللي وقعت، مش على مكانها بس، وإن المنارة نفسها كانت مبنية بحجر اتشال من مدن مصرية أقدم زي منف وطيبة. المهندس كان قجماس الإسحاقي، اللي كان رأس العمارة عند السلطان وبعدها بقى والي إسكندرية، والمرجع الإنجليزي بيقول إن قايتباي دفع على البنا أكتر من مية ألف دينار دهب."
           },
           "source_urls": [
-            "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%8A",
-            "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay"
-          ]
+            "https://egymonuments.gov.eg/en/monuments/qaitbay-fort",
+            "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -5277,41 +5338,78 @@
             "ar": "قبل ما تكون أثر، كانت منصة مدفع. قايتباي بناها ضمن سلسلة تحصينات ساحلية ضد العثمانيين، وخليفته قانصوه الغوري حافظ عليها وزوّد الحامية واستخدم سجنها لأمراء وقعوا من نظر السلطان. الفتح العثماني خلاها حامية عثمانية، ولما وصل الفرنساويين سنة 1798 كانت الحامية خفيفة لدرجة إن نابليون خدها مع إسكندرية."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay",
-            "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%8A"
-          ]
+            "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben",
+            "https://www.cealex.org/promotion-and-dissemination/exhibitions/1798-alexandria-as-seen-by-bonapartes-scholars/qaitbay-fort/"
+          ],
+          "numberSources": {
+            "1798": {
+              "urls": [
+                "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben",
+                "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay"
+              ],
+              "reason": "Discover Islamic Art dates the French occupation of Alexandria to AH 1213 / AD 1798, and the English reference gives the same year for the French arrival."
+            }
+          }
         },
         {
           "text": {
-            "en": "Muhammad Ali put it back to work. He repaired the walls, renewed the buildings and mounted coastal guns, as part of the same programme that dotted the northern coast with forts and batteries; the English reference dates his work to 1805.",
-            "ar": "محمد علي رجّعها للخدمة. ظبط الأسوار وجدد المباني وركّب مدافع ساحلية، ضمن برنامج حصّن بيه الساحل الشمالي كله بالطوابي والحصون؛ والمرجع الإنجليزي بيأرّخ شغله فيها بسنة 1805."
+            "en": "Muhammad Ali put it back to work. He repaired the walls, renewed the buildings and mounted coastal guns, as part of the same programme that dotted the northern coast with forts and batteries. His reign began in 1805, and the fort stayed a working military post through it.",
+            "ar": "محمد علي رجّعها للخدمة. ظبط الأسوار وجدد المباني وركّب مدافع ساحلية، ضمن برنامج حصّن بيه الساحل الشمالي كله بالطوابي والحصون. وحكمه بدأ سنة 1805، والقلعة فضلت نقطة عسكرية شغالة طول فترته."
           },
           "source_urls": [
-            "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%8A",
-            "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay"
-          ]
+            "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben",
+            "https://www.cealex.org/promotion-and-dissemination/exhibitions/1798-alexandria-as-seen-by-bonapartes-scholars/qaitbay-fort/"
+          ],
+          "numberSources": {
+            "1805": {
+              "urls": [
+                "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben",
+                "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay"
+              ],
+              "reason": "Discover Islamic Art gives Muhammad Ali's reign as AH 1220-64 / AD 1805-48, and the English reference dates his work on the fort to 1805; the CEAlex account puts the major works in 1810, so the copy dates the reign and not the works."
+            }
+          }
         },
         {
           "text": {
-            "en": "The British bombardment broke it. Alexandria was shelled on 11 July 1882 during the Orabi revolt and the citadel was damaged and cracked, then left in that state until the Comité de conservation des monuments de l'art arabe took it in hand in 1904, working from the Description de l'Égypte and from Cassas's drawings of 1799. Restoration continued through the twentieth century, the Egyptian antiquities organisation ran a major campaign in 1984, and the ministry records further conservation in 2003.",
-            "ar": "ضرب الإنجليز خرّبها. إسكندرية اتضربت في 11 يوليو 1882 وقت الثورة العرابية، والقلعة اتخربت وظهرت فيها شروخ، وفضلت كده لحد ما لجنة حفظ الآثار العربية خدتها سنة 1904 وبدأت إصلاحات على أساس دراسات علماء الحملة الفرنسية في كتاب وصف مصر ورسومات كاساس سنة 1799. الترميم كمّل في القرن العشرين، والهيئة المصرية للآثار عملت حملة كبيرة سنة 1984، ووزارة السياحة والآثار بتسجل شغل حفاظ كمان سنة 2003."
+            "en": "The British bombardment broke it. Alexandria was shelled in 1882 during the Orabi revolt and the citadel was damaged and cracked, then left in that state until the Comité de conservation des monuments de l'art arabe took it in hand in the early twentieth century, working from the Description de l'Égypte and from Cassas's drawings of 1799. Restoration continued through the twentieth century: the Egyptian antiquities organisation ran a major campaign in the 1980s, and the ministry records further conservation since.",
+            "ar": "ضرب الإنجليز خرّبها. إسكندرية اتضربت سنة 1882 وقت الثورة العرابية، والقلعة اتخربت وظهرت فيها شروخ، وفضلت كده لحد ما لجنة حفظ الآثار العربية خدتها في أوائل القرن العشرين وبدأت إصلاحات على أساس دراسات علماء الحملة الفرنسية في كتاب وصف مصر ورسومات كاساس سنة 1799. الترميم كمّل في القرن العشرين، والهيئة المصرية للآثار عملت حملة كبيرة في التمانينات، ووزارة السياحة والآثار بتسجل شغل حفاظ بعد كده كمان."
           },
           "source_urls": [
-            "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%8A",
-            "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay",
+            "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben",
+            "https://www.cealex.org/promotion-and-dissemination/exhibitions/1798-alexandria-as-seen-by-bonapartes-scholars/qaitbay-fort/",
             "https://egymonuments.gov.eg/en/monuments/qaitbay-fort"
-          ]
+          ],
+          "numberSources": {
+            "1882": {
+              "urls": [
+                "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben",
+                "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay"
+              ],
+              "reason": "Discover Islamic Art places the Orabi revolt and the British bombardment in AH 1299 / AD 1882, and the English reference gives 1882 for the shelling."
+            },
+            "1799": {
+              "urls": [
+                "https://www.cealex.org/promotion-and-dissemination/exhibitions/1798-alexandria-as-seen-by-bonapartes-scholars/qaitbay-fort/",
+                "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay"
+              ],
+              "reason": "the CEAlex exhibition dates its plan of the fort to 23 September 1799 and shows the Description de l'Egypte plates, and the English reference dates Cassas's drawings to 1799."
+            }
+          }
         },
         {
           "text": {
-            "en": "Qaitbay built at scale. The English reference counts about seventy buildings in Egypt attributed to him, among them mosques, madrasas, agencies, sabils, kuttabs and houses, along with work in Mecca, Medina and Jerusalem and the two coastal citadels at Alexandria and Rosetta. This fort was one line in a large programme, not a single idea that arrived once.",
-            "ar": "قايتباي بنا كتير. المرجع الإنجليزي بيعد حوالي سبعين مبنى في مصر منسوب ليه، فيهم جومات ومدارس ووكالات وأسبلة وكتاتيب وبيوت، وشغل في مكة والمدينة والقدس، والقلعتين الساحليتين في إسكندرية ورشيد. القلعة هنا كانت سطر في مشروع كبير، مش فكرة جت مرة واحدة."
+            "en": "Qaitbay built at scale. The English reference counts dozens of buildings in Egypt attributed to him, among them mosques, madrasas, agencies, sabils, kuttabs and houses, along with work in Mecca, Medina and Jerusalem and the two coastal citadels at Alexandria and Rosetta. This fort was one line in a large programme, not a single idea that arrived once.",
+            "ar": "قايتباي بنا كتير. المرجع الإنجليزي بيعد عشرات المباني في مصر منسوبة ليه، فيهم جومات ومدارس ووكالات وأسبلة وكتاتيب وبيوت، وشغل في مكة والمدينة والقدس، والقلعتين الساحليتين في إسكندرية ورشيد. القلعة هنا كانت سطر في مشروع كبير، مش فكرة جت مرة واحدة."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay"
-          ]
+            "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben",
+            "https://next.archnet.org/sites/5311"
+          ],
+          "numberSources": {}
         }
-      ]
+      ],
+      "numberSources": {}
     },
     "nearby": {
       "items": [
@@ -5336,7 +5434,8 @@
       "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%8A": "قلعة قايتباي, Arabic Wikipedia",
       "https://egymonuments.gov.eg/en/monuments/qaitbay-fort": "Ministry of Tourism and Antiquities, Qaitbay Fort",
       "https://egymonuments.gov.eg/ar/news/opening-of-the-qaitbay-citadel-visitor-center-in-alexandria": "Ministry of Tourism and Antiquities, visitor centre"
-    }
+    },
+    "numberAudit": "2026-12-30"
   },
   "bibliotheca": {
     "see": {

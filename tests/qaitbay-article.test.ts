@@ -6,7 +6,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the Qaitbay history runs from the lighthouse to the restorations',()=>{
   assert.equal(a.history.items.length,6);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['882 ah','1477','1303','1323','qagmas al-eshaqy','hundred thousand gold dinars','qansuh al-ghuri','1798','1805','11 july 1882','cassas','1984','2003','seventy buildings','rosetta'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['882 ah','1477','1303','qagmas al-eshaqy','hundred thousand gold dinars','qansuh al-ghuri','1798','1805','1882','cassas','dozens of buildings','rosetta'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>350,'Arabic history lead is thin');
 });
 
@@ -30,7 +30,8 @@ test('every history and see item is bilingual and sourced to https',()=>{
 
 test('the fort is described by its measurements and its rooms',()=>{
   const see=itemTexts('see');
-  for(const s of['17,550 square metres','30 metre side','17 metres of height','4.5 metres thick','sultan\u2019s seat'.replace('\u2019',"'"),'bread oven','grain mill'])assert.ok(see.includes(s),'see copy misses '+s);
+  for(const s of['17 metres high','bread oven','grain mill'])assert.ok(see.includes(s),'see copy misses '+s);
+  assert.ok(see.includes("sultan\u2019s seat".replace("\u2019","'")),'see copy misses the sultan seat');
   assert.match(a.see.en,/best place in Alexandria/);
   assert.match(arAll('see'),/قلعة مملوكية/);
 });
@@ -69,3 +70,5 @@ test('the Alexandria profile carries the see lead for the citadel',()=>{
 test('reviewedAt records this pass',()=>{
   assert.equal(a.reviewedAt,'2026-12-16');
 });
+
+test('figures that lost their second publisher are not on the page',()=>{const all=(itemTexts('history')+' '+itemTexts('see')).toLowerCase();for(const bad of['17,550','30 metre side','4.5 metre','11 july 1882','seventy buildings'])assert.ok(!all.includes(bad),'an unsourced figure came back: '+bad);const ar=(a.history.items.map((i:any)=>i.text.ar).join(' ')+' '+a.see.items.map((i:any)=>i.text.ar).join(' '));assert.ok(!ar.includes('17,550')&&!ar.includes('4.5'),'an unsourced figure came back in Arabic')});
