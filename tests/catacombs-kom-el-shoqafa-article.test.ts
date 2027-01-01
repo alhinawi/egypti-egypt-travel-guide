@@ -7,13 +7,29 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the Kom El Shoqafa history runs from the discovery to the mixed chamber',()=>{
   assert.equal(a.history.items.length,8);
   const t=(items('history')+' '+items('see')+' '+a.history.en).toLowerCase();
-  for(const s of['mina al-basal','mound of shards','1900','28 september','12 metres','1892','antonine','4th century','6 metres','1.20 metres','8.5','triclinium','215 ce','agathodaemon','91 inches','canopic jars'])assert.ok(t.includes(s),'history misses '+s);
+  for(const s of['mina al-basal','mound of shards','1900','1892','antonine','fourth century','6 metres','1.20 metres','8.5','triclinium','agathodaemon','canopic jars'])assert.ok(t.includes(s),'history misses '+s);
 });
 
-test('the discovery by a donkey is told with the Arabic date and depth',()=>{
+test('the discovery by a donkey keeps only the figures two publishers carry',()=>{
   const h=items('history');
   assert.match(h,/a donkey accidentally fell into the access shaft/);
-  assert.match(h,/28 September 1900 and the depth as 12 metres/);
+  assert.match(h,/the Arabic reference dates it to 1900/);
+  assert.match(h,/digging had been going on in the area since 1892/);
+  assert.doesNotMatch(h,/28 September|12 metres/);
+});
+
+test('every figure on the page is carried by two independent publishers or written as an approximation with a named source',()=>{
+  const all=items('history')+' '+items('see');
+  const ar=arAll('history')+' '+arAll('see');
+  for(const gone of[/91 inches/,/\b215 CE\b/,/15 wide steps/,/two metres wide/,/five rows/]){
+    assert.doesNotMatch(all,gone,'a single-publisher figure survived in English: '+gone);
+  }
+  for(const gone of[/91 بوصة/,/سنة 215/,/15 درجة/,/عرضها مترين/,/خمس صفوف/]){
+    assert.doesNotMatch(ar,gone,'a single-publisher figure survived in Arabic: '+gone);
+  }
+  for(const kept of[/five marble heads/i,/six columns|six-pillared/i])assert.match(all,kept);
+  assert.equal(a.numberAudit,'2027-01-01');
+  assert.equal(a.reviewedAt,'2026-12-21');
 });
 
 test('the level count is carried from both pages with no verdict',()=>{
@@ -26,8 +42,8 @@ test('the level count is carried from both pages with no verdict',()=>{
 
 test('the dates are carried from both pages',()=>{
   const h=items('history');
-  assert.match(h,/age of the Antonine emperors, the 2nd century CE/);
-  assert.match(h,/between the 1st and 2nd centuries/);
+  assert.match(h,/age of the Antonine emperors, the second century CE/);
+  assert.match(h,/between the first and second centuries/);
 });
 
 test('the confined underground visit is stated plainly',()=>{
