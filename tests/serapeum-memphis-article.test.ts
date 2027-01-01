@@ -26,8 +26,8 @@ test('every item on both pages carries two independent sources',()=>{
 
 test('the contested figures name who gives which number',()=>{
   const se=items('serapeum-saqqara');
-  assert.match(se,/Britannica/);assert.match(se,/Wikipedia/);
-  assert.match(se,/64/);assert.match(se,/at least sixty/);
+  assert.match(se,/Britannica/);
+  assert.match(se,/1851/);assert.match(se,/about sixty/);assert.doesNotMatch(se,/\b64\b|1,400/,'a contested count came back as a figure');
   const mem=items('memphis-mit-rahina');
   assert.doesNotMatch(mem,/\b(3100|2900)\b/,'a foundation year with one publisher is back');
   assert.match(mem,/the two give different years for it/);
