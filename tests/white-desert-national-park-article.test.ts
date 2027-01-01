@@ -71,5 +71,5 @@ test('the atlas and the New Valley profile carry the White Desert lead and keep 
 
 test('the White Desert reviewedAt records this pass',()=>{
   assert.equal(a.reviewedAt,'2026-12-28');
-  assert.equal(a.numberAudit,'2026-12-28');
+  assert.equal(a.numberAudit,'2027-01-01');
 });

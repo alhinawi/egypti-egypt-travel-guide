@@ -71,5 +71,5 @@ test('the atlas and the New Valley profile carry the see lead and keep their sou
 
 test('Kharga reviewedAt records this pass',()=>{
   assert.equal(a.reviewedAt,'2026-12-28');
-  assert.equal(a.numberAudit,'2026-12-28');
+  assert.equal(a.numberAudit,'2027-01-01');
 });
