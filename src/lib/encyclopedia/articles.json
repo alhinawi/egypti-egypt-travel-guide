@@ -32298,9 +32298,25 @@
             "ar": "العاصمة القديمة هي أول مشوار بره. هيراكليوبوليس، الاسم اليوناني لمدينة المصريين كانوا عارفينها باسم تاني، قعدة على حوالي عشرة أميال غرب البلد الحديث في إهناسيا المدينة، وكانت عاصمة مصر في الأسرتين التاسعة والعاشرة. وخدمة المعلومات بتاعة الدولة بتضيف إن مقابر من الأسرة الثانية والعشرين اتلقت هناك وإن أعمدة معبد روماني لسه واقفة في المنطقة. واللي بتشوفه دلوقتي أرض أساسات وأعمدة مش موقع معاد بناه، فروح وانت متوقع كده."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Beni_Suef",
-            "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/beni-suef/"
-          ]
+            "https://kids.britannica.com/scholars/article/Ban%C4%AB-Suwayf/13173",
+            "https://ccdl.claremont.edu/digital/collection/cce/id/91/"
+          ],
+          "numberSources": {
+            "ten miles": {
+              "urls": [
+                "https://kids.britannica.com/scholars/article/Ban%C4%AB-Suwayf/13173",
+                "https://ccdl.claremont.edu/digital/collection/cce/id/91/"
+              ],
+              "reason": "Britannica gives Heracleopolis (Ihnasiyat al-Madinah) as 10 miles west of the modern city, and the Claremont Coptic Encyclopedia gives Ahnas as about 10 miles (16 km) west of Bani Suef."
+            },
+            "عشرة أميال": {
+              "urls": [
+                "https://kids.britannica.com/scholars/article/Ban%C4%AB-Suwayf/13173",
+                "https://ccdl.claremont.edu/digital/collection/cce/id/91/"
+              ],
+              "reason": "Britannica and the Claremont Coptic Encyclopedia both give the same ten miles between Ihnasya el-Medina and Beni Suef."
+            }
+          }
         },
         {
           "text": {
@@ -32410,7 +32426,7 @@
         },
         {
           "text": {
-            "en": "Beni Suef became the chief town of the second province of Upper Egypt under Muhammad Ali, and that promotion is what turned a market on the west bank into an administrative capital. The shape of the modern city follows from it: government offices, the railway, and a centre built around the station square rather than around a monument. When you walk it, the nineteenth-century layer is the one under your feet.",
+            "en": "Beni Suef became the chief town of the second province of Upper Egypt under Muhammad Ali, and that promotion is what turned a market on the west bank into an administrative capital. The shape of the modern city follows from it: government offices, the railway, and a centre built around the station square rather than around a monument. When you walk it, the nineteenth-century layer is what you walk on.",
             "ar": "بني سويف بقت البلد الرئيسية للتقسيم التاني في الصعيد في عهد محمد علي، والترقية دي هي اللي حوّلت سوق على الشط الغربي لعاصمة إدارية. وشكل المدينة الحديثة جاي من هنا: مكاتب حكومة، وسكة حديد، ووسط مبني حوالين ميدان المحطة مش حوالين أثر. وانت ماشي فيها، طبقة القرن التاسع عشر هي اللي تحت رجلك."
           },
           "source_urls": [
@@ -32497,7 +32513,7 @@
     "sourceLabels": {
       "https://kids.britannica.com/scholars/article/Ban%C4%AB-Suwayf/13173": "Encyclopaedia Britannica, Bani Suwayf"
     },
-    "numberAudit": "2026-12-28"
+    "numberAudit": "2027-01-01"
   },
   "sannur-cave": {
     "history": {
@@ -36175,11 +36191,12 @@
         },
         {
           "text": {
-            "en": "Deir el-Hagar sits about ten kilometres out on the western edge, a sandstone temple in the open with the gateway still standing and the reliefs still readable: a Roman emperor as pharaoh, offerings to Isis and Osiris, and the graffiti that travellers and soldiers left on the walls. It is the quietest of the oasis's monuments and the one where the setting does most of the work, because there is nothing around it but desert and palm. Go in the early morning or late afternoon and take water.",
-            "ar": "دير الحجر على حوالي عشرة كيلومتر على الحرف الغربي، معبد من الحجر الرملي في العراء والبوابة لسه واقفة والنقوش لسه تتقري: إمبراطور روماني زي فرعون، وقرابين لإيزيس وأوزوريس، والجرافيتي اللي سابه المسافرين والعساكر على الحيطة. وهو أهدى آثار الواحة وأكترها اللي المكان بيعمل فيها الشغل، لأن مفيش حواليه غير صحرا ونخل. روح بدري أو بعد العصر وخد مية."
+            "en": "Deir el-Hagar sits out on the western edge, a sandstone temple in the open with the gateway still standing and the reliefs still readable: a Roman emperor as pharaoh, offerings to Isis and Osiris, and the graffiti that travellers and soldiers left on the walls. It is the quietest of the oasis's monuments and the one where the setting does most of the work, because there is nothing around it but desert and palm. Go in the early morning or late afternoon and take water.",
+            "ar": "دير الحجر على الحرف الغربي، معبد من الحجر الرملي في العراء والبوابة لسه واقفة والنقوش لسه تتقري: إمبراطور روماني زي فرعون، وقرابين لإيزيس وأوزوريس، والجرافيتي اللي سابه المسافرين والعساكر على الحيطة. وهو أهدى آثار الواحة وأكترها اللي المكان بيعمل فيها الشغل، لأن مفيش حواليه غير صحرا ونخل. روح بدري أو بعد العصر وخد مية."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Dakhla_Oasis"
+            "https://mota.gov.eg/ar/%D8%A7%D9%84%D8%A2%D8%AB%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D9%81/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A2%D8%AB%D8%A7%D8%B1/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF/%D9%85%D8%B9%D8%A8%D8%AF-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%AD%D8%AC%D8%B1/",
+            "https://newvalleymsei.org/en/new-valley/tourism/deir-al-haggar"
           ]
         },
         {
@@ -36291,11 +36308,12 @@
         },
         {
           "text": {
-            "en": "Deir el-Hagar is the oasis's Roman temple, a sandstone building on the western edge about ten kilometres from al-Qasr. It was erected during the reign of Nero and decorated under Vespasian, Titus and Domitian, and it was dedicated to the Theban triad of Amun-Ra, Mut and Khonsu and also to Seth, the main deity of this region, which is the interesting part: the Egyptian state's gods and the local one shared a sanctuary. The gateway still carries reliefs of a Roman emperor dressed as a pharaoh making offerings to Isis and Osiris, and one wall has the graffiti of a man named Sarapammon with a ram and a baboon.",
-            "ar": "دير الحجر هو معبد الواحة الروماني، مبنى من الحجر الرملي على الحرف الغربي على حوالي عشرة كيلومتر من القصر. اتبنى في عهد نيرون واتزخرف في عهد فسبازيان وتيتوس ودوميتيان، واتهدى لثالث طيبة أمن رع وموت وخنسو وكمان لست، الإله الأساسي في المنطقة، ودي الحتة المهمة: آلهة الدولة المصرية والإله المحلي اتشاركوا معبد واحد. والبوابة لسه عليها نقوش لإمبراطور روماني لابس زي فرعون بيقدم قرابين لإيزيس وأوزوريس، وفي حيطة منهم جرافيتي لواحد اسمه سرابامون مع كبش وقرد."
+            "en": "Deir el-Hagar is the oasis's Roman temple, a sandstone building on the western edge. It was erected during the reign of Nero and decorated under Vespasian, Titus and Domitian, and it was dedicated to the Theban triad of Amun-Ra, Mut and Khonsu and also to Seth, the main deity of this region, which is the interesting part: the Egyptian state's gods and the local one shared a sanctuary. The gateway still carries reliefs of a Roman emperor dressed as a pharaoh making offerings to Isis and Osiris, and one wall has the graffiti of a man named Sarapammon with a ram and a baboon.",
+            "ar": "دير الحجر هو معبد الواحة الروماني، مبنى من الحجر الرملي على الحرف الغربي. اتبنى في عهد نيرون واتزخرف في عهد فسبازيان وتيتوس ودوميتيان، واتهدى لثالث طيبة أمن رع وموت وخنسو وكمان لست، الإله الأساسي في المنطقة، ودي الحتة المهمة: آلهة الدولة المصرية والإله المحلي اتشاركوا معبد واحد. والبوابة لسه عليها نقوش لإمبراطور روماني لابس زي فرعون بيقدم قرابين لإيزيس وأوزوريس، وفي حيطة منهم جرافيتي لواحد اسمه سرابامون مع كبش وقرد."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Dakhla_Oasis"
+            "https://mota.gov.eg/ar/%D8%A7%D9%84%D8%A2%D8%AB%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D9%81/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A2%D8%AB%D8%A7%D8%B1/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF/%D9%85%D8%B9%D8%A8%D8%AF-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%AD%D8%AC%D8%B1/",
+            "https://newvalleymsei.org/en/new-valley/tourism/deir-al-haggar"
           ]
         },
         {
@@ -36403,7 +36421,7 @@
       "https://apnews.com/article/egypt-antiquities-tourism-desert-oasis-byzantine-3fe1e9fbea2261e372db5ca4e90ea619": "Associated Press, the Dakhla Oasis finds of July 2026",
       "https://www.egyptologyforum.org/MOA/MoA_Newsletter_15_English.pdf": "Ministry of Antiquities newsletter, the Bir al-Shaghalah tombs"
     },
-    "numberAudit": "2026-12-28"
+    "numberAudit": "2027-01-01"
   },
   "white-desert-national-park": {
     "history": {

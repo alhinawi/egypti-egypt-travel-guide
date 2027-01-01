@@ -1,6 +1,6 @@
 {
-  "max": 36,
-  "updated": "2026-12-31",
+  "max": 29,
+  "updated": "2027-01-01",
   "note": "Debt, not permission: spelled-out unit quantities that the dead unit gate let through before 2026-12-30. Each waits for its own page audit. The file is deleted when it reaches zero.",
   "entries": [
     {
@@ -112,33 +112,6 @@
       "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
     },
     {
-      "page": "beni-suef",
-      "section": "history",
-      "item": 3,
-      "lang": "en",
-      "form": "one under your feet",
-      "text": "ment. When you walk it, the nineteenth-century layer is the one under your feet.",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "beni-suef",
-      "section": "see",
-      "item": 2,
-      "lang": "en",
-      "form": "ten miles",
-      "text": "name of the city the Egyptians knew by another, lies about ten miles west of the modern town at Ihnasya el-M",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "beni-suef",
-      "section": "see",
-      "item": 2,
-      "lang": "ar",
-      "form": "عشرة أميال",
-      "text": "ني لمدينة المصريين كانوا عارفينها باسم تاني، قعدة على حوالي عشرة أميال غرب البلد الحديث في إهناسيا المدينة، وك",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
       "page": "beni-hasan",
       "section": "see",
       "item": 1,
@@ -208,42 +181,6 @@
       "lang": "en",
       "form": "two kilometres",
       "text": "I and built largely in the sixth century BC, standing about two kilometres north of the modern town inside a palm",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "dakhla-oasis",
-      "section": "history",
-      "item": 3,
-      "lang": "en",
-      "form": "ten kilometres",
-      "text": "oman temple, a sandstone building on the western edge about ten kilometres from al-Qasr. It was erected during the",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "dakhla-oasis",
-      "section": "history",
-      "item": 3,
-      "lang": "ar",
-      "form": "عشرة كيلومتر",
-      "text": "ة الروماني، مبنى من الحجر الرملي على الحرف الغربي على حوالي عشرة كيلومتر من القصر. اتبنى في عهد نيرون واتزخرف في",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "dakhla-oasis",
-      "section": "see",
-      "item": 2,
-      "lang": "en",
-      "form": "ten kilometres",
-      "text": "Deir el-Hagar sits about ten kilometres out on the western edge, a sandstone te",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "dakhla-oasis",
-      "section": "see",
-      "item": 2,
-      "lang": "ar",
-      "form": "عشرة كيلومتر",
-      "text": "دير الحجر على حوالي عشرة كيلومتر على الحرف الغربي، معبد من الحجر الرملي",
       "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
     },
     {
