@@ -72,5 +72,12 @@ test('the atlas and the Minya profile carry the Beni Hasan lead and keep their s
 
 test('Beni Hasan reviewedAt records this pass',()=>{
   assert.equal(a.reviewedAt,'2026-12-28');
-  assert.equal(a.numberAudit,'2026-12-28');
+  assert.equal(a.numberAudit,'2027-01-01');
+});
+
+test('Beni Hasan carries no terrace length in either language',()=>{
+  const it=a.see.items[0];
+  assert.doesNotMatch(it.text.en,/quarter of a mile/i,'the one-publisher distance is gone in English');
+  assert.doesNotMatch(it.text.ar,/ربع ميل/,'the one-publisher distance is gone in Arabic');
+  assert.match(it.text.en,/along a natural terrace/);
 });

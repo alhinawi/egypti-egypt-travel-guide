@@ -15265,7 +15265,21 @@
             "2.5 metres": [
               "https://en.wikipedia.org/wiki/Luxor_Museum",
               "https://www.sis.gov.eg/Story/189745/Luxor-museum?lang=en-us"
-            ]
+            ],
+            "two and a half metres": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Luxor_Museum",
+                "https://www.sis.gov.eg/Story/189745/Luxor-museum?lang=en-us"
+              ],
+              "reason": "Same statue and same height as the 2.5 metres already declared: the English reference gives about 2.5 m and the state information service writes two and a half metres."
+            },
+            "مترين ونص": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Luxor_Museum",
+                "https://www.sis.gov.eg/Story/189745/Luxor-museum?lang=en-us"
+              ],
+              "reason": "Same statue and same height as the 2.5 metres already declared: the English reference gives about 2.5 m and the state information service writes two and a half metres."
+            }
           }
         },
         {
@@ -15364,7 +15378,7 @@
       "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1"
     },
     "sources_verified": true,
-    "numberAudit": "2026-12-27"
+    "numberAudit": "2027-01-01"
   },
   "nubian-museum": {
     "wear": [
@@ -25422,9 +25436,33 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Bubastis",
             "https://www.ucl.ac.uk/museums-static/digitalegypt/bubastis/index.html",
-            "https://www.britannica.com/place/Bubastis"
+            "https://www.britannica.com/place/Bubastis",
+            "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0016.tlg001.perseus-eng2:2.138/",
+            "https://egqsj.copernicus.org/articles/70/73/2021/index.html"
           ],
-          "numberSources": {}
+          "numberSources": {
+            "about a hundred feet": {
+              "urls": [
+                "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0016.tlg001.perseus-eng2:2.138/",
+                "https://egqsj.copernicus.org/articles/70/73/2021/index.html"
+              ],
+              "reason": "Herodotus (Perseus, Godley) gives each channel as a hundred feet wide and the EGQSJ geoarchaeology paper puts the canal at 30 m, so the width agrees on two publishers."
+            },
+            "مية قدم": {
+              "urls": [
+                "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0016.tlg001.perseus-eng2:2.138/",
+                "https://egqsj.copernicus.org/articles/70/73/2021/index.html"
+              ],
+              "reason": "Herodotus (Perseus, Godley) gives each channel as a hundred feet wide and the EGQSJ geoarchaeology paper puts the canal at 30 m, so the width agrees on two publishers."
+            },
+            "احدة حوالي مية قدم": {
+              "urls": [
+                "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0016.tlg001.perseus-eng2:2.138/",
+                "https://egqsj.copernicus.org/articles/70/73/2021/index.html"
+              ],
+              "reason": "Herodotus (Perseus, Godley) gives each channel as a hundred feet wide and the EGQSJ geoarchaeology paper puts the canal at 30 m, so the width agrees on two publishers."
+            }
+          }
         },
         {
           "text": {
@@ -25477,6 +25515,10 @@
           ],
           "numberSources": {
             "nine metres": [
+              "https://egymonuments.gov.eg/en/monuments/statue-of-queen-meritamun",
+              "https://www.egypttoday.com/Article/4/119066/The-tale-of-ancient-Egyptian-Queen-Meritamun"
+            ],
+            "تسع متر": [
               "https://egymonuments.gov.eg/en/monuments/statue-of-queen-meritamun",
               "https://www.egypttoday.com/Article/4/119066/The-tale-of-ancient-Egyptian-Queen-Meritamun"
             ]
@@ -25579,7 +25621,7 @@
       "https://archive.org/details/bubastis08navi": "Internet Archive copy of Naville, Bubastis (1887-1889)"
     },
     "sources_verified": true,
-    "numberAudit": "2026-12-28"
+    "numberAudit": "2027-01-01"
   },
   "tanis": {
     "history": {
@@ -31585,13 +31627,28 @@
           "source_urls": [
             "https://www.abc.net.au/news/2007-08-27/blundering-diplomats-destroy-us10m-whale-fossil/651104",
             "https://www.nbcnews.com/id/wbna20463070",
-            "https://en.wikipedia.org/wiki/Wadi_El_Hitan"
+            "https://en.wikipedia.org/wiki/Wadi_El_Hitan",
+            "https://www.coptichistory.org/new_page_4031.htm"
           ],
           "numberSources": {
             "2007": [
               "https://www.abc.net.au/news/2007-08-27/blundering-diplomats-destroy-us10m-whale-fossil/651104",
               "https://www.nbcnews.com/id/wbna20463070"
-            ]
+            ],
+            "ten million dollars": {
+              "urls": [
+                "https://www.abc.net.au/news/2007-08-27/blundering-diplomats-destroy-us10m-whale-fossil/651104",
+                "https://www.coptichistory.org/new_page_4031.htm"
+              ],
+              "reason": "ABC puts the fossil damage at $US10m and Al-Masry Al-Youm (28 Aug 2007 reprint) reports the Egyptian assessment as more than 10 million dollars, so the figure stands on two publishers."
+            },
+            "عشرة مليون دولار": {
+              "urls": [
+                "https://www.abc.net.au/news/2007-08-27/blundering-diplomats-destroy-us10m-whale-fossil/651104",
+                "https://www.coptichistory.org/new_page_4031.htm"
+              ],
+              "reason": "ABC puts the fossil damage at $US10m and Al-Masry Al-Youm (28 Aug 2007 reprint) reports the Egyptian assessment as more than 10 million dollars, so the figure stands on two publishers."
+            }
           }
         }
       ],
@@ -31777,7 +31834,7 @@
       "https://www.nbcnews.com/id/wbna20463070": "NBC News, Egypt says Belgians damaged fossil"
     },
     "sources_verified": true,
-    "numberAudit": "2026-12-28"
+    "numberAudit": "2027-01-01"
   },
   "wadi-el-rayan": {
     "see": {
@@ -32938,8 +32995,8 @@
       "items": [
         {
           "text": {
-            "en": "The tombs run in a row along a natural terrace for about a quarter of a mile, split by a break in the rock into a northern and a southern group. Four are open to visitors: BH2 of Amenemhat, BH3 of Khnumhotep II, BH15 of Baqet III and BH17 of Khety. Access at the site is limited and changes with conservation work, so check the position on the day rather than relying on this page.",
-            "ar": "المقابر ماشية في صف على مصطبة طبيعية لحوالي ربع ميل، ومقسومة بفاصل في الصخر لمجموعة شمالية وجنوبية. أربعة مفتوحين للزوار: شابيل أمنمحات، وشابيل خنوم حتب التاني، وشابيل باكيت التالت، وشابيل خيتي. والدخول في الموقع محدود وبيتغير مع شغل الترميم، فاتأكد من الموقف في نفس اليوم بدل ما تعتمد على الصفحة دي."
+            "en": "The tombs run in a row along a natural terrace, split by a break in the rock into a northern and a southern group. Four are open to visitors: BH2 of Amenemhat, BH3 of Khnumhotep II, BH15 of Baqet III and BH17 of Khety. Access at the site is limited and changes with conservation work, so check the position on the day rather than relying on this page.",
+            "ar": "المقابر ماشية في صف على مصطبة طبيعية، ومقسومة بفاصل في الصخر لمجموعة شمالية وجنوبية. أربعة مفتوحين للزوار: شابيل أمنمحات، وشابيل خنوم حتب التاني، وشابيل باكيت التالت، وشابيل خيتي. والدخول في الموقع محدود وبيتغير مع شغل الترميم، فاتأكد من الموقف في نفس اليوم بدل ما تعتمد على الصفحة دي."
           },
           "note": {
             "en": "The reference page lists four tombs as open, which is the position as recorded rather than a standing promise; a fifth chapel can be closed for conservation without notice, and the climb itself is steep enough that the site's own guidance is worth reading before you go.",
@@ -33083,7 +33140,7 @@
       "https://www.mq.edu.au/faculty-of-arts/schools/school-of-humanities/our-research/australian-centre-for-egyptology/our-research": "Macquarie University, Australian Centre for Egyptology, the Beni Hassan project",
       "https://the-epoch-institute.org/encyclopedia/beni-hasan": "The Epoch Institute, Beni Hasan"
     },
-    "numberAudit": "2026-12-28"
+    "numberAudit": "2027-01-01"
   },
   "amarna": {
     "history": {
