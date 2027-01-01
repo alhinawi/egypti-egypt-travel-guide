@@ -1,18 +1,4 @@
 {
  "note": "Audited pages whose numberSources URLs are not yet rendered as chips. Only shrinks: each patch removes the pages it migrates, and the gate fails if a listed page is already clean.",
- "pages": [
-  "abydos-egypt",
-  "aswan-cemetery",
-  "bahariya-oasis",
-  "dakhla-oasis",
-  "djoser-step-pyramid",
-  "farafra-egypt",
-  "heracleopolis-magna",
-  "kalabsha",
-  "kharga-oasis",
-  "medinet-habu",
-  "petrified-forest-cairo",
-  "qus",
-  "rhoda-nilometer"
- ]
+ "pages": []
 }
