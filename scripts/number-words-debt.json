@@ -1,6 +1,6 @@
 {
-  "max": 65,
-  "updated": "2026-12-30",
+  "max": 36,
+  "updated": "2026-12-31",
   "note": "Debt, not permission: spelled-out unit quantities that the dead unit gate let through before 2026-12-30. Each waits for its own page audit. The file is deleted when it reaches zero.",
   "entries": [
     {
@@ -19,51 +19,6 @@
       "lang": "ar",
       "form": "اتنين وبضع طن",
       "text": "وق. صفحة الوزارة ومسح المسلات متفقين على المقاس بفرق متر أو اتنين وبضع طن: قريب من 30 متر وأكتر من 300 طن، والمسح",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "luxor-temple",
-      "section": "history",
-      "item": 5,
-      "lang": "en",
-      "form": "three kilometres",
-      "text": "opet, along a processional way bordered with sphinxes about three kilometres long. The English reference gives the o",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "luxor-temple",
-      "section": "history",
-      "item": 5,
-      "lang": "ar",
-      "form": "تلات كيلومتر",
-      "text": "ون إم أوبت، على طريق مسير محدد بتماثيل أبو الهول طوله حوالي تلات كيلومتر. والمرجع الإنجليزي بيدي القراءة الأقدم",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "luxor-temple",
-      "section": "see",
-      "item": 1,
-      "lang": "en",
-      "form": "three kilometres",
-      "text": "is the first thing to get straight. The temple stands about three kilometres south of Karnak on the same line by the",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "luxor-temple",
-      "section": "see",
-      "item": 1,
-      "lang": "ar",
-      "form": "تلات كيلومتر",
-      "text": "عبد واقف جنوب الكرنك على نفس الخط، والوزارة بتقول على حوالي تلات كيلومتر، واليونسكو في تسجيل طيبة بتقول إن الكرن",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "luxor-temple",
-      "section": "see",
-      "item": 5,
-      "lang": "en",
-      "form": "nine metres",
-      "text": "sque is the strangest fact about the place. It stands about nine metres above ground level on the corner of Ram",
       "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
     },
     {
@@ -112,78 +67,6 @@
       "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
     },
     {
-      "page": "zagazig",
-      "section": "history",
-      "item": 4,
-      "lang": "en",
-      "form": "Three kilometres",
-      "text": "Three kilometres southeast of town are the ruins of Buba",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "zagazig",
-      "section": "history",
-      "item": 4,
-      "lang": "ar",
-      "form": "تلات كيلومتر",
-      "text": "تلات كيلومتر جنوب شرق البلد فيه أطلال بوباسطة، والمو",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "zagazig",
-      "section": "history",
-      "item": 6,
-      "lang": "en",
-      "form": "five kilometres",
-      "text": "Arabic reference records a memorial at Hirriyat Razna about five kilometres from the city, marking the stand he too",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "zagazig",
-      "section": "history",
-      "item": 6,
-      "lang": "ar",
-      "form": "خمس كيلومتر",
-      "text": "أحمد عرابي. المرجع العربي بيسجل مقام في هرية رزنة على حوالي خمس كيلومتر من المدينة، بيخلد وقفته قدام الخديوي تو",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "zagazig",
-      "section": "see",
-      "item": 2,
-      "lang": "en",
-      "form": "three kilometres",
-      "text": "Give the ruins the morning. Tell Basta is three kilometres southeast of the centre, it is an open",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "zagazig",
-      "section": "see",
-      "item": 2,
-      "lang": "ar",
-      "form": "تلات كيلومتر",
-      "text": "ادي الأطلال الصبح. تل بسطة على تلات كيلومتر جنوب شرق الوسط، وهو موقع أثري مفتوح فيه",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "zagazig",
-      "section": "see",
-      "item": 5,
-      "lang": "en",
-      "form": "five kilometres",
-      "text": "rabi memorial is a short drive out at Hirriyat Razna, about five kilometres from the city, and it marks the stand A",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "zagazig",
-      "section": "see",
-      "item": 5,
-      "lang": "ar",
-      "form": "خمس كيلومتر",
-      "text": "مقام عرابي على مشوار قصير في هرية رزنة، على حوالي خمس كيلومتر من المدينة، وبيخلد وقفة أحمد عرابي قدام",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
       "page": "bubastis",
       "section": "see",
       "item": 2,
@@ -226,51 +109,6 @@
       "lang": "ar",
       "form": "عشرة مليون دولار",
       "text": "لام الحكومة المصرية دمروا جزء من حفرية حوت وسببوا تلف بقيمة عشرة مليون دولار. والحكومة البلجيكية بتقول إن دبلوماسييه",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "meidum",
-      "section": "history",
-      "item": 1,
-      "lang": "en",
-      "form": "five metres",
-      "text": "p pyramid of the Djoser kind; E2 wrapped it in a ring about five metres wide and took it from five steps to sev",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "meidum",
-      "section": "history",
-      "item": 1,
-      "lang": "ar",
-      "form": "خمسة متر",
-      "text": ". إي1 كان هرم مدرج زي هرم زوسر؛ وإي2 لفّه بحلقة عرضها حوالي خمسة متر ورفع الدرجات من خمسة لسبعة؛ وإي3 ملا ال",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "meidum",
-      "section": "see",
-      "item": 1,
-      "lang": "ar",
-      "form": "التلات درجات",
-      "text": "قف عند القاعدة وبص لفوق: التلات درجات هي القلب الجواني، والوشوش الملسا اللي خ",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "meidum",
-      "section": "see",
-      "item": 5,
-      "lang": "ar",
-      "form": "مية متر",
-      "text": "رجي مش محتاج رجلين على الباقي. وأحسن منظر من الصحرا على بعد مية متر، حيث التلات درجات بتبان على السما على إ",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "meidum",
-      "section": "see",
-      "item": 5,
-      "lang": "ar",
-      "form": "التلات درجات",
-      "text": "رجلين على الباقي. وأحسن منظر من الصحرا على بعد مية متر، حيث التلات درجات بتبان على السما على إنها خرابة، وده الل",
       "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
     },
     {
@@ -436,60 +274,6 @@
       "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
     },
     {
-      "page": "hawara",
-      "section": "history",
-      "item": 2,
-      "lang": "en",
-      "form": "two kilometres",
-      "text": "About two kilometres south of the king's pyramid, the tomb o",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "hawara",
-      "section": "see",
-      "item": 3,
-      "lang": "ar",
-      "form": "الواحدة حوالي عشرين طن",
-      "text": "في الموقع. من جوه، الطريق لتحت بيعدي على بوابات منزلقة وزن الواحدة حوالي عشرين طن، وممرات عمياء كل واحد بزاوية قايمة على",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "hawara",
-      "section": "see",
-      "item": 3,
-      "lang": "ar",
-      "form": "عشرة طن",
-      "text": "م. والأوضة نفسها اتقطعت من بلوك كوارتزيت واحد بيتقدّر بمية وعشرة طن.",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "hawara",
-      "section": "see",
-      "item": 5,
-      "lang": "en",
-      "form": "six metres",
-      "text": "The pyramid entrance is flooded to about six metres, from the Abdul Wahbi canal, an offshoo",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "hawara",
-      "section": "see",
-      "item": 5,
-      "lang": "ar",
-      "form": "ستة متر",
-      "text": "مدخل الهرم مغرق بحوالي ستة متر من ترعة عبد الوهبي، اللي هي فرع من بحر",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "hawara",
-      "section": "see",
-      "item": 5,
-      "lang": "ar",
-      "form": "تلاتين متر",
-      "text": "ع من بحر يوسف وبتلف حوالين ناحيتين من الموقع وبتعدي على بعد تلاتين متر من الهرم. وعشان كده اللي جوه مش زيارة:",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
       "page": "meir-egypt",
       "section": "history",
       "item": 1,
@@ -541,51 +325,6 @@
       "lang": "ar",
       "form": "ست كيلومتر",
       "text": "على بعد حوالي ست كيلومتر شمال شرق البلد دير الشهداء، دير قبطي شغ",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "aswan-cemetery",
-      "section": "history",
-      "item": 1,
-      "lang": "en",
-      "form": "two kilometres",
-      "text": "ds it as a strip about half a kilometre wide running nearly two kilometres along the road, in the al-Qatanniyya di",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "aswan-cemetery",
-      "section": "history",
-      "item": 1,
-      "lang": "en",
-      "form": "half a kilometre",
-      "text": "s in the al-Anani area. Archnet records it as a strip about half a kilometre wide running nearly two kilometres alon",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "aswan-cemetery",
-      "section": "history",
-      "item": 1,
-      "lang": "ar",
-      "form": "نص كيلومتر",
-      "text": "والبحرية في منطقة العَناني. وأركنت بيسجّلها شريط عرضه حوالي نص كيلومتر وممتد لحوالي كيلومترين على الطريق، في م",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "aswan-cemetery",
-      "section": "history",
-      "item": 5,
-      "lang": "en",
-      "form": "twelve square metres",
-      "text": "soleum but which is laid out as a mosque: a square of about twelve square metres, two rows of arcades dividing it into t",
-      "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
-    },
-    {
-      "page": "aswan-cemetery",
-      "section": "history",
-      "item": 5,
-      "lang": "ar",
-      "form": "اتناشر متر",
-      "text": "بيسموه ضريح لكنه في الحقيقة متخطط كمسجد: مربع مساحته حوالي اتناشر متر مربع، وصفين بوائك بيقسموه لتلات أروقة ع",
       "why": "البوابة كانت ميتة لحد 2026-12-30؛ الكمية مستنية تدقيق صفحتها"
     }
   ]

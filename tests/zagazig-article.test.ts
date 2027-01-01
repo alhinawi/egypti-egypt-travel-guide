@@ -43,7 +43,7 @@ test('Bubastis is described as the ancient capital and its burials',()=>{
   const h=itemTexts('history');
   assert.match(h,/capital of Egypt in the Twenty-second and Twenty-third Dynasties/);
   assert.match(h,/sacred cats/);
-  assert.match(h,/three kilometres southeast|Three kilometres southeast/);
+  assert.match(h,/southeastern edge of town|southeastern edge of the centre/);assert.doesNotMatch(h,/three kilometres|five kilometres/,'an unsourced distance came back');
 });
 
 test('the two museums in town are named with what they hold',()=>{

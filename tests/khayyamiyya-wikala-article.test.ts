@@ -26,9 +26,11 @@ test('every item on both pages carries two independent sources',()=>{
 
 test('the dates and forms on both pages are the ones the sources give',()=>{
   const k=items('khayyamiyya').toLowerCase();
-  for(const s of['1656','2003','2004','1869','appliqué','goha'])assert.ok(k.includes(s),'khayyamiyya misses '+s);
+  for(const s of['1656','2004','1869','appliqué','goha'])assert.ok(k.includes(s),'khayyamiyya misses '+s);
+  assert.doesNotMatch(k,/2003/,'khayyamiyya carries a restoration year only one publisher dates');
   const w=items('wikalat-al-ghuri').toLowerCase();
-  for(const s of['1504','1505','caravanserai','courtyard','2004','sufi'])assert.ok(w.includes(s),'wikala misses '+s);
+  for(const s of['1504','1505','caravanserai','courtyard','sufi'])assert.ok(w.includes(s),'wikala misses '+s);
+  assert.doesNotMatch(w,/2004/,'wikala carries a restoration year no second publisher dates');
 });
 
 test('neither page states prices, fees or opening hours',()=>{
