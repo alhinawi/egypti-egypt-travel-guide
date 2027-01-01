@@ -6,7 +6,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the Bab al-Futuh history runs from the brick walls to the Venetian painting',()=>{
   assert.equal(a.history.items.length,6);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['jawhar','969','badr al-jamali','1087','bab al-iqbal','twenty-two metres','machicoulis','ram','sidi zouk','vaulted chamber','carpaccio','1502'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['jawhar','969','badr al-jamali','1087','bab al-iqbal','machicoulis','ram','sidi zouk','vaulted chamber','carpaccio'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>350,'Arabic history lead is thin');
 });
 
@@ -71,3 +71,6 @@ test('the Arabic copy is clean of Latin, hyphen ranges, tatweel and foreign lett
 test('reviewedAt records this pass',()=>{
   assert.equal(a.reviewedAt,'2026-12-17');
 });
+
+test('the figures that lost their second publisher are gone',()=>{const all=[a.history.en,a.see.en,...a.history.items.map((i:any)=>i.text.en),...a.see.items.map((i:any)=>i.text.en)].join(' ');for(const bad of['twenty-two metres','twenty-three','1502'])assert.ok(!all.includes(bad),'an unsourced figure came back: '+bad);const ar=[a.history.ar,a.see.ar,...a.history.items.map((i:any)=>i.text.ar),...a.see.items.map((i:any)=>i.text.ar)].join(' ');assert.ok(!ar.includes('اتنين وعشرين متر')&&!ar.includes('1502'),'an unsourced figure came back in Arabic')});
+test('the dated figures that stayed are the ones two publishers carry',()=>{const all=[a.history.en,...a.history.items.map((i:any)=>i.text.en)].join(' ');for(const good of['969','1087','1092'])assert.ok(all.includes(good),'missing '+good)});

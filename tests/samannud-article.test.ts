@@ -7,7 +7,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('Samannud history runs from the name to the Coptic grammarians',()=>{
   assert.equal(a.history.items.length,6);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['tjebnetjer','djemnouti','sebennyte','thirtieth dynasty','nectanebo ii','onuris-shu','mehyet','manetho','aegyptiaca','walters','325','anub','1235','1257','patriarchs'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['tjebnetjer','djemnouti','sebennyte','thirtieth dynasty','nectanebo ii','onuris-shu','mehyet','manetho','aegyptiaca','walters','325','anub','thirteenth century','patriarchs'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>350,'Arabic history lead is thin');
 });
 
@@ -81,3 +81,6 @@ test('the atlas and the Gharbia profile carry the Samannud see lead and keep the
 test('Samannud reviewedAt records this pass',()=>{
   assert.equal(a.reviewedAt,'2026-12-13');
 });
+
+test('the figures that lost their second publisher are gone',()=>{const all=[a.history.en,a.see.en,...a.history.items.map((i:any)=>i.text.en),...a.see.items.map((i:any)=>i.text.en)].join(' ').toLowerCase();for(const bad of['1235','1257','eight kilometres'])assert.ok(!all.includes(bad),'an unsourced figure came back: '+bad);const ar=[a.history.ar,a.see.ar,...a.history.items.map((i:any)=>i.text.ar),...a.see.items.map((i:any)=>i.text.ar)].join(' ');assert.ok(!ar.includes('1235')&&!ar.includes('تمانية كيلومتر'),'an unsourced figure came back in Arabic')});
+test('the 325 bishop stands on two scholarly publishers',()=>{const ns=a.history.items[4].numberSources['325'];assert.ok(ns.urls.some((u:string)=>/claremont/.test(u))&&ns.urls.some((u:string)=>/uni-koeln/.test(u)),'the 325 bishop needs the Coptic Encyclopedia and Worp')});

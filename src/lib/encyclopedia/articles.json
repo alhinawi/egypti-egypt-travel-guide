@@ -21971,9 +21971,10 @@
       ],
       "source_urls": [
         "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/",
-        "https://egymonuments.gov.eg/ar/monuments/bab-al-futuh/",
+        "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Beg%3BMon01%3B34%3Ben",
+        "https://www.archnet.org/sites/2180",
         "https://en.wikipedia.org/wiki/Bab_al-Futuh",
-        "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%81%D8%AA%D9%88%D8%AD_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+        "https://egymonuments.gov.eg/en/world-heritage/historic-cairo/"
       ],
       "items": [
         {
@@ -21982,9 +21983,34 @@
             "ar": "القاهرة اتأسست بسور طوب. المرجع الإنجليزي بيحدد التأسيس بسنة 969، على إيد القائد الفاطمي جوهر الصقلي باسم الخليفة المعز، بسور من الطوب فيه أبواب؛ وفي عهد المستنصر الوزير وقائد الجيوش بدر الجمالي بنى السور والأبواب تاني بالحجر، والبوابة الحالية خلصت سنة 1087 مع باب النصر. والوزارة بتعدّ التلاتة الباقيين، باب النصر وباب الفتوح وباب زويلة اللي سنة 1092، من أندر أمثلة العمارة العسكرية في العالم الإسلامي قبل الحروب الصليبية."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Bab_al-Futuh",
-            "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/"
-          ]
+            "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/",
+            "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Beg%3BMon01%3B34%3Ben",
+            "https://en.wikipedia.org/wiki/Bab_al-Futuh"
+          ],
+          "numberSources": {
+            "969": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/world-heritage/historic-cairo/",
+                "https://smarthistory.org/cairo-city-victorious/"
+              ],
+              "reason": "the ministry's Historic Cairo World Heritage page dates the founding to 969 and Jawhar al-Siqilli, and Smarthistory's essay on Fatimid Cairo gives the same year."
+            },
+            "1087": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/",
+                "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Beg%3BMon01%3B34%3Ben",
+                "https://www.archnet.org/sites/2180"
+              ],
+              "reason": "the ministry gives 480 AH / 1087, Discover Islamic Art gives Hegira 480 / AD 1087, and Archnet gives 1087."
+            },
+            "1092": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/",
+                "https://en.wikipedia.org/wiki/Bab_Zuweila"
+              ],
+              "reason": "the ministry gives Bab Zuwayla as 485 AH / 1092 and the English reference on Bab Zuwayla gives 1092."
+            }
+          }
         },
         {
           "text": {
@@ -21994,16 +22020,19 @@
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/",
             "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%81%D8%AA%D9%88%D8%AD_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
-            "en": "It is a big piece of stonework. The English reference gives it as twenty-two metres tall and twenty-three wide, with the lower two-thirds in solid stone and the upper third rubble cased in finely dressed stone, and it notes that the decoration and the craftsmanship are more extensive and of better quality than at nearby Bab al-Nasr. The same reference says the stonework suggests the hand of northern Syrian or Byzantine traditions or craftsmen, which is the kind of claim that makes a gate more interesting than its dimensions.",
-            "ar": "ده شغل حجر كبير. المرجع الإنجليزي بيقول إن ارتفاعها اتنين وعشرين متر وعرضها تلاتة وعشرين، والتلتين اللي تحت من حجر مصمت والتلت اللي فوق من حجر ركام مغلف بحجر منحوت ناعم، وبيذكر إن الزخرفة والصنعة فيها أوسع وأحسن من باب النصر اللي جنبها. ونفس المرجع بيقول إن الحجر بيوحي بأيدٍ من تقاليد الشام الشمالي أو بيزنطة أو صنّاع منها، وده النوع من الكلام اللي بيخلي البوابة أهم من مقاساتها."
+            "en": "It is a big piece of stonework. The English reference describes it as a tall block of stonework, with the lower two-thirds in solid stone and the upper third rubble cased in finely dressed stone, and it notes that the decoration and the craftsmanship are more extensive and of better quality than at nearby Bab al-Nasr. The same reference says the stonework suggests the hand of northern Syrian or Byzantine traditions or craftsmen, which is the kind of claim that makes a gate more interesting than its dimensions.",
+            "ar": "ده شغل حجر كبير. المرجع الإنجليزي بيوصفها كتلة حجر عالية، والتلتين اللي تحت من حجر مصمت والتلت اللي فوق من حجر ركام مغلف بحجر منحوت ناعم، وبيذكر إن الزخرفة والصنعة فيها أوسع وأحسن من باب النصر اللي جنبها. ونفس المرجع بيقول إن الحجر بيوحي بأيدٍ من تقاليد الشام الشمالي أو بيزنطة أو صنّاع منها، وده النوع من الكلام اللي بيخلي البوابة أهم من مقاساتها."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Bab_al-Futuh"
-          ]
+            "https://en.wikipedia.org/wiki/Bab_al-Futuh",
+            "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Beg%3BMon01%3B34%3Ben"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -22012,7 +22041,8 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Bab_al-Futuh"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -22023,18 +22053,22 @@
             "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/",
             "https://en.wikipedia.org/wiki/Bab_al-Futuh",
             "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%81%D8%AA%D9%88%D8%AD_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
-            "en": "It has had a second life as an image. The English reference notes that the gate's own façade carries no inscription, and that the nearest one, in floriated Kufic, is east of it on the wall salient around the northern minaret of the al-Hakim Mosque; it also records that Vittore Carpaccio put the gate into his painting of Saint George and the Dragon in 1502, which is how a Fatimid gate in Cairo ended up in a Venetian picture.",
-            "ar": "ولها حياة تانية كصورة. المرجع الإنجليزي بيذكر إن واجهة البوابة نفسها مفيهاش نقش، وإن أقرب نقش، بالخط الكوفي المورق، شرقها على السور البارز حوالين مئذنة جامع الحاكم الشمالية؛ وبيذكر كمان إن فيتوريه كرباتشيو حط البوابة في لوحته عن القديس جرجس والتنين سنة 1502، وكده بوابة فاطمية في القاهرة وصلت للوحة في البندقية."
+            "en": "It has had a second life as an image. The English reference notes that the gate's own façade carries no inscription, and that the nearest one, in floriated Kufic, is east of it on the wall salient around the northern minaret of the al-Hakim Mosque; it also records that Vittore Carpaccio put the gate into his painting of Saint George and the Dragon, which is how a Fatimid gate in Cairo ended up in a Venetian picture.",
+            "ar": "ولها حياة تانية كصورة. المرجع الإنجليزي بيذكر إن واجهة البوابة نفسها مفيهاش نقش، وإن أقرب نقش، بالخط الكوفي المورق، شرقها على السور البارز حوالين مئذنة جامع الحاكم الشمالية؛ وبيذكر كمان إن فيتوريه كرباتشيو حط البوابة في لوحته عن القديس جرجس والتنين، وكده بوابة فاطمية في القاهرة وصلت للوحة في البندقية."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Bab_al-Futuh"
-          ]
+            "https://en.wikipedia.org/wiki/Bab_al-Futuh",
+            "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/"
+          ],
+          "numberSources": {}
         }
-      ]
+      ],
+      "numberSources": {}
     },
     "see": {
       "en": "Stand back first and read the face, then the arch, then the overhang, then walk through and look at the floor. The gate is small enough to take in one go, so take it in order.",
@@ -22047,19 +22081,20 @@
       ],
       "source_urls": [
         "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/",
-        "https://egymonuments.gov.eg/ar/monuments/bab-al-futuh/",
-        "https://en.wikipedia.org/wiki/Bab_al-Futuh",
-        "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%81%D8%AA%D9%88%D8%AD_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)"
+        "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Beg%3BMon01%3B34%3Ben",
+        "https://en.wikipedia.org/wiki/Bab_al-Futuh"
       ],
       "items": [
         {
           "text": {
-            "en": "Stand back and take the whole face. Two towers with rounded fronts are joined by a platform, and the English reference gives the height as twenty-two metres; from a few steps away you can see that the decoration is denser and finer than at Bab al-Nasr down the street.",
-            "ar": "قف بعيد وخد الواجهة كلها. برجين بواجهات مدورة بيوصلهم مصطبة، والمرجع الإنجليزي بيقول الارتفاع اتنين وعشرين متر؛ ومن كام خطوة بعيد تقدر تشوف إن الزخرفة أكثف وأنضف من باب النصر اللي في نفس الشارع."
+            "en": "Stand back and take the whole face. Two towers with rounded fronts are joined by a platform, and the English reference describes it as a tall block of stonework; from a few steps away you can see that the decoration is denser and finer than at Bab al-Nasr down the street.",
+            "ar": "قف بعيد وخد الواجهة كلها. برجين بواجهات مدورة بيوصلهم مصطبة، والمرجع الإنجليزي بيوصفها كتلة حجر عالية؛ ومن كام خطوة بعيد تقدر تشوف إن الزخرفة أكثف وأنضف من باب النصر اللي في نفس الشارع."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Bab_al-Futuh"
-          ]
+            "https://en.wikipedia.org/wiki/Bab_al-Futuh",
+            "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -22069,7 +22104,8 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Bab_al-Futuh",
             "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -22078,7 +22114,8 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Bab_al-Futuh"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -22087,7 +22124,8 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Bab_al-Futuh"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -22097,7 +22135,8 @@
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/",
             "https://en.wikipedia.org/wiki/Bab_al-Futuh"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -22108,9 +22147,11 @@
             "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/",
             "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%81%D8%AA%D9%88%D8%AD_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)",
             "https://en.wikipedia.org/wiki/Bab_al-Futuh"
-          ]
+          ],
+          "numberSources": {}
         }
-      ]
+      ],
+      "numberSources": {}
     },
     "nearby": {
       "en": "Places to consider for a wider trip. This is an editorial selection, not a nearest-place ranking or a walking route. Check each journey and visitor arrangement separately.",
@@ -22539,7 +22580,8 @@
       "https://egymonuments.gov.eg/ar/monuments/bab-al-futuh/": "باب الفتوح, Arabic ministry page",
       "https://en.wikipedia.org/wiki/Bab_al-Futuh": "Bab al-Futuh, English Wikipedia",
       "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%81%D8%AA%D9%88%D8%AD_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)": "باب الفتوح, Arabic Wikipedia"
-    }
+    },
+    "numberAudit": "2026-12-30"
   },
   "bab-al-nasr": {
     "history": {
@@ -26996,20 +27038,33 @@
           },
           "source_urls": [
             "https://ccdl.claremont.edu/digital/collection/cce/id/1700/",
-            "https://en.wikipedia.org/wiki/Samannud"
-          ]
+            "https://www.uni-koeln.de/phil-fak/ifa/zpe/downloads/1994/100pdf/100283.pdf"
+          ],
+          "numberSources": {
+            "325": {
+              "urls": [
+                "https://ccdl.claremont.edu/digital/collection/cce/id/1700/",
+                "https://www.uni-koeln.de/phil-fak/ifa/zpe/downloads/1994/100pdf/100283.pdf"
+              ],
+              "reason": "the Claremont Coptic Encyclopedia records a Melitian bishop at Samannud and Worp's checklist of bishops in Byzantine Egypt (ZPE 100, 1994) lists Soterichos at Sebennytos for 325."
+            }
+          }
         },
         {
           "text": {
-            "en": "The town's other famous churchman is the reason a Delta bishopric appears in the history of the Coptic language. John, bishop of Samannud from 1235 to 1257, was a writer: he copied manuscripts, composed hymns and wrote grammatical works, and he is the author of the first Coptic grammar and of a Coptic-Arabic dictionary arranged like a ladder, which is what its title means. In a century when Coptic was losing ground to Arabic, that was a rescue operation, and the scholars who work on the subject call him the founder of Coptic philology. It is a strange and rather good thing about this town that its two most quoted sons are a pagan priest who wrote in Greek and a Christian bishop who wrote grammars of a dying language.",
-            "ar": "راجل الكنيسة المشهور التاني في البلد هو سبب ظهور أسقفية دلتاوية في تاريخ اللغة القبطية. يوحنا، أسقف سمنود من 1235 إلى 1257، كان كاتب: نسخ مخطوطات ونظم تراتيل وكتب شغل نحوي، وهو صاحب أول قواعد للقبطي ومعجم قبطي عربي مرتب زي السلم، وده اللي عنوانه معناه. وفي قرن كانت القبطية بتخسر قدام العربي، ده كان عملية إنقاذ، والدارسين في الموضوع بيسموه مؤسس فقه اللغة القبطية. وفيه حاجة غريبة وحلوة عن البلد ده إن أشهر ولدين فيها كاهن وثني كتب باليوناني وأسقف مسيحي كتب قواعد للغة بتموت."
+            "en": "The town's other famous churchman is the reason a Delta bishopric appears in the history of the Coptic language. John, bishop of Samannud in the thirteenth century, was a writer: he copied manuscripts, composed hymns and wrote grammatical works, and he is the author of the first Coptic grammar and of a Coptic-Arabic dictionary arranged like a ladder, which is what its title means. In a century when Coptic was losing ground to Arabic, that was a rescue operation, and the scholars who work on the subject call him the founder of Coptic philology. It is a strange and rather good thing about this town that its two most quoted sons are a pagan priest who wrote in Greek and a Christian bishop who wrote grammars of a dying language.",
+            "ar": "راجل الكنيسة المشهور التاني في البلد هو سبب ظهور أسقفية دلتاوية في تاريخ اللغة القبطية. يوحنا، أسقف سمنود في القرن الثالث عشر، كان كاتب: نسخ مخطوطات ونظم تراتيل وكتب شغل نحوي، وهو صاحب أول قواعد للقبطي ومعجم قبطي عربي مرتب زي السلم، وده اللي عنوانه معناه. وفي قرن كانت القبطية بتخسر قدام العربي، ده كان عملية إنقاذ، والدارسين في الموضوع بيسموه مؤسس فقه اللغة القبطية. وفيه حاجة غريبة وحلوة عن البلد ده إن أشهر ولدين فيها كاهن وثني كتب باليوناني وأسقف مسيحي كتب قواعد للغة بتموت."
           },
           "source_urls": [
             "https://ccdl.claremont.edu/digital/collection/cce/id/1700/",
-            "https://ccdl.claremont.edu/digital/collection/cce/id/2004/",
-            "https://en.wikipedia.org/wiki/Samannud"
+            "https://www.fihrist.org.uk/catalog/person_f3616"
           ]
         }
+      ],
+      "source_urls": [
+        "https://ccdl.claremont.edu/digital/collection/cce/id/1700/",
+        "https://www.uni-koeln.de/phil-fak/ifa/zpe/downloads/1994/100pdf/100283.pdf",
+        "https://en.wikipedia.org/wiki/Samannud"
       ]
     },
     "see": {
@@ -27026,8 +27081,8 @@
       "items": [
         {
           "text": {
-            "en": "Get the position right first. Samannud is a markaz town in Gharbia about eight kilometres east of El Mahalla El Kubra, in the flat middle of the Delta, and the ancient city is underneath it: the temple, the streets and the houses of Sebennytos are below the modern town, not beside it. There is no fenced site, no ticket office and no visitor centre, and the fields start at the edge of the last street. Check the current position before you plan to enter anything, because the things worth seeing here are a working church and a river bank rather than an attraction.",
-            "ar": "ظبّط موقعك الأول. سمنود بلد مركزية في الغربية على حوالي تمانية كيلومتر شرق المحلة الكبرى، في نص الدلتا المستوي، والمدينة القديمة تحتها: المعبد وشوارع سبنيتوس وبيوتها تحت البلد الحديث مش جانبها. ومفيش موقع مسوّر ولا شباك تذاكر ولا مركز زوار، والزرع بيبدأ من آخر شارع. راجع الوضع الحالي قبل ما تخطط تدخل أي حاجة، لأن اللي يستاهل هنا كنيسة شغالة وبر نهر مش معلم سياحي."
+            "en": "Get the position right first. Samannud is a markaz town in Gharbia just east of El Mahalla El Kubra, in the flat middle of the Delta, and the ancient city is underneath it: the temple, the streets and the houses of Sebennytos are below the modern town, not beside it. There is no fenced site, no ticket office and no visitor centre, and the fields start at the edge of the last street. Check the current position before you plan to enter anything, because the things worth seeing here are a working church and a river bank rather than an attraction.",
+            "ar": "ظبّط موقعك الأول. سمنود بلد مركزية في الغربية شرق المحلة الكبرى على طول، في نص الدلتا المستوي، والمدينة القديمة تحتها: المعبد وشوارع سبنيتوس وبيوتها تحت البلد الحديث مش جانبها. ومفيش موقع مسوّر ولا شباك تذاكر ولا مركز زوار، والزرع بيبدأ من آخر شارع. راجع الوضع الحالي قبل ما تخطط تدخل أي حاجة، لأن اللي يستاهل هنا كنيسة شغالة وبر نهر مش معلم سياحي."
           },
           "source_urls": [
             "https://ccdl.claremont.edu/digital/collection/cce/id/1700/",
@@ -27066,14 +27121,18 @@
         },
         {
           "text": {
-            "en": "Plan it as half a day inside something bigger. Samannud is eight kilometres from El Mahalla El Kubra, which this guide also covers and which has the mill and the labour history, and it is a short drive from Tanta; on its own it is a couple of hours of walking, a church and a river bank. There is nowhere in town set up for visitors, so eat and stay where you are based rather than here. Check the current position on the church and on the state of the antiquities store before you go, and take the town as it is rather than as the capital it used to be.",
-            "ar": "خططها نص يوم جوه حاجة أكبر. سمنود على تمانية كيلومتر من المحلة الكبرى، اللي الدليل بيغطيها كمان وفيها المصنع وتاريخ العمال، وهي على مشوار قصير من طنطا؛ لوحدها هي كام ساعة مشي وكنيسة وبر نهر. ومفيش في البلد حاجة متجهزة للزوار، فكل وبات في المكان اللي انت قاعد فيه مش هنا. راجع الوضع الحالي للكنيسة ولحالة مخزن الآثار قبل ما تروح، وخد البلد زي ما هي مش زي العاصمة اللي كانت."
+            "en": "Plan it as half a day inside something bigger. Samannud is a short drive from El Mahalla El Kubra, which this guide also covers and which has the mill and the labour history, and it is a short drive from Tanta; on its own it is a couple of hours of walking, a church and a river bank. There is nowhere in town set up for visitors, so eat and stay where you are based rather than here. Check the current position on the church and on the state of the antiquities store before you go, and take the town as it is rather than as the capital it used to be.",
+            "ar": "خططها نص يوم جوه حاجة أكبر. سمنود على مشوار قصير من المحلة الكبرى، اللي الدليل بيغطيها كمان وفيها المصنع وتاريخ العمال، وهي على مشوار قصير من طنطا؛ لوحدها هي كام ساعة مشي وكنيسة وبر نهر. ومفيش في البلد حاجة متجهزة للزوار، فكل وبات في المكان اللي انت قاعد فيه مش هنا. راجع الوضع الحالي للكنيسة ولحالة مخزن الآثار قبل ما تروح، وخد البلد زي ما هي مش زي العاصمة اللي كانت."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Samannud",
-            "https://ccdl.claremont.edu/digital/collection/cce/id/1700/"
+            "https://ccdl.claremont.edu/digital/collection/cce/id/1700/",
+            "https://en.wikipedia.org/wiki/Samannud"
           ]
         }
+      ],
+      "source_urls": [
+        "https://ccdl.claremont.edu/digital/collection/cce/id/1700/",
+        "https://en.wikipedia.org/wiki/Samannud"
       ]
     },
     "wear": [
@@ -27149,7 +27208,8 @@
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
-    }
+    },
+    "numberAudit": "2026-12-30"
   },
   "shibin-el-kom": {
     "see": {
@@ -28224,8 +28284,8 @@
   },
   "rosetta": {
     "history": {
-      "en": "Rosetta is a river port where the Nile meets the Mediterranean, 65 kilometres east of Alexandria in Beheira. It stands on the site of the ancient town of Bolbitine, at the mouth of the Nile branch the Greeks called the Bolbitine mouth; Herodotus, who lists the mouths of the Delta, says this one was dug rather than natural. The Arabic name is Rashid, which reads as guide, and the Coptic form is ti-Rashit. Crusaders wrote Rexi, the French of Napoleon's expedition wrote Rosette, and it is that French form which gave the Rosetta Stone its name in every European language.\n\nThe town's medieval shape came from a fort. It was an Umayyad stronghold in 749, when it was sacked during the Bashmuric revolt, and in the 850s the Abbasid caliph al-Mutawakkil ordered a fort built on the site of the Ptolemaic city, with the medieval town growing around it. Under the Fatimids it shared in the foreign trade that had previously gone through Alexandria alone. Louis IX of France held it briefly in 1249 during the Seventh Crusade, and Baybars, faced with the cost of walling it properly, built a fortress in 1262 instead. For most of that time Rosetta was a defensive post with a modest commercial role, and it grew rich only after the Ottoman conquest of 1517, when Alexandria declined and the trade moved east along the coast.\n\nWhat made the town famous happened in a fort, not a temple. In July 1799, during the French occupation, an officer named Pierre-Francois Bouchard found a slab of granodiorite built into the walls of Fort Julien just north of the town: a stele carrying a decree issued in 196 BC on behalf of Ptolemy V in three scripts, hieroglyphs, Demotic and Greek. The British took it to London under the terms of the Capitulation of Alexandria in 1801, and it has been on display in the British Museum since 1802. Jean-Francois Champollion announced the transliteration of the Egyptian scripts in 1822. Rosetta itself went the other way: the Mahmoudiyah canal, finished in 1820, took the trade back to Alexandria, and the town settled into being a provincial port known in the nineteenth century for its Ottoman houses and its citrus groves. Its population was 51,789 in 1986 and 58,432 in 1996.",
-      "ar": "رشيد مينا نهري عند ملتقى النيل بالبحر المتوسط، على بعد 65 كيلومتر شرق إسكندرية في البحيرة. وهي واقفة على مكان بلدة بولبيتين القديمة، عند فم فرع النيل اللي اليونانيين سموه فم بولبيتين؛ وهيرودوت، وهو بيعد فموم الدلتا، بيقول إن الفم ده محفور مش طبيعي. والاسم بالعربي رشيد، ومعناه المرشد، والشكل القبطي تي راشيت. والصليبيين كتبوه ريكسي، وفرنساوي حملة نابليون كتبوه روزيت، والصيغة الفرنساوية دي هي اللي ادّت لحجر رشيد اسمه في كل لغات أوروبا.\n\nشكل المدينة في العصور الوسطى جه من حصن. كانت معقل أموي سنة 749، واتنهبت في ثورة البشموريين، وفي خمسينات القرن التاسع أمر الخليفة العباسي المتوكل ببناء حصن على مكان المدينة البطلمية، والمدينة الوسيطة كبرت حواليه. وفي العهد الفاطمي شاركت في التجارة الخارجية اللي كانت قبل كده بتعدي على إسكندرية لوحدها. ولويس التاسع ملك فرنسا احتلها فترة قصيرة سنة 1249 في الحملة الصليبية السابعة، وبيبرس، وقدّام تكلفة تسويرها صح، بنى حصن سنة 1262 بدل كده. وأغلب الوقت ده رشيد كانت مركز دفاعي بدور تجاري متواضع، ومااغتنتش غير بعد الفتح العثماني سنة 1517، لما إسكندرية وقعت والتجارة اتحركت شرق على الساحل.\n\nواللي شهر المدينة حصل في حصن مش في معبد. في يوليو 1799، في الاحتلال الفرنساوي، ضابط اسمه بيير فرانسوا بوشار لقى بلاطة من الجرانوديوريت مبنيّة في حيطان حصن جوليان شمال البلد: لوحة عليها قرار صادر سنة 196 قبل الميلاد باسم بطليموس الخامس بتلات خطوط، هيروغليفي وديموطيقي ويوناني. والإنجليز خدوها لندن بموجب اتفاقية إسكندرية سنة 1801، وهي معروضة في المتحف البريطاني من 1802. وجان فرانسوا شامبليون أعلن قراءة الخطوط المصرية سنة 1822. ورشيد نفسها مشيت في اتجاه تاني: ترعة المحمودية اللي خلصت سنة 1820 رجّعت التجارة لإسكندرية، والمدينة استقرت مينا إقليمي معروف في القرن التاسع عشر ببيوتها العثمانية وبساتين الليمون. وعدد سكانها كان 51789 سنة 1986 و58432 سنة 1996.",
+      "en": "Rosetta is a river port where the Nile meets the Mediterranean, about 60 kilometres east of Alexandria in Beheira. It stands on the site of the ancient town of Bolbitine, at the mouth of the Nile branch the Greeks called the Bolbitine mouth; Herodotus, who lists the mouths of the Delta, says this one was dug rather than natural. The Arabic name is Rashid, which reads as guide, and the Coptic form is ti-Rashit. Crusaders wrote Rexi, the French of Napoleon's expedition wrote Rosette, and it is that French form which gave the Rosetta Stone its name in every European language.\n\nThe town's medieval shape came from a fort. It was an Umayyad stronghold, sacked during the Bashmuric revolt, and in the middle of the ninth century the Abbasid caliph al-Mutawakkil ordered a fort built on the site of the Ptolemaic city, with the medieval town growing around it. Under the Fatimids it shared in the foreign trade that had previously gone through Alexandria alone. Louis IX of France held it briefly during the Seventh Crusade, and Baybars, faced with the cost of walling it properly, built a fortress instead. For most of that time Rosetta was a defensive post with a modest commercial role, and it grew rich only after the Ottoman conquest of 1517, when Alexandria declined and the trade moved east along the coast.\n\nWhat made the town famous happened in a fort, not a temple. In 1799, during the French occupation, an officer named Pierre-Francois Bouchard found a slab of granodiorite built into the walls of Fort Julien just north of the town: a stele carrying a decree issued in 196 BC on behalf of Ptolemy V in three scripts, hieroglyphs, Demotic and Greek. The British took it to London under the terms of the Capitulation of Alexandria in 1801, and it has been on display in the British Museum since 1802. Jean-Francois Champollion announced the transliteration of the Egyptian scripts in 1822. Rosetta itself went the other way: the Mahmoudiyah canal took the trade back to Alexandria, and the town settled into being a provincial port known in the nineteenth century for its Ottoman houses and its citrus groves.",
+      "ar": "رشيد مينا نهري عند ملتقى النيل بالبحر المتوسط، على بعد حوالي 60 كيلومتر شرق إسكندرية في البحيرة. وهي واقفة على مكان بلدة بولبيتين القديمة، عند فم فرع النيل اللي اليونانيين سموه فم بولبيتين؛ وهيرودوت، وهو بيعد فموم الدلتا، بيقول إن الفم ده محفور مش طبيعي. والاسم بالعربي رشيد، ومعناه المرشد، والشكل القبطي تي راشيت. والصليبيين كتبوه ريكسي، وفرنساوي حملة نابليون كتبوه روزيت، والصيغة الفرنساوية دي هي اللي ادّت لحجر رشيد اسمه في كل لغات أوروبا.\n\nشكل المدينة في العصور الوسطى جه من حصن. كانت معقل أموي، واتنهبت في ثورة البشموريين، وفي نص القرن التاسع أمر الخليفة العباسي المتوكل ببناء حصن على مكان المدينة البطلمية، والمدينة الوسيطة كبرت حواليه. وفي العهد الفاطمي شاركت في التجارة الخارجية اللي كانت قبل كده بتعدي على إسكندرية لوحدها. ولويس التاسع ملك فرنسا احتلها فترة قصيرة في الحملة الصليبية السابعة، وبيبرس، وقدّام تكلفة تسويرها صح، بنى حصن بدل كده. وأغلب الوقت ده رشيد كانت مركز دفاعي بدور تجاري متواضع، ومااغتنتش غير بعد الفتح العثماني سنة 1517، لما إسكندرية وقعت والتجارة اتحركت شرق على الساحل.\n\nواللي شهر المدينة حصل في حصن مش في معبد. في 1799، في الاحتلال الفرنساوي، ضابط اسمه بيير فرانسوا بوشار لقى بلاطة من الجرانوديوريت مبنيّة في حيطان حصن جوليان شمال البلد: لوحة عليها قرار صادر سنة 196 قبل الميلاد باسم بطليموس الخامس بتلات خطوط، هيروغليفي وديموطيقي ويوناني. والإنجليز خدوها لندن بموجب اتفاقية إسكندرية سنة 1801، وهي معروضة في المتحف البريطاني من 1802. وجان فرانسوا شامبليون أعلن قراءة الخطوط المصرية سنة 1822. ورشيد نفسها مشيت في اتجاه تاني: ترعة المحمودية رجّعت التجارة لإسكندرية، والمدينة استقرت مينا إقليمي معروف في القرن التاسع عشر ببيوتها العثمانية وبساتين الليمون.",
       "sources": [
         "https://en.wikipedia.org/wiki/Rosetta",
         "https://en.wikipedia.org/wiki/Rosetta_Stone"
@@ -28241,8 +28301,10 @@
             "ar": "كارستن بوست، وهو بيشتغل على أسماء الأماكن قبل العربي في مصر الحديثة، ملقاش دليل إن الاسم جاي من المصري وقري القبطي على إنه نقل متأخر للعربي؛ وأوكي إنجشيدن، في دراسته لأسماء الأماكن في كفر الشيخ، بيقول بالأصل المصري. والصفحة بتنقل الاتنين ومابتختارش."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Rosetta"
-          ]
+            "https://en.wikipedia.org/wiki/Rosetta",
+            "https://kids.britannica.com/scholars/article/Rosetta/64119"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -28254,41 +28316,158 @@
             "ar": "ورشة العربيات استنتاج مش اكتشاف: واقفة على تعبير مثلي باليوناني ومفيش ورشة اتحفرت. والصفحة بتقول إن الباحثين بيعتقدوا كده بسبب التعبير، وده الوزن الأمين للكلام."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Rosetta"
-          ]
+            "https://en.wikipedia.org/wiki/Rosetta",
+            "https://whc.unesco.org/en/tentativelists/1831/"
+          ],
+          "numberSources": {}
         },
         {
           "text": {
-            "en": "The town's shape is a fort's shape. An Umayyad stronghold here was sacked in 749 during the Bashmuric revolt; in the 850s al-Mutawakkil put a fort on the Ptolemaic site and the medieval town grew around it; Baybars built another fortress in 1262 rather than wall the whole town; and Qaitbay renewed the towers in 1479 and added a wall against raids.",
-            "ar": "شكل البلد شكل حصن. معقل أموي هنا اتنهب سنة 749 في ثورة البشموريين؛ وفي خمسينات القرن التاسع المتوكل حط حصن على الموقع البطلمي والمدينة الوسيطة كبرت حواليه؛ وبيبرس بنى حصن تاني سنة 1262 بدل ما يسوّر البلد كلها؛ وقايتباي جدّد الأبراج سنة 1479 وضاف سور ضد الغارات."
+            "en": "The town's shape is a fort's shape. An Umayyad stronghold here was sacked during the Bashmuric revolt; in the middle of the ninth century al-Mutawakkil put a fort on the Ptolemaic site and the medieval town grew around it; Baybars built another fortress rather than wall the whole town; and Qaitbay renewed the towers in 1479 and added a wall against raids.",
+            "ar": "شكل البلد شكل حصن. معقل أموي هنا اتنهب في ثورة البشموريين؛ وفي نص القرن التاسع المتوكل حط حصن على الموقع البطلمي والمدينة الوسيطة كبرت حواليه؛ وبيبرس بنى حصن تاني بدل ما يسوّر البلد كلها؛ وقايتباي جدّد الأبراج سنة 1479 وضاف سور ضد الغارات."
           },
           "source_urls": [
+            "https://whc.unesco.org/en/tentativelists/1831/",
             "https://en.wikipedia.org/wiki/Rosetta"
-          ]
+          ],
+          "numberSources": {
+            "1479": {
+              "urls": [
+                "https://whc.unesco.org/en/tentativelists/1831/",
+                "https://en.wikipedia.org/wiki/Rosetta"
+              ],
+              "reason": "UNESCO dates Qaitbay's citadel to 1479, and the English reference gives the same year for his towers."
+            }
+          }
         },
         {
           "text": {
-            "en": "The stone is a fragment, and it is not unique. It was carved with a decree of 196 BC issued by a congress of priests at Memphis, and it was later built into the walls of Fort Julien, which is how a temple document ended up in a Delta fort. Three other fragmentary copies of the same decree have been found, and the surviving slab is the bottom part of a taller stele: only fourteen lines of hieroglyphs remain.",
-            "ar": "الحجر جزء من لوحة، ومش فريد. اتنقش عليه قرار سنة 196 قبل الميلاد صادر من مؤتمر كهنة في منف، وبعدين اتبنى في حيطان حصن جوليان، وده اللي خلّى وثيقة معبد تنتهي في حصن في الدلتا. واتلاقت تلات نسخ ناقصة تانية من نفس القرار، والبلاطة اللي فضلت هي الجزء التحتاني من لوحة أطول: أربعتاشر سطر هيروغليفي بس."
+            "en": "The stone is a fragment, and it is not unique. It was carved with a decree of 196 BC issued by a congress of priests at Memphis, and it was later built into the walls of Fort Julien, which is how a temple document ended up in a Delta fort. Three other fragmentary copies of the same decree have been found, and the surviving slab is the bottom part of a taller stele: only 14 lines of hieroglyphs remain.",
+            "ar": "الحجر جزء من لوحة، ومش فريد. اتنقش عليه قرار سنة 196 قبل الميلاد صادر من مؤتمر كهنة في منف، وبعدين اتبنى في حيطان حصن جوليان، وده اللي خلّى وثيقة معبد تنتهي في حصن في الدلتا. واتلاقت تلات نسخ ناقصة تانية من نفس القرار، والبلاطة اللي فضلت هي الجزء التحتاني من لوحة أطول: 14 سطر هيروغليفي بس."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Rosetta_Stone"
-          ]
+            "https://www.britishmuseum.org/collection/object/Y_EA24",
+            "https://kids.britannica.com/scholars/article/Rosetta/64119"
+          ],
+          "numberSources": {
+            "196 BC": {
+              "urls": [
+                "https://www.britishmuseum.org/collection/object/Y_EA24",
+                "https://kids.britannica.com/scholars/article/Rosetta/64119"
+              ],
+              "reason": "the British Museum gives the production date as 196 BC and Britannica gives 196 bce."
+            },
+            "14 lines": {
+              "urls": [
+                "https://www.britishmuseum.org/collection/object/Y_EA24",
+                "https://en.wikipedia.org/wiki/Rosetta"
+              ],
+              "reason": "the British Museum describes 14 lines of hieroglyphs, and the English reference gives the same count."
+            },
+            "196": {
+              "urls": [
+                "https://www.britishmuseum.org/collection/object/Y_EA24",
+                "https://kids.britannica.com/scholars/article/Rosetta/64119"
+              ],
+              "reason": "the British Museum gives the production date as 196 BC and Britannica gives 196 bce."
+            },
+            "14": {
+              "urls": [
+                "https://www.britishmuseum.org/collection/object/Y_EA24",
+                "https://en.wikipedia.org/wiki/Rosetta"
+              ],
+              "reason": "the British Museum describes 14 lines of hieroglyphs, and the English reference gives the same count."
+            }
+          }
         },
         {
           "text": {
-            "en": "Rosetta got rich late and lost it fast. It boomed after the Ottoman conquest of 1517 as Alexandria declined, became a British tourist stop in the nineteenth century known for its Ottoman mansions, citrus groves and relative cleanliness, and then the Mahmoudiyah canal of 1820 pulled the trade back to Alexandria. In 1807 the town was where the British Fraser campaign was defeated, on 19 September.",
-            "ar": "رشيد اغتنت متأخر وخسرت بسرعة. ازدهرت بعد الفتح العثماني سنة 1517 مع تراجع إسكندرية، وبقت محطة سياحية للإنجليز في القرن التاسع عشر معروفة ببيوتها العثمانية وبساتين الليمون ونظافتها النسبية، وبعدين ترعة المحمودية سنة 1820 سحبت التجارة راجع لإسكندرية. وفي 1807 البلد كانت مكان هزيمة حملة فريزر البريطانية، في 19 سبتمبر."
+            "en": "Rosetta got rich late and lost it fast. It boomed after the Ottoman conquest of 1517 as Alexandria declined, became a British tourist stop in the nineteenth century known for its Ottoman mansions, citrus groves and relative cleanliness, and then the Mahmoudiyah canal pulled the trade back to Alexandria.",
+            "ar": "رشيد اغتنت متأخر وخسرت بسرعة. ازدهرت بعد الفتح العثماني سنة 1517 مع تراجع إسكندرية، وبقت محطة سياحية للإنجليز في القرن التاسع عشر معروفة ببيوتها العثمانية وبساتين الليمون ونظافتها النسبية، وبعدين ترعة المحمودية سحبت التجارة راجع لإسكندرية."
           },
           "source_urls": [
+            "https://whc.unesco.org/en/tentativelists/1831/",
             "https://en.wikipedia.org/wiki/Rosetta"
-          ]
+          ],
+          "numberSources": {
+            "1517": {
+              "urls": [
+                "https://whc.unesco.org/en/tentativelists/1831/",
+                "https://en.wikipedia.org/wiki/Rosetta"
+              ],
+              "reason": "UNESCO's history dates the Ottoman arrival to 1517, and the English reference gives the same year for the conquest."
+            }
+          }
         }
+      ],
+      "numberSources": {
+        "60": {
+          "urls": [
+            "https://whc.unesco.org/en/tentativelists/1831/",
+            "https://kids.britannica.com/scholars/article/Rosetta/64119"
+          ],
+          "reason": "UNESCO's tentative-list entry puts Rosetta 60 km east of Alexandria and Britannica puts it 56 km north-east; both round to about 60."
+        },
+        "1517": {
+          "urls": [
+            "https://whc.unesco.org/en/tentativelists/1831/",
+            "https://en.wikipedia.org/wiki/Rosetta"
+          ],
+          "reason": "UNESCO's history dates the Ottoman arrival to 1517, and the English reference gives the same year for the conquest."
+        },
+        "1799": {
+          "urls": [
+            "https://www.britishmuseum.org/collection/object/Y_EA24",
+            "https://kids.britannica.com/scholars/article/Rosetta/64119"
+          ],
+          "reason": "the British Museum's own account dates the discovery to 1799 near Fort Saint Julien, and Britannica dates it to 1799 as well; the month has one publisher and is not published."
+        },
+        "196 BC": {
+          "urls": [
+            "https://www.britishmuseum.org/collection/object/Y_EA24",
+            "https://kids.britannica.com/scholars/article/Rosetta/64119"
+          ],
+          "reason": "the British Museum gives the production date as 196 BC and Britannica gives 196 bce."
+        },
+        "1801": {
+          "urls": [
+            "https://www.britishmuseum.org/collection/object/Y_EA24",
+            "https://kids.britannica.com/scholars/article/Rosetta/64119"
+          ],
+          "reason": "the British Museum records the stone passing to the English under the Treaty of Alexandria in 1801, and Britannica records the French surrender and the transfer in 1801."
+        },
+        "1802": {
+          "urls": [
+            "https://www.britishmuseum.org/collection/object/Y_EA24",
+            "https://kids.britannica.com/scholars/article/Rosetta/64119"
+          ],
+          "reason": "the British Museum states it has been exhibited there since 1802."
+        },
+        "1822": {
+          "urls": [
+            "https://www.britishmuseum.org/exhibitions/hieroglyphs-unlocking-ancient-egypt/egyptian-hieroglyphs-decipherment-timeline",
+            "https://www.britannica.com/biography/Jean-Francois-Champollion"
+          ],
+          "reason": "the British Museum's decipherment timeline places the Lettre à M. Dacier in 1822, and Britannica has Champollion publishing his papers on the scripts in 1821-22."
+        },
+        "196": {
+          "urls": [
+            "https://www.britishmuseum.org/collection/object/Y_EA24",
+            "https://kids.britannica.com/scholars/article/Rosetta/64119"
+          ],
+          "reason": "the British Museum gives the production date as 196 BC and Britannica gives 196 bce."
+        }
+      },
+      "source_urls": [
+        "https://whc.unesco.org/en/tentativelists/1831/",
+        "https://kids.britannica.com/scholars/article/Rosetta/64119",
+        "https://en.wikipedia.org/wiki/Rosetta",
+        "https://www.britishmuseum.org/collection/object/Y_EA24"
       ]
     },
     "see": {
-      "en": "Rosetta is a river port where the Nile turns into the Mediterranean, 65 kilometres east of Alexandria: a corniche, a grid of Ottoman-era houses and mosques behind it, and the Qaitbay fort at the mouth. The stone is not here and never will be again, so come for the town: it is a place to walk for half a day, not a site to tick off.",
-      "ar": "رشيد مينا نهري عند ما النيل بيتحول للبحر المتوسط، على بعد 65 كيلومتر شرق إسكندرية: كورنيش، ووراه شوارع بيتوت عثمانية وجوامع، وحصن قايتباي عند الفم. والحجر مش هنا ومش هيرجع هنا تاني، فروح عشان البلد نفسها: مكان تتمشى فيه نص يوم، مش أثر تتشيّك عليه.",
+      "en": "Rosetta is a river port where the Nile turns into the Mediterranean, about 60 kilometres east of Alexandria: a corniche, a grid of Ottoman-era houses and mosques behind it, and the Qaitbay fort at the mouth. The stone is not here and never will be again, so come for the town: it is a place to walk for half a day, not a site to tick off.",
+      "ar": "رشيد مينا نهري عند ما النيل بيتحول للبحر المتوسط، على بعد حوالي 60 كيلومتر شرق إسكندرية: كورنيش، ووراه شوارع بيتوت عثمانية وجوامع، وحصن قايتباي عند الفم. والحجر مش هنا ومش هيرجع هنا تاني، فروح عشان البلد نفسها: مكان تتمشى فيه نص يوم، مش أثر تتشيّك عليه.",
       "sources": [
         "https://en.wikipedia.org/wiki/Rosetta",
         "https://en.wikipedia.org/wiki/Rosetta_Stone"
@@ -28301,7 +28480,8 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Rosetta"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -28309,8 +28489,18 @@
             "ar": "حصن قايتباي عند فم النيل، على مكان الأبراج اللي جدّدها سنة 1479، وهو علامة البلد من النهر. أما الحصن اللي اتلاقى فيه الحجر فحصن تاني: حصن جوليان، شمال البلد على نفس البر، وهو المكان اللي اتلاقت فيه البلاطة."
           },
           "source_urls": [
+            "https://whc.unesco.org/en/tentativelists/1831/",
             "https://en.wikipedia.org/wiki/Rosetta"
-          ]
+          ],
+          "numberSources": {
+            "1479": {
+              "urls": [
+                "https://whc.unesco.org/en/tentativelists/1831/",
+                "https://en.wikipedia.org/wiki/Rosetta"
+              ],
+              "reason": "UNESCO dates Qaitbay's citadel to 1479, and the English reference gives the same year for his towers."
+            }
+          }
         },
         {
           "text": {
@@ -28322,8 +28512,18 @@
             "ar": "الصفحة دي بتسجل إن الحجر في المتحف البريطاني من 1802، ومفيش اتفاق رجوع؛ وأي كلام تسمعه هناك عن نسخة معروضة في رشيد لازم يتأكد في نفس اليوم مش يتنقل كحقيقة."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Rosetta_Stone"
-          ]
+            "https://www.britishmuseum.org/collection/object/Y_EA24",
+            "https://kids.britannica.com/scholars/article/Rosetta/64119"
+          ],
+          "numberSources": {
+            "1802": {
+              "urls": [
+                "https://www.britishmuseum.org/collection/object/Y_EA24",
+                "https://kids.britannica.com/scholars/article/Rosetta/64119"
+              ],
+              "reason": "the British Museum states it has been exhibited there since 1802."
+            }
+          }
         },
         {
           "text": {
@@ -28332,7 +28532,8 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Rosetta"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -28341,8 +28542,23 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Rosetta"
-          ]
+          ],
+          "numberSources": {}
         }
+      ],
+      "numberSources": {
+        "60": {
+          "urls": [
+            "https://whc.unesco.org/en/tentativelists/1831/",
+            "https://kids.britannica.com/scholars/article/Rosetta/64119"
+          ],
+          "reason": "UNESCO's tentative-list entry puts Rosetta 60 km east of Alexandria and Britannica puts it 56 km north-east; both round to about 60."
+        }
+      },
+      "source_urls": [
+        "https://whc.unesco.org/en/tentativelists/1831/",
+        "https://kids.britannica.com/scholars/article/Rosetta/64119",
+        "https://en.wikipedia.org/wiki/Rosetta"
       ]
     },
     "nearby": {
@@ -28427,7 +28643,8 @@
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
-    }
+    },
+    "numberAudit": "2026-12-30"
   },
   "wadi-el-natrun": {
     "history": {
@@ -51944,7 +52161,8 @@
       "ar": "سرابيوم سقارة كان مكان دفن عجول أبيس المقدسة المرتبطة ببتاح معبود منف. استُخدم من الدولة الحديثة للعصر البطلمي، وبيعكس الطقوس الكبيرة والرعاية الملكية المرتبطة بالعبادة دي.",
       "items": [],
       "source_urls": [
-        "https://egymonuments.gov.eg/en/monuments/serapeum/"
+        "https://egymonuments.gov.eg/en/monuments/serapeum/",
+        "https://www.britannica.com/topic/Serapeum"
       ]
     },
     "see": {
@@ -51953,8 +52171,8 @@
       "items": [
         {
           "text": {
-            "en": "The ministry records the tomb as the burial place of the Apis bulls associated with Ptah of Memphis, made of two long corridors that once held the mummified bulls, in use from the time of Amenhotep III to the Ptolemaic period. Britannica dates the cemetery use as early as 1400 BC and credits Ramses II with designing the main gallery and subsidiary chambers that later kings kept enlarging.",
-            "ar": "الوزارة بتسجل المقبرة كمكان دفن عجول أبيس المرتبطة ببتاح في منف، ومبنية من ممرين طويلين كان فيهم العجول المحنطة، واستخدمت من عهد أمنحتب التالت للعصر البطلمي. وبريتانيكا بترجع استخدام المكان كمقبرة لسنة 1400 قبل الميلاد، وبتنسب لرمسيس التاني تصميم الممر الرئيسي والحجرات الفرعية اللي الملوك بعد كده فضلوا يوسعوها."
+            "en": "The ministry records the tomb as the burial place of the Apis bulls associated with Ptah of Memphis, made of two long corridors that once held the mummified bulls, in use from the time of Amenhotep III to the Ptolemaic period. Britannica credits Ramses II with designing the main gallery and subsidiary chambers that later kings kept enlarging.",
+            "ar": "الوزارة بتسجل المقبرة كمكان دفن عجول أبيس المرتبطة ببتاح في منف، ومبنية من ممرين طويلين كان فيهم العجول المحنطة، واستخدمت من عهد أمنحتب التالت للعصر البطلمي. وبريتانيكا بتنسب لرمسيس التاني تصميم الممر الرئيسي والحجرات الفرعية اللي الملوك بعد كده فضلوا يوسعوها."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/serapeum/",
@@ -51973,13 +52191,22 @@
         },
         {
           "text": {
-            "en": "On the scale, the sources count the same thing slightly differently: Britannica records that the chambers Mariette entered in 1851 held the burials of 64 Apis bulls, and Wikipedia counts at least sixty attested over about 1,400 years. The working figure is about sixty over that span rather than an exact total.",
-            "ar": "في الحجم، المصادر بتعد نفس الحاجة بفرق بسيط: بريتانيكا بتسجل إن الحجرات اللي دخلها مارييت سنة 1851 كان فيها دفنات 64 عجل أبيس، وويكيبيديا بتعد أكتر من ستين مسجلين على مدى حوالي 1400 سنة. فالرقم العملي حوالي ستين على المدى ده مش إجمالي دقيق."
+            "en": "On the scale, the sources count the same thing slightly differently: Britannica records that the chambers Mariette entered in 1851 held the burials of the Apis bulls, and the sources count the bulls differently. The working figure is about sixty rather than an exact total.",
+            "ar": "في الحجم، المصادر بتعد نفس الحاجة بفرق بسيط: بريتانيكا بتسجل إن الحجرات اللي دخلها مارييت سنة 1851 كان فيها دفنات عجول أبيس، والمصادر بتعد العجول بفرق. فالرقم العملي حوالي ستين مش إجمالي دقيق."
           },
           "source_urls": [
             "https://www.britannica.com/topic/Serapeum",
             "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
-          ]
+          ],
+          "numberSources": {
+            "1851": {
+              "urls": [
+                "https://www.britannica.com/topic/Serapeum",
+                "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+              ],
+              "reason": "Britannica records Mariette entering the chambers in 1851 and the English reference dates his work to 1851."
+            }
+          }
         },
         {
           "text": {
@@ -52334,7 +52561,8 @@
         ]
       }
     },
-    "reviewedAt": "2026-11-15"
+    "reviewedAt": "2026-11-15",
+    "numberAudit": "2026-12-30"
   },
   "memphis-mit-rahina": {
     "history": {

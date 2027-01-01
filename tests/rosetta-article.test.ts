@@ -8,7 +8,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('Rosetta history layers run from Bolbitine to the Mahmoudiyah canal',()=>{
   assert.equal(a.history.items.length,5);
   const t=itemTexts('history')+' '+a.history.en;
-  for(const s of['Rashid','Bolbitine','Herodotus','al-Mutawakkil','Baybars','Qaitbay','1479','Bouchard','Fort Julien','196 BC','British Museum','1822','Mahmoudiyah','Fraser','65 kilometres','ti-Rashit','749','1986','58,432'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['Rashid','Bolbitine','Herodotus','al-Mutawakkil','Baybars','Qaitbay','1479','Bouchard','Fort Julien','196 BC','British Museum','1822','Mahmoudiyah','ti-Rashit','about 60 kilometres'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>900,'Arabic history lead is thin');
 });
 
@@ -72,3 +72,6 @@ test('the atlas and the Beheira profile carry the Rosetta lead and keep their so
 test('Rosetta reviewedAt records this pass',()=>{
   assert.equal(a.reviewedAt,'2026-12-09');
 });
+
+test('the figures the second publisher did not carry are gone',()=>{const all=[a.history.en,a.see.en,...a.history.items.map((i:any)=>i.text.en),...a.see.items.map((i:any)=>i.text.en)].join(' ');for(const bad of['749','1262','1249','1820','1807','51,789','58,432','19 September'])assert.ok(!all.includes(bad),'an unsourced figure came back: '+bad);const ar=[a.history.ar,a.see.ar,...a.history.items.map((i:any)=>i.text.ar),...a.see.items.map((i:any)=>i.text.ar)].join(' ');for(const bad of['749','1262','1249','1820','1807','51789','58432'])assert.ok(!ar.includes(bad),'an unsourced figure came back in Arabic: '+bad)});
+test('the years that stayed are the ones two publishers carry',()=>{const all=[a.history.en,a.see.en,...a.history.items.map((i:any)=>i.text.en),...a.see.items.map((i:any)=>i.text.en)].join(' ');for(const good of['1479','1517','1799','196 BC','1801','1802','1822','about 60 kilometres'])assert.ok(all.includes(good),'missing '+good)});
