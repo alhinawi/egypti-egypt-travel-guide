@@ -889,5 +889,213 @@
     "status": "single-source-point",
     "source_checked_at": "2027-01-01",
     "note": "Replaces Q18509281 (Hilton Hurghada Resort), which the catalogue had mislabelled as Swiss Inn Resort Hurghada."
+  },
+  {
+    "wikidata_id": "Q111400676",
+    "source_url": "https://www.wikidata.org/wiki/Q111400676",
+    "catalog_name": "Steigenberger Coraya Beach - Adults Only",
+    "current_label": "Steigenberger Coraya Beach - Adults Only",
+    "description": "resort in Marsa Alam, Egypt",
+    "catalog_coordinates": [
+      25.605036,
+      34.604836
+    ],
+    "current_coordinates": [
+      25.605036,
+      34.604836
+    ],
+    "coordinate_difference_m": 0.0,
+    "nondeprecated_coordinate_claims": 1,
+    "all_current_coordinates": [
+      [
+        25.605036,
+        34.604836
+      ]
+    ],
+    "closest_current_claim_difference_m": 0.0,
+    "status": "single-source-point",
+    "source_checked_at": "2027-01-01"
+  },
+  {
+    "wikidata_id": "Q111400679",
+    "source_url": "https://www.wikidata.org/wiki/Q111400679",
+    "catalog_name": "JAZ Lamaya Resort",
+    "current_label": "JAZ Lamaya Resort",
+    "description": "hotel in Marsa Alam, Egypt",
+    "catalog_coordinates": [
+      25.59981,
+      34.6103
+    ],
+    "current_coordinates": [
+      25.59981,
+      34.6103
+    ],
+    "coordinate_difference_m": 0.0,
+    "nondeprecated_coordinate_claims": 1,
+    "all_current_coordinates": [
+      [
+        25.59981,
+        34.6103
+      ]
+    ],
+    "closest_current_claim_difference_m": 0.0,
+    "status": "single-source-point",
+    "source_checked_at": "2027-01-01"
+  },
+  {
+    "wikidata_id": "Q64027450",
+    "source_url": "https://www.wikidata.org/wiki/Q64027450",
+    "catalog_name": "SUNRISE Marina Resort Port Ghalib",
+    "current_label": "SUNRISE Marina Resort Port Ghalib",
+    "description": "resort in Port Ghalib, Egypt",
+    "catalog_coordinates": [
+      25.534997,
+      34.636068
+    ],
+    "current_coordinates": [
+      25.534997,
+      34.636068
+    ],
+    "coordinate_difference_m": 0.0,
+    "nondeprecated_coordinate_claims": 1,
+    "all_current_coordinates": [
+      [
+        25.534997,
+        34.636068
+      ]
+    ],
+    "closest_current_claim_difference_m": 0.0,
+    "status": "single-source-point",
+    "source_checked_at": "2027-01-01"
+  },
+  {
+    "wikidata_id": "Q64027567",
+    "source_url": "https://www.wikidata.org/wiki/Q64027567",
+    "catalog_name": "The Three Corners Fayrouz Plaza Beach Resort",
+    "current_label": "The Three Corners Fayrouz Plaza Beach Resort",
+    "description": "resort in Port Ghalib, Egypt",
+    "catalog_coordinates": [
+      25.520833,
+      34.643056
+    ],
+    "current_coordinates": [
+      25.520833,
+      34.643056
+    ],
+    "coordinate_difference_m": 0.0,
+    "nondeprecated_coordinate_claims": 1,
+    "all_current_coordinates": [
+      [
+        25.520833,
+        34.643056
+      ]
+    ],
+    "closest_current_claim_difference_m": 0.0,
+    "status": "single-source-point",
+    "source_checked_at": "2027-01-01"
+  },
+  {
+    "wikidata_id": "Q61885625",
+    "source_url": "https://www.wikidata.org/wiki/Q61885625",
+    "catalog_name": "Hilton Marsa Alam Nubian Resort",
+    "current_label": "Hilton Marsa Alam Nubian Resort",
+    "description": "resort in Marsa Alam, Egypt",
+    "catalog_coordinates": [
+      25.345645,
+      34.735621
+    ],
+    "current_coordinates": [
+      25.345645,
+      34.735621
+    ],
+    "coordinate_difference_m": 0.0,
+    "nondeprecated_coordinate_claims": 1,
+    "all_current_coordinates": [
+      [
+        25.345645,
+        34.735621
+      ]
+    ],
+    "closest_current_claim_difference_m": 0.0,
+    "status": "single-source-point",
+    "source_checked_at": "2027-01-01"
+  },
+  {
+    "wikidata_id": "Q111857823",
+    "source_url": "https://www.wikidata.org/wiki/Q111857823",
+    "catalog_name": "Abu Dabbab Lodge",
+    "current_label": "Abu Dabbab Lodge",
+    "description": "hotel in Egypt",
+    "catalog_coordinates": [
+      25.33513,
+      34.73548
+    ],
+    "current_coordinates": [
+      25.33513,
+      34.73548
+    ],
+    "coordinate_difference_m": 0.0,
+    "nondeprecated_coordinate_claims": 1,
+    "all_current_coordinates": [
+      [
+        25.33513,
+        34.73548
+      ]
+    ],
+    "closest_current_claim_difference_m": 0.0,
+    "status": "single-source-point",
+    "source_checked_at": "2027-01-01"
+  },
+  {
+    "wikidata_id": "Q111857829",
+    "source_url": "https://www.wikidata.org/wiki/Q111857829",
+    "catalog_name": "Marsa Shagra Village",
+    "current_label": "Marsa Shagra Village",
+    "description": "hotel in Egypt",
+    "catalog_coordinates": [
+      25.24528,
+      34.79437
+    ],
+    "current_coordinates": [
+      25.24528,
+      34.79437
+    ],
+    "coordinate_difference_m": 0.0,
+    "nondeprecated_coordinate_claims": 1,
+    "all_current_coordinates": [
+      [
+        25.24528,
+        34.79437
+      ]
+    ],
+    "closest_current_claim_difference_m": 0.0,
+    "status": "single-source-point",
+    "source_checked_at": "2027-01-01"
+  },
+  {
+    "wikidata_id": "Q111400704",
+    "source_url": "https://www.wikidata.org/wiki/Q111400704",
+    "catalog_name": "Shams Alam Beach Resort",
+    "current_label": "Shams Alam Beach Resort",
+    "description": "resort in Egypt",
+    "catalog_coordinates": [
+      24.69123,
+      35.08323
+    ],
+    "current_coordinates": [
+      24.69123,
+      35.08323
+    ],
+    "coordinate_difference_m": 0.0,
+    "nondeprecated_coordinate_claims": 1,
+    "all_current_coordinates": [
+      [
+        24.69123,
+        35.08323
+      ]
+    ],
+    "closest_current_claim_difference_m": 0.0,
+    "status": "single-source-point",
+    "source_checked_at": "2027-01-01"
   }
 ]
