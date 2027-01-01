@@ -78,6 +78,15 @@ test('the hero blurb matches the see lead in the catalogue',()=>{
 
 test('the page carries the number audit for this pass',()=>{
   assert.equal(a.reviewedAt,'2026-12-27');
-  assert.equal(a.numberAudit,'2026-12-27');
+  assert.equal(a.numberAudit,'2027-01-01');
   assert.equal(a.sources_verified,true);
+});
+
+test('Luxor Museum declares the spelled-out height of the Amenhotep III statue',()=>{
+  const it=a.see.items[1];const ns=it.numberSources||{};
+  for(const k of['2.5 metres','two and a half metres','مترين ونص']){
+    assert.ok(ns[k],'missing declaration: '+k);
+    const hosts=(ns[k].urls||ns[k]).map((u:string)=>new URL(u).hostname.replace(/^www\./,''));
+    assert.ok(hosts.some((h:string)=>h.includes('sis.gov.eg')),'the state information service carries it');
+  }
 });

@@ -76,5 +76,15 @@ test('the atlas and the Fayoum profile carry the Wadi al-Hitan lead and keep the
 });
 
 test('Wadi al-Hitan reviewedAt records this pass',()=>{
-  assert.equal(a.reviewedAt,'2026-12-28');assert.equal(a.numberAudit,'2026-12-28');
+  assert.equal(a.reviewedAt,'2026-12-28');assert.equal(a.numberAudit,'2027-01-01');
+});
+
+test('Wadi al-Hitan declares the damage valuation on two publishers in both languages',()=>{
+  const it=a.history.items[4];const ns=it.numberSources||{};
+  for(const k of['ten million dollars','عشرة مليون دولار']){
+    assert.ok(ns[k],'missing declaration: '+k);
+    const hosts=(ns[k].urls||ns[k]).map((u:string)=>new URL(u).hostname.replace(/^www\./,''));
+    assert.ok(hosts.some((h:string)=>h.includes('abc.net.au')),'ABC carries the figure');
+    assert.ok(hosts.some((h:string)=>h.includes('coptichistory')),'the Egyptian paper carries the figure');
+  }
 });

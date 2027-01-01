@@ -8,4 +8,15 @@ test('the Ramesside granite is stated as one reign, not the whole city',()=>{ass
 test('the 700,000 pilgrims figure names Herodotus and stays unsettled, on the page',()=>{const n=a.see.items[4].note;assert.ok(n?.en&&n?.ar,'the doubt must stay visible as a note');assert.match(n.en,/Herodotus's own/);assert.match(n.en,/No modern count supports or refutes it/);assert.match(n.ar,/هيرودوت نفسه/);for(const lang of['en','ar']){const html=readFileSync(`out/${lang}/places/bubastis/index.html`,'utf8').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ');assert.ok(html.includes(n[lang].slice(0,50)),`${lang}: the note is not rendered on the page`)} });
 test('no current-visit logistics are claimed',()=>{const all=[hEn,seeEn,...a.history.items.map((i:any)=>i.text.en),...a.see.items.map((i:any)=>i.text.en)].join(' ');assert.doesNotMatch(all,/ticket|opening hours|entrance fee|EGP|guided tour|price|open daily/i)});
 test('the Arabic copy is Egyptian, Latin free, tatweel free and hyphen free',()=>{const all=[hAr,seeAr,...a.history.items.map((i:any)=>i.text.ar+(i.note?i.note.ar:'')),...a.see.items.map((i:any)=>i.text.ar)].join(' ');assert.doesNotMatch(all,/[A-Za-z]{2,}/);assert.ok(!all.includes('\u0640'));assert.doesNotMatch(all,/\d-|-\d/);for(const bad of['بغرضه','بوظيفته','في إطار','بشكل متعمد','بصورة'])assert.ok(!all.includes(bad),'calque: '+bad)});
-test('every source is https and the article records its review date',()=>{assert.ok(a.history.source_urls.every((s:string)=>s.startsWith('https://')));assert.ok(a.see.source_urls.every((s:string)=>s.startsWith('https://')));assert.equal(a.reviewedAt,'2026-12-28');assert.equal(a.numberAudit,'2026-12-28')});
+test('every source is https and the article records its review date',()=>{assert.ok(a.history.source_urls.every((s:string)=>s.startsWith('https://')));assert.ok(a.see.source_urls.every((s:string)=>s.startsWith('https://')));assert.equal(a.reviewedAt,'2026-12-28');assert.equal(a.numberAudit,'2027-01-01')});
+
+test('Bubastis declares the canal width on two publishers in both languages',()=>{
+  const it=a.see.items[1];const ns=it.numberSources||{};
+  for(const k of['about a hundred feet','احدة حوالي مية قدم']){
+    assert.ok(ns[k],'missing declaration: '+k);
+    const hosts=(ns[k].urls||ns[k]).map((u:string)=>new URL(u).hostname.replace(/^www\./,''));
+    assert.ok(hosts.some((h:string)=>h.includes('perseus')),'Herodotus carries the width');
+    assert.ok(hosts.some((h:string)=>h.includes('copernicus')),'the EGQSJ paper carries the width');
+  }
+  assert.ok((a.see.items[5].numberSources||{})['تسع متر'],'the Arabic height of the colossus is declared');
+});
