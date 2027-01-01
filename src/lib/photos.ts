@@ -9,7 +9,7 @@ export const photoMaxWidth=(p:PlacePhoto)=>p.maxWidth??cappedWidths[p.file]??140
 export const photoSrcSet=(p:PlacePhoto,widths:number[]=[420,780,1400])=>widths.filter(w=>w<=photoMaxWidth(p)).map(w=>photoPath(p,w)+' '+w+'w').join(', ');
 export const photoMobilePath=(p:PlacePhoto,width:number)=>'/photos/places/'+p.mobile!.file+'-'+width+'.webp';
 export const photoMobileSrcSet=(p:PlacePhoto,widths:number[]=[420,780,1400])=>p.mobile?widths.filter(w=>w<=photoMaxWidth(p)).map(w=>photoMobilePath(p,w)+' '+w+'w').join(', '):'';
-export const photoPath=(p:PlacePhoto,width:number)=>p.path? p.path+(width===1400?'':width===780?'-780':'-card-420')+'.webp':'/photos/places/'+p.file+'-'+width+'.webp';
+export const photoPath=(p:PlacePhoto,requested:number)=>{const cap=photoMaxWidth(p),width=requested>cap&&cap>=780?cap:requested;return p.path? p.path+(width===1400?'':width===780?'-780':'-card-420')+'.webp':'/photos/places/'+p.file+'-'+width+'.webp'};
 
 import gallery from './gallery-photos.json';
 export const galleryPhotos:Record<string,PlacePhoto>=gallery;
