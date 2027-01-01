@@ -10,12 +10,27 @@ test('the Kom El Shoqafa history runs from the discovery to the mixed chamber',(
   for(const s of['mina al-basal','mound of shards','1900','1892','antonine','fourth century','6 metres','1.20 metres','8.5','triclinium','agathodaemon','canopic jars'])assert.ok(t.includes(s),'history misses '+s);
 });
 
-test('the discovery by a donkey keeps only the figures two publishers carry',()=>{
+test('the discovery date is carried as a dispute with both readings named',()=>{
   const h=items('history');
-  assert.match(h,/a donkey accidentally fell into the access shaft/);
-  assert.match(h,/the Arabic reference dates it to 1900/);
+  assert.match(h,/The date of the discovery is disputed/);
+  assert.match(h,/Centre d'Études Alexandrines[^.]*credits Giuseppe Botti with the discovery in 1892/);
+  assert.match(h,/dates the find to September 1900, when a donkey fell into a pit/);
   assert.match(h,/digging had been going on in the area since 1892/);
-  assert.doesNotMatch(h,/28 September|12 metres/);
+  assert.doesNotMatch(h,/12 metres|28 September/);
+});
+
+test('the publisher a figure rests on is shown on the page, not only in the audit',()=>{
+  const shown=new Set([...(a.history.sources||[]),...(a.history.source_urls||[]),...(a.see.sources||[]),...(a.see.source_urls||[])]);
+  for(const sec of['history','see']){
+    for(const map of [a[sec].numberSources,...a[sec].items.map((i:any)=>i.numberSources)].filter(Boolean)){
+      for(const list of Object.values(map as Record<string,any>)){
+        for(const e of (Array.isArray(list)?list:[list])){
+          const urls=typeof e==='string'?[e]:e.urls||[];
+          for(const u of urls)assert.ok(shown.has(u),'source only in the audit: '+u);
+        }
+      }
+    }
+  }
 });
 
 test('every figure on the page is carried by two independent publishers or written as an approximation with a named source',()=>{

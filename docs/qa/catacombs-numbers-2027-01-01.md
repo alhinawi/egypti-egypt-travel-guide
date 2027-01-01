@@ -34,6 +34,19 @@ The three-levels-against-four-floors disagreement stays as it was: both readings
 
 Each rested on Wikipedia alone. The 12 metres in the rotunda paper describes how far the rotunda sits below the ground surface, not the depth of the access shaft, so it could not stand in as a second publisher. 215 CE for the horses of Caracalla appeared only on travel sites, not on a publisher strong enough to carry a year, so the hall keeps its name and the horses and loses the date. Both languages were repaired sentence by sentence, not just stripped of digits.
 
+## What the reader now sees
+
+The sources a number rests on are rendered under the paragraphs, from `sources` / `source_urls` / `sourceLabels`. Order: the official and peer-reviewed publishers first, Wikipedia last.
+
+- history: وزارة السياحة والآثار · Centre d'Études Alexandrines · CNN عربي · English Wikipedia · Arabic Wikipedia
+- see: the rotunda stability paper (ScholarsMine) · the seismic paper (IntechOpen) · وزارة السياحة والآثار · English Wikipedia · Arabic Wikipedia
+
+The Alexandria Portal (governorate) stays in `numberSources` only: its site serves http and has no https address, and this project only shows https sources. It is therefore not counted as the visible support for any figure.
+
+## The discovery date is now shown as a dispute
+
+The Centre d'Études Alexandrines' catalogue page for its own guide credits Giuseppe Botti with the discovery in **1892**. The same centre's guide text (Empereur, 1996) opens on **28 September 1900**, with the ground on the Hill of Potsherds opening and a donkey disappearing into the crevasse, and CNN عربي carries the 1900 donkey account. The page now says the date is disputed and gives both readings with their sources, instead of picking one.
+
 ## Gate
 
 `tests/catacombs-kom-el-shoqafa-article.test.ts` now asserts that none of the seven removed figures survives in either language, that the kept figures are still there, and that `numberAudit` moved while `reviewedAt` did not. Negative test: putting "91 inches" back into `see[3]` fails the gate (verified), restoring it passes 12/12.
