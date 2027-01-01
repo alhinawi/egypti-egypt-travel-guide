@@ -4749,9 +4749,10 @@
             "ar": "العيون هي سبب إن الواحة خضرا، والصفحات بتعدّها بشكل مختلف: هيئة الاستعلامات قالت رقم سنة 2016 ورقم أقل بكتير سنة 2023، فالصفحة دي مش بتعتمد رقم خالص. الزراعة هنا ماشية على مية طالعة من الأرض مش على مطر، والمطر في نفس الصفحات شبه معدوم: عشان كده كل حقل شريط ضيق حوالين عين، والخضرة بتقف عند آخر العين."
           },
           "source_urls": [
+            "https://www.sis.gov.eg/Story/101047/Baharia-Oasis-and-sulfur-eyes?lang=en-us",
+            "https://www.sis.gov.eg/Story/190132/-oasis-?lang=en-us",
             "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%A7%D8%AA_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9",
-            "https://en.wikipedia.org/wiki/Bahariya_Oasis",
-            "https://www.sis.gov.eg/Story/101047/Baharia-Oasis-and-sulfur-eyes?lang=en-us"
+            "https://en.wikipedia.org/wiki/Bahariya_Oasis"
           ],
           "numberSources": {
             "2016": {
@@ -4994,10 +4995,11 @@
             "ar": "وادي المومياوات الذهبية هو الكشف اللي الواحة معروفة بيه، والمصادر متفقين على شكله مش على تاريخه. الموسوعة بتأرخ الكشف لسنة 1995 والحفر بدأ 1999، ورواية حواس نفسه بتبدأ الموسم من 1996: ناشرين وتلات سنين، فالصفحة دي مش بتدي سنة. اللي بيتفقوا عليه هو الحجم، وكتقدير بس: حوالي عشرة آلاف مومياء في الأرض، مكتوبة كتقدير عند ناسا وهيئة الاستعلامات، مقابل مئات اتحفرت فعلًا. مفيش عشرة آلاف اتشالوا من الأرض، والصفحة مش بتدعي غير كده."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Bahariya_Oasis",
-            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%A7%D8%AA_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9",
             "https://science.nasa.gov/earth/earth-observatory/bahariya-oasis-88225/",
-            "https://www.sis.gov.eg/Story/101047/Baharia-Oasis-and-sulfur-eyes?lang=en-us"
+            "https://www.sis.gov.eg/Story/101047/Baharia-Oasis-and-sulfur-eyes?lang=en-us",
+            "https://www.egyptiansociety.co.za/discovering-the-valley-of-the-golden-mummies/",
+            "https://en.wikipedia.org/wiki/Bahariya_Oasis",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%A7%D8%AA_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9"
           ],
           "numberSources": {
             "1995": {
@@ -5094,7 +5096,12 @@
         ]
       }
     },
-    "numberAudit": "2026-12-30"
+    "numberAudit": "2026-12-30",
+    "sourceLabels": {
+      "https://www.egyptiansociety.co.za/discovering-the-valley-of-the-golden-mummies/": "Egyptian Society of South Africa",
+      "http://www.giza.gov.eg/Tourism1/Monuments/Oasis/GoldenMummies.aspx": "محافظة الجيزة",
+      "https://www.sis.gov.eg/Story/190132/-oasis-?lang=en-us": "الهيئة العامة للاستعلامات"
+    }
   },
   "qaitbay": {
     "see": {
@@ -35178,10 +35185,11 @@
             "ar": "الملك اللي نقشها هو اللي بيقدم حجة: سيتي الأول شال ملوك الهكسوس وأخناتون من القائمة بالقصد، فهي كلام عن شرعية الحكم مش سجل كامل، والعلماء بيقروها جنب قوايم ملوك تانية مش لوحدها."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Abydos,_Egypt",
-            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%8A%D8%AF%D9%88%D8%B3",
             "https://isac.uchicago.edu/publications/temple-king-sethos-i-abydos-volume-i-chapels-osiris-isis-and-horus",
-            "https://egymonuments.gov.eg/en/news/completion-of-the-restoration-of-a-chapel-dedicated-to-the-god-amun-ra-in-the-temple-of-seti-i-at-abydos/"
+            "https://egymonuments.gov.eg/en/news/completion-of-the-restoration-of-a-chapel-dedicated-to-the-god-amun-ra-in-the-temple-of-seti-i-at-abydos/",
+            "https://www.britishmuseum.org/collection/object/Y_EA117",
+            "https://en.wikipedia.org/wiki/Abydos,_Egypt",
+            "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%8A%D8%AF%D9%88%D8%B3"
           ],
           "numberSources": {
             "1818": [
@@ -36758,7 +36766,10 @@
           },
           "source_urls": [
             "https://awkafonline.gov.eg/about/mosques/55/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D9%8A-%D8%A8%D9%82%D9%88%D8%B5-%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D9%82%D9%86%D8%A7",
-            "https://www.regions-in-flux.org/el-amri-mosque-qus/"
+            "https://www.regions-in-flux.org/el-amri-mosque-qus/",
+            "https://www.elbalad.news/4791064",
+            "https://gate.ahram.org.eg/News/2152625.aspx",
+            "https://www.youm7.com/story/2021/5/15/%D9%85%D8%B3%D8%A7%D8%AC%D8%AF-%D9%84%D9%87%D8%A7-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D9%89-%D8%A3%D9%82%D8%AF%D9%85-%D9%85%D8%B3%D8%A7%D8%AC%D8%AF-%D9%82%D9%88%D8%B5-%D9%8A%D8%B6%D9%85-%D8%A3%D9%82%D8%AF%D9%85-%D9%85%D9%86%D8%A7%D8%A8%D8%B1/5319176"
           ],
           "numberSources": {
             "550": [
@@ -36993,6 +37004,9 @@
             "ar": "الواحة كان ليها كذا اسم، والأسماء بتقول كل قوة كانت عايزة منها إيه. المصريين القدام سموها الواحة الجنوبية، وكتبوها واحة هيبس الجنوبية؛ واليونانيين سموها البرّانية؛ والرومان سموها أواسيس ماجنا. وهي من أكبر الواحات في الصحرا الليبية وأبعد الخمسة جنوبًا، على حوالي 200 كيلومتر غرب وادي النيل، ومنخفضها ماشي 160 كيلومتر، وعشان كده المواقع مش في مكان واحد والزائر محتاج عربية ويوم مش بعد ضهر."
           },
           "source_urls": [
+            "https://kids.britannica.com/scholars/article/Al-W%C4%81%E1%B8%A5%C4%81t-al-Kh%C4%81rijah/75855",
+            "https://whc.unesco.org/en/tentativelists/6067/",
+            "https://www.iranicaonline.org/articles/kharga-oasis/",
             "https://en.wikipedia.org/wiki/Kharga_Oasis"
           ],
           "numberSources": {
@@ -37012,6 +37026,7 @@
             "ar": "درب الأربعين معناه طريق الأربعين، وكان هو الطريق: درب قوافل بيمشي حوالي 1,800 كيلومتر من كوبيه في دارفور شمال عن طريق بئر النطرون والواحات لحد أسيوط على النيل، والخارجة كانت مرحلة من مراحله. وعمره 700 سنة على الأقل، والأرجح إنه كان مستخدم من الدولة القديمة، شايل دهب وعاج وتوابل وقمح وحيوانات ونباتات، وكان أرخص وأأمن من طريق النيل حتى لو أبطأ. وهيرودوت بيوصف طريق بيتقطع في أربعين يوم، ومن هنا الاسم، وكان لسه شغال لما الرحالة الإنجليزي براون وقف هنا كام يوم في يونيو 1793 وهو رايح دارفور، في قافلة بيديرها مسؤول تابع لإبراهيم بك."
           },
           "source_urls": [
+            "https://medcraveonline.com/JHAAS/JHAAS-11-00335.pdf",
             "https://en.wikipedia.org/wiki/Kharga_Oasis"
           ],
           "numberSources": {
@@ -37044,6 +37059,7 @@
             "ar": "نسطور، البطريرك اللي اتحكم عليه إنه هرطوقي في مجمع أفسس سنة 431، اتنفى لدير في الواحة دي، في واحة هيبس الكبيرة، وعاش هنا باقي عمره. والدير اتهاجم من قطّاع طرق من الصحرا واتصاب في هجمة منهم؛ ويظهر إنه عاش بعد المجمع بسنين، وهنا كتب بازار هرقليدس، الكتاب اللي وصلنا كامل من كتبه. اللاهوت اللي شق الكنيسة في القرن الخامس اتناقش في دير طوب طيني في الصحرا الغربية، ودي مش الطريقة اللي التاريخ بيتحكي بيها عادةً."
           },
           "source_urls": [
+            "https://www.britannica.com/biography/Nestorius",
             "https://en.wikipedia.org/wiki/Kharga_Oasis"
           ],
           "numberSources": {
@@ -37099,6 +37115,7 @@
             "ar": "ربط الخنجر نتيجة دراسة سنة 2016 اتنشرت في الصحافة، وصفحة المرجع نفسها بتقول إن الحديد على الأرجح من نفس الشهاب. وكلمة الأرجح دي هي اللي شايلة المعنى: المقارنة في نسب المعدن مش في مكان لقيا، فالصفحة دي بتحتفظ بيها كاستنتاج منشور مش كحقيقة عن الخنجر."
           },
           "source_urls": [
+            "https://onlinelibrary.wiley.com/doi/full/10.1111/maps.12664",
             "https://en.wikipedia.org/wiki/Kharga_Oasis"
           ],
           "numberSources": {
@@ -37123,6 +37140,9 @@
             "ar": "التحرك هو المشكلة العملية. الخارجة على حوالي 200 كيلومتر غرب وادي النيل، وفيها خدمة أتوبيسات للواحات التانية ولباقي مصر، وكان فيه سكة حديد لقناة ومينا سفاجا اتفتحت واتوقفت بعدها بشوية، فما تخططش على قطر. والمواقع على 160 كيلومتر من المنخفض ومحتاجة عربية وسواق يعرف الدروب ويوم كامل؛ خد مية، واطلع بدري، واتأكد من ترتيبات الدخول الحالية لكل موقع بدل ما تفترض إن البوابة هتكون مفتوحة."
           },
           "source_urls": [
+            "https://kids.britannica.com/scholars/article/Al-W%C4%81%E1%B8%A5%C4%81t-al-Kh%C4%81rijah/75855",
+            "https://whc.unesco.org/en/tentativelists/6067/",
+            "https://www.iranicaonline.org/articles/kharga-oasis/",
             "https://en.wikipedia.org/wiki/Kharga_Oasis"
           ],
           "numberSources": {
@@ -37282,6 +37302,7 @@
             "ar": "الوصول للداخلة معناه طريق الواحات: بين الفرافرة شمال والخارجة جنوب، والواحة نفسها عرضها حوالي 80 كيلومتر، فالعربية والسواق مش رفاهية. مفيش سكة حديد ولا مطار مفيد لزائر، والمسافات بين القرى أطول مما بتبان على الخريطة، والصحرا بين الواحات مش مكان تبتكر فيه طريق. اتأكد من ترتيبات الطريق والبنزين الحالية، وخد مية، وما تسوقش دروب الصحرا بالليل."
           },
           "source_urls": [
+            "https://www.monash.edu/arts/philosophical-historical-indigenous-studies/dakhleh-oasis-project/about-the-project",
             "https://en.wikipedia.org/wiki/Dakhla_Oasis"
           ],
           "numberSources": {
@@ -37394,6 +37415,12 @@
             "ar": "معرفة العصر الحديث بالداخلة تاريخها قصير وترتيبه واضح. أرشيبالد إدمونستون جه سنة 1819، وفريدريش جيرهارد رولفس في 1873 و1874، وماكانش قبل 1908 إن عالم آثار، هربرت وينلوك، بص على الآثار بشكل منظم. وأحمد فخري بدأ الدراسة المفصلة في الخمسينات، ومن 1978 مشروع واحة الداخلة، اللي بيديره متحف أونتاريو الملكي وجمعية دراسة الآثار المصرية ومعاهدة موناش انضمت بعدها بشوية، حوّل الواحة لواحدة من أكتر الأماكن المدروسة في مصر، جنب المعهد الفرنساوي في بلاط وجامعة نيويورك في أمحيدة. والحفر ما وقفش: في 2017 اتلقت خمس مقابر رومانية طوب طيني في بير الشغالة بأقنعة مذهّبة، وفي يوليو 2026 بعثة مصرية كشفت مدينة سكنية بيزنطية من القرن الرابع فيها بازيليكا وأبراج مراقبة وأكتر من 200 شقفة مكتوبة."
           },
           "source_urls": [
+            "https://www.theguardian.com/world/2026/jul/04/archaeologists-uncover-ancient-byzantine-city-in-egypts-western-desert",
+            "https://www.monash.edu/arts/philosophical-historical-indigenous-studies/dakhleh-oasis-project/about-the-project",
+            "https://isaw.nyu.edu/research/amheida/inc/pdf/boozer_2013_awe-pdf",
+            "https://www.universiteitleiden.nl/en/nvic/research/archaeology--egyptology/ongoing-projects/the-dakhleh-oasis-project",
+            "https://www.egyptologyforum.org/MOA/MoA_Newsletter_15_English.pdf",
+            "https://apnews.com/article/egypt-antiquities-tourism-desert-oasis-byzantine-3fe1e9fbea2261e372db5ca4e90ea619",
             "https://en.wikipedia.org/wiki/Dakhla_Oasis"
           ],
           "numberSources": {
@@ -41747,6 +41774,7 @@
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer",
+            "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Beg%3BMon01%3B1%3Ben",
             "https://en.wikipedia.org/wiki/Nilometer"
           ],
           "numberSources": {
@@ -41799,8 +41827,9 @@
             "ar": "القراية كان لها معنى على كل المستويات. المرجع الإنجليزي بينقل عن عمرو بن العاص إنه كتب للخليفة عمر إن 16 ذراع محصول كتير، و17 أحسن حاجة، و18 معناها ربع مصر تحت المية وغالبا وباء، وبيحط للطبيب البغدادي عبد اللطيف البغدادي نفس المقياس بعدها بكام قرن. والوزارة بتوصف الناحية التانية من القراية: احتفال سبع تيام بالفيضان بحضور السلطان وكبار المسؤولين، من العصور الوسطى لحد آخر القرن التاسع عشر."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Nilometer",
-            "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer"
+            "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer",
+            "https://www.islam.museum/en/concept/miqyas-al-nil/",
+            "https://en.wikipedia.org/wiki/Nilometer"
           ],
           "numberSources": {
             "16": {
@@ -42268,7 +42297,9 @@
       "https://egymonuments.gov.eg/ar/monuments/rawda-island-nilometer": "مقياس النيل بالروضة, Arabic ministry page",
       "https://en.wikipedia.org/wiki/Nilometer": "Nilometer, English Wikipedia",
       "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D9%8A%D8%A7%D8%B3_%D8%A7%D9%84%D9%86%D9%8A%D9%84": "مقياس النيل, Arabic Wikipedia",
-      "https://en.wikipedia.org/wiki/Roda_Island": "Roda Island, English Wikipedia"
+      "https://en.wikipedia.org/wiki/Roda_Island": "Roda Island, English Wikipedia",
+      "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Beg%3BMon01%3B1%3Ben": "islamicart.museumwnf.org",
+      "https://www.islam.museum/en/concept/miqyas-al-nil/": "متحف الفن الإسلامي بالقاهرة"
     },
     "sources_verified": true,
     "numberAudit": "2027-01-01"
@@ -49159,7 +49190,8 @@
       "ar": "الغابة المتحجرة في القاهرة اتعلنت محمية سنة 1989، وبتحفظ جذوع وسيقان متحجرة في تكوين جبل الخشب من عصر الأوليجوسين. دي محمية جيولوجية فيها أخشاب قديمة شبه الحجر، مش غابة أشجار حية.",
       "items": [],
       "source_urls": [
-        "https://cairo.gov.eg/en/tourism/tourism-destinations/nature-reserves/"
+        "https://cairo.gov.eg/en/tourism/tourism-destinations/nature-reserves/",
+        "https://www.fao.org/faolex/en/documents/LEX-FAOC207822/prime-minister-s-decree-no-944-of-1989-concerning-the-establish-egy-1989"
       ],
       "numberSources": {
         "1989": {
@@ -49235,7 +49267,8 @@
           },
           "source_urls": [
             "https://www.fao.org/faolex/en/documents/LEX-FAOC207822/prime-minister-s-decree-no-944-of-1989-concerning-the-establ-egy-1989",
-            "https://www.scup.com/doi/full/10.18261/let.56.3.6"
+            "https://www.scup.com/doi/full/10.18261/let.56.3.6",
+            "https://www.fao.org/faolex/en/documents/LEX-FAOC207822/prime-minister-s-decree-no-944-of-1989-concerning-the-establish-egy-1989"
           ],
           "numberSources": {
             "1989": {
@@ -49576,7 +49609,10 @@
       }
     },
     "reviewedAt": "2026-11-15",
-    "numberAudit": "2027-01-01"
+    "numberAudit": "2027-01-01",
+    "sourceLabels": {
+      "https://www.fao.org/faolex/en/documents/LEX-FAOC207822/prime-minister-s-decree-no-944-of-1989-concerning-the-establish-egy-1989": "FAOLEX, Food and Agriculture Organization"
+    }
   },
   "great-pyramid-khufu": {
     "history": {
@@ -51562,6 +51598,7 @@
             "ar": "البناء بيرتفع لحوالي 62 متر، وكان متكسّي بحجر جيري أبيض مصقول. بريتانيكا بتدي الارتفاع حوالي 200 قدم (61 متر) والمرجع الإنجليزي بيدي 62.5 متر، فخد الرقم على إنه تقريبي؛ والمرجع الإنجليزي بيذكر إمحوتب كمهندس المجموعة."
           },
           "source_urls": [
+            "https://www.britannica.com/topic/Step-Pyramid",
             "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
           ],
           "numberSources": {
@@ -51631,6 +51668,7 @@
             "ar": "الهرم اتقفل لفترة ترميم استمرت 14 سنة، واتفتح للزوار تاني في مارس 2020، فاللي بتدخله النهاردة نتيجة الشغل ده مش الحالة اللي الكتب القديمة بتوصفها."
           },
           "source_urls": [
+            "https://english.ahram.org.eg/News/364751.aspx",
             "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
           ],
           "numberSources": {
@@ -52002,7 +52040,11 @@
       }
     },
     "reviewedAt": "2026-11-15",
-    "numberAudit": "2027-01-01"
+    "numberAudit": "2027-01-01",
+    "sourceLabels": {
+      "https://www.britannica.com/topic/Step-Pyramid": "Encyclopaedia Britannica",
+      "https://english.ahram.org.eg/News/364751.aspx": "Ahram Online"
+    }
   },
   "menkaure-pyramid": {
     "history": {
@@ -56031,6 +56073,9 @@
             "ar": "هيراكليوبوليس وصلت قمتها في عصر الانتقال الأول، بين حوالي 2181 و2055 قبل الميلاد، لما كانت أهم مدينة في الوجه البحري ومسيطرة على جزء كبير من الشمال. والأسرتين التاسعة والعاشرة، حوالي 2160 إلى 2025 قبل الميلاد، لسه بيتقال عليهم عصر هيراكليوبوليس. ومعظم الوقت ده كانت في حرب مع طيبة، ومنتوحتب التاني غلب المدينة وأسرتها حوالي 2055 إلى 2004 قبل الميلاد، ووحّد البلد وفتح الدولة الوسطى."
           },
           "source_urls": [
+            "https://www.artic.edu/digital-publications/42/ancient-egyptian-art-at-the-art-institute-of-chicago/192/ancient-egyptian-chronology",
+            "https://webhelper.brown.edu/joukowsky/courses/introtoegypt13/files/25248079.pdf",
+            "https://egymonuments.gov.eg/en/historical-periods/first-intermediate-period",
             "https://en.wikipedia.org/wiki/Heracleopolis_Magna"
           ],
           "numberSources": {
@@ -56086,6 +56131,9 @@
             "ar": "السجل الحديث ثابت مش دراماتيكي. بعثة إسبانية في التمانينات لقت مذبح سكب وزوج عيون مزخرفة من تمثال، كلهم بيترجعوا لمعبد من عصر الانتقال التالت. وفي 2008 بعثة إسبانية بقيادة ماريا ديل كارمن بيريز-ديي من المتحف الأثري الوطني في مدريد لقت مقبرة من عصر الانتقال الأول ما اتلمستش وفيها كذا باب وهمي، ومعاها مقصورة دفن الموظف نفرجاو ومراته سات-با حتب وبقايا مقبرة لضابط من آخر الأسرة الحادية عشرة اسمه خيتي. وفي مايو 2026 بعثة مصرية بقيادة محمد إبراهيم أعلنت عن نقوش ملكية لسنوسرت التالت، وراس رخام لافروديت، وبازيليكا رومانية مبنية جزئيًا على معبد دوري أقدم، وأدلة على سك عملة في العصر الروماني."
           },
           "source_urls": [
+            "https://heracleopolismagna.com/difusion/publicaciones/",
+            "https://apnews.com/article/egypt-antiquities-aphrodite-marble-head-pharaonic-furniture-e9e5eb074b67fb47b8eb36a911fba7ce",
+            "https://www.independent.co.uk/news/science/archaeology/egypt-ancient-artefacts-unearthed-basilica-aphrodites-head-b2987480.html",
             "https://en.wikipedia.org/wiki/Heracleopolis_Magna"
           ],
           "numberSources": {
@@ -56135,6 +56183,9 @@
             "ar": "مش مؤكد: البازيليكا اتعلن عنها كنتيجة حفر في مايو 2026. وإن كانت تتزار ولا إزاي محمية على الأرض، ده مش مؤكد للنهاردة."
           },
           "source_urls": [
+            "https://apnews.com/article/egypt-antiquities-aphrodite-marble-head-pharaonic-furniture-e9e5eb074b67fb47b8eb36a911fba7ce",
+            "https://www.independent.co.uk/news/science/archaeology/egypt-ancient-artefacts-unearthed-basilica-aphrodites-head-b2987480.html",
+            "https://www.jpost.com/archaeology/article-898485",
             "https://en.wikipedia.org/wiki/Heracleopolis_Magna"
           ],
           "numberSources": {
@@ -56154,6 +56205,7 @@
             "ar": "موتى المدينة في الأرض حواليها. بيوت من العصر الروماني اتلقت جنب جبانة سدمنت الجبل، وبعثة 2008 لقت مقبرة من عصر الانتقال الأول بأبوابها الوهمية سليمة، ومعاها مقصورة الموظف نفرجاو ومراته سات-با حتب ومقبرة ضابط من آخر الأسرة الحادية عشرة اسمه خيتي."
           },
           "source_urls": [
+            "https://heracleopolismagna.com/difusion/publicaciones/",
             "https://en.wikipedia.org/wiki/Heracleopolis_Magna"
           ],
           "numberSources": {
@@ -56830,8 +56882,9 @@
             "ar": "حدد الواحة قبل ما توصل. الفرافرة منخفض حوالي 980 كيلومتر مربع في الصحرا الغربية، في النص تقريبا بين الداخلة والبحرية وجوه محافظة الوادي الجديد، اللي عاصمتها الخارجة ومن أكبر المحافظات في البلد مساحة. والبلد هي التجمع الرئيسي والسكان قليلين، فالدخول ساعات صحرا فاضية على طريق الواحات: اطلع بتانك مليان وماية وخطة لمكان الوقوف."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Farafra%2C_Egypt",
-            "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/"
+            "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/",
+            "https://link.springer.com/article/10.1007/s12371-022-00727-3",
+            "https://en.wikipedia.org/wiki/Farafra%2C_Egypt"
           ],
           "numberSources": {
             "980": [
@@ -56846,8 +56899,9 @@
             "ar": "الصحرا البيضا هي سبب مجيء معظم الناس، والمسافة ليها المصادر بتديها مختلفة: الصفحة المرجعية بتحط المنتزه على حوالي 45 كيلومتر شمال البلد، وخدمة المعلومات بتاعة الدولة بتحط المحمية على 38 كيلومتر ناحية البحرية والمحمية ماشية 25 كيلومتر جوه جنب الأسفلت. والرقمين مطبوعين هنا زي ما إدتهم. وأما هي إيه: أرض تكوينات طباشيرية الرمل حفرها لشكل يشبه عيش الغراب وخيام وحيوانات، لونها من الأبيض للكريمي، والنور عليها بيتغير على مدار اليوم."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Farafra%2C_Egypt",
-            "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/"
+            "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/",
+            "https://link.springer.com/article/10.1007/s12371-022-00727-3",
+            "https://en.wikipedia.org/wiki/Farafra%2C_Egypt"
           ],
           "numberSources": {
             "25": [
@@ -57861,6 +57915,7 @@
           },
           "source_urls": [
             "https://whc.unesco.org/en/list/88/",
+            "https://madainproject.com/temple_of_kalabsha",
             "https://en.wikipedia.org/wiki/Temple_of_Kalabsha"
           ],
           "numberSources": {
@@ -57887,6 +57942,7 @@
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/kalabsha-temple/",
+            "https://madainproject.com/temple_of_kalabsha",
             "https://en.wikipedia.org/wiki/Temple_of_Kalabsha"
           ],
           "numberSources": {
@@ -57917,8 +57973,9 @@
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/kalabsha-temple/",
-            "https://en.wikipedia.org/wiki/Temple_of_Kalabsha",
-            "https://whc.unesco.org/en/list/88/"
+            "https://whc.unesco.org/en/list/88/",
+            "https://madainproject.com/temple_of_kalabsha",
+            "https://en.wikipedia.org/wiki/Temple_of_Kalabsha"
           ],
           "numberSources": {
             "1962": [
@@ -57946,7 +58003,8 @@
       "https://en.wikipedia.org/wiki/Temple_of_Kalabsha": "Temple of Kalabsha, English Wikipedia",
       "https://whc.unesco.org/en/list/88/": "UNESCO World Heritage Centre, Nubian Monuments from Abu Simbel to Philae",
       "https://www.experienceegypt.eg/en/home/culture": "Experience Egypt, culture",
-      "https://www.experienceegypt.eg/en/usefulinfo": "Experience Egypt, useful information"
+      "https://www.experienceegypt.eg/en/usefulinfo": "Experience Egypt, useful information",
+      "https://madainproject.com/temple_of_kalabsha": "Madain Project"
     },
     "numberAudit": "2026-12-28"
   },
@@ -59212,8 +59270,10 @@
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/aswan-cemetery/",
-            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D8%A7%D9%84%D9%81%D8%A7%D8%B7%D9%85%D9%8A%D8%A9_%D8%A8%D8%A3%D8%B3%D9%88%D8%A7%D9%86",
-            "https://www.archnet.org/sites/3558"
+            "https://www.archnet.org/sites/3558",
+            "https://www.britannica.com/topic/Fatimid-dynasty",
+            "https://www.metmuseum.org/toah/hd/fati/hd_fati.htm",
+            "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D8%A7%D9%84%D9%81%D8%A7%D8%B7%D9%85%D9%8A%D8%A9_%D8%A8%D8%A3%D8%B3%D9%88%D8%A7%D9%86"
           ],
           "numberSources": {
             "909": [
@@ -59456,7 +59516,9 @@
       "https://egymonuments.gov.eg/en/monuments/aswan-cemetery/": "Ministry of Tourism and Antiquities, Aswan Cemetery",
       "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D8%A7%D9%84%D9%81%D8%A7%D8%B7%D9%85%D9%8A%D8%A9_%D8%A8%D8%A3%D8%B3%D9%88%D8%A7%D9%86": "المقابر الفاطمية بأسوان، ويكيبيديا العربية",
       "https://ar.wikipedia.org/wiki/%D9%85%D8%B4%D9%87%D8%AF_%D8%A7%D9%84%D8%B3%D8%A8%D8%B9%D8%A9_%D9%88%D8%A7%D9%84%D8%B3%D8%A8%D8%B9%D9%8A%D9%86": "مشهد السبع وسبعين، ويكيبيديا العربية",
-      "https://www.archnet.org/sites/3558": "Archnet, Aswan Necropolis (Fatimid Cemetery)"
+      "https://www.archnet.org/sites/3558": "Archnet, Aswan Necropolis (Fatimid Cemetery)",
+      "https://www.britannica.com/topic/Fatimid-dynasty": "Encyclopaedia Britannica",
+      "https://www.metmuseum.org/toah/hd/fati/hd_fati.htm": "The Metropolitan Museum of Art"
     },
     "numberAudit": "2026-12-28"
   },
@@ -59835,6 +59897,8 @@
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/the-temple-of-medinet-habu/",
+            "https://www.ebsco.com/research-starters/military-history-and-science/ramses-iii/",
+            "https://www.treccani.it/enciclopedia/ramses-iii_(Dizionario-di-Storia)/",
             "https://en.wikipedia.org/wiki/Medinet_Habu"
           ],
           "numberSources": {
@@ -60100,7 +60164,9 @@
       "https://en.wikipedia.org/wiki/Medinet_Habu": "Medinet Habu, English Wikipedia",
       "https://egymonuments.gov.eg/en/monuments/the-temple-of-medinet-habu/": "Ministry of Tourism and Antiquities, The Temple of Medinet Habu",
       "https://scholarworks.lib.csusb.edu/history-in-the-making/vol11/iss1/16": "Marmar Zakher, From Female Moneylenders to Church Shares: The Coptic Village of Jeme, History in the Making 11 (2018)",
-      "https://isac.uchicago.edu/research-projects/epigraphic-survey": "University of Chicago ISAC, Epigraphic Survey"
+      "https://isac.uchicago.edu/research-projects/epigraphic-survey": "University of Chicago ISAC, Epigraphic Survey",
+      "https://www.ebsco.com/research-starters/military-history-and-science/ramses-iii/": "EBSCO Research Starters",
+      "https://www.treccani.it/enciclopedia/ramses-iii_(Dizionario-di-Storia)/": "Treccani"
     },
     "numberAudit": "2026-12-28"
   },
