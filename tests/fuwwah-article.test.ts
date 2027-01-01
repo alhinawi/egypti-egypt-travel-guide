@@ -7,7 +7,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('Fuwwah history runs from the name to the fez factory and the looms',()=>{
   assert.equal(a.history.items.length,6);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['phoua','paua','saffron','metelis','bouy','al-dimashqi','muzahamiyatayn','yusab','1250','mangur','vitrified','timber ties','mashrabiya','365','rub al-khataiba','wikala','tekkeya','1824','1885','9,902','kilim'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['phoua','paua','saffron','metelis','bouy','al-dimashqi','muzahamiyatayn','yusab','mangur','vitrified','timber ties','mashrabiya','rub al-khataiba','wikala','tekkeya','kilim'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>350,'Arabic history lead is thin');
 });
 
@@ -41,9 +41,9 @@ test('Fuwwah says the monuments are in a living town with no gate',()=>{
 
 test('the two counts of the monuments and the two accounts of the name are both printed',()=>{
   const all=itemTexts('history');
-  assert.match(all,/365 historic mosques/);
   assert.match(all,/more than 300/);
-  assert.match(all,/Both figures are printed here/);
+  assert.doesNotMatch(all,/365 historic mosques|9,902|181 kilometres/,'the exact counts and distances rest on one publisher');
+  assert.match(all,/The governorate publishes an exact count of its own/);
   assert.match(all,/Both accounts are printed here/);
   assert.doesNotMatch(all,/sources disagree|the sources disagree|historians disagree/i);
 });

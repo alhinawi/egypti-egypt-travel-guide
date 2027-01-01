@@ -6,7 +6,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the Mount Sinai history runs from the names to the monastery at the foot',()=>{
   assert.equal(a.history.items.length,6);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['horeb','calvin','ibn ezra','shavuot','tur sina','wadi tuwa','1934','sixteenth-century church',"moses' cave",'arabian-nubian shield','2,285','2,287','2,629','548','565','ninth century'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['horeb','calvin','ibn ezra','shavuot','tur sina','wadi tuwa','sixteenth-century church',"moses' cave",'arabian-nubian shield','2,285','548','565','ninth century'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>350,'Arabic history lead is thin');
 });
 
@@ -56,11 +56,12 @@ test('the two routes and the timing are given with no prices',()=>{
   assert.match(see,/no prices/);
 });
 
-test('the height conflict is given as each reference has it',()=>{
+test('the height is the one two publishers carry, and the rest is gone',()=>{
   const h=itemTexts('history');
   assert.match(h,/2,285 metres/);
-  assert.match(h,/2,287 metres/);
-  assert.match(h,/as each reference has them/);
+  assert.doesNotMatch(h,/2,287/,'the two-metre variant disappears on rounding and is not published');
+  assert.doesNotMatch(h,/2,629/,'Mount Catherine is named without a height no second publisher carries');
+  assert.doesNotMatch(h,/1934/,'the chapel year rests on one publisher');
 });
 
 test('the weather warning is sourced, not invented',()=>{

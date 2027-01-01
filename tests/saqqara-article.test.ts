@@ -7,7 +7,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the Saqqara history runs from the First Dynasty to the 2018 finds',()=>{
   assert.equal(a.history.items.length,8);
   const t=(items('history')+' '+a.history.en).toLowerCase();
-  for(const s of['30 kilometres','1979','abusir','dahshur','hotepsekhemwy','gisr el-mudir','imhotep','jean-philippe lauer','unas','pyramid texts','horemheb','khaemweset','mariette','1851','lepsius','quibell','eight million'])assert.ok(t.includes(s),'history misses '+s);
+  for(const s of['1979','abusir','dahshur','hotepsekhemwy','gisr el-mudir','imhotep','jean-philippe lauer','unas','pyramid texts','horemheb','khaemweset','mariette','1851','lepsius','quibell','eight million'])assert.ok(t.includes(s),'history misses '+s);
 });
 
 test('the Gisr el-Mudir attribution is carried from both pages',()=>{
@@ -68,3 +68,10 @@ test('the hero blurb matches the see lead in the catalogue',()=>{
 });
 
 test('reviewedAt records this pass',()=>{assert.equal(a.reviewedAt,'2026-12-26');});
+
+test('Saqqara carries no Cairo distance, because the two sources disagree past rounding',()=>{
+  const h=a.history.en+' '+a.see.items.map((i:any)=>i.text.en).join(' ');
+  assert.doesNotMatch(h,/30 kilometres|40 kilometres/);
+  assert.doesNotMatch(a.history.ar,/30 كيلومتر|40 كيلومتر/);
+  assert.match(h,/south of Cairo/);
+});

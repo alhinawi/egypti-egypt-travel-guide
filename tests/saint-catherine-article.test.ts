@@ -7,7 +7,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the Saint Catherine history runs from Justinian to the 2025 ruling',()=>{
   assert.equal(a.history.items.length,9);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['548 to 565','justinian','2002','954','egeriae','burning bush','well of moses','eleventh century','seventh century','king post truss','fatimid','1106','felix fabri','1505','guinness','codex sinaiticus','1844','1859','1933','british library','april 2017','may 2025','great transfiguration','symeon vi'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['548 to 565','justinian','2002','954','egeriae','burning bush','well of moses','eleventh century','seventh century','king post truss','fatimid','1106','felix fabri','guinness','codex sinaiticus','1844','1859','1933','british library','april 2017','may 2025','great transfiguration','symeon vi'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>300,'Arabic history lead is thin');
 });
 
@@ -101,4 +101,14 @@ test('every numbered item outside the leftovers list rests on two independent si
       assert.ok(sites(it.source_urls).length>=2,k+' item '+i+' on one site');
     }
   }
+});
+
+test('Saint Catherine drops the years and distances one publisher carried',()=>{
+  const h=a.history.items.map((i:any)=>i.text.en+' '+i.text.ar).join(' ');
+  assert.doesNotMatch(h,/1505|1507/,'the sack year and the Baumgarten visit rest on one publisher');
+  assert.doesNotMatch(h,/1869|2003/,'the donation act and its discovery rest on one publisher');
+  const s1=a.see.items.map((i:any)=>i.text.en+' '+i.text.ar).join(' ');
+  assert.doesNotMatch(s1,/two kilometres|kilometre west|kilometre south|كيلومترين|كيلومتر غرب|كيلومتر جنوب/,'the peak distances rest on one publisher');
+  assert.ok((a.history.items[0].numberSources||{})['548'],'the Justinian pair is declared');
+  assert.ok((a.see.items[3].numberSources||{})['1106'],'the mosque year is declared');
 });

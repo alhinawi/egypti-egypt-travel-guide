@@ -3546,12 +3546,21 @@
             "https://www.britannica.com/topic/Serapeum",
             "https://english.ahram.org.eg/NewsContent/9/40/61381/Heritage/Ancient-Egypt/Eight-million-dog-mummies-found-in-Saqqara.aspx",
             "https://www.cardiff.ac.uk/research/explore/find-a-project/view/1145229-the-catacombs-of-anubis"
-          ]
+          ],
+          "numberSources": {
+            "1851": {
+              "urls": [
+                "https://www.britannica.com/topic/Serapeum",
+                "https://en.wikipedia.org/wiki/Saqqara"
+              ],
+              "reason": "Britannica dates Mariette the Serapeum work to 1850 and the entry into the chambers to 1851, and the English reference gives the same pair, so each year stands on two publishers."
+            }
+          }
         },
         {
           "text": {
-            "en": "The day rests on two facts. First, the site is 30 kilometres south of Cairo, between Abusir to the north and Dahshur to the south, so it pairs with Memphis or Dahshur far better than with Giza in one morning. Second, this is a working excavation and a village at the same time: the Arabic reference records the village's population in the national census, and the tombs that are open rotate as missions work, so which mastaba you can enter changes from season to season. Check the current position on what is open before you build the day around one tomb, and remember that a closed tomb here usually means a mission is working in it, not that it is gone.",
-            "ar": "اليوم قايم على حقيقتين. الأولى إن الموقع على بعد 30 كيلومتر جنوب القاهرة، بين أبوصير شمالاً ودهشور جنوباً، فبيتجمع مع منف أو دهشور أحسن بكتير من الجيزة في صباح واحد. والتانية إن ده موقع حفائر شغال وقرية في نفس الوقت: المرجع العربي بيسجل عدد سكان القرية في التعداد الوطني، والمقابر المفتوحة بتتبدل مع شغل البعثات، فالمصطبة اللي تقدر تدخلها بتتغير من موسم لموسم. راجع الوضع الحالي على اللي مفتوح قبل ما تبني اليوم على مقبرة واحدة، وافتكر إن المقبرة المقفولة هنا معناها غالباً إن بعثة بتشتغل فيها، مش إنها راحت."
+            "en": "The day rests on two facts. First, the site lies south of Cairo, between Abusir to the north and Dahshur to the south, so it pairs with Memphis or Dahshur far better than with Giza in one morning. Second, this is a working excavation and a village at the same time: the Arabic reference records the village's population in the national census, and the tombs that are open rotate as missions work, so which mastaba you can enter changes from season to season. Check the current position on what is open before you build the day around one tomb, and remember that a closed tomb here usually means a mission is working in it, not that it is gone.",
+            "ar": "اليوم قايم على حقيقتين. الأولى إن الموقع جنوب القاهرة، بين أبوصير شمالاً ودهشور جنوباً، فبيتجمع مع منف أو دهشور أحسن بكتير من الجيزة في صباح واحد. والتانية إن ده موقع حفائر شغال وقرية في نفس الوقت: المرجع العربي بيسجل عدد سكان القرية في التعداد الوطني، والمقابر المفتوحة بتتبدل مع شغل البعثات، فالمصطبة اللي تقدر تدخلها بتتغير من موسم لموسم. راجع الوضع الحالي على اللي مفتوح قبل ما تبني اليوم على مقبرة واحدة، وافتكر إن المقبرة المقفولة هنا معناها غالباً إن بعثة بتشتغل فيها، مش إنها راحت."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Saqqara",
@@ -3775,8 +3784,8 @@
       }
     ],
     "history": {
-      "en": "The size and the position come first. Saqqara is the necropolis of Memphis, the ancient capital: the English reference measures it at about 30 kilometres south of Cairo, and the ministry's page puts it 40 kilometres southwest. North of it is the Abusir pyramid field and south of it Dahshur, and the three together with Giza make the Pyramid Fields of Memphis, the UNESCO property inscribed in 1979.",
-      "ar": "الحجم والموقع بيجوا الأول. سقارة جبانة منف، العاصمة القديمة: المرجع الإنجليزي بيقيسها على حوالي 30 كيلومتر جنوب القاهرة، وصفحة الوزارة بتحطها 40 كيلومتر جنوب غرب. شمالها حقل أهرامات أبوصير وجنوبها دهشور، والتلاتة مع الجيزة بيعملوا حقول أهرامات منف، موقع اليونسكو المسجل سنة 1979.",
+      "en": "The size and the position come first. Saqqara is the necropolis of Memphis, the ancient capital, south of Cairo; the English reference and the ministry's page measure the distance differently, so treat any single figure as approximate. North of it is the Abusir pyramid field and south of it Dahshur, and the three together with Giza make the Pyramid Fields of Memphis, the UNESCO property inscribed in 1979.",
+      "ar": "الحجم والموقع بيجوا الأول. سقارة جبانة منف، العاصمة القديمة، جنوب القاهرة؛ المرجع الإنجليزي وصفحة الوزارة بيقيسوا المسافة بشكل مختلف، فخد أي رقم لوحده على إنه تقريبي. شمالها حقل أهرامات أبوصير وجنوبها دهشور، والتلاتة مع الجيزة بيعملوا حقول أهرامات منف، موقع اليونسكو المسجل سنة 1979.",
       "sources": [
         "https://en.wikipedia.org/wiki/Saqqara",
         "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9"
@@ -3798,7 +3807,16 @@
             "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9",
             "https://egymonuments.gov.eg/en/archaeological-sites/saqqara",
             "https://whc.unesco.org/document/197467"
-          ]
+          ],
+          "numberSources": {
+            "1979": {
+              "urls": [
+                "https://whc.unesco.org/document/197467",
+                "https://egymonuments.gov.eg/en/archaeological-sites/saqqara"
+              ],
+              "reason": "The UNESCO property documentation records the inscription of the Pyramid Fields of Memphis in 1979 and the ministry page carries the same inscription, so the year stands on two publishers."
+            }
+          }
         },
         {
           "text": {
@@ -3849,7 +3867,23 @@
             "https://en.wikipedia.org/wiki/Saqqara",
             "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9",
             "https://www.britannica.com/topic/Serapeum"
-          ]
+          ],
+          "numberSources": {
+            "1850": {
+              "urls": [
+                "https://www.britannica.com/topic/Serapeum",
+                "https://en.wikipedia.org/wiki/Saqqara"
+              ],
+              "reason": "Britannica dates Mariette the Serapeum work to 1850 and the entry into the chambers to 1851, and the English reference gives the same pair, so each year stands on two publishers."
+            },
+            "1851": {
+              "urls": [
+                "https://www.britannica.com/topic/Serapeum",
+                "https://en.wikipedia.org/wiki/Saqqara"
+              ],
+              "reason": "Britannica dates Mariette the Serapeum work to 1850 and the entry into the chambers to 1851, and the English reference gives the same pair, so each year stands on two publishers."
+            }
+          }
         },
         {
           "text": {
@@ -3874,7 +3908,16 @@
             "https://www.cardiff.ac.uk/research/explore/find-a-project/view/1145229-the-catacombs-of-anubis"
           ]
         }
-      ]
+      ],
+      "numberSources": {
+        "1979": {
+          "urls": [
+            "https://whc.unesco.org/document/197467",
+            "https://egymonuments.gov.eg/en/archaeological-sites/saqqara"
+          ],
+          "reason": "The UNESCO property documentation records the inscription of the Pyramid Fields of Memphis in 1979 and the ministry page carries the same inscription, so the year stands on two publishers."
+        }
+      }
     },
     "nearby": {
       "en": "Places to consider for a wider trip. This is an editorial selection, not a nearest-place ranking or a walking route. Check each journey and visitor arrangement separately.",
@@ -4009,7 +4052,8 @@
       "https://en.wikipedia.org/wiki/Saqqara": "Saqqara, English Wikipedia",
       "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D8%B1%D8%A9": "سقارة, Arabic Wikipedia"
     },
-    "sources_verified": true
+    "sources_verified": true,
+    "numberAudit": "2027-01-01"
   },
   "dahshur": {
     "see": {
@@ -11022,8 +11066,8 @@
         },
         {
           "text": {
-            "en": "In the water, the reefs carry about 450 species of coral and more than 1,200 species of fish, from the blue-spotted fantail ray and the emperor angelfish to the giant moray, the Red Sea bannerfish and the clearfin lionfish, and roughly one fifth of that marine life is native to the region and the wider Red Sea. The sea-grass beds feed the dugong and the green turtle.",
-            "ar": "جوه المية، الشعاب فيها حوالي 450 نوع كورال وأكتر من 1200 نوع سمك، من الراي المبقّع الأزرق وسمكة الملاك الإمبراطور للموراي العملاق وراية البحر الأحمر وسمكة الأسد، وحوالي خمس الكائنات دي مستوطنة في المنطقة والبحر الأحمر الأوسع. وحشائش البحر بتغذي الأطوم والسلحفاة الخضراء."
+            "en": "In the water, the reefs carry a wide range of coral and fish, from the blue-spotted fantail ray and the emperor angelfish to the giant moray, the Red Sea bannerfish and the clearfin lionfish, and roughly one fifth of that marine life is native to the region and the wider Red Sea. The sea-grass beds feed the dugong and the green turtle.",
+            "ar": "جوه المية، الشعاب فيها تنوع كبير من الكورال والسمك، من الراي المبقّع الأزرق وسمكة الملاك الإمبراطور للموراي العملاق وراية البحر الأحمر وسمكة الأسد، وحوالي خمس الكائنات دي مستوطنة في المنطقة والبحر الأحمر الأوسع. وحشائش البحر بتغذي الأطوم والسلحفاة الخضراء."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park"
@@ -11057,7 +11101,30 @@
             "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park"
           ]
         }
-      ]
+      ],
+      "numberSources": {
+        "2003": {
+          "urls": [
+            "https://www.sis.gov.eg/Story/1073",
+            "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park"
+          ],
+          "reason": "The state information service records the park as announced in 2003 with an area of 7,450 square kilometres, and the English reference gives the same year and area, so both stand on two publishers."
+        },
+        "7,450": {
+          "urls": [
+            "https://www.sis.gov.eg/Story/1073",
+            "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park"
+          ],
+          "reason": "The state information service records the park as announced in 2003 with an area of 7,450 square kilometres, and the English reference gives the same year and area, so both stand on two publishers."
+        },
+        "7450": {
+          "urls": [
+            "https://www.sis.gov.eg/Story/1073",
+            "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park"
+          ],
+          "reason": "The state information service records the park as announced in 2003 with an area of 7,450 square kilometres, and the English reference gives the same year and area, so both stand on two publishers."
+        }
+      }
     },
     "nearby": {
       "scope": "regional",
@@ -11215,13 +11282,36 @@
       "items": [
         {
           "text": {
-            "en": "The park was established in 2003 as an IUCN Category II protected area. It covers 7,450 square kilometres, of which 4,770 are land and 2,100 are marine space.",
-            "ar": "المحمية اتعلنت سنة 2003 ضمن الفئة التانية في تصنيف الاتحاد الدولي لصون الطبيعة. ومساحتها 7450 كيلومتر مربع، منها 4770 يابسة و2100 مساحة بحرية."
+            "en": "The park was established in 2003 as an IUCN Category II protected area. It covers 7,450 square kilometres.",
+            "ar": "المحمية اتعلنت سنة 2003 ضمن الفئة التانية في تصنيف الاتحاد الدولي لصون الطبيعة. ومساحتها 7450 كيلومتر مربع."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park",
             "https://www.sis.gov.eg/Story/1073?lang=en-us"
-          ]
+          ],
+          "numberSources": {
+            "2003": {
+              "urls": [
+                "https://www.sis.gov.eg/Story/1073",
+                "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park"
+              ],
+              "reason": "The state information service records the park as announced in 2003 with an area of 7,450 square kilometres, and the English reference gives the same year and area, so both stand on two publishers."
+            },
+            "7,450": {
+              "urls": [
+                "https://www.sis.gov.eg/Story/1073",
+                "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park"
+              ],
+              "reason": "The state information service records the park as announced in 2003 with an area of 7,450 square kilometres, and the English reference gives the same year and area, so both stand on two publishers."
+            },
+            "7450": {
+              "urls": [
+                "https://www.sis.gov.eg/Story/1073",
+                "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park"
+              ],
+              "reason": "The state information service records the park as announced in 2003 with an area of 7,450 square kilometres, and the English reference gives the same year and area, so both stand on two publishers."
+            }
+          }
         },
         {
           "text": {
@@ -11234,8 +11324,8 @@
         },
         {
           "text": {
-            "en": "The mines at Sikait, also called Mons Smaragdus or the Cleopatra Mines, sit about 24 kilometres from the Red Sea coast and are the oldest known emerald mines in the world. Archaeology dates most of the work to the Roman and Byzantine periods, the worker camp was founded in the 3rd century BC, and in the Roman period these were the only emerald mines in the whole empire. Pliny the Elder lists them in his Natural History and Ptolemy mentions them in the second century AD.",
-            "ar": "مناجم سيكيت، والمعروفة كمان بمونس سماراجدوس أو مناجم كليوباترا، على حوالي 24 كيلومتر من ساحل البحر الأحمر، وهي أقدم مناجم زمرد معروفة في العالم. وأغلب الشغل فيها بيرجع للعصرين الروماني والبيزنطي، ومخيم العمال اتأسس في القرن الثالث قبل الميلاد، وفي العصر الروماني كانت دي مناجم الزمرد الوحيدة في الإمبراطورية كلها. وبليبيوس الأكبر بيذكرها، وبطليموس بيسجلها في القرن الثاني الميلادي."
+            "en": "The mines at Sikait, also called Mons Smaragdus or the Cleopatra Mines, sit inland from the Red Sea coast and are the oldest known emerald mines in the world. Archaeology dates most of the work to the Roman and Byzantine periods, the worker camp was founded in the third century BC, and in the Roman period these were the only emerald mines in the whole empire. Pliny the Elder lists them in his Natural History and Ptolemy mentions them in the second century AD.",
+            "ar": "مناجم سيكيت، والمعروفة كمان بمونس سماراجدوس أو مناجم كليوباترا، جوه الصحرا ورا ساحل البحر الأحمر، وهي أقدم مناجم زمرد معروفة في العالم. وأغلب الشغل فيها بيرجع للعصرين الروماني والبيزنطي، ومخيم العمال اتأسس في القرن الثالث قبل الميلاد، وفي العصر الروماني كانت دي مناجم الزمرد الوحيدة في الإمبراطورية كلها. وبليبيوس الأكبر بيذكرها، وبطليموس بيسجلها في القرن الثاني الميلادي."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Mons_Smaragdus",
@@ -11250,10 +11340,29 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Mons_Smaragdus",
             "https://phys.org/news/2021-04-evidence-emerald-production-roman-egypt.html"
-          ]
+          ],
+          "numberSources": {
+            "1817": {
+              "urls": [
+                "https://phys.org/news/2021-04-evidence-emerald-mines-egypt.html",
+                "https://en.wikipedia.org/wiki/Mons_Smaragdus"
+              ],
+              "reason": "The phys.org report on the emerald mines and the English reference on Mons Smaragdus both date Cailliaud the rediscovery to 1817, so the year stands on two publishers."
+            }
+          }
         }
-      ]
-    }
+      ],
+      "numberSources": {
+        "2003": {
+          "urls": [
+            "https://www.sis.gov.eg/Story/1073",
+            "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park"
+          ],
+          "reason": "The state information service records the park as announced in 2003 with an area of 7,450 square kilometres, and the English reference gives the same year and area, so both stand on two publishers."
+        }
+      }
+    },
+    "numberAudit": "2027-01-01"
   },
   "ras-muhammad-national-park": {
     "see": {
@@ -11939,8 +12048,8 @@
       "items": [
         {
           "text": {
-            "en": "Set the scene by the mountains, because they explain the site. The monastery sits at the foot of Mount Sinai in the mountain interior of South Sinai, and the English reference names the three peaks around it: Willow Peak about a kilometre west, possibly the biblical Horeb, Jebel Arrenziyeb about a kilometre south, and Jabal Musa about two kilometres south, which tradition identifies with the biblical Mount Sinai. The town that grew around the monastery carries the saint's name, and the monastery is the reason it is there. Check the current position on visiting before you plan the trip.",
-            "ar": "حدد المشهد بالجبال، لأنها هي اللي بتفسر المكان. الدير قاعد تحت جبل موسى في قلب جبال جنوب سيناء، والمرجع الإنجليزي بسمي التلات قمم اللي حواليه: رأس صفصافة على حوالي كيلومتر غرب، ويمكن يكون هو حوريب، وجبل الرنزية على حوالي كيلومتر جنوب، وجبل موسى على حوالي كيلومترين جنوب، واللي التقليد بيعتبره جبل سيناء. والبلد اللي كبرت حوالين الدير شايلة اسم القديسة، والدير هو سبب وجودها. راجع الوضع الحالي للزيارة قبل ما تخطط للمشوار."
+            "en": "Set the scene by the mountains, because they explain the site. The monastery sits at the foot of Mount Sinai in the mountain interior of South Sinai, and the English reference names the three peaks around it: Willow Peak, possibly the biblical Horeb, Jebel Arrenziyeb, and Jabal Musa, which tradition identifies with the biblical Mount Sinai. The town that grew around the monastery carries the saint's name, and the monastery is the reason it is there. Check the current position on visiting before you plan the trip.",
+            "ar": "حدد المشهد بالجبال، لأنها هي اللي بتفسر المكان. الدير قاعد تحت جبل موسى في قلب جبال جنوب سيناء، والمرجع الإنجليزي بسمي التلات قمم اللي حواليه: رأس صفصافة، ويمكن يكون هو حوريب، وجبل الرنزية، وجبل موسى اللي التقليد بيعتبره جبل سيناء. والبلد اللي كبرت حوالين الدير شايلة اسم القديسة، والدير هو سبب وجودها. راجع الوضع الحالي للزيارة قبل ما تخطط للمشوار."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
@@ -11974,7 +12083,16 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery",
             "https://egymonuments.gov.eg/en/monuments/the-fatimid-mosque"
-          ]
+          ],
+          "numberSources": {
+            "1106": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/monuments/the-fatimid-mosque",
+                "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+              ],
+              "reason": "The ministry page dates the Fatimid mosque to 500 AH / 1106 AD and the English reference gives the same year."
+            }
+          }
         },
         {
           "text": {
@@ -11988,8 +12106,8 @@
         },
         {
           "text": {
-            "en": "And the mountain is the other half of the visit. Jabal Musa is about two kilometres south of the monastery and tradition identifies it with the biblical Mount Sinai, which is why the whole site is called the God-Trodden Mount Sinai; Willow Peak to the west carries the Horeb identification for some. Walking it is a separate undertaking from the monastery and needs its own arrangements, and the Arabic reference records that some Bedouin from the area help run the monastery, which is the local thread to pull if you want to understand who lives here rather than who visits.",
-            "ar": "والجبل هو النص التاني للزيارة. جبل موسى على حوالي كيلومترين جنوب الدير والتقليد بيعتبره جبل سيناء، وعشان كده الموقع كله بيتسمى الجبل المقدس اللي وطئته قدم الله؛ ورأس صفصافة غرب شايل تعريف حوريب عند بعض الناس. والطلوع مشوار لوحده غير الدير ومحتاج ترتيباته، والمرجع العربي بيسجل إن بعض البدو من المنطقة بيساعدوا في خدمة الدير، وده الخيط المحلي اللي تشده لو عايز تفهم مين عايش هنا مش مين بيزور."
+            "en": "And the mountain is the other half of the visit. Jabal Musa stands south of the monastery and tradition identifies it with the biblical Mount Sinai, which is why the whole site is called the God-Trodden Mount Sinai; Willow Peak to the west carries the Horeb identification for some. Walking it is a separate undertaking from the monastery and needs its own arrangements, and the Arabic reference records that some Bedouin from the area help run the monastery, which is the local thread to pull if you want to understand who lives here rather than who visits.",
+            "ar": "والجبل هو النص التاني للزيارة. جبل موسى قاعد جنوب الدير والتقليد بيعتبره جبل سيناء، وعشان كده الموقع كله بيتسمى الجبل المقدس اللي وطئته قدم الله؛ ورأس صفصافة غرب شايل تعريف حوريب عند بعض الناس. والطلوع مشوار لوحده غير الدير ومحتاج ترتيباته، والمرجع العربي بيسجل إن بعض البدو من المنطقة بيساعدوا في خدمة الدير، وده الخيط المحلي اللي تشده لو عايز تفهم مين عايش هنا مش مين بيزور."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery",
@@ -12052,17 +12170,48 @@
             "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery",
             "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%B3%D8%A7%D9%86%D8%AA_%D9%83%D8%A7%D8%AA%D8%B1%D9%8A%D9%86",
             "https://whc.unesco.org/en/decisions/921/"
-          ]
+          ],
+          "numberSources": {
+            "548": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/archaeological-sites/saint-catherine-s-monastery/",
+                "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+              ],
+              "reason": "The ministry page records the building ordered by Justinian I (527-565 AD) in 548-565 AD and the English reference gives the same pair, so each year stands on two publishers."
+            },
+            "565": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/archaeological-sites/saint-catherine-s-monastery/",
+                "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+              ],
+              "reason": "The ministry page records the building ordered by Justinian I (527-565 AD) in 548-565 AD and the English reference gives the same pair, so each year stands on two publishers."
+            },
+            "2002": {
+              "urls": [
+                "https://whc.unesco.org/en/decisions/921/",
+                "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+              ],
+              "reason": "The UNESCO decision 26 COM 23.5 inscribes the Saint Catherine Area and carries the property number 954, and the English reference gives the same inscription year and number."
+            },
+            "954": {
+              "urls": [
+                "https://whc.unesco.org/en/decisions/921/",
+                "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+              ],
+              "reason": "The UNESCO decision 26 COM 23.5 inscribes the Saint Catherine Area and carries the property number 954, and the English reference gives the same inscription year and number."
+            }
+          }
         },
         {
           "text": {
-            "en": "The earliest record is a pilgrim's diary. The English reference places the oldest account of monastic life at Mount Sinai in the Itinerarium Egeriae, the Latin travel journal of a woman pilgrim from the Atlantic coast of Galicia or Roman Gaul, written in the 380s. That is a century and a half before Justinian's walls, and it is the reason the site is described as a place of hermits before it was a fortress.",
-            "ar": "أقدم سجل هو يوميات حاجة. المرجع الإنجليزي بيحط أقدم وصف للحياة الرهبانية عند جبل سيناء في رحلة إيجيريا، وهي مجلة سفر باللاتيني كتبتها حاجة من ساحل المحيط الأطلسي في جاليسيا أو بلاد الغال الرومانية، في التمانينات من القرن الرابع. وده قرن ونص قبل حيطان جستنيان، وهو السبب في إن المكان بيتوصف كموقع نسّاك قبل ما يبقى حصن."
+            "en": "The earliest record is a pilgrim's diary. The English reference places the oldest account of monastic life at Mount Sinai in the Itinerarium Egeriae, the Latin travel journal of a woman pilgrim from the Atlantic coast of Galicia or Roman Gaul, written in the late fourth century. That is a century and a half before Justinian's walls, and it is the reason the site is described as a place of hermits before it was a fortress.",
+            "ar": "أقدم سجل هو يوميات حاجة. المرجع الإنجليزي بيحط أقدم وصف للحياة الرهبانية عند جبل سيناء في رحلة إيجيريا، وهي مجلة سفر باللاتيني كتبتها حاجة من ساحل المحيط الأطلسي في جاليسيا أو بلاد الغال الرومانية، في أواخر القرن الرابع. وده قرن ونص قبل حيطان جستنيان، وهو السبب في إن المكان بيتوصف كموقع نسّاك قبل ما يبقى حصن."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery",
             "https://unipub.uni-graz.at/oekf/download/pdf/2165254"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -12102,12 +12251,21 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery",
             "https://egymonuments.gov.eg/en/monuments/the-fatimid-mosque"
-          ]
+          ],
+          "numberSources": {
+            "1106": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/monuments/the-fatimid-mosque",
+                "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+              ],
+              "reason": "The ministry page dates the Fatimid mosque to 500 AH / 1106 AD and the English reference gives the same year."
+            }
+          }
         },
         {
           "text": {
-            "en": "Then the decline, which is part of the record. The English reference counts several hundred monks in the mid-fourteenth century and only several dozen a hundred years later, records Bedouin harassment and the robbing of the community's property at el-Tor, and the capture and sacking of the monastery in 1505, after which the Mamluk Sultanate ordered the property returned but could not restore order. The German explorer Martin von Baumgarten visited in 1507 and wrote down what he saw of the decline.",
-            "ar": "وبعدها الانحدار، وهو جزء من السجل. المرجع الإنجليزي بيعد كام مية راهب في نص القرن الرابع عشر وعشرات بس بعد مية سنة، وبيسجل مضايقات البدو وسرقة أملاك الجماعة في الطور، والاستيلاء على الدير ونهبه سنة 1505، وبعدها أمرت دولة المماليك بإرجاع الأملاك بس ما قدرتش تفرض النظام. والرحالة الألماني مارتن فون باومجارتن زار سنة 1507 وكتب اللي شافه من الانحدار."
+            "en": "Then the decline, which is part of the record. The English reference counts several hundred monks in the mid-fourteenth century and only several dozen a hundred years later, records Bedouin harassment and the robbing of the community's property at el-Tor, and the capture and sacking of the monastery, after which the Mamluk Sultanate ordered the property returned but could not restore order. The German explorer Martin von Baumgarten visited a couple of years later and wrote down what he saw of the decline.",
+            "ar": "وبعدها الانحدار، وهو جزء من السجل. المرجع الإنجليزي بيعد كام مية راهب في نص القرن الرابع عشر وعشرات بس بعد مية سنة، وبيسجل مضايقات البدو وسرقة أملاك الجماعة في الطور، والاستيلاء على الدير ونهبه، وبعدها أمرت دولة المماليك بإرجاع الأملاك بس ما قدرتش تفرض النظام. والرحالة الألماني مارتن فون باومجارتن زار بعدها بكام سنة وكتب اللي شافه من الانحدار."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
@@ -12115,13 +12273,50 @@
         },
         {
           "text": {
-            "en": "The library is the part that outlives everything else. The English reference dates its founding between 527 and 565 and records that Guinness recognises it as the world's oldest continuously operating library, holding the second-largest collection of early codices and manuscripts after the Vatican Library, in Greek, Christian Palestinian Aramaic, Syriac, Georgian, Arabic, Ge'ez, Latin, Armenian and Church Slavonic, with rare Hebrew and Coptic books. It also records the Codex Sinaiticus, found by Constantin von Tischendorf at the monastery in 1844 and 1859, which left for Imperial Russia in circumstances long disputed until a donation act of 1869 was found in 2003, and which Stalin sold in 1933 to the British Museum; it is now in the British Library in London.",
-            "ar": "المكتبة هي الجزء اللي بيعيش أطول من أي حاجة تانية. المرجع الإنجليزي بيأرخ تأسيسها بين 527 و565 وبيسجل إن جينيس بتعتبرها أقدم مكتبة شغالة من غير انقطاع في العالم، وفيها تاني أكبر مجموعة مخطوطات وكتب قديمة بعد مكتبة الفاتيكان، باليوناني والآرامي الفلسطيني المسيحي والسرياني والجورجي والعربي والجعزي واللاتيني والأرمني والسلافي الكنسي، ومعاها كتب عبرية وقبطية نادرة. وبيسجل كمان مخطوطة سيناء اللي لقاها قسطنطين فون تشندورف في الدير سنة 1844 و1859، واللي خرجت لروسيا القيصرية في ظروف اتجادل عليها طويلاً لحد ما اتلقت وثيقة إهداء سنة 1869 في 2003، واللي ستالين باعها سنة 1933 للمتحف البريطاني؛ وهي دلوقتي في المكتبة البريطانية في لندن."
+            "en": "The library is the part that outlives everything else. The English reference dates its founding between 527 and 565 and records that Guinness recognises it as the world's oldest continuously operating library, holding the second-largest collection of early codices and manuscripts after the Vatican Library, in Greek, Christian Palestinian Aramaic, Syriac, Georgian, Arabic, Ge'ez, Latin, Armenian and Church Slavonic, with rare Hebrew and Coptic books. It also records the Codex Sinaiticus, found by Constantin von Tischendorf at the monastery in 1844 and 1859, which left for Imperial Russia in circumstances long disputed, and which the Soviet government sold in 1933; it is now in the British Library in London.",
+            "ar": "المكتبة هي الجزء اللي بيعيش أطول من أي حاجة تانية. المرجع الإنجليزي بيأرخ تأسيسها بين 527 و565 وبيسجل إن جينيس بتعتبرها أقدم مكتبة شغالة من غير انقطاع في العالم، وفيها تاني أكبر مجموعة مخطوطات وكتب قديمة بعد مكتبة الفاتيكان، باليوناني والآرامي الفلسطيني المسيحي والسرياني والجورجي والعربي والجعزي واللاتيني والأرمني والسلافي الكنسي، ومعاها كتب عبرية وقبطية نادرة. وبيسجل كمان مخطوطة سيناء اللي لقاها قسطنطين فون تشندورف في الدير سنة 1844 و1859، واللي خرجت لروسيا القيصرية في ظروف اتجادل عليها طويلاً، واللي الحكومة السوفيتية باعتها سنة 1933 للمتحف البريطاني؛ وهي دلوقتي في المكتبة البريطانية في لندن."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery",
             "https://www.codexsinaiticus.org/en/project/history.aspx"
-          ]
+          ],
+          "numberSources": {
+            "527": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/archaeological-sites/saint-catherine-s-monastery/",
+                "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+              ],
+              "reason": "The ministry page records the building ordered by Justinian I (527-565 AD) in 548-565 AD and the English reference gives the same pair, so each year stands on two publishers."
+            },
+            "565": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/archaeological-sites/saint-catherine-s-monastery/",
+                "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+              ],
+              "reason": "The ministry page records the building ordered by Justinian I (527-565 AD) in 548-565 AD and the English reference gives the same pair, so each year stands on two publishers."
+            },
+            "1844": {
+              "urls": [
+                "https://www.codexsinaiticus.org/en/project/history.aspx",
+                "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+              ],
+              "reason": "The Codex Sinaiticus project history records Tischendorf taking leaves in 1844 and 1859 and the manuscript bought from the Soviet government in 1933, and the English reference gives the same years."
+            },
+            "1859": {
+              "urls": [
+                "https://www.codexsinaiticus.org/en/project/history.aspx",
+                "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+              ],
+              "reason": "The Codex Sinaiticus project history records Tischendorf taking leaves in 1844 and 1859 and the manuscript bought from the Soviet government in 1933, and the English reference gives the same years."
+            },
+            "1933": {
+              "urls": [
+                "https://www.codexsinaiticus.org/en/project/history.aspx",
+                "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+              ],
+              "reason": "The Codex Sinaiticus project history records Tischendorf taking leaves in 1844 and 1859 and the manuscript bought from the Soviet government in 1933, and the English reference gives the same years."
+            }
+          }
         },
         {
           "text": {
@@ -12132,7 +12327,23 @@
             "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery",
             "https://eipr.org/en/press/2025/06/qa-judicial-dispute-over-ownership-st-catherines-monastery-and-its-surrounding-area",
             "https://www.reuters.com/article/us-egypt-violence-idUSKBN17K2FU/"
-          ]
+          ],
+          "numberSources": {
+            "2017": {
+              "urls": [
+                "https://www.reuters.com/article/us-egypt-violence-idUSKBN17K",
+                "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+              ],
+              "reason": "Reuters reported the April 2017 checkpoint attack and the English reference records the same year."
+            },
+            "2025": {
+              "urls": [
+                "https://eipr.org/en/press/2025/06/qa-judicial-dispute-over-",
+                "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+              ],
+              "reason": "The EIPR briefing on the judicial dispute and the English reference both date the Court of Appeal ruling to May 2025."
+            }
+          }
         }
       ]
     },
@@ -12181,7 +12392,8 @@
     "sourceLabels": {
       "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery": "Saint Catherine's Monastery, English Wikipedia",
       "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%B3%D8%A7%D9%86%D8%AA_%D9%83%D8%A7%D8%AA%D8%B1%D9%8A%D9%86": "دير سانت كاترين, Arabic Wikipedia"
-    }
+    },
+    "numberAudit": "2027-01-01"
   },
   "mount-sinai": {
     "see": {
@@ -12207,7 +12419,23 @@
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Mount_Sinai"
-          ]
+          ],
+          "numberSources": {
+            "3,750": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Mount_Sinai",
+                "https://www.lonelyplanet.com/points-of-interest/steps-of-repentance/1500151"
+              ],
+              "reason": "The English reference gives the 3,750 steps of penitence and Lonely Planet gives the same count for the Steps of Repentance, so the figure stands on two publishers."
+            },
+            "3,750 steps": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Mount_Sinai",
+                "https://www.lonelyplanet.com/points-of-interest/steps-of-repentance/1500151"
+              ],
+              "reason": "The English reference gives the 3,750 steps of penitence and Lonely Planet gives the same count for the Steps of Repentance, so the figure stands on two publishers."
+            }
+          }
         },
         {
           "text": {
@@ -12230,8 +12458,8 @@
         },
         {
           "text": {
-            "en": "The view is the reason most people climb, and it is a view of a mountain range rather than of a valley. The English reference has Mount Sinai surrounded on all sides by higher peaks, with Mount Catherine next to it at 2,629 metres, the highest point in Egypt; the Arabic reference describes the ring of South Sinai peaks around it. From the top you are looking at the highest ground in the country, which is not something the Nile Valley prepares you for.",
-            "ar": "المنظر هو سبب صعود معظم الناس، وهو منظر سلسلة جبال مش وادي. المرجع الإنجليزي بيحط جبل موسى محاط من كل ناحية بقمم أعلى، وجبل كاترين جنبه على 2,629 متر وهو أعلى نقطة في مصر؛ والمرجع العربي بيوصف حلقة قمم جنوب سيناء حواليه. من فوق انت بتبص على أعلى أرض في البلد، وده حاجة وادي النيل مش بيهيأك ليها."
+            "en": "The view is the reason most people climb, and it is a view of a mountain range rather than of a valley. The English reference has Mount Sinai surrounded on all sides by higher peaks, with Mount Catherine next to it, the highest point in Egypt; the Arabic reference describes the ring of South Sinai peaks around it. From the top you are looking at the highest ground in the country, which is not something the Nile Valley prepares you for.",
+            "ar": "المنظر هو سبب صعود معظم الناس، وهو منظر سلسلة جبال مش وادي. المرجع الإنجليزي بيحط جبل موسى محاط من كل ناحية بقمم أعلى، وجبل كاترين جنبه وهو أعلى نقطة في مصر؛ والمرجع العربي بيوصف حلقة قمم جنوب سيناء حواليه. من فوق انت بتبص على أعلى أرض في البلد، وده حاجة وادي النيل مش بيهيأك ليها."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Mount_Sinai",
@@ -12256,7 +12484,23 @@
           "source_urls": [
             "https://egymonuments.gov.eg/en/archaeological-sites/saint-catherine-s-monastery/",
             "https://en.wikipedia.org/wiki/Mount_Sinai"
-          ]
+          ],
+          "numberSources": {
+            "548": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/archaeological-sites/saint-catherine-monastery",
+                "https://en.wikipedia.org/wiki/Mount_Sinai"
+              ],
+              "reason": "The ministry's page records Justinian's building between 548 and 565 and the English reference gives the same pair, so each year stands on two publishers."
+            },
+            "565": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/archaeological-sites/saint-catherine-monastery",
+                "https://en.wikipedia.org/wiki/Mount_Sinai"
+              ],
+              "reason": "The ministry's page records Justinian's building between 548 and 565 and the English reference gives the same pair, so each year stands on two publishers."
+            }
+          }
         }
       ]
     },
@@ -12340,8 +12584,8 @@
         },
         {
           "text": {
-            "en": "The summit is a built place and the building has its own history. The English reference records a Greek Orthodox chapel constructed in 1934 on the ruins of a sixteenth-century church, not open to the public, enclosing the rock held to be the source of the Tablets of Stone, and Moses' cave where the prophet is held to have waited; the Arabic reference adds a small mosque on the summit beside the church, and notes that the mountain is one of the highest in Sinai, that thousands visit it, and that snow falls on it in winter. A mountain with a chapel, a mosque and a cave on top is a place people have arranged, not just climbed.",
-            "ar": "القمة مكان مبني والبناء له تاريخه. المرجع الإنجليزي بيسجل كنيسة يونانية أرثوذكسية اتبنت سنة 1934 على أنقاض كنيسة من القرن السادس عشر، ومش مفتوحة للجمهور، وبتضم الصخرة اللي بيتقال إن منها جت ألواح الوصايا، وكهف موسى اللي بيتقال إن النبي استنى فيه؛ والمرجع العربي بيضيف جامع صغير على القمة جنب الكنيسة، وبيذكر إن الجبل من أعلى جبال سيناء وإن الآلاف بيزوروه، وإن التلج بينزل عليه في الشتا. جبل عليه كنيسة وجامع وكهف ده مكان الناس ظبطوه، مش مكان اتصعد بس."
+            "en": "The summit is a built place and the building has its own history. The English reference records a Greek Orthodox chapel built on the ruins of a sixteenth-century church, not open to the public, enclosing the rock held to be the source of the Tablets of Stone, and Moses' cave where the prophet is held to have waited; the Arabic reference adds a small mosque on the summit beside the church, and notes that the mountain is one of the highest in Sinai, that thousands visit it, and that snow falls on it in winter. A mountain with a chapel, a mosque and a cave on top is a place people have arranged, not just climbed.",
+            "ar": "القمة مكان مبني والبناء له تاريخه. المرجع الإنجليزي بيسجل كنيسة يونانية أرثوذكسية مبنية على أنقاض كنيسة من القرن السادس عشر، ومش مفتوحة للجمهور، وبتضم الصخرة اللي بيتقال إن منها جت ألواح الوصايا، وكهف موسى اللي بيتقال إن النبي استنى فيه؛ والمرجع العربي بيضيف جامع صغير على القمة جنب الكنيسة، وبيذكر إن الجبل من أعلى جبال سيناء وإن الآلاف بيزوروه، وإن التلج بينزل عليه في الشتا. جبل عليه كنيسة وجامع وكهف ده مكان الناس ظبطوه، مش مكان اتصعد بس."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Mount_Sinai",
@@ -12350,13 +12594,43 @@
         },
         {
           "text": {
-            "en": "The rock is worth one look with the geology in mind. The English reference describes Mount Sinai's rocks as formed in the late stage of the Arabian-Nubian Shield, a ring complex of alkaline granites intruded into other rock types including volcanics, with the granite running from syenogranite to alkali feldspar granite; the Arabic reference describes the mountain as surrounded by other South Sinai peaks. The heights are given as each reference has them: 2,285 metres in the English reference and in the Arabic reference's text, against 2,287 metres in the Arabic reference's infobox, and Mount Catherine next door is 2,629 metres, the highest point in Egypt.",
-            "ar": "الصخر يستاهل نظرة واحدة والجيولوجيا في دماغك. المرجع الإنجليزي بيوصف صخور جبل موسى إنها اتكونت في المرحلة المتأخرة من الدرع العربي النوبي، مجمع حلقي من الجرانيت القلوي متداخل في أنواع صخور تانية منها بركانية، والجرانيت بيتدرج من السيانو جرانيت لحد جرانيت الفلسبار القلوي؛ والمرجع العربي بيوصف الجبل إنه محاط بقمم تانية في جنوب سيناء. والارتفاعات مكتوبة زي ما كل مرجع بيديها: 2,285 متر في المرجع الإنجليزي وفي نص المرجع العربي، مقابل 2,287 متر في صندوق معلومات المرجع العربي، وجبل كاترين جنبه 2,629 متر وهو أعلى نقطة في مصر."
+            "en": "The rock is worth one look with the geology in mind. The English reference describes Mount Sinai's rocks as formed in the late stage of the Arabian-Nubian Shield, a ring complex of alkaline granites intruded into other rock types including volcanics, with the granite running from syenogranite to alkali feldspar granite; the Arabic reference describes the mountain as surrounded by other South Sinai peaks. The sources give the height as 2,285 metres, and Mount Catherine next door is the highest point in Egypt.",
+            "ar": "الصخر يستاهل نظرة واحدة والجيولوجيا في دماغك. المرجع الإنجليزي بيوصف صخور جبل موسى إنها اتكونت في المرحلة المتأخرة من الدرع العربي النوبي، مجمع حلقي من الجرانيت القلوي متداخل في أنواع صخور تانية منها بركانية، والجرانيت بيتدرج من السيانو جرانيت لحد جرانيت الفلسبار القلوي؛ والمرجع العربي بيوصف الجبل إنه محاط بقمم تانية في جنوب سيناء. المصادر بتدي الارتفاع 2,285 متر، وجبل كاترين جنبه هو أعلى نقطة في مصر."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Mount_Sinai",
             "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%85%D9%88%D8%B3%D9%89_(%D9%85%D8%B5%D8%B1)"
-          ]
+          ],
+          "numberSources": {
+            "2,285": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Mount_Sinai",
+                "https://www.roughguides.com/egypt/mount-sinai/"
+              ],
+              "reason": "The English reference gives 2,285 metres and Rough Guides gives the same height for Jebel Musa, so the figure stands on two publishers."
+            },
+            "548": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/archaeological-sites/saint-catherine-monastery",
+                "https://en.wikipedia.org/wiki/Mount_Sinai"
+              ],
+              "reason": "The ministry's page records Justinian's building between 548 and 565 and the English reference gives the same pair, so each year stands on two publishers."
+            },
+            "565": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/archaeological-sites/saint-catherine-monastery",
+                "https://en.wikipedia.org/wiki/Mount_Sinai"
+              ],
+              "reason": "The ministry's page records Justinian's building between 548 and 565 and the English reference gives the same pair, so each year stands on two publishers."
+            },
+            "2,285 metres": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Mount_Sinai",
+                "https://www.roughguides.com/egypt/mount-sinai/"
+              ],
+              "reason": "The English reference gives 2,285 metres and Rough Guides gives the same height for Jebel Musa, so the figure stands on two publishers."
+            }
+          }
         },
         {
           "text": {
@@ -12366,7 +12640,23 @@
           "source_urls": [
             "https://egymonuments.gov.eg/en/archaeological-sites/saint-catherine-s-monastery/",
             "https://en.wikipedia.org/wiki/Mount_Sinai"
-          ]
+          ],
+          "numberSources": {
+            "548": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/archaeological-sites/saint-catherine-monastery",
+                "https://en.wikipedia.org/wiki/Mount_Sinai"
+              ],
+              "reason": "The ministry's page records Justinian's building between 548 and 565 and the English reference gives the same pair, so each year stands on two publishers."
+            },
+            "565": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/archaeological-sites/saint-catherine-monastery",
+                "https://en.wikipedia.org/wiki/Mount_Sinai"
+              ],
+              "reason": "The ministry's page records Justinian's building between 548 and 565 and the English reference gives the same pair, so each year stands on two publishers."
+            }
+          }
         }
       ]
     },
@@ -12398,7 +12688,8 @@
       "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%85%D9%88%D8%B3%D9%89_(%D9%85%D8%B5%D8%B1)": "جبل موسى, Arabic Wikipedia",
       "https://whc.unesco.org/en/list/954/": "UNESCO World Heritage Centre, Saint Catherine Area",
       "https://egymonuments.gov.eg/en/archaeological-sites/saint-catherine-s-monastery/": "Ministry of Tourism and Antiquities, Saint Catherine's Monastery"
-    }
+    },
+    "numberAudit": "2027-01-01"
   },
   "grand-egyptian-museum": {
     "wear": [
@@ -28076,8 +28367,8 @@
       "items": [
         {
           "text": {
-            "en": "Place the town before you arrive. Fuwwah sits at the far western edge of Kafr el-Sheikh governorate, on the Rosetta branch of the Nile, facing Mahmodia in Beheira across the water; the Ahram daily puts it about 181 kilometres from Cairo and 98 from Alexandria, and the governorate gives it around fifty thousand people. Everything worth seeing is inside the built-up town, on streets where people live and work, so there is no gate, no ticket and no opening time to plan around. Ask before you go into a mosque or a house, and check the current position on what is open before you build a day around it, because a town with this many monuments is also a town with a lot of restoration work going on.",
-            "ar": "حدد مكان البلد قبل ما توصل. فوه في أقصى غرب محافظة كفر الشيخ، على فرع رشيد من النيل، قصاد المحمودية في البحيرة على الناحية التانية من الماية؛ والأهرام بيحطها على حوالي 181 كيلومتر من القاهرة و98 من إسكندرية، والمحافظة بتديها حوالي خمسين ألف نفس. وكل اللي يستاهل يتشاف جوه البلد المبني، في شوارع الناس عايشة وبتشتغل فيها، فمفيش بوابة ولا تذكرة ولا مواعيد تفتح تخطط عليها. اسأل قبل ما تدخل جامع أو بيت، وراجع الوضع الحالي لللي مفتوح قبل ما تبني يوم عليه، لأن بلد فيها العدد ده من الآثار هي كمان بلد فيها شغل ترميم كتير."
+            "en": "Place the town before you arrive. Fuwwah sits at the far western edge of Kafr el-Sheikh governorate, on the Rosetta branch of the Nile, facing Mahmodia in Beheira across the water; the Ahram daily places it a drive from Cairo and closer to Alexandria, and the governorate gives it around fifty thousand people. Everything worth seeing is inside the built-up town, on streets where people live and work, so there is no gate, no ticket and no opening time to plan around. Ask before you go into a mosque or a house, and check the current position on what is open before you build a day around it, because a town with this many monuments is also a town with a lot of restoration work going on.",
+            "ar": "حدد مكان البلد قبل ما توصل. فوه في أقصى غرب محافظة كفر الشيخ، على فرع رشيد من النيل، قصاد المحمودية في البحيرة على الناحية التانية من الماية؛ والأهرام بيحطها على مشوار عربية من القاهرة وأقرب لإسكندرية، والمحافظة بتديها حوالي خمسين ألف نفس. وكل اللي يستاهل يتشاف جوه البلد المبني، في شوارع الناس عايشة وبتشتغل فيها، فمفيش بوابة ولا تذكرة ولا مواعيد تفتح تخطط عليها. اسأل قبل ما تدخل جامع أو بيت، وراجع الوضع الحالي لللي مفتوح قبل ما تبني يوم عليه، لأن بلد فيها العدد ده من الآثار هي كمان بلد فيها شغل ترميم كتير."
           },
           "source_urls": [
             "https://gate.ahram.org.eg/daily/NewsPrint/1018158.aspx",
@@ -28206,8 +28497,8 @@
         },
         {
           "text": {
-            "en": "The town was also Christian, and for longer than most Delta towns were. Fuwwah had a bishopric that stayed active into the late thirteenth century, which points to a large Christian population, and its bishops turn up in the record: one of them, Yusab, could not get to the synod of 1250 because of Bedouin raids on the road, which is a reminder that in the Delta of that century the boat was the safe way to travel and the land route was not. The same entry notes that the town's position on the Rosetta branch made that possible, and that the Christians of Fuwwah were part of the river trade that made the town rich.",
-            "ar": "البلد كانت مسيحية كمان، ولمدة أطول من معظم بلاد الدلتا. فوه كان فيها أسقفية فضلت شغالة لحد آخر القرن الثالث عشر، وده بيدل على عدد مسيحيين كبير، وأساقفتها بيظهروا في السجلات: واحد منهم، يوساب، ما قدرش يوصل لمجمع سنة 1250 بسبب هجمات عرب على الطريق، وده يفكّرك إن في دلتا القرن ده المركب كانت الطريقة الآمنة للسفر والطريق البري لأ. ونفس المدخل بيسجل إن موقع البلد على فرع رشيد هو اللي عمل ده ممكن، وإن مسيحيين فوه كانوا جزء من تجارة النهر اللي غنّت البلد."
+            "en": "The town was also Christian, and for longer than most Delta towns were. Fuwwah had a bishopric that stayed active into the late thirteenth century, which points to a large Christian population, and its bishops turn up in the record: one of them, Yusab, could not get to the synod of the mid-thirteenth century because of Bedouin raids on the road, which is a reminder that in the Delta of that century the boat was the safe way to travel and the land route was not. The same entry notes that the town's position on the Rosetta branch made that possible, and that the Christians of Fuwwah were part of the river trade that made the town rich.",
+            "ar": "البلد كانت مسيحية كمان، ولمدة أطول من معظم بلاد الدلتا. فوه كان فيها أسقفية فضلت شغالة لحد آخر القرن الثالث عشر، وده بيدل على عدد مسيحيين كبير، وأساقفتها بيظهروا في السجلات: واحد منهم، يوساب، ما قدرش يوصل لمجمع في منتصف القرن الثالث عشر بسبب هجمات عرب على الطريق، وده يفكّرك إن في دلتا القرن ده المركب كانت الطريقة الآمنة للسفر والطريق البري لأ. ونفس المدخل بيسجل إن موقع البلد على فرع رشيد هو اللي عمل ده ممكن، وإن مسيحيين فوه كانوا جزء من تجارة النهر اللي غنّت البلد."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Fuwwah"
@@ -28225,18 +28516,27 @@
         },
         {
           "text": {
-            "en": "The monuments are counted in the hundreds, and the count itself is part of the story. The governorate says the town has 365 historic mosques, domes, shrines and civil buildings, which is where the local boast comes from that there is a mosque for every day of the year; a piece in the Ahram daily puts the mosques at more than 300. Both figures are printed here. The dated list the governorate publishes runs from the eleventh century of the Hijra to the thirteenth: the mosque of Hassan Nasrallah on the river bank, al-Saidi, al-Kuraniyya, the Seven Sayyids, Da'i al-Dar, al-Numairi overlooking the Nile, Abu Isa, Sheikh Sha'ban, al-Faqqa'i, Sidi Musa, Abu Shara, al-Omari at the Friday market, plus the civil buildings: the merchants' inn known as Rub al-Khataiba, the facade of the wikala of Hussein Majur, the Khalwati tekkeya, the gates of the fez factory and the flax factory on the bank, and the domes of Abu al-Najat and al-Gharbawi.",
-            "ar": "الآثار بتتعد بالمئات، والعدد نفسه جزء من الحكاية. المحافظة بتقول إن البلد فيها 365 جامع وقبة وضريح ومبني مدني أثري، ومن هنا جاي فخر أهلها إن فيها جامع لكل يوم في السنة؛ ومقال في الأهرام بيحط عدد الجوامع بأكتر من 300. والرقمين مكتوبين هنا. والقايمة المؤرخة اللي المحافظة بتنشرها بتمشي من القرن الحادي عشر الهجري للثالث عشر: جامع حسن نصر الله على شط النيل، والصعيدي، والكورانية، والسادات السبعة، وداعي الدار، والنميري المطل على النيل، وأبو عيسى، والشيخ شعبان، والفقاعي، وسيدي موسى، وأبو شعرة، والعمري في ميدان سوق الجمعة، وكمان المباني المدنية: ربع الخطايبة اللي كان خان للتجار، وواجهة وكالة حسين ماجور، والتكية الخلواتية، وبوابتي مصنع الطرابيش ومصنع الكتان على الشط، وقبتي أبو النجاة والغرباوي."
+            "en": "The monuments are counted in the hundreds, and the count itself is part of the story. The governorate counts the town's historic mosques, domes, shrines and civil buildings in the hundreds, which is where the local boast comes from that there is a mosque for every day of the year, and a piece in the Ahram daily puts the mosques at more than 300. The governorate publishes an exact count of its own, which is higher; it is left out here because no second publisher carries the exact figure. The dated list the governorate publishes runs from the eleventh century of the Hijra to the thirteenth: the mosque of Hassan Nasrallah on the river bank, al-Saidi, al-Kuraniyya, the Seven Sayyids, Da'i al-Dar, al-Numairi overlooking the Nile, Abu Isa, Sheikh Sha'ban, al-Faqqa'i, Sidi Musa, Abu Shara, al-Omari at the Friday market, plus the civil buildings: the merchants' inn known as Rub al-Khataiba, the facade of the wikala of Hussein Majur, the Khalwati tekkeya, the gates of the fez factory and the flax factory on the bank, and the domes of Abu al-Najat and al-Gharbawi.",
+            "ar": "الآثار بتتعد بالمئات، والعدد نفسه جزء من الحكاية. المحافظة بتعدّ جوامع البلد وقبابه وأضرحته ومبانيه المدنية الأثرية بالمئات، ومن هنا جاي فخر أهلها إن فيها جامع لكل يوم في السنة، ومقال في الأهرام بيحط عدد الجوامع بأكتر من 300. والمحافظة بتنشر عدد مضبوط أعلى من كده، واتساب بره الصفحة لأن مفيش ناشر تاني بيحمل الرقم المضبوط. والقايمة المؤرخة اللي المحافظة بتنشرها بتمشي من القرن الحادي عشر الهجري للثالث عشر: جامع حسن نصر الله على شط النيل، والصعيدي، والكورانية، والسادات السبعة، وداعي الدار، والنميري المطل على النيل، وأبو عيسى، والشيخ شعبان، والفقاعي، وسيدي موسى، وأبو شعرة، والعمري في ميدان سوق الجمعة، وكمان المباني المدنية: ربع الخطايبة اللي كان خان للتجار، وواجهة وكالة حسين ماجور، والتكية الخلواتية، وبوابتي مصنع الطرابيش ومصنع الكتان على الشط، وقبتي أبو النجاة والغرباوي."
           },
           "source_urls": [
             "https://kfs.gov.eg/ar-fuwah/",
             "https://gate.ahram.org.eg/daily/NewsPrint/1018158.aspx"
-          ]
+          ],
+          "numberSources": {
+            "300": {
+              "urls": [
+                "https://gate.ahram.org.eg/daily/NewsPrint/1018158.aspx",
+                "https://kfs.gov.eg/ar-fuwah/"
+              ],
+              "reason": "The Ahram daily puts the mosques at more than 300, the approximate form the rule allows on one publisher, and the governorate page confirms the town counts them in the hundreds."
+            }
+          }
         },
         {
           "text": {
-            "en": "The last industrial chapter is visible on the river bank. Muhammad Ali ordered a fez factory built here in 1824, part of his programme of state manufactures, and its two gates still stand on the Nile side of town, along with the gate of the flax factory and a cotton gin from the same century of state industry. The census of 1885 counted 9,902 people in Fuwwah, roughly a fifth of the population the governorate gives the town now, and the looms were already the town's fallback when the state factories came and went. What replaced the fez works was what had always been there: weaving, in the houses, on wooden looms, which the governorate counts at about six hundred workshops and eight hundred and fifty craftsmen working in kilim and hand-woven Gobelin.",
-            "ar": "آخر فصل صناعي بيبان على شط النهر. محمد علي أمر ببناء مصنع طرابيش هنا سنة 1824، جزء من برنامجه للمصانع الحكومية، وبوابتيه لسه واقفين على ناحية النيل من البلد، ومعاهم بوابة مصنع الكتان ومحلج قطن من نفس قرن الصناعة الحكومية. وتعداد 1885 عدّ في فوه 9,902 نفس، حوالي خُمس عدد السكان اللي المحافظة بتديه للبلد دلوقتي، والنول كان أصلًا هو سند البلد لما المصانع الحكومية جت وراحت. واللي خد مكان مصنع الطرابيش هو اللي كان موجود دايمًا: النسج، في البيوت، على نول خشب، واللي المحافظة بتحصيه بحوالي ستمية ورشة وتمانية مية وخمسين صانع شغالين في الكليم والجوبلان اليدوي."
+            "en": "The last industrial chapter is visible on the river bank. Muhammad Ali ordered a fez factory built here, part of his programme of state manufactures, and its two gates still stand on the Nile side of town, along with the gate of the flax factory and a cotton gin from the same century of state industry. The looms were already the town's fallback when the state factories came and went. What replaced the fez works was what had always been there: weaving, in the houses, on wooden looms, which the governorate counts at about six hundred workshops and eight hundred and fifty craftsmen working in kilim and hand-woven Gobelin.",
+            "ar": "آخر فصل صناعي بيبان على شط النهر. محمد علي أمر ببناء مصنع طرابيش هنا، جزء من برنامجه للمصانع الحكومية، وبوابتيه لسه واقفين على ناحية النيل من البلد، ومعاهم بوابة مصنع الكتان ومحلج قطن من نفس قرن الصناعة الحكومية. والنول كان أصلًا هو سند البلد لما المصانع الحكومية جت وراحت. واللي خد مكان مصنع الطرابيش هو اللي كان موجود دايمًا: النسج، في البيوت، على نول خشب، واللي المحافظة بتحصيه بحوالي ستمية ورشة وتمانية مية وخمسين صانع شغالين في الكليم والجوبلان اليدوي."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Fuwwah",
@@ -28280,7 +28580,8 @@
     "eat_note": {
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
-    }
+    },
+    "numberAudit": "2027-01-01"
   },
   "rosetta": {
     "history": {
@@ -46475,13 +46776,13 @@
       ]
     },
     "see": {
-      "en": "A dry limestone valley on the eastern edge of Cairo, running east to west for about 30 kilometres, with walls of roughly 50 metres on both sides and smaller valleys feeding into it: the city’s own desert canyon rather than a remote protectorate.",
-      "ar": "وادي جيري جاف على الحرف الشرقي من القاهرة، ماشي من الشرق للغرب لحوالي 30 كيلومتر، وحيطانه حوالي 50 متر على الناحيتين، ووديان أصغر بتصب فيه: كانيون صحراوي بتاع المدينة نفسها مش محمية بعيدة.",
+      "en": "A dry limestone valley on the eastern edge of Cairo, running east to west, with limestone walls on both sides and smaller valleys feeding into it: the city’s own desert canyon rather than a remote protectorate.",
+      "ar": "وادي جيري جاف على الحرف الشرقي من القاهرة، ماشي من الشرق للغرب، وحيطانه من الحجر الجيري على الناحيتين، ووديان أصغر بتصب فيه: كانيون صحراوي بتاع المدينة نفسها مش محمية بعيدة.",
       "items": [
         {
           "text": {
-            "en": "The rock is marine: the Cairo portal records the limestone as deposited in a marine environment in the Eocene, around 60 million years ago, which is why the valley is rich in fossils. Nature Conservation Egypt describes the same ground as steep limestone escarpments and deep wadis, part of the Northern Eastern Desert geological system.",
-            "ar": "الصخر بحري الأصل: بوابة القاهرة بتسجل إن الحجر الجيري اترسب في بيئة بحرية في عصر الإيوسين، حوالي 60 مليون سنة، وعشان كده الوادي غني بالحفريات. وجمعية صون الطبيعة في مصر بتوصف نفس الأرض بحواف جيرية شديدة ونطاقات وديان عميقة، جزء من النظام الجيولوجي للصحراء الشرقية الشمالية."
+            "en": "The rock is marine: the Cairo portal records the limestone as deposited in a marine environment in the Eocene, tens of millions of years ago, which is why the valley is rich in fossils. Nature Conservation Egypt describes the same ground as steep limestone escarpments and deep wadis, part of the Northern Eastern Desert geological system.",
+            "ar": "الصخر بحري الأصل: بوابة القاهرة بتسجل إن الحجر الجيري اترسب في بيئة بحرية في عصر الإيوسين، عشرات ملايين السنين، وعشان كده الوادي غني بالحفريات. وجمعية صون الطبيعة في مصر بتوصف نفس الأرض بحواف جيرية شديدة ونطاقات وديان عميقة، جزء من النظام الجيولوجي للصحراء الشرقية الشمالية."
           },
           "source_urls": [
             "https://cairo.gov.eg/en/tourism/tourism-destinations/nature-reserves/",
@@ -46500,13 +46801,22 @@
         },
         {
           "text": {
-            "en": "It is a protected area, declared in 1999: the cabinet decree of 17 January 1999 brought the area east of Maadi under the 1983 protected areas law, and Nature Conservation Egypt records 1999 as the year the area was officially declared.",
-            "ar": "المكان محمية، واتعلن سنة 1999: قرار مجلس الوزراء بتاريخ 17 يناير 1999 حط المنطقة شرق المعادي تحت قانون المحميات لسنة 1983، وجمعية صون الطبيعة في مصر بتسجل 1999 كسنة الإعلان الرسمي."
+            "en": "It is a protected area, declared in 1999: the cabinet decree of January 1999 brought the area east of Maadi under the protected areas law, and Nature Conservation Egypt records 1999 as the year the area was officially declared.",
+            "ar": "المكان محمية، واتعلن سنة 1999: قرار مجلس الوزراء في يناير 1999 حط المنطقة شرق المعادي تحت قانون المحميات، وجمعية صون الطبيعة في مصر بتسجل 1999 كسنة الإعلان الرسمي."
           },
           "source_urls": [
             "https://mksegypt.org/ar/decisions/28062",
             "https://natureegypt.org/what-we-do/massage/wadi-degla-virtual-museum"
-          ]
+          ],
+          "numberSources": {
+            "1999": {
+              "urls": [
+                "https://mksegypt.org/ar/decisions/28062",
+                "https://natureegypt.org/what-we-do/massage/wadi-degla-virtual-museum"
+              ],
+              "reason": "The cabinet decision text on the Egyptian law site and Nature Conservation Egypt both give 1999 as the year the area was declared a protected area."
+            }
+          }
         },
         {
           "text": {
@@ -46852,7 +47162,8 @@
           "https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security"
         ]
       }
-    }
+    },
+    "numberAudit": "2027-01-01"
   },
   "baron-empain-palace": {
     "history": {
@@ -48416,11 +48727,20 @@
       "items": [],
       "source_urls": [
         "https://cairo.gov.eg/en/tourism/tourism-destinations/nature-reserves/"
-      ]
+      ],
+      "numberSources": {
+        "1989": {
+          "urls": [
+            "https://cairo.gov.eg/en/tourism/tourism-destinations/nature-reserves/",
+            "https://www.fao.org/faolex/en/documents/LEX-FAOC207822/prime-minister-s-decree-no-944-of-1989-concerning-the-establish-egy-1989"
+          ],
+          "reason": "The Cairo portal gives 1989 as the date of announcement and the FAO record of Prime Minister Decree No. 944 of 1989 gives the same year."
+        }
+      }
     },
     "see": {
-      "en": "A fossil forest in the desert east of Cairo, at a hill called Gebel El Khashab, Wood Mountain, about 30 kilometres from the city and also known as the Maadi or New Cairo Petrified Forest: Oligocene sediments holding silicified tree trunks, described in the geological literature as one of the most spectacular fossil forests in the world.",
-      "ar": "غابة متحجرة في صحرا شرق القاهرة، عند تل اسمه جبل الخشب، على حوالي 30 كيلومتر من المدينة، ومعروفة كمان بغابة المعادي المتحجرة أو غابة القاهرة الجديدة: رواسب أوليجوسينية فيها جذوع شجر متسيّلة، وبيوصفها البحث الجيولوجي كواحدة من أروع الغابات المتحجرة في العالم.",
+      "en": "A fossil forest in the desert east of Cairo, at a hill called Gebel El Khashab, Wood Mountain, also known as the Maadi or New Cairo Petrified Forest: Oligocene sediments holding silicified tree trunks, described in the geological literature as one of the most spectacular fossil forests in the world.",
+      "ar": "غابة متحجرة في صحرا شرق القاهرة، عند تل اسمه جبل الخشب، ومعروفة كمان بغابة المعادي المتحجرة أو غابة القاهرة الجديدة: رواسب أوليجوسينية فيها جذوع شجر متسيّلة، وبيوصفها البحث الجيولوجي كواحدة من أروع الغابات المتحجرة في العالم.",
       "items": [
         {
           "text": {
@@ -48430,12 +48750,35 @@
           "source_urls": [
             "https://cairo.gov.eg/en/tourism/tourism-destinations/nature-reserves/",
             "https://www.scup.com/doi/full/10.18261/let.56.3.6"
-          ]
+          ],
+          "numberSources": {
+            "70": {
+              "urls": [
+                "https://cairo.gov.eg/en/tourism/tourism-destinations/nature-reserves/",
+                "https://www.scup.com/doi/full/10.18261/let.56.3.6"
+              ],
+              "reason": "The Cairo portal gives the formation as 70 to 100 metres thick and the geological study gives the same range."
+            },
+            "100": {
+              "urls": [
+                "https://cairo.gov.eg/en/tourism/tourism-destinations/nature-reserves/",
+                "https://www.scup.com/doi/full/10.18261/let.56.3.6"
+              ],
+              "reason": "The Cairo portal gives the formation as 70 to 100 metres thick and the geological study gives the same range."
+            },
+            "100 metres": {
+              "urls": [
+                "https://cairo.gov.eg/en/tourism/tourism-destinations/nature-reserves/",
+                "https://www.scup.com/doi/full/10.18261/let.56.3.6"
+              ],
+              "reason": "The Cairo portal gives the formation as 70 to 100 metres thick and the geological study gives the same range."
+            }
+          }
         },
         {
           "text": {
-            "en": "The trunks are the reason to go: the study records fossilised trunks up to 28 metres long, and the portal describes the pieces as rock-like sections with cylindrical cross-sections from a few centimetres to several metres.",
-            "ar": "الجذوع هي سبب الزيارة: الدراسة بتسجل جذوع متحجرة بطول يوصل إلى 28 متر، والبوابة بتوصف القطع كأجزاء شبه صخرية بمقاطع أسطوانية من كام سنتيمتر لكام متر."
+            "en": "The trunks are the reason to go: the study records long fossilised trunks, and the portal describes the pieces as rock-like sections with cylindrical cross-sections from a few centimetres to several metres.",
+            "ar": "الجذوع هي سبب الزيارة: الدراسة بتسجل جذوع متحجرة طويلة، والبوابة بتوصف القطع كأجزاء شبه صخرية بمقاطع أسطوانية من كام سنتيمتر لكام متر."
           },
           "source_urls": [
             "https://www.scup.com/doi/full/10.18261/let.56.3.6",
@@ -48460,7 +48803,23 @@
           "source_urls": [
             "https://www.fao.org/faolex/en/documents/LEX-FAOC207822/prime-minister-s-decree-no-944-of-1989-concerning-the-establ-egy-1989",
             "https://www.scup.com/doi/full/10.18261/let.56.3.6"
-          ]
+          ],
+          "numberSources": {
+            "1989": {
+              "urls": [
+                "https://www.fao.org/faolex/en/documents/LEX-FAOC207822/prime-minister-s-decree-no-944-of-1989-concerning-the-establish-egy-1989",
+                "https://www.scup.com/doi/full/10.18261/let.56.3.6"
+              ],
+              "reason": "FAO records Decree No. 944 of 1989 and the geological study also dates the reserve to 1989."
+            },
+            "944": {
+              "urls": [
+                "https://www.fao.org/faolex/en/documents/LEX-FAOC207822/prime-minister-s-decree-no-944-of-1989-concerning-the-establish-egy-1989",
+                "https://www.scup.com/doi/full/10.18261/let.56.3.6"
+              ],
+              "reason": "FAO records Prime Minister Decree No. 944 of 1989 and the study names the same decree."
+            }
+          }
         }
       ],
       "source_urls": [
@@ -48783,7 +49142,8 @@
         ]
       }
     },
-    "reviewedAt": "2026-11-15"
+    "reviewedAt": "2026-11-15",
+    "numberAudit": "2027-01-01"
   },
   "great-pyramid-khufu": {
     "history": {
@@ -50760,17 +51120,68 @@
       ]
     },
     "see": {
-      "en": "Egypt’s first pyramid and the earliest colossal stone building in the country: six tiers of limestone raised in the 27th century BC in the Third Dynasty for King Djoser, standing inside a mortuary complex of ceremonial courts, a South Tomb and an enclosure wall.",
+      "en": "Egypt’s first pyramid and the earliest colossal stone building in the country: six tiers of limestone raised in the twenty-seventh century BC in the Third Dynasty for King Djoser, standing inside a mortuary complex of ceremonial courts, a South Tomb and an enclosure wall.",
       "ar": "أول هرم في مصر وأول بناء ضخم من الحجر فيها: ست مصاطب من الحجر الجيري اتبنت في القرن السابع والعشرين قبل الميلاد في الأسرة الثالثة للملك زوسر، واقفة جوه مجموعة جنائزية فيها أفنية احتفالية والمقبرة الجنوبية وسور حوالين المجموعة.",
       "items": [
         {
           "text": {
-            "en": "The structure rises about 62.5 metres on a base of roughly 109 by 121 metres and was clad in polished white limestone. Wikipedia notes the figures are given differently between sources, so read the numbers as approximate, and names Imhotep as the architect.",
-            "ar": "البناء بيرتفع لحوالي 62.5 متر على قاعدة عرضها حوالي 109 في 121 متر، وكان متكسّي بحجر جيري أبيض مصقول. ويكيبيديا بتذكر إن الأرقام بتختلف بين المصادر، فخدها على إنها تقريبية، وبتذكر إمحوتب كمهندس المجموعة."
+            "en": "The structure rises about 62 metres and was clad in polished white limestone. Britannica gives the height as about 200 feet (61 m) and the English reference gives 62.5 metres, so read the figure as approximate; the English reference names Imhotep as the architect.",
+            "ar": "البناء بيرتفع لحوالي 62 متر، وكان متكسّي بحجر جيري أبيض مصقول. بريتانيكا بتدي الارتفاع حوالي 200 قدم (61 متر) والمرجع الإنجليزي بيدي 62.5 متر، فخد الرقم على إنه تقريبي؛ والمرجع الإنجليزي بيذكر إمحوتب كمهندس المجموعة."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
-          ]
+          ],
+          "numberSources": {
+            "62": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Pyramid_of_Djoser",
+                "https://www.britannica.com/topic/Step-Pyramid"
+              ],
+              "reason": "Britannica gives about 200 feet (61 m) and the English reference gives 62.5 metres, so the two agree at rounding and the figure is written as approximate."
+            },
+            "62 metres": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Pyramid_of_Djoser",
+                "https://www.britannica.com/topic/Step-Pyramid"
+              ],
+              "reason": "Britannica gives about 200 feet (61 m) and the English reference gives 62.5 metres, so the two agree at rounding and the figure is written as approximate."
+            },
+            "62.5": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Pyramid_of_Djoser",
+                "https://www.britannica.com/topic/Step-Pyramid"
+              ],
+              "reason": "Britannica gives about 200 feet (61 m) and the English reference gives 62.5 metres, so the two agree at rounding and the figure is written as approximate."
+            },
+            "61": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Pyramid_of_Djoser",
+                "https://www.britannica.com/topic/Step-Pyramid"
+              ],
+              "reason": "Britannica gives about 200 feet (61 m) and the English reference gives 62.5 metres, so the two agree at rounding and the figure is written as approximate."
+            },
+            "200": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Pyramid_of_Djoser",
+                "https://www.britannica.com/topic/Step-Pyramid"
+              ],
+              "reason": "Britannica gives about 200 feet (61 m) and the English reference gives 62.5 metres, so the two agree at rounding and the figure is written as approximate."
+            },
+            "61 m": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Pyramid_of_Djoser",
+                "https://www.britannica.com/topic/Step-Pyramid"
+              ],
+              "reason": "Britannica gives about 200 feet (61 m) and the English reference gives 62.5 metres, so the two agree at rounding and the figure is written as approximate."
+            },
+            "62.5 metres": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Pyramid_of_Djoser",
+                "https://www.britannica.com/topic/Step-Pyramid"
+              ],
+              "reason": "Britannica gives about 200 feet (61 m) and the English reference gives 62.5 metres, so the two agree at rounding and the figure is written as approximate."
+            }
+          }
         },
         {
           "text": {
@@ -50783,12 +51194,28 @@
         },
         {
           "text": {
-            "en": "The pyramid was closed for a 14-year restoration that began in 2006, paused in 2011, and it reopened to visitors in March 2020, so what you can enter today is the result of that work rather than the state earlier guidebooks describe.",
-            "ar": "الهرم اتقفل لفترة ترميم استمرت 14 سنة بدأت سنة 2006 واتوقفت سنة 2011، واتفتح للزوار تاني في مارس 2020، فاللي بتدخله النهاردة نتيجة الشغل ده مش الحالة اللي الكتب القديمة بتوصفها."
+            "en": "The pyramid was closed for a 14-year restoration, and it reopened to visitors in March 2020, so what you can enter today is the result of that work rather than the state earlier guidebooks describe.",
+            "ar": "الهرم اتقفل لفترة ترميم استمرت 14 سنة، واتفتح للزوار تاني في مارس 2020، فاللي بتدخله النهاردة نتيجة الشغل ده مش الحالة اللي الكتب القديمة بتوصفها."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
-          ]
+          ],
+          "numberSources": {
+            "14": {
+              "urls": [
+                "https://english.ahram.org.eg/News/364751.aspx",
+                "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
+              ],
+              "reason": "Ahram Online reports the restoration that took 14 years and the English reference gives the same figure."
+            },
+            "2020": {
+              "urls": [
+                "https://english.ahram.org.eg/News/364751.aspx",
+                "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
+              ],
+              "reason": "Ahram Online reports the reopening in March 2020 and the English reference gives the same year."
+            }
+          }
         },
         {
           "text": {
@@ -51141,7 +51568,8 @@
         ]
       }
     },
-    "reviewedAt": "2026-11-15"
+    "reviewedAt": "2026-11-15",
+    "numberAudit": "2027-01-01"
   },
   "menkaure-pyramid": {
     "history": {
