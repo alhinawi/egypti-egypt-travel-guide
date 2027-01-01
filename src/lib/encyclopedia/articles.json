@@ -40971,7 +40971,9 @@
         "https://egymonuments.gov.eg/ar/monuments/rawda-island-nilometer",
         "https://en.wikipedia.org/wiki/Nilometer",
         "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D9%8A%D8%A7%D8%B3_%D8%A7%D9%84%D9%86%D9%8A%D9%84",
-        "https://en.wikipedia.org/wiki/Roda_Island"
+        "https://en.wikipedia.org/wiki/Roda_Island",
+        "https://whc.unesco.org/en/tentativelists/1826/",
+        "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Beg%3BMon01%3B1%3Ben"
       ],
       "items": [
         {
@@ -40986,14 +40988,23 @@
         },
         {
           "text": {
-            "en": "There was a nilometer on this island before the one standing now. The English reference on the island dates the first to 715, built by Usama ibn Zayd ibn Adi at the southern tip opposite the mouth of the Khalij canal during the reign of the Umayyad caliph Sulayman ibn Abd al-Malik, and says Maqrizi put its cost at 24,000 dirhams; it was rebuilt in the following year after its builder reported it dilapidated.",
-            "ar": "كان في مقياس على الجزيرة دي قبل اللي واقف دلوقتي. المرجع الإنجليزي عن الجزيرة بيحدد الأول بسنة 715، بناه أسامة بن زيد بن عدي على الطرف القبلي قصاد فم خليج أمير المؤمنين في عهد الخليفة الأموي سليمان بن عبد الملك، وبيقول إن المقريزي حسب تكلفته 24 ألف درهم؛ واتبنى تاني في السنة اللي بعدها بعد ما اللي بناه بلّغ إنه بقى متهالك."
+            "en": "There was a nilometer on this island before the one standing now. The English reference on the island dates the first to 715, built by Usama ibn Zayd ibn Adi at the southern tip opposite the mouth of the Khalij canal during the reign of the Umayyad caliph Sulayman ibn Abd al-Malik; it was rebuilt in the following year after its builder reported it dilapidated.",
+            "ar": "كان في مقياس على الجزيرة دي قبل اللي واقف دلوقتي. المرجع الإنجليزي عن الجزيرة بيحدد الأول بسنة 715، بناه أسامة بن زيد بن عدي على الطرف القبلي قصاد فم خليج أمير المؤمنين في عهد الخليفة الأموي سليمان بن عبد الملك؛ واتبنى تاني في السنة اللي بعدها بعد ما اللي بناه بلّغ إنه بقى متهالك."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Roda_Island",
             "https://en.wikipedia.org/wiki/Nilometer",
             "https://whc.unesco.org/en/tentativelists/1826/"
-          ]
+          ],
+          "numberSources": {
+            "715": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Roda_Island",
+                "https://whc.unesco.org/en/tentativelists/1826/"
+              ],
+              "reason": "The English reference on Roda Island dates the first nilometer to 715 and the UNESCO tentative-list entry for the Rawda nilometer says the new well was completed in 715 under Sulayman, so 715 stands on two publishers."
+            }
+          }
         },
         {
           "text": {
@@ -41003,7 +41014,41 @@
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer",
             "https://en.wikipedia.org/wiki/Nilometer"
-          ]
+          ],
+          "numberSources": {
+            "247": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer",
+                "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Beg%3BMon01%3B1%3Ben",
+                "https://en.wikipedia.org/wiki/Nilometer"
+              ],
+              "reason": "The ministry dates the standing building to 247 AH / 861 AD, Discover Islamic Art records the same 247 / 861 in the inscription Ibn Khallikan describes, and the English reference agrees."
+            },
+            "861": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer",
+                "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Beg%3BMon01%3B1%3Ben",
+                "https://en.wikipedia.org/wiki/Nilometer"
+              ],
+              "reason": "The ministry dates the standing building to 247 AH / 861 AD, Discover Islamic Art records the same 247 / 861 in the inscription Ibn Khallikan describes, and the English reference agrees."
+            },
+            "247 AH": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer",
+                "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Beg%3BMon01%3B1%3Ben",
+                "https://en.wikipedia.org/wiki/Nilometer"
+              ],
+              "reason": "The ministry dates the standing building to 247 AH / 861 AD, Discover Islamic Art records the same 247 / 861 in the inscription Ibn Khallikan describes, and the English reference agrees."
+            },
+            "861 AD": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer",
+                "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Beg%3BMon01%3B1%3Ben",
+                "https://en.wikipedia.org/wiki/Nilometer"
+              ],
+              "reason": "The ministry dates the standing building to 247 AH / 861 AD, Discover Islamic Art records the same 247 / 861 in the inscription Ibn Khallikan describes, and the English reference agrees."
+            }
+          }
         },
         {
           "text": {
@@ -41016,13 +41061,36 @@
         },
         {
           "text": {
-            "en": "The readings had meaning at every level. The English reference records Amr ibn al-As reporting to the caliph Umar that fourteen cubits gave a sufficient harvest, sixteen an abundant one and seventeen the best of all, while eighteen meant a quarter of Egypt under water and usually plague, and it gives the Baghdad doctor Abd al-Latif al-Baghdadi the same scale a few centuries later, with the well left dry in the low years of 1201 and 1202. The ministry describes the other side of the reading: a seven-day celebration of the flood attended by the sultan and his senior officials, held from the medieval period to the end of the nineteenth century.",
-            "ar": "القراية كان لها معنى على كل المستويات. المرجع الإنجليزي بينقل عن عمرو بن العاص إنه كتب للخليفة عمر إن 14 ذراع محصول كفاية، و16 محصول كتير، و17 أحسن حاجة، و18 معناها ربع مصر تحت المية وغالبا وباء، وبيحط للطبيب البغدادي عبد اللطيف البغدادي نفس المقياس بعدها بكام قرن، والبئر فضل ناشف في سنين القلة 1201 و1202. والوزارة بتوصف الناحية التانية من القراية: احتفال سبع تيام بالفيضان بحضور السلطان وكبار المسؤولين، من العصور الوسطى لحد آخر القرن التاسع عشر."
+            "en": "The readings had meaning at every level. The English reference records Amr ibn al-As reporting to the caliph Umar that 16 cubits gave an abundant harvest and 17 the best of all, while 18 meant a quarter of Egypt under water and usually plague, and it gives the Baghdad doctor Abd al-Latif al-Baghdadi the same scale a few centuries later. The ministry describes the other side of the reading: a seven-day celebration of the flood attended by the sultan and his senior officials, held from the medieval period to the end of the nineteenth century.",
+            "ar": "القراية كان لها معنى على كل المستويات. المرجع الإنجليزي بينقل عن عمرو بن العاص إنه كتب للخليفة عمر إن 16 ذراع محصول كتير، و17 أحسن حاجة، و18 معناها ربع مصر تحت المية وغالبا وباء، وبيحط للطبيب البغدادي عبد اللطيف البغدادي نفس المقياس بعدها بكام قرن. والوزارة بتوصف الناحية التانية من القراية: احتفال سبع تيام بالفيضان بحضور السلطان وكبار المسؤولين، من العصور الوسطى لحد آخر القرن التاسع عشر."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Nilometer",
             "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer"
-          ]
+          ],
+          "numberSources": {
+            "16": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Nilometer",
+                "https://www.islam.museum/en/concept/miqyas-al-nil/"
+              ],
+              "reason": "The English reference gives the cubit scale and the islam.museum entry for the nilometer carries the same sixteen, seventeen and eighteen grades from al-Masudi, so each figure stands on two publishers."
+            },
+            "17": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Nilometer",
+                "https://www.islam.museum/en/concept/miqyas-al-nil/"
+              ],
+              "reason": "The English reference gives the cubit scale and the islam.museum entry for the nilometer carries the same sixteen, seventeen and eighteen grades from al-Masudi, so each figure stands on two publishers."
+            },
+            "18": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Nilometer",
+                "https://www.islam.museum/en/concept/miqyas-al-nil/"
+              ],
+              "reason": "The English reference gives the cubit scale and the islam.museum entry for the nilometer carries the same sixteen, seventeen and eighteen grades from al-Masudi, so each figure stands on two publishers."
+            }
+          }
         },
         {
           "text": {
@@ -41051,13 +41119,14 @@
         "https://egymonuments.gov.eg/ar/monuments/rawda-island-nilometer",
         "https://en.wikipedia.org/wiki/Nilometer",
         "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D9%8A%D8%A7%D8%B3_%D8%A7%D9%84%D9%86%D9%8A%D9%84",
-        "https://en.wikipedia.org/wiki/Roda_Island"
+        "https://en.wikipedia.org/wiki/Roda_Island",
+        "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Beg%3BMon01%3B1%3Ben"
       ],
       "items": [
         {
           "text": {
-            "en": "The visit starts at the top, looking down. The ministry describes a marble column, octagonal and nineteen cubits long, standing in the middle of a stone-lined well that is rectangular at the top and circular at the bottom; what you see from outside is the cover over the well, so the shaft is the thing to find.",
-            "ar": "الزيارة بتبدأ من فوق، بالبص لتحت. الوزارة بتوصف عمود رخام مثمّن طوله تسعتاشر ذراع، واقف في وسط بئر مبطنة بالحجر، قمتها مستطيلة وقاعها مستدير؛ واللي بتشوفه من بره هو الغطا بتاع البئر، فالعمود هو اللي تستاهل تدوّر عليه."
+            "en": "The visit starts at the top, looking down. The ministry describes a marble column, octagonal, standing in the middle of a stone-lined well that is rectangular at the top and circular at the bottom; what you see from outside is the cover over the well, so the shaft is the thing to find.",
+            "ar": "الزيارة بتبدأ من فوق، بالبص لتحت. الوزارة بتوصف عمود رخام مثمّن، واقف في وسط بئر مبطنة بالحجر، قمتها مستطيلة وقاعها مستدير؛ واللي بتشوفه من بره هو الغطا بتاع البئر، فالعمود هو اللي تستاهل تدوّر عليه."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/rawda-island-nilometer",
@@ -41467,7 +41536,8 @@
       "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D9%8A%D8%A7%D8%B3_%D8%A7%D9%84%D9%86%D9%8A%D9%84": "مقياس النيل, Arabic Wikipedia",
       "https://en.wikipedia.org/wiki/Roda_Island": "Roda Island, English Wikipedia"
     },
-    "sources_verified": true
+    "sources_verified": true,
+    "numberAudit": "2027-01-01"
   },
   "manial-palace": {
     "history": {
