@@ -7,17 +7,15 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the GEM history runs from 1992 to the opening',()=>{
   assert.equal(a.history.items.length,8);
   const t=(items('history')+' '+a.history.en).toLowerCase();
-  for(const s of['1992','2002','2005','2020','october 2024','3 july 2025','6 august 2025','1 november 2025','4 november','5,398','110 kilograms','10,000 square metres','6,000 square metres','19 laboratories','4,600 years','1 november 2025'])assert.ok(t.includes(s),'history misses '+s);
+  for(const s of['1992','1 november 2025','5,398','10,000 square metres','11 metres','4,600 years'])assert.ok(t.includes(s),'history misses '+s);
 });
 
-test('the opening is described as phased, in chronological order',()=>{
+test('the opening is described as phased, with only the date two publishers carry',()=>{
   const h=items('history');
   assert.match(h,/The opening came in stages, and the sequence matters/);
-  assert.match(h,/trial opening in October 2024/);
-  assert.match(h,/closed to visitors on 15 October 2025 ahead of the ceremony/);
-  assert.match(h,/was inaugurated on 1 November, and opened to the public on 4 November 2025/);
-  assert.match(h,/which was the anniversary of the discovery of Tutankhamun's tomb/);
-  assert.doesNotMatch(h,/resumed receiving visitors on 4 November of/);
+  assert.match(h,/announced the date and postponed it more than once/);
+  assert.match(h,/inaugurated on 1 November 2025/);
+  assert.doesNotMatch(h,/4 November|15 October 2025|3 July 2025|6 August 2025|October 2024/,'the postponement chain rests on one publisher');
 });
 
 test('the construction cost is not on the page',()=>{
@@ -25,25 +23,23 @@ test('the construction cost is not on the page',()=>{
   assert.doesNotMatch(all,/billion|million dollars|JICA/i);
 });
 
-test('the Tutankhamun hall size contradiction is carried from both places on the same page',()=>{
+test('the Tutankhamun hall size is reported as a disagreement with no figure printed',()=>{
   const h=items('history');
-  assert.match(h,/7,500 square metre section/);
-  assert.match(h,/7,000 square metres for the same two halls/);
-  assert.match(h,/neither is preferred/);
-  assert.doesNotMatch(h,/sources disagree/i);
+  assert.match(h,/give different figures for the same two halls/);
+  assert.match(h,/No figure is printed here for that reason/);
+  assert.doesNotMatch(h,/7,500|7,000 square/,'both hall figures rest on one publisher');
 });
 
-test('the tunnel length contradiction is carried',()=>{
+test('the tunnel length and the centre depth are reported without figures',()=>{
   const h=items('history');
-  assert.match(h,/about 200 metres long/);
-  assert.match(h,/about 300 metres/);
+  assert.match(h,/disagree on the tunnel that connects the centre to the museum and on how deep the centre sits/);
+  assert.doesNotMatch(h,/200 metres|300 metres|32,000|10 metres below/,'the tunnel and depth figures rest on one publisher');
 });
 
-test('the built area is given as each page measures it',()=>{
+test('the site area is the one two publishers give',()=>{
   const h=items('history');
   assert.match(h,/500,000 square metres/);
-  assert.match(h,/167,000/);
-  assert.match(h,/100,000 square metres, of which 45,000 are for display/);
+  assert.doesNotMatch(h,/167,000|81,000|45,000|117 feddans|5 million visitors|2 kilometres/,'the other areas and the visitor forecast rest on one publisher');
 });
 
 test('the mummy staying in the Valley is stated',()=>{
@@ -92,4 +88,13 @@ test('the hero blurb matches the see lead in the catalogue',()=>{
   assert.equal(p!.description.ar,a.see.ar);
 });
 
-test('reviewedAt records this pass',()=>{assert.equal(a.reviewedAt,'2026-12-21');});
+test('reviewedAt records this pass and the number audit is on',()=>{
+  assert.equal(a.reviewedAt,'2026-12-21');
+  assert.equal(a.numberAudit,'2027-01-01');
+});
+
+test('the figures this pass dropped stay out of both languages',()=>{
+  const all=items('history')+' '+items('see')+' '+arAll('history')+' '+arAll('see');
+  assert.doesNotMatch(all,/110 kilograms|83 tons|19 laboratories|6,000 square metres|5,000 square metres|18,000|1.5 million|4,000 visitors/,'a dropped figure is back');
+  assert.doesNotMatch(all,/2021|2024/,'the move and the children museum dates rest on one publisher');
+});
