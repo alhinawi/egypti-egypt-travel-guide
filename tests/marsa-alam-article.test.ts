@@ -7,7 +7,8 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the Marsa Alam history runs from the name to the villages',()=>{
   assert.equal(a.history.items.length,6);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['anchorage mountain','red sea governorate','1995','al-kharafi','2003','ababda','bishariya','sukari','emerald','seti i','14,184','38,433','9,001','11,497','5,583','bernice','abu ghosoun'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['anchorage mountain','red sea governorate','al-kharafi','ababda','bishariya','sukari','emerald','seti i','bernice','abu ghosoun'])assert.ok(t.includes(s),'history copy misses '+s);
+  assert.doesNotMatch(t,/14,184|38,433|9,001|11,497|5,583|1995|2003/,'the area and population figures rest on one publisher or conflict');
   assert.ok(a.history.ar.length>300,'Arabic history lead is thin');
 });
 
@@ -31,16 +32,16 @@ test('every history and see item is bilingual and sourced to https',()=>{
 
 test('the area and population figures are all reported, none resolved',()=>{
   const h=itemTexts('history');
-  assert.match(h,/14,184 square kilometres/);
-  assert.match(h,/38,433/);
-  assert.match(h,/5,583 for 2024/);
-  assert.match(h,/as their sources state them/);
+  assert.match(h,/None of those figures is printed here/);
+  assert.doesNotMatch(h,/14,184|38,433|5,583|11,497|9,001/,'the area and population figures are not published');
+  assert.match(h,/the English page contradicts itself between its infobox and its text/);
   assert.doesNotMatch(h+/ /+itemTexts('see'),/sources disagree/i);
 });
 
-test('the elevation disagreement inside one reference is noted',()=>{
-  assert.match(itemTexts('history'),/18 metres/);
-  assert.match(itemTexts('history'),/about 60/);
+test('the elevation disagreement is noted without figures',()=>{
+  const h=itemTexts('history');
+  assert.match(h,/disagree on the town's elevation/);
+  assert.doesNotMatch(h,/18 metres|about 60/,'the elevation figures are not published');
 });
 
 test('the Bedouin population is attributed to the Arabic reference alone',()=>{
@@ -48,12 +49,11 @@ test('the Bedouin population is attributed to the Arabic reference alone',()=>{
   assert.match(h,/The English reference does not carry that section at all/);
 });
 
-test('the park figures are given with the arithmetic slip noted',()=>{
+test('the park area is the one two publishers give, and the split is gone',()=>{
   const s=itemTexts('see');
   assert.match(s,/7,450 square kilometres/);
-  assert.match(s,/4,770/);
-  assert.match(s,/2,100/);
-  assert.match(s,/do not add up to the total it gives/);
+  assert.match(s,/the state information service gives the same area/);
+  assert.doesNotMatch(s,/4,770|2,100/,'the land and marine split rests on one publisher');
 });
 
 test('the dugong and the turtles are reports, not promises',()=>{
@@ -65,9 +65,9 @@ test('the dugong and the turtles are reports, not promises',()=>{
 
 test('the coast is taken by bay and the desert park as its own day',()=>{
   const s=itemTexts('see')+' '+a.see.en;
-  assert.match(s,/274 kilometres south of Hurghada/);
-  assert.match(s,/134 south of Qusayr/);
+  assert.match(s,/south of Hurghada and Qusayr on the same coast/);
   assert.match(s,/desert park behind the coast is a separate day/);
+  assert.doesNotMatch(s,/274 kilometres|134 south|34 nautical/,'the coast distances rest on one publisher');
 });
 
 test('no prices or hours are stated as current',()=>{

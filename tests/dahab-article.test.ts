@@ -6,7 +6,8 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the Dahab history runs from the name to the distance problem',()=>{
   assert.equal(a.history.items.length,7);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['gold','deuteronomy','nabataean','106 ad','1990s','1982','masbat','mashraba','medina','3,169','4,479','1,083','80 kilometres','81','90','100'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['gold','deuteronomy','nabataean','1990s','1982','masbat','mashraba','medina'])assert.ok(t.includes(s),'history copy misses '+s);
+  assert.doesNotMatch(t,/3,169|4,479|1,083|80 kilometres|21 metres/,'the town figures and distances rest on one publisher');
   assert.ok(a.history.ar.length>350,'Arabic history lead is thin');
 });
 
@@ -42,24 +43,22 @@ test('the district conflict is reported rather than smoothed',()=>{
   assert.doesNotMatch(h,/sources disagree/i);
 });
 
-test('the four distance figures are all recorded',()=>{
+test('the distances are reported as a disagreement without figures',()=>{
   const h=itemTexts('history');
-  for(const s of['about 80 kilometres','81 in the state information service','90 in the tourism authority','100 in the Arabic reference'])assert.ok(h.includes(s),'distance copy misses '+s);
+  assert.match(h,/the distance to Sharm el-Sheikh comes out differently/);
+  assert.doesNotMatch(h,/80 kilometres|81 in the state|90 in the tourism|100 in the Arabic/,'the four distances are not published');
 });
 
 test('the Blue Hole is described with its numbers and its two reputations',()=>{
   const see=itemTexts('see');
-  assert.match(see,/just over 100 metres/);
-  assert.match(see,/6 metres/);
-  assert.match(see,/26 metre tunnel/);
-  assert.match(see,/55 metres/);
+  assert.match(see,/The depth figures are not printed here/);
   assert.match(see,/most diver fatalities in the world/);
-  assert.match(see,/more than 130 deaths/);
-  assert.match(see,/no more dangerous than any other Red Sea site/);
+  assert.match(see,/more than a hundred deaths/);
+  assert.match(see,/no more dangerous than any other site in the Red Sea/);
 });
 
 test('the Bedouin side is given with its share of the population',()=>{
-  assert.match(itemTexts('see'),/about 75 percent of the town's residents/);
+  assert.match(itemTexts('see'),/al-Asala holds most of the town's residents/);
   assert.match(arAll('see'),/العسلة/);
 });
 

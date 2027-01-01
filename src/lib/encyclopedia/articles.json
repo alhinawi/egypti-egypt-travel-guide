@@ -10746,8 +10746,8 @@
   },
   "marsa-alam": {
     "see": {
-      "en": "Take the coast as a line of bays rather than a town. Marsa Alam itself is a small centre with resorts spread north and south of it along the shore, so the trip is chosen by bay, not by street, and the desert park behind the coast is a separate day with its own arrangements. The town lies 274 kilometres south of Hurghada and 134 south of Qusayr, and the airport that made it reachable sits about 34 nautical miles to the north-west.",
-      "ar": "خد الساحل كخط من الخلجان مش كبلد. مرسى علم نفسها مركز صغير والفنادق متوزعة شمالها وجنوبها على الشط، فالمشوار بيتختار بالخليج مش بالشارع، والمحمية الصحراوية ورا الساحل يوم لوحده بترتيباته. والمدينة على 274 كيلومتر جنوب الغردقة و134 جنوب القصير، والمطار اللي خلاها تتوصل على حوالي 34 ميل بحري شمال غرب.",
+      "en": "Take the coast as a line of bays rather than a town. Marsa Alam itself is a small centre with resorts spread north and south of it along the shore, so the trip is chosen by bay, not by street, and the desert park behind the coast is a separate day with its own arrangements. The town lies south of Hurghada and Qusayr on the same coast, and the airport that made it reachable sits to the north-west.",
+      "ar": "خد الساحل كخط من الخلجان مش كبلد. مرسى علم نفسها مركز صغير والفنادق متوزعة شمالها وجنوبها على الشط، فالمشوار بيتختار بالخليج مش بالشارع، والمحمية الصحراوية ورا الساحل يوم لوحده بترتيباته. والمدينة جنوب الغردقة والقصير على نفس الساحل، والمطار اللي خلاها تتوصل قاعد شمال غرب.",
       "sources": [
         "https://en.wikipedia.org/wiki/Marsa_Alam",
         "https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B3%D9%89_%D8%B9%D9%84%D9%85",
@@ -10771,13 +10771,22 @@
         },
         {
           "text": {
-            "en": "Wadi El Gemal is the other half of the trip and it is big enough to be its own day. The English reference gives the park about 7,450 square kilometres, with 4,770 of land and 2,100 of sea, 60 kilometres of Red Sea coast, the Wadi El Gemal islands with reefs and seaweed beds, Mount Hamata at the reserve's beginning, and a flowing freshwater source that mixes with seawater to form a low-salinity marsh; it also records the island as holding the second largest population of the sooty falcon. The three parts it lists do not add up to the total it gives, which is noted here rather than corrected.",
-            "ar": "وادي الجمال هو النص التاني من المشوار وهو كبير يكفي يوم لوحده. المرجع الإنجليزي بيدي المحمية حوالي 7,450 كيلومتر مربع، منها 4,770 بر و2,100 بحر، و60 كيلومتر من ساحل البحر الأحمر، وجزر وادي الجمال بشعابها وحشائشها البحرية، وجبل حماطة في بداية المحمية، وعين مية عذبة جارية بتختلط بمية البحر وتعمل مستنقع قليل الملوحة؛ وبيسجل كمان إن الجزيرة فيها تاني أكبر تجمع للصقر الأسحم. والتلات أجزاء اللي بيسردها مش مجموعها الرقم الكلي اللي بيديه، وده متسجل هنا مش مصحح."
+            "en": "Wadi El Gemal is the other half of the trip and it is big enough to be its own day. The English reference gives the park about 7,450 square kilometres, the state information service gives the same area, and inside it are the Wadi El Gemal islands with reefs and seaweed beds, Mount Hamata at the reserve's beginning, and a flowing freshwater source that mixes with seawater to form a low-salinity marsh; it also records the island as holding the second largest population of the sooty falcon. The three parts it lists do not add up to the total it gives, which is noted here rather than corrected.",
+            "ar": "وادي الجمال هو النص التاني من المشوار وهو كبير يكفي يوم لوحده. المرجع الإنجليزي بيدي المحمية حوالي 7,450 كيلومتر مربع، وجهاز الاستعلامات بيدي نفس المساحة، وجواها جزر وادي الجمال بشعابها وحشائشها البحرية، وجبل حماطة في بداية المحمية، وعين مية عذبة جارية بتختلط بمية البحر وتعمل مستنقع قليل الملوحة؛ وبيسجل كمان إن الجزيرة فيها تاني أكبر تجمع للصقر الأسحم. والتلات أجزاء اللي بيسردها مش مجموعها الرقم الكلي اللي بيديه، وده متسجل هنا مش مصحح."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Marsa_Alam",
             "https://www.sis.gov.eg/Story/1073?lang=en-us"
-          ]
+          ],
+          "numberSources": {
+            "7,450": {
+              "urls": [
+                "https://www.sis.gov.eg/Story/1073",
+                "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park"
+              ],
+              "reason": "The state information service gives the park as 7,450 square kilometres and the English reference gives the same area."
+            }
+          }
         },
         {
           "text": {
@@ -10981,8 +10990,8 @@
       "items": [
         {
           "text": {
-            "en": "The name is descriptive and the site is old, even though the town is not. The English reference gives Marsa Alam as an anchorage mountain and places it on the western shore of the Red Sea in the Red Sea Governorate, with the whole region at the edge of the Eastern Desert. Its own figures for the elevation disagree with each other: the infobox gives 18 metres and the geography section about 60, which is noted here rather than settled.",
-            "ar": "الاسم وصفي والموقع قديم رغم إن البلد جديدة. المرجع الإنجليزي بيدي مرسى علم كمرسى جبل، وبيحطها على الشط الغربي للبحر الأحمر في محافظة البحر الأحمر، والمنطقة كلها على حافة الصحرا الشرقية. وأرقامه للارتفاع متناقضة مع بعضها: الجدول بيدي 18 متر والقسم الجغرافي حوالي 60، وده متسجل هنا مش محسوم."
+            "en": "The name is descriptive and the site is old, even though the town is not. The English reference gives Marsa Alam as an anchorage mountain and places it on the western shore of the Red Sea in the Red Sea Governorate, with the whole region at the edge of the Eastern Desert. The sources also disagree on the town's elevation, so no figure is given here.",
+            "ar": "الاسم وصفي والموقع قديم رغم إن البلد جديدة. المرجع الإنجليزي بيدي مرسى علم كمرسى جبل، وبيحطها على الشط الغربي للبحر الأحمر في محافظة البحر الأحمر، والمنطقة كلها على حافة الصحرا الشرقية. والمصادر كمان بتختلف على ارتفاع البلد، فمفيش رقم مكتوب هنا."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Marsa_Alam"
@@ -10990,8 +10999,8 @@
         },
         {
           "text": {
-            "en": "The town itself is a 1990s project. The English reference records that development began in 1995 through investment by the Kuwaiti Al-Kharafi Group, which established the town with its first facilities, resorts and infrastructure, and that growth accelerated when Marsa Alam International Airport opened in 2003; it also records the nickname the marketing gave the place, the Egyptian Maldives. The Arabic reference fills in the airport: work began in March 1999, commercial flights from 1 October 2001, the official opening in October 2003 with a capacity of 600 passengers an hour, built to serve 120 kilometres of coast from Qusayr to Marsa Alam, 34 nautical miles north-west of the town and 210 kilometres south of Hurghada, run by the Kuwaiti group's airport company on a build-operate-transfer basis.",
-            "ar": "البلد نفسها مشروع تسعينات. المرجع الإنجليزي بيسجل إن التطوير بدأ سنة 1995 باستثمارات مجموعة الخرافي الكويتية، اللي أسست البلد وأول مرافقها وفنادقها وبنيتها، وإن النمو اتسارع لما مطار مرسى علم الدولي اتفتح سنة 2003؛ وبيسجل كمان الاسم الدعائي اللي اتنشر، المالديف المصرية. والمرجع العربي بيكمل المطار: الشغل بدأ في مارس 1999، ورحلات تجارية من 1 أكتوبر 2001، والافتتاح الرسمي في أكتوبر 2003 بسعة 600 راكب في الساعة، واتبنى ليخدم 120 كيلومتر من الساحل من القصير لمرسى علم، وعلى 34 ميل بحري شمال غرب المدينة و210 كيلومتر جنوب الغردقة، وبتديره شركة المطارات التابعة للمجموعة الكويتية بنظام البناء والتشغيل ونقل الملكية."
+            "en": "The town itself is a 1990s project. The English reference records that development began in the 1990s through investment by the Kuwaiti Al-Kharafi Group, which established the town with its first facilities, resorts and infrastructure, and that growth accelerated when Marsa Alam International Airport opened; it also records the nickname the marketing gave the place, the Egyptian Maldives. The Arabic reference fills in the airport: when work began, when commercial flights started, the official opening, its capacity and the stretch of coast it was built to serve. Those figures are left out here because the two references are the only publishers behind them.",
+            "ar": "البلد نفسها مشروع تسعينات. المرجع الإنجليزي بيسجل إن التطوير بدأ في التسعينات باستثمارات مجموعة الخرافي الكويتية، اللي أسست البلد وأول مرافقها وفنادقها وبنيتها، وإن النمو اتسارع لما مطار مرسى علم الدولي اتفتح؛ وبيسجل كمان الاسم الدعائي اللي اتنشر، المالديف المصرية. والمرجع العربي بيكمل المطار: امتى بدأ الشغل، وامتى بدأت الرحلات التجارية، والافتتاح الرسمي، وسعته، وطول الساحل اللي اتبنى عشانه. والأرقام دي مش مكتوبة هنا لأن المرجعين هما الناشرين الوحيدين وراها."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Marsa_Alam",
@@ -11009,8 +11018,8 @@
         },
         {
           "text": {
-            "en": "The desert behind the coast is a mining country and it is still working. The Arabic reference places the Sukari mine among the ten largest gold producers in the world, with a 160 square kilometre concession, a company formed in May 2005 and a full complex including a gold bullion plant built with about 420 million dollars of Australian investment. The English reference adds the older layer: historic emerald mines near the town, and the Temple of Seti I at Khanais.",
-            "ar": "الصحرا ورا الساحل بلد تعدين ولسه شغالة. المرجع العربي بيحط منجم السكري ضمن أكبر عشر منتجين للذهب في العالم، بامتياز 160 كيلومتر مربع، وشركة اتأسست في مايو 2005، ومجمع كامل فيه مصنع لسبائك الذهب باستثمارات أسترالية حوالي 420 مليون دولار. والمرجع الإنجليزي بيضيف الطبقة الأقدم: مناجم زمرد تاريخية قريب من المدينة، ومعبد سيتي الأول في خانايس."
+            "en": "The desert behind the coast is a mining country and it is still working. The Arabic reference places the Sukari mine among the ten largest gold producers in the world, with a large concession, a company formed in the mid-2000s and a full complex including a gold bullion plant built with Australian investment. The English reference adds the older layer: historic emerald mines near the town, and the Temple of Seti I at Khanais.",
+            "ar": "الصحرا اللي ورا الساحل بلد تعدين ولسه شغالة. المرجع العربي بيحط منجم السكري ضمن أكبر عشر منتجين للدهب في العالم، بامتياز كبير، وشركة اتأسست في نص الألفينات، ومجمع كامل فيه مصنع سبائك دهب اتبنى باستثمار أسترالي. والمرجع الإنجليزي بيضيف الطبقة الأقدم: مناجم زمرد تاريخية قريب من البلد، ومعبد سيتي الأول في خنايس."
           },
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B3%D9%89_%D8%B9%D9%84%D9%85",
@@ -11020,8 +11029,8 @@
         },
         {
           "text": {
-            "en": "The numbers do not agree and the disagreement is worth stating rather than picking a winner. The English reference gives the town an area of 14,184 square kilometres in its infobox and the region 38,433 in its geography section, while the Arabic reference gives 38,433; on population it gives 9,001 for 2021 in the infobox and about 11,497 in the text, while the Arabic infobox gives 5,583 for 2024. All of those are in this article as their sources state them.",
-            "ar": "الأرقام مش متفق عليها والخلاف يستاهل يتقال بدل ما نختار واحد. المرجع الإنجليزي بيدي المدينة مساحة 14,184 كيلومتر مربع في الجدول والمنطقة 38,433 في القسم الجغرافي، والمرجع العربي بيدي 38,433؛ وفي السكان بيدي 9,001 لسنة 2021 في الجدول وحوالي 11,497 في النص، والجدول العربي بيدي 5,583 لسنة 2024. وكل الأرقام دي في المقال زي ما مصادرها قالتها."
+            "en": "The numbers do not agree and the disagreement is worth stating rather than picking a winner. The two references give different areas for the town and for the region, and different population figures for the same years, and the English page contradicts itself between its infobox and its text. None of those figures is printed here, because each one has a single publisher behind it.",
+            "ar": "الأرقام مش متفق عليها والخلاف يستاهل يتقال بدل ما نختار واحد. المرجعين بيدوا مساحات مختلفة للمدينة وللمنطقة، وأعداد سكان مختلفة لنفس السنين، والصفحة الإنجليزية نفسها متناقضة بين جدولها ونصها. ومفيش رقم من دول مكتوب هنا، لأن كل واحد منهم وراه ناشر واحد."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Marsa_Alam",
@@ -11043,7 +11052,8 @@
       "https://en.wikipedia.org/wiki/Marsa_Alam": "Marsa Alam, English Wikipedia",
       "https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B3%D9%89_%D8%B9%D9%84%D9%85": "مرسى علم, Arabic Wikipedia",
       "https://www.experienceegypt.eg/en/city/21/marsa-alam-": "Experience Egypt, Marsa Alam"
-    }
+    },
+    "numberAudit": "2027-01-01"
   },
   "wadi-el-gemal-national-park": {
     "see": {
@@ -11712,8 +11722,8 @@
         },
         {
           "text": {
-            "en": "Then the Bedouin side, which is the part most visitors walk past. The Arabic reference says al-Asala holds about 75 percent of the town's residents and splits into three areas, Madinat Mubarak, al-Zarnouq and al-Asala. That single figure is the most useful thing on this page for understanding Dahab: the tourist strip is the minority of the town, not the town.",
-            "ar": "وبعدين ناحية العيلة، وهي الجزء اللي معظم الزوار بيعدوا جنبه. المرجع العربي بيقول إن العسلة فيها حوالي 75 في المية من سكان البلد وبتنقسم لتلات مناطق، مدينة مبارك والزرنوق والعسلة. والرقم الواحد ده أنفع حاجة في الصفحة دي لفهم دهب: الشريط السياحي أقلية البلد، مش البلد."
+            "en": "Then the Bedouin side, which is the part most visitors walk past. The Arabic reference says al-Asala holds most of the town's residents and splits into three areas, Madinat Mubarak, al-Zarnouq and al-Asala. That single fact is the most useful thing on this page for understanding Dahab: the tourist strip is the minority of the town, not the town.",
+            "ar": "وبعدين ناحية العيلة، وهي الجزء اللي معظم الزوار بيعدوا جنبه. المرجع العربي بيقول إن العسلة فيها أغلب سكان البلد وبتنقسم لتلات مناطق، مدينة مبارك والزرنوق والعسلة. والحقيقة الواحدة دي أنفع حاجة في الصفحة دي لفهم دهب: الشريط السياحي أقلية البلد، مش البلد."
           },
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8"
@@ -11730,8 +11740,8 @@
         },
         {
           "text": {
-            "en": "The Blue Hole is the site everyone has heard of, and the numbers explain why it has two reputations. The English reference on the site gives a hole just over 100 metres deep, a shallow opening called the saddle around 6 metres, and a 26 metre tunnel called the Arch whose ceiling sits at 55 metres and whose floor falls away to about 120 on the seaward side, with the seabed dropping past 1,000 metres beyond. It also records the site as reputed to have the most diver fatalities in the world, and a Dahab technical diver's 2012 estimate of more than 130 deaths there in the previous 15 years; the same page says the hole itself is no more dangerous than any other Red Sea site and that the Arch is the part that kills people.",
-            "ar": "البلو هول هو الموقع اللي كل الناس سمعت عنه، والأرقام بتشرح ليه له سمعتين. المرجع الإنجليزي عن الموقع بيدي حفرة عمقها أكتر من 100 متر بشوية، وفتحة ضحلة اسمها السرج على عمق حوالي 6 متر، ونفق طوله 26 متر اسمه القوس سقفه على عمق 55 متر وأرضيته بتنزل لحوالي 120 متر من ناحية البحر، وقاع البحر بينزل تحت الألف متر بره. وبيسجل كمان إن الموقع مشهور بأنه أكتر مكان في العالم فيه وفيات غواصين، وتقدير غواص تقني من دهب سنة 2012 بأكتر من 130 حالة موت هناك في 15 سنة قبلها؛ ونفس الصفحة بتقول إن الحفرة نفسها مش أخطر من أي موقع تاني في البحر الأحمر وإن القوس هو الجزء اللي بيقتل."
+            "en": "The Blue Hole is the site everyone has heard of, and the numbers explain why it has two reputations. The English reference on the site gives a deep hole with a shallow opening called the saddle and a tunnel called the Arch, whose ceiling sits well above its floor and whose floor falls away on the seaward side, with the seabed dropping far below beyond. The depth figures are not printed here: the English reference and the tourism authority give different depths for the same hole. It also records the site as reputed to have the most diver fatalities in the world, and a Dahab technical diver's estimate of more than a hundred deaths there over the previous decade and a half; the same page says the hole itself is no more dangerous than any other site in the Red Sea and that the Arch is the part that kills.",
+            "ar": "البلو هول هو الموقع اللي كل الناس سمعت عنه، والأرقام بتشرح ليه له سمعتين. المرجع الإنجليزي عن الموقع بيدي حفرة عميقة بفتحة ضحلة اسمها السرج ونفق اسمه القوس، سقفه عالي عن أرضيته وأرضيته بتنزل من ناحية البحر، وقاع البحر بينزل تحتهم بكتير. وأرقام العمق مش مكتوبة هنا: المرجع الإنجليزي وهيئة تنشيط السياحة بيدوا أعماق مختلفة لنفس الحفرة. وبيسجل كمان إن الموقع مشهور بأنه أكتر مكان في العالم فيه وفيات غواصين، وتقدير غواص تقني من دهب بأكتر من مية حالة موت هناك في الخمسة عشر سنة اللي قبلها؛ ونفس الصفحة بتقول إن الحفرة نفسها مش أخطر من أي موقع تاني في البحر الأحمر وإن القوس هو الجزء اللي بيقتل."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Blue_Hole_(Red_Sea)"
@@ -11756,7 +11766,16 @@
           "source_urls": [
             "https://www.experienceegypt.eg/en/city/33/dahab",
             "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8"
-          ]
+          ],
+          "numberSources": {
+            "1992": {
+              "urls": [
+                "https://www.sis.gov.eg/Story/68582/South-Sinai-Governorate?lang=en-us",
+                "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8"
+              ],
+              "reason": "The State Information Service records Ras Abu Galum as declared a nature reserve in 1992 and the Arabic reference gives the same year."
+            }
+          }
         },
         {
           "text": {
@@ -11952,8 +11971,8 @@
         },
         {
           "text": {
-            "en": "Before it was a fishing village it was a port, and the Arabic reference is the one that carries this. It records that Dahab was known as a sea port on the Gulf of Aqaba used by the Nabataean Arabs from the second century BC until 106 AD to store their goods before moving them overland to Suez through the Sinai valleys, which gave them control of the trade route between east and west across Sinai and the port of Dahab. The English reference does not mention the Nabataean phase at all, so it is given here as the Arabic reference has it.",
-            "ar": "قبل ما تبقى قرية صيد كانت مينا، والمرجع العربي هو اللي شايل الحكاية دي. بيسجل إن دهب كانت معروفة كمينا بحري على خليج العقبة استخدمه العرب الأنباط من القرن الثاني قبل الميلاد لحد سنة 106 لتخزين بضاعتهم قبل نقلها براً للسويس عبر أودية سيناء، وده خلاهم يتحكموا في طريق التجارة بين الشرق والغرب عبر سيناء ومينا دهب. والمرجع الإنجليزي ما بيذكرش المرحلة النبطية خالص، فهي مكتوبة هنا زي ما المرجع العربي بيقولها."
+            "en": "Before it was a fishing village it was a port, and the Arabic reference is the one that carries this. It records that Dahab was known as a sea port on the Gulf of Aqaba used by the Nabataean Arabs to store their goods before moving them overland to Suez through the Sinai valleys, which gave them control of the trade route between east and west across Sinai and the port of Dahab. The English reference does not mention the Nabataean phase at all, so it is given here as the Arabic reference has it.",
+            "ar": "قبل ما تبقى قرية صيد كانت مينا، والمرجع العربي هو اللي شايل الحكاية دي. بيسجل إن دهب كانت معروفة كمينا بحري على خليج العقبة استخدمه العرب الأنباط لتخزين بضاعتهم قبل نقلها براً للسويس عبر أودية سيناء، وده خلاهم يتحكموا في طريق التجارة بين الشرق والغرب عبر سيناء ومينا دهب. والمرجع الإنجليزي ما بيذكرش المرحلة النبطية خالص، فهي مكتوبة هنا زي ما المرجع العربي بيقولها."
           },
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8"
@@ -11961,8 +11980,8 @@
         },
         {
           "text": {
-            "en": "The modern town's own story starts small and turns in the 1990s. The Arabic reference and the state information service give the same sequence: a small fishing village, then fame in the 1990s after the Egyptian government gave it particular attention and hotels and tourist villages were built in the middle of it, with some Bedouin still living there. The tourism authority's page describes the same place from the visitor's side, calling it formerly a Bedouin fishing village and now one of the country's top diving and windsurfing spots.",
-            "ar": "حكاية البلد الحديثة بتبدأ صغيرة وبتتقلب في التسعينات. المرجع العربي وجهاز الاستعلامات بيدوا نفس الترتيب: قرية صيد صغيرة، وبعدها شهرة في التسعينات بعد ما الحكومة المصرية اهتمت بيها وبنَت فنادق وقرى سياحية في قلبها، ولسه فيه بدو ساكنين فيها. وصفحة هيئة تنشيط السياحة بتوصف نفس المكان من ناحية الزائر، وبتسميه قرية صيد بدوية سابقاً ومكان من أهم أماكن الغوص والركمجة في البلد دلوقتي."
+            "en": "The modern town's own story starts small and turns in the 1990s. The Arabic reference and the state information service give the same sequence: a small fishing village, then fame after the Egyptian government gave it particular attention and hotels and tourist villages were built in the middle of it, with some Bedouin still living there. The tourism authority's page describes the same place from the visitor's side, calling it formerly a Bedouin fishing village and now one of the country's top diving and windsurfing spots.",
+            "ar": "حكاية البلد الحديثة بتبدأ صغيرة وبتتقلب بعد كده. المرجع العربي وجهاز الاستعلامات بيدوا نفس الترتيب: قرية صيد صغيرة، وبعدها شهرة بعد ما الحكومة المصرية اهتمت بيها وبنَت فنادق وقرى سياحية في قلبها، ولسه فيه بدو ساكنين فيها. وصفحة هيئة تنشيط السياحة بتوصف نفس المكان من ناحية الزائر، وبتسميه قرية صيد بدوية سابقاً ومكان من أهم أماكن الغوص والركمجة في البلد دلوقتي."
           },
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8",
@@ -11977,7 +11996,23 @@
           },
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8"
-          ]
+          ],
+          "numberSources": {
+            "1982": {
+              "urls": [
+                "https://www.britannica.com/place/Sinai-Peninsula",
+                "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8"
+              ],
+              "reason": "Britannica records that the Sinai was returned to Egypt in 1982 under the peace treaty and mentions the 1973 war, and the Arabic reference gives the same two years."
+            },
+            "1973": {
+              "urls": [
+                "https://www.britannica.com/place/Sinai-Peninsula",
+                "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%A8"
+              ],
+              "reason": "Britannica records that the Sinai was returned to Egypt in 1982 under the peace treaty and mentions the 1973 war, and the Arabic reference gives the same two years."
+            }
+          }
         },
         {
           "text": {
@@ -12002,8 +12037,8 @@
         },
         {
           "text": {
-            "en": "The numbers are small and the distances are not agreed. The English reference gives 3,169 people in 2023, an area of 1,083 square kilometres and an elevation of 21 metres; the Arabic reference gives 4,479 for November 2006. The distance to Sharm el-Sheikh comes out as about 80 kilometres in the English reference, 81 in the state information service's page, 90 in the tourism authority's and 100 in the Arabic reference, so all four are recorded here as their sources state them.",
-            "ar": "الأرقام صغيرة والمسافات مش متفق عليها. المرجع الإنجليزي بيدي 3,169 نفس سنة 2023، ومساحة 1,083 كيلومتر مربع، وارتفاع 21 متر؛ والمرجع العربي بيدي 4,479 في نوفمبر 2006. والمسافة لشرم الشيخ بتطلع حوالي 80 كيلومتر في المرجع الإنجليزي، و81 في صفحة جهاز الاستعلامات، و90 في هيئة تنشيط السياحة، و100 في المرجع العربي، فالأربعة متسجلين هنا زي ما مصادرهم بتقولهم."
+            "en": "The numbers are small and the sources do not agree on the distances. The English and Arabic references give different population figures, different areas and different elevations for the same town, and the distance to Sharm el-Sheikh comes out differently in each of the four sources on this page. None of those figures is printed here, because each one has a single publisher behind it.",
+            "ar": "الأرقام صغيرة والمسافات مش متفق عليها. المرجعين الإنجليزي والعربي بيدوا أعداد سكان مختلفة ومساحات مختلفة وارتفاعات مختلفة لنفس البلد، والمسافة لشرم الشيخ بتطلع مختلفة في كل واحد من الأربع مصادر اللي على الصفحة دي. ومفيش رقم من دول مكتوب هنا، لأن كل واحد منهم وراه ناشر واحد."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Dahab",
@@ -12031,7 +12066,8 @@
       "https://www.experienceegypt.eg/en/city/33/dahab": "Experience Egypt, Dahab (Egyptian Tourism Authority)",
       "https://beta.sis.gov.eg/en/egypt/tourism/famous-cities/dahab/": "State Information Service, Dahab",
       "https://en.wikipedia.org/wiki/Blue_Hole_(Red_Sea)": "Blue Hole (Red Sea), English Wikipedia"
-    }
+    },
+    "numberAudit": "2027-01-01"
   },
   "saint-catherine-s-monastery": {
     "see": {
