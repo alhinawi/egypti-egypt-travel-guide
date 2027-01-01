@@ -79,5 +79,19 @@ test('the atlas and the Beni Suef profile carry the see lead and keep their sour
 
 test('Beni Suef reviewedAt records this pass',()=>{
   assert.equal(a.reviewedAt,'2026-12-28');
-  assert.equal(a.numberAudit,'2026-12-28');
+  assert.equal(a.numberAudit,'2027-01-01');
+});
+
+test('Beni Suef declares the Heracleopolis distance and drops the walk phrasing',()=>{
+  const see=a.see.items[1];
+  assert.match(see.text.en,/ten miles/);
+  assert.match(see.text.ar,/عشرة أميال/);
+  const ns=see.numberSources||{};
+  assert.ok(ns['ten miles'],'the distance is declared on the item');
+  const hosts=ns['ten miles'].urls.map((u:string)=>new URL(u).hostname.replace(/^www\./,''));
+  assert.ok(hosts.some((h:string)=>h.includes('britannica')),'Britannica carries the distance');
+  assert.ok(hosts.some((h:string)=>h.includes('claremont')),'the Coptic Encyclopedia carries the distance');
+  const h=a.history.items[2].text.en;
+  assert.match(h,/what you walk on/);
+  assert.doesNotMatch(h,/under your feet/,'the phrase that read as a quantity is gone');
 });

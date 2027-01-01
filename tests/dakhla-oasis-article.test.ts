@@ -70,5 +70,13 @@ test('the atlas and the New Valley profile carry the see lead and keep their sou
 
 test('Dakhla reviewedAt records this pass',()=>{
   assert.equal(a.reviewedAt,'2026-12-28');
-  assert.equal(a.numberAudit,'2026-12-28');
+  assert.equal(a.numberAudit,'2027-01-01');
+});
+
+test('Dakhla carries no Deir el-Hagar distance in either language',()=>{
+  const joined=itemTexts('history')+' '+itemTexts('see')+' '+arAll('history')+' '+arAll('see');
+  assert.doesNotMatch(joined,/ten kilometres/i,'the disputed distance is gone in English');
+  assert.doesNotMatch(joined,/عشرة كيلومتر/,'the disputed distance is gone in Arabic');
+  assert.match(a.history.items[2].text.en,/western edge/);
+  assert.match(a.see.items[1].text.en,/western edge/);
 });
