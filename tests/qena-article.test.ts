@@ -81,7 +81,7 @@ test('the atlas and the Qena profile carry the see lead and keep their sources',
 
 test('Qena reviewedAt records this pass',()=>{
   assert.equal(a.reviewedAt,'2026-12-28');
-  assert.equal(a.numberAudit,'2026-12-28');
+  assert.equal(a.numberAudit,'2027-01-01');
   assert.equal(a.sources_verified,true);
 });
 

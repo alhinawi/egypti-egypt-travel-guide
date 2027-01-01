@@ -682,28 +682,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -1182,28 +1182,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -1765,28 +1765,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -2360,28 +2360,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -2544,6 +2544,13 @@
                 "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D8%A8%D9%86_%D8%B7%D9%88%D9%84%D9%88%D9%86"
               ]
             },
+            "868": {
+              "urls": [
+                "https://www.archnet.org/sites/1522",
+                "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
+                "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D8%A8%D9%86_%D8%B7%D9%88%D9%84%D9%88%D9%86"
+              ]
+            },
             "876": {
               "urls": [
                 "https://egymonuments.gov.eg/en/monuments/ahmad-ibn-tulun-mosque/",
@@ -2554,13 +2561,6 @@
             "879": {
               "urls": [
                 "https://egymonuments.gov.eg/en/monuments/ahmad-ibn-tulun-mosque/",
-                "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
-                "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D8%A8%D9%86_%D8%B7%D9%88%D9%84%D9%88%D9%86"
-              ]
-            },
-            "868": {
-              "urls": [
-                "https://www.archnet.org/sites/1522",
                 "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
                 "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D8%A8%D9%86_%D8%B7%D9%88%D9%84%D9%88%D9%86"
               ]
@@ -2998,28 +2998,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -3279,13 +3279,13 @@
             "https://www.britannica.com/topic/Pyramids-of-Giza"
           ],
           "numberSources": {
-            "7000": {
+            "4000": {
               "urls": [
                 "https://en.wikipedia.org/wiki/Giza_pyramid_complex"
               ],
               "reason": "G 7000 and G 4000 are cemetery designations given by the excavators, not measurements; they appear in the English and Arabic references, which count as one publisher family, and no independent second site lists the labels."
             },
-            "4000": {
+            "7000": {
               "urls": [
                 "https://en.wikipedia.org/wiki/Giza_pyramid_complex"
               ],
@@ -3315,6 +3315,18 @@
                 "https://whc.unesco.org/en/list/86/"
               ],
               "reason": "The figures come from UNESCO's own decision on the property, which is the primary record of the works it describes; no independent second publisher reports the same decision details."
+            },
+            "two kilometres": {
+              "urls": [
+                "https://whc.unesco.org/en/decisions/3161/"
+              ],
+              "reason": "The distance comes from UNESCO's own decision on the property, which is the primary record of the works it describes; no independent second publisher reports the same decision details."
+            },
+            "كيلومترين": {
+              "urls": [
+                "https://whc.unesco.org/en/decisions/3161/"
+              ],
+              "reason": "The distance comes from UNESCO's own decision on the property, which is the primary record of the works it describes; no independent second publisher reports the same decision details."
             }
           }
         }
@@ -3468,7 +3480,7 @@
       "source": "https://en.wikipedia.org/wiki/Giza_pyramid_complex"
     },
     "sources_verified": true,
-    "numberAudit": "2026-12-28"
+    "numberAudit": "2027-01-01"
   },
   "saqqara": {
     "see": {
@@ -3630,28 +3642,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -4063,7 +4075,7 @@
             "https://re.public.polimi.it/bitstream/11311/971814/1/belmagliPP15031.pdf"
           ],
           "numberSources": {
-            "220 metres": {
+            "105": {
               "urls": [
                 "https://www.ancient-egypt.org/topography/dashur/red_pyramid.html",
                 "https://en.wikipedia.org/wiki/Dahshur",
@@ -4072,7 +4084,7 @@
               ],
               "reason": "ancient-egypt.org gives the Red Pyramid a 220 m base and 105 m height, and Belmonte and Magli's Table 1 gives the same pair."
             },
-            "105": {
+            "220 metres": {
               "urls": [
                 "https://www.ancient-egypt.org/topography/dashur/red_pyramid.html",
                 "https://en.wikipedia.org/wiki/Dahshur",
@@ -4202,28 +4214,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -4388,6 +4400,24 @@
             "https://re.public.polimi.it/bitstream/11311/971814/1/belmagliPP15031.pdf"
           ],
           "numberSources": {
+            "10": {
+              "urls": [
+                "https://re.public.polimi.it/bitstream/11311/971814/1/belmagliPP15031.pdf"
+              ],
+              "reason": "Krauss's reading of the same quarry marks, given in the copy as his attribution and contested by other scholars"
+            },
+            "11": {
+              "urls": [
+                "https://re.public.polimi.it/bitstream/11311/971814/1/belmagliPP15031.pdf"
+              ],
+              "reason": "the upper end of Krauss's range on the same quarry marks, attributed in the copy to him and to Romer"
+            },
+            "17": {
+              "urls": [
+                "https://re.public.polimi.it/bitstream/11311/971814/1/belmagliPP15031.pdf"
+              ],
+              "reason": "Stadelmann's reading of the quarry marks, given in the copy as his attribution rather than as the page's own figure"
+            },
             "105 metres": {
               "urls": [
                 "https://www.ancient-egypt.org/topography/dashur/red_pyramid.html",
@@ -4414,24 +4444,6 @@
                 "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%B4%D9%88%D8%B1"
               ],
               "reason": "43°22' on ancient-egypt.org and 43°40' in Belmonte and Magli: the gap disappears at the approximation the copy writes."
-            },
-            "17": {
-              "urls": [
-                "https://re.public.polimi.it/bitstream/11311/971814/1/belmagliPP15031.pdf"
-              ],
-              "reason": "Stadelmann's reading of the quarry marks, given in the copy as his attribution rather than as the page's own figure"
-            },
-            "10": {
-              "urls": [
-                "https://re.public.polimi.it/bitstream/11311/971814/1/belmagliPP15031.pdf"
-              ],
-              "reason": "Krauss's reading of the same quarry marks, given in the copy as his attribution and contested by other scholars"
-            },
-            "11": {
-              "urls": [
-                "https://re.public.polimi.it/bitstream/11311/971814/1/belmagliPP15031.pdf"
-              ],
-              "reason": "the upper end of Krauss's range on the same quarry marks, attributed in the copy to him and to Romer"
             }
           }
         },
@@ -4466,16 +4478,16 @@
             "https://www.reuters.com/article/world/egypt-opens-sneferus-bent-pyramid-in-dahshur-to-public-idUSKCN1U80KD/"
           ],
           "numberSources": {
-            "2019": {
+            "1965": {
               "urls": [
-                "https://www.bbc.com/news/world-middle-east-48976265",
                 "https://www.egyptindependent.com/gizas-bent-pyramid-alkaa-pyramid-open-to-public-for-first-time-since-1965/",
                 "https://en.wikipedia.org/wiki/Dahshur",
                 "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%B4%D9%88%D8%B1"
               ]
             },
-            "1965": {
+            "2019": {
               "urls": [
+                "https://www.bbc.com/news/world-middle-east-48976265",
                 "https://www.egyptindependent.com/gizas-bent-pyramid-alkaa-pyramid-open-to-public-for-first-time-since-1965/",
                 "https://en.wikipedia.org/wiki/Dahshur",
                 "https://ar.wikipedia.org/wiki/%D8%AF%D9%87%D8%B4%D9%88%D8%B1"
@@ -4928,19 +4940,17 @@
             "https://www.sis.gov.eg/Story/101047/Baharia-Oasis-and-sulfur-eyes?lang=en-us"
           ],
           "numberSources": {
-            "10,000": {
-              "urls": [
-                "http://www.giza.gov.eg/Tourism1/Monuments/Oasis/GoldenMummies.aspx",
-                "https://science.nasa.gov/earth/earth-observatory/bahariya-oasis-88225/",
-                "https://www.sis.gov.eg/Story/101047/Baharia-Oasis-and-sulfur-eyes?lang=en-us"
-              ],
-              "reason": "The figure is an estimate of what the cemetery may hold, not a count of what was excavated, and three publishers state it as an estimate; the copy says «حوالي عشرة آلاف» and says plainly that nothing like that has been dug."
-            },
             "1995": {
               "urls": [
                 "https://en.wikipedia.org/wiki/Bahariya_Oasis"
               ],
               "reason": "Quoted as the encyclopedia's own date for the discovery; the item sets it against the governorate page and against Hawass and says the three disagree, so the year is reported, not asserted."
+            },
+            "1996": {
+              "urls": [
+                "https://www.egyptiansociety.co.za/discovering-the-valley-of-the-golden-mummies/"
+              ],
+              "reason": "Quoted as Hawass's own starting point for the season in his account, set against the other publishers in the same item, which says plainly that no single year is being asserted."
             },
             "1999": {
               "urls": [
@@ -4948,11 +4958,13 @@
               ],
               "reason": "Quoted as the encyclopedia's own date for the start of digging, set against the other publishers in the same item, which says plainly that no single year is being asserted."
             },
-            "1996": {
+            "10,000": {
               "urls": [
-                "https://www.egyptiansociety.co.za/discovering-the-valley-of-the-golden-mummies/"
+                "http://www.giza.gov.eg/Tourism1/Monuments/Oasis/GoldenMummies.aspx",
+                "https://science.nasa.gov/earth/earth-observatory/bahariya-oasis-88225/",
+                "https://www.sis.gov.eg/Story/101047/Baharia-Oasis-and-sulfur-eyes?lang=en-us"
               ],
-              "reason": "Quoted as Hawass's own starting point for the season in his account, set against the other publishers in the same item, which says plainly that no single year is being asserted."
+              "reason": "The figure is an estimate of what the cemetery may hold, not a count of what was excavated, and three publishers state it as an estimate; the copy says «حوالي عشرة آلاف» and says plainly that nothing like that has been dug."
             }
           }
         },
@@ -5181,14 +5193,14 @@
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 30.45,
           "low_c": 23.94,
           "mean_c": 27.12
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 31.03,
           "low_c": 24.44,
           "mean_c": 27.75
@@ -5280,32 +5292,6 @@
             "https://www.cealex.org/promotion-and-dissemination/exhibitions/1798-alexandria-as-seen-by-bonapartes-scholars/qaitbay-fort/"
           ],
           "numberSources": {
-            "1303": {
-              "urls": [
-                "https://www.cealex.org/promotion-and-dissemination/exhibitions/1798-alexandria-as-seen-by-bonapartes-scholars/qaitbay-fort/",
-                "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben"
-              ],
-              "reason": "the CEAlex account says the Pharos collapsed after the 1303 earthquake, and Discover Islamic Art dates the destruction to AH 702 / AD 1303."
-            },
-            "882 AH": {
-              "urls": [
-                "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben",
-                "https://egymonuments.gov.eg/en/monuments/qaitbay-fort"
-              ],
-              "reason": "the ministry gives 882 AH / 1477 for Qaitbay's visit and the order to build, and Discover Islamic Art gives the same AH 882 / AD 1477 visit."
-            },
-            "1477": {
-              "urls": [
-                "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben"
-              ],
-              "reason": "the ministry gives 882 AH / 1477 for Qaitbay's visit and the order to build, and Discover Islamic Art gives the same AH 882 / AD 1477 visit."
-            },
-            "884 AH": {
-              "urls": [
-                "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben"
-              ],
-              "reason": "the ministry dates the completion to 884 AH / 1479 and Discover Islamic Art gives the monument's date as AH 884 / AD 1479."
-            },
             "882": {
               "urls": [
                 "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben",
@@ -5319,12 +5305,38 @@
               ],
               "reason": "the ministry dates the completion to 884 AH / 1479 and Discover Islamic Art gives the monument's date as AH 884 / AD 1479."
             },
+            "1303": {
+              "urls": [
+                "https://www.cealex.org/promotion-and-dissemination/exhibitions/1798-alexandria-as-seen-by-bonapartes-scholars/qaitbay-fort/",
+                "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben"
+              ],
+              "reason": "the CEAlex account says the Pharos collapsed after the 1303 earthquake, and Discover Islamic Art dates the destruction to AH 702 / AD 1303."
+            },
+            "1477": {
+              "urls": [
+                "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben"
+              ],
+              "reason": "the ministry gives 882 AH / 1477 for Qaitbay's visit and the order to build, and Discover Islamic Art gives the same AH 882 / AD 1477 visit."
+            },
             "1479": {
               "urls": [
                 "https://egymonuments.gov.eg/en/monuments/qaitbay-fort",
                 "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben"
               ],
               "reason": "the ministry dates the completion to 884 AH / 1479 and Discover Islamic Art gives the monument's date as AH 884 / AD 1479, so the Gregorian year is written beside the Hegira one exactly as 882 AH is."
+            },
+            "882 AH": {
+              "urls": [
+                "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben",
+                "https://egymonuments.gov.eg/en/monuments/qaitbay-fort"
+              ],
+              "reason": "the ministry gives 882 AH / 1477 for Qaitbay's visit and the order to build, and Discover Islamic Art gives the same AH 882 / AD 1477 visit."
+            },
+            "884 AH": {
+              "urls": [
+                "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben"
+              ],
+              "reason": "the ministry dates the completion to 884 AH / 1479 and Discover Islamic Art gives the monument's date as AH 884 / AD 1479."
             }
           }
         },
@@ -5388,19 +5400,19 @@
             "https://egymonuments.gov.eg/en/monuments/qaitbay-fort"
           ],
           "numberSources": {
-            "1882": {
-              "urls": [
-                "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben",
-                "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay"
-              ],
-              "reason": "Discover Islamic Art places the Orabi revolt and the British bombardment in AH 1299 / AD 1882, and the English reference gives 1882 for the shelling."
-            },
             "1799": {
               "urls": [
                 "https://www.cealex.org/promotion-and-dissemination/exhibitions/1798-alexandria-as-seen-by-bonapartes-scholars/qaitbay-fort/",
                 "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay"
               ],
               "reason": "the CEAlex exhibition dates its plan of the fort to 23 September 1799 and shows the Description de l'Egypte plates, and the English reference dates Cassas's drawings to 1799."
+            },
+            "1882": {
+              "urls": [
+                "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B10%3Ben",
+                "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay"
+              ],
+              "reason": "Discover Islamic Art places the Orabi revolt and the British bombardment in AH 1299 / AD 1882, and the English reference gives 1882 for the shelling."
             }
           }
         },
@@ -5583,14 +5595,14 @@
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 30.45,
           "low_c": 23.94,
           "mean_c": 27.12
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 31.03,
           "low_c": 24.44,
           "mean_c": 27.75
@@ -5937,14 +5949,14 @@
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 30.45,
           "low_c": 23.94,
           "mean_c": 27.12
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 31.03,
           "low_c": 24.44,
           "mean_c": 27.75
@@ -6260,14 +6272,14 @@
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 30.45,
           "low_c": 23.94,
           "mean_c": 27.12
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 31.03,
           "low_c": 24.44,
           "mean_c": 27.75
@@ -6519,7 +6531,21 @@
             "300 tons": [
               "https://egymonuments.gov.eg/en/archaeological-sites/karnak",
               "https://www.obelisks.org/en/karnak.htm"
-            ]
+            ],
+            "اتنين وبضع طن": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/archaeological-sites/karnak",
+                "https://www.obelisks.org/en/karnak.htm"
+              ],
+              "reason": "The two publishers differ by a metre or two and a few tons; the phrase is the tolerance between them, not a measurement of its own."
+            },
+            "متر أو اتنين وبضع طن": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/archaeological-sites/karnak",
+                "https://www.obelisks.org/en/karnak.htm"
+              ],
+              "reason": "The two publishers differ by a metre or two and a few tons; the phrase is the tolerance between them, not a measurement of its own."
+            }
           }
         },
         {
@@ -6619,7 +6645,7 @@
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 41.43,
           "low_c": 25.72,
           "mean_c": 33.85
@@ -6654,7 +6680,7 @@
         },
         {
           "month": 12,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 24.18,
           "low_c": 8.57,
           "mean_c": 16.08
@@ -6709,11 +6735,11 @@
             "https://whc.unesco.org/en/list/87/"
           ],
           "numberSources": {
-            "305": [
-              "https://egymonuments.gov.eg/en/archaeological-sites/karnak",
-              "https://en.wikipedia.org/wiki/Karnak"
+            "87": [
+              "https://www.britannica.com/topic/Karnak",
+              "https://whc.unesco.org/en/list/87/"
             ],
-            "30 BC": [
+            "305": [
               "https://egymonuments.gov.eg/en/archaeological-sites/karnak",
               "https://en.wikipedia.org/wiki/Karnak"
             ],
@@ -6721,9 +6747,9 @@
               "https://www.britannica.com/topic/Karnak",
               "https://whc.unesco.org/en/list/87/"
             ],
-            "87": [
-              "https://www.britannica.com/topic/Karnak",
-              "https://whc.unesco.org/en/list/87/"
+            "30 BC": [
+              "https://egymonuments.gov.eg/en/archaeological-sites/karnak",
+              "https://en.wikipedia.org/wiki/Karnak"
             ]
           }
         },
@@ -6945,7 +6971,7 @@
       "lon": 32.6583,
       "source": "https://en.wikipedia.org/wiki/Karnak"
     },
-    "numberAudit": "2026-12-27"
+    "numberAudit": "2027-01-01"
   },
   "luxor-temple": {
     "see": {
@@ -7123,7 +7149,7 @@
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 41.43,
           "low_c": 25.72,
           "mean_c": 33.85
@@ -7158,7 +7184,7 @@
         },
         {
           "month": 12,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 24.18,
           "low_c": 8.57,
           "mean_c": 16.08
@@ -7284,15 +7310,15 @@
             "https://arce.org/project/luxor-temple-abul-hajjaj-mosque-documentation/"
           ],
           "numberSources": {
+            "87": [
+              "https://whc.unesco.org/en/list/87/",
+              "https://en.wikipedia.org/wiki/Luxor_Temple"
+            ],
             "1884": [
               "https://en.wikipedia.org/wiki/Luxor_Temple",
               "https://arce.org/project/luxor-temple-abul-hajjaj-mosque-documentation/"
             ],
             "1979": [
-              "https://whc.unesco.org/en/list/87/",
-              "https://en.wikipedia.org/wiki/Luxor_Temple"
-            ],
-            "87": [
               "https://whc.unesco.org/en/list/87/",
               "https://en.wikipedia.org/wiki/Luxor_Temple"
             ]
@@ -7520,7 +7546,7 @@
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 41.43,
           "low_c": 25.72,
           "mean_c": 33.85
@@ -7555,7 +7581,7 @@
         },
         {
           "month": 12,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 24.18,
           "low_c": 8.57,
           "mean_c": 16.08
@@ -7657,17 +7683,17 @@
             "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83"
           ],
           "numberSources": {
-            "65": {
-              "urls": [
-                "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
-              ],
-              "reason": "The English reference's summary count of tombs and chambers; its own history section gives at least 63 and the Arabic reference gives 63, so the item prints the discrepancy rather than picking one, and the figure stands with this reason."
-            },
             "63": {
               "urls": [
                 "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
               ],
               "reason": "The English reference's own history section gives at least 63 against its summary's 65, and the Arabic reference gives 63; both are Wikipedia, so the figure stands with this reason and the item shows the two counts side by side."
+            },
+            "65": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
+              ],
+              "reason": "The English reference's summary count of tombs and chambers; its own history section gives at least 63 and the Arabic reference gives 63, so the item prints the discrepancy rather than picking one, and the figure stands with this reason."
             }
           }
         },
@@ -7681,22 +7707,22 @@
             "https://www.britannica.com/place/Valley-of-the-Kings"
           ],
           "numberSources": {
+            "62": [
+              "https://www.britannica.com/place/Valley-of-the-Kings",
+              "https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings"
+            ],
             "120": {
               "urls": [
                 "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
               ],
               "reason": "The chamber count for KV5 comes from the English reference alone; the Theban Mapping Project records the tomb's excavation but the figure as written is not printed on the pages this article cites, so it stands with this reason and is described as more than 120."
-            },
-            "62": [
-              "https://www.britannica.com/place/Valley-of-the-Kings",
-              "https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings"
-            ]
+            }
           }
         },
         {
           "text": {
-            "en": "The rock fought back, and the plans show it. The English reference describes the geology as over a thousand feet of limestone with marl and shale layers, the shale expanding when wet and forcing the stone apart, and says some tombs were altered in shape and size according to the rock the builders met. It gives two examples that make the point better than any explanation: Setnakhte began KV11, broke into the tomb of Amenmesse by accident, abandoned it and took over Twosret's KV14 instead, and Ramesses III later extended his father's abandoned cutting; Ramesses II's tomb went back to the early bent-axis plan, probably because of the shale. The Theban Mapping Project, which surveys the tombs, describes the same rock in more detail: a plateau of limestone strata of the Theban Formation with bands of Isna shale among them, shale that swells when it meets moisture and breaks the hillside apart, damage recorded in KV7, KV13, KV17 and KV20, limestone running from sound in KV57 to fractured and weak in the lower reaches of KV11, and plans altered where a cutting met a different stratum.",
-            "ar": "الصخر قاوم، والتخطيطات بتوضح كده. المرجع الإنجليزي بيوصف الجيولوجيا بأكتر من ألف قدم من الحجر الجيري مع طبقات مارل وطفل صفحي، والطفل بيتمدد مع المية ويفرّق الحجر، وبيقول إن بعض المقابر اتغير شكلها وحجمها حسب الصخر اللي البناة قابلوه. وبييدي مثالين بيوضحوا أكتر من أي شرح: ست نخت بدأ مقبرة 11، واخترق بالغلط مقبرة آمون مسو، وسابها وخد مقبرة توسرت 14 بدلها، وبعدها رمسيس الثالث كمّل حفر أبوه المهجور؛ ومقبرة رمسيس الثاني رجعت لتخطيط المحور المقوس القديم، والسبب على الأغلب الطفل الصفحي. ومشروع خرائط طيبة اللي بيمسح المقابر بيوصف نفس الصخر بتفصيل أكتر: هضبة من طبقات الحجر الجيري من تكوين طيبة وفيها حزام من طفلة إسنا، طفلة بتنتفخ لما تلمس رطوبة وبتفكك الجبل، وأضرار مسجلة في مقبرة رمسيس الثاني ومقبرة سيتي الأول ومقبرة تحتمس الأول وحتشبسوت، والحجر بتتراوح جودته من سليم في مقبرة حور محب لمتشقق وضعيف في الأجزاء الواطية من مقبرة رمسيس الثالث، وتخطيطات اتغيرت لما الحفر قابل طبقة مختلفة."
+            "en": "The rock fought back, and the plans show it. The English reference describes the geology as a deep sequence of limestone with marl and shale layers, the shale expanding when wet and forcing the stone apart, and says some tombs were altered in shape and size according to the rock the builders met. It gives two examples that make the point better than any explanation: Setnakhte began KV11, broke into the tomb of Amenmesse by accident, abandoned it and took over Twosret's KV14 instead, and Ramesses III later extended his father's abandoned cutting; Ramesses II's tomb went back to the early bent-axis plan, probably because of the shale. The Theban Mapping Project, which surveys the tombs, describes the same rock in more detail: a plateau of limestone strata of the Theban Formation with bands of Isna shale among them, shale that swells when it meets moisture and breaks the hillside apart, damage recorded in KV7, KV13, KV17 and KV20, limestone running from sound in KV57 to fractured and weak in the lower reaches of KV11, and plans altered where a cutting met a different stratum.",
+            "ar": "الصخر قاوم، والتخطيطات بتوضح كده. المرجع الإنجليزي بيوصف الجيولوجيا بحجر جيري عميق مع طبقات مارل وطفل صفحي، والطفل بيتمدد مع المية ويفرّق الحجر، وبيقول إن بعض المقابر اتغير شكلها وحجمها حسب الصخر اللي البناة قابلوه. وبييدي مثالين بيوضحوا أكتر من أي شرح: ست نخت بدأ مقبرة 11، واخترق بالغلط مقبرة آمون مسو، وسابها وخد مقبرة توسرت 14 بدلها، وبعدها رمسيس الثالث كمّل حفر أبوه المهجور؛ ومقبرة رمسيس الثاني رجعت لتخطيط المحور المقوس القديم، والسبب على الأغلب الطفل الصفحي. ومشروع خرائط طيبة اللي بيمسح المقابر بيوصف نفس الصخر بتفصيل أكتر: هضبة من طبقات الحجر الجيري من تكوين طيبة وفيها حزام من طفلة إسنا، طفلة بتنتفخ لما تلمس رطوبة وبتفكك الجبل، وأضرار مسجلة في مقبرة رمسيس الثاني ومقبرة سيتي الأول ومقبرة تحتمس الأول وحتشبسوت، والحجر بتتراوح جودته من سليم في مقبرة حور محب لمتشقق وضعيف في الأجزاء الواطية من مقبرة رمسيس الثالث، وتخطيطات اتغيرت لما الحفر قابل طبقة مختلفة."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
@@ -7770,7 +7796,7 @@
       "lon": 32.602358,
       "source": "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83"
     },
-    "numberAudit": "2026-12-28"
+    "numberAudit": "2027-01-01"
   },
   "hatshepsut": {
     "see": {
@@ -7951,7 +7977,7 @@
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 41.43,
           "low_c": 25.72,
           "mean_c": 33.85
@@ -7986,7 +8012,7 @@
         },
         {
           "month": 12,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 24.18,
           "low_c": 8.57,
           "mean_c": 16.08
@@ -8057,15 +8083,7 @@
             "https://egymonuments.gov.eg/en/archaeological-sites/deir-al-bahari/"
           ],
           "numberSources": {
-            "1479 BC": [
-              "https://www.britannica.com/biography/Hatshepsut",
-              "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
-            ],
-            "1458 BC": [
-              "https://www.britannica.com/biography/Hatshepsut",
-              "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
-            ],
-            "1479": [
+            "1458": [
               "https://www.britannica.com/biography/Hatshepsut",
               "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
             ],
@@ -8073,7 +8091,15 @@
               "https://www.britannica.com/biography/Hatshepsut",
               "https://egymonuments.gov.eg/en/archaeological-sites/deir-al-bahari/"
             ],
-            "1458": [
+            "1479": [
+              "https://www.britannica.com/biography/Hatshepsut",
+              "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
+            ],
+            "1479 BC": [
+              "https://www.britannica.com/biography/Hatshepsut",
+              "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
+            ],
+            "1458 BC": [
               "https://www.britannica.com/biography/Hatshepsut",
               "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
             ]
@@ -8120,6 +8146,13 @@
           ],
           "singleSource": "The published study of the Polish conservation work gives the three terrace elevations but not the overall length, width and height; the 273.5 by 105 by 24.5 metres and the 37-metre causeway in front of the temple appear only on the English reference, so the item keeps those measurements with one publisher and says so here instead of dropping them.",
           "numberSources": {
+            "97": {
+              "urls": [
+                "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
+                "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/"
+              ],
+              "reason": "The published study of the Polish conservation work gives the three terrace elevations but not the overall length, width and height; the 273.5 by 105 by 24.5 metres and the 37-metre causeway in front of the temple appear only on the English reference, so the item keeps those measurements with one publisher and says so here instead of dropping them."
+            },
             "273.5 metres": {
               "urls": [
                 "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
@@ -8142,13 +8175,6 @@
               "reason": "The published study of the Polish conservation work gives the three terrace elevations but not the overall length, width and height; the 273.5 by 105 by 24.5 metres and the 37-metre causeway in front of the temple appear only on the English reference, so the item keeps those measurements with one publisher and says so here instead of dropping them."
             },
             "37 metres": {
-              "urls": [
-                "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
-                "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/"
-              ],
-              "reason": "The published study of the Polish conservation work gives the three terrace elevations but not the overall length, width and height; the 273.5 by 105 by 24.5 metres and the 37-metre causeway in front of the temple appear only on the English reference, so the item keeps those measurements with one publisher and says so here instead of dropping them."
-            },
-            "97": {
               "urls": [
                 "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
                 "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/"
@@ -8253,10 +8279,6 @@
               "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/",
               "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
             ],
-            "1968": [
-              "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/",
-              "https://www.britannica.com/place/Dayr-al-Bahri"
-            ],
             "1925": [
               "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/",
               "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
@@ -8268,6 +8290,10 @@
             "1961": [
               "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/",
               "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
+            ],
+            "1968": [
+              "https://architectus.pwr.edu.pl/en/articles/hatshepsut-temple-in-deir-al-bahari-egypt-research-and-conservation-work/",
+              "https://www.britannica.com/place/Dayr-al-Bahri"
             ]
           }
         },
@@ -8375,8 +8401,8 @@
       "items": [
         {
           "text": {
-            "en": "The water is the whole reason the temple stands where it does. The complex sits on Agilkia, an island in the reservoir of the Aswan Low Dam, and the original Philae island is a few hundred metres away under the same water. The Arabic reference records the engineering in detail, including the steel plates and the sand washed in from the cataract quarries, which is worth knowing before you look at a temple that appears to have always been there. Britannica gives the island's size before the dam and records the move to higher ground on Agilkia.",
-            "ar": "المية هي السبب الكامل إن المعبد في المكان ده. المجموعة على أجيليكا، جزيرة في بحيرة سد أسوان الأول، وجزيرة فيلة الأصلية على بعد كام مية متر تحت نفس المية. والمرجع العربي بيسجل الهندسة بالتفصيل، ومنها ألواح الصلب والرمل اللي اتغسل من محاجر الشلال، وده يستاهل تعرفه قبل ما تبص لمعبد شكله كأنه كان هنا من الأول. وبريتانيكا بتدي مقاس الجزيرة قبل السد وبتسجل النقل لأرض أعلى على أجيليكا."
+            "en": "The water is the whole reason the temple stands where it does. The complex sits on Agilkia, an island in the reservoir of the Aswan Low Dam, and the original Philae island lies under the same water close by. The Arabic reference records the engineering in detail, including the steel plates and the sand washed in from the cataract quarries, which is worth knowing before you look at a temple that appears to have always been there. Britannica gives the island's size before the dam and records the move to higher ground on Agilkia.",
+            "ar": "المية هي السبب الكامل إن المعبد في المكان ده. المجموعة على أجيليكا، جزيرة في بحيرة سد أسوان الأول، وجزيرة فيلة الأصلية تحت نفس المية قريبة من هنا. والمرجع العربي بيسجل الهندسة بالتفصيل، ومنها ألواح الصلب والرمل اللي اتغسل من محاجر الشلال، وده يستاهل تعرفه قبل ما تبص لمعبد شكله كأنه كان هنا من الأول. وبريتانيكا بتدي مقاس الجزيرة قبل السد وبتسجل النقل لأرض أعلى على أجيليكا."
           },
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9",
@@ -8512,21 +8538,21 @@
         },
         {
           "month": 6,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 41.61,
           "low_c": 26.73,
           "mean_c": 34.39
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 41.91,
           "low_c": 27.76,
           "mean_c": 35.07
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 41.92,
           "low_c": 27.93,
           "mean_c": 34.98
@@ -8547,7 +8573,7 @@
         },
         {
           "month": 11,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 29.77,
           "low_c": 16.2,
           "mean_c": 22.7
@@ -8766,7 +8792,7 @@
       "lon": 32.88944444,
       "source": "https://en.wikipedia.org/wiki/Philae_temple_complex"
     },
-    "numberAudit": "2026-12-28"
+    "numberAudit": "2027-01-01"
   },
   "abu-simbel": {
     "see": {
@@ -8943,21 +8969,21 @@
         },
         {
           "month": 6,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 41.61,
           "low_c": 26.73,
           "mean_c": 34.39
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 41.91,
           "low_c": 27.76,
           "mean_c": 35.07
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 41.92,
           "low_c": 27.93,
           "mean_c": 34.98
@@ -8978,7 +9004,7 @@
         },
         {
           "month": 11,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 29.77,
           "low_c": 16.2,
           "mean_c": 22.7
@@ -9333,21 +9359,21 @@
         },
         {
           "month": 6,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 41.61,
           "low_c": 26.73,
           "mean_c": 34.39
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 41.91,
           "low_c": 27.76,
           "mean_c": 35.07
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 41.92,
           "low_c": 27.93,
           "mean_c": 34.98
@@ -9368,7 +9394,7 @@
         },
         {
           "month": 11,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 29.77,
           "low_c": 16.2,
           "mean_c": 22.7
@@ -9500,6 +9526,14 @@
             "https://en.wikipedia.org/wiki/Elephantine"
           ],
           "numberSources": {
+            "1969": [
+              "https://www.dainst.org/en/research/projects/noslug/2816",
+              "https://www.swissinst.ch/html/elephantine.html"
+            ],
+            "1998": [
+              "https://www.swissinst.ch/html/elephantine.html",
+              "https://en.wikipedia.org/wiki/Elephantine"
+            ],
             "twenty metres": [
               "https://www.dainst.org/en/research/projects/noslug/2816",
               "https://en.wikipedia.org/wiki/Elephantine"
@@ -9508,12 +9542,12 @@
               "https://www.dainst.org/en/research/projects/noslug/2816",
               "https://en.wikipedia.org/wiki/Elephantine"
             ],
-            "1969": [
+            "العشرين متر": [
               "https://www.dainst.org/en/research/projects/noslug/2816",
-              "https://www.swissinst.ch/html/elephantine.html"
+              "https://en.wikipedia.org/wiki/Elephantine"
             ],
-            "1998": [
-              "https://www.swissinst.ch/html/elephantine.html",
+            "فوق العشرين متر": [
+              "https://www.dainst.org/en/research/projects/noslug/2816",
               "https://en.wikipedia.org/wiki/Elephantine"
             ]
           }
@@ -9584,7 +9618,7 @@
       "source": "https://en.wikipedia.org/wiki/Elephantine"
     },
     "sources_verified": true,
-    "numberAudit": "2026-12-27"
+    "numberAudit": "2027-01-01"
   },
   "kom-ombo-temple": {
     "see": {
@@ -9727,21 +9761,21 @@
         },
         {
           "month": 6,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 41.61,
           "low_c": 26.73,
           "mean_c": 34.39
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 41.91,
           "low_c": 27.76,
           "mean_c": 35.07
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 41.92,
           "low_c": 27.93,
           "mean_c": 34.98
@@ -9762,7 +9796,7 @@
         },
         {
           "month": 11,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 29.77,
           "low_c": 16.2,
           "mean_c": 22.7
@@ -10094,21 +10128,21 @@
         },
         {
           "month": 6,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 36.25,
           "low_c": 26.13,
           "mean_c": 31.43
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 37.37,
           "low_c": 27.84,
           "mean_c": 32.71
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 37.48,
           "low_c": 27.96,
           "mean_c": 32.84
@@ -10256,11 +10290,11 @@
             "https://www.citypopulation.de/en/egypt/cities/"
           ],
           "numberSources": {
-            "214,247": [
+            "2023": [
               "https://en.wikipedia.org/wiki/Hurghada",
               "https://www.citypopulation.de/en/egypt/cities/"
             ],
-            "2023": [
+            "214,247": [
               "https://en.wikipedia.org/wiki/Hurghada",
               "https://www.citypopulation.de/en/egypt/cities/"
             ]
@@ -10473,21 +10507,21 @@
         },
         {
           "month": 6,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 36.25,
           "low_c": 26.13,
           "mean_c": 31.43
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 37.37,
           "low_c": 27.84,
           "mean_c": 32.71
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 37.48,
           "low_c": 27.96,
           "mean_c": 32.84
@@ -10813,21 +10847,21 @@
         },
         {
           "month": 6,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 36.25,
           "low_c": 26.13,
           "mean_c": 31.43
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 37.37,
           "low_c": 27.84,
           "mean_c": 32.71
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 37.48,
           "low_c": 27.96,
           "mean_c": 32.84
@@ -11097,21 +11131,21 @@
         },
         {
           "month": 6,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 36.25,
           "low_c": 26.13,
           "mean_c": 31.43
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 37.37,
           "low_c": 27.84,
           "mean_c": 32.71
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 37.48,
           "low_c": 27.96,
           "mean_c": 32.84
@@ -11382,21 +11416,21 @@
         },
         {
           "month": 6,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 37.53,
           "low_c": 26.95,
           "mean_c": 32.15
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 38.29,
           "low_c": 28.29,
           "mean_c": 33.12
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 38.23,
           "low_c": 28.76,
           "mean_c": 33.29
@@ -11699,21 +11733,21 @@
         },
         {
           "month": 6,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 37.53,
           "low_c": 26.95,
           "mean_c": 32.15
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 38.29,
           "low_c": 28.29,
           "mean_c": 33.12
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 38.23,
           "low_c": 28.76,
           "mean_c": 33.29
@@ -12490,28 +12524,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -13124,28 +13158,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -13244,19 +13278,19 @@
             "https://en.wikipedia.org/wiki/Qasaba_of_Radwan_Bey"
           ],
           "numberSources": {
-            "2004": {
-              "urls": [
-                "https://www.archnet.org/sites/2385",
-                "https://en.wikipedia.org/wiki/Qasaba_of_Radwan_Bey"
-              ],
-              "reason": "Archnet dates the renovation of the eastern dwellings to 2004 and the English reference puts the restoration works between 2002 and 2004, so 2004 stands on two publishers."
-            },
             "1656": {
               "urls": [
                 "https://www.archnet.org/sites/2385",
                 "https://trc-leiden.nl/trc-needles/regional-traditions/middle-east-and-north-africa/pre-modern-middle-east-and-north-africa/street-of-the-tentmakers-cairo-egypt"
               ],
               "reason": "Archnet has Radwan Bey dominating Cairo politics until 1656 and the Textile Research Centre says he died in 1656, so 1656 stands on two publishers."
+            },
+            "2004": {
+              "urls": [
+                "https://www.archnet.org/sites/2385",
+                "https://en.wikipedia.org/wiki/Qasaba_of_Radwan_Bey"
+              ],
+              "reason": "Archnet dates the renovation of the eastern dwellings to 2004 and the English reference puts the restoration works between 2002 and 2004, so 2004 stands on two publishers."
             }
           }
         },
@@ -13574,28 +13608,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -14011,14 +14045,14 @@
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 30.45,
           "low_c": 23.94,
           "mean_c": 27.12
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 31.03,
           "low_c": 24.44,
           "mean_c": 27.75
@@ -14357,14 +14391,14 @@
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 30.45,
           "low_c": 23.94,
           "mean_c": 27.12
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 31.03,
           "low_c": 24.44,
           "mean_c": 27.75
@@ -14685,7 +14719,7 @@
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 41.43,
           "low_c": 25.72,
           "mean_c": 33.85
@@ -14720,7 +14754,7 @@
         },
         {
           "month": 12,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 24.18,
           "low_c": 8.57,
           "mean_c": 16.08
@@ -15071,7 +15105,7 @@
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 41.43,
           "low_c": 25.72,
           "mean_c": 33.85
@@ -15106,7 +15140,7 @@
         },
         {
           "month": 12,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 24.18,
           "low_c": 8.57,
           "mean_c": 16.08
@@ -15455,21 +15489,21 @@
         },
         {
           "month": 6,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 41.61,
           "low_c": 26.73,
           "mean_c": 34.39
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 41.91,
           "low_c": 27.76,
           "mean_c": 35.07
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 41.92,
           "low_c": 27.93,
           "mean_c": 34.98
@@ -15490,7 +15524,7 @@
         },
         {
           "month": 11,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 29.77,
           "low_c": 16.2,
           "mean_c": 22.7
@@ -15890,21 +15924,21 @@
         },
         {
           "month": 6,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 41.61,
           "low_c": 26.73,
           "mean_c": 34.39
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 41.91,
           "low_c": 27.76,
           "mean_c": 35.07
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 41.92,
           "low_c": 27.93,
           "mean_c": 34.98
@@ -15925,7 +15959,7 @@
         },
         {
           "month": 11,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 29.77,
           "low_c": 16.2,
           "mean_c": 22.7
@@ -16332,21 +16366,21 @@
         },
         {
           "month": 6,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 37.53,
           "low_c": 26.95,
           "mean_c": 32.15
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 38.29,
           "low_c": 28.29,
           "mean_c": 33.12
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 38.23,
           "low_c": 28.76,
           "mean_c": 33.29
@@ -16549,21 +16583,21 @@
         },
         {
           "month": 6,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 37.53,
           "low_c": 26.95,
           "mean_c": 32.15
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 38.29,
           "low_c": 28.29,
           "mean_c": 33.12
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 38.23,
           "low_c": 28.76,
           "mean_c": 33.29
@@ -16846,21 +16880,21 @@
         },
         {
           "month": 6,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 37.53,
           "low_c": 26.95,
           "mean_c": 32.15
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 38.29,
           "low_c": 28.29,
           "mean_c": 33.12
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 38.23,
           "low_c": 28.76,
           "mean_c": 33.29
@@ -17075,21 +17109,21 @@
         },
         {
           "month": 6,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 37.53,
           "low_c": 26.95,
           "mean_c": 32.15
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 38.29,
           "low_c": 28.29,
           "mean_c": 33.12
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 38.23,
           "low_c": 28.76,
           "mean_c": 33.29
@@ -17286,21 +17320,21 @@
         },
         {
           "month": 6,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 37.53,
           "low_c": 26.95,
           "mean_c": 32.15
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 38.29,
           "low_c": 28.29,
           "mean_c": 33.12
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 38.23,
           "low_c": 28.76,
           "mean_c": 33.29
@@ -17497,21 +17531,21 @@
         },
         {
           "month": 6,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 36.25,
           "low_c": 26.13,
           "mean_c": 31.43
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 37.37,
           "low_c": 27.84,
           "mean_c": 32.71
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 37.48,
           "low_c": 27.96,
           "mean_c": 32.84
@@ -17710,21 +17744,21 @@
         },
         {
           "month": 6,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 36.25,
           "low_c": 26.13,
           "mean_c": 31.43
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 37.37,
           "low_c": 27.84,
           "mean_c": 32.71
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 37.48,
           "low_c": 27.96,
           "mean_c": 32.84
@@ -18139,21 +18173,21 @@
         },
         {
           "month": 6,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 36.25,
           "low_c": 26.13,
           "mean_c": 31.43
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 37.37,
           "low_c": 27.84,
           "mean_c": 32.71
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 37.48,
           "low_c": 27.96,
           "mean_c": 32.84
@@ -18550,21 +18584,21 @@
         },
         {
           "month": 6,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 36.25,
           "low_c": 26.13,
           "mean_c": 31.43
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 37.37,
           "low_c": 27.84,
           "mean_c": 32.71
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 37.48,
           "low_c": 27.96,
           "mean_c": 32.84
@@ -18750,21 +18784,21 @@
         },
         {
           "month": 6,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 36.25,
           "low_c": 26.13,
           "mean_c": 31.43
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 37.37,
           "low_c": 27.84,
           "mean_c": 32.71
         },
         {
           "month": 8,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 37.48,
           "low_c": 27.96,
           "mean_c": 32.84
@@ -19235,28 +19269,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -19828,28 +19862,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -20424,28 +20458,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -21044,28 +21078,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -21643,28 +21677,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -22229,28 +22263,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -22833,28 +22867,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -23462,28 +23496,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -25714,10 +25748,26 @@
             "https://www.ephe.psl.eu/importante-decouverte-dans-la-necropole-royale-de-tanis-egypte"
           ],
           "numberSources": {
+            "225": [
+              "https://english.ahram.org.eg/News/557221.aspx",
+              "https://www.ephe.psl.eu/importante-decouverte-dans-la-necropole-royale-de-tanis-egypte"
+            ],
+            "1928": [
+              "https://www.reuters.com/article/world/africa/pharaonic-era-sacred-lake-unearthed-in-egypt-idUSLF598202/",
+              "https://www.maspero.eg/art-and-culture/2009/10/15/119621/%D8%A8%D8%B9%D8%AB%D8%A9-%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%AA%D9%83%D8%AA%D8%B4%D9%81-%D9%85%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D9%82%D8%AF%D8%B3%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9"
+            ],
+            "1946": [
+              "https://english.ahram.org.eg/News/557221.aspx",
+              "https://www.ephe.psl.eu/importante-decouverte-dans-la-necropole-royale-de-tanis-egypte"
+            ],
             "2009": [
               "https://www.britannica.com/place/Tanis",
               "https://www.reuters.com/article/world/africa/pharaonic-era-sacred-lake-unearthed-in-egypt-idUSLF598202/",
               "https://www.egyptindependent.com/sacred-lake-found-delta/"
+            ],
+            "2025": [
+              "https://english.ahram.org.eg/News/557221.aspx",
+              "https://www.ephe.psl.eu/importante-decouverte-dans-la-necropole-royale-de-tanis-egypte"
             ],
             "15 metres": [
               "https://www.reuters.com/article/world/africa/pharaonic-era-sacred-lake-unearthed-in-egypt-idUSLF598202/",
@@ -25727,22 +25777,6 @@
               "https://www.reuters.com/article/world/africa/pharaonic-era-sacred-lake-unearthed-in-egypt-idUSLF598202/",
               "https://www.britannica.com/place/Tanis",
               "https://www.egyptindependent.com/sacred-lake-found-delta/"
-            ],
-            "1928": [
-              "https://www.reuters.com/article/world/africa/pharaonic-era-sacred-lake-unearthed-in-egypt-idUSLF598202/",
-              "https://www.maspero.eg/art-and-culture/2009/10/15/119621/%D8%A8%D8%B9%D8%AB%D8%A9-%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%AA%D9%83%D8%AA%D8%B4%D9%81-%D9%85%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D9%82%D8%AF%D8%B3%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9"
-            ],
-            "2025": [
-              "https://english.ahram.org.eg/News/557221.aspx",
-              "https://www.ephe.psl.eu/importante-decouverte-dans-la-necropole-royale-de-tanis-egypte"
-            ],
-            "225": [
-              "https://english.ahram.org.eg/News/557221.aspx",
-              "https://www.ephe.psl.eu/importante-decouverte-dans-la-necropole-royale-de-tanis-egypte"
-            ],
-            "1946": [
-              "https://english.ahram.org.eg/News/557221.aspx",
-              "https://www.ephe.psl.eu/importante-decouverte-dans-la-necropole-royale-de-tanis-egypte"
             ]
           }
         }
@@ -25829,6 +25863,10 @@
             "https://www.maspero.eg/art-and-culture/2009/10/15/119621/%D8%A8%D8%B9%D8%AB%D8%A9-%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%AA%D9%83%D8%AA%D8%B4%D9%81-%D9%85%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D9%82%D8%AF%D8%B3%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9"
           ],
           "numberSources": {
+            "1928": [
+              "https://www.reuters.com/article/world/africa/pharaonic-era-sacred-lake-unearthed-in-egypt-idUSLF598202/",
+              "https://www.maspero.eg/art-and-culture/2009/10/15/119621/%D8%A8%D8%B9%D8%AB%D8%A9-%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%AA%D9%83%D8%AA%D8%B4%D9%81-%D9%85%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D9%82%D8%AF%D8%B3%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9"
+            ],
             "2009": [
               "https://www.britannica.com/place/Tanis",
               "https://www.reuters.com/article/world/africa/pharaonic-era-sacred-lake-unearthed-in-egypt-idUSLF598202/"
@@ -25841,10 +25879,6 @@
               "https://www.reuters.com/article/world/africa/pharaonic-era-sacred-lake-unearthed-in-egypt-idUSLF598202/",
               "https://www.britannica.com/place/Tanis",
               "https://www.egyptindependent.com/sacred-lake-found-delta/"
-            ],
-            "1928": [
-              "https://www.reuters.com/article/world/africa/pharaonic-era-sacred-lake-unearthed-in-egypt-idUSLF598202/",
-              "https://www.maspero.eg/art-and-culture/2009/10/15/119621/%D8%A8%D8%B9%D8%AB%D8%A9-%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%AA%D9%83%D8%AA%D8%B4%D9%81-%D9%85%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D9%82%D8%AF%D8%B3%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9"
             ]
           }
         }
@@ -28663,16 +28697,16 @@
             "https://en.wikipedia.org/wiki/Damanhur"
           ],
           "numberSources": {
-            "329,572": [
-              "https://citypopulation.de/en/egypt/admin/al_bu%E1%B8%A5ayrah/1801__damanh%C5%ABr/",
+            "10": [
+              "https://www.thenationalnews.com/mena/2023/02/10/boy-of-10-among-four-killed-in-building-collapse-north-of-cairo/",
               "https://en.wikipedia.org/wiki/Damanhur"
             ],
             "2023": [
               "https://citypopulation.de/en/egypt/admin/al_bu%E1%B8%A5ayrah/1801__damanh%C5%ABr/",
               "https://www.thenationalnews.com/mena/2023/02/10/boy-of-10-among-four-killed-in-building-collapse-north-of-cairo/"
             ],
-            "10": [
-              "https://www.thenationalnews.com/mena/2023/02/10/boy-of-10-among-four-killed-in-building-collapse-north-of-cairo/",
+            "329,572": [
+              "https://citypopulation.de/en/egypt/admin/al_bu%E1%B8%A5ayrah/1801__damanh%C5%ABr/",
               "https://en.wikipedia.org/wiki/Damanhur"
             ],
             "six": [
@@ -29898,8 +29932,8 @@
         },
         {
           "text": {
-            "en": "The gulf side is the part of the city that feels like a city: the corniche, the fishing, the ferries and the view across to the Sinai shore. For swimming, Egyptians do not swim in Suez, they drive about sixty kilometres south to Ain Sokhna, which is in the same governorate and is where its resorts are.",
-            "ar": "ناحية الخليج هي الجزء اللي بيحس فيه إنه مدينة: الكورنيش، والصيد، والمعديات، والمنظر على الشط التاني في سينا. أما العوم فالمصريين ما بيعوموش في السويس، بيروحوا حوالي ستين كيلومتر جنوب للعين السخنة، اللي في نفس المحافظة وفيها المنتجعات."
+            "en": "The gulf side is the part of the city that feels like a city: the corniche, the fishing, the ferries and the view across to the Sinai shore. For swimming, Egyptians do not swim in Suez, they drive south to Ain Sokhna, which is in the same governorate and is where its resorts are.",
+            "ar": "ناحية الخليج هي الجزء اللي بيحس فيه إنه مدينة: الكورنيش، والصيد، والمعديات، والمنظر على الشط التاني في سينا. أما العوم فالمصريين ما بيعوموش في السويس، بيروحوا جنوب للعين السخنة، اللي في نفس المحافظة وفيها المنتجعات."
           },
           "source_urls": [
             "https://www.britannica.com/place/Suez-Egypt",
@@ -30035,7 +30069,7 @@
       "https://www.aljazeera.com/video/revolution-through-arab-eyes/2012/1/17/suez-cradle-of-revolt": "Al Jazeera, Suez: cradle of revolt"
     },
     "sources_verified": true,
-    "numberAudit": "2026-12-28"
+    "numberAudit": "2027-01-01"
   },
   "ain-sokhna": {
     "see": {
@@ -32082,17 +32116,17 @@
             "https://www.ucl.ac.uk/museums-static/digitalegypt/meydum/pyramid/information.html"
           ],
           "numberSources": {
+            "50": [
+              "https://www.ucl.ac.uk/museums-static/digitalegypt/meydum/pyramid/information.html",
+              "https://www.giftofgeology.co.uk/files/2016-Reader-JARCE-Meidum.pdf",
+              "https://en.wikipedia.org/wiki/Meidum"
+            ],
             "144 metres": [
               "https://egymonuments.gov.eg/en/monuments/the-pyramid-of-meidum",
               "https://www.ucl.ac.uk/museums-static/digitalegypt/meydum/pyramid/information.html",
               "https://en.wikipedia.org/wiki/Meidum"
             ],
             "51 degrees": [
-              "https://www.ucl.ac.uk/museums-static/digitalegypt/meydum/pyramid/information.html",
-              "https://www.giftofgeology.co.uk/files/2016-Reader-JARCE-Meidum.pdf",
-              "https://en.wikipedia.org/wiki/Meidum"
-            ],
-            "50": [
               "https://www.ucl.ac.uk/museums-static/digitalegypt/meydum/pyramid/information.html",
               "https://www.giftofgeology.co.uk/files/2016-Reader-JARCE-Meidum.pdf",
               "https://en.wikipedia.org/wiki/Meidum"
@@ -32614,11 +32648,11 @@
               "https://mksegypt.org/ar/decisions/28143",
               "https://www.elbalad.news/6318096"
             ],
-            "1992": [
+            "1983": [
               "https://mksegypt.org/ar/decisions/28143",
               "https://www.elbalad.news/6318096"
             ],
-            "1983": [
+            "1992": [
               "https://mksegypt.org/ar/decisions/28143",
               "https://www.elbalad.news/6318096"
             ]
@@ -32905,8 +32939,12 @@
             "https://en.wikipedia.org/wiki/Beni_Hasan"
           ],
           "numberSources": {
-            "220": [
+            "15": [
               "https://egymonuments.gov.eg/en/monuments/the-tomb-of-baqet-iii/",
+              "https://the-epoch-institute.org/encyclopedia/beni-hasan",
+              "https://en.wikipedia.org/wiki/Beni_Hasan"
+            ],
+            "17": [
               "https://the-epoch-institute.org/encyclopedia/beni-hasan",
               "https://en.wikipedia.org/wiki/Beni_Hasan"
             ],
@@ -32914,12 +32952,8 @@
               "https://the-epoch-institute.org/encyclopedia/beni-hasan",
               "https://en.wikipedia.org/wiki/Beni_Hasan"
             ],
-            "15": [
+            "220": [
               "https://egymonuments.gov.eg/en/monuments/the-tomb-of-baqet-iii/",
-              "https://the-epoch-institute.org/encyclopedia/beni-hasan",
-              "https://en.wikipedia.org/wiki/Beni_Hasan"
-            ],
-            "17": [
               "https://the-epoch-institute.org/encyclopedia/beni-hasan",
               "https://en.wikipedia.org/wiki/Beni_Hasan"
             ]
@@ -32934,11 +32968,15 @@
             "https://en.wikipedia.org/wiki/Beni_Hasan"
           ],
           "numberSources": {
-            "900": [
-              "https://egyptartefacts.griffith.ox.ac.uk/node/1068/index.html",
+            "114": [
+              "https://www.mq.edu.au/faculty-of-arts/schools/school-of-humanities/our-research/australian-centre-for-egyptology/our-research",
               "https://en.wikipedia.org/wiki/Beni_Hasan"
             ],
             "888": [
+              "https://egyptartefacts.griffith.ox.ac.uk/node/1068/index.html",
+              "https://en.wikipedia.org/wiki/Beni_Hasan"
+            ],
+            "900": [
               "https://egyptartefacts.griffith.ox.ac.uk/node/1068/index.html",
               "https://en.wikipedia.org/wiki/Beni_Hasan"
             ],
@@ -32951,10 +32989,6 @@
               "https://en.wikipedia.org/wiki/Beni_Hasan"
             ],
             "2,000": [
-              "https://www.mq.edu.au/faculty-of-arts/schools/school-of-humanities/our-research/australian-centre-for-egyptology/our-research",
-              "https://en.wikipedia.org/wiki/Beni_Hasan"
-            ],
-            "114": [
               "https://www.mq.edu.au/faculty-of-arts/schools/school-of-humanities/our-research/australian-centre-for-egyptology/our-research",
               "https://en.wikipedia.org/wiki/Beni_Hasan"
             ]
@@ -33016,11 +33050,11 @@
             "https://en.wikipedia.org/wiki/Beni_Hasan"
           ],
           "numberSources": {
-            "222": [
+            "3": [
               "https://the-epoch-institute.org/encyclopedia/beni-hasan",
               "https://en.wikipedia.org/wiki/Beni_Hasan"
             ],
-            "3": [
+            "222": [
               "https://the-epoch-institute.org/encyclopedia/beni-hasan",
               "https://en.wikipedia.org/wiki/Beni_Hasan"
             ]
@@ -33445,10 +33479,6 @@
             "https://en.wikipedia.org/wiki/Hermopolis"
           ],
           "numberSources": {
-            "55 metres": [
-              "https://pcma.uw.edu.pl/en/2019/04/24/ashmunein-2/",
-              "https://bazhum.muzhp.pl/media/texts/ochrona-zabytkow/1990-tom-43-numer-3-170/ochrona_zabytkow-r1990-t43-n3_170-s135-139.pdf"
-            ],
             "1942": [
               "https://pcma.uw.edu.pl/en/2019/04/24/ashmunein-2/",
               "https://en.wikipedia.org/wiki/Hermopolis"
@@ -33458,6 +33488,10 @@
               "https://bazhum.muzhp.pl/media/texts/ochrona-zabytkow/1990-tom-43-numer-3-170/ochrona_zabytkow-r1990-t43-n3_170-s135-139.pdf"
             ],
             "1990": [
+              "https://pcma.uw.edu.pl/en/2019/04/24/ashmunein-2/",
+              "https://bazhum.muzhp.pl/media/texts/ochrona-zabytkow/1990-tom-43-numer-3-170/ochrona_zabytkow-r1990-t43-n3_170-s135-139.pdf"
+            ],
+            "55 metres": [
               "https://pcma.uw.edu.pl/en/2019/04/24/ashmunein-2/",
               "https://bazhum.muzhp.pl/media/texts/ochrona-zabytkow/1990-tom-43-numer-3-170/ochrona_zabytkow-r1990-t43-n3_170-s135-139.pdf"
             ]
@@ -34562,8 +34596,8 @@
         },
         {
           "text": {
-            "en": "The Red Monastery is about four kilometres northwest, and the two belong to one landscape: same desert edge, same white limestone family of building, similar architecture, and a shared history of Coptic monasticism west of Sohag. Plan them as a pair rather than choosing one, and leave time between them rather than treating them as one stop.",
-            "ar": "الدير الأحمر على بعد حوالي أربع كيلومتر شمال غرب، والاتنين بتوع مشهد واحد: نفس طرف الصحرا، ونفس عيلة الحجر الجيري الأبيض في البناء، وطراز متقارب، وتاريخ مشترك للرهبنة القبطية غرب سوهاج. خططهم كزوّجة بدل ما تختار واحد، وسيب وقت بينهم بدل ما تعتبرهم محطة واحدة."
+            "en": "The Red Monastery lies northwest along the same desert edge, and the two belong to one landscape: same desert edge, same white limestone family of building, similar architecture, and a shared history of Coptic monasticism west of Sohag. Plan them as a pair rather than choosing one, and leave time between them rather than treating them as one stop.",
+            "ar": "الدير الأحمر شمال غرب على نفس طرف الصحرا، والاتنين بتوع مشهد واحد: نفس طرف الصحرا، ونفس عيلة الحجر الجيري الأبيض في البناء، وطراز متقارب، وتاريخ مشترك للرهبنة القبطية غرب سوهاج. خططهم كزوّجة بدل ما تختار واحد، وسيب وقت بينهم بدل ما تعتبرهم محطة واحدة."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/White_Monastery",
@@ -34652,7 +34686,7 @@
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
     },
     "sources_verified": true,
-    "numberAudit": "2026-12-27",
+    "numberAudit": "2027-01-01",
     "sourceLabels": {
       "https://ccdl.claremont.edu/digital/collection/cce/id/2043/": "Dayr Anba Shinudah, Claremont Coptic Encyclopedia",
       "https://egyptology.yale.edu/expeditions/current-expeditions/yale-monastic-archaeology-project-south-ymap-south/white-monastery": "The White Monastery, Yale Monastic Archaeology Project",
@@ -34739,8 +34773,8 @@
       "items": [
         {
           "text": {
-            "en": "The church of Saint Pshoi is a basilica of the second half of the fifth century, forty-four metres by twenty-three, built of red brick like the walls around it. It has a nave with small side aisles joined on the west, upper galleries, a triconch sanctuary and a large rectangular room on the south side, and unlike the church of Shenoute at the White Monastery it has no west narthex.",
-            "ar": "كنيسة الأنبا بشاي بازيليكا من النص الثاني من القرن الخامس، أربعة وأربعين متر في تلاتة وعشرين، مبنية بالطوب الأحمر زي الحيطان اللي حواليها. فيها صحن بجناين جانبية صغيرة موصولة من الغرب، ومعارض فوق، وحنية تلاتية، وأوضة مستطيلة كبيرة على الجنب الجنوبي، وبعكس كنيسة شنودة في الدير الأبيض مفيش عندها نارتكس غربي."
+            "en": "The church of Saint Pshoi is a basilica of the second half of the fifth century, built of red brick like the walls around it. It has a nave with small side aisles joined on the west, upper galleries, a triconch sanctuary and a large rectangular room on the south side, and unlike the church of Shenoute at the White Monastery it has no west narthex.",
+            "ar": "كنيسة الأنبا بشاي بازيليكا من النص الثاني من القرن الخامس، مبنية بالطوب الأحمر زي الحيطان اللي حواليها. فيها صحن بجناين جانبية صغيرة موصولة من الغرب، ومعارض فوق، وحنية تلاتية، وأوضة مستطيلة كبيرة على الجنب الجنوبي، وبعكس كنيسة شنودة في الدير الأبيض مفيش عندها نارتكس غربي."
           },
           "note": {
             "en": "Not confirmed: the reference page lists public access, but opening days, any conditions for entering and what is open inside are not confirmed for today. Check the current position locally before travelling out there.",
@@ -34876,7 +34910,7 @@
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
     },
     "sources_verified": true,
-    "numberAudit": "2026-12-27",
+    "numberAudit": "2027-01-01",
     "sourceLabels": {
       "https://arce.org/project/red-monastery-architectural-conservation/": "Red Monastery Architectural Conservation, American Research Center in Egypt"
     }
@@ -35314,7 +35348,23 @@
           "source_urls": [
             "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us",
             "https://en.wikipedia.org/wiki/Qena"
-          ]
+          ],
+          "numberSources": {
+            "five kilometres": {
+              "urls": [
+                "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us",
+                "https://en.wikipedia.org/wiki/Qena"
+              ],
+              "reason": "The state information service puts Dendera about five kilometres from Qena and the English reference places it on the west bank opposite the city, so the distance stands on two publishers."
+            },
+            "خمس كيلومتر": {
+              "urls": [
+                "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us",
+                "https://en.wikipedia.org/wiki/Qena"
+              ],
+              "reason": "The state information service puts Dendera about five kilometres from Qena and the English reference places it on the west bank opposite the city, so the distance stands on two publishers."
+            }
+          }
         },
         {
           "text": {
@@ -35457,7 +35507,7 @@
       "https://en.wikipedia.org/wiki/Qena": "Qena, English Wikipedia"
     },
     "sources_verified": true,
-    "numberAudit": "2026-12-28"
+    "numberAudit": "2027-01-01"
   },
   "qift": {
     "history": {
@@ -35995,13 +36045,13 @@
             "https://en.wikipedia.org/wiki/Kharga_Oasis"
           ],
           "numberSources": {
-            "200": [
-              "https://whc.unesco.org/en/tentativelists/6067/",
-              "https://www.iranicaonline.org/articles/kharga-oasis/"
-            ],
             "160": [
               "https://kids.britannica.com/scholars/article/Al-W%C4%81%E1%B8%A5%C4%81t-al-Kh%C4%81rijah/75855",
               "https://en.wikipedia.org/wiki/Kharga_Oasis"
+            ],
+            "200": [
+              "https://whc.unesco.org/en/tentativelists/6067/",
+              "https://www.iranicaonline.org/articles/kharga-oasis/"
             ]
           }
         },
@@ -36014,15 +36064,15 @@
             "https://en.wikipedia.org/wiki/Kharga_Oasis"
           ],
           "numberSources": {
-            "1,800": [
-              "https://medcraveonline.com/JHAAS/JHAAS-11-00335.pdf",
-              "https://en.wikipedia.org/wiki/Kharga_Oasis"
-            ],
             "700": [
               "https://medcraveonline.com/JHAAS/JHAAS-11-00335.pdf",
               "https://en.wikipedia.org/wiki/Kharga_Oasis"
             ],
             "1793": [
+              "https://medcraveonline.com/JHAAS/JHAAS-11-00335.pdf",
+              "https://en.wikipedia.org/wiki/Kharga_Oasis"
+            ],
+            "1,800": [
               "https://medcraveonline.com/JHAAS/JHAAS-11-00335.pdf",
               "https://en.wikipedia.org/wiki/Kharga_Oasis"
             ]
@@ -36072,8 +36122,8 @@
       "items": [
         {
           "text": {
-            "en": "The Temple of Hibis is the monument Kharga is known for: a Saite temple founded by Psamtik II and built largely in the sixth century BC, standing about two kilometres north of the modern town inside a palm grove. It is the reason the oasis appears in any ancient history of Egypt, and it is the site most visitors see. Check the current opening arrangements before you go, because a temple in a palm grove is still a site with a gate and a guardian.",
-            "ar": "معبد هيبس هو النصب اللي الخارجة معروفة بيه: معبد من العصر الصاوي أسسه بسماتيك الثاني واتبنى في الأغلب في القرن السادس قبل الميلاد، وواقف على حوالي كيلومترين شمال البلد الحديثة جوه حوش نخل. وهو سبب إن الواحة بتظهر في أي تاريخ قديم لمصر، وهو الموقع اللي معظم الزوار بيشوفوه. اتأكد من ترتيبات الفتح الحالية قبل ما تروح، لأن معبد في حوش نخل لسه موقع له بوابة وخادم."
+            "en": "The Temple of Hibis is the monument Kharga is known for: a Saite temple founded by Psamtik II and built largely in the sixth century BC, standing north of the modern town inside a palm grove. It is the reason the oasis appears in any ancient history of Egypt, and it is the site most visitors see. Check the current opening arrangements before you go, because a temple in a palm grove is still a site with a gate and a guardian.",
+            "ar": "معبد هيبس هو النصب اللي الخارجة معروفة بيه: معبد من العصر الصاوي أسسه بسماتيك الثاني واتبنى في الأغلب في القرن السادس قبل الميلاد، وواقف شمال البلد الحديثة جوه حوش نخل. وهو سبب إن الواحة بتظهر في أي تاريخ قديم لمصر، وهو الموقع اللي معظم الزوار بيشوفوه. اتأكد من ترتيبات الفتح الحالية قبل ما تروح، لأن معبد في حوش نخل لسه موقع له بوابة وخادم."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Kharga_Oasis"
@@ -36125,13 +36175,13 @@
             "https://en.wikipedia.org/wiki/Kharga_Oasis"
           ],
           "numberSources": {
-            "200": [
-              "https://whc.unesco.org/en/tentativelists/6067/",
-              "https://www.iranicaonline.org/articles/kharga-oasis/"
-            ],
             "160": [
               "https://kids.britannica.com/scholars/article/Al-W%C4%81%E1%B8%A5%C4%81t-al-Kh%C4%81rijah/75855",
               "https://en.wikipedia.org/wiki/Kharga_Oasis"
+            ],
+            "200": [
+              "https://whc.unesco.org/en/tentativelists/6067/",
+              "https://www.iranicaonline.org/articles/kharga-oasis/"
             ]
           }
         }
@@ -36227,7 +36277,7 @@
       "https://www.britannica.com/biography/Nestorius": "Encyclopaedia Britannica, Nestorius",
       "https://onlinelibrary.wiley.com/doi/full/10.1111/maps.12664": "Meteoritics and Planetary Science, the meteoritic origin of Tutankhamun's dagger blade"
     },
-    "numberAudit": "2026-12-28"
+    "numberAudit": "2027-01-01"
   },
   "dakhla-oasis": {
     "see": {
@@ -36396,6 +36446,10 @@
             "https://en.wikipedia.org/wiki/Dakhla_Oasis"
           ],
           "numberSources": {
+            "200": [
+              "https://www.theguardian.com/world/2026/jul/04/archaeologists-uncover-ancient-byzantine-city-in-egypts-western-desert",
+              "https://en.wikipedia.org/wiki/Dakhla_Oasis"
+            ],
             "1819": [
               "https://www.monash.edu/arts/philosophical-historical-indigenous-studies/dakhleh-oasis-project/about-the-project",
               "https://en.wikipedia.org/wiki/Dakhla_Oasis"
@@ -36425,10 +36479,6 @@
             "2026": [
               "https://apnews.com/article/egypt-antiquities-tourism-desert-oasis-byzantine-3fe1e9fbea2261e372db5ca4e90ea619",
               "https://www.theguardian.com/world/2026/jul/04/archaeologists-uncover-ancient-byzantine-city-in-egypts-western-desert"
-            ],
-            "200": [
-              "https://www.theguardian.com/world/2026/jul/04/archaeologists-uncover-ancient-byzantine-city-in-egypts-western-desert",
-              "https://en.wikipedia.org/wiki/Dakhla_Oasis"
             ]
           }
         }
@@ -36503,6 +36553,18 @@
             "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211122056634.pdf"
           ],
           "numberSources": {
+            "90": {
+              "urls": [
+                "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211122056634.pdf"
+              ],
+              "reason": "Only the park's own management plan, published by the Egyptian Environmental Affairs Agency, gives this figure; no independent publisher carries it."
+            },
+            "102": {
+              "urls": [
+                "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211122056634.pdf"
+              ],
+              "reason": "Only the park's own management plan, published by the Egyptian Environmental Affairs Agency, gives this figure; no independent publisher carries it."
+            },
             "353 metres": [
               "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211122056634.pdf",
               "https://en.wikipedia.org/wiki/White_Desert_National_Park"
@@ -36510,19 +36572,7 @@
             "32 metres": [
               "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211122056634.pdf",
               "https://en.wikipedia.org/wiki/White_Desert_National_Park"
-            ],
-            "102": {
-              "urls": [
-                "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211122056634.pdf"
-              ],
-              "reason": "Only the park's own management plan, published by the Egyptian Environmental Affairs Agency, gives this figure; no independent publisher carries it."
-            },
-            "90": {
-              "urls": [
-                "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211122056634.pdf"
-              ],
-              "reason": "Only the park's own management plan, published by the Egyptian Environmental Affairs Agency, gives this figure; no independent publisher carries it."
-            }
+            ]
           }
         },
         {
@@ -36549,6 +36599,18 @@
                 "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211122056634.pdf"
               ],
               "reason": "Only the park's own management plan, published by the Egyptian Environmental Affairs Agency, gives this figure; no independent publisher carries it."
+            },
+            "half a kilometre": {
+              "urls": [
+                "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211122056634.pdf"
+              ],
+              "reason": "Only the park's own management plan, published by the Egyptian Environmental Affairs Agency, gives the width; no independent publisher carries it."
+            },
+            "نص كيلومتر": {
+              "urls": [
+                "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211122056634.pdf"
+              ],
+              "reason": "Only the park's own management plan, published by the Egyptian Environmental Affairs Agency, gives the width; no independent publisher carries it."
             }
           }
         },
@@ -36722,7 +36784,7 @@
       "https://www.eeaa.gov.eg/Uploads/Topics/Files/20260720125008622.pdf": "Egyptian Environmental Affairs Agency, protectorates declared under law 102 of 1983",
       "https://www.fao.org/faolex/en/documents/LEX-FAOC035467/premier-resolution-no-1220-creating-a-protected-area-in-the-egy-2002": "FAO Legal Office, Premier Resolution No. 1220 creating the White Desert protected area"
     },
-    "numberAudit": "2026-12-28"
+    "numberAudit": "2027-01-01"
   },
   "siwa-oasis": {
     "history": {
@@ -37049,15 +37111,15 @@
             "https://www.britannica.com/event/battles-of-El-Alamein"
           ],
           "numberSources": {
-            "1 to 27 July": [
-              "https://en.wikipedia.org/wiki/El_Alamein",
-              "https://www.britannica.com/event/battles-of-El-Alamein"
-            ],
             "1942": [
               "https://en.wikipedia.org/wiki/El_Alamein",
               "https://www.britannica.com/event/battles-of-El-Alamein",
               "https://www.nam.ac.uk/explore/battle-alamein",
               "https://www.bbc.com/history/worldwars/wwtwo/ff5_second_alamein.shtml"
+            ],
+            "1 to 27 July": [
+              "https://en.wikipedia.org/wiki/El_Alamein",
+              "https://www.britannica.com/event/battles-of-El-Alamein"
             ]
           }
         },
@@ -37072,13 +37134,13 @@
             "https://www.bbc.com/history/worldwars/wwtwo/ff5_second_alamein.shtml"
           ],
           "numberSources": {
-            "23 October": [
+            "1942": [
               "https://en.wikipedia.org/wiki/El_Alamein",
               "https://www.britannica.com/event/battles-of-El-Alamein",
               "https://www.nam.ac.uk/explore/battle-alamein",
               "https://www.bbc.com/history/worldwars/wwtwo/ff5_second_alamein.shtml"
             ],
-            "1942": [
+            "23 October": [
               "https://en.wikipedia.org/wiki/El_Alamein",
               "https://www.britannica.com/event/battles-of-El-Alamein",
               "https://www.nam.ac.uk/explore/battle-alamein",
@@ -37846,28 +37908,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -38363,28 +38425,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -38915,28 +38977,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -39465,28 +39527,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -40020,28 +40082,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -40560,28 +40622,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -41068,28 +41130,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -41635,28 +41697,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -42204,28 +42266,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -42730,28 +42792,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -43275,28 +43337,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -43836,28 +43898,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -44396,28 +44458,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -44953,28 +45015,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -45489,28 +45551,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -46002,28 +46064,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -46390,28 +46452,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -46889,28 +46951,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -47351,28 +47413,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -47875,28 +47937,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -48269,28 +48331,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -48482,6 +48544,12 @@
             "https://whc.unesco.org/en/list/86/"
           ],
           "numberSources": {
+            "137": {
+              "urls": [
+                "https://www.britannica.com/place/Great-Pyramid-of-Giza"
+              ],
+              "reason": "Britannica gives 137 m for the pyramid's present height; the English reference gives a slightly higher figure for the same measurement, so the copy prints Britannica's value and leaves the other out."
+            },
             "230 metres": [
               "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
               "https://www.britannica.com/place/Great-Pyramid-of-Giza"
@@ -48490,12 +48558,6 @@
               "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
               "https://whc.unesco.org/en/list/86/"
             ],
-            "137": {
-              "urls": [
-                "https://www.britannica.com/place/Great-Pyramid-of-Giza"
-              ],
-              "reason": "Britannica gives 137 m for the pyramid's present height; the English reference gives a slightly higher figure for the same measurement, so the copy prints Britannica's value and leaves the other out."
-            },
             "2.3": [
               "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
               "https://www.britannica.com/place/Great-Pyramid-of-Giza"
@@ -48682,8 +48744,8 @@
             "ar": "ترتيب الزيارة"
           },
           "text": {
-            "en": "Plan for the plateau and check the current position. The pyramid sits in a complex with the Sphinx, Khafre's pyramid and the cemeteries within a few hundred metres, the ground is uneven and the sun is hard, and interior visits are separate from the site and limited, so decide before you arrive rather than at the door; anything about access, openings or the interior is the administration's and changes, so confirm before you go. The page for the Giza pyramids covers the plateau as a whole and the Sphinx has its own page here.",
-            "ar": "خطط للهضبة وراجع الوضع الحالي. الهرم قاعد في مجموعة معاه أبو الهول وهرم خفرع والجبانات في حدود كام مية متر، والأرض مش مستوية والشمس قوية، وزيارات الداخل منفصلة عن الموقع ومحدودة، فقرر قبل ما توصل مش على الباب؛ وأي حاجة عن الدخول أو الفتح أو الداخل بيد الإدارة وبتتغير، فأكد قبل ما تروح. وصفحة أهرامات الجيزة بتغطي الهضبة كلها، وأبو الهول ليه صفحة لوحده هنا."
+            "en": "Plan for the plateau and check the current position. The pyramid sits in a complex with the Sphinx, Khafre's pyramid and the cemeteries on the same plateau, the ground is uneven and the sun is hard, and interior visits are separate from the site and limited, so decide before you arrive rather than at the door; anything about access, openings or the interior is the administration's and changes, so confirm before you go. The page for the Giza pyramids covers the plateau as a whole and the Sphinx has its own page here.",
+            "ar": "خطط للهضبة وراجع الوضع الحالي. الهرم قاعد في مجموعة معاه أبو الهول وهرم خفرع والجبانات على نفس الهضبة، والأرض مش مستوية والشمس قوية، وزيارات الداخل منفصلة عن الموقع ومحدودة، فقرر قبل ما توصل مش على الباب؛ وأي حاجة عن الدخول أو الفتح أو الداخل بيد الإدارة وبتتغير، فأكد قبل ما تروح. وصفحة أهرامات الجيزة بتغطي الهضبة كلها، وأبو الهول ليه صفحة لوحده هنا."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
@@ -48846,28 +48908,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -49045,7 +49107,7 @@
       "source": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
     },
     "sources_verified": true,
-    "numberAudit": "2026-12-28"
+    "numberAudit": "2027-01-01"
   },
   "khafre-pyramid": {
     "history": {
@@ -49406,28 +49468,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -49810,28 +49872,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -50209,28 +50271,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -50608,28 +50670,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -51139,28 +51201,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -51680,28 +51742,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -52088,28 +52150,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -52498,28 +52560,28 @@
           "mean_daily_max_c": 34.62,
           "mean_daily_min_c": 22.2,
           "daily_mean_c": 28.19,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 7,
-          "mean_daily_max_c": 35.0,
+          "mean_daily_max_c": 35,
           "mean_daily_min_c": 23.79,
           "daily_mean_c": 29.09,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 8,
           "mean_daily_max_c": 34.93,
           "mean_daily_min_c": 24.27,
           "daily_mean_c": 29.21,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 9,
           "mean_daily_max_c": 33.36,
           "mean_daily_min_c": 22.72,
           "daily_mean_c": 27.63,
-          "precipitation_mm": 0.0
+          "precipitation_mm": 0
         },
         {
           "month": 10,
@@ -53401,8 +53463,8 @@
       "items": [
         {
           "text": {
-            "en": "The cemetery served Cusae, which stands about thirty to forty miles north of Asyut, and it belonged to the nomarchs of the fourteenth nome of Upper Egypt. The decorated tombs span the sixth to the twelfth dynasty, so the same hillside carries the end of the Old Kingdom and the whole of the Middle Kingdom, and the titles in them belong to the officials, mayors and priests of one provincial town rather than to a royal court.",
-            "ar": "الجبانة كانت بتخدم القوصية، اللي على بعد حوالي تلاتين لأربعين ميل شمال أسيوط، وكانت لحكام المقاطعة الرابعة عشر في الصعيد. والمقابر المزخرفة بتغطي من الأسرة السادسة للسنة عشرة، يعني نفس المنحدر شايل آخر الدولة القديمة والدولة الوسطى كلها، والألقاب اللي فيه بتاعة موظفين وعمد وكهنة بلدة إقليمية واحدة، مش بلاط ملكي."
+            "en": "The cemetery served Cusae, which stands north of Asyut, and it belonged to the nomarchs of the fourteenth nome of Upper Egypt. The decorated tombs span the sixth to the twelfth dynasty, so the same hillside carries the end of the Old Kingdom and the whole of the Middle Kingdom, and the titles in them belong to the officials, mayors and priests of one provincial town rather than to a royal court.",
+            "ar": "الجبانة كانت بتخدم القوصية، اللي قاعد شمال أسيوط، وكانت لحكام المقاطعة الرابعة عشر في الصعيد. والمقابر المزخرفة بتغطي من الأسرة السادسة للسنة عشرة، يعني نفس المنحدر شايل آخر الدولة القديمة والدولة الوسطى كلها، والألقاب اللي فيه بتاعة موظفين وعمد وكهنة بلدة إقليمية واحدة، مش بلاط ملكي."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Meir,_Egypt",
@@ -53651,7 +53713,7 @@
       "https://researchers.mq.edu.au/en/publications/the-cemetery-of-meir-volume-1-the-tomb-of-pepyankh-the-middle/": "Macquarie University, Australian Centre for Egyptology, The Cemetery of Meir volume 1"
     },
     "sources_verified": true,
-    "numberAudit": "2026-12-28"
+    "numberAudit": "2027-01-01"
   },
   "tuna-el-gebel": {
     "history": {
@@ -53680,8 +53742,8 @@
         },
         {
           "text": {
-            "en": "The first of the large tombs were built in the late fourth century BC by two brothers who were priests of Thoth, Petosiris and Djed-Thoth-iu-ef-ankh. Petosiris put his two hundred metres south of the animal galleries, next to a temple of Thoth, and his is the one that became famous; his brother's name survives mostly because it is written beside his.",
-            "ar": "أول المقابر الكبيرة بناها في آخر القرن الرابع قبل الميلاد أخين كانوا كهنة لتحوت، بيتوزيريس وجد-تحوت-إي-إف-عنخ. وبيتوزيريس حط مقبرته على بعد ميتين متر جنوب ممرات الحيوانات، جنب معبد تحوت، ومقبرته هي اللي بقت مشهورة؛ واسم أخوه فضل أكتر عشان مكتوب جنبه."
+            "en": "The first of the large tombs were built in the late fourth century BC by two brothers who were priests of Thoth, Petosiris and Djed-Thoth-iu-ef-ankh. Petosiris put his south of the animal galleries, next to a temple of Thoth, and his is the one that became famous; his brother's name survives mostly because it is written beside his.",
+            "ar": "أول المقابر الكبيرة بناها في آخر القرن الرابع قبل الميلاد أخين كانوا كهنة لتحوت، بيتوزيريس وجد-تحوت-إي-إف-عنخ. وبيتوزيريس حط مقبرته جنوب ممرات الحيوانات، جنب معبد تحوت، ومقبرته هي اللي بقت مشهورة؛ واسم أخوه فضل أكتر عشان مكتوب جنبه."
           },
           "source_urls": [
             "https://www.ifao.eg/uploads/publications/sommaires/IF951.pdf",
@@ -53788,8 +53850,8 @@
         },
         {
           "text": {
-            "en": "The site is still being dug. In February 2019 Egyptian archaeologists found fifty mummy collections in linen, stone coffins and wooden sarcophagi of the Ptolemaic period, twelve of them children, in four chambers nine metres down. In January 2020 a mission headed by Mustafa Waziri reported collective graves of senior officials and high priests of Thoth, with a group of coffins including carved limestone anthropoid sarcophagi.",
-            "ar": "الموقع لسه بيتحفر. في فبراير 2019 علماء آثار مصريين لقوا خمسين مجموعة مومياوات في كتان وتوابيت حجر وتوابيت خشب من العصر البطلمي، اتناشر منهم أطفال، في أربع أوض على عمق تسعة متر. وفي يناير 2020 بعثة برياسة مصطفى وزيري قالت إنها لقت مقابر جماعية لكبار الموظفين وكهنة تحوت الكبار، وفيها مجموعة توابيت منها توابيت حجر جيري منحوتة بشكل آدمي وعليها كتابة هيروغليفية."
+            "en": "The site is still being dug. In February 2019 Egyptian archaeologists found fifty mummy collections in linen, stone coffins and wooden sarcophagi of the Ptolemaic period, twelve of them children, in burial chambers cut into the rock. In January 2020 a mission headed by Mustafa Waziri reported collective graves of senior officials and high priests of Thoth, with a group of coffins including carved limestone anthropoid sarcophagi.",
+            "ar": "الموقع لسه بيتحفر. في فبراير 2019 علماء آثار مصريين لقوا خمسين مجموعة مومياوات في كتان وتوابيت حجر وتوابيت خشب من العصر البطلمي، اتناشر منهم أطفال، في أوض دفن محفورة في الصخر. وفي يناير 2020 بعثة برياسة مصطفى وزيري قالت إنها لقت مقابر جماعية لكبار الموظفين وكهنة تحوت الكبار، وفيها مجموعة توابيت منها توابيت حجر جيري منحوتة بشكل آدمي وعليها كتابة هيروغليفية."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/news/the-first-archaeological-discovery-for-2019-in-the-area-of-tuna-al-jabal-in-minya-governorate/",
@@ -53901,7 +53963,7 @@
       "https://www.archaeobiocenter.uni-muenchen.de/forschung/tuna/index.html": "Ludwig-Maximilians-Universitat, the Tuna el-Gebel joint mission",
       "https://www.ifao.eg/uploads/publications/sommaires/IF951.pdf": "Institut francais d'archeologie orientale, le tombeau de Petosiris a Touna el-Gebel"
     },
-    "numberAudit": "2026-12-28",
+    "numberAudit": "2027-01-01",
     "sources_verified": true
   },
   "talkha": {
@@ -54813,14 +54875,14 @@
             "https://en.wikipedia.org/wiki/Heracleopolis_Magna"
           ],
           "numberSources": {
+            "2160": [
+              "https://www.artic.edu/digital-publications/42/ancient-egyptian-art-at-the-art-institute-of-chicago/192/ancient-egyptian-chronology",
+              "https://webhelper.brown.edu/joukowsky/courses/introtoegypt13/files/25248079.pdf"
+            ],
             "2181": [
               "https://egymonuments.gov.eg/en/historical-periods/first-intermediate-period",
               "https://www.artic.edu/digital-publications/42/ancient-egyptian-art-at-the-art-institute-of-chicago/192/ancient-egyptian-chronology",
               "https://en.wikipedia.org/wiki/Heracleopolis_Magna"
-            ],
-            "2160": [
-              "https://www.artic.edu/digital-publications/42/ancient-egyptian-art-at-the-art-institute-of-chicago/192/ancient-egyptian-chronology",
-              "https://webhelper.brown.edu/joukowsky/courses/introtoegypt13/files/25248079.pdf"
             ],
             "2055 BC": [
               "https://egymonuments.gov.eg/en/historical-periods/first-intermediate-period",
@@ -55200,8 +55262,8 @@
         },
         {
           "text": {
-            "en": "About six kilometres northeast of the city is the Monastery of the Martyrs, a working Coptic monastery and not a ruin. Dress and behaviour rules apply as at any living religious site, and a visit is arranged around the community's day rather than a visitor timetable.",
-            "ar": "على بعد حوالي ست كيلومتر شمال شرق البلد دير الشهداء، دير قبطي شغال ومش خرابة. وقواعد اللبس والسلوك زي أي مكان عبادة فيه ناس عايشة، والزيارة بتتظبط على يوم الناس هناك مش على جدول زوار."
+            "en": "Northeast of the city is the Monastery of the Martyrs, a working Coptic monastery and not a ruin. Dress and behaviour rules apply as at any living religious site, and a visit is arranged around the community's day rather than a visitor timetable.",
+            "ar": "شمال شرق البلد دير الشهداء، دير قبطي شغال ومش خرابة. وقواعد اللبس والسلوك زي أي مكان عبادة فيه ناس عايشة، والزيارة بتتظبط على يوم الناس هناك مش على جدول زوار."
           },
           "note": {
             "en": "Not confirmed: visiting days and any conditions for entering the monastery are not confirmed for today. Check the current position before you go.",
@@ -55305,7 +55367,7 @@
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
     },
     "sources_verified": true,
-    "numberAudit": "2026-12-27",
+    "numberAudit": "2027-01-01",
     "sourceLabels": {
       "https://kids.britannica.com/scholars/article/Akhm%C4%ABm/5281": "Akhmīm, Britannica Scholars edition"
     }
@@ -55629,17 +55691,17 @@
             "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/"
           ],
           "numberSources": {
-            "45": [
-              "https://en.wikipedia.org/wiki/Farafra%2C_Egypt",
-              "https://link.springer.com/article/10.1007/s12371-022-00727-3"
+            "25": [
+              "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/",
+              "http://newvalley.gov.eg/tourism/Pages/tourismDetails.aspx?tourismsCode=34"
             ],
             "38": [
               "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/",
               "http://newvalley.gov.eg/tourism/Pages/tourismDetails.aspx?tourismsCode=34"
             ],
-            "25": [
-              "https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/new-valley/",
-              "http://newvalley.gov.eg/tourism/Pages/tourismDetails.aspx?tourismsCode=34"
+            "45": [
+              "https://en.wikipedia.org/wiki/Farafra%2C_Egypt",
+              "https://link.springer.com/article/10.1007/s12371-022-00727-3"
             ]
           }
         },
@@ -56669,11 +56731,11 @@
             "https://en.wikipedia.org/wiki/Temple_of_Kalabsha"
           ],
           "numberSources": {
-            "76 metres": [
+            "22": [
               "https://en.wikipedia.org/wiki/Temple_of_Kalabsha",
               "https://madainproject.com/temple_of_kalabsha"
             ],
-            "22": [
+            "76 metres": [
               "https://en.wikipedia.org/wiki/Temple_of_Kalabsha",
               "https://madainproject.com/temple_of_kalabsha"
             ]
@@ -56708,13 +56770,13 @@
               "https://egymonuments.gov.eg/en/monuments/kalabsha-temple/",
               "https://en.wikipedia.org/wiki/Temple_of_Kalabsha"
             ],
-            "13,000": [
-              "https://en.wikipedia.org/wiki/Temple_of_Kalabsha",
-              "https://madainproject.com/temple_of_kalabsha"
-            ],
             "1979": [
               "https://egymonuments.gov.eg/en/monuments/kalabsha-temple/",
               "https://en.wikipedia.org/wiki/Temple_of_Kalabsha"
+            ],
+            "13,000": [
+              "https://en.wikipedia.org/wiki/Temple_of_Kalabsha",
+              "https://madainproject.com/temple_of_kalabsha"
             ]
           }
         }
@@ -57050,6 +57112,10 @@
             "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua"
           ],
           "numberSources": {
+            "1964": [
+              "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
+              "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua"
+            ],
             "2.5 metres": [
               "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
               "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
@@ -57058,10 +57124,6 @@
             "1.5 metres": [
               "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
               "https://whc.unesco.org/en/list/88/",
-              "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua"
-            ],
-            "1964": [
-              "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
               "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua"
             ]
           }
@@ -57102,11 +57164,11 @@
               "https://www.aegyptologie.uni-muenchen.de/download/wadi-es-sebua.pdf",
               "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua"
             ],
-            "4 km": [
+            "1979": [
               "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
               "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua"
             ],
-            "1979": [
+            "4 km": [
               "https://egymonuments.gov.eg/en/archaeological-sites/temples-of-wadi-al-sebua/",
               "https://en.wikipedia.org/wiki/Temples_of_Wadi_es-Sebua"
             ]
@@ -57382,11 +57444,11 @@
             "https://web.ujaen.es/investiga/qubbetelhawa/"
           ],
           "numberSources": {
-            "36": [
+            "28": [
               "https://egymonuments.gov.eg/en/archaeological-sites/qubbat-al-hawa-cemetery-1/",
               "https://web.ujaen.es/investiga/qubbetelhawa/"
             ],
-            "28": [
+            "30": [
               "https://egymonuments.gov.eg/en/archaeological-sites/qubbat-al-hawa-cemetery-1/",
               "https://web.ujaen.es/investiga/qubbetelhawa/"
             ],
@@ -57394,7 +57456,7 @@
               "https://egymonuments.gov.eg/en/archaeological-sites/qubbat-al-hawa-cemetery-1/",
               "https://web.ujaen.es/investiga/qubbetelhawa/"
             ],
-            "30": [
+            "36": [
               "https://egymonuments.gov.eg/en/archaeological-sites/qubbat-al-hawa-cemetery-1/",
               "https://web.ujaen.es/investiga/qubbetelhawa/"
             ]
@@ -57411,16 +57473,16 @@
             "https://egymonuments.gov.eg/en/archaeological-sites/qubbat-al-hawa-cemetery-1/"
           ],
           "numberSources": {
+            "60": [
+              "https://web.ujaen.es/investiga/qubbetelhawa/",
+              "https://egymonuments.gov.eg/en/archaeological-sites/qubbat-al-hawa-cemetery-1/"
+            ],
             "100": {
               "urls": [
                 "https://en.wikipedia.org/wiki/Qubbet_el-Hawa"
               ],
               "reason": "The English reference's own count, given here as its figure; the Jaén project counts what it has recorded and gives about 60, and the item says the two count different things."
             },
-            "60": [
-              "https://web.ujaen.es/investiga/qubbetelhawa/",
-              "https://egymonuments.gov.eg/en/archaeological-sites/qubbat-al-hawa-cemetery-1/"
-            ],
             "2008": [
               "https://en.wikipedia.org/wiki/Qubbet_el-Hawa",
               "https://web.ujaen.es/investiga/qubbetelhawa/"
@@ -58266,6 +58328,12 @@
             "https://www.getty.edu/projects/valley-of-queens/"
           ],
           "numberSources": {
+            "1550": {
+              "urls": [
+                "https://www.getty.edu/projects/valley-of-queens/"
+              ],
+              "reason": "The Getty Conservation Institute's opening date for the same span, printed beside the English reference's figure because the two publishers date the use of the valley differently."
+            },
             "1560": {
               "urls": [
                 "https://en.wikipedia.org/wiki/Valley_of_the_Queens"
@@ -58277,12 +58345,6 @@
                 "https://en.wikipedia.org/wiki/Valley_of_the_Queens"
               ],
               "reason": "The English reference's own closing date for the site; the Getty project gives a different span and the item prints both, so each stands as its publisher's figure."
-            },
-            "1550": {
-              "urls": [
-                "https://www.getty.edu/projects/valley-of-queens/"
-              ],
-              "reason": "The Getty Conservation Institute's opening date for the same span, printed beside the English reference's figure because the two publishers date the use of the valley differently."
             },
             "1080 BCE": {
               "urls": [
@@ -58302,16 +58364,16 @@
             "https://www.getty.edu/projects/valley-of-queens/"
           ],
           "numberSources": {
+            "19": [
+              "https://en.wikipedia.org/wiki/Valley_of_the_Queens",
+              "https://www.getty.edu/projects/valley-of-queens/"
+            ],
             "91": {
               "urls": [
                 "https://en.wikipedia.org/wiki/Valley_of_the_Queens"
               ],
               "reason": "The count of tombs in the main wadi is the English reference's; the Getty's site plans also work on the same figure but its page does not print it, so the number stands with this reason."
-            },
-            "19": [
-              "https://en.wikipedia.org/wiki/Valley_of_the_Queens",
-              "https://www.getty.edu/projects/valley-of-queens/"
-            ]
+            }
           }
         },
         {
@@ -58516,7 +58578,7 @@
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 41.43,
           "low_c": 25.72,
           "mean_c": 33.85
@@ -58551,7 +58613,7 @@
         },
         {
           "month": 12,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 24.18,
           "low_c": 8.57,
           "mean_c": 16.08
@@ -58807,7 +58869,7 @@
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 41.43,
           "low_c": 25.72,
           "mean_c": 33.85
@@ -58842,7 +58904,7 @@
         },
         {
           "month": 12,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 24.18,
           "low_c": 8.57,
           "mean_c": 16.08
@@ -58941,13 +59003,13 @@
             "https://en.wikipedia.org/wiki/Ramesseum"
           ],
           "numberSources": {
-            "17 metres": [
-              "https://egymonuments.gov.eg/en/monuments/the-ramesseum-the-temple-of-ramses-ii",
-              "https://www.britannica.com/topic/Ramesseum"
-            ],
             "220": [
               "https://egymonuments.gov.eg/en/monuments/the-ramesseum-the-temple-of-ramses-ii",
               "https://en.wikipedia.org/wiki/Ramesseum"
+            ],
+            "17 metres": [
+              "https://egymonuments.gov.eg/en/monuments/the-ramesseum-the-temple-of-ramses-ii",
+              "https://www.britannica.com/topic/Ramesseum"
             ]
           }
         },
@@ -59119,7 +59181,7 @@
         },
         {
           "month": 7,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 41.43,
           "low_c": 25.72,
           "mean_c": 33.85
@@ -59154,7 +59216,7 @@
         },
         {
           "month": 12,
-          "precipitation_mm": 0.0,
+          "precipitation_mm": 0,
           "high_c": 24.18,
           "low_c": 8.57,
           "mean_c": 16.08

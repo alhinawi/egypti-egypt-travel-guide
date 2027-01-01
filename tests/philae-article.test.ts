@@ -63,7 +63,7 @@ test('the rescue is given with its dates and the UNESCO listing',()=>{
 test('the see copy reads the water, the pylon, the sanctuary, the kiosk and the church',()=>{
   const see=itemTexts('see');
   for(const s of['Agilkia','mammisi','Kiosk of Trajan','Hathor','Christian altar','levelled to match the old contours'])assert.ok(see.includes(s),'see copy misses '+s);
-  assert.match(see,/the original Philae island is a few hundred metres away under the same water/);
+  assert.match(see,/the original Philae island lies under the same water close by/);
   assert.match(arAll('see'),/قدس أقداس إيزيس/);
 });
 
@@ -93,5 +93,5 @@ test('the hero blurb matches the see lead in the aswan profile and philae has no
 
 test('reviewedAt records this pass and the number audit is on',()=>{
   assert.equal(a.reviewedAt,'2026-12-28');
-  assert.equal(a.numberAudit,'2026-12-28');
+  assert.equal(a.numberAudit,'2027-01-01');
 });
