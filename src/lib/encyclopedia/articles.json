@@ -22663,7 +22663,11 @@
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/",
             "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Beg%3BMon01%3B34%3Ben",
-            "https://en.wikipedia.org/wiki/Bab_al-Futuh"
+            "https://egymonuments.gov.eg/en/world-heritage/historic-cairo/",
+            "https://smarthistory.org/cairo-city-victorious/",
+            "https://www.archnet.org/sites/2180",
+            "https://en.wikipedia.org/wiki/Bab_al-Futuh",
+            "https://en.wikipedia.org/wiki/Bab_Zuweila"
           ],
           "numberSources": {
             "969": {
@@ -23257,7 +23261,11 @@
       "https://egymonuments.gov.eg/en/monuments/bab-al-futuh/": "Ministry of Tourism and Antiquities, Bab al-Futuh",
       "https://egymonuments.gov.eg/ar/monuments/bab-al-futuh/": "باب الفتوح, Arabic ministry page",
       "https://en.wikipedia.org/wiki/Bab_al-Futuh": "Bab al-Futuh, English Wikipedia",
-      "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%81%D8%AA%D9%88%D8%AD_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)": "باب الفتوح, Arabic Wikipedia"
+      "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%81%D8%AA%D9%88%D8%AD_(%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9)": "باب الفتوح, Arabic Wikipedia",
+      "https://egymonuments.gov.eg/en/world-heritage/historic-cairo/": "egymonuments.gov.eg",
+      "https://smarthistory.org/cairo-city-victorious/": "Smarthistory",
+      "https://www.archnet.org/sites/2180": "www.archnet.org",
+      "https://en.wikipedia.org/wiki/Bab_Zuweila": "English Wikipedia"
     },
     "numberAudit": "2026-12-30"
   },
@@ -28975,6 +28983,11 @@
       "en": "Rosetta is a river port where the Nile meets the Mediterranean, about 60 kilometres east of Alexandria in Beheira. It stands on the site of the ancient town of Bolbitine, at the mouth of the Nile branch the Greeks called the Bolbitine mouth; Herodotus, who lists the mouths of the Delta, says this one was dug rather than natural. The Arabic name is Rashid, which reads as guide, and the Coptic form is ti-Rashit. Crusaders wrote Rexi, the French of Napoleon's expedition wrote Rosette, and it is that French form which gave the Rosetta Stone its name in every European language.\n\nThe town's medieval shape came from a fort. It was an Umayyad stronghold, sacked during the Bashmuric revolt, and in the middle of the ninth century the Abbasid caliph al-Mutawakkil ordered a fort built on the site of the Ptolemaic city, with the medieval town growing around it. Under the Fatimids it shared in the foreign trade that had previously gone through Alexandria alone. Louis IX of France held it briefly during the Seventh Crusade, and Baybars, faced with the cost of walling it properly, built a fortress instead. For most of that time Rosetta was a defensive post with a modest commercial role, and it grew rich only after the Ottoman conquest of 1517, when Alexandria declined and the trade moved east along the coast.\n\nWhat made the town famous happened in a fort, not a temple. In 1799, during the French occupation, an officer named Pierre-Francois Bouchard found a slab of granodiorite built into the walls of Fort Julien just north of the town: a stele carrying a decree issued in 196 BC on behalf of Ptolemy V in three scripts, hieroglyphs, Demotic and Greek. The British took it to London under the terms of the Capitulation of Alexandria in 1801, and it has been on display in the British Museum since 1802. Jean-Francois Champollion announced the transliteration of the Egyptian scripts in 1822. Rosetta itself went the other way: the Mahmoudiyah canal took the trade back to Alexandria, and the town settled into being a provincial port known in the nineteenth century for its Ottoman houses and its citrus groves.",
       "ar": "رشيد مينا نهري عند ملتقى النيل بالبحر المتوسط، على بعد حوالي 60 كيلومتر شرق إسكندرية في البحيرة. وهي واقفة على مكان بلدة بولبيتين القديمة، عند فم فرع النيل اللي اليونانيين سموه فم بولبيتين؛ وهيرودوت، وهو بيعد فموم الدلتا، بيقول إن الفم ده محفور مش طبيعي. والاسم بالعربي رشيد، ومعناه المرشد، والشكل القبطي تي راشيت. والصليبيين كتبوه ريكسي، وفرنساوي حملة نابليون كتبوه روزيت، والصيغة الفرنساوية دي هي اللي ادّت لحجر رشيد اسمه في كل لغات أوروبا.\n\nشكل المدينة في العصور الوسطى جه من حصن. كانت معقل أموي، واتنهبت في ثورة البشموريين، وفي نص القرن التاسع أمر الخليفة العباسي المتوكل ببناء حصن على مكان المدينة البطلمية، والمدينة الوسيطة كبرت حواليه. وفي العهد الفاطمي شاركت في التجارة الخارجية اللي كانت قبل كده بتعدي على إسكندرية لوحدها. ولويس التاسع ملك فرنسا احتلها فترة قصيرة في الحملة الصليبية السابعة، وبيبرس، وقدّام تكلفة تسويرها صح، بنى حصن بدل كده. وأغلب الوقت ده رشيد كانت مركز دفاعي بدور تجاري متواضع، ومااغتنتش غير بعد الفتح العثماني سنة 1517، لما إسكندرية وقعت والتجارة اتحركت شرق على الساحل.\n\nواللي شهر المدينة حصل في حصن مش في معبد. في 1799، في الاحتلال الفرنساوي، ضابط اسمه بيير فرانسوا بوشار لقى بلاطة من الجرانوديوريت مبنيّة في حيطان حصن جوليان شمال البلد: لوحة عليها قرار صادر سنة 196 قبل الميلاد باسم بطليموس الخامس بتلات خطوط، هيروغليفي وديموطيقي ويوناني. والإنجليز خدوها لندن بموجب اتفاقية إسكندرية سنة 1801، وهي معروضة في المتحف البريطاني من 1802. وجان فرانسوا شامبليون أعلن قراءة الخطوط المصرية سنة 1822. ورشيد نفسها مشيت في اتجاه تاني: ترعة المحمودية رجّعت التجارة لإسكندرية، والمدينة استقرت مينا إقليمي معروف في القرن التاسع عشر ببيوتها العثمانية وبساتين الليمون.",
       "sources": [
+        "https://whc.unesco.org/en/tentativelists/1831/",
+        "https://kids.britannica.com/scholars/article/Rosetta/64119",
+        "https://www.britishmuseum.org/collection/object/Y_EA24",
+        "https://www.britishmuseum.org/exhibitions/hieroglyphs-unlocking-ancient-egypt/egyptian-hieroglyphs-decipherment-timeline",
+        "https://www.britannica.com/biography/Jean-Francois-Champollion",
         "https://en.wikipedia.org/wiki/Rosetta",
         "https://en.wikipedia.org/wiki/Rosetta_Stone"
       ],
@@ -29035,7 +29048,8 @@
           },
           "source_urls": [
             "https://www.britishmuseum.org/collection/object/Y_EA24",
-            "https://kids.britannica.com/scholars/article/Rosetta/64119"
+            "https://kids.britannica.com/scholars/article/Rosetta/64119",
+            "https://en.wikipedia.org/wiki/Rosetta"
           ],
           "numberSources": {
             "196 BC": {
@@ -29149,14 +29163,18 @@
       "source_urls": [
         "https://whc.unesco.org/en/tentativelists/1831/",
         "https://kids.britannica.com/scholars/article/Rosetta/64119",
-        "https://en.wikipedia.org/wiki/Rosetta",
-        "https://www.britishmuseum.org/collection/object/Y_EA24"
+        "https://www.britishmuseum.org/collection/object/Y_EA24",
+        "https://www.britishmuseum.org/exhibitions/hieroglyphs-unlocking-ancient-egypt/egyptian-hieroglyphs-decipherment-timeline",
+        "https://www.britannica.com/biography/Jean-Francois-Champollion",
+        "https://en.wikipedia.org/wiki/Rosetta"
       ]
     },
     "see": {
       "en": "Rosetta is a river port where the Nile turns into the Mediterranean, about 60 kilometres east of Alexandria: a corniche, a grid of Ottoman-era houses and mosques behind it, and the Qaitbay fort at the mouth. The stone is not here and never will be again, so come for the town: it is a place to walk for half a day, not a site to tick off.",
       "ar": "رشيد مينا نهري عند ما النيل بيتحول للبحر المتوسط، على بعد حوالي 60 كيلومتر شرق إسكندرية: كورنيش، ووراه شوارع بيتوت عثمانية وجوامع، وحصن قايتباي عند الفم. والحجر مش هنا ومش هيرجع هنا تاني، فروح عشان البلد نفسها: مكان تتمشى فيه نص يوم، مش أثر تتشيّك عليه.",
       "sources": [
+        "https://whc.unesco.org/en/tentativelists/1831/",
+        "https://kids.britannica.com/scholars/article/Rosetta/64119",
         "https://en.wikipedia.org/wiki/Rosetta",
         "https://en.wikipedia.org/wiki/Rosetta_Stone"
       ],
@@ -29332,7 +29350,15 @@
       "ar": "أفكار أكل على مستوى المحافظة، مش منيو في المكان ده ولا ضمان توفره عنده. بعض الأكلات مصرية عامة ومش حصرية للمحافظة.",
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
     },
-    "numberAudit": "2026-12-30"
+    "numberAudit": "2026-12-30",
+    "sourceLabels": {
+      "https://en.wikipedia.org/wiki/Rosetta": "en.wikipedia.org",
+      "https://whc.unesco.org/en/tentativelists/1831/": "whc.unesco.org",
+      "https://kids.britannica.com/scholars/article/Rosetta/64119": "kids.britannica.com",
+      "https://www.britishmuseum.org/collection/object/Y_EA24": "www.britishmuseum.org",
+      "https://www.britishmuseum.org/exhibitions/hieroglyphs-unlocking-ancient-egypt/egyptian-hieroglyphs-decipherment-timeline": "www.britishmuseum.org",
+      "https://www.britannica.com/biography/Jean-Francois-Champollion": "www.britannica.com"
+    }
   },
   "wadi-el-natrun": {
     "history": {
@@ -33017,8 +33043,10 @@
             "ar": "اتبنى على تلات مراحل، وسمّاها بورشارت إي1 وإي2 وإي3. إي1 كان هرم مدرج زي هرم زوسر؛ وإي2 لفّه بحلقة من الحجر ورفع الدرجات من خمسة لسبعة؛ وإي3 ملا الدرجات وكسّى الهرم كله بحجر جيري عشان يبقى هرم كامل. وفي شكله المفروض كان 144 متر في القاعدة، بميل 51 درجة و50 دقيقة، نفس نسب الهرم الأكبر."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Meidum",
-            "https://www.ucl.ac.uk/museums-static/digitalegypt/meydum/pyramid/information.html"
+            "https://www.ucl.ac.uk/museums-static/digitalegypt/meydum/pyramid/information.html",
+            "https://www.giftofgeology.co.uk/files/2016-Reader-JARCE-Meidum.pdf",
+            "https://egymonuments.gov.eg/en/monuments/the-pyramid-of-meidum",
+            "https://en.wikipedia.org/wiki/Meidum"
           ],
           "numberSources": {
             "50": [
@@ -33044,6 +33072,8 @@
             "ar": "الفشل كان مبني جواه. الكسوة الحجرية كانت قاعدة على رمل، والمراحل الجوانية قاعدة على صخر، وأرضيات الدرجات اللي تحتها كانت متشطبة على إنها الشكل النهائي، مايلة لتحت ناحية بره مش أفقية. فكل مدماك في الكسوة كان مايل للخارج. وده غالباً سبب إن هرم سنفرو اللي بعده، الهرم المنحني في دهشور، بيغيّر زاويته من 54 درجة إلى 43 درجة في نص الارتفاع."
           },
           "source_urls": [
+            "https://www.ucl.ac.uk/museums-static/digitalegypt/meydum/pyramid/information.html",
+            "https://www.giftofgeology.co.uk/files/2016-Reader-JARCE-Meidum.pdf",
             "https://en.wikipedia.org/wiki/Meidum"
           ],
           "numberSources": {
@@ -33086,6 +33116,8 @@
             "ar": "الموقع بيتحفر فيه من قرنين تقريبًا: بيرينج في 1837، وليبسيوس في 1843، وبعدهم بيتري اللي لقى المعبد الجنزي في الناحية الشرقية؛ وبورشارت اللي طلّع المراحل التلاتة؛ وراو في 1928؛ وعلي الخولي في السبعينات. وبيتري هو اللي حدد الأبعاد الأصلية. وحجارة الكسوة اتشالت بس بعد ما الحفر كشفها."
           },
           "source_urls": [
+            "https://www.ucl.ac.uk/museums-static/digitalegypt/meydum/pyramid/information.html",
+            "https://www.giftofgeology.co.uk/files/2016-Reader-JARCE-Meidum.pdf",
             "https://en.wikipedia.org/wiki/Meidum"
           ],
           "numberSources": {
@@ -33641,11 +33673,12 @@
             "ar": "حددها قبل ما تطلع، لأن المصادر مش متفقين على المسافة. صفحتي المرجع الإنجليزي والعربي بيحطوا الكهف جنوب شرق مدينة بني سويف؛ ومقال في جريدة قاهرية بيحط الكهف شرق المدينة وبيزود مسافة من القاهرة؛ وملف اليونسكو والدراسات الجيولوجية بيقولوا 70 كيلومتر جنوب شرق المدينة. الإحداثيات اللي الصفحات بيدوها واحدة، فالموقع ثابت والأرقام مش ثابتة. خطط الطريق واسأل في بني سويف بدل ما تثق في أصغر رقم."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Sannur_Cave",
-            "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D9%83%D9%87%D9%81_%D9%88%D8%A7%D8%AF%D9%8A_%D8%B3%D9%86%D9%88%D8%B1",
             "https://www.elbalad.news/6318096",
             "https://whc.unesco.org/en/tentativelists/1812/",
-            "https://link.springer.com/article/10.1007/s00531-022-02177-2"
+            "https://link.springer.com/article/10.1007/s00531-022-02177-2",
+            "https://www.maspero.eg/art-and-culture/2014/04/12/255155/%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81-%D8%B3%D8%AF-%D8%A3%D8%AB%D8%B1%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%B5%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%A7%D9%86%D9%8A-%D8%A8%D9%88%D8%A7%D8%AF%D9%8A-%D8%B3%D9%86%D9%88%D8%B1-%D8%A8%D8%A8%D9%86%D9%8A-%D8%B3%D9%88%D9%8A%D9%81",
+            "https://en.wikipedia.org/wiki/Sannur_Cave",
+            "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D9%83%D9%87%D9%81_%D9%88%D8%A7%D8%AF%D9%8A_%D8%B3%D9%86%D9%88%D8%B1"
           ],
           "numberSources": {
             "70 km": [
@@ -33692,7 +33725,9 @@
             "ar": "فيه حاجة تانية تدور عليها في الوادي. سنة 2014 اتلقى سد حجري على حوالي 2.5 كيلومتر جنوب شرق الكهف واتأرخ للعصر الروماني، وده ماشي مع منطق الصحرا الشرقية: منشآت ماية بتتعمل عشان تمسك سيل مش عشان تخزن لموسم. هو مبني في الخلا ومفيهوش أي ترتيبات للزوار، ويستاهل تعرفه بس لو انت هناك أصلا مع حد عارف الأرض."
           },
           "source_urls": [
-            "https://www.elbalad.news/6318096"
+            "https://www.elbalad.news/6318096",
+            "https://www.maspero.eg/art-and-culture/2014/04/12/255155/%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81-%D8%B3%D8%AF-%D8%A3%D8%AB%D8%B1%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%B5%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%A7%D9%86%D9%8A-%D8%A8%D9%88%D8%A7%D8%AF%D9%8A-%D8%B3%D9%86%D9%88%D8%B1-%D8%A8%D8%A8%D9%86%D9%8A-%D8%B3%D9%88%D9%8A%D9%81",
+            "https://gate.ahram.org.eg/daily/news/11161/29/278914/%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA/%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81-%D8%B3%D8%AF-%D8%A3%D8%AB%D8%B1%D9%89-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%B5%D8%B1%D9%8A%D9%86-%D8%A7%D9%84%D8%B1%D9%88%D9%85%D8%A7%D9%86%D9%89-%D9%88%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%A7%D9%86%D9%89-%D9%81%D9%89-%D8%A8%D9%86.aspx"
           ],
           "numberSources": {
             "2014": [
@@ -33841,6 +33876,8 @@
             "ar": "دورات المصارعة أشهر زخرفة هنا: 220 زوج على الحيطة الشرقية في شابيل باكيت التالت، و122 زوج في شابيل خيتي. وكل زوج مرسوم واحد أحمر والتاني بني غامق، عشان المسكة والرمية يبانوا من بعيد مش كزحمة أشكال."
           },
           "source_urls": [
+            "https://egymonuments.gov.eg/en/monuments/the-tomb-of-baqet-iii/",
+            "https://the-epoch-institute.org/encyclopedia/beni-hasan",
             "https://en.wikipedia.org/wiki/Beni_Hasan"
           ],
           "numberSources": {
@@ -33870,6 +33907,8 @@
             "ar": "تحت المصطبة المزخرفة فيه جبانة أكبر بكتير لناس عاديين: حوالي 900 مقبرة بئرية، 888 منهم اتحفروا واتسجلوا على إيد جون جارستنج لجامعة ليفربول سنة 1902 إلى 1904. وأغلبهم على تخطيط واحد، بئر وأوضة صغيرة على الجنوب في القاع. والقطع راحت متاحف في أوروبا وأمريكا الشمالية، ومشروع جامعة ماكواري تتبع أكتر من 2000 قطعة في 114 مؤسسة."
           },
           "source_urls": [
+            "https://www.mq.edu.au/faculty-of-arts/schools/school-of-humanities/our-research/australian-centre-for-egyptology/our-research",
+            "https://egyptartefacts.griffith.ox.ac.uk/node/1068/index.html",
             "https://en.wikipedia.org/wiki/Beni_Hasan"
           ],
           "numberSources": {
@@ -33909,6 +33948,7 @@
             "ar": "صفحة المرجع بتسجل إن مناظر مقبرة خنوم حتب الأول اتأثرت بالزمن وتدخل البشر والجو والملح، وإن تفاصيل بقت ممسوحة تماماً. دي معلومة عن الحالة مش ادعاء بتاريخ، فالنص بينقلها من غير ما يحولها لعلامة تحذير."
           },
           "source_urls": [
+            "https://egyptartefacts.griffith.ox.ac.uk/node/1068/index.html",
             "https://en.wikipedia.org/wiki/Beni_Hasan"
           ],
           "numberSources": {
@@ -33952,6 +33992,7 @@
             "ar": "شابيل خنوم حتب التاني هو اللي أغلب الناس بتيجي عشانه. حوش وبورتيكو بعمودين مخددين بيوصلوا لقاعة كان فيها أربع أعمدة، والحيطة الشمالية فيها موكب الآمو وقايدهم أبشاري. ونقش بيوصل 222 عمود بيحكي حياة صاحبه، وده أطول سيرة ذاتية في الموقع."
           },
           "source_urls": [
+            "https://the-epoch-institute.org/encyclopedia/beni-hasan",
             "https://en.wikipedia.org/wiki/Beni_Hasan"
           ],
           "numberSources": {
@@ -33989,6 +34030,7 @@
             "ar": "الجبانة أكبر من المصطبة: المنحدر التحتاني كان فيه حوالي 900 مقبرة بئرية، ومفيش منهم حاجة باينة فوق الأرض، فاللي بتشوفه تل. والقرية اللي عند السفح قرية ناس بتشتغل، وجنوب الجبانة، طالع وادي بيفتح شرق القرية، معبد حتشبسوت لباخت محفور في الصخر؛ ودي زيارة لوحدها بترتيباتها، فاسأل هناك بدل ما تفترض إنها مفتوحة."
           },
           "source_urls": [
+            "https://egyptartefacts.griffith.ox.ac.uk/node/1068/index.html",
             "https://en.wikipedia.org/wiki/Beni_Hasan"
           ],
           "numberSources": {
@@ -34100,6 +34142,7 @@
             "ar": "غير محسوم: عدد اللوحات بيتقال 13 في مرجع و14 في مرجع تاني، على حسب إذا كان اللي متكسر منها بيتحسب ولا لأ. وواحدة اتشوهت سنة 1885. ما قدرناش نحسم العدد ومش بنخمنه."
           },
           "source_urls": [
+            "https://www.amarnaproject.com/pages/amarna_the_place/boundary_stelae/index.shtml",
             "https://en.wikipedia.org/wiki/Amarna"
           ],
           "numberSources": {
@@ -34119,6 +34162,7 @@
             "ar": "النص هو الجزء اللي يتقري الأول: معبد آتون الكبير ومعبد آتون الصغير، وبينهم القصر الملكي الكبير ومقر السكن الملكي، واصلين بينهم بجسر أو منحدر، ورا السكن المبني اللي بيتسمى دلوقتي مكتب مراسلات الفرعون. ومن هناك طلعت رسائل العمارنة، أكتر من تلت مية لوح مسماري بالأكادية، لغة الدبلوماسية وقتها، لقاها ناس محليين وهم بينقبوا على سماد سنة 1887 وباعوها قبل ما حد يسجل المكان."
           },
           "source_urls": [
+            "https://www.ucl.ac.uk/museums-static/digitalegypt/amarna/cuneiform.html",
             "https://en.wikipedia.org/wiki/Amarna",
             "https://en.wikipedia.org/wiki/Amarna_letters"
           ],
@@ -34381,6 +34425,8 @@
             "ar": "البازيليكا القبطية هي سبب الزيارة التاني، وواقفة بره منطقة المعبد. اتبنت في القرن الخامس فوق مباني أقدم، وهي من أكتر المباني القبطية إثارة للإعجاب: طولها 55 متر، وفيها جناح مستعرض بأعمدة بينتهي بحنيات وممرات جانبية، والصحن والحنية بعرض، والممرات أضيق. اتلقت سنة 1942 على إيد محرم كمال، ونضفتها بعثة من جامعة الإسكندرية، ووثقتها من 1987 لحد 1990 بعثة بولندية مصرية. دي خرابة كنيسة مش كنيسة شغالة، لكنها مكان الناس صلت فيه، فاخفض صوتك."
           },
           "source_urls": [
+            "https://pcma.uw.edu.pl/en/2019/04/24/ashmunein-2/",
+            "https://bazhum.muzhp.pl/media/texts/ochrona-zabytkow/1990-tom-43-numer-3-170/ochrona_zabytkow-r1990-t43-n3_170-s135-139.pdf",
             "https://en.wikipedia.org/wiki/Hermopolis"
           ],
           "numberSources": {
