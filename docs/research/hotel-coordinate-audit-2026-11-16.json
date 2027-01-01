@@ -838,32 +838,6 @@
     "source_checked_at": "2026-11-16"
   },
   {
-    "wikidata_id": "Q18509281",
-    "source_url": "https://www.wikidata.org/wiki/Q18509281",
-    "catalog_name": "Swiss Inn Resort Hurghada",
-    "current_label": "Hilton Hurghada Resort",
-    "description": "hotel in Hurghada, Egypt",
-    "catalog_coordinates": [
-      27.15875,
-      33.82569
-    ],
-    "current_coordinates": [
-      27.15875,
-      33.825694444444
-    ],
-    "coordinate_difference_m": 0.44,
-    "nondeprecated_coordinate_claims": 1,
-    "all_current_coordinates": [
-      [
-        27.15875,
-        33.825694444444
-      ]
-    ],
-    "closest_current_claim_difference_m": 0.44,
-    "status": "single-source-point",
-    "source_checked_at": "2026-11-16"
-  },
-  {
     "wikidata_id": "Q111400547",
     "source_url": "https://www.wikidata.org/wiki/Q111400547",
     "catalog_name": "Hurghada Marriott Beach Resort",
@@ -888,5 +862,32 @@
     "closest_current_claim_difference_m": 0.0,
     "status": "single-source-point",
     "source_checked_at": "2026-11-16"
+  },
+  {
+    "wikidata_id": "Q106202917",
+    "source_url": "https://www.wikidata.org/wiki/Q106202917",
+    "catalog_name": "Swiss Inn Resort Hurghada",
+    "current_label": "Swiss Inn Resort Hurghada",
+    "description": "resort in Hurghada, Egypt",
+    "catalog_coordinates": [
+      27.159167,
+      33.826944
+    ],
+    "current_coordinates": [
+      27.159167,
+      33.826944
+    ],
+    "coordinate_difference_m": 0.0,
+    "nondeprecated_coordinate_claims": 1,
+    "all_current_coordinates": [
+      [
+        27.159167,
+        33.826944
+      ]
+    ],
+    "closest_current_claim_difference_m": 0.0,
+    "status": "single-source-point",
+    "source_checked_at": "2027-01-01",
+    "note": "Replaces Q18509281 (Hilton Hurghada Resort), which the catalogue had mislabelled as Swiss Inn Resort Hurghada."
   }
 ]
