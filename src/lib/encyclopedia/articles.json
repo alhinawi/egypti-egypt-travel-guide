@@ -6978,7 +6978,23 @@
             "https://egymonuments.gov.eg/ar/monuments/luxor-temple/",
             "https://en.wikipedia.org/wiki/Luxor_Temple",
             "https://whc.unesco.org/en/list/87/"
-          ]
+          ],
+          "numberSources": {
+            "three kilometres": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
+                "https://whc.unesco.org/en/list/87/"
+              ],
+              "reason": "the ministry's description puts Luxor about three kilometres south of Karnak and UNESCO's inscription of Thebes describes Karnak as lying about three kilometres from Luxor."
+            },
+            "تلات كيلومتر": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
+                "https://whc.unesco.org/en/list/87/"
+              ],
+              "reason": "the ministry's description and UNESCO's inscription both give the same three kilometres between the two temples."
+            }
+          }
         },
         {
           "text": {
@@ -7021,8 +7037,8 @@
         },
         {
           "text": {
-            "en": "The working mosque is the strangest fact about the place. It stands about nine metres above ground level on the corner of Ramesses II’s court, which is street level from outside, and it was never removed when the temple was cleared. The documentation survey records it as the part of the old town of Luxor that survived the clearance, still in continuous use by the neighbourhood. That is not a curiosity at the edge of the visit; it is the reason the temple survived as a building rather than as a ruin.",
-            "ar": "الجامع أغرب حقيقة في المكان. واقف على حوالي تسع امتار فوق مستوى الارض على ركن صالة رمسيس الثاني، واللي هو مستوى الشارع من بره، وما اتشالش وقت ما المعبد اتكشف. ودراسة التوثيق بتسجله كآخر حاجة فاضلة من بلدة الأقصر القديمة بعد الإزالة، ولسه مستخدم بشكل متصل من الحتة اللي حواليه. وده مش طرفة على هامش الزيارة؛ ده السبب إن المعبد فضل مبنى مش خرابة."
+            "en": "The working mosque is the strangest fact about the place. It stands above ground level on the corner of Ramesses II’s court, which is street level from outside, and it was never removed when the temple was cleared. The documentation survey records it as the part of the old town of Luxor that survived the clearance, still in continuous use by the neighbourhood. That is not a curiosity at the edge of the visit; it is the reason the temple survived as a building rather than as a ruin.",
+            "ar": "الجامع أغرب حقيقة في المكان. واقف فوق مستوى الأرض على ركن صالة رمسيس الثاني، واللي هو مستوى الشارع من بره، وما اتشالش وقت ما المعبد اتكشف. ودراسة التوثيق بتسجله كآخر حاجة فاضلة من بلدة الأقصر القديمة بعد الإزالة، ولسه مستخدم بشكل متصل من الحتة اللي حواليه. وده مش طرفة على هامش الزيارة؛ ده السبب إن المعبد فضل مبنى مش خرابة."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Luxor_Temple",
@@ -7239,8 +7255,8 @@
         },
         {
           "text": {
-            "en": "The festival is the reason the temple points north. The ministry describes the Opet Festival as the main event of the year: the cult images of Amun, his wife Mut and their son Khonsu were carried from their temples at Karnak in a grand procession to Luxor, so they could visit the god who lives there, Amenemopet, along a processional way bordered with sphinxes about three kilometres long. The English reference gives the older reading of what the festival was for, the fertility of Amun-Ra and the pharaoh, and then records that the Epigraphic Survey's study of the scenes supports a different one, the renewal of the royal ka. The two readings are given as they stand.",
-            "ar": "العيد هو سبب اتجاه المعبد ناحية الشمال. الوزارة بتوصف عيد الأوبت كأهم حدث في السنة: صور عبادة آمون وزوجته موت وابنهما خونسو كانت بتتنقل من معابدهم في الكرنك في موكب مهيب لمعبد الأقصر عشان يزوروا المعبود اللي ساكن هناك، آمون إم أوبت، على طريق مسير محدد بتماثيل أبو الهول طوله حوالي تلات كيلومتر. والمرجع الإنجليزي بيدي القراءة الأقدم لهدف العيد، خصوبة آمون رع والفرعون، وبعدها بيسجل إن دراسة هيئة المسح الأثري للمناظر بتدعم قراءة تانية، تجديد الكا الملكية. والقراءتين مكتوبين زي ما هما."
+            "en": "The festival is the reason the temple points north. The ministry describes the Opet Festival as the main event of the year: the cult images of Amun, his wife Mut and their son Khonsu were carried from their temples at Karnak in a grand procession to Luxor, so they could visit the god who lives there, Amenemopet, along a processional way bordered with sphinxes. The English reference gives the older reading of what the festival was for, the fertility of Amun-Ra and the pharaoh, and then records that the Epigraphic Survey's study of the scenes supports a different one, the renewal of the royal ka. The two readings are given as they stand.",
+            "ar": "العيد هو سبب اتجاه المعبد ناحية الشمال. الوزارة بتوصف عيد الأوبت كأهم حدث في السنة: صور عبادة آمون وزوجته موت وابنهما خونسو كانت بتتنقل من معابدهم في الكرنك في موكب مهيب لمعبد الأقصر عشان يزوروا المعبود اللي ساكن هناك، آمون إم أوبت، على طريق مسير محدد بتماثيل أبو الهول. والمرجع الإنجليزي بيدي القراءة الأقدم لهدف العيد، خصوبة آمون رع والفرعون، وبعدها بيسجل إن دراسة هيئة المسح الأثري للمناظر بتدعم قراءة تانية، تجديد الكا الملكية. والقراءتين مكتوبين زي ما هما."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/luxor-temple/",
@@ -13184,7 +13200,7 @@
       ]
     },
     "history": {
-      "en": "The Tentmakers’ Street is centered on the covered Qasaba of Radwan Bey, just south of Bab Zuweila. The market dates to the mid-17th century and is associated with Cairo’s khayamiya textile tradition.",
+      "en": "The Tentmakers’ Street is centered on the covered Qasaba of Radwan Bey, just south of Bab Zuweila. The market dates to the mid-seventeenth century and is associated with Cairo’s khayamiya textile tradition.",
       "ar": "شارع الخيامية مركزه قصبة رضوان المسقوفة، جنوب باب زويلة على طول. السوق بيرجع لنص القرن السابع عشر، ومرتبط بحرفة الخيامية في القاهرة.",
       "items": [
         {
@@ -13214,18 +13230,35 @@
       ]
     },
     "see": {
-      "en": "The Tentmakers’ Street in historic Cairo: a covered market of the mid-17th century, immediately south of Bab Zuwayla, where appliqué panels are still made and sold in the same street.",
-      "ar": "شارع الخيامية في القاهرة التاريخية: سوق مغطى من منتصف القرن 17، على طول جنوب باب زويلة، ولسه بيتعمل فيه ويتباع شغل الأبليك في نفس الشارع.",
+      "en": "The Tentmakers’ Street in historic Cairo: a covered market of the mid-seventeenth century, immediately south of Bab Zuwayla, where appliqué panels are still made and sold in the same street.",
+      "ar": "شارع الخيامية في القاهرة التاريخية: سوق مغطى من منتصف القرن السابع عشر، على طول جنوب باب زويلة، ولسه بيتعمل فيه ويتباع شغل الأبليك في نفس الشارع.",
       "items": [
         {
           "text": {
-            "en": "The street is a building as much as a market. Archnet records the Qasaba of Radwan Bey as built in the mid-17th century and the last surviving covered street in Cairo, with restoration of the upper western side in 2003 and of the eastern dwellings in 2004. The Textile Research Centre puts it in Qasabat Ridwan, built by Ridwan Bey al-Faqari, who died in 1656, with shops meant to supply Hajj pilgrims with saddles, water bags, ropes and tents.",
-            "ar": "الشارع مبني زي ما هو سوق. أركنت بيسجل قصباء رضوان بك كمبنى من منتصف القرن 17 وآخر شارع مغطى باقي في القاهرة، مع ترميم الجزء العلوي الغربي سنة 2003 والمساكن الشرقية سنة 2004. ومركز أبحاث النسيج بيحطه في قصبة رضوان، بناها رضوان بك الفقاري اللي اتوفى سنة 1656، ومحلاتها كانت بتجهز حجاج بيت الله بسروج وقرب مية وحبال وخيام."
+            "en": "The street is a building as much as a market. Archnet records the Qasaba of Radwan Bey as built in the mid-seventeenth century and the last surviving covered street in Cairo, with restoration of the upper western side and of the eastern dwellings, finished in 2004. The Textile Research Centre puts it in Qasabat Ridwan, built by Ridwan Bey al-Faqari, who died in 1656, with shops meant to supply Hajj pilgrims with saddles, water bags, ropes and tents.",
+            "ar": "الشارع مبني زي ما هو سوق. أركنت بيسجل قصباء رضوان بك كمبنى من منتصف القرن السابع عشر وآخر شارع مغطى باقي في القاهرة، مع ترميم الجزء العلوي الغربي والمساكن الشرقية اللي خلص سنة 2004. ومركز أبحاث النسيج بيحطه في قصبة رضوان، بناها رضوان بك الفقاري اللي اتوفى سنة 1656، ومحلاتها كانت بتجهز حجاج بيت الله بسروج وقرب مية وحبال وخيام."
           },
           "source_urls": [
             "https://www.archnet.org/sites/2385",
-            "https://trc-leiden.nl/trc-needles/regional-traditions/middle-east-and-north-africa/pre-modern-middle-east-and-north-africa/street-of-the-tentmakers-cairo-egypt"
-          ]
+            "https://trc-leiden.nl/trc-needles/regional-traditions/middle-east-and-north-africa/pre-modern-middle-east-and-north-africa/street-of-the-tentmakers-cairo-egypt",
+            "https://en.wikipedia.org/wiki/Qasaba_of_Radwan_Bey"
+          ],
+          "numberSources": {
+            "2004": {
+              "urls": [
+                "https://www.archnet.org/sites/2385",
+                "https://en.wikipedia.org/wiki/Qasaba_of_Radwan_Bey"
+              ],
+              "reason": "Archnet dates the renovation of the eastern dwellings to 2004 and the English reference puts the restoration works between 2002 and 2004, so 2004 stands on two publishers."
+            },
+            "1656": {
+              "urls": [
+                "https://www.archnet.org/sites/2385",
+                "https://trc-leiden.nl/trc-needles/regional-traditions/middle-east-and-north-africa/pre-modern-middle-east-and-north-africa/street-of-the-tentmakers-cairo-egypt"
+              ],
+              "reason": "Archnet has Radwan Bey dominating Cairo politics until 1656 and the Textile Research Centre says he died in 1656, so 1656 stands on two publishers."
+            }
+          }
         },
         {
           "text": {
@@ -13239,13 +13272,23 @@
         },
         {
           "text": {
-            "en": "What the designs are: the Textile Research Centre sorts them into geometric and Islamic work, calligraphic panels from Qur’anic texts, Pharaonic scenes made since the late 19th century and tied to the opening of the Suez Canal in 1869, and scenes of Egyptian daily life including Goha and the dervishes. Wikipedia lists the same families, with calligraphy shaped into objects and animals.",
-            "ar": "التصميمات إيه: مركز أبحاث النسيج بيقسمها لشغل هندسي وإسلامي، ولوحات خط من نصوص القرآن، ومشاهد فرعونية بتتعمل من آخر القرن 19 ومرتبطة بافتتاح قناة السويس سنة 1869، ومشاهد من الحياة المصرية فيها جحا والدراويش. وويكيبيديا بتذكر نفس العائلات، والخط فيها بيتشكل على هيئة أشياء وحيوانات."
+            "en": "What the designs are: the Textile Research Centre sorts them into geometric and Islamic work, calligraphic panels from Qur’anic texts, Pharaonic scenes made since the late nineteenth century and tied to the opening of the Suez Canal in 1869, and scenes of Egyptian daily life including Goha and the dervishes. Wikipedia lists the same families, with calligraphy shaped into objects and animals.",
+            "ar": "التصميمات إيه: مركز أبحاث النسيج بيقسمها لشغل هندسي وإسلامي، ولوحات خط من نصوص القرآن، ومشاهد فرعونية بتتعمل من آخر القرن التاسع عشر ومرتبطة بافتتاح قناة السويس سنة 1869، ومشاهد من الحياة المصرية فيها جحا والدراويش. وويكيبيديا بتذكر نفس العائلات، والخط فيها بيتشكل على هيئة أشياء وحيوانات."
           },
           "source_urls": [
             "https://trc-leiden.nl/trc-needles/regional-traditions/middle-east-and-north-africa/pre-modern-middle-east-and-north-africa/street-of-the-tentmakers-cairo-egypt",
-            "https://en.wikipedia.org/wiki/Khayamiya"
-          ]
+            "https://en.wikipedia.org/wiki/Qasaba_of_Radwan_Bey",
+            "https://www.britannica.com/topic/Suez-Canal"
+          ],
+          "numberSources": {
+            "1869": {
+              "urls": [
+                "https://trc-leiden.nl/trc-needles/regional-traditions/middle-east-and-north-africa/pre-modern-middle-east-and-north-africa/street-of-the-tentmakers-cairo-egypt",
+                "https://www.britannica.com/topic/Suez-Canal"
+              ],
+              "reason": "The Textile Research Centre ties the Pharaonic scenes to the canal opening in 1869 and Britannica dates the canal to 1869, so 1869 stands on two publishers."
+            }
+          }
         },
         {
           "text": {
@@ -13389,7 +13432,8 @@
         "changes": "resized, converted to WebP; layout crop",
         "captured": "2017-10-05 15:27:40"
       }
-    }
+    },
+    "numberAudit": "2027-01-01"
   },
   "wikalat-al-ghuri": {
     "wear": [
@@ -13616,23 +13660,49 @@
           },
           "source_urls": [
             "https://mota.gov.eg/ar/%D8%A7%D9%84%D8%A2%D8%AB%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D9%81/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A2%D8%AB%D8%A7%D8%B1/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF/%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%BA%D9%88%D8%B1%D9%8A/"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
-            "en": "Sources differ on the exact construction year: the ministry gives 1503 while other architectural accounts use 1504-1505. Use early 16th century unless explaining the difference.",
+            "en": "Sources differ on the exact construction year: the ministry gives 1503 while other architectural accounts use 1504-1505. Use early sixteenth century unless explaining the difference.",
             "ar": "المصادر بتختلف في سنة الإنشاء الدقيقة: الوزارة بتذكر 1503، وحسابات معمارية تانية بتستخدم 1504 و1505. الأفضل نقول أوائل القرن السادس عشر إلا لو هنشرح الاختلاف."
           },
           "source_urls": [
             "https://mota.gov.eg/ar/%D8%A7%D9%84%D8%A2%D8%AB%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D9%81/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A2%D8%AB%D8%A7%D8%B1/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF/%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%BA%D9%88%D8%B1%D9%8A/",
-            "https://en.wikipedia.org/wiki/Wikala_of_al-Ghuri"
-          ]
+            "https://islamicart.museumwnf.org/database_item.php?id=monuments%3BISL%3Beg%3BMon01%3B17%3Ben"
+          ],
+          "numberSources": {
+            "1503": {
+              "urls": [
+                "https://mota.gov.eg/ar/%D8%A7%D9%84%D8%A2%D8%AB%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D9%81/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A2%D8%AB%D8%A7%D8%B1/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF/%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%BA%D9%88%D8%B1%D9%8A/",
+                "https://islamicart.museumwnf.org/database_item.php?id=monuments%3BISL%3Beg%3BMon01%3B17%3Ben"
+              ],
+              "reason": "the ministry dates the wikala to 909 AH / 1503 AD and Discover Islamic Art gives Hegira 909-10 / AD 1503-5, so 1503 stands on two publishers."
+            },
+            "1504": {
+              "urls": [
+                "https://islamicart.museumwnf.org/database_item.php?id=monuments%3BISL%3Beg%3BMon01%3B17%3Ben",
+                "https://en.wikipedia.org/wiki/Wikala_of_al-Ghuri"
+              ],
+              "reason": "Discover Islamic Art gives Hegira 909-10 / AD 1503-5 and the English reference gives 1504-1505, so the pair stands on two publishers."
+            },
+            "1505": {
+              "urls": [
+                "https://islamicart.museumwnf.org/database_item.php?id=monuments%3BISL%3Beg%3BMon01%3B17%3Ben",
+                "https://en.wikipedia.org/wiki/Wikala_of_al-Ghuri"
+              ],
+              "reason": "Discover Islamic Art gives Hegira 909-10 / AD 1503-5 and the English reference gives 1504-1505, so the pair stands on two publishers."
+            }
+          }
         }
       ],
       "source_urls": [
         "https://mota.gov.eg/ar/%D8%A7%D9%84%D8%A2%D8%AB%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D9%81/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A2%D8%AB%D8%A7%D8%B1/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF/%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%BA%D9%88%D8%B1%D9%8A/",
+        "https://islamicart.museumwnf.org/database_item.php?id=monuments%3BISL%3Beg%3BMon01%3B17%3Ben",
         "https://en.wikipedia.org/wiki/Wikala_of_al-Ghuri"
-      ]
+      ],
+      "numberSources": {}
     },
     "see": {
       "en": "A Mamluk caravanserai on al-Tabliṭa street in al-Azhar, built by Sultan Qansuh al-Ghuri in 1504-1505: merchants lodged here, stored and sold their goods, and the building still turns around its courtyard.",
@@ -13646,7 +13716,8 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Wikala_of_Al-Ghuri",
             "https://mota.gov.eg/ar/%D8%A7%D9%84%D8%A2%D8%AB%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D9%81/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A2%D8%AB%D8%A7%D8%B1/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF/%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%BA%D9%88%D8%B1%D9%8A/"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
@@ -13654,9 +13725,25 @@
             "ar": "المبنى وتاريخه: ويكيبيديا بتسجله من بناء السلطان الأشرف قانصوه الغوري في 1504 و1505 كجزء من مجموعة فيها ضريح وخانقاه وسبيل وكتاب ومسجد ومدرسة، وخمس أدوار حوالين فناء مستطيل كبير، أول دورين بالحجر وبهم بواكي عقود عالية والتلاتة اللي فوق بالطوب. والوزارة بتحطه في شارع التبليطة بالأزهر وبتسجل اسمه التاني وكالة النخلة والمصبغة."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Wikala_of_Al-Ghuri",
-            "https://mota.gov.eg/ar/%D8%A7%D9%84%D8%A2%D8%AB%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D9%81/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A2%D8%AB%D8%A7%D8%B1/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF/%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%BA%D9%88%D8%B1%D9%8A/"
-          ]
+            "https://islamicart.museumwnf.org/database_item.php?id=monuments%3BISL%3Beg%3BMon01%3B17%3Ben",
+            "https://en.wikipedia.org/wiki/Wikala_of_al-Ghuri"
+          ],
+          "numberSources": {
+            "1504": {
+              "urls": [
+                "https://islamicart.museumwnf.org/database_item.php?id=monuments%3BISL%3Beg%3BMon01%3B17%3Ben",
+                "https://en.wikipedia.org/wiki/Wikala_of_al-Ghuri"
+              ],
+              "reason": "Discover Islamic Art gives Hegira 909-10 / AD 1503-5 and the English reference gives 1504-1505, so the pair stands on two publishers."
+            },
+            "1505": {
+              "urls": [
+                "https://islamicart.museumwnf.org/database_item.php?id=monuments%3BISL%3Beg%3BMon01%3B17%3Ben",
+                "https://en.wikipedia.org/wiki/Wikala_of_al-Ghuri"
+              ],
+              "reason": "Discover Islamic Art gives Hegira 909-10 / AD 1503-5 and the English reference gives 1504-1505, so the pair stands on two publishers."
+            }
+          }
         },
         {
           "text": {
@@ -13666,24 +13753,43 @@
           "source_urls": [
             "https://en.wikipedia.org/wiki/Wikala_of_Al-Ghuri",
             "https://mota.gov.eg/ar/%D8%A7%D9%84%D8%A2%D8%AB%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D9%81/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A2%D8%AB%D8%A7%D8%B1/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF/%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%BA%D9%88%D8%B1%D9%8A/"
-          ]
+          ],
+          "numberSources": {}
         },
         {
           "text": {
-            "en": "It is in use again: Wikipedia records a restoration in 2004 and that the building now holds workshops and studios for artisans and local offices, and hosts cultural shows including Sufi whirling aimed mostly at visitors, which the tourism portal also lists. Performances are an event with its own schedule, so check the current position before you plan an evening around one.",
-            "ar": "رجعت للاستخدام: ويكيبيديا بتسجل ترميم سنة 2004 وإن المبنى بقى فيه ورش واستوديوهات للحرفيين ومكاتب محلية، وبيستضيف عروض ثقافية منها التنورة الصوفية الموجهة أساسًا للزوار، وبوابة السياحة بتذكرها كمان. العروض حدث له موعده، فاسأل عن الموقف الحالي قبل ما ترتب ليلة على عرض."
+            "en": "It is in use again: Wikipedia records a restoration and that the building now holds workshops and studios for artisans and local offices, and hosts cultural shows including Sufi whirling aimed mostly at visitors, which the tourism portal also lists. Performances are an event with its own schedule, so check the current position before you plan an evening around one.",
+            "ar": "رجعت للاستخدام: ويكيبيديا بتسجل ترميم  وإن المبنى بقى فيه ورش واستوديوهات للحرفيين ومكاتب محلية، وبيستضيف عروض ثقافية منها التنورة الصوفية الموجهة أساسًا للزوار، وبوابة السياحة بتذكرها كمان. العروض حدث له موعده، فاسأل عن الموقف الحالي قبل ما ترتب ليلة على عرض."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Wikala_of_Al-Ghuri",
-            "https://www.experienceegypt.eg/en/city/1/cairo-e-giza"
-          ]
+            "https://en.wikipedia.org/wiki/Wikala_of_al-Ghuri",
+            "https://mota.gov.eg/ar/%D8%A7%D9%84%D8%A2%D8%AB%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D9%81/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A2%D8%AB%D8%A7%D8%B1/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF/%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%BA%D9%88%D8%B1%D9%8A/"
+          ],
+          "numberSources": {}
         }
       ],
       "source_urls": [
-        "https://en.wikipedia.org/wiki/Wikala_of_Al-Ghuri",
         "https://mota.gov.eg/ar/%D8%A7%D9%84%D8%A2%D8%AB%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D9%81/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A2%D8%AB%D8%A7%D8%B1/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF/%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%BA%D9%88%D8%B1%D9%8A/",
-        "https://www.experienceegypt.eg/en/city/1/cairo-e-giza"
-      ]
+        "https://islamicart.museumwnf.org/database_item.php?id=monuments%3BISL%3Beg%3BMon01%3B17%3Ben",
+        "https://en.wikipedia.org/wiki/Wikala_of_al-Ghuri",
+        "https://www.archnet.org/sites/4258"
+      ],
+      "numberSources": {
+        "1504": {
+          "urls": [
+            "https://islamicart.museumwnf.org/database_item.php?id=monuments%3BISL%3Beg%3BMon01%3B17%3Ben",
+            "https://en.wikipedia.org/wiki/Wikala_of_al-Ghuri"
+          ],
+          "reason": "Discover Islamic Art gives Hegira 909-10 / AD 1503-5 and the English reference gives 1504-1505, so the pair stands on two publishers."
+        },
+        "1505": {
+          "urls": [
+            "https://islamicart.museumwnf.org/database_item.php?id=monuments%3BISL%3Beg%3BMon01%3B17%3Ben",
+            "https://en.wikipedia.org/wiki/Wikala_of_al-Ghuri"
+          ],
+          "reason": "Discover Islamic Art gives Hegira 909-10 / AD 1503-5 and the English reference gives 1504-1505, so the pair stands on two publishers."
+        }
+      }
     },
     "nearby": {
       "en": "Places to consider for a wider trip. This is an editorial selection, not a nearest-place ranking or a walking route. Check each journey and visitor arrangement separately.",
@@ -13810,7 +13916,8 @@
           "https://mota.gov.eg/ar/%D8%A7%D9%84%D8%A2%D8%AB%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D9%81/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A2%D8%AB%D8%A7%D8%B1/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF/%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%BA%D9%88%D8%B1%D9%8A/"
         ]
       }
-    }
+    },
+    "numberAudit": "2026-12-31"
   },
   "cavafy": {
     "wear": [
@@ -25014,12 +25121,12 @@
         },
         {
           "text": {
-            "en": "Three kilometres southeast of town are the ruins of Bubastis, and the site matters more than the town's own history. Bubastis is the Greek form of Pr-Bastet, the house of the goddess Bastet, and it was the capital of Egypt in the Twenty-second and Twenty-third Dynasties; the remains include temples built by Osorkon II and Nectanebo II, and behind the remains of an Old Kingdom chapel of Pepi I there are catacombs where the sacred cats were buried.",
-            "ar": "تلات كيلومتر جنوب شرق البلد فيه أطلال بوباسطة، والموقع أهم من تاريخ البلد نفسها. بوباسطة هي الصيغة اليونانية لبر باستت، بيت الإلهة باستت، وكانت عاصمة مصر في الأسرتين التانية والعشرين والتالتة والعشرين؛ والأطلال فيها معابد بناها أوسركون التاني ونكتانبو التاني، ورا بقايا مقصورة من الدولة القديمة بتاع بيبي الأول فيه سراديب كانت بتتدفن فيها القطط المقدسة."
+            "en": "On the southeastern edge of town are the ruins of Bubastis, and the site matters more than the town's own history. Bubastis is the Greek form of Pr-Bastet, the house of the goddess Bastet, and it was the capital of Egypt in the Twenty-second and Twenty-third Dynasties; the remains include temples built by Osorkon II and Nectanebo II, and behind the remains of an Old Kingdom chapel of Pepi I there are catacombs where the sacred cats were buried.",
+            "ar": "على الحد الجنوبي الشرقي للبلد فيه أطلال بوباسطة، والموقع أهم من تاريخ البلد نفسها. بوباسطة هي الصيغة اليونانية لبر باستت، بيت الإلهة باستت، وكانت عاصمة مصر في الأسرتين التانية والعشرين والتالتة والعشرين؛ والأطلال فيها معابد بناها أوسركون التاني ونكتانبو التاني، ورا بقايا مقصورة من الدولة القديمة بتاع بيبي الأول فيه سراديب كانت بتتدفن فيها القطط المقدسة."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Zagazig",
-            "https://en.wikipedia.org/wiki/Bubastis"
+            "https://onlinelibrary.wiley.com/doi/10.1002/gea.70029",
+            "https://en.wikipedia.org/wiki/Zagazig"
           ],
           "numberSources": {}
         },
@@ -25035,8 +25142,8 @@
         },
         {
           "text": {
-            "en": "Zagazig keeps Ahmed Orabi. The Arabic reference records a memorial at Hirriyat Razna about five kilometres from the city, marking the stand he took against the khedive Tewfik, and the city carries his name on a street and on a club. It is a local memory that is also a national one, and it sits oddly well in a city built by a nineteenth-century modernising state: the officer who stood against the khedive is remembered in the town the khedive's grandfather's works created.",
-            "ar": "الزقازيق محتفظة بأحمد عرابي. المرجع العربي بيسجل مقام في هرية رزنة على حوالي خمس كيلومتر من المدينة، بيخلد وقفته قدام الخديوي توفيق، والمدينة شايلة اسمه على شارع ونادي. دي ذكرى محلية وهي في نفس الوقت وطنية، وقعدتها غريبة شوية في بلد بناها دولة تحديث في القرن التاسع عشر: الضابط اللي وقف قدام الخديوي متذكر في البلد اللي شغل جد الخديوي هو اللي عملها."
+            "en": "Zagazig keeps Ahmed Orabi. The Arabic reference records a memorial at Hirriyat Razna, a short drive from the city, marking the stand he took against the khedive Tewfik, and the city carries his name on a street and on a club. It is a local memory that is also a national one, and it sits oddly well in a city built by a nineteenth-century modernising state: the officer who stood against the khedive is remembered in the town the khedive's grandfather's works created.",
+            "ar": "الزقازيق محتفظة بأحمد عرابي. المرجع العربي بيسجل مقام في هرية رزنة على مشوار قصير من المدينة، بيخلد وقفته قدام الخديوي توفيق، والمدينة شايلة اسمه على شارع ونادي. دي ذكرى محلية وهي في نفس الوقت وطنية، وقعدتها غريبة شوية في بلد بناها دولة تحديث في القرن التاسع عشر: الضابط اللي وقف قدام الخديوي متذكر في البلد اللي شغل جد الخديوي هو اللي عملها."
           },
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%82%D8%A7%D8%B2%D9%8A%D9%82"
@@ -25074,12 +25181,12 @@
         },
         {
           "text": {
-            "en": "Give the ruins the morning. Tell Basta is three kilometres southeast of the centre, it is an open archaeological site with the temple remains and the catacombs, and the reference page describes ruins rather than a reconstructed complex, so go expecting foundations, blocks and a landscape rather than roofed halls. Check the current position on access before you set out, because arrangements at delta sites change.",
-            "ar": "ادي الأطلال الصبح. تل بسطة على تلات كيلومتر جنوب شرق الوسط، وهو موقع أثري مفتوح فيه بقايا المعبد والسراديب، والصفحة المرجعية بتوصفه كأطلال مش مجمع معاد بناه، فروح وانت متوقع أساسات وبلوكات ومنظر مش قاعات مسقوفة. راجع الوضع الحالي للدخول قبل ما تطلع، لأن ترتيبات مواقع الدلتا بتتغير."
+            "en": "Give the ruins the morning. Tell Basta sits on the southeastern edge of the centre, it is an open archaeological site with the temple remains and the catacombs, and the reference page describes ruins rather than a reconstructed complex, so go expecting foundations, blocks and a landscape rather than roofed halls. Check the current position on access before you set out, because arrangements at delta sites change.",
+            "ar": "ادي الأطلال الصبح. تل بسطة على الحد الجنوبي الشرقي من الوسط، وهو موقع أثري مفتوح فيه بقايا المعبد والسراديب، والصفحة المرجعية بتوصفه كأطلال مش مجمع معاد بناه، فروح وانت متوقع أساسات وبلوكات ومنظر مش قاعات مسقوفة. راجع الوضع الحالي للدخول قبل ما تطلع، لأن ترتيبات مواقع الدلتا بتتغير."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Zagazig",
-            "https://en.wikipedia.org/wiki/Bubastis"
+            "https://onlinelibrary.wiley.com/doi/10.1002/gea.70029",
+            "https://en.wikipedia.org/wiki/Zagazig"
           ],
           "numberSources": {}
         },
@@ -25106,8 +25213,8 @@
         },
         {
           "text": {
-            "en": "The Orabi memorial is a short drive out at Hirriyat Razna, about five kilometres from the city, and it marks the stand Ahmed Orabi took against the khedive Tewfik; the city also carries his name on a street and a club. It is a small, very local site: worth the detour if you are already going out to the ruins, and not something to build a day around.",
-            "ar": "مقام عرابي على مشوار قصير في هرية رزنة، على حوالي خمس كيلومتر من المدينة، وبيخلد وقفة أحمد عرابي قدام الخديوي توفيق؛ والمدينة شايلة اسمه على شارع ونادي. وهو موقع صغير ومحلي جدا: يستاهل اللفة لو انت رايح الأطلال أصلا، ومش حاجة تبني عليها يوم."
+            "en": "The Orabi memorial is a short drive out at Hirriyat Razna, a short drive from the city, and it marks the stand Ahmed Orabi took against the khedive Tewfik; the city also carries his name on a street and a club. It is a small, very local site: worth the detour if you are already going out to the ruins, and not something to build a day around.",
+            "ar": "مقام عرابي على مشوار قصير في هرية رزنة، على مشوار قصير من المدينة، وبيخلد وقفة أحمد عرابي قدام الخديوي توفيق؛ والمدينة شايلة اسمه على شارع ونادي. وهو موقع صغير ومحلي جدا: يستاهل اللفة لو انت رايح الأطلال أصلا، ومش حاجة تبني عليها يوم."
           },
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%82%D8%A7%D8%B2%D9%8A%D9%82"
@@ -31910,11 +32017,12 @@
       "items": [
         {
           "text": {
-            "en": "It was built in three phases, which Borchardt labelled E1, E2 and E3. E1 was a step pyramid of the Djoser kind; E2 wrapped it in a ring about five metres wide and took it from five steps to seven; E3 filled the steps and cased the whole thing in limestone to make a true pyramid. In its intended form it was 144 metres across the base, rising at 51 degrees 50 minutes, the same proportions as the Great Pyramid.",
-            "ar": "اتبنى على تلات مراحل، وسمّاها بورشارت إي1 وإي2 وإي3. إي1 كان هرم مدرج زي هرم زوسر؛ وإي2 لفّه بحلقة عرضها حوالي خمسة متر ورفع الدرجات من خمسة لسبعة؛ وإي3 ملا الدرجات وكسّى الهرم كله بحجر جيري عشان يبقى هرم كامل. وفي شكله المفروض كان 144 متر في القاعدة، بميل 51 درجة و50 دقيقة، نفس نسب الهرم الأكبر."
+            "en": "It was built in three phases, which Borchardt labelled E1, E2 and E3. E1 was a step pyramid of the Djoser kind; E2 wrapped it in a ring of stone and took it from five steps to seven; E3 filled the steps and cased the whole thing in limestone to make a true pyramid. In its intended form it was 144 metres across the base, rising at 51 degrees 50 minutes, the same proportions as the Great Pyramid.",
+            "ar": "اتبنى على تلات مراحل، وسمّاها بورشارت إي1 وإي2 وإي3. إي1 كان هرم مدرج زي هرم زوسر؛ وإي2 لفّه بحلقة من الحجر ورفع الدرجات من خمسة لسبعة؛ وإي3 ملا الدرجات وكسّى الهرم كله بحجر جيري عشان يبقى هرم كامل. وفي شكله المفروض كان 144 متر في القاعدة، بميل 51 درجة و50 دقيقة، نفس نسب الهرم الأكبر."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Meidum"
+            "https://en.wikipedia.org/wiki/Meidum",
+            "https://www.ucl.ac.uk/museums-static/digitalegypt/meydum/pyramid/information.html"
           ],
           "numberSources": {
             "144 metres": [
@@ -32015,8 +32123,18 @@
             "ar": "قف عند القاعدة وبص لفوق: التلات درجات هي القلب الجواني، والوشوش الملسا اللي خلته هرم مش موجودة. وبتشوف عند القاعدة شرايط بناء مختلفة، ودي المراحل مركبة على بعض، والكومة الحجر الفاتح حوالين الرجل هي اللي وقعت منه."
           },
           "source_urls": [
+            "https://www.ucl.ac.uk/museums-static/digitalegypt/meydum/pyramid/information.html",
             "https://en.wikipedia.org/wiki/Meidum"
-          ]
+          ],
+          "numberSources": {
+            "التلات درجات": {
+              "urls": [
+                "https://www.ucl.ac.uk/museums-static/digitalegypt/meydum/pyramid/information.html",
+                "https://en.wikipedia.org/wiki/Meidum"
+              ],
+              "reason": "UCL's Digital Egypt records Norden describing the pyramid as having three steps in the eighteenth century, and the English reference says it has its present three steps."
+            }
+          }
         },
         {
           "text": {
@@ -32047,12 +32165,22 @@
         },
         {
           "text": {
-            "en": "Do not climb it. The masonry is soft, the casing stones at the foot are loose, and a monument that has already lost most of its outer face does not need feet on the rest. The best view is from the desert a hundred metres away, where the three steps read against the sky as the ruin they are.",
-            "ar": "ما تتسلقوش. الحجر طري، وحجارة الكسوة عند الرجل سايبة، وأثر خسر أغلب وشه الخارجي مش محتاج رجلين على الباقي. وأحسن منظر من الصحرا على بعد مية متر، حيث التلات درجات بتبان على السما على إنها خرابة، وده اللي هي عليه."
+            "en": "Do not climb it. The masonry is soft, the casing stones at the foot are loose, and a monument that has already lost most of its outer face does not need feet on the rest. The best view is from the desert, where the three steps read against the sky as the ruin they are.",
+            "ar": "ما تتسلقوش. الحجر طري، وحجارة الكسوة عند الرجل سايبة، وأثر خسر أغلب وشه الخارجي مش محتاج رجلين على الباقي. وأحسن منظر من الصحرا، حيث التلات درجات بتبان على السما على إنها خرابة، وده اللي هي عليه."
           },
           "source_urls": [
+            "https://www.ucl.ac.uk/museums-static/digitalegypt/meydum/pyramid/information.html",
             "https://en.wikipedia.org/wiki/Meidum"
-          ]
+          ],
+          "numberSources": {
+            "التلات درجات": {
+              "urls": [
+                "https://www.ucl.ac.uk/museums-static/digitalegypt/meydum/pyramid/information.html",
+                "https://en.wikipedia.org/wiki/Meidum"
+              ],
+              "reason": "UCL's Digital Egypt records Norden describing the pyramid as having three steps in the eighteenth century, and the English reference says it has its present three steps."
+            }
+          }
         }
       ]
     },
@@ -52731,12 +52859,12 @@
         },
         {
           "text": {
-            "en": "About two kilometres south of the king's pyramid, the tomb of his daughter Neferuptah was found intact. That single fact is worth holding on to at a site where almost everything else was emptied, stripped or carried off: the king's own chamber had been burned out, and hers had not.",
-            "ar": "على بعد حوالي كيلومترين جنوب هرم الملك، اتلقت مقبرة بنته نفرُوبتاح سليمة. الحقيقة الواحدة دي تستاهل تمسك فيها في موقع كل حاجة فيه تقريبًا اتفرّغت أو اتشالت أو اتنهبت: أوضة الملك نفسه كانت محروقة، وأوضتها لأ."
+            "en": "South of the king's pyramid, the tomb of his daughter Neferuptah was found intact. That single fact is worth holding on to at a site where almost everything else was emptied, stripped or carried off: the king's own chamber had been burned out, and hers had not.",
+            "ar": "جنوب هرم الملك، اتلقت مقبرة بنته نفرُوبتاح سليمة. الحقيقة الواحدة دي تستاهل تمسك فيها في موقع كل حاجة فيه تقريبًا اتفرّغت أو اتشالت أو اتنهبت: أوضة الملك نفسه كانت محروقة، وأوضتها لأ."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Hawara",
-            "https://www.trismegistos.org/fayum/fayum2/747.php?geo_id=747"
+            "https://www.ucl.ac.uk/engage/museums-collections/petrie-museum-egyptian-and-sudanese-archaeology/top-objects-petrie-museum/hawara-mummy-portraits"
           ],
           "numberSources": {}
         },
@@ -52826,10 +52954,32 @@
             "ar": "غير محسوم: بيتري لقى البوابات المنزلقة ما اتقفلتش والبيبان الخشب مفتوحة. قال تلات تفسيرات وما حسمش واحد: إهمال من اللي دفنوا، أو نية إنهم يرجعوا يدفنوا تاني، لأنهم لقوا تابوتين جوه وفيه مكان لأكتر، أو إنه عمل متعمد عشان يسهّل السرقة. السؤال سؤاله، ولسه مفتوح."
           },
           "source_urls": [
-            "https://en.wikipedia.org/wiki/Hawara",
-            "https://www.ucl.ac.uk/3dpetriemuseum/stories/excavation-and-rediscovery/tour-of-the-nile/hawara-1.html"
+            "https://petrieproject.com/book/kahun-gurob-and-hawara",
+            "https://en.wikipedia.org/wiki/Hawara"
           ],
-          "numberSources": {}
+          "numberSources": {
+            "twenty tons": {
+              "urls": [
+                "https://petrieproject.com/book/kahun-gurob-and-hawara",
+                "https://en.wikipedia.org/wiki/Hawara"
+              ],
+              "reason": "Petrie's own report on Hawara describes the concealed sliding trapdoor and the English reference gives its weight as 20 tons; the Arabic writes the same figure in words."
+            },
+            "مية وعشرة طن": {
+              "urls": [
+                "https://petrieproject.com/book/kahun-gurob-and-hawara",
+                "https://en.wikipedia.org/wiki/Hawara"
+              ],
+              "reason": "the English reference gives the quartzite monolith's weight as an estimated 110 tons according to Petrie, and Petrie's report is the source it cites."
+            },
+            "الواحدة حوالي عشرين طن": {
+              "urls": [
+                "https://petrieproject.com/book/kahun-gurob-and-hawara",
+                "https://en.wikipedia.org/wiki/Hawara"
+              ],
+              "reason": "Petrie's report and the English reference both give the sliding trapdoor's weight as 20 tons; the Arabic writes it in words."
+            }
+          }
         },
         {
           "text": {
@@ -52850,10 +53000,11 @@
         },
         {
           "text": {
-            "en": "The pyramid entrance is flooded to about six metres, from the Abdul Wahbi canal, an offshoot of the Bahr Yussef that runs around two sides of the site and passes within thirty metres of the pyramid. That is why the interior is not a visit: the water is the reason, not a closure notice.",
-            "ar": "مدخل الهرم مغرق بحوالي ستة متر من ترعة عبد الوهبي، اللي هي فرع من بحر يوسف وبتلف حوالين ناحيتين من الموقع وبتعدي على بعد تلاتين متر من الهرم. وعشان كده اللي جوه مش زيارة: السبب هو المياه، مش قرار غلق."
+            "en": "The pyramid entrance is flooded, from the Abdul Wahbi canal, an offshoot of the Bahr Yussef that runs around two sides of the site. That is why the interior is not a visit: the water is the reason, not a closure notice.",
+            "ar": "مدخل الهرم مغرق من ترعة عبد الوهبي، اللي هي فرع من بحر يوسف وبتلف حوالين ناحيتين من الموقع. وعشان كده اللي جوه مش زيارة: السبب هو المياه، مش قرار غلق."
           },
           "source_urls": [
+            "https://www.trismegistos.org/fayum/fayum2/747.php?geo_id=747",
             "https://en.wikipedia.org/wiki/Hawara"
           ],
           "numberSources": {}
@@ -57739,8 +57890,8 @@
       "items": [
         {
           "text": {
-            "en": "The cemetery is on the eastern side of the city and comes in two parts, a southern one and a northern one. The southern part runs along the road to the Aswan dam beside the Nubian Museum; the northern part lies in the al-Anani area. Archnet records it as a strip about half a kilometre wide running nearly two kilometres along the road, in the al-Qatanniyya district.",
-            "ar": "الجبانة على الناحية الشرقية من المدينة وجاية نصين، قبلي وبحري. القبلي ماشي على طريق خزان أسوان جنب متحف النوبة، والبحرية في منطقة العَناني. وأركنت بيسجّلها شريط عرضه حوالي نص كيلومتر وممتد لحوالي كيلومترين على الطريق، في منطقة القَطَنّية."
+            "en": "The cemetery is on the eastern side of the city and comes in two parts, a southern one and a northern one. The southern part runs along the road to the Aswan dam beside the Nubian Museum; the northern part lies in the al-Anani area. Archnet records it as a long strip running along the road, in the al-Qatanniyya district.",
+            "ar": "الجبانة على الناحية الشرقية من المدينة وجاية نصين، قبلي وبحري. القبلي ماشي على طريق خزان أسوان جنب متحف النوبة، والبحرية في منطقة العَناني. وأركنت بيسجّلها شريط طويل ممتد على الطريق، في منطقة القَطَنّية."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/en/monuments/aswan-cemetery/",
@@ -57793,8 +57944,8 @@
         },
         {
           "text": {
-            "en": "The building to look for is the mashhad of the seventy-seven walis, which the Aswanis call a mausoleum but which is laid out as a mosque: a square of about twelve square metres, two rows of arcades dividing it into three aisles on granite columns, and nine shallow domes above them, with two entrances facing the qibla wall. The Arabic reference compares it with the mashhad of Tabataba in Cairo and dates it to the Fatimid period on the strength of the plan.",
-            "ar": "المبنى اللي تدوّر عليه هو مشهد السبع وسبعين ولي، اللي الأسوانية بيسموه ضريح لكنه في الحقيقة متخطط كمسجد: مربع مساحته حوالي اتناشر متر مربع، وصفين بوائك بيقسموه لتلات أروقة على أعمدة جرانيت، وتسع قباب ضحلة فوقهم، ومدخلين قصاد حيطة القبلة. والمرجع العربي بيقارنه بمشهد طباطبا في القاهرة وبيأرّخه للعصر الفاطمي على أساس التخطيط."
+            "en": "The building to look for is the mashhad of the seventy-seven walis, which the Aswanis call a mausoleum but which is laid out as a mosque: a square room, two rows of arcades dividing it into three aisles on granite columns, and nine shallow domes above them, with two entrances facing the qibla wall. The Arabic reference compares it with the mashhad of Tabataba in Cairo and dates it to the Fatimid period on the strength of the plan.",
+            "ar": "المبنى اللي تدوّر عليه هو مشهد السبع وسبعين ولي، اللي الأسوانية بيسموه ضريح لكنه في الحقيقة متخطط كمسجد: أوضة مربعة، وصفين بوائك بيقسموه لتلات أروقة على أعمدة جرانيت، وتسع قباب ضحلة فوقهم، ومدخلين قصاد حيطة القبلة. والمرجع العربي بيقارنه بمشهد طباطبا في القاهرة وبيأرّخه للعصر الفاطمي على أساس التخطيط."
           },
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D9%85%D8%B4%D9%87%D8%AF_%D8%A7%D9%84%D8%B3%D8%A8%D8%B9%D8%A9_%D9%88%D8%A7%D9%84%D8%B3%D8%A8%D8%B9%D9%8A%D9%86",
