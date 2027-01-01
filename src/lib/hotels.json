@@ -269,7 +269,7 @@
           "wikidata_id": "Q8024637",
           "name_en": "Windsor Hotel",
           "name_ar": "فندق وندسور",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar_status": "Wikidata label (ar) transliteration, one spelling for both Windsor hotels",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=30.052977&mlon=31.245038#map=17/30.052977/31.245038",
           "wikidata_url": "https://www.wikidata.org/wiki/Q8024637",
@@ -337,7 +337,7 @@
           "wikidata_id": "Q8024637",
           "name_en": "Windsor Hotel",
           "name_ar": "فندق وندسور",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar_status": "Wikidata label (ar) transliteration, one spelling for both Windsor hotels",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=30.052977&mlon=31.245038#map=17/30.052977/31.245038",
           "wikidata_url": "https://www.wikidata.org/wiki/Q8024637",
@@ -404,8 +404,8 @@
         {
           "wikidata_id": "Q12231151",
           "name_en": "Windsor Palace Hotel",
-          "name_ar": "فندق ويندسور",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar": "فندق وندسور",
+          "name_ar_status": "Wikidata label (ar) transliteration, one spelling for both Windsor hotels",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=31.20046&mlon=29.89675#map=17/31.20046/29.89675",
           "wikidata_url": "https://www.wikidata.org/wiki/Q12231151",
@@ -456,8 +456,8 @@
         {
           "wikidata_id": "Q110285078",
           "name_en": "Triomphe Hotel",
-          "name_ar": "فندق النصر",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar": null,
+          "name_ar_status": "no Arabic name published by the hotel: the Wikidata label «فندق النصر» is a literal translation of Triomphe - shown in English",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=31.2002&mlon=29.8982#map=17/31.2002/29.8982",
           "wikidata_url": "https://www.wikidata.org/wiki/Q110285078",
@@ -498,8 +498,8 @@
         {
           "wikidata_id": "Q63985038",
           "name_en": "Paradise Inn Metropole Hotel",
-          "name_ar": "فندق باردايس إن لو متروبول",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar": null,
+          "name_ar_status": "no Arabic name published by the hotel: the Wikidata label translates \"Le Metropole\" word for word - shown in English",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=31.200949&mlon=29.900232#map=17/31.200949/29.900232",
           "wikidata_url": "https://www.wikidata.org/wiki/Q63985038",
@@ -550,8 +550,8 @@
         {
           "wikidata_id": "Q110285078",
           "name_en": "Triomphe Hotel",
-          "name_ar": "فندق النصر",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar": null,
+          "name_ar_status": "no Arabic name published by the hotel: the Wikidata label «فندق النصر» is a literal translation of Triomphe - shown in English",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=31.2002&mlon=29.8982#map=17/31.2002/29.8982",
           "wikidata_url": "https://www.wikidata.org/wiki/Q110285078",
@@ -660,8 +660,8 @@
         {
           "wikidata_id": "Q63985038",
           "name_en": "Paradise Inn Metropole Hotel",
-          "name_ar": "فندق باردايس إن لو متروبول",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar": null,
+          "name_ar_status": "no Arabic name published by the hotel: the Wikidata label translates \"Le Metropole\" word for word - shown in English",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=31.200949&mlon=29.900232#map=17/31.200949/29.900232",
           "wikidata_url": "https://www.wikidata.org/wiki/Q63985038",
@@ -686,8 +686,8 @@
         {
           "wikidata_id": "Q110285078",
           "name_en": "Triomphe Hotel",
-          "name_ar": "فندق النصر",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar": null,
+          "name_ar_status": "no Arabic name published by the hotel: the Wikidata label «فندق النصر» is a literal translation of Triomphe - shown in English",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=31.2002&mlon=29.8982#map=17/31.2002/29.8982",
           "wikidata_url": "https://www.wikidata.org/wiki/Q110285078",
@@ -754,8 +754,8 @@
         {
           "wikidata_id": "Q63985038",
           "name_en": "Paradise Inn Metropole Hotel",
-          "name_ar": "فندق باردايس إن لو متروبول",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar": null,
+          "name_ar_status": "no Arabic name published by the hotel: the Wikidata label translates \"Le Metropole\" word for word - shown in English",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=31.200949&mlon=29.900232#map=17/31.200949/29.900232",
           "wikidata_url": "https://www.wikidata.org/wiki/Q63985038",
@@ -806,8 +806,8 @@
         {
           "wikidata_id": "Q110285078",
           "name_en": "Triomphe Hotel",
-          "name_ar": "فندق النصر",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar": null,
+          "name_ar_status": "no Arabic name published by the hotel: the Wikidata label «فندق النصر» is a literal translation of Triomphe - shown in English",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=31.2002&mlon=29.8982#map=17/31.2002/29.8982",
           "wikidata_url": "https://www.wikidata.org/wiki/Q110285078",
@@ -848,8 +848,8 @@
         {
           "wikidata_id": "Q110570690",
           "name_en": "Rezeiky Hotel Luxor",
-          "name_ar": "الرزيقي كامب وفندق",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar": null,
+          "name_ar_status": "no Arabic name published by the hotel: the Wikidata label is a translation of \"camp and hotel\" - shown in English",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=25.71085&mlon=32.64891#map=17/25.71085/32.64891",
           "wikidata_url": "https://www.wikidata.org/wiki/Q110570690",
@@ -1136,8 +1136,8 @@
         {
           "wikidata_id": "Q110570690",
           "name_en": "Rezeiky Hotel Luxor",
-          "name_ar": "الرزيقي كامب وفندق",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar": null,
+          "name_ar_status": "no Arabic name published by the hotel: the Wikidata label is a translation of \"camp and hotel\" - shown in English",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=25.71085&mlon=32.64891#map=17/25.71085/32.64891",
           "wikidata_url": "https://www.wikidata.org/wiki/Q110570690",
@@ -1257,8 +1257,8 @@
         {
           "wikidata_id": "Q105259668",
           "name_en": "Pyramisa Island Aswan",
-          "name_ar": "منتجع اند سبا بيراميزا جزيرة ايزيس أسوان",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar": null,
+          "name_ar_status": "no Arabic name published by the hotel: the Wikidata label is a literal translation including \"& Spa\" - shown in English",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=24.0801&mlon=32.88013#map=17/24.0801/32.88013",
           "wikidata_url": "https://www.wikidata.org/wiki/Q105259668",
@@ -1471,8 +1471,8 @@
         {
           "wikidata_id": "Q105259668",
           "name_en": "Pyramisa Island Aswan",
-          "name_ar": "منتجع اند سبا بيراميزا جزيرة ايزيس أسوان",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar": null,
+          "name_ar_status": "no Arabic name published by the hotel: the Wikidata label is a literal translation including \"& Spa\" - shown in English",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=24.0801&mlon=32.88013#map=17/24.0801/32.88013",
           "wikidata_url": "https://www.wikidata.org/wiki/Q105259668",
@@ -2350,8 +2350,8 @@
         {
           "wikidata_id": "Q111400547",
           "name_en": "Hurghada Marriott Beach Resort",
-          "name_ar": "منتجع ماريوت بيتش الغردقة",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar": null,
+          "name_ar_status": "no Arabic name published by the hotel: the official site returns no Arabic page and the Wikidata label translates \"Beach\" - shown in English",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=27.19734&mlon=33.84429#map=17/27.19734/33.84429",
           "wikidata_url": "https://www.wikidata.org/wiki/Q111400547",
@@ -2487,7 +2487,7 @@
           "wikidata_id": "Q8024637",
           "name_en": "Windsor Hotel",
           "name_ar": "فندق وندسور",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar_status": "Wikidata label (ar) transliteration, one spelling for both Windsor hotels",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=30.052977&mlon=31.245038#map=17/30.052977/31.245038",
           "wikidata_url": "https://www.wikidata.org/wiki/Q8024637",
@@ -2582,7 +2582,7 @@
           "wikidata_id": "Q8024637",
           "name_en": "Windsor Hotel",
           "name_ar": "فندق وندسور",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar_status": "Wikidata label (ar) transliteration, one spelling for both Windsor hotels",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=30.052977&mlon=31.245038#map=17/30.052977/31.245038",
           "wikidata_url": "https://www.wikidata.org/wiki/Q8024637",
@@ -2677,7 +2677,7 @@
           "wikidata_id": "Q8024637",
           "name_en": "Windsor Hotel",
           "name_ar": "فندق وندسور",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar_status": "Wikidata label (ar) transliteration, one spelling for both Windsor hotels",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=30.052977&mlon=31.245038#map=17/30.052977/31.245038",
           "wikidata_url": "https://www.wikidata.org/wiki/Q8024637",
@@ -2772,7 +2772,7 @@
           "wikidata_id": "Q8024637",
           "name_en": "Windsor Hotel",
           "name_ar": "فندق وندسور",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar_status": "Wikidata label (ar) transliteration, one spelling for both Windsor hotels",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=30.052977&mlon=31.245038#map=17/30.052977/31.245038",
           "wikidata_url": "https://www.wikidata.org/wiki/Q8024637",
@@ -2867,7 +2867,7 @@
           "wikidata_id": "Q8024637",
           "name_en": "Windsor Hotel",
           "name_ar": "فندق وندسور",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar_status": "Wikidata label (ar) transliteration, one spelling for both Windsor hotels",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=30.052977&mlon=31.245038#map=17/30.052977/31.245038",
           "wikidata_url": "https://www.wikidata.org/wiki/Q8024637",
@@ -2962,7 +2962,7 @@
           "wikidata_id": "Q8024637",
           "name_en": "Windsor Hotel",
           "name_ar": "فندق وندسور",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar_status": "Wikidata label (ar) transliteration, one spelling for both Windsor hotels",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=30.052977&mlon=31.245038#map=17/30.052977/31.245038",
           "wikidata_url": "https://www.wikidata.org/wiki/Q8024637",
@@ -3057,7 +3057,7 @@
           "wikidata_id": "Q8024637",
           "name_en": "Windsor Hotel",
           "name_ar": "فندق وندسور",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar_status": "Wikidata label (ar) transliteration, one spelling for both Windsor hotels",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=30.052977&mlon=31.245038#map=17/30.052977/31.245038",
           "wikidata_url": "https://www.wikidata.org/wiki/Q8024637",
@@ -3152,7 +3152,7 @@
           "wikidata_id": "Q8024637",
           "name_en": "Windsor Hotel",
           "name_ar": "فندق وندسور",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar_status": "Wikidata label (ar) transliteration, one spelling for both Windsor hotels",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=30.052977&mlon=31.245038#map=17/30.052977/31.245038",
           "wikidata_url": "https://www.wikidata.org/wiki/Q8024637",
@@ -3247,7 +3247,7 @@
           "wikidata_id": "Q8024637",
           "name_en": "Windsor Hotel",
           "name_ar": "فندق وندسور",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar_status": "Wikidata label (ar) transliteration, one spelling for both Windsor hotels",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=30.052977&mlon=31.245038#map=17/30.052977/31.245038",
           "wikidata_url": "https://www.wikidata.org/wiki/Q8024637",
@@ -3342,7 +3342,7 @@
           "wikidata_id": "Q8024637",
           "name_en": "Windsor Hotel",
           "name_ar": "فندق وندسور",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar_status": "Wikidata label (ar) transliteration, one spelling for both Windsor hotels",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=30.052977&mlon=31.245038#map=17/30.052977/31.245038",
           "wikidata_url": "https://www.wikidata.org/wiki/Q8024637",
@@ -3411,7 +3411,7 @@
           "wikidata_id": "Q8024637",
           "name_en": "Windsor Hotel",
           "name_ar": "فندق وندسور",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar_status": "Wikidata label (ar) transliteration, one spelling for both Windsor hotels",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=30.052977&mlon=31.245038#map=17/30.052977/31.245038",
           "wikidata_url": "https://www.wikidata.org/wiki/Q8024637",
@@ -3480,7 +3480,7 @@
           "wikidata_id": "Q8024637",
           "name_en": "Windsor Hotel",
           "name_ar": "فندق وندسور",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar_status": "Wikidata label (ar) transliteration, one spelling for both Windsor hotels",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=30.052977&mlon=31.245038#map=17/30.052977/31.245038",
           "wikidata_url": "https://www.wikidata.org/wiki/Q8024637",
@@ -3549,7 +3549,7 @@
           "wikidata_id": "Q8024637",
           "name_en": "Windsor Hotel",
           "name_ar": "فندق وندسور",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar_status": "Wikidata label (ar) transliteration, one spelling for both Windsor hotels",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=30.052977&mlon=31.245038#map=17/30.052977/31.245038",
           "wikidata_url": "https://www.wikidata.org/wiki/Q8024637",
@@ -3687,7 +3687,7 @@
           "wikidata_id": "Q8024637",
           "name_en": "Windsor Hotel",
           "name_ar": "فندق وندسور",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar_status": "Wikidata label (ar) transliteration, one spelling for both Windsor hotels",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=30.052977&mlon=31.245038#map=17/30.052977/31.245038",
           "wikidata_url": "https://www.wikidata.org/wiki/Q8024637",
@@ -3730,7 +3730,7 @@
           "wikidata_id": "Q8024637",
           "name_en": "Windsor Hotel",
           "name_ar": "فندق وندسور",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar_status": "Wikidata label (ar) transliteration, one spelling for both Windsor hotels",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=30.052977&mlon=31.245038#map=17/30.052977/31.245038",
           "wikidata_url": "https://www.wikidata.org/wiki/Q8024637",
@@ -3773,7 +3773,7 @@
           "wikidata_id": "Q8024637",
           "name_en": "Windsor Hotel",
           "name_ar": "فندق وندسور",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar_status": "Wikidata label (ar) transliteration, one spelling for both Windsor hotels",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=30.052977&mlon=31.245038#map=17/30.052977/31.245038",
           "wikidata_url": "https://www.wikidata.org/wiki/Q8024637",
@@ -3911,7 +3911,7 @@
           "wikidata_id": "Q8024637",
           "name_en": "Windsor Hotel",
           "name_ar": "فندق وندسور",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar_status": "Wikidata label (ar) transliteration, one spelling for both Windsor hotels",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=30.052977&mlon=31.245038#map=17/30.052977/31.245038",
           "wikidata_url": "https://www.wikidata.org/wiki/Q8024637",
@@ -3954,7 +3954,7 @@
           "wikidata_id": "Q8024637",
           "name_en": "Windsor Hotel",
           "name_ar": "فندق وندسور",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar_status": "Wikidata label (ar) transliteration, one spelling for both Windsor hotels",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=30.052977&mlon=31.245038#map=17/30.052977/31.245038",
           "wikidata_url": "https://www.wikidata.org/wiki/Q8024637",
@@ -3997,7 +3997,7 @@
           "wikidata_id": "Q8024637",
           "name_en": "Windsor Hotel",
           "name_ar": "فندق وندسور",
-          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "name_ar_status": "Wikidata label (ar) transliteration, one spelling for both Windsor hotels",
           "distance_km_straight_line": null,
           "map_url": "https://www.openstreetmap.org/?mlat=30.052977&mlon=31.245038#map=17/30.052977/31.245038",
           "wikidata_url": "https://www.wikidata.org/wiki/Q8024637",
@@ -4171,6 +4171,188 @@
       "stay_area": {
         "en": "Giza",
         "ar": "الجيزة"
+      },
+      "distance_status": "not-published-unverified-attraction-origin"
+    },
+    "marsa-alam": {
+      "place_center": [
+        25.0676,
+        34.8986
+      ],
+      "place_coordinate_note": "Marsa Alam town centre; the hotels below are spread along the coast north and south of it.",
+      "hotels": [
+        {
+          "wikidata_id": "Q111400676",
+          "name_en": "Steigenberger Coraya Beach",
+          "name_ar": null,
+          "name_ar_status": "no Arabic name published by the hotel: its own Arabic page keeps the name in Latin script - shown in English",
+          "distance_km_straight_line": null,
+          "map_url": "https://www.openstreetmap.org/?mlat=25.605036&mlon=34.604836#map=17/25.605036/34.604836",
+          "wikidata_url": "https://www.wikidata.org/wiki/Q111400676",
+          "official_website": "https://hrewards.com/en/steigenberger-coraya-beach-marsa-alam",
+          "coords": [
+            25.605036,
+            34.604836
+          ],
+          "photo": null,
+          "coordinate_status": "single-source-point",
+          "coordinate_checked_at": "2027-01-01",
+          "area_label": {
+            "ar": "كورايا",
+            "en": "Coraya Bay"
+          }
+        },
+        {
+          "wikidata_id": "Q111400679",
+          "name_en": "JAZ Lamaya Resort",
+          "name_ar": null,
+          "name_ar_status": "no Arabic name safe to publish: the Wikidata label writes JAZ with a non-Arabic glyph (ﭽ) - shown in English",
+          "distance_km_straight_line": null,
+          "map_url": "https://www.openstreetmap.org/?mlat=25.59981&mlon=34.6103#map=17/25.59981/34.6103",
+          "wikidata_url": "https://www.wikidata.org/wiki/Q111400679",
+          "official_website": "https://www.jazhotels.com/hoteldetail/11-egypt-marsa-alam-jaz-lamaya-resort",
+          "coords": [
+            25.59981,
+            34.6103
+          ],
+          "photo": null,
+          "coordinate_status": "single-source-point",
+          "coordinate_checked_at": "2027-01-01",
+          "area_label": {
+            "ar": "كورايا",
+            "en": "Coraya Bay"
+          }
+        },
+        {
+          "wikidata_id": "Q64027450",
+          "name_en": "SUNRISE Marina Resort Port Ghalib",
+          "name_ar": "فندق صن رايز مارينا ريزورت",
+          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "distance_km_straight_line": null,
+          "map_url": "https://www.openstreetmap.org/?mlat=25.534997&mlon=34.636068#map=17/25.534997/34.636068",
+          "wikidata_url": "https://www.wikidata.org/wiki/Q64027450",
+          "official_website": "https://www.sunrise-resorts.com/Home/MARSA_ALAM/SUNRISE_Marina_Resort_Port_Ghalib",
+          "coords": [
+            25.534997,
+            34.636068
+          ],
+          "photo": null,
+          "coordinate_status": "single-source-point",
+          "coordinate_checked_at": "2027-01-01",
+          "area_label": {
+            "ar": "بورت غالب",
+            "en": "Port Ghalib"
+          }
+        },
+        {
+          "wikidata_id": "Q64027567",
+          "name_en": "The Three Corners Fayrouz Plaza Beach Resort",
+          "name_ar": null,
+          "name_ar_status": "no Arabic name published by the hotel: the Wikidata label is a literal translation of Three Corners and Beach Resort - shown in English",
+          "distance_km_straight_line": null,
+          "map_url": "https://www.openstreetmap.org/?mlat=25.520833&mlon=34.643056#map=17/25.520833/34.643056",
+          "wikidata_url": "https://www.wikidata.org/wiki/Q64027567",
+          "official_website": "https://threecorners.com/hotels/fayrouz-plaza-beach-resort/",
+          "coords": [
+            25.520833,
+            34.643056
+          ],
+          "photo": null,
+          "coordinate_status": "single-source-point",
+          "coordinate_checked_at": "2027-01-01",
+          "area_label": {
+            "ar": "بورت غالب",
+            "en": "Port Ghalib"
+          }
+        },
+        {
+          "wikidata_id": "Q61885625",
+          "name_en": "Hilton Marsa Alam Nubian Resort",
+          "name_ar": "منتجع هيلتون مرسى علم",
+          "name_ar_status": "Wikidata label (ar), RTL marks stripped",
+          "distance_km_straight_line": null,
+          "map_url": "https://www.openstreetmap.org/?mlat=25.345645&mlon=34.735621#map=17/25.345645/34.735621",
+          "wikidata_url": "https://www.wikidata.org/wiki/Q61885625",
+          "official_website": "https://www.hilton.com/en/hotels/rmfhihi-hilton-marsa-alam-nubian-resort/",
+          "coords": [
+            25.345645,
+            34.735621
+          ],
+          "photo": null,
+          "coordinate_status": "single-source-point",
+          "coordinate_checked_at": "2027-01-01",
+          "area_label": {
+            "ar": "أبو دباب",
+            "en": "Abu Dabbab"
+          }
+        },
+        {
+          "wikidata_id": "Q111857823",
+          "name_en": "Abu Dabbab Lodge",
+          "name_ar": null,
+          "name_ar_status": "no Arabic name on Wikidata or an official site - shown in English",
+          "distance_km_straight_line": null,
+          "map_url": "https://www.openstreetmap.org/?mlat=25.33513&mlon=34.73548#map=17/25.33513/34.73548",
+          "wikidata_url": "https://www.wikidata.org/wiki/Q111857823",
+          "official_website": null,
+          "coords": [
+            25.33513,
+            34.73548
+          ],
+          "photo": null,
+          "coordinate_status": "single-source-point",
+          "coordinate_checked_at": "2027-01-01",
+          "area_label": {
+            "ar": "أبو دباب",
+            "en": "Abu Dabbab"
+          }
+        },
+        {
+          "wikidata_id": "Q111857829",
+          "name_en": "Marsa Shagra Village",
+          "name_ar": null,
+          "name_ar_status": "no Arabic name on Wikidata or an official site - shown in English",
+          "distance_km_straight_line": null,
+          "map_url": "https://www.openstreetmap.org/?mlat=25.24528&mlon=34.79437#map=17/25.24528/34.79437",
+          "wikidata_url": "https://www.wikidata.org/wiki/Q111857829",
+          "official_website": null,
+          "coords": [
+            25.24528,
+            34.79437
+          ],
+          "photo": null,
+          "coordinate_status": "single-source-point",
+          "coordinate_checked_at": "2027-01-01",
+          "area_label": {
+            "ar": "مرسى شقرا",
+            "en": "Marsa Shagra"
+          }
+        },
+        {
+          "wikidata_id": "Q111400704",
+          "name_en": "Shams Alam Beach Resort",
+          "name_ar": null,
+          "name_ar_status": "no Arabic name on Wikidata or an official site - shown in English",
+          "distance_km_straight_line": null,
+          "map_url": "https://www.openstreetmap.org/?mlat=24.69123&mlon=35.08323#map=17/24.69123/35.08323",
+          "wikidata_url": "https://www.wikidata.org/wiki/Q111400704",
+          "official_website": null,
+          "coords": [
+            24.69123,
+            35.08323
+          ],
+          "photo": null,
+          "coordinate_status": "single-source-point",
+          "coordinate_checked_at": "2027-01-01",
+          "area_label": {
+            "ar": "جنوب مرسى علم",
+            "en": "South of Marsa Alam"
+          }
+        }
+      ],
+      "stay_area": {
+        "en": "Marsa Alam",
+        "ar": "مرسى علم"
       },
       "distance_status": "not-published-unverified-attraction-origin"
     }
