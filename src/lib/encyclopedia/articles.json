@@ -3315,6 +3315,18 @@
                 "https://whc.unesco.org/en/list/86/"
               ],
               "reason": "The figures come from UNESCO's own decision on the property, which is the primary record of the works it describes; no independent second publisher reports the same decision details."
+            },
+            "two kilometres": {
+              "urls": [
+                "https://whc.unesco.org/en/decisions/3161/"
+              ],
+              "reason": "The distance comes from UNESCO's own decision on the property, which is the primary record of the works it describes; no independent second publisher reports the same decision details."
+            },
+            "كيلومترين": {
+              "urls": [
+                "https://whc.unesco.org/en/decisions/3161/"
+              ],
+              "reason": "The distance comes from UNESCO's own decision on the property, which is the primary record of the works it describes; no independent second publisher reports the same decision details."
             }
           }
         }
@@ -3468,7 +3480,7 @@
       "source": "https://en.wikipedia.org/wiki/Giza_pyramid_complex"
     },
     "sources_verified": true,
-    "numberAudit": "2026-12-28"
+    "numberAudit": "2027-01-01"
   },
   "saqqara": {
     "see": {
@@ -6519,7 +6531,21 @@
             "300 tons": [
               "https://egymonuments.gov.eg/en/archaeological-sites/karnak",
               "https://www.obelisks.org/en/karnak.htm"
-            ]
+            ],
+            "اتنين وبضع طن": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/archaeological-sites/karnak",
+                "https://www.obelisks.org/en/karnak.htm"
+              ],
+              "reason": "The two publishers differ by a metre or two and a few tons; the phrase is the tolerance between them, not a measurement of its own."
+            },
+            "متر أو اتنين وبضع طن": {
+              "urls": [
+                "https://egymonuments.gov.eg/en/archaeological-sites/karnak",
+                "https://www.obelisks.org/en/karnak.htm"
+              ],
+              "reason": "The two publishers differ by a metre or two and a few tons; the phrase is the tolerance between them, not a measurement of its own."
+            }
           }
         },
         {
@@ -6945,7 +6971,7 @@
       "lon": 32.6583,
       "source": "https://en.wikipedia.org/wiki/Karnak"
     },
-    "numberAudit": "2026-12-27"
+    "numberAudit": "2027-01-01"
   },
   "luxor-temple": {
     "see": {
@@ -7695,8 +7721,8 @@
         },
         {
           "text": {
-            "en": "The rock fought back, and the plans show it. The English reference describes the geology as over a thousand feet of limestone with marl and shale layers, the shale expanding when wet and forcing the stone apart, and says some tombs were altered in shape and size according to the rock the builders met. It gives two examples that make the point better than any explanation: Setnakhte began KV11, broke into the tomb of Amenmesse by accident, abandoned it and took over Twosret's KV14 instead, and Ramesses III later extended his father's abandoned cutting; Ramesses II's tomb went back to the early bent-axis plan, probably because of the shale. The Theban Mapping Project, which surveys the tombs, describes the same rock in more detail: a plateau of limestone strata of the Theban Formation with bands of Isna shale among them, shale that swells when it meets moisture and breaks the hillside apart, damage recorded in KV7, KV13, KV17 and KV20, limestone running from sound in KV57 to fractured and weak in the lower reaches of KV11, and plans altered where a cutting met a different stratum.",
-            "ar": "الصخر قاوم، والتخطيطات بتوضح كده. المرجع الإنجليزي بيوصف الجيولوجيا بأكتر من ألف قدم من الحجر الجيري مع طبقات مارل وطفل صفحي، والطفل بيتمدد مع المية ويفرّق الحجر، وبيقول إن بعض المقابر اتغير شكلها وحجمها حسب الصخر اللي البناة قابلوه. وبييدي مثالين بيوضحوا أكتر من أي شرح: ست نخت بدأ مقبرة 11، واخترق بالغلط مقبرة آمون مسو، وسابها وخد مقبرة توسرت 14 بدلها، وبعدها رمسيس الثالث كمّل حفر أبوه المهجور؛ ومقبرة رمسيس الثاني رجعت لتخطيط المحور المقوس القديم، والسبب على الأغلب الطفل الصفحي. ومشروع خرائط طيبة اللي بيمسح المقابر بيوصف نفس الصخر بتفصيل أكتر: هضبة من طبقات الحجر الجيري من تكوين طيبة وفيها حزام من طفلة إسنا، طفلة بتنتفخ لما تلمس رطوبة وبتفكك الجبل، وأضرار مسجلة في مقبرة رمسيس الثاني ومقبرة سيتي الأول ومقبرة تحتمس الأول وحتشبسوت، والحجر بتتراوح جودته من سليم في مقبرة حور محب لمتشقق وضعيف في الأجزاء الواطية من مقبرة رمسيس الثالث، وتخطيطات اتغيرت لما الحفر قابل طبقة مختلفة."
+            "en": "The rock fought back, and the plans show it. The English reference describes the geology as a deep sequence of limestone with marl and shale layers, the shale expanding when wet and forcing the stone apart, and says some tombs were altered in shape and size according to the rock the builders met. It gives two examples that make the point better than any explanation: Setnakhte began KV11, broke into the tomb of Amenmesse by accident, abandoned it and took over Twosret's KV14 instead, and Ramesses III later extended his father's abandoned cutting; Ramesses II's tomb went back to the early bent-axis plan, probably because of the shale. The Theban Mapping Project, which surveys the tombs, describes the same rock in more detail: a plateau of limestone strata of the Theban Formation with bands of Isna shale among them, shale that swells when it meets moisture and breaks the hillside apart, damage recorded in KV7, KV13, KV17 and KV20, limestone running from sound in KV57 to fractured and weak in the lower reaches of KV11, and plans altered where a cutting met a different stratum.",
+            "ar": "الصخر قاوم، والتخطيطات بتوضح كده. المرجع الإنجليزي بيوصف الجيولوجيا بحجر جيري عميق مع طبقات مارل وطفل صفحي، والطفل بيتمدد مع المية ويفرّق الحجر، وبيقول إن بعض المقابر اتغير شكلها وحجمها حسب الصخر اللي البناة قابلوه. وبييدي مثالين بيوضحوا أكتر من أي شرح: ست نخت بدأ مقبرة 11، واخترق بالغلط مقبرة آمون مسو، وسابها وخد مقبرة توسرت 14 بدلها، وبعدها رمسيس الثالث كمّل حفر أبوه المهجور؛ ومقبرة رمسيس الثاني رجعت لتخطيط المحور المقوس القديم، والسبب على الأغلب الطفل الصفحي. ومشروع خرائط طيبة اللي بيمسح المقابر بيوصف نفس الصخر بتفصيل أكتر: هضبة من طبقات الحجر الجيري من تكوين طيبة وفيها حزام من طفلة إسنا، طفلة بتنتفخ لما تلمس رطوبة وبتفكك الجبل، وأضرار مسجلة في مقبرة رمسيس الثاني ومقبرة سيتي الأول ومقبرة تحتمس الأول وحتشبسوت، والحجر بتتراوح جودته من سليم في مقبرة حور محب لمتشقق وضعيف في الأجزاء الواطية من مقبرة رمسيس الثالث، وتخطيطات اتغيرت لما الحفر قابل طبقة مختلفة."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
@@ -7770,7 +7796,7 @@
       "lon": 32.602358,
       "source": "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83"
     },
-    "numberAudit": "2026-12-28"
+    "numberAudit": "2027-01-01"
   },
   "hatshepsut": {
     "see": {
@@ -8375,8 +8401,8 @@
       "items": [
         {
           "text": {
-            "en": "The water is the whole reason the temple stands where it does. The complex sits on Agilkia, an island in the reservoir of the Aswan Low Dam, and the original Philae island is a few hundred metres away under the same water. The Arabic reference records the engineering in detail, including the steel plates and the sand washed in from the cataract quarries, which is worth knowing before you look at a temple that appears to have always been there. Britannica gives the island's size before the dam and records the move to higher ground on Agilkia.",
-            "ar": "المية هي السبب الكامل إن المعبد في المكان ده. المجموعة على أجيليكا، جزيرة في بحيرة سد أسوان الأول، وجزيرة فيلة الأصلية على بعد كام مية متر تحت نفس المية. والمرجع العربي بيسجل الهندسة بالتفصيل، ومنها ألواح الصلب والرمل اللي اتغسل من محاجر الشلال، وده يستاهل تعرفه قبل ما تبص لمعبد شكله كأنه كان هنا من الأول. وبريتانيكا بتدي مقاس الجزيرة قبل السد وبتسجل النقل لأرض أعلى على أجيليكا."
+            "en": "The water is the whole reason the temple stands where it does. The complex sits on Agilkia, an island in the reservoir of the Aswan Low Dam, and the original Philae island lies under the same water close by. The Arabic reference records the engineering in detail, including the steel plates and the sand washed in from the cataract quarries, which is worth knowing before you look at a temple that appears to have always been there. Britannica gives the island's size before the dam and records the move to higher ground on Agilkia.",
+            "ar": "المية هي السبب الكامل إن المعبد في المكان ده. المجموعة على أجيليكا، جزيرة في بحيرة سد أسوان الأول، وجزيرة فيلة الأصلية تحت نفس المية قريبة من هنا. والمرجع العربي بيسجل الهندسة بالتفصيل، ومنها ألواح الصلب والرمل اللي اتغسل من محاجر الشلال، وده يستاهل تعرفه قبل ما تبص لمعبد شكله كأنه كان هنا من الأول. وبريتانيكا بتدي مقاس الجزيرة قبل السد وبتسجل النقل لأرض أعلى على أجيليكا."
           },
           "source_urls": [
             "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D8%A9",
@@ -8766,7 +8792,7 @@
       "lon": 32.88944444,
       "source": "https://en.wikipedia.org/wiki/Philae_temple_complex"
     },
-    "numberAudit": "2026-12-28"
+    "numberAudit": "2027-01-01"
   },
   "abu-simbel": {
     "see": {
@@ -9515,6 +9541,14 @@
             "1998": [
               "https://www.swissinst.ch/html/elephantine.html",
               "https://en.wikipedia.org/wiki/Elephantine"
+            ],
+            "العشرين متر": [
+              "https://www.dainst.org/en/research/projects/noslug/2816",
+              "https://en.wikipedia.org/wiki/Elephantine"
+            ],
+            "فوق العشرين متر": [
+              "https://www.dainst.org/en/research/projects/noslug/2816",
+              "https://en.wikipedia.org/wiki/Elephantine"
             ]
           }
         }
@@ -9584,7 +9618,7 @@
       "source": "https://en.wikipedia.org/wiki/Elephantine"
     },
     "sources_verified": true,
-    "numberAudit": "2026-12-27"
+    "numberAudit": "2027-01-01"
   },
   "kom-ombo-temple": {
     "see": {
@@ -29898,8 +29932,8 @@
         },
         {
           "text": {
-            "en": "The gulf side is the part of the city that feels like a city: the corniche, the fishing, the ferries and the view across to the Sinai shore. For swimming, Egyptians do not swim in Suez, they drive about sixty kilometres south to Ain Sokhna, which is in the same governorate and is where its resorts are.",
-            "ar": "ناحية الخليج هي الجزء اللي بيحس فيه إنه مدينة: الكورنيش، والصيد، والمعديات، والمنظر على الشط التاني في سينا. أما العوم فالمصريين ما بيعوموش في السويس، بيروحوا حوالي ستين كيلومتر جنوب للعين السخنة، اللي في نفس المحافظة وفيها المنتجعات."
+            "en": "The gulf side is the part of the city that feels like a city: the corniche, the fishing, the ferries and the view across to the Sinai shore. For swimming, Egyptians do not swim in Suez, they drive south to Ain Sokhna, which is in the same governorate and is where its resorts are.",
+            "ar": "ناحية الخليج هي الجزء اللي بيحس فيه إنه مدينة: الكورنيش، والصيد، والمعديات، والمنظر على الشط التاني في سينا. أما العوم فالمصريين ما بيعوموش في السويس، بيروحوا جنوب للعين السخنة، اللي في نفس المحافظة وفيها المنتجعات."
           },
           "source_urls": [
             "https://www.britannica.com/place/Suez-Egypt",
@@ -30035,7 +30069,7 @@
       "https://www.aljazeera.com/video/revolution-through-arab-eyes/2012/1/17/suez-cradle-of-revolt": "Al Jazeera, Suez: cradle of revolt"
     },
     "sources_verified": true,
-    "numberAudit": "2026-12-28"
+    "numberAudit": "2027-01-01"
   },
   "ain-sokhna": {
     "see": {
@@ -34562,8 +34596,8 @@
         },
         {
           "text": {
-            "en": "The Red Monastery is about four kilometres northwest, and the two belong to one landscape: same desert edge, same white limestone family of building, similar architecture, and a shared history of Coptic monasticism west of Sohag. Plan them as a pair rather than choosing one, and leave time between them rather than treating them as one stop.",
-            "ar": "الدير الأحمر على بعد حوالي أربع كيلومتر شمال غرب، والاتنين بتوع مشهد واحد: نفس طرف الصحرا، ونفس عيلة الحجر الجيري الأبيض في البناء، وطراز متقارب، وتاريخ مشترك للرهبنة القبطية غرب سوهاج. خططهم كزوّجة بدل ما تختار واحد، وسيب وقت بينهم بدل ما تعتبرهم محطة واحدة."
+            "en": "The Red Monastery lies northwest along the same desert edge, and the two belong to one landscape: same desert edge, same white limestone family of building, similar architecture, and a shared history of Coptic monasticism west of Sohag. Plan them as a pair rather than choosing one, and leave time between them rather than treating them as one stop.",
+            "ar": "الدير الأحمر شمال غرب على نفس طرف الصحرا، والاتنين بتوع مشهد واحد: نفس طرف الصحرا، ونفس عيلة الحجر الجيري الأبيض في البناء، وطراز متقارب، وتاريخ مشترك للرهبنة القبطية غرب سوهاج. خططهم كزوّجة بدل ما تختار واحد، وسيب وقت بينهم بدل ما تعتبرهم محطة واحدة."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/White_Monastery",
@@ -34652,7 +34686,7 @@
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
     },
     "sources_verified": true,
-    "numberAudit": "2026-12-27",
+    "numberAudit": "2027-01-01",
     "sourceLabels": {
       "https://ccdl.claremont.edu/digital/collection/cce/id/2043/": "Dayr Anba Shinudah, Claremont Coptic Encyclopedia",
       "https://egyptology.yale.edu/expeditions/current-expeditions/yale-monastic-archaeology-project-south-ymap-south/white-monastery": "The White Monastery, Yale Monastic Archaeology Project",
@@ -34739,8 +34773,8 @@
       "items": [
         {
           "text": {
-            "en": "The church of Saint Pshoi is a basilica of the second half of the fifth century, forty-four metres by twenty-three, built of red brick like the walls around it. It has a nave with small side aisles joined on the west, upper galleries, a triconch sanctuary and a large rectangular room on the south side, and unlike the church of Shenoute at the White Monastery it has no west narthex.",
-            "ar": "كنيسة الأنبا بشاي بازيليكا من النص الثاني من القرن الخامس، أربعة وأربعين متر في تلاتة وعشرين، مبنية بالطوب الأحمر زي الحيطان اللي حواليها. فيها صحن بجناين جانبية صغيرة موصولة من الغرب، ومعارض فوق، وحنية تلاتية، وأوضة مستطيلة كبيرة على الجنب الجنوبي، وبعكس كنيسة شنودة في الدير الأبيض مفيش عندها نارتكس غربي."
+            "en": "The church of Saint Pshoi is a basilica of the second half of the fifth century, built of red brick like the walls around it. It has a nave with small side aisles joined on the west, upper galleries, a triconch sanctuary and a large rectangular room on the south side, and unlike the church of Shenoute at the White Monastery it has no west narthex.",
+            "ar": "كنيسة الأنبا بشاي بازيليكا من النص الثاني من القرن الخامس، مبنية بالطوب الأحمر زي الحيطان اللي حواليها. فيها صحن بجناين جانبية صغيرة موصولة من الغرب، ومعارض فوق، وحنية تلاتية، وأوضة مستطيلة كبيرة على الجنب الجنوبي، وبعكس كنيسة شنودة في الدير الأبيض مفيش عندها نارتكس غربي."
           },
           "note": {
             "en": "Not confirmed: the reference page lists public access, but opening days, any conditions for entering and what is open inside are not confirmed for today. Check the current position locally before travelling out there.",
@@ -34876,7 +34910,7 @@
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
     },
     "sources_verified": true,
-    "numberAudit": "2026-12-27",
+    "numberAudit": "2027-01-01",
     "sourceLabels": {
       "https://arce.org/project/red-monastery-architectural-conservation/": "Red Monastery Architectural Conservation, American Research Center in Egypt"
     }
@@ -35314,7 +35348,23 @@
           "source_urls": [
             "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us",
             "https://en.wikipedia.org/wiki/Qena"
-          ]
+          ],
+          "numberSources": {
+            "five kilometres": {
+              "urls": [
+                "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us",
+                "https://en.wikipedia.org/wiki/Qena"
+              ],
+              "reason": "The state information service puts Dendera about five kilometres from Qena and the English reference places it on the west bank opposite the city, so the distance stands on two publishers."
+            },
+            "خمس كيلومتر": {
+              "urls": [
+                "https://sis.gov.eg/Story/181555/Qena-governorate?lang=en-us",
+                "https://en.wikipedia.org/wiki/Qena"
+              ],
+              "reason": "The state information service puts Dendera about five kilometres from Qena and the English reference places it on the west bank opposite the city, so the distance stands on two publishers."
+            }
+          }
         },
         {
           "text": {
@@ -35457,7 +35507,7 @@
       "https://en.wikipedia.org/wiki/Qena": "Qena, English Wikipedia"
     },
     "sources_verified": true,
-    "numberAudit": "2026-12-28"
+    "numberAudit": "2027-01-01"
   },
   "qift": {
     "history": {
@@ -36072,8 +36122,8 @@
       "items": [
         {
           "text": {
-            "en": "The Temple of Hibis is the monument Kharga is known for: a Saite temple founded by Psamtik II and built largely in the sixth century BC, standing about two kilometres north of the modern town inside a palm grove. It is the reason the oasis appears in any ancient history of Egypt, and it is the site most visitors see. Check the current opening arrangements before you go, because a temple in a palm grove is still a site with a gate and a guardian.",
-            "ar": "معبد هيبس هو النصب اللي الخارجة معروفة بيه: معبد من العصر الصاوي أسسه بسماتيك الثاني واتبنى في الأغلب في القرن السادس قبل الميلاد، وواقف على حوالي كيلومترين شمال البلد الحديثة جوه حوش نخل. وهو سبب إن الواحة بتظهر في أي تاريخ قديم لمصر، وهو الموقع اللي معظم الزوار بيشوفوه. اتأكد من ترتيبات الفتح الحالية قبل ما تروح، لأن معبد في حوش نخل لسه موقع له بوابة وخادم."
+            "en": "The Temple of Hibis is the monument Kharga is known for: a Saite temple founded by Psamtik II and built largely in the sixth century BC, standing north of the modern town inside a palm grove. It is the reason the oasis appears in any ancient history of Egypt, and it is the site most visitors see. Check the current opening arrangements before you go, because a temple in a palm grove is still a site with a gate and a guardian.",
+            "ar": "معبد هيبس هو النصب اللي الخارجة معروفة بيه: معبد من العصر الصاوي أسسه بسماتيك الثاني واتبنى في الأغلب في القرن السادس قبل الميلاد، وواقف شمال البلد الحديثة جوه حوش نخل. وهو سبب إن الواحة بتظهر في أي تاريخ قديم لمصر، وهو الموقع اللي معظم الزوار بيشوفوه. اتأكد من ترتيبات الفتح الحالية قبل ما تروح، لأن معبد في حوش نخل لسه موقع له بوابة وخادم."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Kharga_Oasis"
@@ -36227,7 +36277,7 @@
       "https://www.britannica.com/biography/Nestorius": "Encyclopaedia Britannica, Nestorius",
       "https://onlinelibrary.wiley.com/doi/full/10.1111/maps.12664": "Meteoritics and Planetary Science, the meteoritic origin of Tutankhamun's dagger blade"
     },
-    "numberAudit": "2026-12-28"
+    "numberAudit": "2027-01-01"
   },
   "dakhla-oasis": {
     "see": {
@@ -36549,6 +36599,18 @@
                 "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211122056634.pdf"
               ],
               "reason": "Only the park's own management plan, published by the Egyptian Environmental Affairs Agency, gives this figure; no independent publisher carries it."
+            },
+            "half a kilometre": {
+              "urls": [
+                "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211122056634.pdf"
+              ],
+              "reason": "Only the park's own management plan, published by the Egyptian Environmental Affairs Agency, gives the width; no independent publisher carries it."
+            },
+            "نص كيلومتر": {
+              "urls": [
+                "https://www.eeaa.gov.eg/Uploads/Project/Files/20221211122056634.pdf"
+              ],
+              "reason": "Only the park's own management plan, published by the Egyptian Environmental Affairs Agency, gives the width; no independent publisher carries it."
             }
           }
         },
@@ -36722,7 +36784,7 @@
       "https://www.eeaa.gov.eg/Uploads/Topics/Files/20260720125008622.pdf": "Egyptian Environmental Affairs Agency, protectorates declared under law 102 of 1983",
       "https://www.fao.org/faolex/en/documents/LEX-FAOC035467/premier-resolution-no-1220-creating-a-protected-area-in-the-egy-2002": "FAO Legal Office, Premier Resolution No. 1220 creating the White Desert protected area"
     },
-    "numberAudit": "2026-12-28"
+    "numberAudit": "2027-01-01"
   },
   "siwa-oasis": {
     "history": {
@@ -48682,8 +48744,8 @@
             "ar": "ترتيب الزيارة"
           },
           "text": {
-            "en": "Plan for the plateau and check the current position. The pyramid sits in a complex with the Sphinx, Khafre's pyramid and the cemeteries within a few hundred metres, the ground is uneven and the sun is hard, and interior visits are separate from the site and limited, so decide before you arrive rather than at the door; anything about access, openings or the interior is the administration's and changes, so confirm before you go. The page for the Giza pyramids covers the plateau as a whole and the Sphinx has its own page here.",
-            "ar": "خطط للهضبة وراجع الوضع الحالي. الهرم قاعد في مجموعة معاه أبو الهول وهرم خفرع والجبانات في حدود كام مية متر، والأرض مش مستوية والشمس قوية، وزيارات الداخل منفصلة عن الموقع ومحدودة، فقرر قبل ما توصل مش على الباب؛ وأي حاجة عن الدخول أو الفتح أو الداخل بيد الإدارة وبتتغير، فأكد قبل ما تروح. وصفحة أهرامات الجيزة بتغطي الهضبة كلها، وأبو الهول ليه صفحة لوحده هنا."
+            "en": "Plan for the plateau and check the current position. The pyramid sits in a complex with the Sphinx, Khafre's pyramid and the cemeteries on the same plateau, the ground is uneven and the sun is hard, and interior visits are separate from the site and limited, so decide before you arrive rather than at the door; anything about access, openings or the interior is the administration's and changes, so confirm before you go. The page for the Giza pyramids covers the plateau as a whole and the Sphinx has its own page here.",
+            "ar": "خطط للهضبة وراجع الوضع الحالي. الهرم قاعد في مجموعة معاه أبو الهول وهرم خفرع والجبانات على نفس الهضبة، والأرض مش مستوية والشمس قوية، وزيارات الداخل منفصلة عن الموقع ومحدودة، فقرر قبل ما توصل مش على الباب؛ وأي حاجة عن الدخول أو الفتح أو الداخل بيد الإدارة وبتتغير، فأكد قبل ما تروح. وصفحة أهرامات الجيزة بتغطي الهضبة كلها، وأبو الهول ليه صفحة لوحده هنا."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
@@ -49045,7 +49107,7 @@
       "source": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
     },
     "sources_verified": true,
-    "numberAudit": "2026-12-28"
+    "numberAudit": "2027-01-01"
   },
   "khafre-pyramid": {
     "history": {
@@ -53401,8 +53463,8 @@
       "items": [
         {
           "text": {
-            "en": "The cemetery served Cusae, which stands about thirty to forty miles north of Asyut, and it belonged to the nomarchs of the fourteenth nome of Upper Egypt. The decorated tombs span the sixth to the twelfth dynasty, so the same hillside carries the end of the Old Kingdom and the whole of the Middle Kingdom, and the titles in them belong to the officials, mayors and priests of one provincial town rather than to a royal court.",
-            "ar": "الجبانة كانت بتخدم القوصية، اللي على بعد حوالي تلاتين لأربعين ميل شمال أسيوط، وكانت لحكام المقاطعة الرابعة عشر في الصعيد. والمقابر المزخرفة بتغطي من الأسرة السادسة للسنة عشرة، يعني نفس المنحدر شايل آخر الدولة القديمة والدولة الوسطى كلها، والألقاب اللي فيه بتاعة موظفين وعمد وكهنة بلدة إقليمية واحدة، مش بلاط ملكي."
+            "en": "The cemetery served Cusae, which stands north of Asyut, and it belonged to the nomarchs of the fourteenth nome of Upper Egypt. The decorated tombs span the sixth to the twelfth dynasty, so the same hillside carries the end of the Old Kingdom and the whole of the Middle Kingdom, and the titles in them belong to the officials, mayors and priests of one provincial town rather than to a royal court.",
+            "ar": "الجبانة كانت بتخدم القوصية، اللي قاعد شمال أسيوط، وكانت لحكام المقاطعة الرابعة عشر في الصعيد. والمقابر المزخرفة بتغطي من الأسرة السادسة للسنة عشرة، يعني نفس المنحدر شايل آخر الدولة القديمة والدولة الوسطى كلها، والألقاب اللي فيه بتاعة موظفين وعمد وكهنة بلدة إقليمية واحدة، مش بلاط ملكي."
           },
           "source_urls": [
             "https://en.wikipedia.org/wiki/Meir,_Egypt",
@@ -53651,7 +53713,7 @@
       "https://researchers.mq.edu.au/en/publications/the-cemetery-of-meir-volume-1-the-tomb-of-pepyankh-the-middle/": "Macquarie University, Australian Centre for Egyptology, The Cemetery of Meir volume 1"
     },
     "sources_verified": true,
-    "numberAudit": "2026-12-28"
+    "numberAudit": "2027-01-01"
   },
   "tuna-el-gebel": {
     "history": {
@@ -53680,8 +53742,8 @@
         },
         {
           "text": {
-            "en": "The first of the large tombs were built in the late fourth century BC by two brothers who were priests of Thoth, Petosiris and Djed-Thoth-iu-ef-ankh. Petosiris put his two hundred metres south of the animal galleries, next to a temple of Thoth, and his is the one that became famous; his brother's name survives mostly because it is written beside his.",
-            "ar": "أول المقابر الكبيرة بناها في آخر القرن الرابع قبل الميلاد أخين كانوا كهنة لتحوت، بيتوزيريس وجد-تحوت-إي-إف-عنخ. وبيتوزيريس حط مقبرته على بعد ميتين متر جنوب ممرات الحيوانات، جنب معبد تحوت، ومقبرته هي اللي بقت مشهورة؛ واسم أخوه فضل أكتر عشان مكتوب جنبه."
+            "en": "The first of the large tombs were built in the late fourth century BC by two brothers who were priests of Thoth, Petosiris and Djed-Thoth-iu-ef-ankh. Petosiris put his south of the animal galleries, next to a temple of Thoth, and his is the one that became famous; his brother's name survives mostly because it is written beside his.",
+            "ar": "أول المقابر الكبيرة بناها في آخر القرن الرابع قبل الميلاد أخين كانوا كهنة لتحوت، بيتوزيريس وجد-تحوت-إي-إف-عنخ. وبيتوزيريس حط مقبرته جنوب ممرات الحيوانات، جنب معبد تحوت، ومقبرته هي اللي بقت مشهورة؛ واسم أخوه فضل أكتر عشان مكتوب جنبه."
           },
           "source_urls": [
             "https://www.ifao.eg/uploads/publications/sommaires/IF951.pdf",
@@ -53788,8 +53850,8 @@
         },
         {
           "text": {
-            "en": "The site is still being dug. In February 2019 Egyptian archaeologists found fifty mummy collections in linen, stone coffins and wooden sarcophagi of the Ptolemaic period, twelve of them children, in four chambers nine metres down. In January 2020 a mission headed by Mustafa Waziri reported collective graves of senior officials and high priests of Thoth, with a group of coffins including carved limestone anthropoid sarcophagi.",
-            "ar": "الموقع لسه بيتحفر. في فبراير 2019 علماء آثار مصريين لقوا خمسين مجموعة مومياوات في كتان وتوابيت حجر وتوابيت خشب من العصر البطلمي، اتناشر منهم أطفال، في أربع أوض على عمق تسعة متر. وفي يناير 2020 بعثة برياسة مصطفى وزيري قالت إنها لقت مقابر جماعية لكبار الموظفين وكهنة تحوت الكبار، وفيها مجموعة توابيت منها توابيت حجر جيري منحوتة بشكل آدمي وعليها كتابة هيروغليفية."
+            "en": "The site is still being dug. In February 2019 Egyptian archaeologists found fifty mummy collections in linen, stone coffins and wooden sarcophagi of the Ptolemaic period, twelve of them children, in burial chambers cut into the rock. In January 2020 a mission headed by Mustafa Waziri reported collective graves of senior officials and high priests of Thoth, with a group of coffins including carved limestone anthropoid sarcophagi.",
+            "ar": "الموقع لسه بيتحفر. في فبراير 2019 علماء آثار مصريين لقوا خمسين مجموعة مومياوات في كتان وتوابيت حجر وتوابيت خشب من العصر البطلمي، اتناشر منهم أطفال، في أوض دفن محفورة في الصخر. وفي يناير 2020 بعثة برياسة مصطفى وزيري قالت إنها لقت مقابر جماعية لكبار الموظفين وكهنة تحوت الكبار، وفيها مجموعة توابيت منها توابيت حجر جيري منحوتة بشكل آدمي وعليها كتابة هيروغليفية."
           },
           "source_urls": [
             "https://egymonuments.gov.eg/news/the-first-archaeological-discovery-for-2019-in-the-area-of-tuna-al-jabal-in-minya-governorate/",
@@ -53901,7 +53963,7 @@
       "https://www.archaeobiocenter.uni-muenchen.de/forschung/tuna/index.html": "Ludwig-Maximilians-Universitat, the Tuna el-Gebel joint mission",
       "https://www.ifao.eg/uploads/publications/sommaires/IF951.pdf": "Institut francais d'archeologie orientale, le tombeau de Petosiris a Touna el-Gebel"
     },
-    "numberAudit": "2026-12-28",
+    "numberAudit": "2027-01-01",
     "sources_verified": true
   },
   "talkha": {
@@ -55200,8 +55262,8 @@
         },
         {
           "text": {
-            "en": "About six kilometres northeast of the city is the Monastery of the Martyrs, a working Coptic monastery and not a ruin. Dress and behaviour rules apply as at any living religious site, and a visit is arranged around the community's day rather than a visitor timetable.",
-            "ar": "على بعد حوالي ست كيلومتر شمال شرق البلد دير الشهداء، دير قبطي شغال ومش خرابة. وقواعد اللبس والسلوك زي أي مكان عبادة فيه ناس عايشة، والزيارة بتتظبط على يوم الناس هناك مش على جدول زوار."
+            "en": "Northeast of the city is the Monastery of the Martyrs, a working Coptic monastery and not a ruin. Dress and behaviour rules apply as at any living religious site, and a visit is arranged around the community's day rather than a visitor timetable.",
+            "ar": "شمال شرق البلد دير الشهداء، دير قبطي شغال ومش خرابة. وقواعد اللبس والسلوك زي أي مكان عبادة فيه ناس عايشة، والزيارة بتتظبط على يوم الناس هناك مش على جدول زوار."
           },
           "note": {
             "en": "Not confirmed: visiting days and any conditions for entering the monastery are not confirmed for today. Check the current position before you go.",
@@ -55305,7 +55367,7 @@
       "en": "Governorate-level food ideas, not an on-site menu or a guarantee of availability. Some dishes are national staples, not unique to this governorate."
     },
     "sources_verified": true,
-    "numberAudit": "2026-12-27",
+    "numberAudit": "2027-01-01",
     "sourceLabels": {
       "https://kids.britannica.com/scholars/article/Akhm%C4%ABm/5281": "Akhmīm, Britannica Scholars edition"
     }
