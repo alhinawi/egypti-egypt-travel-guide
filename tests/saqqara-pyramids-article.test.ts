@@ -21,7 +21,8 @@ test('each pyramid page states its own facts with a source under every item',()=
     }
   }
   const dj=items('djoser-step-pyramid').toLowerCase();
-  for(const s of['62.5','imhotep','gisr el-mudir','2020','sed-festival'])assert.ok(dj.includes(s),'djoser misses '+s);
+  for(const s of['62 metres','imhotep','gisr el-mudir','2020','sed-festival'])assert.ok(dj.includes(s),'djoser misses '+s);
+  assert.doesNotMatch(dj,/109 by 121|2006|2011/,'the base dimensions and the restoration start and pause rest on one publisher');
   const bp=items('bent-pyramid').toLowerCase();
   for(const s of['104.7','189.4','54 degrees','43 degrees','instability'])assert.ok(bp.includes(s),'bent misses '+s);
   const rp=items('red-pyramid').toLowerCase();

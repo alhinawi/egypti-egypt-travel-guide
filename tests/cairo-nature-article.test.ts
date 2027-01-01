@@ -26,9 +26,11 @@ test('every item on both Cairo nature pages carries two independent sources',()=
 
 test('the figures on both pages are the ones the sources give',()=>{
   const w=items('wadi-degla').toLowerCase();
-  for(const s of['30 kilometres','50 metres','eocene','60 million','1999'])assert.ok(w.includes(s),'wadi degla misses '+s);
+  for(const s of['eocene','1999'])assert.ok(w.includes(s),'wadi degla misses '+s);
+  assert.doesNotMatch(w,/30 kilometres|50 metres|60 million/,'the valley dimensions and age rest on one publisher');
   const f=items('petrified-forest-cairo').toLowerCase();
-  for(const s of['70 and 100 metres','28 metres','oligocene','1989','silica'])assert.ok(f.includes(s),'petrified forest misses '+s);
+  for(const s of['70 and 100 metres','oligocene','1989','silica'])assert.ok(f.includes(s),'petrified forest misses '+s);
+  assert.doesNotMatch(f,/28 metres/,'the trunk length rests on one publisher');
 });
 
 test('neither page states prices, fees or opening hours',()=>{

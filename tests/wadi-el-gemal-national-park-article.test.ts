@@ -7,7 +7,7 @@ const arItems=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ');
 test('Wadi El Gemal keeps a sourced history of the park and the Sikait mines',()=>{
   assert.ok(a.history,'the park keeps its history section');
   const t=(items('history')+' '+a.history.en).toLowerCase();
-  for(const s of['2003','7,450','4,770','2,100','rock art','ptolemaic','sikait','emerald','3rd century bc','pliny','1817','cailliaud','serapis'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['2003','7,450','rock art','ptolemaic','sikait','emerald','third century bc','pliny','1817','cailliaud','serapis'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>200,'Arabic history lead is thin');
 });
 
@@ -16,7 +16,7 @@ test('the see section is rebuilt from the park and the tourism guide, not one li
   assert.ok(a.see.ar.length>250);
   assert.ok(a.see.items.length>=5);
   const t=items('see').toLowerCase();
-  for(const s of['mangrove','450','1,200','dugong','green turtle','islands','aoudad','gebena','camping','licensed operator'])assert.ok(t.includes(s),'see copy misses '+s);
+  for(const s of['mangrove','coral','dugong','green turtle','islands','aoudad','gebena','camping','licensed operator'])assert.ok(t.includes(s),'see copy misses '+s);
 });
 
 test('every Wadi El Gemal history and see item is bilingual and sourced to https',()=>{
@@ -57,4 +57,14 @@ test('the atlas blurb and the Red Sea profile summary stay in step with the see 
 
 test('Wadi El Gemal reviewedAt records this pass',()=>{
   assert.equal(a.reviewedAt,'2026-12-26');
+});
+
+test('Wadi El Gemal drops the figures that only one publisher carried',()=>{
+  const all=[...a.history.items,...a.see.items].map((i:any)=>i.text.en+' '+i.text.ar).join(' ');
+  assert.doesNotMatch(all,/4,770|4770|2,100|2100/,'the land and marine split rests on one publisher');
+  assert.doesNotMatch(all,/450 species|1,200 species|450 نوع|1200 نوع/,'the species counts rest on one publisher');
+  assert.doesNotMatch(all,/24 kilometres|24 كيلومتر/,'the coast distance rests on one publisher');
+  const h=a.history.items[0].numberSources||{};
+  assert.ok(h['7,450'],'the area is still declared');
+  assert.ok((h['7,450'].urls||[]).some((u:string)=>u.includes('sis.gov.eg')),'the state information service carries the area');
 });
