@@ -12,9 +12,9 @@ test('the church history runs from the dedication to the fortress lane',()=>{
 
 test('the three datings are carried without a verdict',()=>{
   const h=items('history');
-  assert.match(h,/late 7th century by Athanasius/);
+  assert.match(h,/late seventh century by Athanasius/);
   assert.match(h,/built in the fourth century/);
-  assert.match(h,/about the 17th century/);
+  assert.match(h,/about the seventeenth century/);
   assert.match(h,/none is chosen/);
 });
 
@@ -49,9 +49,9 @@ test('every count in the English copy reads as a number in the Arabic copy',()=>
     ['17 metres','17 متر'],
     ['15 metres','15 متر'],
     ['10 metres','10 متر'],
-    ['11th century','القرن 11'],
+    ['eleventh century','القرن الحادي عشر'],
     ['fourth century','القرن الرابع'],
-    ['eighth century','القرن 8'],
+    ['eighth century','القرن الثامن'],
   ];
   for(const [e,arx] of pairs){
     assert.ok(en.includes(e),'English misses '+e);

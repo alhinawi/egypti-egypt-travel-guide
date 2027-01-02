@@ -6,14 +6,14 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the Hanging Church history runs from the fortress to the 2011 restoration',()=>{
   assert.equal(a.history.items.length,8);
   const t=(items('history')+' '+a.history.en).toLowerCase();
-  for(const s of['babylon fortress','twenty-nine steps','six metres','sesostris','nebuchadnezzar','trajan','831','840','1047','christodolos','1300','1983','1992','1998','2011','110 icons'])assert.ok(t.includes(s),'history misses '+s);
+  for(const s of['babylon fortress','long flight of steps','six metres','sesostris','nebuchadnezzar','trajan','831','christodolos','1300','1998','2011','90','110'])assert.ok(t.includes(s),'history misses '+s);
 });
 
 test('the fortress origin is given as three attributed claims',()=>{
   const h=items('history');
-  assert.match(h,/19th century BCE after Pharaoh Sesostris/);
-  assert.match(h,/late 6th century BCE under Nebuchadnezzar/);
-  assert.match(h,/Emperor Trajan built it in the 2nd century CE/);
+  assert.match(h,/campaign of Pharaoh Sesostris against the Babylonians/);
+  assert.match(h,/Nebuchadnezzar's conquest of Egypt/);
+  assert.match(h,/Emperor Trajan built it in the second century CE/);
 });
 
 test('the age of the church is carried from both pages',()=>{
@@ -32,13 +32,37 @@ test('the Holy Family is carried as tradition, not as history',()=>{
 test('the mosque period and the patriarchate are both stated',()=>{
   const h=items('history');
   assert.match(h,/converted into a mosque until the tenth century/);
-  assert.match(h,/fixed and official residence of the Coptic pope at this church in 1047/);
+  assert.match(h,/fixed and official residence of the Coptic pope at this church under Pope Christodolos/);
 });
 
 test('the losses are disclosed: the altars, the ciboria and the British Museum panels',()=>{
   const h=items('history')+' '+items('see');
-  assert.match(h,/none remained by the 19th century/);
+  assert.match(h,/none remained by the nineteenth century/);
   assert.match(h,/British Museum/);
+});
+
+test('the icon count is carried as a named disagreement, not as one figure',()=>{
+  const h=items('history')+' '+items('see');
+  assert.match(h,/The State Information Service puts the number at 90/);
+  assert.match(h,/the English reference says 110/);
+  assert.match(h,/the Ministry of Tourism page says the oldest date to the fifteenth century/);
+});
+
+test('figures with a single publisher are gone from the reader text',()=>{
+  const h=items('history')+' '+items('see')+' '+a.history.en+' '+a.see.en;
+  for(const s of['284','twenty-nine','840','1047','1983','1992','1898','1967','15 Islamic','ten wooden panels','110 icons, the oldest from the 8th'])assert.ok(!h.includes(s),'reader text still carries the single-publisher figure '+s);
+});
+
+test('every figure left in the reader text is declared in its item numberSources',()=>{
+  for(const k of['history','see']){
+    for(const i of a[k].items){
+      const ns=i.numberSources||{};
+      for(const m of (i.text.en.match(/\b\d[\d,.]*(?:\s?(?:m|metres|meters))?\b/g)||[])){
+        const declared=Object.keys(ns).some((key:string)=>key.replace(/,/g,'').includes(m.replace(/,/g,'')));
+        assert.ok(declared,`${k} item carries "${m}" with no numberSources entry`);
+      }
+    }
+  }
 });
 
 test('the church is treated as a place of worship in use',()=>{
@@ -77,4 +101,5 @@ test('the map point comes from the cited page',()=>{
   assert.equal(a.map.lon,31.2301);
 });
 
-test('reviewedAt records this pass',()=>{assert.equal(a.reviewedAt,'2026-12-21');});
+test('reviewedAt records the editorial pass and does not move for the number audit',()=>{assert.equal(a.reviewedAt,'2026-12-21');});
+test('numberAudit records this pass',()=>{assert.equal(a.numberAudit,'2027-01-01');});

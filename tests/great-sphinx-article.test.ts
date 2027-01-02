@@ -7,7 +7,7 @@ const arItems=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].
 test('the Sphinx history runs from the carving to the repairs',()=>{
   assert.equal(a.history.items.length,8);
   const t=(items('history')+' '+items('see')+' '+a.history.en+' '+a.see.en).toLowerCase();
-  for(const s of['giza plateau','mokattam formation','73 metres','20 metres','19 metres','hor-em-akhet','harmachis','thutmose iv','dream stele','khufu','khafre','djedefre','selim hassan','stadelmann','dobrev','strudwick','colin reader','maspero','borchardt','amenemhat iii','norden','1737','napoleon','al-maqrizi','sa\'im al-dahr','1378','1926','1931','concrete collar','baraize','nero','septimius severus','hermes trismegistus','perring','mariette','1853'])assert.ok(t.includes(s),'history misses '+s);
+  for(const s of['giza plateau','mokattam formation','73 metres','20 metres','hor-em-akhet','harmachis','thutmose iv','dream stele','khufu','khafre','djedefre','selim hassan','stadelmann','dobrev','strudwick','colin reader','maspero','borchardt','amenemhat iii','norden','napoleon','al-maqrizi','sa\'im al-dahr','concrete collar','baraize','nero','septimius severus','hermes trismegistus','perring','mariette'])assert.ok(t.includes(s),'history misses '+s);
 });
 
 test('the attribution is carried as an open question',()=>{
@@ -71,4 +71,28 @@ test('the hero blurb matches the see lead in the catalogue',()=>{
   assert.equal(p!.description.ar,a.see.ar);
 });
 
-test('reviewedAt records this pass',()=>{assert.equal(a.reviewedAt,'2026-12-23');});
+
+test('figures with a single publisher are gone from the reader text',()=>{
+  const all=items('history')+' '+items('see')+' '+a.history.en+' '+a.see.en;
+  for(const f of['19 metres','1737','1378','1384','1365','1400 BC','1925','1926','1931','1978','1886','1949','2004','2600','1565','1837','1853','166 AD','27 feet','12 metres','twelve metres'])assert.ok(!all.includes(f),'reader text still carries the single-publisher figure '+f);
+});
+
+test('the dimensions and the date are declared with two publishers',()=>{
+  assert.deepEqual(a.history.items[0].numberSources['73 metres'].urls.length,2);
+  assert.deepEqual(a.history.items[0].numberSources['20 metres'].urls.length,2);
+  assert.deepEqual(a.history.items[2].numberSources['2500 BC'].urls.length,3);
+  assert.match(items('history'),/Britannica and the ministry page both put the carving in Khafre's reign, around 2500 BC/);
+});
+
+test('every figure in the reader text is declared in its item numberSources',()=>{
+  for(const k of['history','see']){
+    for(const i of a[k].items){
+      const ns=i.numberSources||{};
+      for(const m of (i.text.en.match(/\b\d[\d,.]*(?:\s?(?:m|metres|meters|BC))?\b/g)||[])){
+        assert.ok(Object.keys(ns).some((key:string)=>key.replace(/,/g,'').includes(m.replace(/,/g,''))),`${k} item carries "${m}" with no numberSources entry`);
+      }
+    }
+  }
+});
+
+test('reviewedAt records the editorial pass and does not move for the number audit',()=>{assert.equal(a.reviewedAt,'2026-12-23');});

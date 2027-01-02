@@ -7,7 +7,7 @@ const arAll=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].ar
 test('the Ras Muhammad history runs from the name to the fault lines',()=>{
   assert.equal(a.history.items.length,6);
   const t=(itemTexts('history')+' '+a.history.en).toLowerCase();
-  for(const s of['cape of muhammad','bearded','poseidion','dynamite','1983','environmental affairs agency','480','135','345','tiran','sanafir','arabian plate','14 metres'])assert.ok(t.includes(s),'history copy misses '+s);
+  for(const s of['cape of muhammad','bearded','poseidion','dynamite','1983','environmental affairs agency','480','135','345','143','337','tiran','sanafir','arabian plate','cracks in the land near the mangrove'])assert.ok(t.includes(s),'history copy misses '+s);
   assert.ok(a.history.ar.length>300,'Arabic history lead is thin');
 });
 
@@ -29,12 +29,41 @@ test('every history and see item is bilingual and sourced to https',()=>{
   }
 });
 
-test('the mangrove channel length is given both ways with no verdict',()=>{
+test('the mangrove channel is carried without the single-publisher measurements',()=>{
   const s=itemTexts('see');
-  assert.match(s,/1\.16 kilometres/);
-  assert.match(s,/about 250 metres/);
-  assert.match(s,/Both figures are here as their sources have them/);
-  assert.doesNotMatch(itemTexts('history')+' '+s,/sources disagree/i);
+  assert.match(s,/stand of mangrove forest over a shallow channel/);
+  assert.match(s,/island of al-Ba'ira/);
+  assert.match(s,/so the copy carries the channel and not a length/);
+});
+
+test('figures with one publisher are gone from the reader text',()=>{
+  const all=itemTexts('history')+' '+itemTexts('see')+' '+a.history.en+' '+a.see.en;
+  for(const f of['0.9 hectares','1.16 kilometres','about 250 metres','8 to 9 kilometres','150 metres inland','roughly 40 metres long','0.2 to 1.5 metres','deeper than 14 metres'])assert.ok(!all.includes(f),'reader text still carries the single-publisher figure '+f);
+});
+
+test('the coral count is a rounded figure with each publisher named',()=>{
+  const s=itemTexts('see');
+  assert.match(s,/more than 200 coral species, about 120 of them soft coral/);
+  assert.match(s,/the state information service gives 200 species with 125 soft corals/);
+  assert.match(s,/the agency's own report gives about 205 hard and about 120 soft/);
+});
+
+test('the species counts carry a second publisher, not only the reference',()=>{
+  const s=itemTexts('see');
+  assert.match(s,/the state information service gives the same five figures/);
+  assert.deepEqual(a.see.items[4].numberSources['40'].urls.length,2);
+});
+
+test('the land and water split is stated as a named disagreement',()=>{
+  const h=itemTexts('history');
+  assert.match(h,/splits it 143 and 337 instead/);
+  assert.match(h,/both are shown here rather than one being chosen/);
+});
+
+test('the 1983 declaration is declared with both publishers',()=>{
+  const ns=a.history.items[2].numberSources;
+  assert.deepEqual(ns['1983'].urls.length,2);
+  assert.ok(ns['1983'].urls.some((u:string)=>u.includes('sis.gov.eg')));
 });
 
 test('the boundary line the state information service gives is reported as its own',()=>{
@@ -90,6 +119,8 @@ test('there is no atlas entry, and the article carries its own point',()=>{
   assert.equal(a.map.source,'https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park');
 });
 
-test('reviewedAt records this pass',()=>{
+test('reviewedAt records the editorial pass and does not move for the number audit',()=>{
   assert.equal(a.reviewedAt,'2026-12-26');
 });
+
+test('numberAudit records this pass',()=>{assert.equal(a.numberAudit,'2027-01-01');});

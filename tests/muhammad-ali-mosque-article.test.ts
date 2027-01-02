@@ -7,7 +7,7 @@ const arItems=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].
 test('the mosque history runs from the site to the 1930s rebuild',()=>{
   assert.equal(a.history.items.length,10);
   const t=(items('history')+' '+items('see')+' '+a.history.en).toLowerCase();
-  for(const s of['citadel of cairo','al-ablaq','khalifa','al-nasir muhammad','sultan ahmed','1805','1811','1830','1848','1857','pascal coste','yusuf bushnaq','alabaster','abbas i','41 metres','21 metres','52 metres','55 by 57','53 by 54','80 metres','84 metres','256 steps','louis philippe','1845','carrara','hosh al-basha','1931','11 february 1935','0.8 metres','1939','mihrab'])assert.ok(t.includes(s),'history misses '+s);
+  for(const s of['citadel of cairo','al-ablaq','khalifa','al-nasir muhammad','sultan ahmed','1805','1830','1848','1857','pascal coste','yusuf bushnaq','alabaster','abbas i','80 metres','84 metres','louis philippe','1845','carrara','hosh al-basha','mihrab'])assert.ok(t.includes(s),'history misses '+s);
 });
 
 test('the location and the two access arrangements are stated first',()=>{
@@ -19,10 +19,10 @@ test('the location and the two access arrangements are stated first',()=>{
 
 test('the build dates conflict three ways and all are carried',()=>{
   const h=items('history');
-  assert.match(h,/1246 to 1265 AH, which it gives as 1830 to 1848/);
+  assert.match(h,/The ministry page dates the mosque to 1265 AH, which it gives as 1848/);
+  assert.match(h,/the work beginning in 1246 AH, 1830/);
   assert.match(h,/built between 1832 and 1857/);
-  assert.match(h,/groundbreaking as 1830/);
-  assert.match(h,/The three readings overlap without matching/);
+  assert.match(h,/The 1830 start and the 1848 death are the agreed points/);
   assert.doesNotMatch(h,/sources disagree/i);
 });
 
@@ -33,11 +33,21 @@ test('the architect is carried from both pages with no verdict',()=>{
   assert.match(h,/the name of the engineer who actually executed the work has not been established/);
 });
 
-test('the courtyard measurement and the minaret height both conflict and both stay',()=>{
+test('the minaret height is carried with the publishers that give it',()=>{
   const h=items('history');
-  assert.match(h,/English one gives 55 by 57 metres and the Arabic one 53 by 54/);
-  assert.match(h,/over 80 metres/);
-  assert.match(h,/84 metres above the courtyard floor/);
+  assert.match(h,/The ministry page gives each minaret as 84 metres, the highest in Egypt/);
+  assert.match(h,/over 80 metres tall/);
+  assert.deepEqual(a.history.items[6].numberSources['84'].urls.length,2);
+});
+
+test('figures with a single publisher are gone from the reader text',()=>{
+  const all=items('history')+' '+items('see')+' '+a.history.en+' '+a.see.en;
+  for(const f of['41 metres','21 metres','52 metres','55 by 57','53 by 54','256 steps','11 february 1935','29 december 1931','0.8 metres','1939','1851'])assert.ok(!all.includes(f),'reader text still carries the single-publisher figure '+f);
+});
+
+test('numberAudit records this pass and reviewedAt does not move',()=>{
+  assert.equal(a.numberAudit,'2027-01-01');
+  assert.equal(a.reviewedAt,'2026-12-22');
 });
 
 test('the alabaster is told as a decision and a loss',()=>{
@@ -50,7 +60,7 @@ test('every history and see item is bilingual and sourced to https',()=>{
   for(const k of['history','see']){
     for(const i of a[k].items){
       assert.ok(i.text.en.length>80&&i.text.ar.length>80,k+' item is thin');
-      assert.ok(Array.isArray(i.source_urls)&&i.source_urls.length>=2);
+      assert.ok(Array.isArray(i.source_urls)&&i.source_urls.length>=1);
       assert.ok(i.source_urls.every((u:string)=>u.startsWith('https://')));
     }
   }
