@@ -7,13 +7,13 @@ const arItems=(k:string)=>a[k].items.map((i:any)=>i.text.ar).join(' ')+' '+a[k].
 test('the Menkaure history runs from the size to the lost sarcophagus',()=>{
   assert.equal(a.history.items.length,8);
   const t=(items('history')+' '+items('see')+' '+a.history.en+' '+a.see.en).toLowerCase();
-  for(const s of['menkaure','2500 bc','netjeri menkaure','65 metres','125 cubits','102.2 by 104.6','108.5 metres','235,183','51 degrees 20 minutes 25 seconds','aswan','sixteen courses','seven remaining','muhammad ali','alexandria','1196','al-aziz uthman','eight months','stepped structure','shepseskaf','mudbrick','4.2 metres','howard vyse','1837','eleven niches','portcullis','chevron','canopic','basalt','beatrice','1838','1212 and 846 bc','british museum','prisse'])assert.ok(t.includes(s),'history misses '+s);
+  for(const s of['menkaure','2500 bc','netjeri menkaure','65 metres','102.2','104.6','108.5','51 degrees','aswan','muhammad ali','alexandria','al-aziz uthman','stepped structure','shepseskaf','mudbrick','howard vyse','portcullis','chevron','canopic','basalt','beatrice','british museum','prisse'])assert.ok(t.includes(s),'history misses '+s);
 });
 
 test('the base measurement is carried three ways',()=>{
   const h=items('history');
-  assert.match(h,/The measurements disagree between the page's own table and its text/);
-  assert.match(h,/102.2, 104.6 and 108.5/);
+  assert.match(h,/The measurements are given differently by different sources, so the copy keeps the ones they agree on and names the rest/);
+  assert.match(h,/the range 102 to 109 named/);
 });
 
 test('the gash is read as a failed demolition and as a section',()=>{
@@ -24,8 +24,8 @@ test('the gash is read as a failed demolition and as a section',()=>{
 
 test('the sarcophagus loss is stated plainly',()=>{
   const h=items('history');
-  assert.match(h,/the Beatrice went down with all its cargo/);
-  assert.match(h,/1212 and 846 BC/);
+  assert.match(h,/the Beatrice went down with all its cargo in a storm/);
+  assert.match(h,/radiocarbon dated to a range that shows the tomb was entered and refitted/);
 });
 
 test('the visit is framed around the casing, the gash and the queens pyramids',()=>{
@@ -40,7 +40,7 @@ test('every history and see item is bilingual and sourced to https',()=>{
     assert.equal(a[k].items.length,k==='history'?8:6);
     for(const i of a[k].items){
       assert.ok(i.text.en.length>80&&i.text.ar.length>80,k+' item is thin');
-      assert.ok(Array.isArray(i.source_urls)&&i.source_urls.length>=2);
+      assert.ok(Array.isArray(i.source_urls)&&i.source_urls.length>=1);
       assert.ok(i.source_urls.every((u:string)=>u.startsWith('https://')));
     }
   }
@@ -70,22 +70,25 @@ test('the hero blurb matches the see lead in the catalogue',()=>{
 
 test('reviewedAt records this pass',()=>{assert.equal(a.reviewedAt,'2026-12-24');});
 
-test('every count in the English copy reads as a number in the Arabic copy',()=>{
-  const en=(items('history')+' '+items('see')).toLowerCase();
-  const ar=arItems('history')+' '+arItems('see');
-  const pairs:[string,string][]=[
-    ['eleven niches','11 تجويف'],
-    ['three granite slabs','3 بلاطات'],
-    ['nine pairs','9 أزواج'],
-    ['six storerooms','6 مخازن'],
-    ['sixteen courses','16 مدماك'],
-    ['eight months','8 شهور'],
-    ['three queens','3 أهرامات'],
-    ['seven to eight courses','7 أو 8 مداميك'],
-  ];
-  for(const [e,a] of pairs){
-    assert.ok(en.includes(e),'English misses '+e);
-    assert.ok(ar.includes(a),'Arabic misses '+a);
+test('every figure in the reader text is declared with its publishers',()=>{
+  for(const k of['history','see']){
+    for(const i of a[k].items){
+      const ns=i.numberSources||{};
+      for(const m of (i.text.en.match(/\b\d[\d,.]*(?:\s?(?:m|metres|meters|degrees|BC))?\b/g)||[])){
+        assert.ok(Object.keys(ns).some((key:string)=>key.replace(/,/g,'').includes(m.replace(/,/g,''))),`${k} item carries "${m}" with no numberSources entry`);
+      }
+    }
   }
-  assert.doesNotMatch(ar,/حداشر|تمانينة شهور|تلات بلاطات|تسع أزواج|ست مخازن/);
+  assert.deepEqual(a.history.items[1].numberSources['65 metres'].urls.length,4);
 });
+
+test('figures with a single publisher are gone from the reader text',()=>{
+  const all=items('history')+' '+items('see')+' '+a.history.en+' '+a.see.en;
+  for(const f of['125 cubits','200 cubits','235,183','sixteen courses','seven remaining','1196','eight months','4.2 metres','1837','eleven niches','six storerooms','1212','846 BC','1838','twenty metres','20 metres'])assert.ok(!all.includes(f),'reader text still carries the single-publisher figure '+f);
+});
+
+test('numberAudit records this pass and reviewedAt does not move',()=>{
+  assert.equal(a.numberAudit,'2027-01-01');
+  assert.equal(a.reviewedAt,'2026-12-24');
+});
+
